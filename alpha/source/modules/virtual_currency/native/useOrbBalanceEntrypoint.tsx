@@ -1,16 +1,16 @@
-// Module ID: 17519
-// Function ID: 17520
+// Module ID: 17527
+// Function ID: 17528
 // Name: useOrbBalanceEntrypoint
-// Dependencies: [5, 19, 17520, 17521, 7861, 5834, 17522, 2128, 10659, 6152, 17539, 17524, 2]
+// Dependencies: [5, 19, 17528, 17529, 7861, 5834, 17530, 2128, 10660, 6152, 17547, 17532, 2]
 // Exports: openBalanceWidgetActionSheet, useIsOrbWalletEntrypointEnabled, useOrbBalanceEntrypoint
 
-// Module 17519 (useOrbBalanceEntrypoint)
+// Module 17527 (useOrbBalanceEntrypoint)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import useVirtualCurrencyMobileEnabled from "useVirtualCurrencyMobileEnabled" /* 6152 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import OrbWalletConstants from "OrbWalletConstants" /* 17520 */;
-import VirtualCurrencyAnalyticsUtil from "VirtualCurrencyAnalyticsUtil" /* 17521 */;
-import OrbchievementsExperiment from "OrbchievementsExperiment" /* 17539 */;
+import OrbWalletConstants from "OrbWalletConstants" /* 17528 */;
+import VirtualCurrencyAnalyticsUtil from "VirtualCurrencyAnalyticsUtil" /* 17529 */;
+import OrbchievementsExperiment from "OrbchievementsExperiment" /* 17547 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -130,7 +130,7 @@ export function useOrbBalanceEntrypoint(location) {
   let obj2 = require("OrbchievementsExperiment");
   let tmp3 = obj2.useIsOrbchievementsMobileEnabled({ location: _location }) && enabled;
   _require = tmp3;
-  const tmpResult = tmp(17524);
+  const tmpResult = tmp(17532);
   const orbChallengeUnreadState = tmpResult.useOrbChallengeUnreadState({ enabled: tmp3 });
   const items = [tmp3];
   ({ hasUnreadUpdate, notificationType } = orbChallengeUnreadState);

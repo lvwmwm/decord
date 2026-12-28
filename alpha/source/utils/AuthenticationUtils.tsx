@@ -1,10 +1,10 @@
-// Module ID: 9969
-// Function ID: 9970
+// Module ID: 9970
+// Function ID: 9971
 // Name: AuthenticationUtils
 // Dependencies: [1098, 2]
 // Exports: getToken, isAuthenticated
 
-// Module 9969 (AuthenticationUtils)
+// Module 9970 (AuthenticationUtils)
 import TokenManagerAll from "TokenManager" /* 1098 */;
 import size from "module_2" /* 2 */;
 

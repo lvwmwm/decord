@@ -1,8 +1,8 @@
-// Module ID: 17114
-// Function ID: 17115
+// Module ID: 17122
+// Function ID: 17123
 // Dependencies: [2]
 
-// Module 17114
+// Module 17122
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/upsells/profiles/headers/fantasy_land_header.png.js");

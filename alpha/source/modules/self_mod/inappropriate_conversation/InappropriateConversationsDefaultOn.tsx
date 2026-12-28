@@ -1,10 +1,10 @@
-// Module ID: 12171
-// Function ID: 12172
+// Module ID: 12173
+// Function ID: 12174
 // Name: InappropriateConversationsDefaultOn
 // Dependencies: [1457, 2]
 // Exports: isEligibleForInappropriateConversationDefaultOn, useIsEligibleForInappropriateConversationDefaultOn
 
-// Module 12171 (InappropriateConversationsDefaultOn)
+// Module 12173 (InappropriateConversationsDefaultOn)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1457 */;
 import size from "module_2" /* 2 */;
 

@@ -1,27 +1,47 @@
 // Module ID: 16752
 // Function ID: 16753
-// Dependencies: [16750, 16724]
+// Dependencies: [16732, 16753]
 
 // Module 16752
-import _mod16724 from "module_16724" /* 16724 */;
-import _mod16750 from "module_16750" /* 16750 */;
+import _mod16732 from "module_16732" /* 16732 */;
+import _mod16753 from "module_16753" /* 16753 */;
 
-
-export default function(arg0, arg1) {
-  let tmp3;
-  if (arguments.length < 2) {
-    const tmp7 = _mod16724[arg0];
-    let tmp8;
-    if (_mod16750(tmp7)) {
-      tmp8 = tmp7;
-    }
-    tmp3 = tmp8;
+let tmp4;
+let tmp = _mod16732.process && _mod16732.process.versions;
+if (!tmp) {
+  tmp = _mod16732.Deno && _mod16732.Deno.version;
+  _mod16732.Deno && _mod16732.Deno.version;
+}
+let tmp3;
+if (tmp && tmp.v8) {
+  let num3;
+  const parts = str.split(".");
+  if (parts[0] <= 0) {
+    num3 = +parts[0] + parts[1];
   } else {
-    tmp3 = _mod16724[arg0];
-    const tmp = require;
-    if (tmp3) {
-      tmp3 = tmp(16724)[arg0][arg1];
-    }
+    num3 = 1;
   }
-  return tmp3;
-};
+  tmp3 = num3;
+  tmp4 = parts;
+}
+let match1 = !tmp3 && _mod16753;
+if (match1) {
+  const str3 = _mod16753;
+  const match = str3.match(/Edge\/(\d+)/);
+  let tmp8 = !match;
+  if (match) {
+    tmp8 = match[1] >= 74;
+  }
+  match1 = tmp8;
+  tmp4 = match;
+}
+if (match1) {
+  const str4 = _mod16753;
+  match1 = str4.match(/Chrome\/(\d+)/);
+  tmp4 = match1;
+}
+if (match1) {
+  tmp3 = +tmp4[1];
+}
+
+export default tmp3;

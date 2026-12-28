@@ -1,10 +1,10 @@
-// Module ID: 8474
-// Function ID: 8475
+// Module ID: 8475
+// Function ID: 8476
 // Name: ClickstreamEvents
 // Dependencies: [1071, 2]
 // Exports: getClickstreamDrainEvent
 
-// Module 8474 (ClickstreamEvents)
+// Module 8475 (ClickstreamEvents)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

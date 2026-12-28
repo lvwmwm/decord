@@ -1,10 +1,10 @@
-// Module ID: 8812
-// Function ID: 8813
+// Module ID: 8813
+// Function ID: 8814
 // Name: ReverseTrialUtils
 // Dependencies: [1392, 504, 2]
 // Exports: maybeShowReverseTrialFollowupUpsellModal, maybeShowReverseTrialInitialUpsellModal, useIsInReverseTrial, useReverseTrialDaysRemaining
 
-// Module 8812 (ReverseTrialUtils)
+// Module 8813 (ReverseTrialUtils)
 import get_initialized from "get initialized" /* 504 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;

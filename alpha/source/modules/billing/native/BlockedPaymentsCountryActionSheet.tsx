@@ -1,10 +1,10 @@
-// Module ID: 10488
-// Function ID: 10489
+// Module ID: 10489
+// Function ID: 10490
 // Name: BlockedPaymentsCountryActionSheet
-// Dependencies: [19, 21, 7818, 10489, 2]
+// Dependencies: [19, 21, 7818, 10490, 2]
 // Exports: default
 
-// Module 10488 (BlockedPaymentsCountryActionSheet)
+// Module 10489 (BlockedPaymentsCountryActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
 import react from "react" /* 19 */;

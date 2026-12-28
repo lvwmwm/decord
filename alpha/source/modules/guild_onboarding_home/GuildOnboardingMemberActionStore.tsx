@@ -1,9 +1,9 @@
-// Module ID: 8470
-// Function ID: 8471
+// Module ID: 8471
+// Function ID: 8472
 // Name: GuildOnboardingMemberActionStore
 // Dependencies: [504, 572, 2]
 
-// Module 8470 (GuildOnboardingMemberActionStore)
+// Module 8471 (GuildOnboardingMemberActionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

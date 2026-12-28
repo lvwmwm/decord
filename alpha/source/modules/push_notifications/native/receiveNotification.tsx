@@ -1,10 +1,10 @@
-// Module ID: 21484
-// Function ID: 21485
+// Module ID: 21490
+// Function ID: 21491
 // Name: receiveNotification
-// Dependencies: [5, 5978, 6036, 502, 5250, 1392, 6077, 1071, 5983, 5255, 13845, 3, 6116, 1114, 6138, 5544, 1109, 8179, 5965, 9206, 9479, 5543, 19322, 9292, 5977, 7861, 8193, 8195, 1259, 5785, 1383, 11241, 11, 19320, 9955, 10, 9956, 5980, 15820, 13848, 504, 14991, 9247, 6149, 1091, 12531, 9189, 9182, 572, 5973, 1100, 12520, 6185, 2]
+// Dependencies: [5, 5978, 6036, 502, 5250, 1392, 6077, 1071, 5983, 5255, 13847, 3, 6116, 1114, 6138, 5544, 1109, 8180, 5965, 9207, 9480, 5543, 19330, 9293, 5977, 7861, 8194, 8196, 1259, 5785, 1383, 11242, 11, 19328, 9956, 10, 9957, 5980, 15827, 13850, 504, 14997, 9248, 6149, 1091, 12533, 9190, 9183, 572, 5973, 1100, 12522, 6185, 2]
 // Exports: default
 
-// Module 21484 (receiveNotification)
+// Module 21490 (receiveNotification)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -18,9 +18,9 @@ import PushNotificationConstants from "PushNotificationConstants" /* 6077 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;
 import parseURLDefault from "parseURL" /* 6149 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9189 */;
-import MessageManagerDefault from "MessageManager" /* 9247 */;
-import Constants3 from "Constants" /* 13845 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9190 */;
+import MessageManagerDefault from "MessageManager" /* 9248 */;
+import Constants3 from "Constants" /* 13847 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6036 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -36,7 +36,7 @@ let closure_12;
 let closure_14;
 let map1;
 let unpackModuleId;
-const f126386 = (arg0) => {
+const f126534 = (arg0) => {
   addPostConnectionCallback(arg0);
 };
 function onStageConnectionError() {
@@ -48,7 +48,7 @@ function onStageConnectionError() {
   open("STAGE_DISCOVERY_CONNECTION_ERROR_GENERIC", obj);
 }
 function waitForConnection() {
-  const promise = new Promise(f126386);
+  const promise = new Promise(f126534);
   return promise;
 }
 function waitForDataOrConnection() {
@@ -973,7 +973,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
   const maybeAckNotificationCenter2 = function maybeAckNotificationCenter() {
     return obj(...arguments);
   };
-  const f142248 = () => {
+  const f142413 = () => {
     obj = router_utils;
     const obj2 = { navigationReplace: true, openChannel: true, isAppStartupNavigation };
     obj.transitionTo(gesture.CHANNEL(data.guild_id, data.channel_id), obj2);
@@ -1191,10 +1191,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f126386;
+          fn = f126534;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f142248;
+          fn2 = f142413;
           promise.then(fn2);
           break;
         }
@@ -1224,7 +1224,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
         }
         case "GUILD_STREAM_START":
         {
-          tmp19Result6 = tmp19(12520);
+          tmp19Result6 = tmp19(12522);
           obj15 = { streamType: StreamTypes.GUILD, ownerId: data.user_id, guildId: data.guild_id, channelId: data.channel_id };
           tmp19Result6(obj15);
           break;
@@ -1365,10 +1365,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f126386;
+          fn = f126534;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f142248;
+          fn2 = f142413;
           promise.then(fn2);
           break;
         }
@@ -1398,7 +1398,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
         }
         case "GUILD_STREAM_START":
         {
-          tmp19Result6 = tmp19(12520);
+          tmp19Result6 = tmp19(12522);
           obj15 = { streamType: StreamTypes.GUILD, ownerId: data.user_id, guildId: data.guild_id, channelId: data.channel_id };
           tmp19Result6(obj15);
           break;
@@ -1539,10 +1539,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f126386;
+          fn = f126534;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f142248;
+          fn2 = f142413;
           promise.then(fn2);
           break;
         }
@@ -1572,7 +1572,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
         }
         case "GUILD_STREAM_START":
         {
-          tmp19Result6 = tmp19(12520);
+          tmp19Result6 = tmp19(12522);
           obj15 = { streamType: StreamTypes.GUILD, ownerId: data.user_id, guildId: data.guild_id, channelId: data.channel_id };
           tmp19Result6(obj15);
           break;
@@ -1713,10 +1713,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f126386;
+          fn = f126534;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f142248;
+          fn2 = f142413;
           promise.then(fn2);
           break;
         }
@@ -1746,7 +1746,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
         }
         case "GUILD_STREAM_START":
         {
-          tmp19Result6 = tmp19(12520);
+          tmp19Result6 = tmp19(12522);
           obj15 = { streamType: StreamTypes.GUILD, ownerId: data.user_id, guildId: data.guild_id, channelId: data.channel_id };
           tmp19Result6(obj15);
           break;
@@ -1887,10 +1887,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f126386;
+          fn = f126534;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f142248;
+          fn2 = f142413;
           promise.then(fn2);
           break;
         }
@@ -1920,7 +1920,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
         }
         case "GUILD_STREAM_START":
         {
-          tmp19Result6 = tmp19(12520);
+          tmp19Result6 = tmp19(12522);
           obj15 = { streamType: StreamTypes.GUILD, ownerId: data.user_id, guildId: data.guild_id, channelId: data.channel_id };
           tmp19Result6(obj15);
           break;
@@ -2061,10 +2061,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f126386;
+          fn = f126534;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f142248;
+          fn2 = f142413;
           promise.then(fn2);
           break;
         }
@@ -2094,7 +2094,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
         }
         case "GUILD_STREAM_START":
         {
-          tmp19Result6 = tmp19(12520);
+          tmp19Result6 = tmp19(12522);
           obj15 = { streamType: StreamTypes.GUILD, ownerId: data.user_id, guildId: data.guild_id, channelId: data.channel_id };
           tmp19Result6(obj15);
           break;
@@ -2235,10 +2235,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f126386;
+          fn = f126534;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f142248;
+          fn2 = f142413;
           promise.then(fn2);
           break;
         }
@@ -2268,7 +2268,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
         }
         case "GUILD_STREAM_START":
         {
-          tmp19Result6 = tmp19(12520);
+          tmp19Result6 = tmp19(12522);
           obj15 = { streamType: StreamTypes.GUILD, ownerId: data.user_id, guildId: data.guild_id, channelId: data.channel_id };
           tmp19Result6(obj15);
           break;
@@ -2409,10 +2409,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f126386;
+          fn = f126534;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f142248;
+          fn2 = f142413;
           promise.then(fn2);
           break;
         }
@@ -2442,7 +2442,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
         }
         case "GUILD_STREAM_START":
         {
-          tmp19Result6 = tmp19(12520);
+          tmp19Result6 = tmp19(12522);
           obj15 = { streamType: StreamTypes.GUILD, ownerId: data.user_id, guildId: data.guild_id, channelId: data.channel_id };
           tmp19Result6(obj15);
           break;
@@ -2583,10 +2583,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f126386;
+          fn = f126534;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f142248;
+          fn2 = f142413;
           promise.then(fn2);
           break;
         }
@@ -2616,7 +2616,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
         }
         case "GUILD_STREAM_START":
         {
-          tmp19Result6 = tmp19(12520);
+          tmp19Result6 = tmp19(12522);
           obj15 = { streamType: StreamTypes.GUILD, ownerId: data.user_id, guildId: data.guild_id, channelId: data.channel_id };
           tmp19Result6(obj15);
           break;
@@ -2757,10 +2757,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f126386;
+          fn = f126534;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f142248;
+          fn2 = f142413;
           promise.then(fn2);
           break;
         }
@@ -2790,7 +2790,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
         }
         case "GUILD_STREAM_START":
         {
-          tmp19Result6 = tmp19(12520);
+          tmp19Result6 = tmp19(12522);
           obj15 = { streamType: StreamTypes.GUILD, ownerId: data.user_id, guildId: data.guild_id, channelId: data.channel_id };
           tmp19Result6(obj15);
           break;

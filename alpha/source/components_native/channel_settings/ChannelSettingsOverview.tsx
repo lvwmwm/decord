@@ -1,10 +1,10 @@
-// Module ID: 20150
-// Function ID: 20151
+// Module ID: 20155
+// Function ID: 20156
 // Name: ChannelSettingsOverview
-// Dependencies: [5, 19, 17, 5332, 5253, 5268, 8447, 5250, 5329, 5262, 5330, 5577, 20151, 5340, 1392, 20152, 1071, 5256, 8465, 1113, 1082, 21, 5398, 575, 504, 11339, 20153, 1114, 5431, 12, 20154, 5785, 7050, 9285, 8446, 6116, 9407, 9408, 5344, 1410, 5405, 9403, 5833, 5925, 9447, 6022, 5957, 7905, 13012, 20155, 6078, 5544, 20157, 7135, 7620, 1383, 7113, 7879, 6068, 15980, 20158, 10183, 5337, 9409, 20159, 20160, 7111, 7114, 5258, 5260, 2198, 6013, 7022, 7946, 9431, 9465, 12024, 6130, 5259, 20162, 7628, 10910, 20163, 11337, 8448, 6143, 10851, 6985, 11341, 6128, 6141, 5924, 11962, 8275, 9767, 7031, 18899, 8422, 1509, 2]
+// Dependencies: [5, 19, 17, 5332, 5253, 5268, 8448, 5250, 5329, 5262, 5330, 5577, 20156, 5340, 1392, 20157, 1071, 5256, 8466, 1113, 1082, 21, 5398, 575, 504, 11340, 20158, 1114, 5431, 12, 20159, 5785, 7050, 9286, 8447, 6116, 9408, 9409, 5344, 1410, 5405, 9404, 5833, 5925, 9448, 6022, 5957, 7905, 13014, 20160, 6078, 5544, 20162, 7135, 7620, 1383, 7113, 7879, 6068, 15987, 20163, 10184, 5337, 9410, 20164, 20165, 7111, 7114, 5258, 5260, 2198, 6013, 7022, 7946, 9432, 9466, 12025, 6130, 5259, 20167, 7628, 10911, 20168, 11338, 8449, 6143, 10852, 6985, 11342, 6128, 6141, 5924, 11963, 8276, 9768, 7031, 18907, 8423, 1509, 2]
 // Exports: default
 
-// Module 20150 (ChannelSettingsOverview)
+// Module 20155 (ChannelSettingsOverview)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -35,38 +35,38 @@ import TableRowGroup3 from "TableRowGroup" /* 7113 */;
 import TableRadioRow3 from "TableRadioRow" /* 7114 */;
 import TableSwitchRow2 from "TableSwitchRow" /* 7879 */;
 import ThreadHooks from "ThreadHooks" /* 7946 */;
-import _mod8422 from "module_8422" /* 8422 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8446 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8448 */;
-import ForumConstants from "ForumConstants" /* 8465 */;
-import HeaderShared from "HeaderShared" /* 9285 */;
-import sanitizeChannelNameDefault from "sanitizeChannelName" /* 9407 */;
-import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9408 */;
-import AppChannelApplicationSelectorDefault from "AppChannelApplicationSelector" /* 9409 */;
-import ThreadAutoArchive from "ThreadAutoArchive" /* 10183 */;
-import XLargeIcon from "XLargeIcon" /* 10851 */;
-import GroupPlusIcon from "GroupPlusIcon" /* 11337 */;
-import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 11341 */;
-import AvailableForumTagDefault from "AvailableForumTag" /* 11962 */;
-import threadActionSheets from "threadActionSheets" /* 12024 */;
-import TableSliderRow2 from "TableSliderRow" /* 15980 */;
-import ChannelSettingsConstants from "ChannelSettingsConstants" /* 20152 */;
-import SecondsSliderUtils from "SecondsSliderUtils" /* 20153 */;
-import RegionActionCreatorsDefault from "RegionActionCreators" /* 20154 */;
-import ChannelSettingsUtils from "ChannelSettingsUtils" /* 20157 */;
-import ThreadAutoArchiveBottomSheet from "ThreadAutoArchiveBottomSheet" /* 20158 */;
-import VoiceChannelAppSettingDefault from "VoiceChannelAppSetting" /* 20160 */;
+import _mod8423 from "module_8423" /* 8423 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8447 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8449 */;
+import ForumConstants from "ForumConstants" /* 8466 */;
+import HeaderShared from "HeaderShared" /* 9286 */;
+import sanitizeChannelNameDefault from "sanitizeChannelName" /* 9408 */;
+import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9409 */;
+import AppChannelApplicationSelectorDefault from "AppChannelApplicationSelector" /* 9410 */;
+import ThreadAutoArchive from "ThreadAutoArchive" /* 10184 */;
+import XLargeIcon from "XLargeIcon" /* 10852 */;
+import GroupPlusIcon from "GroupPlusIcon" /* 11338 */;
+import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 11342 */;
+import AvailableForumTagDefault from "AvailableForumTag" /* 11963 */;
+import threadActionSheets from "threadActionSheets" /* 12025 */;
+import TableSliderRow2 from "TableSliderRow" /* 15987 */;
+import ChannelSettingsConstants from "ChannelSettingsConstants" /* 20157 */;
+import SecondsSliderUtils from "SecondsSliderUtils" /* 20158 */;
+import RegionActionCreatorsDefault from "RegionActionCreators" /* 20159 */;
+import ChannelSettingsUtils from "ChannelSettingsUtils" /* 20162 */;
+import ThreadAutoArchiveBottomSheet from "ThreadAutoArchiveBottomSheet" /* 20163 */;
+import VoiceChannelAppSettingDefault from "VoiceChannelAppSetting" /* 20165 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
-import ChannelSettingsStore from "ChannelSettingsStore" /* 8447 */;
+import ChannelSettingsStore from "ChannelSettingsStore" /* 8448 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
-import RegionStore from "RegionStore" /* 20151 */;
+import RegionStore from "RegionStore" /* 20156 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
@@ -130,7 +130,7 @@ class PinImage {
       tmp4 = closure_47(View, obj2);
     }
     const obj4 = { style, children: items1 };
-    items1 = [closure_47(tmp2(11339).PinIcon, {}), tmp4];
+    items1 = [closure_47(tmp2(11340).PinIcon, {}), tmp4];
     return closure_48(View, obj4);
   }
 }
@@ -270,7 +270,7 @@ class ChannelSettingsOverview extends PureComponent {
         const tmp = importDefault;
         if (tmp3 !== channel.name) {
           const obj2 = { name: tmp3 };
-          const tmpResult = tmp(8446);
+          const tmpResult = tmp(8447);
           tmpResult.updateChannel(obj2);
           obj.setState({ hasChanges: true });
         }
@@ -891,7 +891,7 @@ class ChannelSettingsOverview extends PureComponent {
         const obj = { helperText: stringResult, hasIcons: false, children: numOpens(TableSliderRow, obj2) };
         const TableRowGroup = tmp8(7113).TableRowGroup;
         obj2 = { label: intl3.string(tmp8(1114).t.piZgKF), value: self._cooldown, minValue: 0, maxValue: length.length - 1, onChange: self.handleSlowmodeChange, formatValue: formatSlowmodeCooldown };
-        TableSliderRow = tmp8(15980).TableSliderRow;
+        TableSliderRow = tmp8(15987).TableSliderRow;
         intl3 = tmp8(1114).intl;
         push(numOpens(TableRowGroup, obj, "slowmode-section"));
         return items;
@@ -925,7 +925,7 @@ class ChannelSettingsOverview extends PureComponent {
           tmp5 = tmp;
         }
         const obj = { title: intl2.string(tmp5(1114).t.FGjMZS), description: stringResult, selected: autoArchiveDuration, channel, onSelectDuration: this.handleAutoArchiveDurationChange };
-        const AutoArchiveDurationOptions = tmp5(20158).AutoArchiveDurationOptions;
+        const AutoArchiveDurationOptions = tmp5(20163).AutoArchiveDurationOptions;
         intl2 = tmp5(1114).intl;
         const threadMetadata = channel.threadMetadata;
         autoArchiveDuration = undefined;
@@ -1010,7 +1010,7 @@ class ChannelSettingsOverview extends PureComponent {
         const tmp6 = importDefault;
         const tmp8 = AppChannelApplicationSelectorDefault;
         if (!canManageChannels) {
-          tmp9 = tmp6(20159)(channel);
+          tmp9 = tmp6(20164)(channel);
         }
         return tmp5(tmp8, obj);
       }
@@ -1233,7 +1233,7 @@ class ChannelSettingsOverview extends PureComponent {
         }
         const obj = { description: formatResult, hasIcons: false, children: numOpens(TableSliderRow, obj2) };
         obj2 = { label: intl2.string(intl9.t["/AoSGN"]), value: Math.min(channel.userLimit, tmp), minValue: 0, maxValue: tmp, onChange: this.handleUserLimitChange, formatValue: formatUserLimit };
-        TableSliderRow = tmp3(15980).TableSliderRow;
+        TableSliderRow = tmp3(15987).TableSliderRow;
         intl2 = tmp3(1114).intl;
         const _Math = Math;
         push(numOpens(TableRowGroup, obj, "channel-user-limit"));
@@ -1334,7 +1334,7 @@ class ChannelSettingsOverview extends PureComponent {
       obj2 = {
         label: stringResult,
         arrow: true,
-        icon: closure_47(self(9431).ShieldUserIcon, {}),
+        icon: closure_47(self(9432).ShieldUserIcon, {}),
         onPress() {
             const obj = { origin: constants.OVERVIEW };
             return self.pushScreen(constants.PERMISSIONS, obj);
@@ -1369,7 +1369,7 @@ class ChannelSettingsOverview extends PureComponent {
       let obj = {
         label: intl.string(channel(1114).t.h850Ss),
         arrow: true,
-        icon: closure_47(channel(9465).BellIcon, {}),
+        icon: closure_47(channel(9466).BellIcon, {}),
         onPress() {
             let result;
             const tmp = channel;
@@ -1461,7 +1461,7 @@ class ChannelSettingsOverview extends PureComponent {
       }
       obj3 = { text: stringResult };
       if (channel.defaultForumLayout === self(5259).ForumLayout.GRID) {
-        tmp2Result = tmp2(tmp3(20162).GridSquareIcon, {});
+        tmp2Result = tmp2(tmp3(20167).GridSquareIcon, {});
       } else {
         tmp2Result = tmp2(tmp3(7628).ListViewIcon, {});
       }
@@ -1797,9 +1797,9 @@ class ChannelSettingsOverview extends PureComponent {
                   },
             accessibilityLabel: intl3.string(canManageChannels(1114).t["/jubeD"])
           };
-          IconButton = tmp7(8275).IconButton;
+          IconButton = tmp7(8276).IconButton;
           obj6 = { size: "sm", color: tmp9(575).colors.WHITE };
-          PlusSmallIcon = tmp7(9767).PlusSmallIcon;
+          PlusSmallIcon = tmp7(9768).PlusSmallIcon;
           intl3 = tmp7(1114).intl;
           tmp10Result = tmp10(tmp12, obj4);
         }
@@ -1890,7 +1890,7 @@ class ChannelSettingsOverview extends PureComponent {
           tmp7 = self;
         }
         const TableRowGroup = tmp7(7113).TableRowGroup;
-        const obj2 = { icon: closure_47(tmp7(18899).FolderPlusIcon, {}), label: intl2.string(tmp7(1114).t.vHCZwr), trailing: closure_47(tmp7(7022).TableRow.TrailingText, obj3), arrow: canManageParent, onPress: fn };
+        const obj2 = { icon: closure_47(tmp7(18907).FolderPlusIcon, {}), label: intl2.string(tmp7(1114).t.vHCZwr), trailing: closure_47(tmp7(7022).TableRow.TrailingText, obj3), arrow: canManageParent, onPress: fn };
         const TableRow = tmp7(7022).TableRow;
         intl2 = tmp7(1114).intl;
         fn = undefined;
@@ -1910,7 +1910,7 @@ class ChannelSettingsOverview extends PureComponent {
     let obj2;
     const obj = { children: closure_48(Stack, obj2) };
     const tmp = closure_52(this.context);
-    const Form = _mod8422.Form;
+    const Form = _mod8423.Form;
     obj2 = { spacing: nativeDefault.space.PX_24, style: tmp.stackPadding, children: items };
     Stack = Stack_Stack.Stack;
     items = [this.renderChannelInfo(), this.renderCommonSettingsSection(), this.renderThreadManagementActions(), this.renderThreadSpoiler(), this.renderSlowmode(), this.renderAutoArchiveDuration(), this.renderInvitable(), this.renderDeleteButton()];
@@ -1922,7 +1922,7 @@ class ChannelSettingsOverview extends PureComponent {
     let obj2;
     const obj = { children: closure_48(Stack, obj2) };
     const tmp = closure_52(this.context);
-    const Form = _mod8422.Form;
+    const Form = _mod8423.Form;
     obj2 = { spacing: nativeDefault.space.PX_24, style: tmp.stackPadding, children: items };
     Stack = Stack_Stack.Stack;
     items = [this.renderChannelInfo(), this.renderForumTags(), this.renderCategory(), this.renderPermissions(), this.renderCommonSettingsSection(), this.renderDefaultForumLayout(), this.renderDefaultSortOrder(), this.renderDefaultTagSetting(), this.renderAnnouncement(), this.renderNsfwConfig(), this.renderVoiceChannelApp(), this.renderSlowmode(), this.renderDefaultAutoArchiveDuration(), this.renderBitrateSettings(), this.renderVideoQualityModeSettings(), this.renderUserLimitSettings(), this.renderRegionOverride(), this.renderUncommonSettingsSection(), this.renderShowMediaDownloadOptions(), this.renderDeleteButton()];

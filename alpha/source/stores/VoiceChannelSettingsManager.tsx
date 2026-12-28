@@ -1,16 +1,16 @@
-// Module ID: 20881
-// Function ID: 20882
+// Module ID: 20886
+// Function ID: 20887
 // Name: VoiceChannelSettingsManager
-// Dependencies: [502, 16484, 5250, 5302, 16485, 1071, 572, 7785, 2]
+// Dependencies: [502, 16492, 5250, 5302, 16493, 1071, 572, 7785, 2]
 
-// Module 20881 (VoiceChannelSettingsManager)
+// Module 20886 (VoiceChannelSettingsManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import BitRateStore from "BitRateStore" /* 16484 */;
+import BitRateStore from "BitRateStore" /* 16492 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import VideoQualityModeStore from "VideoQualityModeStore" /* 16485 */;
+import VideoQualityModeStore from "VideoQualityModeStore" /* 16493 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 import size from "module_2" /* 2 */;
 

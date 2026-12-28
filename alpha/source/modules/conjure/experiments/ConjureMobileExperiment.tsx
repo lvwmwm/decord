@@ -1,10 +1,10 @@
-// Module ID: 9926
-// Function ID: 9927
+// Module ID: 9927
+// Function ID: 9928
 // Name: ConjureMobileExperiment
 // Dependencies: [1456, 504, 2]
 // Exports: isConjureMobileEnabled, useIsConjureMobileEnabled
 
-// Module 9926 (ConjureMobileExperiment)
+// Module 9927 (ConjureMobileExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
@@ -19,19 +19,28 @@ const apexExperiment = ApexExperiment.createApexExperiment(obj);
 const result = size.fileFinishedImporting("modules/conjure/experiments/ConjureMobileExperiment.tsx");
 
 export default apexExperiment;
-export function useIsConjureMobileEnabled(canConjureCustomWidget, ConjureAppChannelSheet) {
+export function useIsConjureMobileEnabled(canConjureCustomWidget, ConjureAppChannelSheet, arg2) {
   let _location;
   _require = canConjureCustomWidget;
   dependencyMap = ConjureAppChannelSheet;
+  let obj = arg2;
+  if (arg2 === undefined) {
+    obj = {};
+  }
+  let flag = obj.autoTrackExposure;
+  if (flag === undefined) {
+    flag = true;
+  }
   const useStateFromStores = require("get initialized").useStateFromStores;
   const tmp = require("get initialized");
   const items = [require("ApexExperiment").ApexExperimentStore];
-  const items1 = [canConjureCustomWidget, ConjureAppChannelSheet];
+  const items1 = [canConjureCustomWidget, ConjureAppChannelSheet, flag];
   return useStateFromStores(items, () => {
     let enabled = canConjureCustomWidget;
     if (enabled) {
       const obj = { location: _location };
-      enabled = apexExperiment.getConfig(obj).enabled;
+      const obj2 = { autoTrackExposure: flag };
+      enabled = apexExperiment.getConfig(obj, obj2).enabled;
     }
     return enabled;
   }, items1);

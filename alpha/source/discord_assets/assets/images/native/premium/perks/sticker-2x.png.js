@@ -1,8 +1,8 @@
-// Module ID: 10611
-// Function ID: 10612
+// Module ID: 10612
+// Function ID: 10613
 // Dependencies: [2]
 
-// Module 10611
+// Module 10612
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/sticker-2x.png.js");

@@ -1,11 +1,11 @@
-// Module ID: 20855
-// Function ID: 20856
+// Module ID: 20860
+// Function ID: 20861
 // Name: SearchTokensManager
-// Dependencies: [2200, 7785, 12399, 2]
+// Dependencies: [2200, 7785, 12401, 2]
 
-// Module 20855 (SearchTokensManager)
+// Module 20860 (SearchTokensManager)
 import IntlLoaderStore from "IntlLoaderStore" /* 2200 */;
-import SearchUtils from "SearchUtils" /* 12399 */;
+import SearchUtils from "SearchUtils" /* 12401 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 import size from "module_2" /* 2 */;
 

@@ -1,19 +1,19 @@
-// Module ID: 19830
-// Function ID: 19831
+// Module ID: 19835
+// Function ID: 19836
 // Name: conjureComposerPills
-// Dependencies: [32, 17, 1392, 11185, 11189, 5598, 19599, 1114, 4499, 12932, 2]
+// Dependencies: [32, 17, 1392, 11186, 11190, 5598, 19617, 1114, 4499, 12934, 2]
 // Exports: conjureFilePillIcon, conjurePillNodes, conjurePillText, conjureUserPillLabel, decodeConjurePills, encodeConjurePills
 
-// Module 19830 (conjureComposerPills)
+// Module 19835 (conjureComposerPills)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import UserUtils from "UserUtils" /* 5598 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11189 */;
-import ChatInputParser from "ChatInputParser" /* 12932 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11190 */;
+import ChatInputParser from "ChatInputParser" /* 12934 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjureStoredAttachmentStore from "ConjureStoredAttachmentStore" /* 11185 */;
+import ConjureStoredAttachmentStore from "ConjureStoredAttachmentStore" /* 11186 */;
 import size from "module_2" /* 2 */;
 
 let map, set;
@@ -67,7 +67,7 @@ export function conjureUserPillLabel(id) {
 export function decodeConjurePills(draft) {
   map = new Map();
   let obj = {
-    text: draft.replace(map(19599).CONJURE_ANY_MENTION, (raw, arg1, arg2) => {
+    text: draft.replace(map(19617).CONJURE_ANY_MENTION, (raw, arg1, arg2) => {
       let combined;
       let uri;
       if (null != arg1) {

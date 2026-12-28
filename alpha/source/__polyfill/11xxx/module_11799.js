@@ -1,71 +1,146 @@
 // Module ID: 11799
 // Function ID: 11800
-// Dependencies: [41, 42, 93, 95, 98, 11728]
+// Dependencies: [11707, 11714, 11716, 11800, 11801, 11802, 11803, 11740, 11804, 11806, 11807, 11808, 11809, 11810, 11811, 11812, 11813, 11814, 11815, 11816, 11747]
+// Exports: createCasualConfiguration, parse, parseDate
 
 // Module 11799
-import _mod11728 from "module_11728" /* 11728 */;
-import _classCallCheck from "_classCallCheck" /* 41 */;
-import _createClass from "_createClass" /* 42 */;
-import map from "_possibleConstructorReturn" /* 93 */;
-import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
-import _inherits from "_inherits" /* 98 */;
+import _mod11740 from "module_11740" /* 11740 */;
+import includeCommonConfiguration2 from "includeCommonConfiguration" /* 11747 */;
+import _mod11800 from "module_11800" /* 11800 */;
+import _mod11801 from "module_11801" /* 11801 */;
+import _mod11802 from "module_11802" /* 11802 */;
+import _mod11803 from "module_11803" /* 11803 */;
+import _mod11804 from "module_11804" /* 11804 */;
+import _mod11806 from "module_11806" /* 11806 */;
+import _mod11807 from "module_11807" /* 11807 */;
+import _mod11808 from "module_11808" /* 11808 */;
+import _mod11809 from "module_11809" /* 11809 */;
+import _mod11810 from "module_11810" /* 11810 */;
+import _mod11811 from "module_11811" /* 11811 */;
+import _mod11812 from "module_11812" /* 11812 */;
+import _mod11813 from "module_11813" /* 11813 */;
+import _mod11814 from "module_11814" /* 11814 */;
+import _mod11815 from "module_11815" /* 11815 */;
+import _mod11816 from "module_11816" /* 11816 */;
 
-function _isNativeReflectConstruct() {
-  try {
-    const _Boolean = Boolean;
-    const _Reflect = Reflect;
-    const _Boolean2 = Boolean;
-    let closure_0 = !valueOf.call(Reflect.construct(Boolean, [], () => {
+const require = globalThis.__r;
 
-    }));
-    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
-      return closure_0;
-    };
-    return _isNativeReflectConstruct();
-  } catch (err) {
+function createConfiguration(flag) {
+  let items;
+  let items1;
+  if (flag === undefined) {
+    flag = true;
   }
-}
-let fn = this;
-if (this) {
-  fn = this.__importDefault;
-}
-if (!fn) {
-  fn = (__esModule) => {
-    let tmp2;
-    const tmp = __esModule;
-    if (!tmp) {
-      tmp2 = { default: __esModule };
-      const obj = { default: __esModule };
-    } else {
-      tmp2 = __esModule;
-    }
-    return tmp2;
-  };
-}
-class NLMergeDateRangeRefiner {
-  constructor() {
-    let constructResult;
-    const self = this;
-    _classCallCheck(this, NLMergeDateRangeRefiner);
-    const obj = _getPrototypeOf(NLMergeDateRangeRefiner);
-    const tmp2 = _getPrototypeOf;
-    const tmp3 = map;
-    if (_isNativeReflectConstruct()) {
-      const _Reflect = Reflect;
-      constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
-    } else {
-      constructResult = obj(...arguments);
-    }
-    return tmp3(self, constructResult);
+  let flag2 = arg1;
+  if (arg1 === undefined) {
+    flag2 = true;
   }
+  const obj = { parsers: items, refiners: items1 };
+  const includeCommonConfiguration = includeCommonConfiguration2.includeCommonConfiguration;
+  items = [new module_11740.default(flag2), , , , , , , , , ];
+  new module_11740.default(flag2);
+  items[1] = new module_11804.default();
+  new module_11804.default();
+  items[2] = new module_11807.default();
+  new module_11807.default();
+  items[3] = new module_11808.default();
+  new module_11808.default();
+  items[4] = new module_11806.default();
+  new module_11806.default();
+  items[5] = new module_11811.default();
+  new module_11811.default();
+  items[6] = new module_11809.default();
+  new module_11809.default();
+  items[7] = new module_11810.default(flag);
+  new module_11810.default(flag);
+  items[8] = new module_11815.default(flag);
+  new module_11815.default(flag);
+  items[9] = new module_11816.default(flag);
+  new module_11816.default(flag);
+  items1 = [new module_11801.default(), ];
+  new module_11801.default();
+  items1[1] = new module_11800.default();
+  new module_11800.default();
+  return includeCommonConfiguration(obj, flag);
 }
-_inherits(NLMergeDateRangeRefiner, fn(_mod11728).default);
-const entry = {
-  key: "patternBetween",
-  value: function patternBetween() {
-    return /^\s*(tot|-)\s*$/i;
+const fn = this && this.__importDefault || ((__esModule) => {
+  let tmp2;
+  const tmp = __esModule;
+  if (!tmp) {
+    tmp2 = { default: __esModule };
+    const obj = { default: __esModule };
+  } else {
+    tmp2 = __esModule;
   }
-};
-const items = [entry];
+  return tmp2;
+});
+function createCasualConfiguration() {
+  let flag = arg0;
+  if (arg0 === undefined) {
+    flag = true;
+  }
+  const tmp = createConfiguration(false, flag);
+  const parsers = tmp.parsers;
+  const unshift = parsers.unshift;
+  const _default = new module_11802.default();
+  unshift(_default);
+  const parsers1 = tmp.parsers;
+  const unshift2 = parsers1.unshift;
+  const _default1 = new module_11803.default();
+  unshift2(_default1);
+  const parsers2 = tmp.parsers;
+  const unshift3 = parsers2.unshift;
+  const _default2 = new module_11812.default();
+  unshift3(_default2);
+  const parsers3 = tmp.parsers;
+  const unshift4 = parsers3.unshift;
+  const _default3 = new module_11808.default();
+  unshift4(_default3);
+  const parsers4 = tmp.parsers;
+  const unshift5 = parsers4.unshift;
+  const _default4 = new module_11814.default();
+  unshift5(_default4);
+  const parsers5 = tmp.parsers;
+  const unshift6 = parsers5.unshift;
+  const _default5 = new module_11813.default();
+  unshift6(_default5);
+  return tmp;
+}
+const module_11800 = fn(_mod11800);
+const module_11801 = fn(_mod11801);
+const module_11802 = fn(_mod11802);
+const module_11803 = fn(_mod11803);
+const module_11740 = fn(_mod11740);
+const module_11804 = fn(_mod11804);
+const module_11806 = fn(_mod11806);
+const module_11807 = fn(_mod11807);
+const module_11808 = fn(_mod11808);
+const module_11809 = fn(_mod11809);
+const module_11810 = fn(_mod11810);
+const module_11811 = fn(_mod11811);
+const module_11812 = fn(_mod11812);
+const module_11813 = fn(_mod11813);
+const module_11814 = fn(_mod11814);
+const module_11815 = fn(_mod11815);
+const module_11816 = fn(_mod11816);
+const chrono = new require("module_11707").Chrono(createCasualConfiguration());
+const chrono1 = new require("module_11707").Chrono(createConfiguration(true));
 
-export default _createClass(NLMergeDateRangeRefiner, items);
+export function parse(arg0, arg1, arg2) {
+  const casual = exports.casual;
+  return casual.parse(arg0, arg1, arg2);
+}
+export function parseDate(arg0, arg1, arg2) {
+  const casual = exports.casual;
+  return casual.parseDate(arg0, arg1, arg2);
+}
+export { createCasualConfiguration };
+export { createConfiguration };
+export const Chrono = require("module_11707").Chrono;
+export const ParsingResult = require("ReferenceWithTimezone").ParsingResult;
+export const ParsingComponents = require("ReferenceWithTimezone").ParsingComponents;
+export const ReferenceWithTimezone = require("ReferenceWithTimezone").ReferenceWithTimezone;
+export const Meridiem = require("Meridiem").Meridiem;
+export const Weekday = require("Meridiem").Weekday;
+export const casual = chrono;
+export const strict = chrono1;

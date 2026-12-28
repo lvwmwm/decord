@@ -1,15 +1,15 @@
-// Module ID: 9484
-// Function ID: 9485
+// Module ID: 9485
+// Function ID: 9486
 // Name: SegmentedControlItem
-// Dependencies: [19, 17, 21, 5398, 575, 9113, 1662, 5936, 1383, 1114, 5925, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 9114, 1662, 5936, 1383, 1114, 5925, 2]
 // Exports: SegmentedControlItem
 
-// Module 9484 (SegmentedControlItem)
+// Module 9485 (SegmentedControlItem)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import spring_spring from "spring/spring" /* 5936 */;
-import useStateFromSharedValue from "useStateFromSharedValue" /* 9113 */;
+import useStateFromSharedValue from "useStateFromSharedValue" /* 9114 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,18 +1,18 @@
-// Module ID: 19007
-// Function ID: 19008
+// Module ID: 19015
+// Function ID: 19016
 // Name: ChannelsEmpty
-// Dependencies: [19, 17, 5330, 1071, 21, 5398, 5925, 575, 563, 9447, 9404, 17686, 8424, 1189, 19008, 1114, 6121, 19009, 5940, 2]
+// Dependencies: [19, 17, 5330, 1071, 21, 5398, 5925, 575, 563, 9448, 9405, 17694, 8425, 1189, 19016, 1114, 6121, 19017, 5940, 2]
 
-// Module 19007 (ChannelsEmpty)
+// Module 19015 (ChannelsEmpty)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9404 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9447 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19008 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 19009 */;
+import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9405 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19016 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 19017 */;
 import react from "react" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import Fragment from "Fragment" /* 21 */;
@@ -72,13 +72,13 @@ const memoResult = react.memo(function ChannelsEmpty(guild) {
   }, items3);
   const obj3 = { style: items4, children: items5 };
   items4 = [tmp.wrapper, ];
-  const obj2 = guild(17686);
+  const obj2 = guild(17694);
   items4[1] = { paddingBottom: obj2.useYouBarTotalHeight(16) };
   ({ paddingBottom: obj2.useYouBarTotalHeight(16) });
   if (canCustomizeGuild) {
     const obj5 = { style: tmp.personalizeButtonWrapper, children: closure_7(RowButton, obj6) };
     obj6 = { icon: closure_7(Icon, obj7), label: intl.string(guild(1114).t["Yhi9/N"]), onPress: callback };
-    RowButton = tmp2(8424).RowButton;
+    RowButton = tmp2(8425).RowButton;
     obj7 = { source: AssetRegistryDefault, disableColor: true };
     Icon = tmp2(1189).Icon;
     intl = tmp2(1114).intl;

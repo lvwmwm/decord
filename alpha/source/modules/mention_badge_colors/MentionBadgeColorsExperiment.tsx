@@ -1,10 +1,10 @@
-// Module ID: 16155
-// Function ID: 16156
+// Module ID: 16163
+// Function ID: 16164
 // Name: MentionBadgeColorsExperiment
 // Dependencies: [1456, 2]
 // Exports: getMentionBadgeColorsConfig, useMentionBadgeColorsConfig
 
-// Module 16155 (MentionBadgeColorsExperiment)
+// Module 16163 (MentionBadgeColorsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

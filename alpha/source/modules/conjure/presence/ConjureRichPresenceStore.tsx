@@ -1,7 +1,7 @@
 // Module ID: 7977
 // Function ID: 7978
 // Name: ConjureRichPresenceStore
-// Dependencies: [32, 5, 109, 502, 6238, 5302, 5767, 7978, 7985, 5552, 5256, 5788, 5554, 7979, 5787, 7986, 2128, 5790, 8038, 504, 572, 2]
+// Dependencies: [32, 5, 109, 502, 6238, 5302, 5767, 7978, 7985, 5552, 5256, 5788, 5554, 7979, 5787, 7986, 2128, 5790, 8040, 504, 572, 2]
 
 // Module 7977 (ConjureRichPresenceStore)
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -33,7 +33,7 @@ function updateActivity(withGracePeriod) {
   let obj8;
   let timeout;
   let timeout2;
-  const f95709 = () => {
+  const f95784 = () => {
     let found;
     let timeout = null;
     if (null != _null) {
@@ -51,7 +51,7 @@ function updateActivity(withGracePeriod) {
         timeout = null;
       }
       const _setTimeout = setTimeout;
-      timeout = setTimeout(f95709, closure_1_14);
+      timeout = setTimeout(f95784, closure_1_14);
       conjureRichPresenceStore.emitChange();
     }
   };
@@ -276,7 +276,7 @@ function updateActivity(withGracePeriod) {
         timeout2 = null;
       }
       let _setTimeout = setTimeout;
-      timeout2 = setTimeout(f95709, c14);
+      timeout2 = setTimeout(f95784, c14);
       flag = true;
     }
   }

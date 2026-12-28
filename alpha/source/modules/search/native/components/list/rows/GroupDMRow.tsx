@@ -1,15 +1,15 @@
-// Module ID: 19966
-// Function ID: 19967
+// Module ID: 19971
+// Function ID: 19972
 // Name: GroupDMRow
-// Dependencies: [19, 21, 6022, 10256, 1189, 10878, 5925, 19965, 2]
+// Dependencies: [19, 21, 6022, 10257, 1189, 10879, 5925, 19970, 2]
 // Exports: default
 
-// Module 19966 (GroupDMRow)
+// Module 19971 (GroupDMRow)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1189 */;
 import useChannelNameDefault from "useChannelName" /* 6022 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10256 */;
-import useRecipientsLabel from "useRecipientsLabel" /* 10878 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10257 */;
+import useRecipientsLabel from "useRecipientsLabel" /* 10879 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ export default function GroupDMRow(channel) {
     tmp3Result = tmp3(tmp5(5925).Text, obj3);
   }
   let str2 = str;
-  const SearchListRow = tmp5(19965).SearchListRow;
+  const SearchListRow = tmp5(19970).SearchListRow;
   if (str == null) {
     str2 = "";
   }

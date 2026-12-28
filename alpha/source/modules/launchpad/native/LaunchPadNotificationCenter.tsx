@@ -1,11 +1,11 @@
-// Module ID: 20392
-// Function ID: 20393
+// Module ID: 20397
+// Function ID: 20398
 // Name: LaunchPadNotificationCenter
-// Dependencies: [19, 21, 5398, 19309, 2]
+// Dependencies: [19, 21, 5398, 19317, 2]
 
-// Module 20392 (LaunchPadNotificationCenter)
+// Module 20397 (LaunchPadNotificationCenter)
 import Fragment from "Fragment" /* 21 */;
-import NotificationsDefault from "Notifications" /* 19309 */;
+import NotificationsDefault from "Notifications" /* 19317 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

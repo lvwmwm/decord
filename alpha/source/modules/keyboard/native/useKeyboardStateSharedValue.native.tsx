@@ -1,11 +1,11 @@
-// Module ID: 13493
-// Function ID: 13494
+// Module ID: 13495
+// Function ID: 13496
 // Name: useKeyboardStateSharedValue
-// Dependencies: [1505, 1662, 6869, 2030, 5993, 12121, 2]
+// Dependencies: [1505, 1662, 6869, 2030, 5993, 12123, 2]
 // Exports: default, getKeyboardStateWorklet
 
-// Module 13493 (useKeyboardStateSharedValue)
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12121 */;
+// Module 13495 (useKeyboardStateSharedValue)
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12123 */;
 import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1505 */;
 import module_1662 from "module_1662" /* 1662 */;
 import useCustomKeyboardHeight_mod from "useCustomKeyboardHeight" /* 6869 */;

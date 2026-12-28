@@ -1,10 +1,10 @@
-// Module ID: 12388
-// Function ID: 12389
+// Module ID: 12390
+// Function ID: 12391
 // Name: MediaViewerChannelMediaExperiment
 // Dependencies: [1456, 2]
 // Exports: getIsMediaViewerChannelMediaEnabled
 
-// Module 12388 (MediaViewerChannelMediaExperiment)
+// Module 12390 (MediaViewerChannelMediaExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

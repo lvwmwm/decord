@@ -1,14 +1,14 @@
-// Module ID: 17497
-// Function ID: 17498
+// Module ID: 17505
+// Function ID: 17506
 // Name: ClipsOptOutOfVoiceRecordingSetting
-// Dependencies: [5, 8660, 5226, 572, 12313, 1114, 2]
+// Dependencies: [5, 8661, 5226, 572, 12315, 1114, 2]
 
-// Module 17497 (ClipsOptOutOfVoiceRecordingSetting)
+// Module 17505 (ClipsOptOutOfVoiceRecordingSetting)
 import intl2 from "intl" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import SettingsConstants from "SettingsConstants" /* 8660 */;
+import SettingsConstants from "SettingsConstants" /* 8661 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SettingBuilders from "SettingBuilders" /* 12313 */;
+import SettingBuilders from "SettingBuilders" /* 12315 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3;

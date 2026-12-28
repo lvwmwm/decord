@@ -1,10 +1,10 @@
-// Module ID: 10110
-// Function ID: 10111
+// Module ID: 10111
+// Function ID: 10112
 // Name: closeVoicePanels
 // Dependencies: [1071, 1109, 2]
 // Exports: default
 
-// Module 10110 (closeVoicePanels)
+// Module 10111 (closeVoicePanels)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 10067
-// Function ID: 10068
+// Module ID: 10068
+// Function ID: 10069
 // Name: QuestHomeHeroCta
 // Dependencies: [2]
 // Exports: questHomeHeroCtaFromServer
 
-// Module 10067 (QuestHomeHeroCta)
+// Module 10068 (QuestHomeHeroCta)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/QuestHomeHeroCta.tsx");

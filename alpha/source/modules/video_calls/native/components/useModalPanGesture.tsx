@@ -1,10 +1,10 @@
-// Module ID: 15002
-// Function ID: 15003
+// Module ID: 15008
+// Function ID: 15009
 // Name: useModalPanGesture
 // Dependencies: [1662, 5973, 7189, 1715, 5936, 2]
 // Exports: default
 
-// Module 15002 (useModalPanGesture)
+// Module 15008 (useModalPanGesture)
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;

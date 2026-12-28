@@ -1,10 +1,10 @@
-// Module ID: 13710
-// Function ID: 13711
+// Module ID: 13712
+// Function ID: 13713
 // Name: DynamicRive
 // Dependencies: [19, 21, 5492, 5439, 2]
 // Exports: DynamicRive
 
-// Module 13710 (DynamicRive)
+// Module 13712 (DynamicRive)
 import Fragment from "Fragment" /* 21 */;
 import BaseRive2 from "BaseRive" /* 5439 */;
 import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5492 */;

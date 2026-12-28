@@ -1,17 +1,17 @@
-// Module ID: 9723
-// Function ID: 9724
+// Module ID: 9724
+// Function ID: 9725
 // Name: AnnouncementMarkup
-// Dependencies: [19, 21, 1383, 12, 5958, 6889, 2077, 8743, 8771, 1245, 5961, 2]
+// Dependencies: [19, 21, 1383, 12, 5958, 6889, 2077, 8744, 8772, 1245, 5961, 2]
 // Exports: default
 
-// Module 9723 (AnnouncementMarkup)
+// Module 9724 (AnnouncementMarkup)
 import Fragment from "Fragment" /* 21 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import _modDef2077 from "module_2077" /* 2077 */;
 import CustomMarkup from "CustomMarkup" /* 5958 */;
 import Spoiler from "Spoiler" /* 5961 */;
 import MarkupUtilsDefault from "MarkupUtils" /* 6889 */;
-import parseNativeMarkupDefault from "parseNativeMarkup" /* 8771 */;
+import parseNativeMarkupDefault from "parseNativeMarkup" /* 8772 */;
 import react from "react" /* 19 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import module_12_mod from "module_12" /* 12 */;

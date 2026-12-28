@@ -1,16 +1,16 @@
-// Module ID: 19589
-// Function ID: 19590
+// Module ID: 19605
+// Function ID: 19606
 // Name: PortalKeyboardRenderer
-// Dependencies: [19, 1505, 21, 5431, 5993, 1635, 1383, 19590, 5994, 5544, 8634, 11373, 1507, 5997, 11587, 2]
+// Dependencies: [19, 1505, 21, 5431, 5993, 1635, 1383, 19606, 5994, 5544, 8635, 11374, 1507, 5997, 11588, 2]
 // Exports: PortalKeyboardRenderer
 
-// Module 19589 (PortalKeyboardRenderer)
+// Module 19605 (PortalKeyboardRenderer)
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import native from "native" /* 5431 */;
 import useKeyboardType from "useKeyboardType" /* 5993 */;
 import PortalKeyboardUIStore3 from "PortalKeyboardUIStore" /* 5994 */;
-import PortalKeyboardRendererComponentDefault from "PortalKeyboardRendererComponent" /* 19590 */;
+import PortalKeyboardRendererComponentDefault from "PortalKeyboardRendererComponent" /* 19606 */;
 import react from "react" /* 19 */;
 import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1505 */;
 import size from "module_2" /* 2 */;
@@ -139,7 +139,7 @@ export function PortalKeyboardRenderer(portal) {
     tmp10Result = tmp10(tmp5(5997).PortalKeyboard, obj3);
   } else {
     const obj4 = { value: true, children: tmp11 };
-    tmp10Result = tmp10(tmp5(11587).PortalKeyboardInModalContext.Provider, obj4);
+    tmp10Result = tmp10(tmp5(11588).PortalKeyboardInModalContext.Provider, obj4);
   }
   return tmp10Result;
 }

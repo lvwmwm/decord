@@ -1,10 +1,10 @@
-// Module ID: 8024
-// Function ID: 8025
+// Module ID: 8026
+// Function ID: 8027
 // Name: frameRunsInBackground
 // Dependencies: [5580, 2]
 // Exports: default
 
-// Module 8024 (frameRunsInBackground)
+// Module 8026 (frameRunsInBackground)
 import FramesConstants from "FramesConstants" /* 5580 */;
 import size from "module_2" /* 2 */;
 

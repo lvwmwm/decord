@@ -1,9 +1,9 @@
-// Module ID: 16877
-// Function ID: 16878
+// Module ID: 16885
+// Function ID: 16886
 // Name: ActivityShelfStore
 // Dependencies: [504, 572, 2]
 
-// Module 16877 (ActivityShelfStore)
+// Module 16885 (ActivityShelfStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 18476
-// Function ID: 18477
+// Module ID: 18484
+// Function ID: 18485
 // Name: UserSettingsDesignSystemSheets
-// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 5834, 7876, 1114, 5149, 7817, 7790, 5939, 7828, 7111, 7114, 9382, 7877, 5924, 7135, 7878, 11007, 18477, 7024, 5925, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 5834, 7876, 1114, 5149, 7817, 7790, 5939, 7828, 7111, 7114, 9383, 7877, 5924, 7135, 7878, 11008, 18485, 7024, 5925, 2]
 // Exports: default
 
-// Module 18476 (UserSettingsDesignSystemSheets)
+// Module 18484 (UserSettingsDesignSystemSheets)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
@@ -18,8 +18,8 @@ import TextInput_TextInput from "TextInput/TextInput" /* 7135 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7817 */;
 import ActionSheet2 from "ActionSheet" /* 7876 */;
 import ActionSheetRow from "ActionSheetRow" /* 7878 */;
-import PromoSheet2 from "PromoSheet" /* 11007 */;
-import _modDef18477 from "module_18477" /* 18477 */;
+import PromoSheet2 from "PromoSheet" /* 11008 */;
+import _modDef18485 from "module_18485" /* 18485 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -130,7 +130,7 @@ function DemoActionSheet() {
   tmp16Result = first;
   if (tmp16Result) {
     const obj2 = { onPress: NOOP, label: tmp14 };
-    tmp16Result = tmp16(tmp17(9382).ActionSheetHeaderPressableText, obj2);
+    tmp16Result = tmp16(tmp17(9383).ActionSheetHeaderPressableText, obj2);
   }
   tmp16Result2 = tmp2;
   if (tmp16Result2) {
@@ -193,7 +193,7 @@ function DemoPromoSheet() {
   intl = intl2.intl;
   const obj2 = { graphic: obj3, gradientColor: "purple", title: "Here's a Promo Sheet", description: "You can use this to promote new features, products, or anything else you'd like!", actions: tmp };
   obj3 = { type: "image", src: obj4, aspectRatio: "16/9" };
-  obj4 = { uri: _modDef18477 };
+  obj4 = { uri: _modDef18485 };
   tmp = metroImportAll(Button, obj);
   const PromoSheet = PromoSheet2.PromoSheet;
   return metroImportAll(PromoSheet, obj2);

@@ -1,18 +1,18 @@
-// Module ID: 12781
-// Function ID: 12782
+// Module ID: 12783
+// Function ID: 12784
 // Name: GameOrganizationCantJoinActionSheet
-// Dependencies: [19, 5262, 12014, 21, 5834, 12782, 12783, 12784, 1267, 504, 9206, 2769, 11007, 7817, 1114, 5939, 2]
+// Dependencies: [19, 5262, 12015, 21, 5834, 12784, 12785, 12786, 1267, 504, 9207, 2769, 11008, 7817, 1114, 5939, 2]
 // Exports: default
 
-// Module 12781 (GameOrganizationCantJoinActionSheet)
+// Module 12783 (GameOrganizationCantJoinActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import transitionToGuild from "transitionToGuild" /* 9206 */;
-import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12782 */;
-import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12783 */;
+import transitionToGuild from "transitionToGuild" /* 9207 */;
+import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12784 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12785 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12014 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12015 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -20,7 +20,7 @@ let metroImportDefault;
 let metroRequire;
 let tmp;
 const _modDef2769 = tmp(2769);
-const useTrackGameOrganizationInviteJoinImpressionDefault = tmp(12784);
+const useTrackGameOrganizationInviteJoinImpressionDefault = tmp(12786);
 function hideSheet() {
   const obj = ActionSheetActionCreatorsDefault;
   obj.hideActionSheet(hasOwnProperty);
@@ -74,7 +74,7 @@ export default function GameOrganizationCantJoinActionSheet(reason) {
     } else {
       lXyJMS = _modDef2769["IIR/NZ"];
     }
-    const PromoSheet = tmp12(11007).PromoSheet;
+    const PromoSheet = tmp12(11008).PromoSheet;
     const intl = tmp12(1114).intl;
     const obj4 = { displayNoun };
     const intl2 = tmp12(1114).intl;

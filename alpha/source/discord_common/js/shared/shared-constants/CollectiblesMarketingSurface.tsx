@@ -1,9 +1,9 @@
-// Module ID: 15061
-// Function ID: 15062
+// Module ID: 15067
+// Function ID: 15068
 // Name: CollectiblesMarketingSurface
 // Dependencies: [2]
 
-// Module 15061 (CollectiblesMarketingSurface)
+// Module 15067 (CollectiblesMarketingSurface)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CollectiblesMarketingSurface.tsx");

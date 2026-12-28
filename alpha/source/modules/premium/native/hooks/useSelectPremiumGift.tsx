@@ -1,10 +1,10 @@
-// Module ID: 10700
-// Function ID: 10701
+// Module ID: 10701
+// Function ID: 10702
 // Name: useSelectPremiumGift
-// Dependencies: [5, 19, 1509, 10680, 10695, 2183, 8795, 5833, 1114, 10678, 2]
+// Dependencies: [5, 19, 1509, 10681, 10696, 2183, 8796, 5833, 1114, 10679, 2]
 // Exports: useSelectPremiumGift
 
-// Module 10700 (useSelectPremiumGift)
+// Module 10701 (useSelectPremiumGift)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

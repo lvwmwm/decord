@@ -1,13 +1,13 @@
-// Module ID: 15458
-// Function ID: 15459
+// Module ID: 15466
+// Function ID: 15467
 // Name: ApplicationWidgetMarkupUtils
-// Dependencies: [6893, 12, 6894, 15459, 5960, 7016, 2]
+// Dependencies: [6893, 12, 6894, 15467, 5960, 7016, 2]
 // Exports: parseApplicationWidgetText, parseApplicationWidgetTextToAST
 
-// Module 15458 (ApplicationWidgetMarkupUtils)
+// Module 15466 (ApplicationWidgetMarkupUtils)
 import MarkupReactRulesDefault from "MarkupReactRules" /* 5960 */;
 import MarkupRulesDefault from "MarkupRules" /* 6894 */;
-import MarkupLiteralImageRuleDefault from "MarkupLiteralImageRule" /* 15459 */;
+import MarkupLiteralImageRuleDefault from "MarkupLiteralImageRule" /* 15467 */;
 import combineMarkupRules from "combineMarkupRules" /* 6893 */;
 import module_12 from "module_12" /* 12 */;
 import MarkupParser_mod from "markup/MarkupParser" /* 7016 */;

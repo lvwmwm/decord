@@ -1,13 +1,13 @@
-// Module ID: 16358
-// Function ID: 16359
+// Module ID: 16366
+// Function ID: 16367
 // Name: useAddableWidgets
-// Dependencies: [19, 7987, 1392, 8030, 11087, 11088, 5226, 563, 15402, 16007, 16359, 7861, 8019, 8031, 16360, 8028, 1258, 8032, 8029, 2]
+// Dependencies: [19, 7987, 1392, 8032, 11088, 11089, 5226, 563, 15410, 16014, 16367, 7861, 8019, 8033, 16368, 8030, 1258, 8034, 8031, 2]
 // Exports: default
 
-// Module 16358 (useAddableWidgets)
+// Module 16366 (useAddableWidgets)
 import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 8019 */;
-import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 8030 */;
-import applicationWidgetSurfaces from "applicationWidgetSurfaces" /* 11087 */;
+import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 8032 */;
+import applicationWidgetSurfaces from "applicationWidgetSurfaces" /* 11088 */;
 import react from "react" /* 19 */;
 import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7987 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -17,7 +17,7 @@ const require = globalThis.__r;
 let _require, importDefault, set;
 
 let tmp;
-const ApplicationWidgetConfigSurface = tmp(11088);
+const ApplicationWidgetConfigSurface = tmp(11089);
 function hasAddableApplicationWidgetSurfaces(found) {
   const obj = applicationWidgetSurfaces;
   let result = obj.hasApplicationWidgetCard(found.surfaces);

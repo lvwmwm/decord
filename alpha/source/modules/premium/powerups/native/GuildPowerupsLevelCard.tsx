@@ -1,22 +1,22 @@
-// Module ID: 14012
-// Function ID: 14013
+// Module ID: 14014
+// Function ID: 14015
 // Name: GuildPowerupsLevelCard
-// Dependencies: [19, 17, 8700, 1071, 14013, 21, 5398, 575, 5952, 10343, 13995, 13971, 5925, 1114, 2967, 13961, 13963, 14014, 14015, 13968, 2]
+// Dependencies: [19, 17, 8701, 1071, 14015, 21, 5398, 575, 5952, 10344, 13997, 13973, 5925, 1114, 2967, 13963, 13965, 14016, 14017, 13970, 2]
 // Exports: default
 
-// Module 14012 (GuildPowerupsLevelCard)
+// Module 14014 (GuildPowerupsLevelCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import BoostGemIcon2 from "BoostGemIcon" /* 10343 */;
-import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13961 */;
-import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13963 */;
-import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13968 */;
-import GuildBoostingMarketingConstants from "GuildBoostingMarketingConstants" /* 14013 */;
-import useGuildPowerupOnShowMoreDefault from "useGuildPowerupOnShowMore" /* 14014 */;
+import BoostGemIcon2 from "BoostGemIcon" /* 10344 */;
+import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13963 */;
+import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13965 */;
+import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13970 */;
+import GuildBoostingMarketingConstants from "GuildBoostingMarketingConstants" /* 14015 */;
+import useGuildPowerupOnShowMoreDefault from "useGuildPowerupOnShowMore" /* 14016 */;
 import react from "react" /* 19 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8700 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8701 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -41,7 +41,7 @@ let size;
 let size1;
 let tmp2;
 let unpackModuleId;
-const GuildPowerupsCardDefault = tmp2(14015);
+const GuildPowerupsCardDefault = tmp2(14017);
 function GuildLevelPowerupHeader(arg0) {
   let BoostGemIcon;
   let active;

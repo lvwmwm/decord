@@ -1,10 +1,10 @@
-// Module ID: 12174
-// Function ID: 12175
+// Module ID: 12176
+// Function ID: 12177
 // Name: Constants
 // Dependencies: [1114, 2]
 // Exports: getLikelyAtoMoreTips
 
-// Module 12174 (Constants)
+// Module 12176 (Constants)
 import intl7 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

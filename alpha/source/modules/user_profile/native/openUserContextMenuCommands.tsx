@@ -1,12 +1,12 @@
-// Module ID: 16254
-// Function ID: 16255
+// Module ID: 16262
+// Function ID: 16263
 // Name: openUserContextMenuCommands
-// Dependencies: [9096, 5834, 5543, 2126, 2]
+// Dependencies: [9097, 5834, 5543, 2126, 2]
 // Exports: default
 
-// Module 16254 (openUserContextMenuCommands)
+// Module 16262 (openUserContextMenuCommands)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9096 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9097 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/user_profile/native/openUserContextMenuCommands.tsx");
@@ -17,7 +17,7 @@ export default function openUserContextMenuCommands(analyticsLocations) {
   let userId;
   analyticsLocations = analyticsLocations.analyticsLocations;
   ({ userId, selectedChannel, showUserProfile } = analyticsLocations);
-  let obj = analyticsLocations(9096);
+  let obj = analyticsLocations(9097);
   const result = obj.trackUserProfileAction({ action: "PRESS_VIEW_APP_COMMANDS", analyticsLocations });
   let obj2 = ActionSheetActionCreatorsDefault;
   obj2.hideAllActionSheets();

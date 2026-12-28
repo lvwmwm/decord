@@ -1,20 +1,20 @@
-// Module ID: 16356
-// Function ID: 16357
+// Module ID: 16364
+// Function ID: 16365
 // Name: useConjureServerWidgetOffers
-// Dependencies: [5, 19, 7987, 5262, 1392, 11038, 559, 16357, 16358, 8019, 1289, 504, 1456, 5790, 11037, 15402, 8031, 2]
+// Dependencies: [5, 19, 7987, 5262, 1392, 11039, 559, 16365, 16366, 8019, 1289, 504, 1456, 5790, 11038, 15410, 8033, 2]
 // Exports: default
 
-// Module 16356 (useConjureServerWidgetOffers)
+// Module 16364 (useConjureServerWidgetOffers)
 import BackoffDefault from "Backoff" /* 559 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8031 */;
-import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 16357 */;
-import useAddableWidgets from "useAddableWidgets" /* 16358 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8033 */;
+import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 16365 */;
+import useAddableWidgets from "useAddableWidgets" /* 16366 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7987 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 11038 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 11039 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -104,7 +104,7 @@ let obj = function _loadWidgetConfigs() {
                       closure_0 = undefined;
                       if (closure_0()) {
                         c6 = 3;
-                        const obj5 = { value: { v: "useEffect" }, done: true };
+                        const obj5 = { value: { v: "isArray" }, done: true };
                         return obj5;
                       } else {
                         c4 = 1;
@@ -159,7 +159,7 @@ let obj = function _loadWidgetConfigs() {
                         return obj10;
                       } else if (closure_130_0()) {
                         c6 = 3;
-                        const obj11 = { value: { v: "useEffect" }, done: true };
+                        const obj11 = { value: { v: "isArray" }, done: true };
                         return obj11;
                       } else {
                         c4 = 2;

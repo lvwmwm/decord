@@ -1,10 +1,10 @@
-// Module ID: 17570
-// Function ID: 17571
+// Module ID: 17578
+// Function ID: 17579
 // Name: BountiesModalProgress
 // Dependencies: [32, 19, 17, 21, 5398, 575, 1662, 5951, 6861, 2]
 // Exports: default
 
-// Module 17570 (BountiesModalProgress)
+// Module 17578 (BountiesModalProgress)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import timing_timing from "timing/timing" /* 5951 */;

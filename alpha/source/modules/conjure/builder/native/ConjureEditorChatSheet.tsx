@@ -1,26 +1,22 @@
-// Module ID: 19602
-// Function ID: 19603
+// Module ID: 19526
+// Function ID: 19527
 // Name: ConjureEditorChatSheet
-// Dependencies: [32, 19, 17, 21, 5398, 575, 7159, 5991, 1637, 1503, 5916, 1662, 5936, 7189, 1715, 5942, 5925, 1114, 4499, 19603, 19605, 7823, 2]
-// Exports: default
+// Dependencies: [32, 19, 17, 21, 1662, 5398, 575, 7159, 5991, 1637, 1503, 5916, 5936, 7189, 1715, 5942, 5925, 1114, 4499, 19527, 19529, 8276, 13430, 7823, 2]
+// Exports: default, sheetProgressForSnap
 
-// Module 19602 (ConjureEditorChatSheet)
+// Module 19526 (ConjureEditorChatSheet)
 import nativeDefault from "native" /* 575 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import _mod1715 from "module_1715" /* 1715 */;
-import useToken from "useToken" /* 5916 */;
-import spring_spring from "spring/spring" /* 5936 */;
 import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7159 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7823 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
+
+let flag, num10, num4, num5, num6, num7, num8, num9, result1, result2, str12, str13, str14, str3, str4, tmp20, value1;
 
 let StyleSheet;
 let c10;
@@ -32,12 +28,10 @@ let obj3;
 let obj4;
 let rect;
 let tmp;
-let tmp2;
-const _modDef1662 = tmp2(1662);
-const _modDef4499 = tmp2(4499);
+const _mod1715 = tmp(1715);
+const spring_spring = tmp(5936);
+const springPresets = tmp(5942);
 const ChatInputUtils = tmp(5991);
-const ConjureActiveUsersFacepileDefault = tmp2(19603);
-const ConjureInviteButtonDefault = tmp2(19605);
 function dismissKeyboardIfOpen() {
   const obj = useKeyboardIsOpen;
   if (obj.getKeyboardIsOpen()) {
@@ -48,7 +42,9 @@ function dismissKeyboardIfOpen() {
 ({ Pressable: hasOwnProperty, StyleSheet } = react_native);
 let View = react_native.View;
 ({ jsx: metroImportAll, jsxs: c9, Fragment: c10 } = Fragment);
-let closure_11 = { mass: 0.1, damping: 13, stiffness: 270, overshootClamping: true };
+let c11 = 0.6;
+let closure_12 = { mass: 0.1, damping: 13, stiffness: 270, overshootClamping: true };
+const CLAMP = _mod1662.Extrapolation.CLAMP;
 let createStyles = createStyles_mod;
 let obj = { backdrop: obj2, sheet: { position: "absolute", left: 0, right: 0, bottom: 0, overflow: "hidden" }, chrome: obj3, overlay: { position: "absolute", top: 0, left: 0, right: 0 }, headerZone: { overflow: "hidden" }, headerLayer: { position: "absolute", top: 0, left: 0, right: 0 }, header: obj4, divider: rect, title: { flex: 1 }, body: { flex: 1, overflow: "hidden" } };
 obj2 = { backgroundColor: nativeDefault.colors.BACKGROUND_SCRIM };
@@ -56,66 +52,73 @@ createStyles = createStyles.createStyles;
 const merged = Object.assign(StyleSheet.absoluteFillObject);
 obj3 = { overflow: "hidden", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderWidth: 1, borderBottomWidth: 0, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderTopLeftRadius: nativeDefault.radii.xl, borderTopRightRadius: nativeDefault.radii.xl };
 const merged1 = Object.assign(StyleSheet.absoluteFillObject);
-obj4 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, minHeight: nativeDefault.space.PX_48 + nativeDefault.space.PX_8, paddingStart: nativeDefault.space.PX_20, paddingEnd: nativeDefault.space.PX_8 };
+obj4 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4, minHeight: nativeDefault.space.PX_48 + nativeDefault.space.PX_8, paddingStart: nativeDefault.space.PX_20, paddingEnd: nativeDefault.space.PX_8 };
 rect = { position: "absolute", left: 0, right: 0, bottom: 0, height: 1, backgroundColor: nativeDefault.colors.BORDER_MUTED };
-let closure_12 = createStyles(obj);
-let closure_14 = { code: "(function ConjureEditorChatSheetTsx1(){let[progress,travel]=this.__closure;return{transform:[{translateY:(1-progress.get())*travel}]};})" };
-let closure_15 = { code: "(function ConjureEditorChatSheetTsx2(){let[interpolate,progress,CHROME_FADE_END,Extrapolation]=this.__closure;return{opacity:interpolate(progress.get(),[0,CHROME_FADE_END],[0,1],Extrapolation.CLAMP)};})" };
-let closure_16 = { code: "(function ConjureEditorChatSheetTsx3(){let[progress]=this.__closure;return{opacity:progress.get()};})" };
-let closure_17 = { code: "(function ConjureEditorChatSheetTsx4(){let[interpolate,progress,barHeight,headerHeight]=this.__closure;return{height:interpolate(progress.get(),[0,1],[barHeight,headerHeight])};})" };
-let closure_18 = { code: "(function ConjureEditorChatSheetTsx5(){let[progress,HEADER_SWAP_THRESHOLD]=this.__closure;return progress.get()>HEADER_SWAP_THRESHOLD;})" };
-let closure_19 = { code: "(function ConjureEditorChatSheetTsx6(){let[headerSwapped,withSpring,HEADER_SWAP_SPRING,HEADER_SWAP_OFFSET,HEADER_SWAP_SCALE]=this.__closure;const swapped=headerSwapped.get();return{opacity:withSpring(swapped?0:1,HEADER_SWAP_SPRING),transform:[{translateY:withSpring(swapped?-HEADER_SWAP_OFFSET:0,HEADER_SWAP_SPRING)},{scale:withSpring(swapped?HEADER_SWAP_SCALE:1,HEADER_SWAP_SPRING)}]};})" };
-let closure_20 = { code: "(function ConjureEditorChatSheetTsx7(){let[headerSwapped,withSpring,HEADER_SWAP_SPRING,HEADER_SWAP_OFFSET,HEADER_SWAP_SCALE]=this.__closure;const swapped=headerSwapped.get();return{opacity:withSpring(swapped?1:0,HEADER_SWAP_SPRING),transform:[{translateY:withSpring(swapped?0:HEADER_SWAP_OFFSET,HEADER_SWAP_SPRING)},{scale:withSpring(swapped?1:HEADER_SWAP_SCALE,HEADER_SWAP_SPRING)}]};})" };
-let closure_21 = { code: "(function ConjureEditorChatSheetTsx8(){let[withSpring,headerSwapped,knobHeight,HEADER_SWAP_SPRING]=this.__closure;return withSpring(headerSwapped.get()?0:knobHeight,HEADER_SWAP_SPRING);})" };
-let closure_22 = { code: "(function ConjureEditorChatSheetTsx9(){let[knobSpace]=this.__closure;return{height:knobSpace.get()};})" };
-let closure_23 = { code: "(function ConjureEditorChatSheetTsx10(){let[docked,knobSpace,interpolate,progress,barHeight,headerHeight]=this.__closure;return docked?0:knobSpace.get()+interpolate(progress.get(),[0,1],[barHeight,headerHeight])-headerHeight;})" };
-let closure_24 = { code: "(function ConjureEditorChatSheetTsx11(){let[interpolate,progress,Extrapolation,bodyClip]=this.__closure;return{opacity:interpolate(progress.get(),[0,0.3],[0,1],Extrapolation.CLAMP),transform:[{translateY:bodyClip.get()}]};})" };
-let closure_25 = { code: "(function ConjureEditorChatSheetTsx12(){let[bodyClip]=this.__closure;return{transform:[{translateY:-bodyClip.get()}]};})" };
-let closure_26 = { code: "(function ConjureEditorChatSheetTsx13(){let[dragStart,progress,keyboardDismissed]=this.__closure;dragStart.set(Math.round(progress.get()));keyboardDismissed.set(false);})" };
-let closure_27 = { code: "(function ConjureEditorChatSheetTsx14(event){let[travel,progress,clamp,dragStart,KEYBOARD_DISMISS_PROGRESS,keyboardDismissed,scheduleOnRN,dismissKeyboardIfOpen]=this.__closure;if(travel>0)progress.set(clamp(dragStart.get()-event.translationY/travel,0,1));if(dragStart.get()===1&&progress.get()<=KEYBOARD_DISMISS_PROGRESS&&!keyboardDismissed.get()){keyboardDismissed.set(true);scheduleOnRN(dismissKeyboardIfOpen);}})" };
-let closure_28 = { code: "(function ConjureEditorChatSheetTsx15(event){let[dragStart,SETTLE_VELOCITY,progress,SETTLE_FRACTION,withSpring,springStandard,scheduleOnRN,onOpen,onClose]=this.__closure;const from=dragStart.get();let to=from;if(!event.canceled){if(event.velocityY<-SETTLE_VELOCITY)to=1;else if(event.velocityY>SETTLE_VELOCITY)to=0;else if(Math.abs(progress.get()-from)>SETTLE_FRACTION)to=1-from;}progress.set(withSpring(to,springStandard));if(to!==from)scheduleOnRN(to===1?onOpen:onClose);})" };
+let closure_14 = createStyles(obj);
+let closure_16 = { code: "(function ConjureEditorChatSheetTsx1(){let[docked,clamp,progress,CONJURE_CHAT_SHEET_PEEK_PROGRESS]=this.__closure;return docked?1:clamp(progress.get()/CONJURE_CHAT_SHEET_PEEK_PROGRESS,0,1);})" };
+let closure_17 = { code: "(function ConjureEditorChatSheetTsx2(){let[keyboardHeight,safeAreaBottom]=this.__closure;return Math.max(0,keyboardHeight.get()-safeAreaBottom);})" };
+let closure_18 = { code: "(function ConjureEditorChatSheetTsx3(){let[docked,progress,travel,keyboardShift,PEEK_KEYBOARD_LIFT_RATIO,openFactor]=this.__closure;if(docked)return 0;const rawD=(1-progress.get())*travel;const lift=Math.min(rawD,keyboardShift.get()*PEEK_KEYBOARD_LIFT_RATIO)*openFactor.get();return rawD-lift;})" };
+let closure_19 = { code: "(function ConjureEditorChatSheetTsx4(){let[sheetY]=this.__closure;return{transform:[{translateY:sheetY.get()}]};})" };
+let closure_20 = { code: "(function ConjureEditorChatSheetTsx5(){let[interpolate,progress,CHROME_FADE_END,CLAMP]=this.__closure;return{opacity:interpolate(progress.get(),[0,CHROME_FADE_END],[0,1],CLAMP)};})" };
+let closure_21 = { code: "(function ConjureEditorChatSheetTsx6(){let[interpolate,progress,CONJURE_CHAT_SHEET_PEEK_PROGRESS,CLAMP]=this.__closure;return{opacity:interpolate(progress.get(),[CONJURE_CHAT_SHEET_PEEK_PROGRESS,1],[0,1],CLAMP)};})" };
+let closure_22 = { code: "(function ConjureEditorChatSheetTsx7(){let[interpolate,progress,CONJURE_CHAT_SHEET_PEEK_PROGRESS,barHeight,headerHeight,CLAMP]=this.__closure;return{height:interpolate(progress.get(),[0,CONJURE_CHAT_SHEET_PEEK_PROGRESS],[barHeight,headerHeight],CLAMP)};})" };
+let closure_23 = { code: "(function ConjureEditorChatSheetTsx8(){let[progress,HEADER_SWAP_THRESHOLD]=this.__closure;return progress.get()>HEADER_SWAP_THRESHOLD;})" };
+let closure_24 = { code: "(function ConjureEditorChatSheetTsx9(){let[headerSwapped,withSpring,HEADER_SWAP_SPRING,HEADER_SWAP_OFFSET,HEADER_SWAP_SCALE]=this.__closure;const swapped=headerSwapped.get();return{opacity:withSpring(swapped?0:1,HEADER_SWAP_SPRING),transform:[{translateY:withSpring(swapped?-HEADER_SWAP_OFFSET:0,HEADER_SWAP_SPRING)},{scale:withSpring(swapped?HEADER_SWAP_SCALE:1,HEADER_SWAP_SPRING)}]};})" };
+let closure_25 = { code: "(function ConjureEditorChatSheetTsx10(){let[headerSwapped,withSpring,HEADER_SWAP_SPRING,HEADER_SWAP_OFFSET,HEADER_SWAP_SCALE]=this.__closure;const swapped=headerSwapped.get();return{opacity:withSpring(swapped?1:0,HEADER_SWAP_SPRING),transform:[{translateY:withSpring(swapped?0:HEADER_SWAP_OFFSET,HEADER_SWAP_SPRING)},{scale:withSpring(swapped?1:HEADER_SWAP_SCALE,HEADER_SWAP_SPRING)}]};})" };
+let closure_26 = { code: "(function ConjureEditorChatSheetTsx11(){let[withSpring,headerSwapped,knobHeight,HEADER_SWAP_SPRING]=this.__closure;return withSpring(headerSwapped.get()?0:knobHeight,HEADER_SWAP_SPRING);})" };
+let closure_27 = { code: "(function ConjureEditorChatSheetTsx12(){let[knobSpace]=this.__closure;return{height:knobSpace.get()};})" };
+let closure_28 = { code: "(function ConjureEditorChatSheetTsx13(){let[docked,knobSpace,interpolate,progress,CONJURE_CHAT_SHEET_PEEK_PROGRESS,barHeight,headerHeight,CLAMP]=this.__closure;return docked?0:knobSpace.get()+interpolate(progress.get(),[0,CONJURE_CHAT_SHEET_PEEK_PROGRESS],[barHeight,headerHeight],CLAMP)-headerHeight;})" };
+let closure_29 = { code: "(function ConjureEditorChatSheetTsx14(){let[interpolate,progress,CLAMP,bodyClip]=this.__closure;return{opacity:interpolate(progress.get(),[0,0.25],[0,1],CLAMP),transform:[{translateY:bodyClip.get()}]};})" };
+let closure_30 = { code: "(function ConjureEditorChatSheetTsx15(){let[bodyClip,sheetY,keyboardShift,openFactor]=this.__closure;return{transform:[{translateY:-bodyClip.get()-(sheetY.get()+keyboardShift.get())*openFactor.get()}]};})" };
+let closure_31 = { code: "(function ConjureEditorChatSheetTsx16(){let[dragStart,progress,keyboardDismissed]=this.__closure;dragStart.set(progress.get());keyboardDismissed.set(false);})" };
+let closure_32 = { code: "(function ConjureEditorChatSheetTsx17(event){let[travel,progress,clamp,dragStart,KEYBOARD_DISMISS_PROGRESS,keyboardDismissed,scheduleOnRN,dismissKeyboardIfOpen]=this.__closure;if(travel>0)progress.set(clamp(dragStart.get()-event.translationY/travel,0,1));if(dragStart.get()>0&&progress.get()<=KEYBOARD_DISMISS_PROGRESS&&!keyboardDismissed.get()){keyboardDismissed.set(true);scheduleOnRN(dismissKeyboardIfOpen);}})" };
+let closure_33 = { code: "(function ConjureEditorChatSheetTsx18(event,success){let[dragStart,CONJURE_CHAT_SHEET_PEEK_PROGRESS,progress,withSpring,springStandard,SETTLE_VELOCITY,SETTLE_FRACTION,scheduleOnRN,onSnapChange]=this.__closure;const start=dragStart.get();const fromSnap=start<CONJURE_CHAT_SHEET_PEEK_PROGRESS*0.5?'closed':start<(CONJURE_CHAT_SHEET_PEEK_PROGRESS+1)*0.5?'peek':'full';if(!success){const targetProgress=fromSnap==='full'?1:fromSnap==='peek'?CONJURE_CHAT_SHEET_PEEK_PROGRESS:0;progress.set(withSpring(targetProgress,springStandard));return;}const p=progress.get();let nextSnap=fromSnap;const peekToFullMid=(CONJURE_CHAT_SHEET_PEEK_PROGRESS+1)*0.5;if(event.velocityY<-SETTLE_VELOCITY){if(fromSnap==='closed')nextSnap=p>peekToFullMid?'full':'peek';else nextSnap='full';}else if(event.velocityY>SETTLE_VELOCITY){if(fromSnap==='full')nextSnap=p<CONJURE_CHAT_SHEET_PEEK_PROGRESS*0.7?'closed':'peek';else nextSnap='closed';}else{const closedPeekThreshold=fromSnap==='closed'?CONJURE_CHAT_SHEET_PEEK_PROGRESS*SETTLE_FRACTION:CONJURE_CHAT_SHEET_PEEK_PROGRESS*(1-SETTLE_FRACTION);const peekFullThreshold=fromSnap==='full'?CONJURE_CHAT_SHEET_PEEK_PROGRESS+(1-CONJURE_CHAT_SHEET_PEEK_PROGRESS)*(1-SETTLE_FRACTION):CONJURE_CHAT_SHEET_PEEK_PROGRESS+(1-CONJURE_CHAT_SHEET_PEEK_PROGRESS)*SETTLE_FRACTION;if(p<closedPeekThreshold)nextSnap='closed';else if(p<peekFullThreshold)nextSnap='peek';else nextSnap='full';}const targetProgress=nextSnap==='full'?1:nextSnap==='peek'?CONJURE_CHAT_SHEET_PEEK_PROGRESS:0;progress.set(withSpring(targetProgress,springStandard));if(nextSnap!==fromSnap)scheduleOnRN(onSnapChange,nextSnap);})" };
+let closure_34 = { code: "(function ConjureEditorChatSheetTsx19(event){let[onSwipeSurface,HORIZONTAL_SWIPE_MIN_X,HORIZONTAL_SWIPE_MIN_VX,scheduleOnRN]=this.__closure;if(onSwipeSurface==null)return;if(event.translationX<-HORIZONTAL_SWIPE_MIN_X||event.velocityX<-HORIZONTAL_SWIPE_MIN_VX){scheduleOnRN(onSwipeSurface,1);}else if(event.translationX>HORIZONTAL_SWIPE_MIN_X||event.velocityX>HORIZONTAL_SWIPE_MIN_VX){scheduleOnRN(onSwipeSurface,-1);}})" };
 let result = size.fileFinishedImporting("modules/conjure/builder/native/ConjureEditorChatSheet.tsx");
 
-export default function ConjureEditorChatSheet(onRestingHeightChange) {
+export default function ConjureEditorChatSheet(onClose) {
+  let _undefined;
+  let _undefined2;
+  let _undefined3;
   let bar;
   let bound;
-  let c3;
-  let c4;
-  let c5;
+  let c7;
+  let c8;
+  let c9;
   let children;
   let docked;
   let guildId;
   let intl;
-  let items32;
-  let items34;
-  let items35;
+  let intl2;
   let items36;
-  let items37;
   let items38;
   let items39;
   let items40;
   let items41;
   let items42;
   let items43;
+  let items44;
   let items45;
-  let obj10;
-  let obj15;
+  let items46;
+  let items47;
+  let items49;
+  let keyboardHeight;
+  let obj14;
   let obj23;
-  let obj6;
-  let onClose;
-  let onOpen;
-  let open;
+  let obj5;
+  let obj9;
+  let onSnapChange;
   let progress;
   let projectId;
+  let snap;
   let str;
-  let str3;
+  let str10;
+  let str11;
   let str5;
-  let str6;
   let str7;
   let str8;
   let str9;
   let themeGradient;
-  let tmp100;
   let tmp101;
   let tmp102;
   let tmp103;
@@ -125,30 +128,32 @@ export default function ConjureEditorChatSheet(onRestingHeightChange) {
   let tmp107;
   let tmp108;
   let tmp109;
-  let tmp110;
-  let tmp111;
   let tmp112;
   let tmp113;
   let tmp114;
   let tmp115;
   let tmp116;
-  let tmp125;
-  let tmp20;
-  let tmp21;
-  let tmp22;
+  let tmp118;
+  let tmp119;
+  let tmp120;
+  let tmp121;
+  let tmp122;
+  let tmp136;
+  let tmp24;
   let tmp25;
   let tmp26;
   let tmp27;
   let tmp28;
-  let tmp29;
+  let tmp30;
   let tmp31;
   let tmp32;
+  let tmp34;
   let tmp35;
   let tmp36;
   let tmp37;
   let tmp38;
   let tmp39;
-  let tmp41;
+  let tmp40;
   let tmp42;
   let tmp43;
   let tmp47;
@@ -157,13 +162,13 @@ export default function ConjureEditorChatSheet(onRestingHeightChange) {
   let tmp5;
   let tmp50;
   let tmp51;
-  let tmp52;
+  let tmp54;
   let tmp55;
   let tmp56;
   let tmp57;
   let tmp58;
-  let tmp59;
-  let tmp60;
+  let tmp61;
+  let tmp62;
   let tmp63;
   let tmp64;
   let tmp65;
@@ -172,60 +177,71 @@ export default function ConjureEditorChatSheet(onRestingHeightChange) {
   let tmp69;
   let tmp7;
   let tmp70;
-  let tmp73;
-  let tmp74;
+  let tmp71;
   let tmp75;
   let tmp76;
   let tmp77;
   let tmp78;
   let tmp79;
-  let tmp82;
+  let tmp80;
   let tmp83;
   let tmp84;
   let tmp85;
   let tmp86;
+  let tmp87;
   let tmp88;
-  let tmp89;
   let tmp9;
+  let tmp91;
+  let tmp92;
+  let tmp93;
   let tmp94;
   let tmp95;
-  let tmp96;
   let tmp97;
   let tmp98;
-  let tmp99;
   let top;
-  ({ projectId, progress, open, docked } = onRestingHeightChange);
-  ({ top, onClose } = onRestingHeightChange);
-  onRestingHeightChange = onRestingHeightChange.onRestingHeightChange;
-  c3 = undefined;
-  c4 = undefined;
-  c5 = undefined;
-  ({ guildId, themeGradient, onOpen, bar, children } = onRestingHeightChange);
-  let tmp = closure_12();
-  let tmp2 = importDefault;
-  const tmp3 = dependencyMap;
-  const bottom = useSafeAreaInsetsDefault().bottom;
-  let obj = react;
-  const height = useWindowDimensionsDefault().height;
-  [tmp5, c3] = _slicedToArray(react.useState(0), 2);
-  const tmp4 = _slicedToArray(react.useState(0), 2);
-  [tmp7, c4] = _slicedToArray(react.useState(0), 2);
-  const tmp6 = _slicedToArray(react.useState(0), 2);
-  [tmp9, c5] = _slicedToArray(react.useState(0), 2);
-  const tmp8 = _slicedToArray(react.useState(0), 2);
-  const callback = react.useCallback((nativeEvent) => {
+  ({ projectId, progress } = onClose);
+  ({ snap, docked } = onClose);
+  ({ top, onSnapChange } = onClose);
+  onClose = onClose.onClose;
+  const onRestingHeightChange = onClose.onRestingHeightChange;
+  const onTravelChange = onClose.onTravelChange;
+  const onSwipeSurface = onClose.onSwipeSurface;
+  c7 = undefined;
+  c8 = undefined;
+  c9 = undefined;
+  let bound1;
+  closure_12 = undefined;
+  let sharedValue;
+  let sharedValue1;
+  let memo;
+  let memo1;
+  ({ guildId, keyboardHeight, themeGradient, bar, children } = onClose);
+  let tmp = sharedValue1();
+  let tmp2 = docked;
+  let tmp3 = onSnapChange;
+  const bottom = docked(onSnapChange[9])().bottom;
+  let obj = onRestingHeightChange;
+  const height = docked(onSnapChange[10])().height;
+  let tmp4 = onClose(onRestingHeightChange.useState(0), 2);
+  [tmp5, c7] = tmp4;
+  const tmp6 = onClose(onRestingHeightChange.useState(0), 2);
+  [tmp7, c8] = tmp6;
+  const tmp8 = onClose(onRestingHeightChange.useState(0), 2);
+  [tmp9, c9] = tmp8;
+  const callback = onRestingHeightChange.useCallback((nativeEvent) => {
     _undefined(nativeEvent.nativeEvent.layout.height);
   }, []);
-  const callback1 = react.useCallback((nativeEvent) => {
+  const callback1 = onRestingHeightChange.useCallback((nativeEvent) => {
     _undefined2(nativeEvent.nativeEvent.layout.height);
   }, []);
-  const callback2 = react.useCallback((nativeEvent) => {
+  const tmp13 = progress;
+  const callback2 = onRestingHeightChange.useCallback((nativeEvent) => {
     _undefined3(nativeEvent.nativeEvent.layout.height);
   }, []);
-  const obj2 = useToken;
-  const token = obj2.useToken(nativeDefault.modules.mobile.SHEET_HANDLE_MARGIN_TOP);
-  const obj3 = useToken;
-  const sum = token + obj3.useToken(nativeDefault.modules.mobile.SHEET_HANDLE_HEIGHT) + token;
+  let obj2 = progress(onSnapChange[11]);
+  const token = obj2.useToken(docked(onSnapChange[6]).modules.mobile.SHEET_HANDLE_MARGIN_TOP);
+  const obj3 = progress(onSnapChange[11]);
+  let sum = token + obj3.useToken(docked(onSnapChange[6]).modules.mobile.SHEET_HANDLE_HEIGHT) + token;
   let num = 0;
   if (!docked) {
     num = sum + tmp7 + bottom;
@@ -233,127 +249,221 @@ export default function ConjureEditorChatSheet(onRestingHeightChange) {
   let items = [onRestingHeightChange, num];
   const effect = obj.useEffect(() => onRestingHeightChange(num), items);
   if (bound <= 0) {
+    const tmp17 = globalThis;
     let _Math = Math;
     bound = Math.max(0, height - top);
   }
-  const bound1 = Math.max(0, bound - num);
-  const items1 = [closure_14, progress, bound1];
+  bound1 = Math.max(0, bound - num);
+  let items1 = [onTravelChange, bound1];
+  const effect1 = obj.useEffect(() => {
+    let tmpResult;
+    if (onTravelChange != null) {
+      tmpResult = tmp(bound1);
+    }
+    return tmpResult;
+  }, items1);
+  closure_12 = tmp20;
+  const tmp21 = docked || tmp20;
+  let items2 = [memo1, docked, , , ];
+  const useDerivedValue = tmp13(tmp3[4]).useDerivedValue;
+  tmp13(tmp3[4]);
+  items2[2] = tmp13(tmp3[4]).clamp;
+  items2[3] = progress;
+  const tmp23 = bound1;
+  items2[4] = bound1;
   let c0;
   let c1;
-  [tmp20, tmp21, tmp22] = items1;
-  const tmp13Result = _mod1662;
+  let c2;
+  let c3;
+  [tmp24, tmp25, tmp26, tmp27, tmp28] = items2;
   class ConjureEditorChatSheetTsx1 {
     constructor() {
-      let items;
-      const obj = { transform: items };
-      items = [{ translateY: (1 - _undefined.get()) * c1 }];
-      ({ translateY: (1 - _undefined.get()) * c1 });
-      return obj;
+      num = 1;
+      if (!c0) {
+        num = _undefined(_undefined2.get() / c3, 0, 1);
+      }
+      return num;
     }
   }
-  const items2 = [tmp21, tmp22];
-  ConjureEditorChatSheetTsx1.__closure = items2;
-  ConjureEditorChatSheetTsx1.__workletHash = 4916208610005;
-  ConjureEditorChatSheetTsx1.__initData = tmp20;
-  const animatedStyle = tmp13Result.useAnimatedStyle(ConjureEditorChatSheetTsx1);
-  const items3 = [closure_15, , , , ];
-  const useAnimatedStyle = tmp13(1662).useAnimatedStyle;
-  _mod1662;
-  items3[1] = _mod1662.interpolate;
-  items3[2] = progress;
-  items3[3] = 0.05;
-  items3[4] = _mod1662.Extrapolation;
+  let items3 = [tmp25, tmp26, tmp27, tmp28];
+  ConjureEditorChatSheetTsx1.__closure = items3;
+  ConjureEditorChatSheetTsx1.__workletHash = 16903490271628;
+  ConjureEditorChatSheetTsx1.__initData = tmp24;
+  const derivedValue = useDerivedValue(ConjureEditorChatSheetTsx1);
+  let items4 = [closure_17, keyboardHeight, bottom];
   c0 = undefined;
   c1 = undefined;
-  let c2;
-  c3 = undefined;
-  [tmp25, tmp26, tmp27, tmp28, tmp29] = items3;
+  [tmp30, tmp31, tmp32] = items4;
+  const tmp13Result17 = tmp13(tmp3[4]);
   class ConjureEditorChatSheetTsx2 {
     constructor() {
-      let items;
-      const obj = { opacity: _undefined(_undefined2.get(), items, [0, 1], _undefined3.CLAMP) };
-      items = [0, c2];
-      return obj;
+      return Math.max(0, _undefined.get() - c1);
     }
   }
-  const items4 = [tmp26, tmp27, tmp28, tmp29];
-  ConjureEditorChatSheetTsx2.__closure = items4;
-  ConjureEditorChatSheetTsx2.__workletHash = 17270676565712;
-  ConjureEditorChatSheetTsx2.__initData = tmp25;
-  const animatedStyle1 = useAnimatedStyle(ConjureEditorChatSheetTsx2);
-  const items5 = [closure_16, progress];
-  c0 = undefined;
-  [tmp31, tmp32] = items5;
-  const tmp13Result16 = _mod1662;
-  class ConjureEditorChatSheetTsx3 {
-    constructor() {
-      const obj = { opacity: _undefined.get() };
-      return obj;
-    }
-  }
-  const items6 = [tmp32];
-  ConjureEditorChatSheetTsx3.__closure = items6;
-  ConjureEditorChatSheetTsx3.__workletHash = 6424366759068;
-  ConjureEditorChatSheetTsx3.__initData = tmp31;
-  const animatedStyle2 = tmp13Result16.useAnimatedStyle(ConjureEditorChatSheetTsx3);
-  const items7 = [closure_17, , , , ];
-  const useAnimatedStyle2 = tmp13(1662).useAnimatedStyle;
-  _mod1662;
-  items7[1] = _mod1662.interpolate;
-  items7[2] = progress;
-  items7[3] = tmp7;
-  items7[4] = tmp9;
+  let items5 = [tmp31, tmp32];
+  ConjureEditorChatSheetTsx2.__closure = items5;
+  ConjureEditorChatSheetTsx2.__workletHash = 5136482326574;
+  ConjureEditorChatSheetTsx2.__initData = tmp30;
+  const derivedValue1 = tmp13Result17.useDerivedValue(ConjureEditorChatSheetTsx2);
+  const items6 = [closure_18, docked, progress, bound1, derivedValue1, 0.72, derivedValue];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
-  [tmp35, tmp36, tmp37, tmp38, tmp39] = items7;
+  let c4;
+  let c5;
+  [tmp34, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40] = items6;
+  const tmp13Result18 = tmp13(tmp3[4]);
+  class ConjureEditorChatSheetTsx3 {
+    constructor() {
+      const tmp = c0;
+      if (tmp) {
+        return 0;
+      } else {
+        const result = (1 - _undefined.get()) * c2;
+        const _Math = Math;
+        const bound = Math.min(result, _undefined2.get() * c4);
+        return result - bound * _undefined3.get();
+      }
+    }
+  }
+  const items7 = [tmp35, tmp36, tmp37, tmp38, tmp39, tmp40];
+  ConjureEditorChatSheetTsx3.__closure = items7;
+  ConjureEditorChatSheetTsx3.__workletHash = 9831104539641;
+  ConjureEditorChatSheetTsx3.__initData = tmp34;
+  const derivedValue2 = tmp13Result18.useDerivedValue(ConjureEditorChatSheetTsx3);
+  const items8 = [closure_19, derivedValue2];
+  c0 = undefined;
+  [tmp42, tmp43] = items8;
+  const tmp13Result19 = tmp13(tmp3[4]);
   class ConjureEditorChatSheetTsx4 {
     constructor() {
       let items;
-      const obj = { height: _undefined(_undefined2.get(), [0, 1], items) };
-      items = [c2, c3];
+      const obj = { transform: items };
+      items = [{ translateY: _undefined.get() }];
+      ({ translateY: _undefined.get() });
       return obj;
     }
   }
-  const items8 = [tmp36, tmp37, tmp38, tmp39];
-  ConjureEditorChatSheetTsx4.__closure = items8;
-  ConjureEditorChatSheetTsx4.__workletHash = 13115714815569;
-  ConjureEditorChatSheetTsx4.__initData = tmp35;
-  const animatedStyle21 = useAnimatedStyle2(ConjureEditorChatSheetTsx4);
-  const items9 = [closure_18, progress, 0.25];
+  const items9 = [tmp43];
+  ConjureEditorChatSheetTsx4.__closure = items9;
+  ConjureEditorChatSheetTsx4.__workletHash = 3340077413419;
+  ConjureEditorChatSheetTsx4.__initData = tmp42;
+  const animatedStyle = tmp13Result19.useAnimatedStyle(ConjureEditorChatSheetTsx4);
+  const items10 = [closure_20, , , , ];
+  const useAnimatedStyle = tmp13(tmp3[4]).useAnimatedStyle;
+  tmp13(tmp3[4]);
+  items10[1] = tmp13(tmp3[4]).interpolate;
+  items10[2] = progress;
+  items10[3] = 0.06;
+  items10[4] = sharedValue;
   c0 = undefined;
   c1 = undefined;
-  [tmp41, tmp42, tmp43] = items9;
-  const tmp13Result18 = _mod1662;
+  c2 = undefined;
+  c3 = undefined;
+  [tmp47, tmp48, tmp49, tmp50, tmp51] = items10;
   class ConjureEditorChatSheetTsx5 {
     constructor() {
-      return _undefined.get() > c1;
+      let items;
+      const obj = { opacity: _undefined(_undefined2.get(), items, [0, 1], c3) };
+      items = [0, c2];
+      return obj;
     }
   }
-  const items10 = [tmp42, tmp43];
-  ConjureEditorChatSheetTsx5.__closure = items10;
-  ConjureEditorChatSheetTsx5.__workletHash = 11032032626189;
-  ConjureEditorChatSheetTsx5.__initData = tmp41;
-  const derivedValue = tmp13Result18.useDerivedValue(ConjureEditorChatSheetTsx5);
-  const items11 = [closure_19, derivedValue, , , , ];
-  const useAnimatedStyle3 = tmp13(1662).useAnimatedStyle;
-  _mod1662;
-  items11[2] = spring_spring.withSpring;
-  items11[3] = closure_11;
-  items11[4] = 30;
-  items11[5] = 0.9;
+  const items11 = [tmp48, tmp49, tmp50, tmp51];
+  ConjureEditorChatSheetTsx5.__closure = items11;
+  ConjureEditorChatSheetTsx5.__workletHash = 13717691687914;
+  ConjureEditorChatSheetTsx5.__initData = tmp47;
+  const animatedStyle1 = useAnimatedStyle(ConjureEditorChatSheetTsx5);
+  const items12 = [closure_21, , , , ];
+  const useAnimatedStyle2 = tmp13(tmp3[4]).useAnimatedStyle;
+  tmp13(tmp3[4]);
+  items12[1] = tmp13(tmp3[4]).interpolate;
+  items12[2] = progress;
+  items12[3] = tmp23;
+  items12[4] = sharedValue;
+  c0 = undefined;
+  c1 = undefined;
+  c2 = undefined;
+  c3 = undefined;
+  [tmp54, tmp55, tmp56, tmp57, tmp58] = items12;
+  class ConjureEditorChatSheetTsx6 {
+    constructor() {
+      let items;
+      const obj = { opacity: _undefined(_undefined2.get(), items, [0, 1], c3) };
+      items = [c2, 1];
+      return obj;
+    }
+  }
+  const items13 = [tmp55, tmp56, tmp57, tmp58];
+  ConjureEditorChatSheetTsx6.__closure = items13;
+  ConjureEditorChatSheetTsx6.__workletHash = 866695627624;
+  ConjureEditorChatSheetTsx6.__initData = tmp54;
+  const animatedStyle2 = useAnimatedStyle2(ConjureEditorChatSheetTsx6);
+  const items14 = [closure_22, , , , , , ];
+  const useAnimatedStyle3 = tmp13(tmp3[4]).useAnimatedStyle;
+  tmp13(tmp3[4]);
+  items14[1] = tmp13(tmp3[4]).interpolate;
+  items14[2] = progress;
+  items14[3] = tmp23;
+  items14[4] = tmp7;
+  items14[5] = tmp9;
+  items14[6] = sharedValue;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
   c4 = undefined;
-  [tmp47, tmp48, tmp49, tmp50, tmp51, tmp52] = items11;
-  class ConjureEditorChatSheetTsx6 {
+  c5 = undefined;
+  [tmp61, tmp62, tmp63, tmp64, tmp65, tmp66, tmp67] = items14;
+  class ConjureEditorChatSheetTsx7 {
+    constructor() {
+      let items;
+      let items1;
+      const obj = { height: _undefined(_undefined2.get(), items, items1, c5) };
+      items = [0, c2];
+      items1 = [c3, c4];
+      return obj;
+    }
+  }
+  const items15 = [tmp62, tmp63, tmp64, tmp65, tmp66, tmp67];
+  ConjureEditorChatSheetTsx7.__closure = items15;
+  ConjureEditorChatSheetTsx7.__workletHash = 1304723994799;
+  ConjureEditorChatSheetTsx7.__initData = tmp61;
+  const animatedStyle3 = useAnimatedStyle3(ConjureEditorChatSheetTsx7);
+  const items16 = [closure_23, progress, 0.2];
+  c0 = undefined;
+  c1 = undefined;
+  [tmp69, tmp70, tmp71] = items16;
+  const tmp13Result23 = tmp13(tmp3[4]);
+  class ConjureEditorChatSheetTsx8 {
+    constructor() {
+      return _undefined.get() > c1;
+    }
+  }
+  const items17 = [tmp70, tmp71];
+  ConjureEditorChatSheetTsx8.__closure = items17;
+  ConjureEditorChatSheetTsx8.__workletHash = 17329649543776;
+  ConjureEditorChatSheetTsx8.__initData = tmp69;
+  const derivedValue3 = tmp13Result23.useDerivedValue(ConjureEditorChatSheetTsx8);
+  const items18 = [closure_24, derivedValue3, , , , ];
+  const useAnimatedStyle4 = tmp13(tmp3[4]).useAnimatedStyle;
+  tmp13(tmp3[4]);
+  items18[2] = tmp13(tmp3[12]).withSpring;
+  items18[3] = closure_12;
+  items18[4] = 30;
+  items18[5] = 0.9;
+  c0 = undefined;
+  c1 = undefined;
+  c2 = undefined;
+  c3 = undefined;
+  c4 = undefined;
+  [tmp75, tmp76, tmp77, tmp78, tmp79, tmp80] = items18;
+  class ConjureEditorChatSheetTsx9 {
     constructor() {
       let items;
       const value = _undefined.get();
-      let num = 1;
+      num = 1;
       let num2 = 1;
       if (value) {
         num2 = 0;
@@ -373,29 +483,29 @@ export default function ConjureEditorChatSheet(onRestingHeightChange) {
       return obj;
     }
   }
-  const items12 = [tmp48, tmp49, tmp50, tmp51, tmp52];
-  ConjureEditorChatSheetTsx6.__closure = items12;
-  ConjureEditorChatSheetTsx6.__workletHash = 1748695916584;
-  ConjureEditorChatSheetTsx6.__initData = tmp47;
-  const animatedStyle3 = useAnimatedStyle3(ConjureEditorChatSheetTsx6);
-  const items13 = [closure_20, derivedValue, , , , ];
-  const useAnimatedStyle4 = tmp13(1662).useAnimatedStyle;
-  _mod1662;
-  items13[2] = spring_spring.withSpring;
-  items13[3] = closure_11;
-  items13[4] = 30;
-  items13[5] = 0.9;
+  const items19 = [tmp76, tmp77, tmp78, tmp79, tmp80];
+  ConjureEditorChatSheetTsx9.__closure = items19;
+  ConjureEditorChatSheetTsx9.__workletHash = 4891908135303;
+  ConjureEditorChatSheetTsx9.__initData = tmp75;
+  const animatedStyle4 = useAnimatedStyle4(ConjureEditorChatSheetTsx9);
+  const items20 = [closure_25, derivedValue3, , , , ];
+  const useAnimatedStyle5 = tmp13(tmp3[4]).useAnimatedStyle;
+  tmp13(tmp3[4]);
+  items20[2] = tmp13(tmp3[12]).withSpring;
+  items20[3] = closure_12;
+  items20[4] = 30;
+  items20[5] = 0.9;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
   c4 = undefined;
-  [tmp55, tmp56, tmp57, tmp58, tmp59, tmp60] = items13;
-  class ConjureEditorChatSheetTsx7 {
+  [tmp83, tmp84, tmp85, tmp86, tmp87, tmp88] = items20;
+  class ConjureEditorChatSheetTsx10 {
     constructor() {
       let items;
       const value = _undefined.get();
-      let num = 0;
+      num = 0;
       if (value) {
         num = 1;
       }
@@ -415,26 +525,26 @@ export default function ConjureEditorChatSheet(onRestingHeightChange) {
       return obj;
     }
   }
-  const items14 = [tmp56, tmp57, tmp58, tmp59, tmp60];
-  ConjureEditorChatSheetTsx7.__closure = items14;
-  ConjureEditorChatSheetTsx7.__workletHash = 8576513286340;
-  ConjureEditorChatSheetTsx7.__initData = tmp55;
-  const animatedStyle4 = useAnimatedStyle4(ConjureEditorChatSheetTsx7);
-  const items15 = [closure_21, , , , ];
-  const useDerivedValue = tmp13(1662).useDerivedValue;
-  _mod1662;
-  items15[1] = spring_spring.withSpring;
-  items15[2] = derivedValue;
-  items15[3] = sum;
-  items15[4] = closure_11;
+  const items21 = [tmp84, tmp85, tmp86, tmp87, tmp88];
+  ConjureEditorChatSheetTsx10.__closure = items21;
+  ConjureEditorChatSheetTsx10.__workletHash = 6526052835442;
+  ConjureEditorChatSheetTsx10.__initData = tmp83;
+  const animatedStyle5 = useAnimatedStyle5(ConjureEditorChatSheetTsx10);
+  const items22 = [closure_26, , , , ];
+  const useDerivedValue2 = tmp13(tmp3[4]).useDerivedValue;
+  tmp13(tmp3[4]);
+  items22[1] = tmp13(tmp3[12]).withSpring;
+  items22[2] = derivedValue3;
+  items22[3] = sum;
+  items22[4] = closure_12;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
-  [tmp63, tmp64, tmp65, tmp66, tmp67] = items15;
-  class ConjureEditorChatSheetTsx8 {
+  [tmp91, tmp92, tmp93, tmp94, tmp95] = items22;
+  class ConjureEditorChatSheetTsx11 {
     constructor() {
-      let num = 0;
+      num = 0;
       const tmp = c0;
       if (!_undefined.get()) {
         num = c2;
@@ -442,129 +552,35 @@ export default function ConjureEditorChatSheet(onRestingHeightChange) {
       return tmp(num, c3);
     }
   }
-  const items16 = [tmp64, tmp65, tmp66, tmp67];
-  ConjureEditorChatSheetTsx8.__closure = items16;
-  ConjureEditorChatSheetTsx8.__workletHash = 16871545056326;
-  ConjureEditorChatSheetTsx8.__initData = tmp63;
-  const derivedValue1 = useDerivedValue(ConjureEditorChatSheetTsx8);
-  const items17 = [closure_22, derivedValue1];
+  const items23 = [tmp92, tmp93, tmp94, tmp95];
+  ConjureEditorChatSheetTsx11.__closure = items23;
+  ConjureEditorChatSheetTsx11.__workletHash = 12319635296830;
+  ConjureEditorChatSheetTsx11.__initData = tmp91;
+  const derivedValue21 = useDerivedValue2(ConjureEditorChatSheetTsx11);
+  const items24 = [closure_27, derivedValue21];
   c0 = undefined;
-  [tmp69, tmp70] = items17;
-  const tmp13Result22 = _mod1662;
-  class ConjureEditorChatSheetTsx9 {
+  [tmp97, tmp98] = items24;
+  const tmp13Result27 = tmp13(tmp3[4]);
+  class ConjureEditorChatSheetTsx12 {
     constructor() {
       const obj = { height: _undefined.get() };
       return obj;
     }
   }
-  const items18 = [tmp70];
-  ConjureEditorChatSheetTsx9.__closure = items18;
-  ConjureEditorChatSheetTsx9.__workletHash = 4445313811600;
-  ConjureEditorChatSheetTsx9.__initData = tmp69;
-  const animatedStyle5 = tmp13Result22.useAnimatedStyle(ConjureEditorChatSheetTsx9);
-  const items19 = [closure_23, docked, derivedValue1, , , , ];
-  const useDerivedValue2 = tmp13(1662).useDerivedValue;
-  _mod1662;
-  items19[3] = _mod1662.interpolate;
-  items19[4] = progress;
-  items19[5] = tmp7;
-  items19[6] = tmp9;
-  c0 = undefined;
-  c1 = undefined;
-  c2 = undefined;
-  c3 = undefined;
-  c4 = undefined;
-  c5 = undefined;
-  [tmp73, tmp74, tmp75, tmp76, tmp77, tmp78, tmp79] = items19;
-  class ConjureEditorChatSheetTsx10 {
-    constructor() {
-      let num = 0;
-      if (!c0) {
-        const value = _undefined.get();
-        const items = [c4, c5];
-        num = value + _undefined2(_undefined3.get(), [0, 1], items) - c5;
-      }
-      return num;
-    }
-  }
-  const items20 = [tmp74, tmp75, tmp76, tmp77, tmp78, tmp79];
-  ConjureEditorChatSheetTsx10.__closure = items20;
-  ConjureEditorChatSheetTsx10.__workletHash = 13985696730189;
-  ConjureEditorChatSheetTsx10.__initData = tmp73;
-  const derivedValue2 = useDerivedValue2(ConjureEditorChatSheetTsx10);
-  const items21 = [closure_24, , , , ];
-  const useAnimatedStyle5 = tmp13(1662).useAnimatedStyle;
-  _mod1662;
-  items21[1] = _mod1662.interpolate;
-  items21[2] = progress;
-  items21[3] = _mod1662.Extrapolation;
-  items21[4] = derivedValue2;
-  c0 = undefined;
-  c1 = undefined;
-  c2 = undefined;
-  c3 = undefined;
-  [tmp82, tmp83, tmp84, tmp85, tmp86] = items21;
-  class ConjureEditorChatSheetTsx11 {
-    constructor() {
-      let items;
-      const obj = { opacity: _undefined(_undefined2.get(), [0, 0.3], [0, 1], _undefined3.CLAMP), transform: items };
-      items = [{ translateY: _undefined4.get() }];
-      ({ translateY: _undefined4.get() });
-      return obj;
-    }
-  }
-  const items22 = [tmp83, tmp84, tmp85, tmp86];
-  ConjureEditorChatSheetTsx11.__closure = items22;
-  ConjureEditorChatSheetTsx11.__workletHash = 1693476848777;
-  ConjureEditorChatSheetTsx11.__initData = tmp82;
-  const animatedStyle51 = useAnimatedStyle5(ConjureEditorChatSheetTsx11);
-  const items23 = [closure_25, derivedValue2];
-  c0 = undefined;
-  [tmp88, tmp89] = items23;
-  const tmp13Result25 = _mod1662;
-  class ConjureEditorChatSheetTsx12 {
-    constructor() {
-      let items;
-      const obj = { transform: items };
-      items = [{ translateY: -_undefined.get() }];
-      ({ translateY: -_undefined.get() });
-      return obj;
-    }
-  }
-  const items24 = [tmp89];
-  ConjureEditorChatSheetTsx12.__closure = items24;
-  ConjureEditorChatSheetTsx12.__workletHash = 13075561178609;
-  ConjureEditorChatSheetTsx12.__initData = tmp88;
-  const animatedStyle6 = tmp13Result25.useAnimatedStyle(ConjureEditorChatSheetTsx12);
-  const tmp13Result26 = _mod1662;
-  const sharedValue = tmp13Result26.useSharedValue(0);
-  const tmp13Result27 = _mod1662;
-  const sharedValue1 = tmp13Result27.useSharedValue(false);
-  const items25 = [closure_26, sharedValue, progress, sharedValue1];
-  c0 = undefined;
-  c1 = undefined;
-  c2 = undefined;
-  const obj4 = { enabled: !docked, activeOffsetY: [-10, 10], failOffsetX: [-20, 20], onActivate: ConjureEditorChatSheetTsx13, onUpdate: ConjureEditorChatSheetTsx14, onDeactivate: ConjureEditorChatSheetTsx15 };
-  [tmp94, tmp95, tmp96, tmp97] = items25;
-  const tmp13Result28 = LegacyBaseButton;
-  class ConjureEditorChatSheetTsx13 {
-    constructor() {
-      const result = _undefined.set(Math.round(_undefined2.get()));
-      const result1 = _undefined3.set(false);
-    }
-  }
-  const items26 = [tmp95, tmp96, tmp97];
-  ConjureEditorChatSheetTsx13.__closure = items26;
-  ConjureEditorChatSheetTsx13.__workletHash = 16829118875033;
-  ConjureEditorChatSheetTsx13.__initData = tmp94;
-  const items27 = [closure_27, bound1, progress, , , , , , ];
-  const usePanGesture = tmp13Result28.usePanGesture;
-  items27[3] = _mod1662.clamp;
-  items27[4] = sharedValue;
-  items27[5] = 0.5;
-  items27[6] = sharedValue1;
-  items27[7] = _mod1715.scheduleOnRN;
-  items27[8] = dismissKeyboardIfOpen;
+  const items25 = [tmp98];
+  ConjureEditorChatSheetTsx12.__closure = items25;
+  ConjureEditorChatSheetTsx12.__workletHash = 16380182451114;
+  ConjureEditorChatSheetTsx12.__initData = tmp97;
+  const animatedStyle6 = tmp13Result27.useAnimatedStyle(ConjureEditorChatSheetTsx12);
+  const items26 = [closure_28, docked, derivedValue21, , , , , , ];
+  const useDerivedValue3 = tmp13(tmp3[4]).useDerivedValue;
+  tmp13(tmp3[4]);
+  items26[3] = tmp13(tmp3[4]).interpolate;
+  items26[4] = progress;
+  items26[5] = tmp23;
+  items26[6] = tmp7;
+  items26[7] = tmp9;
+  items26[8] = sharedValue;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -572,184 +588,504 @@ export default function ConjureEditorChatSheet(onRestingHeightChange) {
   c4 = undefined;
   c5 = undefined;
   let c6;
-  let c7;
-  [tmp98, tmp99, tmp100, tmp101, tmp102, tmp103, tmp104, tmp105, tmp106] = items27;
-  class ConjureEditorChatSheetTsx14 {
-    constructor(translationY) {
-      if (c0 > 0) {
-        const result = _undefined.set(_undefined2(_undefined3.get() - translationY.translationY / tmp, 0, 1));
+  c7 = undefined;
+  [tmp101, tmp102, tmp103, tmp104, tmp105, tmp106, tmp107, tmp108, tmp109] = items26;
+  class ConjureEditorChatSheetTsx13 {
+    constructor() {
+      num = 0;
+      if (!c0) {
+        const value = _undefined.get();
+        const items = [0, c4];
+        const items1 = [c5, c6];
+        num = value + _undefined2(_undefined3.get(), items, items1, c7) - c6;
       }
-      const tmp7 = 1 === _undefined3.get() && _undefined.get() <= c4 && !_undefined4.get();
-      if (tmp7) {
-        const result1 = _undefined4.set(true);
-        _undefined5(c7);
-      }
+      return num;
     }
   }
-  const items28 = [tmp99, tmp100, tmp101, tmp102, tmp103, tmp104, tmp105, tmp106];
-  ConjureEditorChatSheetTsx14.__closure = items28;
-  ConjureEditorChatSheetTsx14.__workletHash = 10431620919230;
-  ConjureEditorChatSheetTsx14.__initData = tmp98;
-  const items29 = [closure_28, sharedValue, 800, progress, 0.2, tmp13(5936).withSpring, tmp13(5942).springStandard, tmp13(1715).scheduleOnRN, onOpen, onClose];
+  const items27 = [tmp102, tmp103, tmp104, tmp105, tmp106, tmp107, tmp108, tmp109];
+  ConjureEditorChatSheetTsx13.__closure = items27;
+  ConjureEditorChatSheetTsx13.__workletHash = 17405331610675;
+  ConjureEditorChatSheetTsx13.__initData = tmp101;
+  const derivedValue31 = useDerivedValue3(ConjureEditorChatSheetTsx13);
+  const items28 = [closure_29, , , , ];
+  const useAnimatedStyle6 = tmp13(tmp3[4]).useAnimatedStyle;
+  tmp13(tmp3[4]);
+  items28[1] = tmp13(tmp3[4]).interpolate;
+  items28[2] = progress;
+  items28[3] = sharedValue;
+  items28[4] = derivedValue31;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
-  c4 = undefined;
-  c5 = undefined;
-  c6 = undefined;
-  c7 = undefined;
-  let c8;
-  [tmp107, tmp108, tmp109, tmp110, tmp111, tmp112, tmp113, tmp114, tmp115, tmp116] = items29;
-  class ConjureEditorChatSheetTsx15 {
-    constructor(canceled) {
-      const value = _undefined.get();
-      let tmp2 = value;
-      if (!canceled.canceled) {
-        let num2 = 1;
-        if (canceled.velocityY >= -c1) {
-          let num3 = 0;
-          if (canceled.velocityY <= tmp3) {
-            const _Math = Math;
-            let diff = value;
-            if (Math.abs(_undefined2.get() - value) > c3) {
-              diff = 1 - value;
-            }
-            num3 = diff;
-          }
-          num2 = num3;
-        }
-        tmp2 = num2;
-      }
-      const result = _undefined2.set(_undefined3(tmp2, c5));
-      if (tmp2 !== value) {
-        _undefined4(1 === tmp2 ? c7 : c8);
-      }
+  [tmp112, tmp113, tmp114, tmp115, tmp116] = items28;
+  class ConjureEditorChatSheetTsx14 {
+    constructor() {
+      let items;
+      const obj = { opacity: _undefined(_undefined2.get(), [0, 0.25], [0, 1], c2), transform: items };
+      items = [{ translateY: _undefined3.get() }];
+      ({ translateY: _undefined3.get() });
+      return obj;
     }
   }
-  const items30 = [tmp108, tmp109, tmp110, tmp111, tmp112, tmp113, tmp114, tmp115, tmp116];
-  ConjureEditorChatSheetTsx15.__closure = items30;
-  ConjureEditorChatSheetTsx15.__workletHash = 12220638680504;
-  ConjureEditorChatSheetTsx15.__initData = tmp107;
-  const items31 = [docked, onClose];
-  const panGesture = usePanGesture(obj4);
-  let tmp122Result = null;
+  const items29 = [tmp113, tmp114, tmp115, tmp116];
+  ConjureEditorChatSheetTsx14.__closure = items29;
+  ConjureEditorChatSheetTsx14.__workletHash = 12296457487365;
+  ConjureEditorChatSheetTsx14.__initData = tmp112;
+  const animatedStyle61 = useAnimatedStyle6(ConjureEditorChatSheetTsx14);
+  const items30 = [closure_30, derivedValue31, derivedValue2, derivedValue1, derivedValue];
+  c0 = undefined;
+  c1 = undefined;
+  c2 = undefined;
+  c3 = undefined;
+  [tmp118, tmp119, tmp120, tmp121, tmp122] = items30;
+  const tmp13Result30 = tmp13(tmp3[4]);
+  class ConjureEditorChatSheetTsx15 {
+    constructor() {
+      let items;
+      let sum;
+      let tmp;
+      const obj = { transform: items };
+      const obj2 = { translateY: tmp - sum * _undefined4.get() };
+      tmp = -_undefined.get();
+      const value = _undefined2.get();
+      sum = value + _undefined3.get();
+      items = [obj2];
+      return obj;
+    }
+  }
+  const items31 = [tmp119, tmp120, tmp121, tmp122];
+  ConjureEditorChatSheetTsx15.__closure = items31;
+  ConjureEditorChatSheetTsx15.__workletHash = 9562065712846;
+  ConjureEditorChatSheetTsx15.__initData = tmp118;
+  const animatedStyle7 = tmp13Result30.useAnimatedStyle(ConjureEditorChatSheetTsx15);
+  const tmp13Result31 = tmp13(tmp3[4]);
+  sharedValue = tmp13Result31.useSharedValue(0);
+  const tmp13Result32 = tmp13(tmp3[4]);
+  sharedValue1 = tmp13Result32.useSharedValue(false);
+  const items32 = [docked, sharedValue, sharedValue1, onSnapChange, progress, bound1];
+  memo = obj.useMemo(() => {
+    let tmp11;
+    let tmp12;
+    let tmp13;
+    let tmp14;
+    let tmp15;
+    let tmp16;
+    let tmp17;
+    let tmp18;
+    let tmp19;
+    let tmp21;
+    let tmp22;
+    let tmp23;
+    let tmp24;
+    let tmp25;
+    let tmp26;
+    let tmp27;
+    let tmp28;
+    let tmp29;
+    let tmp30;
+    let tmp6;
+    let tmp7;
+    let tmp8;
+    let tmp9;
+    const tmp = require;
+    const tmp2 = dependencyMap;
+    const Gesture = LegacyBaseButton.Gesture;
+    const PanResult = Gesture.Pan();
+    const enabledResult = PanResult.enabled(!docked);
+    const items = [closure_31, , , ];
+    let tmp3 = sharedValue;
+    items[1] = sharedValue;
+    items[2] = progress;
+    items[3] = sharedValue1;
+    let c0;
+    let c1;
+    let c2;
+    [tmp6, tmp7, tmp8, tmp9] = items;
+    const activeOffsetYResult = enabledResult.activeOffsetY([-10, 10]);
+    const failOffsetXResult = activeOffsetYResult.failOffsetX([-20, 20]);
+    class ConjureEditorChatSheetTsx16 {
+      constructor() {
+        result = closure_0.set(closure_1.get());
+        result1 = closure_2.set(false);
+        return;
+      }
+    }
+    const items1 = [tmp7, tmp8, tmp9];
+    ConjureEditorChatSheetTsx16.__closure = items1;
+    ConjureEditorChatSheetTsx16.__workletHash = 10711260691169;
+    ConjureEditorChatSheetTsx16.__initData = tmp6;
+    const items2 = [closure_32, bound1, tmp4, , , , , , ];
+    const onUpdate = failOffsetXResult.onStart(ConjureEditorChatSheetTsx16).onUpdate;
+    failOffsetXResult.onStart(ConjureEditorChatSheetTsx16);
+    items2[3] = _mod1662.clamp;
+    items2[4] = tmp3;
+    items2[5] = 0.36;
+    items2[6] = sharedValue1;
+    items2[7] = _mod1715.scheduleOnRN;
+    items2[8] = dismissKeyboardIfOpen;
+    c0 = undefined;
+    c1 = undefined;
+    c2 = undefined;
+    let c3;
+    let c4;
+    let c5;
+    let c6;
+    let c7;
+    [tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19] = items2;
+    class ConjureEditorChatSheetTsx17 {
+      constructor(arg0) {
+        if (closure_0 > 0) {
+          tmp2 = arg0;
+          tmp3 = closure_1;
+          tmp4 = closure_2;
+          tmp5 = closure_3;
+          num = 1;
+          result = closure_1.set(closure_2(closure_3.get() - arg0.translationY / tmp, 0, 1));
+        }
+        tmp7 = closure_3.get() > 0;
+        if (tmp7) {
+          tmp8 = closure_1;
+          tmp9 = closure_4;
+          tmp7 = closure_1.get() <= closure_4;
+        }
+        if (tmp7) {
+          tmp10 = closure_5;
+          tmp7 = !closure_5.get();
+        }
+        if (tmp7) {
+          tmp11 = closure_5;
+          flag = true;
+          result1 = closure_5.set(true);
+          tmp13 = closure_6;
+          tmp14 = closure_7;
+          tmp15 = closure_6(closure_7);
+        }
+        return;
+      }
+    }
+    const items3 = [tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19];
+    ConjureEditorChatSheetTsx17.__closure = items3;
+    ConjureEditorChatSheetTsx17.__workletHash = 10066493800767;
+    ConjureEditorChatSheetTsx17.__initData = tmp11;
+    const items4 = [closure_33, tmp3, c11, tmp4, , , , , , ];
+    const onEnd = onUpdate(ConjureEditorChatSheetTsx17).onEnd;
+    onUpdate(ConjureEditorChatSheetTsx17);
+    items4[4] = spring_spring.withSpring;
+    items4[5] = springPresets.springStandard;
+    items4[6] = 750;
+    items4[7] = 0.22;
+    items4[8] = _mod1715.scheduleOnRN;
+    items4[9] = onSnapChange;
+    c0 = undefined;
+    c1 = undefined;
+    c2 = undefined;
+    c3 = undefined;
+    c4 = undefined;
+    c5 = undefined;
+    c6 = undefined;
+    c7 = undefined;
+    let c8;
+    [tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30] = items4;
+    class ConjureEditorChatSheetTsx18 {
+      constructor(arg0, arg1) {
+        value = closure_0.get();
+        tmp2 = closure_1;
+        str = "closed";
+        if (value >= 0.5 * closure_1) {
+          num = 1;
+          str2 = "full";
+          if (value < 0.5 * (tmp2 + 1)) {
+            str2 = "peek";
+          }
+          str = str2;
+        }
+        tmp3 = arg1;
+        if (tmp3) {
+          tmp8 = arg0;
+          obj = closure_2;
+          value1 = closure_2.get();
+          if (arg0.velocityY < -closure_5) {
+            str10 = "full";
+            str11 = "full";
+            if ("closed" === str) {
+              num8 = 1;
+              str12 = "peek";
+              if (value1 > 0.5 * (tmp2 + 1)) {
+                str12 = "full";
+              }
+              str11 = str12;
+            }
+            str5 = str11;
+          } else if (arg0.velocityY > tmp10) {
+            str7 = "full";
+            str8 = "closed";
+            if ("full" === str) {
+              num7 = 0.7;
+              str9 = "peek";
+              if (value1 < 0.7 * tmp2) {
+                str9 = "closed";
+              }
+              str8 = str9;
+            }
+            str5 = str8;
+          } else {
+            if ("closed" === str) {
+              tmp13 = closure_6;
+              result = tmp2 * closure_6;
+              tmp11 = closure_6;
+            } else {
+              tmp11 = closure_6;
+              num4 = 1;
+              result = tmp2 * (1 - closure_6);
+            }
+            str5 = "closed";
+            if (value1 >= result) {
+              str6 = "full";
+              if ("full" === str) {
+                num6 = 1;
+                sum = tmp2 + (1 - tmp2) * (1 - tmp11);
+              } else {
+                num5 = 1;
+                sum = tmp2 + (1 - tmp2) * tmp11;
+              }
+              if (value1 < sum) {
+                str6 = "peek";
+              }
+              str5 = str6;
+            }
+          }
+          num9 = 1;
+          str13 = "full";
+          if ("full" !== str5) {
+            str14 = "peek";
+            num10 = 0;
+            if ("peek" === str5) {
+              num10 = tmp2;
+            }
+            num9 = num10;
+          }
+          tmp15 = closure_3;
+          tmp16 = closure_4;
+          result1 = obj.set(closure_3(num9, closure_4));
+          if (str5 !== str) {
+            tmp18 = closure_7;
+            tmp19 = closure_8;
+            tmp20 = closure_7(closure_8, str5);
+          }
+        } else {
+          num2 = 1;
+          str3 = "full";
+          if ("full" !== str) {
+            str4 = "peek";
+            num3 = 0;
+            if ("peek" === str) {
+              num3 = tmp2;
+            }
+            num2 = num3;
+          }
+          tmp4 = closure_2;
+          tmp5 = closure_3;
+          tmp6 = closure_4;
+          result2 = closure_2.set(closure_3(num2, closure_4));
+        }
+        return;
+      }
+    }
+    const items5 = [tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30];
+    ConjureEditorChatSheetTsx18.__closure = items5;
+    ConjureEditorChatSheetTsx18.__workletHash = 11447900187693;
+    ConjureEditorChatSheetTsx18.__initData = tmp21;
+    return onEnd(ConjureEditorChatSheetTsx18);
+  }, items32);
+  const items33 = [docked, tmp20, onSwipeSurface];
+  memo1 = obj.useMemo(() => {
+    let tmp10;
+    let tmp11;
+    let tmp12;
+    let tmp13;
+    let tmp9;
+    const Gesture = LegacyBaseButton.Gesture;
+    let tmp4 = !docked;
+    const enabled = Gesture.Pan().enabled;
+    Gesture.Pan();
+    if (!docked) {
+      let tmp5 = closure_12;
+      tmp4 = !closure_12;
+    }
+    if (tmp4) {
+      tmp4 = null != onSwipeSurface;
+    }
+    const enabledResult = enabled(tmp4);
+    const activeOffsetXResult = enabledResult.activeOffsetX([-20, 20]);
+    const items = [closure_34, onSwipeSurface, 36, 320, ];
+    const onEnd = activeOffsetXResult.failOffsetY([-10, 10]).onEnd;
+    activeOffsetXResult.failOffsetY([-10, 10]);
+    items[4] = _mod1715.scheduleOnRN;
+    let c0;
+    let c1;
+    let c2;
+    let c3;
+    [tmp9, tmp10, tmp11, tmp12, tmp13] = items;
+    class ConjureEditorChatSheetTsx19 {
+      constructor(arg0) {
+        tmp = closure_0;
+        if (null != closure_0) {
+          tmp2 = arg0;
+          if (arg0.translationX >= -closure_1) {
+            if (arg0.velocityX >= -closure_2) {
+              tmp5 = arg0.translationX > tmp3 || arg0.velocityX > tmp4;
+              if (tmp5) {
+                tmp6 = closure_3;
+                num = -1;
+                tmp7 = closure_3(tmp, -1);
+              }
+            }
+          }
+          tmp8 = closure_3;
+          num2 = 1;
+          tmp9 = closure_3(tmp, 1);
+        }
+        return;
+      }
+    }
+    const items1 = [tmp10, tmp11, tmp12, tmp13];
+    ConjureEditorChatSheetTsx19.__closure = items1;
+    ConjureEditorChatSheetTsx19.__workletHash = 16145771809714;
+    ConjureEditorChatSheetTsx19.__initData = tmp9;
+    return onEnd(ConjureEditorChatSheetTsx19);
+  }, items33);
+  const items34 = [memo, memo1];
+  const items35 = [docked, onClose];
+  const memo2 = obj.useMemo(() => {
+    const Gesture = LegacyBaseButton.Gesture;
+    return Gesture.Race(memo, memo1);
+  }, items34);
+  let tmp133Result = null;
   const callback3 = obj.useCallback(() => {
     const tmp = docked;
     if (!tmp) {
       onClose();
     }
-  }, items31);
-  const tmp120 = authStore;
+  }, items35);
+  const tmp131 = num;
   if (!docked) {
-    const obj5 = { style: items32, pointerEvents: str, children: metroImportAll(hasOwnProperty, obj6) };
-    items32 = [tmp.backdrop, animatedStyle2];
+    const obj4 = { style: items36, pointerEvents: str, children: c8(onTravelChange, obj5) };
+    items36 = [tmp.backdrop, animatedStyle2];
     str = "none";
-    View = _modDef1662.View;
-    if (open) {
+    let str2 = "full";
+    View = tmp2(tmp3[4]).View;
+    if ("full" === snap) {
       str = "auto";
     }
-    obj6 = { style: StyleSheet.absoluteFill, onPress: onClose, accessible: false, importantForAccessibility: "no-hide-descendants" };
-    tmp122Result = tmp122(View, obj5);
+    obj5 = { style: onSwipeSurface.absoluteFill, onPress: onClose, accessible: false, importantForAccessibility: "no-hide-descendants" };
+    tmp133Result = tmp133(View, obj4);
   }
-  const items33 = [tmp122Result, ];
-  const obj7 = { style: items34, onLayout: callback, pointerEvents: "box-none", accessibilityViewIsModal: tmp125, onAccessibilityEscape: callback3, children: items36 };
-  items34 = [tmp.sheet, { top }, animatedStyle];
-  tmp125 = !docked;
-  const View2 = _modDef1662.View;
+  const items37 = [tmp133Result, ];
+  const obj6 = { style: items38, onLayout: callback, pointerEvents: "box-none", accessibilityViewIsModal: tmp136, onAccessibilityEscape: callback3, children: items40 };
+  items38 = [tmp.sheet, { top }, animatedStyle];
+  tmp136 = !docked;
+  const View2 = tmp2(tmp3[4]).View;
   if (!docked) {
-    tmp125 = open;
+    tmp136 = "full" === snap;
   }
-  let tmp126 = null;
+  let tmp137 = null;
   if (!docked) {
-    const obj8 = { style: items35, pointerEvents: "none", children: themeGradient };
-    items35 = [tmp.chrome, animatedStyle1];
-    tmp126 = metroImportAll(_modDef1662.View, obj8);
+    const obj7 = { style: items39, pointerEvents: "none", children: themeGradient };
+    items39 = [tmp.chrome, animatedStyle1];
+    tmp137 = c8(tmp2(tmp3[4]).View, obj7);
   }
-  items36 = [tmp126, , ];
-  let tmp129Result = null;
+  items40 = [tmp137, , ];
+  let tmp140Result = null;
   if (!docked) {
-    const obj9 = { gesture: panGesture, children: React4(View, obj10) };
-    obj10 = { style: tmp.overlay, children: items37 };
-    const GestureDetector = tmp13(7189).GestureDetector;
-    const obj11 = { style: animatedStyle5 };
-    items37 = [metroImportAll(_modDef1662.View, obj11), , ];
-    const obj12 = { style: items38, children: items40 };
-    items38 = [tmp.headerZone, animatedStyle21];
-    const View3 = _modDef1662.View;
-    const obj13 = { style: items39, onLayout: callback1, pointerEvents: str3, accessibilityElementsHidden: open, importantForAccessibility: str5, children: bar };
-    items39 = [tmp.headerLayer, animatedStyle3];
-    str3 = "box-none";
-    const View4 = _modDef1662.View;
-    if (open) {
-      str3 = "none";
+    const obj8 = { gesture: memo2, children: c9(c7, obj9) };
+    obj9 = { style: tmp.overlay, children: items41 };
+    const GestureDetector = tmp13(tmp3[13]).GestureDetector;
+    const obj10 = { style: animatedStyle6 };
+    items41 = [c8(tmp2(tmp3[4]).View, obj10), , ];
+    const obj11 = { style: items42, children: items44 };
+    items42 = [tmp.headerZone, animatedStyle3];
+    const View3 = tmp2(tmp3[4]).View;
+    const obj12 = { style: items43, onLayout: callback1, pointerEvents: str5, accessibilityElementsHidden: "closed" !== snap, importantForAccessibility: str7, children: bar };
+    items43 = [tmp.headerLayer, animatedStyle4];
+    str5 = "box-none";
+    const View4 = tmp2(tmp3[4]).View;
+    if ("closed" !== snap) {
+      str5 = "none";
     }
-    str5 = "auto";
-    if (open) {
-      str5 = "no-hide-descendants";
+    let str6 = "auto";
+    str7 = "auto";
+    if ("closed" !== snap) {
+      str7 = "no-hide-descendants";
     }
-    items40 = [metroImportAll(View4, obj13), , ];
-    const obj14 = { style: items41, onLayout: callback2, pointerEvents: str6, accessibilityElementsHidden: !open, importantForAccessibility: str7, children: React4(View, obj15) };
-    items41 = [tmp.headerLayer, animatedStyle4];
-    str6 = "none";
-    const View5 = _modDef1662.View;
-    if (open) {
-      str6 = "box-none";
+    items44 = [c8(View4, obj12), , ];
+    const obj13 = { style: items45, onLayout: callback2, pointerEvents: str8, accessibilityElementsHidden: "closed" === snap, importantForAccessibility: str9, children: c9(c7, obj14) };
+    items45 = [tmp.headerLayer, animatedStyle5];
+    str8 = "none";
+    const View5 = tmp2(tmp3[4]).View;
+    if ("closed" !== snap) {
+      str8 = "box-none";
     }
-    str7 = "no-hide-descendants";
-    if (open) {
-      str7 = "auto";
+    str9 = "no-hide-descendants";
+    if ("closed" !== snap) {
+      str9 = "auto";
     }
-    obj15 = { style: tmp.header, children: items42 };
-    const obj16 = { variant: "body-md/semibold", color: "text-default", accessibilityRole: "header", style: tmp.title, children: intl.string(_modDef4499.ottGOH) };
-    const Text = tmp13(5925).Text;
-    intl = tmp13(1114).intl;
-    items42 = [metroImportAll(Text, obj16), , ];
-    const obj17 = { projectId, guildId };
-    items42[1] = metroImportAll(ConjureActiveUsersFacepileDefault, obj17);
-    const obj18 = { projectId };
-    items42[2] = metroImportAll(ConjureInviteButtonDefault, obj18);
-    items40[1] = metroImportAll(View5, obj14);
-    const obj19 = { style: items43, pointerEvents: "none" };
-    items43 = [, ];
-    class ConjureEditorChatSheetTsx1 {
-      constructor() {
-        let items;
-        const obj = { transform: items };
-        items = [{ translateY: (1 - _undefined.get()) * c1 }];
-        ({ translateY: (1 - _undefined.get()) * c1 });
-        return obj;
-      }
-    }
-    items43[1] = animatedStyle1;
-    items40[2] = metroImportAll(_modDef1662.View, obj19);
-    items37[1] = React4(View3, obj12);
-    const obj20 = { style: tmp.overlay, pointerEvents: "none", accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: metroImportAll(ActionSheetHeaderBar.ActionSheetHeaderBar, {}) };
-    items37[2] = metroImportAll(View, obj20);
-    tmp129Result = tmp129(GestureDetector, obj9);
+    obj14 = { style: tmp.header, children: items46 };
+    const obj15 = { variant: "body-md/semibold", color: "text-default", accessibilityRole: "header", style: tmp.title, children: intl.string(tmp2(tmp3[18]).ottGOH) };
+    const Text = tmp13(tmp3[16]).Text;
+    intl = tmp13(tmp3[17]).intl;
+    items46 = [c8(Text, obj15), , , ];
+    const obj16 = { projectId, guildId, animate: "closed" !== snap };
+    items46[1] = c8(tmp2(tmp3[19]), obj16);
+    const obj17 = { projectId };
+    items46[2] = c8(tmp2(tmp3[20]), obj17);
+    const obj18 = { variant: "icon-only", icon: c8(tmp13(tmp3[22]).ChevronSmallDownIcon, {}), onPress: onClose, accessibilityLabel: intl2.string(tmp13(tmp3[17]).t.cpT0Cq) };
+    const IconButton = tmp13(tmp3[21]).IconButton;
+    intl2 = tmp13(tmp3[17]).intl;
+    items46[3] = c8(IconButton, obj18);
+    items44[1] = c8(View5, obj13);
+    const obj19 = { style: items47, pointerEvents: "none" };
+    items47 = [tmp.divider, animatedStyle1];
+    items44[2] = c8(tmp2(tmp3[4]).View, obj19);
+    items41[1] = c9(View3, obj11);
+    const obj20 = { style: tmp.overlay, pointerEvents: "none", accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: c8(tmp13(tmp3[23]).ActionSheetHeaderBar, {}) };
+    items41[2] = c8(c7, obj20);
+    tmp140Result = tmp140(GestureDetector, obj8);
   }
-  items36[1] = tmp129Result;
-  const items44 = [tmp.body, , ];
+  items40[1] = tmp140Result;
+  const items48 = [tmp.body, , ];
   let num2 = 0;
-  const View6 = _modDef1662.View;
+  const View6 = tmp2(tmp3[4]).View;
   if (!docked) {
     num2 = tmp9;
   }
-  items44[1] = { marginTop: num2 };
-  items44[2] = animatedStyle51;
-  const obj21 = { style: items44, pointerEvents: str8, accessibilityElementsHidden: !(docked || open), importantForAccessibility: str9, children: metroImportAll(_modDef1662.View, obj23) };
-  str8 = "none";
-  if (docked || open) {
-    str8 = "box-none";
+  items48[1] = { marginTop: num2 };
+  items48[2] = animatedStyle61;
+  const obj21 = { style: items48, pointerEvents: str10, accessibilityElementsHidden: !tmp21, importantForAccessibility: str11, children: c8(tmp2(tmp3[4]).View, obj23) };
+  str10 = "none";
+  if (tmp21) {
+    str10 = "box-none";
   }
-  str9 = "no-hide-descendants";
-  if (docked || open) {
-    str9 = "auto";
+  str11 = "no-hide-descendants";
+  if (tmp21) {
+    str11 = "auto";
   }
-  obj23 = { style: items45, pointerEvents: "box-none", children };
-  items45 = [StyleSheet.absoluteFill, animatedStyle6];
-  const obj22 = { children: items33 };
-  items36[2] = metroImportAll(View6, obj21);
-  items33[1] = React4(View2, obj7);
-  return React4(tmp120, obj22);
+  obj23 = { style: items49, pointerEvents: "box-none", children };
+  items49 = [onSwipeSurface.absoluteFill, animatedStyle7];
+  const obj22 = { children: items37 };
+  items40[2] = c8(View6, obj21);
+  items37[1] = c9(View2, obj6);
+  return c9(tmp131, obj22);
 };
+export const CONJURE_CHAT_SHEET_PEEK_PROGRESS = 0.6;
+export function sheetProgressForSnap(first3) {
+  let num = 1;
+  if ("full" !== first3) {
+    let num2 = 0;
+    if ("peek" === first3) {
+      num2 = c11;
+    }
+    num = num2;
+  }
+  return num;
+}

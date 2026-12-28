@@ -1,21 +1,21 @@
-// Module ID: 19975
-// Function ID: 19976
+// Module ID: 19980
+// Function ID: 19981
 // Name: renderChannelItem
-// Dependencies: [19, 17, 5262, 5340, 1392, 6266, 21, 9458, 1114, 5398, 575, 19976, 504, 6873, 13664, 9293, 19977, 10256, 19979, 6022, 2]
+// Dependencies: [19, 17, 5262, 5340, 1392, 6266, 21, 9459, 1114, 5398, 575, 19981, 504, 6873, 13666, 9294, 19982, 10257, 19984, 6022, 2]
 // Exports: default, getChannelAccessibilityProps
 
-// Module 19975 (renderChannelItem)
+// Module 19980 (renderChannelItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import useChannelName from "useChannelName" /* 6022 */;
 import ReadStateConstants from "ReadStateConstants" /* 6266 */;
 import GuildIconDefault from "GuildIcon" /* 6873 */;
-import NotificationCenterUtils from "NotificationCenterUtils" /* 9293 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9458 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19976 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19977 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19979 */;
+import NotificationCenterUtils from "NotificationCenterUtils" /* 9294 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9459 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19981 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19982 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19984 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -39,7 +39,7 @@ function LaunchpadChannelIcon(channel) {
   const obj = channel(504);
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(channel.guild_id));
   obj4 = { guild: stateFromStores, size: tmp2.icon.guildBadgeIconSize };
-  items1 = [closure_8(View, obj3), closure_8(channel(13664).ChannelIcon, { channel, size: "sm", wrapperSize: 32 })];
+  items1 = [closure_8(View, obj3), closure_8(channel(13666).ChannelIcon, { channel, size: "sm", wrapperSize: 32 })];
   return closure_10(closure_9, obj2);
 }
 const View = react_native.View;
@@ -116,7 +116,7 @@ export default function renderChannelItem(unread) {
   const tmp9 = authStore;
   if (channel.isGroupDM()) {
     const obj3 = { channel, size: tmp7.icon.avatarSize };
-    tmp11Result = tmp11(tmp5(10256), obj3);
+    tmp11Result = tmp11(tmp5(10257), obj3);
   } else {
     const obj4 = { channel };
     tmp11Result = tmp11(LaunchpadChannelIcon, obj4);

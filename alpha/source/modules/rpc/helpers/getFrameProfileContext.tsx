@@ -1,10 +1,10 @@
-// Module ID: 16919
-// Function ID: 16920
+// Module ID: 16927
+// Function ID: 16928
 // Name: getFrameProfileContext
 // Dependencies: [5581, 5587, 8002, 2]
 // Exports: default
 
-// Module 16919 (getFrameProfileContext)
+// Module 16927 (getFrameProfileContext)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5587 */;
 import size from "module_2" /* 2 */;

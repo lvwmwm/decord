@@ -1,12 +1,12 @@
-// Module ID: 16304
-// Function ID: 16305
+// Module ID: 16312
+// Function ID: 16313
 // Name: isOnConsole
-// Dependencies: [16193, 16272, 2]
+// Dependencies: [16201, 16280, 2]
 // Exports: default
 
-// Module 16304 (isOnConsole)
-import isOnXboxDefault from "isOnXbox" /* 16193 */;
-import isOnPlayStationDefault from "isOnPlayStation" /* 16272 */;
+// Module 16312 (isOnConsole)
+import isOnXboxDefault from "isOnXbox" /* 16201 */;
+import isOnPlayStationDefault from "isOnPlayStation" /* 16280 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/isOnConsole.tsx");

@@ -1,10 +1,10 @@
-// Module ID: 9498
-// Function ID: 9499
+// Module ID: 9499
+// Function ID: 9500
 // Name: CheckmarkSmallBoldIcon
 // Dependencies: [19, 21, 575, 6120, 7042, 2]
 // Exports: CheckmarkSmallBoldIcon
 
-// Module 9498 (CheckmarkSmallBoldIcon)
+// Module 9499 (CheckmarkSmallBoldIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6120 */;

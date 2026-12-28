@@ -1,11 +1,11 @@
-// Module ID: 16026
-// Function ID: 16027
+// Module ID: 16033
+// Function ID: 16034
 // Name: GatewayEncoding
-// Dependencies: [16027, 6755, 2]
+// Dependencies: [16034, 6755, 2]
 
-// Module 16026 (GatewayEncoding)
+// Module 16033 (GatewayEncoding)
 import ProcessArgs2 from "ProcessArgs" /* 6755 */;
-import GatewayEncodingErlpackEncoding_mod from "GatewayEncodingErlpackEncoding" /* 16027 */;
+import GatewayEncodingErlpackEncoding_mod from "GatewayEncodingErlpackEncoding" /* 16034 */;
 import size from "module_2" /* 2 */;
 
 let GatewayEncodingErlpackEncoding = GatewayEncodingErlpackEncoding_mod;

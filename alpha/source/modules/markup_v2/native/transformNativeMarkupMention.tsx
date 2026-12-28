@@ -1,15 +1,15 @@
-// Module ID: 8779
-// Function ID: 8780
+// Module ID: 8780
+// Function ID: 8781
 // Name: transformNativeMarkupMention
-// Dependencies: [6919, 6894, 5959, 6902, 8780, 2]
+// Dependencies: [6919, 6894, 5959, 6902, 8781, 2]
 // Exports: applyChannelMentionIcons, transformNativeMention
 
-// Module 8779 (transformNativeMarkupMention)
+// Module 8780 (transformNativeMarkupMention)
 import MarkupTypes from "MarkupTypes" /* 5959 */;
 import MarkupRules from "MarkupRules" /* 6894 */;
 import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6902 */;
 import PlatformMarkupRules from "PlatformMarkupRules" /* 6919 */;
-import StaticMentionRoutes from "StaticMentionRoutes" /* 8780 */;
+import StaticMentionRoutes from "StaticMentionRoutes" /* 8781 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup_v2/native/transformNativeMarkupMention.tsx");

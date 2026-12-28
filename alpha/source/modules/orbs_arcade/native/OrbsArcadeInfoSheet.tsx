@@ -1,15 +1,15 @@
-// Module ID: 17659
-// Function ID: 17660
+// Module ID: 17667
+// Function ID: 17668
 // Name: OrbsArcadeInfoSheet
-// Dependencies: [19, 17631, 21, 504, 11007, 17660, 1114, 17650, 17640, 2]
+// Dependencies: [19, 17639, 21, 504, 11008, 17668, 1114, 17658, 17648, 2]
 // Exports: default
 
-// Module 17659 (OrbsArcadeInfoSheet)
+// Module 17667 (OrbsArcadeInfoSheet)
 import Fragment from "Fragment" /* 21 */;
-import OrbsArcadeSheetActionsDefault from "OrbsArcadeSheetActions" /* 17650 */;
-import OrbsArcadeGameGraphicDefault from "OrbsArcadeGameGraphic" /* 17660 */;
+import OrbsArcadeSheetActionsDefault from "OrbsArcadeSheetActions" /* 17658 */;
+import OrbsArcadeGameGraphicDefault from "OrbsArcadeGameGraphic" /* 17668 */;
 import react from "react" /* 19 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17631 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17639 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -26,9 +26,9 @@ export default function OrbsArcadeInfoSheet(gameId) {
   const stateFromStores = obj.useStateFromStores(items, () => OrbsArcadeStore.getGame(gameId), items1);
   let tmp5Result2 = null;
   if (null != stateFromStores) {
-    const PromoSheet = tmp(11007).PromoSheet;
+    const PromoSheet = tmp(11008).PromoSheet;
     let tmp5Result;
-    const tmpResult = gameId(17660);
+    const tmpResult = gameId(17668);
     if (tmpResult.hasOrbsArcadeGameGraphic(stateFromStores)) {
       const obj2 = { game: stateFromStores };
       tmp5Result = tmp5(OrbsArcadeGameGraphicDefault, obj2);
@@ -36,7 +36,7 @@ export default function OrbsArcadeInfoSheet(gameId) {
     const obj3 = { gradientColor: "blue", illustration: tmp5Result, title: intl.string(gameId(1114).t["3AT3DL"]), description: intl2.string(gameId(1114).t.GSj8gp), actions: null };
     intl = tmp(1114).intl;
     intl2 = tmp(1114).intl;
-    ({ game: stateFromStores, sheetKey: "OrbsArcadeInfoSheet", location: gameId(17640).OrbsArcadeCtaLocation.INFO_SHEET, surface, secondaryAction: gameId(17650).OrbsArcadeSheetSecondaryAction.CLOSE, direction: "vertical" });
+    ({ game: stateFromStores, sheetKey: "OrbsArcadeInfoSheet", location: gameId(17648).OrbsArcadeCtaLocation.INFO_SHEET, surface, secondaryAction: gameId(17658).OrbsArcadeSheetSecondaryAction.CLOSE, direction: "vertical" });
     OrbsArcadeSheetActionsDefault;
     tmp5Result2 = tmp5(PromoSheet, obj3);
   }

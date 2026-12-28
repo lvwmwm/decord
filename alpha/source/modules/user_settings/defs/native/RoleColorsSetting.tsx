@@ -1,17 +1,17 @@
-// Module ID: 17961
-// Function ID: 17962
+// Module ID: 17969
+// Function ID: 17970
 // Name: RoleColorsSetting
-// Dependencies: [19, 5399, 8660, 504, 16832, 1114, 12313, 2]
+// Dependencies: [19, 5399, 8661, 504, 16840, 1114, 12315, 2]
 // Exports: onRoleColorSettingValueChange, useRoleColorSettingOptions, useRoleColorSettingValue
 
-// Module 17961 (RoleColorsSetting)
+// Module 17969 (RoleColorsSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl4 from "intl" /* 1114 */;
-import SettingsConstants from "SettingsConstants" /* 8660 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16832 */;
+import SettingsConstants from "SettingsConstants" /* 8661 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16840 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import SettingBuilders from "SettingBuilders" /* 12313 */;
+import SettingBuilders from "SettingBuilders" /* 12315 */;
 import size from "module_2" /* 2 */;
 
 function useRoleColorSettingValue() {

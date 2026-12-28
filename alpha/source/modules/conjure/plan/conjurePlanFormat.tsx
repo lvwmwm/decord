@@ -1,13 +1,13 @@
-// Module ID: 19766
-// Function ID: 19767
+// Module ID: 19771
+// Function ID: 19772
 // Name: conjurePlanFormat
-// Dependencies: [1071, 19767, 2126, 2]
+// Dependencies: [1071, 19772, 2126, 2]
 // Exports: conjurePlanCommandPrefix, conjurePlanPermissionFlag, conjurePlanPermissionLabel, formatConjurePlanRequirementLabel
 
-// Module 19766 (conjurePlanFormat)
+// Module 19771 (conjurePlanFormat)
 import Constants from "Constants" /* 1071 */;
 import Server from "Server" /* 2126 */;
-import getGuildPermissionNameDefault from "getGuildPermissionName" /* 19767 */;
+import getGuildPermissionNameDefault from "getGuildPermissionName" /* 19772 */;
 import size from "module_2" /* 2 */;
 
 const Permissions = Constants.Permissions;

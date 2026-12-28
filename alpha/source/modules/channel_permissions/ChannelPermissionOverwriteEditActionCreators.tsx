@@ -1,15 +1,15 @@
-// Module ID: 20182
-// Function ID: 20183
+// Module ID: 20187
+// Function ID: 20188
 // Name: ChannelPermissionOverwriteEditActionCreators
-// Dependencies: [5, 5250, 20177, 572, 6116, 1114, 20178, 8193, 2]
+// Dependencies: [5, 5250, 20182, 572, 6116, 1114, 20183, 8194, 2]
 // Exports: updateChannelPermissionOverwrite
 
-// Module 20182 (ChannelPermissionOverwriteEditActionCreators)
+// Module 20187 (ChannelPermissionOverwriteEditActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1114 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import ChannelPermissionOverwriteEditStore2 from "ChannelPermissionOverwriteEditStore" /* 20177 */;
-import ChannelPermissionOverwriteEditUtils from "ChannelPermissionOverwriteEditUtils" /* 20178 */;
+import ChannelPermissionOverwriteEditStore2 from "ChannelPermissionOverwriteEditStore" /* 20182 */;
+import ChannelPermissionOverwriteEditUtils from "ChannelPermissionOverwriteEditUtils" /* 20183 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
@@ -364,7 +364,7 @@ obj = function _drainPendingEdits() {
                       readyEdits = c5.getReadyEdits(closure_0, pendingEdits);
                       if (0 === readyEdits.length) {
                         c7 = 3;
-                        const obj4 = { value: { v: "useEffect" }, done: true };
+                        const obj4 = { value: { v: "isArray" }, done: true };
                         return obj4;
                       } else {
                         mapped = readyEdits.map((editId) => {
@@ -411,7 +411,7 @@ obj = function _drainPendingEdits() {
                       return obj7;
                     } else {
                       c7 = 3;
-                      const obj8 = { value: { v: "useEffect" }, done: true };
+                      const obj8 = { value: { v: "isArray" }, done: true };
                       return obj8;
                     }
                   } else if (2 === c6) {

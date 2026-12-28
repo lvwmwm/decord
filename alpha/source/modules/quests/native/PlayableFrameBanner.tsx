@@ -1,10 +1,10 @@
-// Module ID: 20266
-// Function ID: 20267
+// Module ID: 20271
+// Function ID: 20272
 // Name: PlayableFrameBanner
-// Dependencies: [5, 32, 19, 17675, 1071, 21, 3, 575, 5398, 1637, 504, 10072, 6145, 1109, 572, 10061, 10074, 6278, 9948, 6274, 17589, 17588, 2]
+// Dependencies: [5, 32, 19, 17683, 1071, 21, 3, 575, 5398, 1637, 504, 10073, 6145, 1109, 572, 10062, 10075, 6278, 9949, 6274, 17597, 17596, 2]
 // Exports: default
 
-// Module 20266 (PlayableFrameBanner)
+// Module 20271 (PlayableFrameBanner)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -12,11 +12,11 @@ import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import QuestTypes from "QuestTypes" /* 6274 */;
-import PlayableTypes from "PlayableTypes" /* 10061 */;
+import PlayableTypes from "PlayableTypes" /* 10062 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import PlayableStore from "PlayableStore" /* 17675 */;
+import PlayableStore from "PlayableStore" /* 17683 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 

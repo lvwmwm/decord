@@ -1,10 +1,10 @@
-// Module ID: 18765
-// Function ID: 18766
+// Module ID: 18773
+// Function ID: 18774
 // Name: useGuildsRouteGuildId
 // Dependencies: [1510, 2]
 // Exports: default, useGuildsRouteGuildAndChannelId
 
-// Module 18765 (useGuildsRouteGuildId)
+// Module 18773 (useGuildsRouteGuildId)
 import Link from "Link" /* 1510 */;
 import size from "module_2" /* 2 */;
 

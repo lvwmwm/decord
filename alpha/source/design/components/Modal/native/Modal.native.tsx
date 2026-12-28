@@ -1,10 +1,10 @@
-// Module ID: 12629
-// Function ID: 12630
+// Module ID: 12631
+// Function ID: 12632
 // Name: Modal
 // Dependencies: [19, 21, 1637, 7050, 7536, 7534, 2]
 // Exports: Modal
 
-// Module 12629 (Modal)
+// Module 12631 (Modal)
 import Fragment from "Fragment" /* 21 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import NavigatorHeader from "NavigatorHeader" /* 7050 */;

@@ -1,10 +1,10 @@
-// Module ID: 18878
-// Function ID: 18879
+// Module ID: 18886
+// Function ID: 18887
 // Name: useStickyServerHeaderSubtitle
 // Dependencies: [5766, 1071, 504, 2]
 // Exports: default
 
-// Module 18878 (useStickyServerHeaderSubtitle)
+// Module 18886 (useStickyServerHeaderSubtitle)
 import Constants from "Constants" /* 1071 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5766 */;
 import size from "module_2" /* 2 */;

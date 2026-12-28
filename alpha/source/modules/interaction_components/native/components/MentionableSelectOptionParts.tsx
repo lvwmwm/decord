@@ -1,10 +1,10 @@
-// Module ID: 11260
-// Function ID: 11261
+// Module ID: 11261
+// Function ID: 11262
 // Name: MentionableSelectOptionParts
-// Dependencies: [19, 17, 5305, 5786, 1392, 1071, 21, 5398, 575, 6346, 1189, 7867, 7885, 9431, 9496, 5925, 11261, 1114, 2]
+// Dependencies: [19, 17, 5305, 5786, 1392, 1071, 21, 5398, 575, 6346, 1189, 7867, 7885, 9432, 9497, 5925, 11262, 1114, 2]
 // Exports: mentionableOptionAccessibilityLabel, renderMentionableOptionDescription, renderMentionableOptionIcon, renderMentionableOptionSuffix
 
-// Module 11260 (MentionableSelectOptionParts)
+// Module 11261 (MentionableSelectOptionParts)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -13,8 +13,8 @@ import Text_Text from "Text/Text" /* 5925 */;
 import InteractionComponentTypes from "InteractionComponentTypes" /* 6346 */;
 import RoleIconUtils from "RoleIconUtils" /* 7867 */;
 import RoleIconDefault from "RoleIcon" /* 7885 */;
-import DiscordTagDefault from "DiscordTag" /* 9496 */;
-import UserIcon from "UserIcon" /* 11261 */;
+import DiscordTagDefault from "DiscordTag" /* 9497 */;
+import UserIcon from "UserIcon" /* 11262 */;
 import react from "react" /* 19 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import PresenceStore from "PresenceStore" /* 5786 */;
@@ -89,7 +89,7 @@ export function renderMentionableOptionIcon(type, guild, guildId) {
           }
         }
         let colorString;
-        const ShieldUserIcon = tmp(9431).ShieldUserIcon;
+        const ShieldUserIcon = tmp(9432).ShieldUserIcon;
         const tmp8 = metroImportAll;
         if (role != null) {
           colorString = role.colorString;

@@ -1,26 +1,27 @@
 // Module ID: 16760
 // Function ID: 16761
-// Dependencies: [16749, 16724]
+// Dependencies: [16758, 16732]
 
 // Module 16760
-import _mod16724 from "module_16724" /* 16724 */;
-import module_16749 from "module_16749" /* 16749 */;
+import _mod16732 from "module_16732" /* 16732 */;
+import _mod16758 from "module_16758" /* 16758 */;
 
-let _moduleResult = module_16749(_mod16724.document);
-if (_moduleResult) {
-  const _module1 = module_16749;
-  _moduleResult = _module1(_mod16724.document.createElement);
-}
-let c2 = _moduleResult;
 
-export default (arg0) => {
-  let element;
-  const tmp = c2;
-  if (tmp) {
-    const _document = _mod16724.document;
-    element = _document.createElement(arg0);
+export default function(arg0, arg1) {
+  let tmp3;
+  if (arguments.length < 2) {
+    const tmp7 = _mod16732[arg0];
+    let tmp8;
+    if (_mod16758(tmp7)) {
+      tmp8 = tmp7;
+    }
+    tmp3 = tmp8;
   } else {
-    element = {};
+    tmp3 = _mod16732[arg0];
+    const tmp = require;
+    if (tmp3) {
+      tmp3 = tmp(16732)[arg0][arg1];
+    }
   }
-  return element;
+  return tmp3;
 };

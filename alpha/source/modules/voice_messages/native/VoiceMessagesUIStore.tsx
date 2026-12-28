@@ -1,14 +1,14 @@
-// Module ID: 13456
-// Function ID: 13457
+// Module ID: 13458
+// Function ID: 13459
 // Name: VoiceMessagesUIStore
-// Dependencies: [13457, 560, 1662, 1266, 5936, 5942, 2]
+// Dependencies: [13459, 560, 1662, 1266, 5936, 5942, 2]
 // Exports: addVoiceMessageWave, hideVoiceMessagesTooltip, resetVoiceMessageState, setIsUsingHoldGesture, setIsVoiceMessageButtonMounted, setSavedVoiceMessageUploadData, setShowRecordingOverlay, setVoiceMessageAnimationState, setVoiceMessageRecordingId, setVoiceMessageRecordingState, setVoiceMessageStartTimeMillis, showVoiceMessagesTooltip
 
-// Module 13456 (VoiceMessagesUIStore)
+// Module 13458 (VoiceMessagesUIStore)
 import react_native from "react-native" /* 1266 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import spring_spring from "spring/spring" /* 5936 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 13457 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 13459 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ let c3;
 let obj = module_560.create(() => {
   let items;
   let obj2;
-  obj = { voiceMessageAnimationState: obj2.makeMutable(items), recordingStatus: null, recordingId: null, currWaveHeight: "formatToPlainString", showRecordingOverlay: "t", startTimeMillis: 0, waveform: [], waveformVersion: "String", showVoiceMessagesTooltip: "2026-06-quest-home-layout-visual-tweaks", savedVoiceMessageUploadData: "user", isVoiceMessageButtonMounted: null, isUsingHoldGesture: null };
+  obj = { voiceMessageAnimationState: obj2.makeMutable(items), recordingStatus: null, recordingId: null, currWaveHeight: "formatToPlainString", showRecordingOverlay: "t", startTimeMillis: 0, waveform: [], waveformVersion: "String", showVoiceMessagesTooltip: "(function ChannelCallModalTsx1(){let[width]=this.__closure;return[0,-width];})", savedVoiceMessageUploadData: "(function ChannelCallModalTsx2(){let[scheduleOnRN,dismissKeyboard]=this.__closure;scheduleOnRN(dismissKeyboard);})", isVoiceMessageButtonMounted: "(function ChannelCallModalTsx3(){let[voiceChatDrawerStoreState]=this.__closure;return voiceChatDrawerStoreState;})", isUsingHoldGesture: "(function ChannelCallModalTsx4(){let[translateX,width]=this.__closure;translateX.set(-width);})" };
   items = [, ];
   ({ SENDING: arr[0], SENDING: arr[1] } = React2);
   obj2 = _mod1662;

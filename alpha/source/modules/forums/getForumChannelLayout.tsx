@@ -1,12 +1,12 @@
-// Module ID: 8461
-// Function ID: 8462
+// Module ID: 8462
+// Function ID: 8463
 // Name: getForumChannelLayout
-// Dependencies: [8462, 5259, 2]
+// Dependencies: [8463, 5259, 2]
 // Exports: default
 
-// Module 8461 (getForumChannelLayout)
+// Module 8462 (getForumChannelLayout)
 import ForumLayout from "ForumLayout" /* 5259 */;
-import GameInvitesListViewExperiment from "GameInvitesListViewExperiment" /* 8462 */;
+import GameInvitesListViewExperiment from "GameInvitesListViewExperiment" /* 8463 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/forums/getForumChannelLayout.tsx");

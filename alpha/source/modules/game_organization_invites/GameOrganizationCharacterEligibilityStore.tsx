@@ -1,12 +1,12 @@
-// Module ID: 12642
-// Function ID: 12643
+// Module ID: 12644
+// Function ID: 12645
 // Name: GameOrganizationCharacterEligibilityStore
-// Dependencies: [12016, 504, 572, 2]
+// Dependencies: [12017, 504, 572, 2]
 
-// Module 12642 (GameOrganizationCharacterEligibilityStore)
+// Module 12644 (GameOrganizationCharacterEligibilityStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import fromServerGameOrganization from "fromServerGameOrganization" /* 12016 */;
+import fromServerGameOrganization from "fromServerGameOrganization" /* 12017 */;
 import size from "module_2" /* 2 */;
 
 let map = new Map();

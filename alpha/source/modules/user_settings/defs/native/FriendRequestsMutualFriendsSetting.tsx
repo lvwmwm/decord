@@ -1,18 +1,18 @@
-// Module ID: 17499
-// Function ID: 17500
+// Module ID: 17507
+// Function ID: 17508
 // Name: FriendRequestsMutualFriendsSetting
-// Dependencies: [19, 8660, 1071, 17335, 5226, 7530, 1410, 12313, 1114, 2]
+// Dependencies: [19, 8661, 1071, 17343, 5226, 7530, 1410, 12315, 1114, 2]
 
-// Module 17499 (FriendRequestsMutualFriendsSetting)
+// Module 17507 (FriendRequestsMutualFriendsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import FlagUtilsAll from "FlagUtils" /* 1410 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7530 */;
-import SettingsConstants from "SettingsConstants" /* 8660 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17335 */;
+import SettingsConstants from "SettingsConstants" /* 8661 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17343 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 12313 */;
+import SettingBuilders from "SettingBuilders" /* 12315 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

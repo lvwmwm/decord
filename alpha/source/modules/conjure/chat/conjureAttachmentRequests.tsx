@@ -1,11 +1,11 @@
-// Module ID: 11186
-// Function ID: 11187
+// Module ID: 11187
+// Function ID: 11188
 // Name: conjureAttachmentRequests
-// Dependencies: [5, 11170, 11171, 2]
+// Dependencies: [5, 11171, 11172, 2]
 // Exports: deleteStagedAttachment, importAttachmentFromUrl, isAttachmentAvailable, listStoredAttachments, uploadAttachment
 
-// Module 11186 (conjureAttachmentRequests)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 11170 */;
+// Module 11187 (conjureAttachmentRequests)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 11171 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -355,7 +355,7 @@ obj = function _getAttachmentUrl() {
             uRLSearchParams = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === c5) {
           if (arg0 === 1) {

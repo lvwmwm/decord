@@ -1,10 +1,10 @@
-// Module ID: 12027
-// Function ID: 12028
+// Module ID: 12028
+// Function ID: 12029
 // Name: useFavoritesGuildChannelActions
-// Dependencies: [5, 19, 502, 5311, 5596, 7821, 5601, 504, 11002, 11001, 2128, 2]
+// Dependencies: [5, 19, 502, 5311, 5596, 7821, 5601, 504, 11003, 11002, 2128, 2]
 // Exports: default
 
-// Module 12027 (useFavoritesGuildChannelActions)
+// Module 12028 (useFavoritesGuildChannelActions)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

@@ -1,9 +1,9 @@
-// Module ID: 16017
-// Function ID: 16018
+// Module ID: 16024
+// Function ID: 16025
 // Name: DatagramRecovery
 // Dependencies: [559, 2]
 
-// Module 16017 (DatagramRecovery)
+// Module 16024 (DatagramRecovery)
 import BackoffDefault from "Backoff" /* 559 */;
 import size from "module_2" /* 2 */;
 

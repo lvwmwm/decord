@@ -1,21 +1,21 @@
-// Module ID: 13137
-// Function ID: 13138
+// Module ID: 13139
+// Function ID: 13140
 // Name: CheckpointShareCardStats
-// Dependencies: [19, 17, 21, 5398, 575, 8392, 6121, 13136, 5925, 9724, 2031, 1419, 13138, 6961, 10998, 8100, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 8393, 6121, 13138, 5925, 9725, 2031, 1419, 13140, 6961, 10999, 8101, 2]
 // Exports: default
 
-// Module 13137 (CheckpointShareCardStats)
+// Module 13139 (CheckpointShareCardStats)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import react_nativeDefault from "react-native" /* 2031 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import ChatIcon from "ChatIcon" /* 6961 */;
-import GameControllerIcon from "GameControllerIcon" /* 8100 */;
-import UnknownGameIcon from "UnknownGameIcon" /* 8392 */;
-import ReactionIcon from "ReactionIcon" /* 9724 */;
-import ServerIcon from "ServerIcon" /* 10998 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 13138 */;
+import GameControllerIcon from "GameControllerIcon" /* 8101 */;
+import UnknownGameIcon from "UnknownGameIcon" /* 8393 */;
+import ReactionIcon from "ReactionIcon" /* 9725 */;
+import ServerIcon from "ServerIcon" /* 10999 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 13140 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

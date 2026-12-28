@@ -1,17 +1,17 @@
-// Module ID: 12891
-// Function ID: 12892
+// Module ID: 12893
+// Function ID: 12894
 // Name: authorizeCallback
-// Dependencies: [12846, 5973, 8086, 2128, 1384, 12892, 6145, 1091, 6113, 2]
+// Dependencies: [12848, 5973, 8087, 2128, 1384, 12894, 6145, 1091, 6113, 2]
 // Exports: default
 
-// Module 12891 (authorizeCallback)
+// Module 12893 (authorizeCallback)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import LinkingDefault from "Linking" /* 6113 */;
 import BrowserManager from "BrowserManager" /* 6145 */;
-import Constants from "Constants" /* 12846 */;
+import Constants from "Constants" /* 12848 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -43,13 +43,13 @@ export default function authorizeCallback(arg0) {
           if (null != pathname.match(re5)) {
             const obj3 = { application: tmp, guild: tmp2 };
             const tmp8Result4 = ModalActionCreatorsDefault;
-            tmp8Result4.pushLazy(asyncRequire(12892, dependencyMap.paths), obj3, _false);
+            tmp8Result4.pushLazy(asyncRequire(12894, dependencyMap.paths), obj3, _false);
           } else if (null != pathname.match(re6)) {
             if (!canceled) {
               const pushLazy = ModalActionCreatorsDefault.pushLazy;
               let str1;
               ModalActionCreatorsDefault;
-              const tmp19 = asyncRequire(8086, dependencyMap.paths);
+              const tmp19 = asyncRequire(8087, dependencyMap.paths);
               if (searchParams != null) {
                 const str2 = searchParams.get("error_description");
                 if (str2 != null) {
@@ -87,6 +87,6 @@ export default function authorizeCallback(arg0) {
     openURL(_location, EXTERNAL);
   } else if (!canceled) {
     const obj = ModalActionCreatorsDefault;
-    obj.pushLazy(asyncRequire(8086, dependencyMap.paths), undefined, React3);
+    obj.pushLazy(asyncRequire(8087, dependencyMap.paths), undefined, React3);
   }
 };

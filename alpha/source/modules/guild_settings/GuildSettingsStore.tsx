@@ -1,9 +1,9 @@
-// Module ID: 9448
-// Function ID: 9449
+// Module ID: 9449
+// Function ID: 9450
 // Name: GuildSettingsStore
-// Dependencies: [5263, 9417, 5253, 5268, 8166, 1411, 5262, 1392, 1071, 9449, 8734, 11, 9450, 1289, 572, 9451, 5271, 9452, 2178, 9453, 504, 12, 510, 2]
+// Dependencies: [5263, 9418, 5253, 5268, 8167, 1411, 5262, 1392, 1071, 9450, 8735, 11, 9451, 1289, 572, 9452, 5271, 9453, 2178, 9454, 504, 12, 510, 2]
 
-// Module 9448 (GuildSettingsStore)
+// Module 9449 (GuildSettingsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -15,18 +15,18 @@ import ChannelRecord from "ChannelRecord" /* 5253 */;
 import PlainRecord from "PlainRecord" /* 5263 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
-import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9449 */;
-import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9450 */;
-import GuildSettingsVanityURLActionCreators from "GuildSettingsVanityURLActionCreators" /* 9451 */;
-import getDefaultGuildSettingsSection from "getDefaultGuildSettingsSection" /* 9452 */;
-import GuildSettingsFetchActionCreators from "GuildSettingsFetchActionCreators" /* 9453 */;
-import GuildProfileStore from "GuildProfileStore" /* 9417 */;
-import InviteRecord from "InviteRecord" /* 8166 */;
+import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9450 */;
+import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9451 */;
+import GuildSettingsVanityURLActionCreators from "GuildSettingsVanityURLActionCreators" /* 9452 */;
+import getDefaultGuildSettingsSection from "getDefaultGuildSettingsSection" /* 9453 */;
+import GuildSettingsFetchActionCreators from "GuildSettingsFetchActionCreators" /* 9454 */;
+import GuildProfileStore from "GuildProfileStore" /* 9418 */;
+import InviteRecord from "InviteRecord" /* 8167 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
-import PublicGuildsConstants from "PublicGuildsConstants" /* 8734 */;
+import PublicGuildsConstants from "PublicGuildsConstants" /* 8735 */;
 import size from "module_2" /* 2 */;
 
 let c11, c12, c53, closure_57, closure_9, defaultGuildSettingsSection, map;

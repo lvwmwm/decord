@@ -1,32 +1,32 @@
-// Module ID: 20576
-// Function ID: 20577
+// Module ID: 20581
+// Function ID: 20582
 // Name: VoicePanelControls
-// Dependencies: [32, 19, 17, 5578, 12117, 12120, 12115, 1071, 21, 5398, 575, 1634, 20577, 9364, 12116, 1662, 20484, 5916, 5836, 7189, 19230, 1715, 12123, 13733, 5908, 13494, 10150, 20578, 20465, 20579, 5431, 20583, 20585, 6875, 20588, 5936, 19305, 20613, 19293, 1266, 20614, 20615, 1109, 1637, 1503, 13547, 12155, 20584, 9113, 13567, 20616, 20554, 20587, 20617, 2]
+// Dependencies: [32, 19, 17, 5578, 12119, 12122, 12117, 1071, 21, 5398, 575, 1634, 20582, 9365, 12118, 1662, 20489, 5916, 5836, 7189, 19238, 1715, 12125, 13735, 5908, 13496, 10151, 20583, 20470, 20584, 5431, 20588, 20590, 6875, 20593, 5936, 19313, 20618, 19301, 1266, 20619, 20620, 1109, 1637, 1503, 13549, 12157, 20589, 9114, 13569, 20621, 20559, 20592, 20622, 2]
 
-// Module 20576 (VoicePanelControls)
+// Module 20581 (VoicePanelControls)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import native from "native" /* 5431 */;
 import spring_spring from "spring/spring" /* 5936 */;
 import useRefValueDefault from "useRefValue" /* 6875 */;
-import native2 from "native" /* 9364 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12116 */;
-import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 19230 */;
-import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20465 */;
-import useControlsLockDefault from "useControlsLock" /* 20484 */;
-import useDrawerToggleDefault from "useDrawerToggle" /* 20577 */;
-import useConsoleConnectingInfoDefault from "useConsoleConnectingInfo" /* 20579 */;
-import VoicePanelFloatingCTAContainer from "VoicePanelFloatingCTAContainer" /* 20583 */;
-import VoicePanelConsoleStatus from "VoicePanelConsoleStatus" /* 20585 */;
-import useControlsButtonsDefault from "useControlsButtons" /* 20588 */;
+import native2 from "native" /* 9365 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12118 */;
+import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 19238 */;
+import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20470 */;
+import useControlsLockDefault from "useControlsLock" /* 20489 */;
+import useDrawerToggleDefault from "useDrawerToggle" /* 20582 */;
+import useConsoleConnectingInfoDefault from "useConsoleConnectingInfo" /* 20584 */;
+import VoicePanelFloatingCTAContainer from "VoicePanelFloatingCTAContainer" /* 20588 */;
+import VoicePanelConsoleStatus from "VoicePanelConsoleStatus" /* 20590 */;
+import useControlsButtonsDefault from "useControlsButtons" /* 20593 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12117 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 12120 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12115 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12119 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 12122 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12117 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

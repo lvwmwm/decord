@@ -1,20 +1,20 @@
-// Module ID: 17421
-// Function ID: 17422
+// Module ID: 17429
+// Function ID: 17430
 // Name: FamilyCenterActivitySection
-// Dependencies: [32, 19, 17, 8519, 21, 5398, 575, 13087, 8582, 8585, 17416, 5925, 6115, 1114, 2935, 13083, 17422, 7031, 2]
+// Dependencies: [32, 19, 17, 8520, 21, 5398, 575, 13089, 8583, 8586, 17424, 5925, 6115, 1114, 2935, 13085, 17430, 7031, 2]
 // Exports: default
 
-// Module 17421 (FamilyCenterActivitySection)
+// Module 17429 (FamilyCenterActivitySection)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import useSubscriptionParentalConsentEnabledDefault from "useSubscriptionParentalConsentEnabled" /* 8582 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8585 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 13087 */;
-import useFamilyCenterActivities from "useFamilyCenterActivities" /* 17416 */;
+import useSubscriptionParentalConsentEnabledDefault from "useSubscriptionParentalConsentEnabled" /* 8583 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8586 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 13089 */;
+import useFamilyCenterActivities from "useFamilyCenterActivities" /* 17424 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8519 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8520 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -103,9 +103,9 @@ export default function FamilyCenterActivitySection(displayType) {
   let tmp20Result;
   displayType = displayType.displayType;
   const tmp = closure_13();
-  let obj = displayType(17416);
+  let obj = displayType(17424);
   const actionsForDisplayType = obj.useActionsForDisplayType(displayType);
-  const obj2 = displayType(17416);
+  const obj2 = displayType(17424);
   const actionTotalsForDisplayType = obj2.useActionTotalsForDisplayType(displayType);
   const callback = react.useCallback(() => {
     const presentFailedToast = displayType(closure_2[12]).presentFailedToast;
@@ -113,7 +113,7 @@ export default function FamilyCenterActivitySection(displayType) {
     const intl = displayType(closure_2[13]).intl;
     presentFailedToast(intl.string(loadMore(closure_2[14]).Wu8BK2));
   }, []);
-  const obj3 = displayType(13083);
+  const obj3 = displayType(13085);
   const familyCenterActions = obj3.useFamilyCenterActions({ onError: callback });
   const loadMore = familyCenterActions.loadMore;
   const isMoreLoading = familyCenterActions.isMoreLoading;

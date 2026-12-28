@@ -1,8 +1,8 @@
-// Module ID: 8121
-// Function ID: 8122
+// Module ID: 8122
+// Function ID: 8123
 // Dependencies: [2]
 
-// Module 8121
+// Module 8122
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/connections/console_setup_confirmation.png.js");

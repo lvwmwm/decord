@@ -1,16 +1,16 @@
-// Module ID: 20422
-// Function ID: 20423
+// Module ID: 20427
+// Function ID: 20428
 // Name: conjureAppPictureInPictureActions
-// Dependencies: [5579, 5580, 1114, 4499, 15164, 19918, 14281, 14282, 14284, 7874, 14315, 2]
+// Dependencies: [5579, 5580, 1114, 4499, 15172, 19924, 14283, 7106, 14287, 7874, 14319, 2]
 // Exports: showConjureAppPictureInPictureActions
 
-// Module 20422 (conjureAppPictureInPictureActions)
+// Module 20427 (conjureAppPictureInPictureActions)
 import _modDef4499 from "module_4499" /* 4499 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
 import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7874 */;
-import closeFrameDefault from "closeFrame" /* 14284 */;
-import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 14315 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 19918 */;
+import closeFrameDefault from "closeFrame" /* 14287 */;
+import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 14319 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 19924 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import size from "module_2" /* 2 */;
 
@@ -18,7 +18,7 @@ const require = globalThis.__r;
 let _require;
 
 let tmp3;
-const getConjureAppSoundButtonDefault = tmp3(14281);
+const getConjureAppSoundButtonDefault = tmp3(14283);
 function getConjureAppPictureInPictureActions(id, appName, arg2) {
   let intl;
   let intl2;
@@ -42,7 +42,7 @@ function getConjureAppPictureInPictureActions(id, appName, arg2) {
   const push = items.push;
   const obj3 = {
     label: intl2.string(require("intl").t.VkMnR2),
-    IconComponent: require("DoorExitIcon").DoorExitIcon,
+    IconComponent: require("XSmallIcon").XSmallIcon,
     isDestructive: true,
     onPress() {
       return closeFrameDefault(id.id);

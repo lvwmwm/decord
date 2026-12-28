@@ -1,17 +1,17 @@
-// Module ID: 10644
-// Function ID: 10645
+// Module ID: 10645
+// Function ID: 10646
 // Name: openProfileSettings
-// Dependencies: [1392, 10645, 1071, 1081, 8901, 10646, 8443, 2]
+// Dependencies: [1392, 10646, 1071, 1081, 8902, 10647, 8444, 2]
 // Exports: openProfileSettings
 
-// Module 10644 (openProfileSettings)
+// Module 10645 (openProfileSettings)
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import openUserSettings from "openUserSettings" /* 8443 */;
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10646 */;
+import openUserSettings from "openUserSettings" /* 8444 */;
+import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10647 */;
 import UserStore from "UserStore" /* 1392 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10645 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8901 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10646 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8902 */;
 import size from "module_2" /* 2 */;
 
 const UserSettingsSections = Constants.UserSettingsSections;

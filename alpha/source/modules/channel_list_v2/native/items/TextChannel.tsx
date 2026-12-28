@@ -1,17 +1,18 @@
-// Module ID: 18971
-// Function ID: 18972
+// Module ID: 18979
+// Function ID: 18980
 // Name: TextChannel
-// Dependencies: [19, 17, 5249, 5303, 5250, 5330, 5577, 6265, 5962, 21, 5398, 575, 18864, 6965, 6920, 13800, 504, 6903, 8193, 18972, 5965, 1112, 10880, 18863, 11236, 14313, 18974, 11422, 6022, 9458, 5925, 6876, 13801, 9364, 18976, 18977, 2]
+// Dependencies: [19, 17, 5249, 5303, 5250, 5330, 5577, 6265, 5962, 21, 5398, 575, 18872, 6965, 6920, 13802, 504, 6903, 8194, 18980, 5965, 1112, 10881, 18871, 11237, 14317, 18982, 11423, 6022, 9459, 5925, 18984, 18985, 6876, 13803, 9365, 5547, 8276, 7106, 1114, 14284, 2]
 
-// Module 18971 (TextChannel)
+// Module 18979 (TextChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import RoutingSourcesDefault from "RoutingSources" /* 1112 */;
 import transitionToChannel2 from "transitionToChannel" /* 5965 */;
 import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6903 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8193 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10880 */;
-import preloadChannelAppFrame from "preloadChannelAppFrame" /* 18972 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10881 */;
+import closeAndExitAppChannelDefault from "closeAndExitAppChannel" /* 14284 */;
+import preloadChannelAppFrame from "preloadChannelAppFrame" /* 18980 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import GatedChannelStore from "GatedChannelStore" /* 5303 */;
@@ -24,6 +25,8 @@ import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
+const require = globalThis.__r;
+
 let closure_12;
 let closure_14;
 let map1;
@@ -33,13 +36,15 @@ const View = react_native.View;
 ({ jsx: map1, jsxs: closure_14 } = Fragment);
 let closure_15 = createStyles.createStyles((arg0, arg1) => {
   let num;
-  let obj5;
+  let obj7;
   let rect;
-  const obj = { container: { position: "relative", marginVertical: unpackModuleId, marginHorizontal: 8, borderRadius: nativeDefault.modules.mobile.CHANNEL_ITEM_RADIUS, flexGrow: 1 }, selected: { backgroundColor: nativeDefault.colors.MOBILE_CHANNEL_ITEM_BACKGROUND_SELECTED }, selectedBorder: rect, row: { padding: 8, flexDirection: "row", alignItems: "center" }, rowWithSubtitle: { flexGrow: 1, paddingVertical: 6 }, appSoundIcon: { marginStart: nativeDefault.space.PX_4 }, channelLabel: { flexDirection: "column", flex: 1 }, channelLabelText: obj5 };
+  const obj = { container: { position: "relative", marginVertical: unpackModuleId, marginHorizontal: 8, borderRadius: nativeDefault.modules.mobile.CHANNEL_ITEM_RADIUS, flexGrow: 1 }, selected: { backgroundColor: nativeDefault.colors.MOBILE_CHANNEL_ITEM_BACKGROUND_SELECTED }, selectedBorder: rect, row: { padding: 8, flexDirection: "row", alignItems: "center" }, rowWithSubtitle: { flexGrow: 1, paddingVertical: 6 }, containerWithClose: { flexDirection: "row", alignItems: "center" }, pressableWithClose: { flex: 1, borderRadius: nativeDefault.modules.mobile.CHANNEL_ITEM_RADIUS }, appCloseButton: { marginEnd: nativeDefault.space.PX_4 }, appSoundIcon: { marginStart: nativeDefault.space.PX_4 }, channelLabel: { flexDirection: "column", flex: 1 }, channelLabelText: obj7 };
   ({ position: "relative", marginVertical: unpackModuleId, marginHorizontal: 8, borderRadius: nativeDefault.modules.mobile.CHANNEL_ITEM_RADIUS, flexGrow: 1 });
   ({ backgroundColor: nativeDefault.colors.MOBILE_CHANNEL_ITEM_BACKGROUND_SELECTED });
   rect = { position: "absolute", top: 0, bottom: 0, left: 0, right: 0, borderRadius: nativeDefault.modules.mobile.CHANNEL_ITEM_RADIUS };
-  obj5 = { textAlign: "left", flex: 1, lineHeight, opacity: num };
+  ({ flex: 1, borderRadius: nativeDefault.modules.mobile.CHANNEL_ITEM_RADIUS });
+  ({ marginEnd: nativeDefault.space.PX_4 });
+  obj7 = { textAlign: "left", flex: 1, lineHeight, opacity: num };
   num = 1;
   ({ marginStart: nativeDefault.space.PX_4 });
   if (arg0) {
@@ -55,17 +60,24 @@ const memoResult = react.memo(function TextChannel(channel) {
   let WaveformSlashIcon;
   let channelIcon;
   let combined;
+  let combined1;
+  let frameId;
   let hasUnread;
   let isSubscriptionGated;
   let isSuggestedSection;
   let items10;
+  let items12;
+  let items13;
   let items6;
   let items7;
-  let items9;
   let mentionCount;
   let muted;
   let needSubscriptionToAccess;
   let num;
+  let obj13;
+  let obj15;
+  let obj18;
+  let obj20;
   let resolvedUnreadSetting;
   let runningLabel;
   let selected;
@@ -114,14 +126,13 @@ const memoResult = react.memo(function TextChannel(channel) {
   ({ hasUnread, mentionCount, isSubscriptionGated, needSubscriptionToAccess, resolvedUnreadSetting } = stateFromStoresObject);
   const items2 = [id, guild_id];
   const embeddedActivitiesCount = stateFromStoresObject.embeddedActivitiesCount;
-  const items3 = [id, isSuggestedSection];
   const callback = guild_id.useCallback(() => {
     const obj = ChannelActionCreatorsDefault;
     obj.preload(guild_id, id);
     const obj2 = preloadChannelAppFrame;
     const result = obj2.preloadChannelAppFrame(id);
   }, items2);
-  const items4 = [id];
+  const items3 = [id, isSuggestedSection];
   const callback1 = guild_id.useCallback(() => {
     let tmp4;
     const transitionToChannel = transitionToChannel2.transitionToChannel;
@@ -133,19 +144,16 @@ const memoResult = react.memo(function TextChannel(channel) {
     }
     transitionToChannel(tmp3, tmp4);
   }, items3);
-  let tmp8 = hasUnread;
+  const items4 = [id];
   const callback2 = guild_id.useCallback(() => {
     const obj = openChannelLongPressActionSheet;
     const result = obj.openChannelLongPressActionSheet(id);
   }, items4);
-  if (hasUnread) {
-    tmp8 = !muted;
-  }
   const tmp2Result = tmp2(tmp3[23]);
   const channelMode = tmp2Result.getChannelMode({ muted, selected, unread: tmp8, resolvedUnreadSetting, mentionCount, locked: false, channel });
   const tmp2Result8 = tmp2(tmp3[24]);
   const isActivitiesInTextEnabled = tmp2Result8.useIsActivitiesInTextEnabled(id);
-  ({ runningLabel, userMuted } = isSuggestedSection(tmp3[25])(channel));
+  ({ frameId, runningLabel, userMuted } = isSuggestedSection(tmp3[25])(channel));
   isSuggestedSection(tmp3[25])(channel);
   if (userMuted) {
     WaveformSlashIcon = tmp2(tmp3[26]).WaveformSlashIcon;
@@ -180,55 +188,107 @@ const memoResult = react.memo(function TextChannel(channel) {
   const tmp2Result12 = tmp2(tmp3[15]);
   const merged = Object.assign(tmp2Result12.useChannelNameTextProps(channelMode));
   const tmp23 = closure_13(Text, obj3);
-  const items5 = [, ];
-  const tmp11Result4 = isSuggestedSection(tmp3[31]);
-  items5[0] = closure_13(isSuggestedSection(tmp3[32]), { unread: tmp8, resolvedUnreadSetting });
-  const obj4 = { onPressIn: callback, onPress: callback1, onLongPress: callback2, style: items6, accessible: true, accessibilityRole: "button", accessibilityLabel: combined, accessibilityState: { selected }, children: items7 };
-  items6 = [tmp.container, ];
-  const AnimatedPressableHighlight = tmp2(tmp3[33]).AnimatedPressableHighlight;
-  items6[1] = channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED && tmp.selected;
-  combined = tmp11Result1Result;
-  channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED && tmp.selected;
-  if (null != runningLabel) {
-    const _HermesInternal = HermesInternal;
-    combined = "" + tmp11Result1Result + ", " + runningLabel;
-  }
-  let tmp21Result = channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED;
-  if (tmp21Result) {
-    const obj5 = { style: tmp.selectedBorder };
-    tmp21Result = tmp21(View, obj5);
-  }
-  items7 = [tmp21Result, ];
-  const items8 = [tmp.row, ];
-  const obj6 = { style: items8, children: items9 };
-  const tmp32 = null != subtitle && tmp.rowWithSubtitle;
-  items8[1] = tmp32;
-  items9 = [BaseChannelIconResult, , , ];
+  const items5 = [tmp.row, ];
+  const obj4 = { style: items5, children: items6 };
+  const tmp26 = null != subtitle && tmp.rowWithSubtitle;
+  items5[1] = tmp26;
+  items6 = [BaseChannelIconResult, , , ];
   let tmp24Result = tmp23;
   if (null != subtitle) {
-    const obj7 = { style: tmp.channelLabel, children: items10 };
-    items10 = [tmp23, ];
-    const obj8 = { experimental_useNativeText: true, lineClamp: 1, children: tmp2Result14.getChannelSubtitleData(subtitle).subtitle };
+    const obj5 = { style: tmp.channelLabel, children: items7 };
+    items7 = [tmp23, ];
+    const obj6 = { experimental_useNativeText: true, lineClamp: 1, children: tmp2Result14.getChannelSubtitleData(subtitle).subtitle };
     const Text2 = tmp2(tmp3[30]).Text;
     const tmp2Result13 = tmp2(tmp3[15]);
     const merged1 = Object.assign(tmp2Result13.getChannelSubtitleTextProps(channelMode));
-    tmp2Result14 = tmp2(tmp3[34]);
-    items10[1] = closure_13(Text2, obj8);
-    tmp24Result = tmp24(tmp31, obj7);
+    tmp2Result14 = tmp2(tmp3[31]);
+    items7[1] = closure_13(Text2, obj6);
+    tmp24Result = tmp24(tmp25, obj5);
   }
-  items9[1] = tmp24Result;
-  let tmp21Result2 = null;
+  items6[1] = tmp24Result;
+  let tmp21Result = null;
   if (null != WaveformSlashIcon) {
     const colors = tmp11(tmp3[11]).colors;
-    const obj9 = { size: "xs", color: userMuted ? colors.ICON_MUTED : colors.STATUS_POSITIVE, style: tmp.appSoundIcon };
-    tmp21Result2 = tmp21(WaveformSlashIcon, obj9);
+    const obj7 = { size: "xs", color: userMuted ? colors.ICON_MUTED : colors.ICON_FEEDBACK_POSITIVE, style: tmp.appSoundIcon };
+    tmp21Result = tmp21(WaveformSlashIcon, obj7);
   }
-  const obj10 = { children: items5 };
-  items9[2] = tmp21Result2;
-  items9[3] = closure_13(isSuggestedSection(tmp3[35]), { channel, isChannelSelected: selected, muted, isSubscriptionGated, needSubscriptionToAccess, enableActivities: isActivitiesInTextEnabled });
-  items7[1] = closure_14(View, obj6);
-  items5[1] = closure_14(AnimatedPressableHighlight, obj4);
-  return closure_14(tmp11Result4, obj10);
+  items6[2] = tmp21Result;
+  items6[3] = closure_13(isSuggestedSection(tmp3[32]), { channel, isChannelSelected: selected, muted, isSubscriptionGated, needSubscriptionToAccess, enableActivities: isActivitiesInTextEnabled });
+  const tmp24Result2 = closure_14(View, obj4);
+  const tmp11Result4 = isSuggestedSection(tmp3[33]);
+  if (null != frameId) {
+    const obj8 = { unread: hasUnread && !muted, resolvedUnreadSetting };
+    const items8 = [closure_13(isSuggestedSection(tmp3[34]), obj8), ];
+    const items9 = [, , ];
+    ({ container: arr10[0], containerWithClose: arr10[1] } = tmp);
+    const obj9 = { style: items9, children: items10 };
+    items9[2] = channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED && tmp.selected;
+    channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED && tmp.selected;
+    let tmp21Result3 = channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED;
+    if (tmp21Result3) {
+      const obj10 = { style: tmp.selectedBorder };
+      tmp21Result3 = tmp21(tmp25, obj10);
+    }
+    items10 = [tmp21Result3, , ];
+    const obj11 = { onPressIn: callback, onPress: callback1, onLongPress: callback2, style: tmp.pressableWithClose, accessible: true, accessibilityRole: "button", accessibilityLabel: combined, accessibilityState: obj13, children: tmp24Result2 };
+    combined = tmp11Result1Result;
+    const AnimatedPressableHighlight = tmp2(tmp3[35]).AnimatedPressableHighlight;
+    if (null != runningLabel) {
+      const _HermesInternal2 = HermesInternal;
+      combined = "" + tmp11Result1Result + ", " + runningLabel;
+    }
+    const obj12 = { children: items8 };
+    obj13 = { selected };
+    items10[1] = closure_13(AnimatedPressableHighlight, obj11);
+    const obj14 = { style: tmp.appCloseButton, children: closure_13(closure_16, obj15) };
+    obj15 = { channel, frameId };
+    items10[2] = closure_13(View, obj14);
+    items8[1] = closure_14(View, obj9);
+    obj20 = obj12;
+  } else {
+    const obj16 = { unread: hasUnread && !muted, resolvedUnreadSetting };
+    const items11 = [closure_13(isSuggestedSection(tmp3[34]), obj16), ];
+    const obj17 = { onPressIn: callback, onPress: callback1, onLongPress: callback2, style: items12, accessible: true, accessibilityRole: "button", accessibilityLabel: combined1, accessibilityState: obj18, children: items13 };
+    items12 = [tmp.container, ];
+    const AnimatedPressableHighlight2 = tmp2(tmp3[35]).AnimatedPressableHighlight;
+    items12[1] = channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED && tmp.selected;
+    combined1 = tmp11Result1Result;
+    channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED && tmp.selected;
+    if (null != runningLabel) {
+      const _HermesInternal = HermesInternal;
+      combined1 = "" + tmp11Result1Result + ", " + runningLabel;
+    }
+    obj18 = { selected };
+    let tmp21Result4 = channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED;
+    if (tmp21Result4) {
+      const obj19 = { style: tmp.selectedBorder };
+      tmp21Result4 = tmp21(tmp25, obj19);
+    }
+    obj20 = { children: items11 };
+    items13 = [tmp21Result4, tmp24Result2];
+    items11[1] = closure_14(AnimatedPressableHighlight2, obj17);
+  }
+  return closure_14(tmp11Result4, obj20);
+});
+let closure_16 = react.memo(function AppChannelListCloseButton(arg0) {
+  let frameId;
+  let intl;
+  ({ channel: require, frameId: importDefault } = arg0);
+  let isChatBesideChannelList;
+  isChatBesideChannelList = require("useChatLayout")().isChatBesideChannelList;
+  let obj = {
+    variant: "tertiary",
+    size: "sm",
+    icon: closure_13(require("XSmallIcon").XSmallIcon, { size: "sm" }),
+    accessibilityLabel: intl.string(require("intl").t.VkMnR2),
+    onPress() {
+      const obj = { frameId: importDefault, exitIfSelected: isChatBesideChannelList };
+      return closeAndExitAppChannelDefault(require, obj);
+    }
+  };
+  const IconButton = require("IconButton").IconButton;
+  intl = require("intl").intl;
+  return closure_13(IconButton, obj);
 });
 let result = size.fileFinishedImporting("modules/channel_list_v2/native/items/TextChannel.tsx");
 

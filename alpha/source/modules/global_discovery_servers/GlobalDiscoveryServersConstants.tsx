@@ -1,10 +1,10 @@
-// Module ID: 9449
-// Function ID: 9450
+// Module ID: 9450
+// Function ID: 9451
 // Name: GlobalDiscoveryServersConstants
 // Dependencies: [1088, 1114, 2]
 // Exports: getLanguageOptions
 
-// Module 9449 (GlobalDiscoveryServersConstants)
+// Module 9450 (GlobalDiscoveryServersConstants)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl2 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;

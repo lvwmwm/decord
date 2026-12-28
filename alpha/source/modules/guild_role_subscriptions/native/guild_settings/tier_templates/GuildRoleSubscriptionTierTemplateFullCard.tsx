@@ -1,17 +1,17 @@
-// Module ID: 21358
-// Function ID: 21359
+// Module ID: 21364
+// Function ID: 21365
 // Name: GuildRoleSubscriptionTierTemplateFullCard
-// Dependencies: [19, 17, 21, 5398, 575, 18865, 5925, 17858, 1637, 7818, 21359, 7161, 1114, 1189, 21360, 21361, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 18873, 5925, 17866, 1637, 7818, 21365, 7161, 1114, 1189, 21366, 21367, 2]
 // Exports: default
 
-// Module 21358 (GuildRoleSubscriptionTierTemplateFullCard)
+// Module 21364 (GuildRoleSubscriptionTierTemplateFullCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import GuildRoleSubscriptionCard from "GuildRoleSubscriptionCard" /* 17858 */;
-import GuildRoleSubscriptionGatedChannelIconDefault from "GuildRoleSubscriptionGatedChannelIcon" /* 18865 */;
-import GuildRoleSubscriptionTierTemplateUtils from "GuildRoleSubscriptionTierTemplateUtils" /* 21361 */;
+import GuildRoleSubscriptionCard from "GuildRoleSubscriptionCard" /* 17866 */;
+import GuildRoleSubscriptionGatedChannelIconDefault from "GuildRoleSubscriptionGatedChannelIcon" /* 18873 */;
+import GuildRoleSubscriptionTierTemplateUtils from "GuildRoleSubscriptionTierTemplateUtils" /* 21367 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

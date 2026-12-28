@@ -1,11 +1,11 @@
-// Module ID: 12254
-// Function ID: 12255
+// Module ID: 12256
+// Function ID: 12257
 // Name: useIsForumChannelSearchActive
-// Dependencies: [8454, 12255, 504, 2]
+// Dependencies: [8455, 12257, 504, 2]
 // Exports: useIsForumChannelSearchActive
 
-// Module 12254 (useIsForumChannelSearchActive)
-import ForumSearchStore from "ForumSearchStore" /* 8454 */;
+// Module 12256 (useIsForumChannelSearchActive)
+import ForumSearchStore from "ForumSearchStore" /* 8455 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

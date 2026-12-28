@@ -1,10 +1,10 @@
-// Module ID: 15987
-// Function ID: 15988
+// Module ID: 15994
+// Function ID: 15995
 // Name: ToastEntity
 // Dependencies: [19, 17, 21, 5398, 575, 5925, 6121, 2163, 2]
 // Exports: ToastEntity
 
-// Module 15987 (ToastEntity)
+// Module 15994 (ToastEntity)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

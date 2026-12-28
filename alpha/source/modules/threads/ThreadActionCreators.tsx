@@ -1,9 +1,9 @@
-// Module ID: 8448
-// Function ID: 8449
+// Module ID: 8449
+// Function ID: 8450
 // Name: ThreadActionCreators
-// Dependencies: [5, 5253, 502, 5250, 5330, 8449, 5332, 8475, 1071, 5256, 1289, 572, 5832, 1114, 5785, 8476, 8477, 8488, 8490, 8491, 1258, 5260, 2]
+// Dependencies: [5, 5253, 502, 5250, 5330, 8450, 5332, 8476, 1071, 5256, 1289, 572, 5832, 1114, 5785, 8477, 8478, 8489, 8491, 8492, 1258, 5260, 2]
 
-// Module 8448 (ThreadActionCreators)
+// Module 8449 (ThreadActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl11 from "intl" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
@@ -12,14 +12,14 @@ import ChannelRecord from "ChannelRecord" /* 5253 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
-import ArchivedThreadsStore2 from "ArchivedThreadsStore" /* 8449 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8476 */;
+import ArchivedThreadsStore2 from "ArchivedThreadsStore" /* 8450 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8477 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
-import ThreadSummaryStore from "ThreadSummaryStore" /* 8475 */;
+import ThreadSummaryStore from "ThreadSummaryStore" /* 8476 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -32,8 +32,8 @@ let closure_14;
 let closure_15;
 let map1;
 let tmp;
-const ApplicationCommandActionCreators = tmp(8477);
-const f96779 = (body) => {
+const ApplicationCommandActionCreators = tmp(8478);
+const f96869 = (body) => {
   const obj = DispatcherDefault;
   const obj2 = { type: "THREAD_UPDATE", channel: closure_4(body.body) };
   obj.dispatch(obj2);
@@ -56,7 +56,7 @@ function patchThread(id, body) {
   const patch = HTTP.patch;
   obj2 = require("HTTPUtils");
   const patchResult = patch(request);
-  return patchResult.then(f96779);
+  return patchResult.then(f96869);
 }
 function dispatchThreadMemberLocalUpdate(id, isJoining) {
   const obj = DispatcherDefault;
@@ -82,7 +82,7 @@ let obj = {
     const patch = HTTP.patch;
     obj3 = require("HTTPUtils");
     const patchResult = patch(request);
-    return patchResult.then(f96779);
+    return patchResult.then(f96869);
   },
   lockThread(channel) {
     let closure_0 = channel;
@@ -445,7 +445,7 @@ let obj = {
     const patch = HTTP.patch;
     obj3 = require("HTTPUtils");
     const patchResult = patch(request);
-    return patchResult.then(f96779);
+    return patchResult.then(f96869);
   },
   joinThread(channel, arg1) {
     let closure_0 = channel;

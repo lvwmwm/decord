@@ -1,65 +1,9 @@
 // Module ID: 16528
 // Function ID: 16529
-// Dependencies: [41, 42]
+// Dependencies: [16520]
 
 // Module 16528
-import _createClass from "_createClass" /* 42 */;
-import _classCallCheck from "_classCallCheck" /* 41 */;
+import _mod16520 from "module_16520" /* 16520 */;
 
-let map, map2, map3;
 
-class LRUCache {
-  constructor() {
-    _classCallCheck(this, LRUCache);
-    this.max = 1000;
-    this.map = new Map();
-    new Map();
-  }
-}
-const entry = {
-  key: "get",
-  value: function get(arg0) {
-    const self = this;
-    map = this.map;
-    const value = map.get(arg0);
-    let tmp2;
-    if (undefined !== value) {
-      map2 = self.map;
-      map2.delete(arg0);
-      map3 = self.map;
-      const result = map3.set(arg0, value);
-      tmp2 = value;
-    }
-    return tmp2;
-  }
-};
-const items = [
-  entry,
-  {
-    key: "delete",
-    value: function _delete(arg0) {
-      map = this.map;
-      return map.delete(arg0);
-    }
-  },
-  {
-    key: "set",
-    value: function set(arg0, arg1) {
-      const self = this;
-      if (!this.delete(arg0)) {
-        if (undefined !== arg1) {
-          if (self.map.size >= self.max) {
-            map = self.map;
-            const iter = map.keys();
-            self.delete(iter.next().value);
-          }
-          map2 = self.map;
-          const result = map2.set(arg0, arg1);
-        }
-      }
-      return self;
-    }
-  }
-];
-
-export default _createClass(LRUCache, items);
+export default (arg0, arg1, arg2) => 0 === _mod16520(arg0, arg1, arg2);

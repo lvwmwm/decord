@@ -1,10 +1,10 @@
-// Module ID: 19760
-// Function ID: 19761
+// Module ID: 19765
+// Function ID: 19766
 // Name: conjurePlanTags
 // Dependencies: [2]
 // Exports: planDeclaresSurface
 
-// Module 19760 (conjurePlanTags)
+// Module 19765 (conjurePlanTags)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/plan/conjurePlanTags.tsx");

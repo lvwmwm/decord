@@ -1,18 +1,18 @@
-// Module ID: 17174
-// Function ID: 17175
+// Module ID: 17182
+// Function ID: 17183
 // Name: UserProfilePremiumTryItOutSection
-// Dependencies: [19, 17, 21, 5398, 575, 7834, 17104, 10451, 10327, 17128, 1114, 6985, 17129, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 7834, 17112, 10452, 10328, 17136, 1114, 6985, 17137, 2]
 // Exports: default
 
-// Module 17174 (UserProfilePremiumTryItOutSection)
+// Module 17182 (UserProfilePremiumTryItOutSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10327 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10451 */;
-import usePremiumTryItOutPresetShuffleDefault from "usePremiumTryItOutPresetShuffle" /* 17104 */;
-import UserProfileUpsellCardV2Default from "UserProfileUpsellCardV2" /* 17128 */;
-import UserProfileTryItOutFieldsDefault from "UserProfileTryItOutFields" /* 17129 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10328 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10452 */;
+import usePremiumTryItOutPresetShuffleDefault from "usePremiumTryItOutPresetShuffle" /* 17112 */;
+import UserProfileUpsellCardV2Default from "UserProfileUpsellCardV2" /* 17136 */;
+import UserProfileTryItOutFieldsDefault from "UserProfileTryItOutFields" /* 17137 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

@@ -1,9 +1,9 @@
-// Module ID: 11678
-// Function ID: 11679
+// Module ID: 11679
+// Function ID: 11680
 // Name: StickerPickerListRowNativeComponent
 // Dependencies: [17, 106, 65, 2]
 
-// Module 11678 (StickerPickerListRowNativeComponent)
+// Module 11679 (StickerPickerListRowNativeComponent)
 import react_native from "react-native" /* 17 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;

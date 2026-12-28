@@ -1,22 +1,22 @@
-// Module ID: 9351
-// Function ID: 9352
+// Module ID: 9352
+// Function ID: 9353
 // Name: EditGuildEventRecurrenceModal
-// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 1637, 9346, 9342, 9352, 2027, 9353, 5939, 1114, 9360, 9355, 9361, 9362, 5925, 7534, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 1637, 9347, 9343, 9353, 2027, 9354, 5939, 1114, 9361, 9356, 9362, 9363, 5925, 7534, 2]
 // Exports: default
 
-// Module 9351 (EditGuildEventRecurrenceModal)
+// Module 9352 (EditGuildEventRecurrenceModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2027 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import useEventExceptionDefault from "useEventException" /* 9346 */;
-import LazyAPIPromiseDefault from "LazyAPIPromise" /* 9352 */;
-import saveGuildEventRecurrenceDefault from "saveGuildEventRecurrence" /* 9353 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9355 */;
-import EditGuildEventModalNavbarDefault from "EditGuildEventModalNavbar" /* 9360 */;
-import EditGuildEventStepContainerDefault from "EditGuildEventStepContainer" /* 9361 */;
-import GuildEventScheduleDefault from "GuildEventSchedule" /* 9362 */;
+import useEventExceptionDefault from "useEventException" /* 9347 */;
+import LazyAPIPromiseDefault from "LazyAPIPromise" /* 9353 */;
+import saveGuildEventRecurrenceDefault from "saveGuildEventRecurrence" /* 9354 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9356 */;
+import EditGuildEventModalNavbarDefault from "EditGuildEventModalNavbar" /* 9361 */;
+import EditGuildEventStepContainerDefault from "EditGuildEventStepContainer" /* 9362 */;
+import GuildEventScheduleDefault from "GuildEventSchedule" /* 9363 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -140,9 +140,9 @@ export default function EditGuildEventRecurrenceModal(guildEvent) {
   ({ left, right } = tmp2);
   let tmp3 = useEventExceptionDefault(recurrenceId, guildEvent.id);
   dependencyMap = tmp3;
-  obj = guildEvent(9342);
+  obj = guildEvent(9343);
   const baseScheduleForRecurrence = obj.getBaseScheduleForRecurrence(recurrenceId, guildEvent);
-  let obj2 = guildEvent(9342);
+  let obj2 = guildEvent(9343);
   const scheduleForRecurrenceWithException = obj2.getScheduleForRecurrenceWithException(baseScheduleForRecurrence, tmp3);
   [c5, c6] = _slicedToArray(react.useState(scheduleForRecurrenceWithException), 2);
   const tmp6 = _slicedToArray(react.useState(scheduleForRecurrenceWithException), 2);

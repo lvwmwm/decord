@@ -1,10 +1,10 @@
-// Module ID: 8275
-// Function ID: 8276
+// Module ID: 8276
+// Function ID: 8277
 // Name: IconButton
 // Dependencies: [19, 21, 5398, 575, 5947, 7027, 5925, 2]
 // Exports: IconButton
 
-// Module 8275 (IconButton)
+// Module 8276 (IconButton)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import Button_BaseButton from "Button/BaseButton" /* 5947 */;

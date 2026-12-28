@@ -1,20 +1,20 @@
-// Module ID: 18837
-// Function ID: 18838
+// Module ID: 18845
+// Function ID: 18846
 // Name: HappeningNowCardActiveChannel
-// Dependencies: [19, 17, 16131, 5250, 12957, 1392, 17925, 1071, 21, 5398, 504, 11, 1258, 12, 12965, 1259, 1100, 6022, 1114, 6920, 17926, 18831, 2]
+// Dependencies: [19, 17, 16138, 5250, 12959, 1392, 17933, 1071, 21, 5398, 504, 11, 1258, 12, 12967, 1259, 1100, 6022, 1114, 6920, 17934, 18839, 2]
 
-// Module 18837 (HappeningNowCardActiveChannel)
+// Module 18845 (HappeningNowCardActiveChannel)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import router_utils from "router_utils" /* 1100 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ActiveChannelsStore2 from "ActiveChannelsStore" /* 16131 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17925 */;
+import ActiveChannelsStore2 from "ActiveChannelsStore" /* 16138 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17933 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import TypingStore from "TypingStore" /* 12957 */;
+import TypingStore from "TypingStore" /* 12959 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;

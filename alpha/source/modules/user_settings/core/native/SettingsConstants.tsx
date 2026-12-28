@@ -1,9 +1,9 @@
-// Module ID: 8660
-// Function ID: 8661
+// Module ID: 8661
+// Function ID: 8662
 // Name: SettingsConstants
 // Dependencies: [2]
 
-// Module 8660 (SettingsConstants)
+// Module 8661 (SettingsConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/core/native/SettingsConstants.tsx");

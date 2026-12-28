@@ -1,17 +1,17 @@
-// Module ID: 20335
-// Function ID: 20336
+// Module ID: 20340
+// Function ID: 20341
 // Name: AccountLinkingCampaignActionCreators
-// Dependencies: [5, 1392, 20330, 7838, 16148, 1289, 572, 2]
+// Dependencies: [5, 1392, 20335, 7838, 16155, 1289, 572, 2]
 // Exports: dismissAccountLinkingCampaign, fetchAccountLinkingCampaignDetectableApps, fetchAccountLinkingCampaigns
 
-// Module 20335 (AccountLinkingCampaignActionCreators)
+// Module 20340 (AccountLinkingCampaignActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import ApplicationAccountLinkingConstants from "ApplicationAccountLinkingConstants" /* 7838 */;
-import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 16148 */;
+import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 16155 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;
-import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 20330 */;
+import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 20335 */;
 import size from "module_2" /* 2 */;
 
 let c7, c8, closure_4;
@@ -202,7 +202,7 @@ obj = function _fetchAccountLinkingCampaigns() {
             tmp33 = undefined;
             c7 = 1;
             c8 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === c7) {
           if (arg0 === 1) {

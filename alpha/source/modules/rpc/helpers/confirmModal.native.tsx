@@ -1,10 +1,10 @@
-// Module ID: 16885
-// Function ID: 16886
+// Module ID: 16893
+// Function ID: 16894
 // Name: confirmModal
 // Dependencies: [19, 21, 5847, 5851, 1114, 2]
 // Exports: openFrameConfirmModal
 
-// Module 16885 (confirmModal)
+// Module 16893 (confirmModal)
 import useAlertStore from "useAlertStore" /* 5847 */;
 import AlertModal2 from "AlertModal" /* 5851 */;
 import react from "react" /* 19 */;

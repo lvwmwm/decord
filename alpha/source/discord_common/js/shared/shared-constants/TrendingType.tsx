@@ -1,9 +1,9 @@
-// Module ID: 16282
-// Function ID: 16283
+// Module ID: 16290
+// Function ID: 16291
 // Name: TrendingType
 // Dependencies: [2]
 
-// Module 16282 (TrendingType)
+// Module 16290 (TrendingType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/TrendingType.tsx");

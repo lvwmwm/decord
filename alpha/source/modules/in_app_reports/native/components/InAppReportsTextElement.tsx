@@ -1,10 +1,10 @@
-// Module ID: 8588
-// Function ID: 8589
+// Module ID: 8589
+// Function ID: 8590
 // Name: InAppReportsTextElement
 // Dependencies: [19, 17, 21, 5398, 5958, 5925, 2]
 // Exports: default
 
-// Module 8588 (InAppReportsTextElement)
+// Module 8589 (InAppReportsTextElement)
 import react_native from "react-native" /* 17 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import CustomMarkupAll from "CustomMarkup" /* 5958 */;

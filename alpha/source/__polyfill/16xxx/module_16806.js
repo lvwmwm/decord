@@ -1,226 +1,537 @@
 // Module ID: 16806
 // Function ID: 16807
-// Dependencies: [41, 42, 16804]
+// Dependencies: [41, 42, 16807, 16808, 16815]
 
 // Module 16806
-import _createClass from "_createClass" /* 42 */;
-import _mod16804 from "module_16804" /* 16804 */;
+import _mod16807 from "module_16807" /* 16807 */;
+import implementation2 from "implementation" /* 16808 */;
+import any from "any" /* 16815 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
+import _createClass from "_createClass" /* 42 */;
 
-class URLSearchParamsImpl {
-  constructor(arg0, arg1, doNotStripQMark) {
-    let flag = doNotStripQMark.doNotStripQMark;
-    if (flag === undefined) {
-      flag = false;
-    }
-    const self = this;
-    _classCallCheck(this, URLSearchParamsImpl);
-    const first = arg1[0];
-    this._list = [];
-    this._url = null;
-    if (!flag) {
-      flag = typeof first !== "string";
-    }
-    if (!flag) {
-      flag = "?" !== first[0];
-    }
-    let substr = first;
-    if (!flag) {
-      substr = first.slice(1);
-    }
-    if (Array.isArray(substr)) {
-      const iter = substr[Symbol.iterator]();
-      const nextResult = iter.next();
-      while (iter !== undefined) {
-        let tmp12 = nextResult;
-        if (2 !== nextResult.length) {
-          let _TypeError = TypeError;
-          let self2 = this;
-          let str2 = "Failed to construct 'URLSearchParams': parameter 1 sequence's element does not contain exactly two elements.";
-          let self3 = this;
-          let typeError = new TypeError("Failed to construct 'URLSearchParams': parameter 1 sequence's element does not contain exactly two elements.");
-          throw typeError;
-        } else {
-          let _list = self._list;
-          let items = [, ];
-          [arr6[0], arr6[1]] = tmp12;
-          let arr = _list.push(items);
-          continue;
+const require = globalThis.__r;
+let _exports, _require;
+
+exports = {
+  _mixedIntoPredicates: [],
+  is(arg0) {
+    const tmp = arg0;
+    if (tmp) {
+      const obj = _mod16807;
+      if (obj.hasOwn(arg0, _mod16807.implSymbol)) {
+        if (arg0[_mod16807.implSymbol] instanceof implementation2.implementation) {
+          return true;
         }
       }
-    } else {
-      if (typeof substr === "object") {
-        const _Object2 = Object;
-        if (null === Object.getPrototypeOf(substr)) {
-          const _Object = Object;
-          const keys = Object.keys(substr);
-          for (const item10033 of keys) {
-            let _list1 = self._list;
-            let items1 = [item10033, substr[item10033]];
-            let arr2 = _list1.push(items1);
-            continue;
-          }
-        }
-      }
-      const obj = _mod16804;
-      self._list = obj.parseUrlencoded(substr);
-    }
-  }
-}
-const entry = {
-  key: "_updateSteps",
-  value: function _updateSteps() {
-    const self = this;
-    if (null !== this._url) {
-      const obj = _mod16804;
-      let serializeUrlencodedResult = obj.serializeUrlencoded(self._list);
-      if ("" === serializeUrlencodedResult) {
-        serializeUrlencodedResult = null;
-      }
-      self._url._url.query = serializeUrlencodedResult;
-    }
-  }
-};
-let items = [
-  entry,
-  {
-    key: "append",
-    value: function append(arg0, arg1) {
-      const _list = this._list;
-      const items = [arg0, arg1];
-      _list.push(items);
-      this._updateSteps();
-    }
-  },
-  {
-    key: "delete",
-    value: function _delete(arg0) {
-      let sum;
-      const self = this;
-      let num = 0;
-      if (0 < this._list.length) {
-        do {
-          if (self._list[num][0] === arg0) {
-            let _list = self._list;
-            let spliceResult = _list.splice(num, 1);
-            sum = num;
-          } else {
-            sum = num + 1;
-          }
-          num = sum;
-        } while (sum < self._list.length);
-      }
-      self._updateSteps();
-    }
-  },
-  {
-    key: "get",
-    value: function get(arg0) {
-      const _list = this._list;
-      for (const item10008 of _list) {
-        if (item10008[0] === arg0) {
-          let tmp2 = item10008[1];
-          obj.return();
-          return tmp2;
-        }
-      }
-      return null;
-    }
-  },
-  {
-    key: "getAll",
-    value: function getAll(arg0) {
-      const items = [];
-      const _list = this._list;
-      for (const item10009 of _list) {
-        if (item10009[0] === arg0) {
-          let arr = items.push(tmp[1]);
-        }
-        continue;
-      }
-      return items;
-    }
-  },
-  {
-    key: "has",
-    value: function has(arg0) {
-      const _list = this._list;
-      for (const item10007 of _list) {
-        if (item10007[0] === arg0) {
-          obj.return();
+      const _mixedIntoPredicates = module.exports._mixedIntoPredicates;
+      for (const item10025 of _mixedIntoPredicates) {
+        if (item10025(arg0)) {
+          obj2.return();
           let flag = true;
           return true;
         }
       }
-      return false;
     }
+    return false;
   },
-  {
-    key: "set",
-    value: function set(arg0, arg1) {
-      let sum;
-      const self = this;
-      let num = 0;
-      let flag = false;
-      let flag2 = false;
-      if (0 < this._list.length) {
-        do {
-          let flag3;
-          if (self._list[num][0] === arg0) {
-            let _list = self._list;
-            if (flag) {
-              let spliceResult = _list.splice(num, 1);
-              sum = num;
-              flag3 = flag;
-            } else {
-              _list[num][1] = arg1;
-              sum = num + 1;
-              flag3 = true;
-            }
-          } else {
-            sum = num + 1;
-            flag3 = flag;
+  isImpl(arg0) {
+    const tmp = arg0;
+    if (tmp) {
+      const tmp2 = require;
+      if (arg0 instanceof implementation2.implementation) {
+        return true;
+      } else {
+        const _mixedIntoPredicates = module.exports._mixedIntoPredicates;
+        const tmp2Result = tmp2(16807);
+        for (const item10018 of _mixedIntoPredicates) {
+          if (item10018(tmp2Result.wrapperForImpl(arg0))) {
+            obj2.return();
+            let flag = true;
+            return true;
           }
-          num = sum;
-          flag = flag3;
-          flag2 = flag3;
-        } while (sum < self._list.length);
+        }
       }
-      if (!flag2) {
-        const _list1 = self._list;
-        const items = [arg0, arg1];
-        _list1.push(items);
-      }
-      self._updateSteps();
+    }
+    return false;
+  },
+  convert(arg0) {
+    let obj = arg1;
+    if (arg1 === undefined) {
+      obj = {};
+    }
+    let str = obj.context;
+    if (str === undefined) {
+      str = "The provided value";
+    }
+    _exports = module.exports;
+    if (_exports.is(arg0)) {
+      const obj2 = _mod16807;
+      return obj2.implForWrapper(arg0);
+    } else {
+      const _TypeError = TypeError;
+      const _HermesInternal = HermesInternal;
+      const self = this;
+      const self2 = this;
+      const typeError = new TypeError("" + str + " is not of type 'URL'.");
+      throw typeError;
     }
   },
-  {
-    key: "sort",
-    value: function sort() {
-      const _list = this._list;
-      const mapped = _list.map((item, index) => ({ item, index }));
-      const sorted = mapped.sort((index, index2) => index.item[0] > index2.item[0] || index.index - index2.index);
-      this._list = sorted.map((item) => item.item);
-      this._updateSteps();
+  create(arg0, arg1, arg2) {
+    if (undefined === arg0[_mod16807.ctorRegistrySymbol]) {
+      const _Error2 = Error;
+      const self3 = this;
+      const self4 = this;
+      const error = new Error("Internal error: invalid global object");
+      throw error;
+    } else {
+      const _URL = arg0[_mod16807.ctorRegistrySymbol].URL;
+      if (undefined === _URL) {
+        const _Error = Error;
+        const self = this;
+        const self2 = this;
+        const error1 = new Error("Internal error: constructor URL is not installed on the passed global object");
+        throw error1;
+      } else {
+        const _Object = Object;
+        return obj.setup(Object.create(_URL.prototype), arg0, arg1, arg2);
+      }
     }
   },
-,
+  createImpl(arg0, arg1, arg2) {
+    let obj;
+    const obj2 = obj.create(arg0, arg1, arg2);
+    obj = _mod16807;
+    return obj.implForWrapper(obj2);
+  },
+  _internalSetup(arg0) {
 
-];
-const entry1 = {
-  key: Symbol.iterator,
-  value() {
-    const _list = this._list;
-    return _list[Symbol.iterator]();
+  },
+  setup(wrapper, arg1) {
+    let implementation;
+    let items = arg2;
+    if (arg2 === undefined) {
+      items = [];
+    }
+    let obj = arg3;
+    if (arg3 === undefined) {
+      obj = {};
+    }
+    obj.wrapper = wrapper;
+    obj._internalSetup(wrapper);
+    const obj2 = { value: implementation, configurable: true };
+    const implSymbol = _mod16807.implSymbol;
+    implementation = new implementation2.implementation(arg1, items, obj);
+    defineProperty(wrapper, implSymbol, obj2);
+    wrapper[_mod16807.implSymbol][_mod16807.wrapperSymbol] = wrapper;
+    if (implementation2.init) {
+      const tmp2Result = implementation2;
+      tmp2Result.init(wrapper[_mod16807.implSymbol], obj);
+    }
+    return wrapper;
+  },
+  install(arg0) {
+    let closure_0;
+    _require = arg0;
+    class URL {
+      constructor(arg0) {
+        _classCallCheck(this, URL);
+        if (arguments.length < 1) {
+          const _TypeError = TypeError;
+          const self = this;
+          const self2 = this;
+          const typeError = new TypeError("Failed to construct 'URL': 1 argument required, but only " + arguments.length + " present.");
+          throw typeError;
+        } else {
+          const items = [];
+          const first = arguments[0];
+          const obj2 = any;
+          items.push(obj2.USVString(first, { context: "Failed to construct 'URL': parameter 1" }));
+          const tmp14 = arguments[1];
+          let USVStringResult = tmp14;
+          const tmp11 = require;
+          if (undefined !== tmp14) {
+            const tmp11Result = tmp11(16815);
+            USVStringResult = tmp11Result.USVString(tmp14, { context: "Failed to construct 'URL': parameter 2" });
+          }
+          items.push(USVStringResult);
+          const _Object = Object;
+          return obj.setup(Object.create(this.constructor.prototype), closure_0, items);
+        }
+      }
+    }
+    const entry = {
+      key: "toJSON",
+      value: function toJSON() {
+        const self = this;
+        if (self) {
+          _exports = module.exports;
+          if (_exports.is(self)) {
+            const obj = self[closure_0(undefined, dependencyMap[2]).implSymbol];
+            return obj.toJSON();
+          }
+        }
+        const typeError = new TypeError("Illegal invocation");
+        throw typeError;
+      }
+    };
+    let items = [
+      entry,
+      {
+        key: "href",
+        get() {
+          const self = this;
+          if (self) {
+            _exports = module.exports;
+            if (_exports.is(self)) {
+              return self[closure_0(undefined, dependencyMap[2]).implSymbol].href;
+            }
+          }
+          const typeError = new TypeError("Illegal invocation");
+          throw typeError;
+        },
+        set(arg0) {
+          const self = this;
+          if (self) {
+            _exports = module.exports;
+            if (_exports.is(self)) {
+              const obj = closure_0(dependencyMap[4]);
+              self[closure_0(undefined, dependencyMap[2]).implSymbol].href = obj.USVString(arg0, { context: "Failed to set the 'href' property on 'URL': The provided value" });
+              obj.USVString(arg0, { context: "Failed to set the 'href' property on 'URL': The provided value" });
+            }
+          }
+          const typeError = new TypeError("Illegal invocation");
+          throw typeError;
+        }
+      },
+      {
+        key: "toString",
+        value: function toString() {
+          const self = this;
+          if (self) {
+            _exports = module.exports;
+            if (_exports.is(self)) {
+              return self[closure_0(undefined, dependencyMap[2]).implSymbol].href;
+            }
+          }
+          const typeError = new TypeError("Illegal invocation");
+          throw typeError;
+        }
+      },
+      {
+        key: "origin",
+        get() {
+          const self = this;
+          if (self) {
+            _exports = module.exports;
+            if (_exports.is(self)) {
+              return self[closure_0(undefined, dependencyMap[2]).implSymbol].origin;
+            }
+          }
+          const typeError = new TypeError("Illegal invocation");
+          throw typeError;
+        }
+      },
+      {
+        key: "protocol",
+        get() {
+          const self = this;
+          if (self) {
+            _exports = module.exports;
+            if (_exports.is(self)) {
+              return self[closure_0(undefined, dependencyMap[2]).implSymbol].protocol;
+            }
+          }
+          const typeError = new TypeError("Illegal invocation");
+          throw typeError;
+        },
+        set(arg0) {
+          const self = this;
+          if (self) {
+            _exports = module.exports;
+            if (_exports.is(self)) {
+              const obj = closure_0(dependencyMap[4]);
+              self[closure_0(undefined, dependencyMap[2]).implSymbol].protocol = obj.USVString(arg0, { context: "Failed to set the 'protocol' property on 'URL': The provided value" });
+              obj.USVString(arg0, { context: "Failed to set the 'protocol' property on 'URL': The provided value" });
+            }
+          }
+          const typeError = new TypeError("Illegal invocation");
+          throw typeError;
+        }
+      },
+      {
+        key: "username",
+        get() {
+          const self = this;
+          if (self) {
+            _exports = module.exports;
+            if (_exports.is(self)) {
+              return self[closure_0(undefined, dependencyMap[2]).implSymbol].username;
+            }
+          }
+          const typeError = new TypeError("Illegal invocation");
+          throw typeError;
+        },
+        set(arg0) {
+          const self = this;
+          if (self) {
+            _exports = module.exports;
+            if (_exports.is(self)) {
+              const obj = closure_0(dependencyMap[4]);
+              self[closure_0(undefined, dependencyMap[2]).implSymbol].username = obj.USVString(arg0, { context: "Failed to set the 'username' property on 'URL': The provided value" });
+              obj.USVString(arg0, { context: "Failed to set the 'username' property on 'URL': The provided value" });
+            }
+          }
+          const typeError = new TypeError("Illegal invocation");
+          throw typeError;
+        }
+      },
+      {
+        key: "password",
+        get() {
+          const self = this;
+          if (self) {
+            _exports = module.exports;
+            if (_exports.is(self)) {
+              return self[closure_0(undefined, dependencyMap[2]).implSymbol].password;
+            }
+          }
+          const typeError = new TypeError("Illegal invocation");
+          throw typeError;
+        },
+        set(arg0) {
+          const self = this;
+          if (self) {
+            _exports = module.exports;
+            if (_exports.is(self)) {
+              const obj = closure_0(dependencyMap[4]);
+              self[closure_0(undefined, dependencyMap[2]).implSymbol].password = obj.USVString(arg0, { context: "Failed to set the 'password' property on 'URL': The provided value" });
+              obj.USVString(arg0, { context: "Failed to set the 'password' property on 'URL': The provided value" });
+            }
+          }
+          const typeError = new TypeError("Illegal invocation");
+          throw typeError;
+        }
+      },
+      {
+        key: "host",
+        get() {
+          const self = this;
+          if (self) {
+            _exports = module.exports;
+            if (_exports.is(self)) {
+              return self[closure_0(undefined, dependencyMap[2]).implSymbol].host;
+            }
+          }
+          const typeError = new TypeError("Illegal invocation");
+          throw typeError;
+        },
+        set(arg0) {
+          const self = this;
+          if (self) {
+            _exports = module.exports;
+            if (_exports.is(self)) {
+              const obj = closure_0(dependencyMap[4]);
+              self[closure_0(undefined, dependencyMap[2]).implSymbol].host = obj.USVString(arg0, { context: "Failed to set the 'host' property on 'URL': The provided value" });
+              obj.USVString(arg0, { context: "Failed to set the 'host' property on 'URL': The provided value" });
+            }
+          }
+          const typeError = new TypeError("Illegal invocation");
+          throw typeError;
+        }
+      },
+      {
+        key: "hostname",
+        get() {
+          const self = this;
+          if (self) {
+            _exports = module.exports;
+            if (_exports.is(self)) {
+              return self[closure_0(undefined, dependencyMap[2]).implSymbol].hostname;
+            }
+          }
+          const typeError = new TypeError("Illegal invocation");
+          throw typeError;
+        },
+        set(arg0) {
+          const self = this;
+          if (self) {
+            _exports = module.exports;
+            if (_exports.is(self)) {
+              const obj = closure_0(dependencyMap[4]);
+              self[closure_0(undefined, dependencyMap[2]).implSymbol].hostname = obj.USVString(arg0, { context: "Failed to set the 'hostname' property on 'URL': The provided value" });
+              obj.USVString(arg0, { context: "Failed to set the 'hostname' property on 'URL': The provided value" });
+            }
+          }
+          const typeError = new TypeError("Illegal invocation");
+          throw typeError;
+        }
+      },
+      {
+        key: "port",
+        get() {
+          const self = this;
+          if (self) {
+            _exports = module.exports;
+            if (_exports.is(self)) {
+              return self[closure_0(undefined, dependencyMap[2]).implSymbol].port;
+            }
+          }
+          const typeError = new TypeError("Illegal invocation");
+          throw typeError;
+        },
+        set(arg0) {
+          const self = this;
+          if (self) {
+            _exports = module.exports;
+            if (_exports.is(self)) {
+              const obj = closure_0(dependencyMap[4]);
+              self[closure_0(undefined, dependencyMap[2]).implSymbol].port = obj.USVString(arg0, { context: "Failed to set the 'port' property on 'URL': The provided value" });
+              obj.USVString(arg0, { context: "Failed to set the 'port' property on 'URL': The provided value" });
+            }
+          }
+          const typeError = new TypeError("Illegal invocation");
+          throw typeError;
+        }
+      },
+      {
+        key: "pathname",
+        get() {
+          const self = this;
+          if (self) {
+            _exports = module.exports;
+            if (_exports.is(self)) {
+              return self[closure_0(undefined, dependencyMap[2]).implSymbol].pathname;
+            }
+          }
+          const typeError = new TypeError("Illegal invocation");
+          throw typeError;
+        },
+        set(arg0) {
+          const self = this;
+          if (self) {
+            _exports = module.exports;
+            if (_exports.is(self)) {
+              const obj = closure_0(dependencyMap[4]);
+              self[closure_0(undefined, dependencyMap[2]).implSymbol].pathname = obj.USVString(arg0, { context: "Failed to set the 'pathname' property on 'URL': The provided value" });
+              obj.USVString(arg0, { context: "Failed to set the 'pathname' property on 'URL': The provided value" });
+            }
+          }
+          const typeError = new TypeError("Illegal invocation");
+          throw typeError;
+        }
+      },
+      {
+        key: "search",
+        get() {
+          const self = this;
+          if (self) {
+            _exports = module.exports;
+            if (_exports.is(self)) {
+              return self[closure_0(undefined, dependencyMap[2]).implSymbol].search;
+            }
+          }
+          const typeError = new TypeError("Illegal invocation");
+          throw typeError;
+        },
+        set(arg0) {
+          const self = this;
+          if (self) {
+            _exports = module.exports;
+            if (_exports.is(self)) {
+              const obj = closure_0(dependencyMap[4]);
+              self[closure_0(undefined, dependencyMap[2]).implSymbol].search = obj.USVString(arg0, { context: "Failed to set the 'search' property on 'URL': The provided value" });
+              obj.USVString(arg0, { context: "Failed to set the 'search' property on 'URL': The provided value" });
+            }
+          }
+          const typeError = new TypeError("Illegal invocation");
+          throw typeError;
+        }
+      },
+      {
+        key: "searchParams",
+        get() {
+          let _self;
+          const self = this;
+          if (self) {
+            _exports = _exports.exports;
+            if (_exports.is(self)) {
+              let obj = self(closure_2[2]);
+              return obj.getSameObject(self, "searchParams", () => {
+                const obj = _self(dependencyMap[2]);
+                return obj.tryWrapperForImpl(self[_self(undefined, dependencyMap[2]).implSymbol].searchParams);
+              });
+            }
+          }
+          const typeError = new TypeError("Illegal invocation");
+          throw typeError;
+        }
+      },
+      {
+        key: "hash",
+        get() {
+          const self = this;
+          if (self) {
+            _exports = module.exports;
+            if (_exports.is(self)) {
+              return self[closure_0(undefined, dependencyMap[2]).implSymbol].hash;
+            }
+          }
+          const typeError = new TypeError("Illegal invocation");
+          throw typeError;
+        },
+        set(arg0) {
+          const self = this;
+          if (self) {
+            _exports = module.exports;
+            if (_exports.is(self)) {
+              const obj = closure_0(dependencyMap[4]);
+              self[closure_0(undefined, dependencyMap[2]).implSymbol].hash = obj.USVString(arg0, { context: "Failed to set the 'hash' property on 'URL': The provided value" });
+              obj.USVString(arg0, { context: "Failed to set the 'hash' property on 'URL': The provided value" });
+            }
+          }
+          const typeError = new TypeError("Illegal invocation");
+          throw typeError;
+        }
+      }
+    ];
+    const tmp = _createClass(URL, items);
+    const user = { toJSON: { enumerable: true }, href: { enumerable: true }, toString: { enumerable: true }, origin: { enumerable: true }, protocol: { enumerable: true }, username: { enumerable: true }, password: { enumerable: true }, host: { enumerable: true }, hostname: { enumerable: true }, port: { enumerable: true }, pathname: { enumerable: true }, search: { enumerable: true }, searchParams: { enumerable: true }, hash: { enumerable: true } };
+    user[Symbol.toStringTag] = { value: "URL", configurable: true };
+    Object.defineProperties(tmp.prototype, user);
+    if (undefined === arg0[require("module_16807").ctorRegistrySymbol]) {
+      let _Object = Object;
+      const ctorRegistrySymbol = tmp3(16807).ctorRegistrySymbol;
+      class URL {
+        constructor(arg0) {
+          _classCallCheck(this, URL);
+          if (arguments.length < 1) {
+            const _TypeError = TypeError;
+            const self = this;
+            const self2 = this;
+            const typeError = new TypeError("Failed to construct 'URL': 1 argument required, but only " + arguments.length + " present.");
+            throw typeError;
+          } else {
+            const items = [];
+            const first = arguments[0];
+            const obj2 = any;
+            items.push(obj2.USVString(first, { context: "Failed to construct 'URL': parameter 1" }));
+            const tmp14 = arguments[1];
+            let USVStringResult = tmp14;
+            const tmp11 = require;
+            if (undefined !== tmp14) {
+              const tmp11Result = tmp11(16815);
+              USVStringResult = tmp11Result.USVString(tmp14, { context: "Failed to construct 'URL': parameter 2" });
+            }
+            items.push(USVStringResult);
+            const _Object = Object;
+            return obj.setup(Object.create(this.constructor.prototype), closure_0, items);
+          }
+        }
+      }
+    }
+    arg0[require("module_16807").ctorRegistrySymbol].URL = tmp;
+    Object.defineProperty(arg0, "URL", { configurable: true, writable: true, value: tmp });
   }
 };
-items[8] = entry1;
-items[9] = {
-  key: "toString",
-  value: function toString() {
-    const obj = _mod16804;
-    return obj.serializeUrlencoded(this._list);
-  }
-};
 
-export const implementation = _createClass(URLSearchParamsImpl, items);
+export default exports;

@@ -1,10 +1,10 @@
-// Module ID: 15278
-// Function ID: 15279
+// Module ID: 15286
+// Function ID: 15287
 // Name: OrbCheckoutModalComponents
-// Dependencies: [19, 17, 8524, 6794, 1071, 1073, 21, 5398, 575, 5924, 7139, 5925, 1114, 8983, 14340, 563, 15279, 14338, 15276, 7928, 6214, 15280, 5939, 5405, 8959, 2]
+// Dependencies: [19, 17, 8525, 6794, 1071, 1073, 21, 5398, 575, 5924, 7139, 5925, 1114, 8984, 14344, 563, 15287, 14342, 15284, 7928, 6214, 15288, 5939, 5405, 8960, 2]
 // Exports: OrbCheckoutErrorCard, OrbCheckoutLegalFinePrint, OrbCheckoutOrderSummary, OrbCheckoutPaymentSourceDetails, OrbCheckoutPurchaseButton
 
-// Module 15278 (OrbCheckoutModalComponents)
+// Module 15286 (OrbCheckoutModalComponents)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
@@ -14,14 +14,14 @@ import Stack_Stack from "Stack/Stack" /* 5924 */;
 import useThemeDefault from "useTheme" /* 6214 */;
 import CircleErrorIcon from "CircleErrorIcon" /* 7139 */;
 import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7928 */;
-import SKUPreviewDefault from "SKUPreview" /* 8983 */;
-import CollectiblesShopCheckoutDetailsDefault from "CollectiblesShopCheckoutDetails" /* 14338 */;
-import OrbCheckoutAmountTagDefault from "OrbCheckoutAmountTag" /* 14340 */;
-import OrbCheckoutModalContext from "OrbCheckoutModalContext" /* 15276 */;
-import useVirtualCurrencyBalance from "useVirtualCurrencyBalance" /* 15280 */;
+import SKUPreviewDefault from "SKUPreview" /* 8984 */;
+import CollectiblesShopCheckoutDetailsDefault from "CollectiblesShopCheckoutDetails" /* 14342 */;
+import OrbCheckoutAmountTagDefault from "OrbCheckoutAmountTag" /* 14344 */;
+import OrbCheckoutModalContext from "OrbCheckoutModalContext" /* 15284 */;
+import useVirtualCurrencyBalance from "useVirtualCurrencyBalance" /* 15288 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8524 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8525 */;
 import SKUStore from "SKUStore" /* 6794 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -113,7 +113,7 @@ export function OrbCheckoutOrderSummary(skuId) {
     productLine = stateFromStores.productLine;
   }
   const tmp7 = productLine === SKUProductLines.COLLECTIBLES || isFractionalPremiumSku(skuId);
-  const tmp2Result = skuId(15279);
+  const tmp2Result = skuId(15287);
   const mobileCheckoutFlow = tmp2Result.getMobileCheckoutFlow({ sku: stateFromStores, product: stateFromStores1, usesCollectiblesDetails: tmp7 });
   const obj3 = { style: tmp.topRowWrapper, children: items4 };
   const obj4 = { variant: "heading-xs/semibold", color: "mobile-text-heading-primary", style: tmp.sectionTitle, children: intl.string(skuId(1114).t.hws7bC) };
@@ -177,7 +177,7 @@ export function OrbCheckoutPaymentSourceDetails(orbBalance) {
 }
 export function OrbCheckoutLegalFinePrint() {
   let skuId;
-  let obj = skuId(15276);
+  let obj = skuId(15284);
   skuId = obj.useOrbCheckoutModalContext().skuId;
   const items = [skuId];
   const children = react.useMemo(() => {
@@ -212,7 +212,7 @@ export function OrbCheckoutPurchaseButton(onPress) {
   }
   const obj3 = { variant: str, size: "lg", text: intl.string(intl5.t["zLch/S"]), icon: authStore(OrbsIcon, { size: "md", color: str2 }), iconPosition: "start", loading: isRedeeming, onPress, disabled: isRedeeming };
   intl = tmp3(1114).intl;
-  OrbsIcon = tmp3(8959).OrbsIcon;
+  OrbsIcon = tmp3(8960).OrbsIcon;
   str2 = "control-primary-text-default";
   const tmp3Result2 = shared;
   if (tmp3Result2.isThemeDark(tmp2)) {

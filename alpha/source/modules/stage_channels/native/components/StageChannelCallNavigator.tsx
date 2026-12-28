@@ -1,22 +1,22 @@
-// Module ID: 14791
-// Function ID: 14792
+// Module ID: 14795
+// Function ID: 14796
 // Name: StageChannelCallNavigator
-// Dependencies: [32, 19, 17, 1082, 21, 14792, 1662, 5936, 575, 14793, 14854, 14795, 10125, 10124, 9247, 12122, 5969, 14855, 14929, 5431, 10129, 14937, 14938, 14798, 14943, 14951, 14953, 14987, 14988, 5398, 14989, 14815, 2]
+// Dependencies: [32, 19, 17, 1082, 21, 14796, 1662, 5936, 575, 14797, 14860, 14799, 10126, 10125, 9248, 12124, 5969, 14861, 14935, 5431, 10130, 14943, 14944, 14802, 14949, 14957, 14959, 14993, 14994, 5398, 14995, 14819, 2]
 // Exports: default
 
-// Module 14791 (StageChannelCallNavigator)
+// Module 14795 (StageChannelCallNavigator)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import spring_spring from "spring/spring" /* 5936 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5969 */;
-import MessageManagerDefault from "MessageManager" /* 9247 */;
-import participantHasVideoDefault from "participantHasVideo" /* 12122 */;
-import ModeratorOverlayState from "ModeratorOverlayState" /* 14792 */;
-import ModeratorStartStageViewDefault from "ModeratorStartStageView" /* 14793 */;
-import StageActionBarButtons from "StageActionBarButtons" /* 14815 */;
-import JoinStageViewDefault from "JoinStageView" /* 14854 */;
-import ThemeContextProvider_RootThemeContextProvider from "ThemeContextProvider/RootThemeContextProvider" /* 14989 */;
+import MessageManagerDefault from "MessageManager" /* 9248 */;
+import participantHasVideoDefault from "participantHasVideo" /* 12124 */;
+import ModeratorOverlayState from "ModeratorOverlayState" /* 14796 */;
+import ModeratorStartStageViewDefault from "ModeratorStartStageView" /* 14797 */;
+import StageActionBarButtons from "StageActionBarButtons" /* 14819 */;
+import JoinStageViewDefault from "JoinStageView" /* 14860 */;
+import ThemeContextProvider_RootThemeContextProvider from "ThemeContextProvider/RootThemeContextProvider" /* 14995 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

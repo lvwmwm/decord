@@ -1,26 +1,26 @@
-// Module ID: 21510
-// Function ID: 21511
+// Module ID: 21516
+// Function ID: 21517
 // Name: AppShare
-// Dependencies: [32, 19, 17, 6236, 16823, 502, 1071, 13845, 21, 504, 6074, 1383, 6761, 16829, 13848, 9955, 1634, 9210, 1259, 5934, 5833, 16983, 21511, 15816, 7574, 20278, 20359, 5851, 2]
+// Dependencies: [32, 19, 17, 6236, 16831, 502, 1071, 13847, 21, 504, 6074, 1383, 6761, 16837, 13850, 9956, 1634, 9211, 1259, 5934, 5833, 16991, 21517, 15823, 7574, 20283, 20364, 5851, 2]
 // Exports: default
 
-// Module 21510 (AppShare)
+// Module 21516 (AppShare)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
 import useMountEffectDefault from "useMountEffect" /* 5934 */;
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6074 */;
-import react_nativeDefault from "react-native" /* 9210 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9955 */;
-import Constants2 from "Constants" /* 13845 */;
-import AccessibilityManagerDefault from "AccessibilityManager" /* 16829 */;
-import AppContainerDefault from "AppContainer" /* 16983 */;
-import AppToastContainerDefault from "AppToastContainer" /* 20359 */;
+import react_nativeDefault from "react-native" /* 9211 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9956 */;
+import Constants2 from "Constants" /* 13847 */;
+import AccessibilityManagerDefault from "AccessibilityManager" /* 16837 */;
+import AppContainerDefault from "AppContainer" /* 16991 */;
+import AppToastContainerDefault from "AppToastContainer" /* 20364 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6236 */;
-import ShareStore from "ShareStore" /* 16823 */;
+import ShareStore from "ShareStore" /* 16831 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -161,11 +161,11 @@ export default function AppShare(targetUserId) {
   const tmp22 = AppContainerDefault;
   if (null != tmp14) {
     const obj5 = { reason: tmp14, onClose: exitApp };
-    tmp24Result = closure_9(tmp19(21511), obj5);
+    tmp24Result = closure_9(tmp19(21517), obj5);
     tmp26 = closure_9;
   } else if (first) {
     const obj6 = { appEntryKey: share, sharedContent: targetUserId, onClose: exitApp };
-    tmp24Result = tmp24(tmp19(15816), obj6);
+    tmp24Result = tmp24(tmp19(15823), obj6);
     tmp26 = tmp24;
   } else {
     tmp24Result = tmp24(tmp10(7574).SceneLoadingIndicator, {});

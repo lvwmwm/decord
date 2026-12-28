@@ -1,10 +1,10 @@
-// Module ID: 12088
-// Function ID: 12089
+// Module ID: 12090
+// Function ID: 12091
 // Name: openChannelPicker
-// Dependencies: [5329, 5262, 5834, 11059, 2128, 1114, 2]
+// Dependencies: [5329, 5262, 5834, 11060, 2128, 1114, 2]
 // Exports: default
 
-// Module 12088 (openChannelPicker)
+// Module 12090 (openChannelPicker)
 import intl2 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
@@ -40,7 +40,7 @@ export default function openChannelPicker(onClose) {
   const obj = { header: obj2, guild, channels: found.map((channel) => channel.channel), selectedChannel };
   obj2 = { title: intl.string(intl2.t.r2ptsz), onClose };
   ActionSheetActionCreatorsDefault;
-  const tmp4 = asyncRequire(11059, dependencyMap.paths);
+  const tmp4 = asyncRequire(11060, dependencyMap.paths);
   intl = intl2.intl;
   found = items.filter(filterFn);
   const merged1 = Object.assign(merged);

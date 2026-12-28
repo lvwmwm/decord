@@ -1,9 +1,9 @@
-// Module ID: 12615
-// Function ID: 12616
+// Module ID: 12617
+// Function ID: 12618
 // Name: SuspiciousDownloadModalActionCreators
-// Dependencies: [5834, 12616, 2128, 2]
+// Dependencies: [5834, 12618, 2128, 2]
 
-// Module 12615 (SuspiciousDownloadModalActionCreators)
+// Module 12617 (SuspiciousDownloadModalActionCreators)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import size from "module_2" /* 2 */;
@@ -12,7 +12,7 @@ let obj = {
   show(href) {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { href };
-    obj.openLazy(asyncRequire(12616, dependencyMap.paths), "suspicious-download", obj2);
+    obj.openLazy(asyncRequire(12618, dependencyMap.paths), "suspicious-download", obj2);
   }
 };
 const result = size.fileFinishedImporting("modules/suspicious_downloads/SuspiciousDownloadModalActionCreators.native.tsx");

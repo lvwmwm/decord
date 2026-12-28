@@ -1,18 +1,18 @@
-// Module ID: 19443
-// Function ID: 19444
+// Module ID: 19451
+// Function ID: 19452
 // Name: StandaloneChannelScreen
-// Dependencies: [19, 17, 5250, 9286, 1071, 5256, 21, 5398, 575, 1637, 504, 5601, 10998, 1114, 5543, 10250, 9287, 7826, 12228, 15144, 9304, 19444, 1510, 12311, 6903, 7935, 6214, 5547, 9301, 12254, 11377, 9310, 1189, 10819, 19449, 14255, 19466, 19485, 19503, 19908, 19577, 19912, 12105, 19931, 19932, 13451, 2]
+// Dependencies: [19, 17, 5250, 9287, 1071, 5256, 21, 5398, 575, 1637, 504, 5601, 10999, 1114, 5543, 10251, 9288, 7826, 12230, 15151, 9305, 19452, 1510, 12313, 6903, 7935, 6214, 5547, 9302, 12256, 11378, 9311, 1189, 10820, 19457, 14257, 19474, 19493, 19511, 19914, 19593, 19918, 12107, 19936, 19937, 13453, 2]
 
-// Module 19443 (StandaloneChannelScreen)
+// Module 19451 (StandaloneChannelScreen)
 import nativeDefault from "native" /* 575 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import FavoritesUtils from "FavoritesUtils" /* 5601 */;
-import PressableNavigatorBackIcon2 from "PressableNavigatorBackIcon" /* 9287 */;
+import PressableNavigatorBackIcon2 from "PressableNavigatorBackIcon" /* 9288 */;
 import react from "react" /* 19 */;
 import react_native_mod from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import react_native_mod2 from "react-native" /* 9286 */;
+import react_native_mod2 from "react-native" /* 9287 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -41,6 +41,7 @@ let obj7;
 let obj8;
 let obj9;
 function Header(channelId) {
+  let frame;
   let guildId;
   let hideBottomBorder;
   let intl;
@@ -56,10 +57,10 @@ function Header(channelId) {
   let tmp10Result5;
   channelId = channelId.channelId;
   ({ screenIndex, guildId } = channelId);
-  const frame = channelId.frame;
+  ({ isNavigationScreen, frame } = channelId);
   ({ showCreateThread, onBackPress } = channelId);
   const backgroundStyle = channelId.backgroundStyle;
-  ({ isNavigationScreen, isBackEnabled, measureNavigationTTI, hideBottomBorder } = channelId);
+  ({ isBackEnabled, measureNavigationTTI, hideBottomBorder } = channelId);
   let tmp = closure_15();
   const headerWrapper = tmp;
   const tmp2 = guildId;
@@ -162,7 +163,7 @@ function Header(channelId) {
   const obj9 = { children: items6 };
   items6[1] = tmp10Result4;
   items6[2] = tmp10(tmp2(frame[19]), { channelId, isNavigationScreen, screenIndex, showCreateThread });
-  const obj10 = { containerStyle: tmp.actions, channelId, screenIndex, showCreateThread };
+  const obj10 = { containerStyle: tmp.actions, channelId, screenIndex, isNavigationScreen, showCreateThread };
   items6[3] = tmp10(tmp2(frame[20]), obj10);
   items5[1] = closure_13(LayerScope, obj9);
   const tmp11Result = closure_13(closure_14, obj8);
@@ -414,7 +415,7 @@ const memoResult = react.memo(function StandaloneChannelScreen(guildId) {
                   container = tmp.container;
                 }
                 const obj15 = { style: container, children: onBackPress(channelId(isNavigationScreen[41]), obj16) };
-                obj16 = { channel: stateFromStores };
+                obj16 = { channel: stateFromStores, isActive };
                 items8[2] = onBackPress(showCreateThread, obj15);
                 return tmp34(showCreateThread, obj12);
               }

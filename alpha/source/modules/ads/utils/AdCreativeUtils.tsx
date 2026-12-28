@@ -1,10 +1,10 @@
-// Module ID: 17688
-// Function ID: 17689
+// Module ID: 17696
+// Function ID: 17697
 // Name: AdCreativeUtils
 // Dependencies: [6278, 2]
 // Exports: getCreativeAnalyticsParams, getQuestDockAdCreativeId, getQuestDockQuest
 
-// Module 17688 (AdCreativeUtils)
+// Module 17696 (AdCreativeUtils)
 import AdCreativeType from "AdCreativeType" /* 6278 */;
 import size from "module_2" /* 2 */;
 

@@ -1,18 +1,18 @@
-// Module ID: 13007
-// Function ID: 13008
+// Module ID: 13009
+// Function ID: 13010
 // Name: TransferOwnershipModal
-// Dependencies: [5, 19, 13008, 21, 13006, 1267, 1114, 7050, 13009, 7133, 9447, 6115, 7534, 2]
+// Dependencies: [5, 19, 13010, 21, 13008, 1267, 1114, 7050, 13011, 7133, 9448, 6115, 7534, 2]
 // Exports: default
 
-// Module 13007 (TransferOwnershipModal)
+// Module 13009 (TransferOwnershipModal)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1114 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import NavigatorHeader from "NavigatorHeader" /* 7050 */;
-import TransferOwnershipModalActionCreatorsDefault from "TransferOwnershipModalActionCreators" /* 13006 */;
+import TransferOwnershipModalActionCreatorsDefault from "TransferOwnershipModalActionCreators" /* 13008 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import TransferOwnershipConstants from "TransferOwnershipConstants" /* 13008 */;
+import TransferOwnershipConstants from "TransferOwnershipConstants" /* 13010 */;
 import size from "module_2" /* 2 */;
 
 let c0;

@@ -1,10 +1,10 @@
-// Module ID: 11916
-// Function ID: 11917
+// Module ID: 11917
+// Function ID: 11918
 // Name: useCanSetThumbnail
 // Dependencies: [5250, 563, 2]
 // Exports: default
 
-// Module 11916 (useCanSetThumbnail)
+// Module 11917 (useCanSetThumbnail)
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
 

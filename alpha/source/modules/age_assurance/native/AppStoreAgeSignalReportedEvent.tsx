@@ -1,10 +1,10 @@
-// Module ID: 8412
-// Function ID: 8413
+// Module ID: 8413
+// Function ID: 8414
 // Name: AppStoreAgeSignalReportedEvent
 // Dependencies: [1071, 1259, 1383, 2]
 // Exports: trackAgeSignalReported
 
-// Module 8412 (AppStoreAgeSignalReportedEvent)
+// Module 8413 (AppStoreAgeSignalReportedEvent)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;

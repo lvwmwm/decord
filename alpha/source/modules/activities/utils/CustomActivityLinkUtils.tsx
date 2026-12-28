@@ -1,14 +1,14 @@
-// Module ID: 15332
-// Function ID: 15333
+// Module ID: 15340
+// Function ID: 15341
 // Name: CustomActivityLinkUtils
-// Dependencies: [5, 15333, 1071, 15335, 1289, 572, 12332, 5490, 2]
+// Dependencies: [5, 15341, 1071, 15343, 1289, 572, 12334, 5490, 2]
 // Exports: getCustomActivityLinkParams, getCustomActivityLinkSession, getOrFetchCustomActivityLink
 
-// Module 15332 (CustomActivityLinkUtils)
+// Module 15340 (CustomActivityLinkUtils)
 import Constants from "Constants" /* 1071 */;
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import CustomActivityLinksStore from "CustomActivityLinksStore" /* 15333 */;
+import CustomActivityLinksStore from "CustomActivityLinksStore" /* 15341 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -182,7 +182,7 @@ obj = function _getCustomActivityLinkParams() {
           } else if (1 === tmp3) {
             c6 = 0;
             c7 = 3;
-            return { value: { customId: "useEffect" }, done: true };
+            return { value: { customId: "isArray" }, done: true };
           } else if (arg0 === 1) {
             c7 = 3;
             throw value;
@@ -193,7 +193,7 @@ obj = function _getCustomActivityLinkParams() {
           } else {
             custom_id = value;
             if (null == custom_id) {
-              obj = { customId: "useEffect" };
+              obj = { customId: "isArray" };
             } else {
               obj = { customId: custom_id.custom_id };
             }
@@ -242,7 +242,7 @@ function loadCustomActivityLink(id, linkId) {
           } else {
             dependencyMap = closure_11;
             const signal = abortController.signal;
-            const tmp16Result = tmp16(12332);
+            const tmp16Result = tmp16(12334);
             const result1 = tmp16Result.queueMessageLinkFetch(signal(function*(arg0, value) {
               let closure_1;
               if (c3 === 2) {

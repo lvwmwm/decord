@@ -1,8 +1,8 @@
-// Module ID: 15325
-// Function ID: 15326
+// Module ID: 15333
+// Function ID: 15334
 // Dependencies: [2]
 
-// Module 15325
+// Module 15333
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/gifting/wumpus_snowglobe_premium120-2x.png.js");

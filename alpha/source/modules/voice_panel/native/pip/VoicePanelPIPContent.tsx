@@ -1,9 +1,9 @@
-// Module ID: 20568
-// Function ID: 20569
+// Module ID: 20573
+// Function ID: 20574
 // Name: VoicePanelPIPContent
-// Dependencies: [32, 19, 17, 5249, 5578, 10141, 5986, 502, 5250, 1392, 12117, 20414, 1071, 5592, 11197, 21, 5398, 575, 1662, 5952, 12116, 20473, 14696, 1109, 5431, 12127, 6876, 20413, 563, 2154, 1503, 1715, 14737, 20410, 5726, 12122, 1189, 9060, 12991, 12119, 20411, 5710, 20569, 5712, 2]
+// Dependencies: [32, 19, 17, 5249, 5578, 10142, 5986, 502, 5250, 1392, 12119, 20419, 1071, 5592, 11198, 21, 5398, 575, 1662, 5952, 12118, 20478, 14700, 1109, 5431, 12129, 6876, 20418, 563, 2154, 1503, 1715, 14741, 20415, 5726, 12124, 1189, 9061, 12993, 12121, 20416, 5710, 20574, 5712, 2]
 
-// Module 20568 (VoicePanelPIPContent)
+// Module 20573 (VoicePanelPIPContent)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import useWindowDimensions from "useWindowDimensions" /* 1503 */;
@@ -13,23 +13,23 @@ import native from "native" /* 5431 */;
 import ExternalPipDefault from "ExternalPip" /* 5710 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
 import NativeViewDefault from "NativeView" /* 6876 */;
-import Constants2 from "Constants" /* 11197 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12116 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12117 */;
-import VoicePanelCardLayoutManager from "VoicePanelCardLayoutManager" /* 12119 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12991 */;
-import VideoRendererNativeComponentDefault from "VideoRendererNativeComponent" /* 14696 */;
-import useUserTileBackgroundDefault from "useUserTileBackground" /* 20410 */;
-import VideoActionCreators from "VideoActionCreators" /* 20411 */;
-import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20413 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20414 */;
-import VoicePanelStreamOutputSinkStack from "VoicePanelStreamOutputSinkStack" /* 20473 */;
+import Constants2 from "Constants" /* 11198 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12118 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12119 */;
+import VoicePanelCardLayoutManager from "VoicePanelCardLayoutManager" /* 12121 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12993 */;
+import VideoRendererNativeComponentDefault from "VideoRendererNativeComponent" /* 14700 */;
+import useUserTileBackgroundDefault from "useUserTileBackground" /* 20415 */;
+import VideoActionCreators from "VideoActionCreators" /* 20416 */;
+import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20418 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20419 */;
+import VoicePanelStreamOutputSinkStack from "VoicePanelStreamOutputSinkStack" /* 20478 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10141 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10142 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -542,7 +542,7 @@ function User(participantId) {
     nativeEvent = nativeEvent.nativeEvent;
     layoutManager.setTargetDimensions(participantId, nativeEvent.width, nativeEvent.height);
   }, items13);
-  const tmp3Result11 = tmp3(12122);
+  const tmp3Result11 = tmp3(12124);
   canRenderParticipantVideo = tmp3Result11.useCanRenderParticipantVideo(stateFromStores);
   if (canRenderParticipantVideo) {
     canRenderParticipantVideo = !(tmp17 && isReactingToThermalState);
@@ -582,7 +582,7 @@ function User(participantId) {
     if (null != user1) {
       const obj8 = { source: tmp3Result12.getCachedSourceFromURI(user1.getAvatarURL(guildId, 80, false)), size: tmp17 ? AvatarSizes.LARGE : AvatarSizes.XLARGE, avatarDecoration: userAvatarDecoration };
       const Avatar = tmp3(1189).Avatar;
-      tmp3Result12 = tmp3(9060);
+      tmp3Result12 = tmp3(9061);
       AvatarSizes = tmp3(1189).AvatarSizes;
       userAvatarDecoration = undefined;
       if (stateFromStores != null) {
@@ -668,7 +668,7 @@ function Stream(participantId) {
   let tmp = closure_23();
   let tmp2 = participantId;
   let tmp3 = dependencyMap;
-  let obj = participantId(12127);
+  let obj = participantId(12129);
   const mode = obj.usePIPState().mode;
   const items = [transitionState, transitionCleanUp];
   const effect = streamId.useEffect(() => {
@@ -705,7 +705,7 @@ function Stream(participantId) {
     }
   }, items);
   let tmp5 = transitionState === participantId(5431).TransitionStates.YEETED ? tmp.onTop : tmp.onBottom;
-  const context = obj2.useContext(mode(12116));
+  const context = obj2.useContext(mode(12118));
   ({ channelId: c2, layoutManager } = context);
   const items1 = [callback2];
   const tmp2Result = tmp2(563);
@@ -811,7 +811,7 @@ function Stream(participantId) {
   }, items7);
   if (stateFromStores === constants.ENDED) {
     const obj3 = { style: tmp.streamEmptyImage, resizeMode: "contain" };
-    tmp22 = closure_21(tmp2(20569).StreamEnded, obj3);
+    tmp22 = closure_21(tmp2(20574).StreamEnded, obj3);
   } else {
     tmp22 = null;
     if (stateFromStores !== tmp17.FAILED) {

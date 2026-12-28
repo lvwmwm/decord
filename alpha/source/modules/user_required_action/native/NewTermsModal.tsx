@@ -1,18 +1,18 @@
-// Module ID: 20894
-// Function ID: 20895
+// Module ID: 20899
+// Function ID: 20900
 // Name: NewTermsModal
-// Dependencies: [5, 32, 19, 17, 5244, 1071, 21, 5398, 575, 7873, 1114, 6074, 1637, 7056, 5919, 8037, 5932, 1267, 5925, 5939, 13047, 9490, 2]
+// Dependencies: [5, 32, 19, 17, 5244, 1071, 21, 5398, 575, 7873, 1114, 6074, 1637, 7056, 5919, 8039, 5932, 1267, 5925, 5939, 13049, 9491, 2]
 // Exports: default
 
-// Module 20894 (NewTermsModal)
+// Module 20899 (NewTermsModal)
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5932 */;
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6074 */;
 import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7873 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9490 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 13047 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9491 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 13049 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

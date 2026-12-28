@@ -1,10 +1,10 @@
-// Module ID: 15001
-// Function ID: 15002
+// Module ID: 15007
+// Function ID: 15008
 // Name: conjureRouteRewriter
 // Dependencies: [1071, 5256, 5570, 5557, 2]
 // Exports: default
 
-// Module 15001 (conjureRouteRewriter)
+// Module 15007 (conjureRouteRewriter)
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import matchPathCompat from "matchPathCompat" /* 5557 */;

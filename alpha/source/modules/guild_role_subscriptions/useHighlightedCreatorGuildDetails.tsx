@@ -1,12 +1,12 @@
-// Module ID: 21284
-// Function ID: 21285
+// Module ID: 21290
+// Function ID: 21291
 // Name: useHighlightedCreatorGuildDetails
-// Dependencies: [19, 1071, 21285, 1419, 2]
+// Dependencies: [19, 1071, 21291, 1419, 2]
 // Exports: default
 
-// Module 21284 (useHighlightedCreatorGuildDetails)
+// Module 21290 (useHighlightedCreatorGuildDetails)
 import Constants from "Constants" /* 1071 */;
-import useFetchHighlightedCreatorGuildDetailsDefault from "useFetchHighlightedCreatorGuildDetails" /* 21285 */;
+import useFetchHighlightedCreatorGuildDetailsDefault from "useFetchHighlightedCreatorGuildDetails" /* 21291 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

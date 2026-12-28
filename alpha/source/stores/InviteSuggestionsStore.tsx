@@ -1,16 +1,16 @@
-// Module ID: 10939
-// Function ID: 10940
+// Module ID: 10940
+// Function ID: 10941
 // Name: InviteSuggestionsStore
-// Dependencies: [9226, 8818, 5250, 6250, 5311, 5330, 5340, 1071, 10928, 6798, 6038, 1258, 504, 572, 2]
+// Dependencies: [9227, 8819, 5250, 6250, 5311, 5330, 5340, 1071, 10929, 6798, 6038, 1258, 504, 572, 2]
 
-// Module 10939 (InviteSuggestionsStore)
+// Module 10940 (InviteSuggestionsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import InviteTargetTypes from "InviteTargetTypes" /* 6038 */;
 import sortByMatchScoreDefault from "sortByMatchScore" /* 6798 */;
-import InstantInviteUtils from "InstantInviteUtils" /* 10928 */;
-import QuickSwitcherStore from "QuickSwitcherStore" /* 9226 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8818 */;
+import InstantInviteUtils from "InstantInviteUtils" /* 10929 */;
+import QuickSwitcherStore from "QuickSwitcherStore" /* 9227 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8819 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;

@@ -1,9 +1,9 @@
-// Module ID: 9228
-// Function ID: 9229
+// Module ID: 9229
+// Function ID: 9230
 // Name: Autocompleter
-// Dependencies: [7947, 9229, 5329, 5340, 1392, 6795, 6269, 9230, 5231, 6799, 9232, 9236, 2162, 6023, 6027, 2077, 1384, 12, 6798, 2]
+// Dependencies: [7947, 9230, 5329, 5340, 1392, 6795, 6269, 9231, 5231, 6799, 9233, 9237, 2162, 6023, 6027, 2077, 1384, 12, 6798, 2]
 
-// Module 9228 (Autocompleter)
+// Module 9229 (Autocompleter)
 import _modDef12 from "module_12" /* 12 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import _modDef2077 from "module_2077" /* 2077 */;
@@ -16,9 +16,9 @@ import AutocompleteUtils from "AutocompleteUtils" /* 6269 */;
 import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6795 */;
 import sortByMatchScoreDefault from "sortByMatchScore" /* 6798 */;
 import GuildUtilsDefault from "GuildUtils" /* 6799 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 9230 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 9231 */;
 import ThreadMemberListStore from "ThreadMemberListStore" /* 7947 */;
-import LinkRecord from "LinkRecord" /* 9229 */;
+import LinkRecord from "LinkRecord" /* 9230 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;

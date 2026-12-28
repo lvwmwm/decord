@@ -1,10 +1,10 @@
-// Module ID: 10188
-// Function ID: 10189
+// Module ID: 10189
+// Function ID: 10190
 // Name: showUploadFileSizeError
-// Dependencies: [1196, 1392, 1071, 5403, 1394, 2117, 10189, 5785, 10190, 10191, 6737, 10192, 6746, 10193, 1091, 7861, 1114, 10194, 3071, 6084, 6736, 5832, 2]
+// Dependencies: [1196, 1392, 1071, 5403, 1394, 2117, 10190, 5785, 10191, 10192, 6737, 10193, 6746, 10194, 1091, 7861, 1114, 10195, 3071, 6084, 6736, 5832, 2]
 // Exports: default
 
-// Module 10188 (showUploadFileSizeError)
+// Module 10189 (showUploadFileSizeError)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl5 from "intl" /* 1114 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2117 */;
@@ -17,11 +17,11 @@ import UploadUtils from "UploadUtils" /* 6736 */;
 import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6737 */;
 import utils_UploadUtils from "utils/UploadUtils" /* 6746 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import logMessageSendFailure from "logMessageSendFailure" /* 10189 */;
-import buildFileSizeLimitEventProperties2 from "buildFileSizeLimitEventProperties" /* 10190 */;
-import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 10191 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10193 */;
-import PremiumFeatureUtils from "PremiumFeatureUtils" /* 10194 */;
+import logMessageSendFailure from "logMessageSendFailure" /* 10190 */;
+import buildFileSizeLimitEventProperties2 from "buildFileSizeLimitEventProperties" /* 10191 */;
+import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 10192 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10194 */;
+import PremiumFeatureUtils from "PremiumFeatureUtils" /* 10195 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
@@ -125,7 +125,7 @@ export default function showUploadFileSizeError(arg0) {
   const trackWithMetadata2 = AppAnalyticsUtils.trackWithMetadata;
   const FILE_UPLOAD_ALERT_VIEWED = tmp8.FILE_UPLOAD_ALERT_VIEWED;
   AppAnalyticsUtils;
-  const FileUploadAlertType = tmp3(10192).FileUploadAlertType;
+  const FileUploadAlertType = tmp3(10193).FileUploadAlertType;
   const obj3 = { alert_type: tmp23 ? FileUploadAlertType.OVER_MAX_SIZE : FileUploadAlertType.NITRO_UPSELL, num_attachments: file.attachmentsCount, total_attachment_size: file.currentSize, has_image: file.hasImage, has_video: file.hasVideo, is_premium: isPremiumExactlyResult, image_compression_quality: tmp3Result15.getImageCompressionQuality(), image_compression_setting_enabled: UnsyncedUserSettingsStore.dataSavingMode };
   tmp3Result15 = utils_UploadUtils;
   trackWithMetadata2(FILE_UPLOAD_ALERT_VIEWED, obj3);

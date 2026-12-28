@@ -1,10 +1,10 @@
-// Module ID: 15484
-// Function ID: 15485
+// Module ID: 15492
+// Function ID: 15493
 // Name: InAppReportsGuildDiscoveryPreviewElement
 // Dependencies: [19, 17, 5399, 21, 5398, 575, 504, 5395, 5925, 1114, 6873, 5271, 2]
 // Exports: default
 
-// Module 15484 (InAppReportsGuildDiscoveryPreviewElement)
+// Module 15492 (InAppReportsGuildDiscoveryPreviewElement)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;

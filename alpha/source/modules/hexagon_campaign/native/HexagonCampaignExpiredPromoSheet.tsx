@@ -1,10 +1,10 @@
-// Module ID: 20342
-// Function ID: 20343
+// Module ID: 20347
+// Function ID: 20348
 // Name: HexagonCampaignExpiredPromoSheet
-// Dependencies: [5, 32, 19, 5245, 21, 17040, 6274, 20343, 5934, 6116, 1114, 9948, 17158, 11007, 20346, 4883, 5925, 5939, 2]
+// Dependencies: [5, 32, 19, 5245, 21, 17048, 6274, 20348, 5934, 6116, 1114, 9949, 17166, 11008, 20351, 4883, 5925, 5939, 2]
 // Exports: default
 
-// Module 20342 (HexagonCampaignExpiredPromoSheet)
+// Module 20347 (HexagonCampaignExpiredPromoSheet)
 import Fragment from "Fragment" /* 21 */;
 import _modDef4883 from "module_4883" /* 4883 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
@@ -32,9 +32,9 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
   importDefault = undefined;
   let callback;
   react = undefined;
-  const tmp = markAsDismissed(17040);
+  const tmp = markAsDismissed(17048);
   const useTrackHexagonCampaignContentViewed = tmp.useTrackHexagonCampaignContentViewed;
-  const trackHexagonCampaignContentViewed = useTrackHexagonCampaignContentViewed(markAsDismissed(6274).QuestContent.AD_PERK_MODAL, markAsDismissed(17040).HexagonCampaignContentSurface.EXPIRED_SHEET, true);
+  const trackHexagonCampaignContentViewed = useTrackHexagonCampaignContentViewed(markAsDismissed(6274).QuestContent.AD_PERK_MODAL, markAsDismissed(17048).HexagonCampaignContentSurface.EXPIRED_SHEET, true);
   const tmp3 = callback(react.useState(false), 2);
   [tmp4, c1] = tmp3;
   dependencyMap = react.useRef(false);
@@ -199,7 +199,7 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
     const obj3 = markAsDismissed(ref[12]);
     const result1 = obj3.openHexagonCampaignLearnMore();
   }, []);
-  const PromoSheet = markAsDismissed(11007).PromoSheet;
+  const PromoSheet = markAsDismissed(11008).PromoSheet;
   let intl = markAsDismissed(1114).intl;
   const intl2 = markAsDismissed(1114).intl;
   let obj3 = {

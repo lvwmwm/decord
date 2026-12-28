@@ -1,16 +1,16 @@
-// Module ID: 16851
-// Function ID: 16852
+// Module ID: 16859
+// Function ID: 16860
 // Name: UserSettingsProtoManager
-// Dependencies: [1234, 1081, 1238, 16852, 16853, 572, 12, 5231, 2]
+// Dependencies: [1234, 1081, 1238, 16860, 16861, 572, 12, 5231, 2]
 
-// Module 16851 (UserSettingsProtoManager)
+// Module 16859 (UserSettingsProtoManager)
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import UserSettingsMigrationsByTypeDefault from "UserSettingsMigrationsByType" /* 1238 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5231 */;
-import PreloadedUserSettingsMigrationsDefault from "PreloadedUserSettingsMigrations" /* 16852 */;
-import FrecencySettingsMigrationsDefault from "FrecencySettingsMigrations" /* 16853 */;
+import PreloadedUserSettingsMigrationsDefault from "PreloadedUserSettingsMigrations" /* 16860 */;
+import FrecencySettingsMigrationsDefault from "FrecencySettingsMigrations" /* 16861 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import size from "module_2" /* 2 */;
 

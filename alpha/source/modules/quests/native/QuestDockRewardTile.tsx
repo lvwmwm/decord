@@ -1,12 +1,12 @@
-// Module ID: 15010
-// Function ID: 15011
+// Module ID: 15016
+// Function ID: 15017
 // Name: QuestDockRewardTile
-// Dependencies: [32, 19, 17, 5399, 21, 5398, 575, 1383, 504, 10047, 9144, 6121, 2]
+// Dependencies: [32, 19, 17, 5399, 21, 5398, 575, 1383, 504, 10048, 9145, 6121, 2]
 
-// Module 15010 (QuestDockRewardTile)
+// Module 15016 (QuestDockRewardTile)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import AssetUtils from "AssetUtils" /* 10047 */;
+import AssetUtils from "AssetUtils" /* 10048 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

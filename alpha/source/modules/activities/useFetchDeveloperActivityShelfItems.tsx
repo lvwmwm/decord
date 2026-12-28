@@ -1,12 +1,12 @@
-// Module ID: 13582
-// Function ID: 13583
+// Module ID: 13584
+// Function ID: 13585
 // Name: useFetchDeveloperActivityShelfItems
-// Dependencies: [19, 5585, 10157, 5226, 504, 10116, 2]
+// Dependencies: [19, 5585, 10158, 5226, 504, 10117, 2]
 // Exports: useFetchDeveloperActivityShelfItems
 
-// Module 13582 (useFetchDeveloperActivityShelfItems)
+// Module 13584 (useFetchDeveloperActivityShelfItems)
 import DeveloperActivityShelfStore2 from "DeveloperActivityShelfStore" /* 5585 */;
-import fetchDeveloperApplications from "fetchDeveloperApplications" /* 10116 */;
+import fetchDeveloperApplications from "fetchDeveloperApplications" /* 10117 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

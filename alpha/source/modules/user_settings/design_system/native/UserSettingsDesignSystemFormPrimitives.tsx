@@ -1,10 +1,10 @@
-// Module ID: 18479
-// Function ID: 18480
+// Module ID: 18487
+// Function ID: 18488
 // Name: UserSettingsDesignSystemFormPrimitives
-// Dependencies: [32, 19, 17, 1071, 21, 5398, 5925, 7111, 7114, 7113, 7879, 12976, 7021, 7022, 14875, 13410, 6991, 15980, 5924, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 5925, 7111, 7114, 7113, 7879, 12978, 7021, 7022, 14881, 13412, 6991, 15987, 5924, 2]
 // Exports: default
 
-// Module 18479 (UserSettingsDesignSystemFormPrimitives)
+// Module 18487 (UserSettingsDesignSystemFormPrimitives)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Stack_Stack from "Stack/Stack" /* 5924 */;
@@ -16,10 +16,10 @@ import TableRadioGroup2 from "TableRadioGroup" /* 7111 */;
 import TableRowGroup3 from "TableRowGroup" /* 7113 */;
 import TableRadioRow from "TableRadioRow" /* 7114 */;
 import TableSwitchRow5 from "TableSwitchRow" /* 7879 */;
-import Checkbox from "Checkbox" /* 12976 */;
-import VoiceXIcon from "VoiceXIcon" /* 13410 */;
-import Slider2 from "Slider" /* 14875 */;
-import TableSliderRow from "TableSliderRow" /* 15980 */;
+import Checkbox from "Checkbox" /* 12978 */;
+import VoiceXIcon from "VoiceXIcon" /* 13412 */;
+import Slider2 from "Slider" /* 14881 */;
+import TableSliderRow from "TableSliderRow" /* 15987 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -51,24 +51,24 @@ function Switch() {
   let tmp4;
   let tmp6;
   let tmp8;
-  const f118075 = (arg0) => {
+  const f118177 = (arg0) => {
     _undefined(arg0);
   };
   [tmp2, closure_129_0] = _slicedToArray(react.useState(true), 2);
   const tmp = _slicedToArray(react.useState(true), 2);
-  const obj = { value: tmp2, onValueChange: react.useCallback(f118075, []) };
+  const obj = { value: tmp2, onValueChange: react.useCallback(f118177, []) };
   [tmp4, c0] = react.useState(false);
   _slicedToArray(react.useState(false), 2);
-  const obj2 = { value: tmp4, onValueChange: react.useCallback(f118075, []) };
+  const obj2 = { value: tmp4, onValueChange: react.useCallback(f118177, []) };
   [tmp6, c0] = react.useState(true);
   _slicedToArray(react.useState(true), 2);
   c0 = undefined;
-  const obj3 = { value: tmp6, onValueChange: react.useCallback(f118075, []) };
+  const obj3 = { value: tmp6, onValueChange: react.useCallback(f118177, []) };
   [tmp8, c0] = react.useState(false);
   _slicedToArray(react.useState(false), 2);
   const obj5 = { children: items };
   items = [, , , ];
-  const obj4 = { value: tmp8, onValueChange: react.useCallback(f118075, []) };
+  const obj4 = { value: tmp8, onValueChange: react.useCallback(f118177, []) };
   items[0] = metroRequire(Text_Text.Text, { variant: "heading-lg/semibold", children: "Switch" });
   items[1] = metroRequire(Text_Text.Text, { variant: "body-md/normal", children: "Toggle the state of a single setting on or off, immediately" });
   const obj6 = { title: "Emoji", hasIcons: false, children: metroRequire(TableSwitchRow, obj7) };

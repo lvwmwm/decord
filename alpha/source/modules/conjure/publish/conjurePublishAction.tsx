@@ -1,15 +1,15 @@
-// Module ID: 11084
-// Function ID: 11085
+// Module ID: 11085
+// Function ID: 11086
 // Name: conjurePublishAction
-// Dependencies: [11049, 1114, 4499, 7989, 11085, 2]
+// Dependencies: [11050, 1114, 4499, 7989, 11086, 2]
 // Exports: conjurePublishActionLabel, conjurePublishButtonState
 
-// Module 11084 (conjurePublishAction)
+// Module 11085 (conjurePublishAction)
 import intl4 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import conjureBotPermissions from "conjureBotPermissions" /* 7989 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11049 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 11085 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11050 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 11086 */;
 import size from "module_2" /* 2 */;
 
 function resolveConjurePublishAction(input) {

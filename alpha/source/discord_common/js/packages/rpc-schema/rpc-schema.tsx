@@ -1,12 +1,12 @@
-// Module ID: 16866
-// Function ID: 16867
+// Module ID: 16874
+// Function ID: 16875
 // Name: CONTEXT_MENU_ICON_NAMES
-// Dependencies: [16867, 16869, 2, 16870]
+// Dependencies: [16875, 16877, 2, 16878]
 // Exports: createRPCCommand, createRPCEvent
 
-// Module 16866 (CONTEXT_MENU_ICON_NAMES)
-import discord_common_helpers from "discord_common/helpers" /* 16869 */;
-import contextMenuIcons from "contextMenuIcons" /* 16870 */;
+// Module 16874 (CONTEXT_MENU_ICON_NAMES)
+import discord_common_helpers from "discord_common/helpers" /* 16877 */;
+import contextMenuIcons from "contextMenuIcons" /* 16878 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, dependencyMap;
@@ -18,7 +18,7 @@ export function createRPCCommand(AUTHENTICATE, scope) {
   let request;
   dependencyMap = undefined;
   let obj = { scope: scope.scope, validateAccess: scope.validateAccess, handler: scope.handler };
-  const tmp = request(16867).RPCCommandSchemas[AUTHENTICATE];
+  const tmp = request(16875).RPCCommandSchemas[AUTHENTICATE];
   request = undefined;
   if (tmp != null) {
     request = tmp.request;
@@ -39,7 +39,7 @@ export function createRPCEvent(ACTIVITY_INSTANCE_PARTICIPANTS_UPDATE, scope) {
   let subscribeArgs;
   dependencyMap = undefined;
   let obj = { scope: scope.scope, handler: scope.handler };
-  const tmp = subscribeArgs(16867).RPCEventSchemas[ACTIVITY_INSTANCE_PARTICIPANTS_UPDATE];
+  const tmp = subscribeArgs(16875).RPCEventSchemas[ACTIVITY_INSTANCE_PARTICIPANTS_UPDATE];
   subscribeArgs = undefined;
   if (tmp != null) {
     subscribeArgs = tmp.subscribeArgs;

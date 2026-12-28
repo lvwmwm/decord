@@ -1,10 +1,10 @@
-// Module ID: 8870
-// Function ID: 8871
+// Module ID: 8871
+// Function ID: 8872
 // Name: validateComponent
 // Dependencies: [2126, 6337, 1114, 38, 2]
 // Exports: default
 
-// Module 8870 (validateComponent)
+// Module 8871 (validateComponent)
 import _modDef38 from "module_38" /* 38 */;
 import Server from "Server" /* 2126 */;
 import InteractionComponentUtils from "InteractionComponentUtils" /* 6337 */;

@@ -1,9 +1,9 @@
-// Module ID: 18728
-// Function ID: 18729
+// Module ID: 18736
+// Function ID: 18737
 // Name: typing
 // Dependencies: [2]
 
-// Module 18728 (typing)
+// Module 18736 (typing)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/remote_auth/typing.tsx");

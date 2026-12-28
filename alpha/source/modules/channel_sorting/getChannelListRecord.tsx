@@ -1,10 +1,10 @@
-// Module ID: 14308
-// Function ID: 14309
+// Module ID: 14312
+// Function ID: 14313
 // Name: getChannelListRecord
 // Dependencies: [5250, 5329, 1071, 5270, 2]
 // Exports: default
 
-// Module 14308 (getChannelListRecord)
+// Module 14312 (getChannelListRecord)
 import Constants from "Constants" /* 1071 */;
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5270 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

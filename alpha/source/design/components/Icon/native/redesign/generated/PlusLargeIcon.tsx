@@ -1,14 +1,14 @@
-// Module ID: 10272
-// Function ID: 10273
+// Module ID: 10273
+// Function ID: 10274
 // Name: PlusLargeIcon
-// Dependencies: [19, 21, 575, 6120, 10273, 2]
+// Dependencies: [19, 21, 575, 6120, 10274, 2]
 // Exports: PlusLargeIcon
 
-// Module 10272 (PlusLargeIcon)
+// Module 10273 (PlusLargeIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6120 */;
-import AssetRegistry from "AssetRegistry" /* 10273 */;
+import AssetRegistry from "AssetRegistry" /* 10274 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

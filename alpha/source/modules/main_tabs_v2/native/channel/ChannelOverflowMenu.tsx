@@ -1,24 +1,28 @@
-// Module ID: 15125
-// Function ID: 15126
+// Module ID: 15130
+// Function ID: 15131
 // Name: ChannelOverflowMenu
-// Dependencies: [19, 1071, 21, 7905, 10250, 15126, 8089, 1114, 15127, 2]
+// Dependencies: [19, 1071, 21, 7905, 10251, 15131, 8090, 1114, 15132, 2]
 // Exports: default, useHasChannelOverflowMenu
 
-// Module 15125 (ChannelOverflowMenu)
+// Module 15130 (ChannelOverflowMenu)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import ConjureUtils from "ConjureUtils" /* 7905 */;
-import MoreHorizontalIcon from "MoreHorizontalIcon" /* 8089 */;
-import ContextMenu from "ContextMenu" /* 10250 */;
-import IconActionButtonDefault from "IconActionButton" /* 15126 */;
-import useAppChannelOverflowMenuItemsDefault from "useAppChannelOverflowMenuItems" /* 15127 */;
+import MoreHorizontalIcon from "MoreHorizontalIcon" /* 8090 */;
+import IconActionButtonDefault from "IconActionButton" /* 15131 */;
+import useAppChannelOverflowMenuItemsDefault from "useAppChannelOverflowMenuItems" /* 15132 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-function ChannelOverflowMenuButton(items) {
-  return jsx(ContextMenu.ContextMenu, {
-    items: items.items,
+function ChannelOverflowMenuButton(noMargin) {
+  let flag = noMargin.noMargin;
+  const items = noMargin.items;
+  if (flag === undefined) {
+    flag = true;
+  }
+  return jsx(flag(10251).ContextMenu, {
+    items,
     children(onPress) {
       onPress = onPress.onPress;
       const merged = Object.assign(onPress, Object.assign({ onPress: 0 }));
@@ -31,22 +35,30 @@ function ChannelOverflowMenuButton(items) {
           tmpResult = tmp(arg0);
         }
         return tmpResult;
-      }} noMargin IconComponent={MoreHorizontalIcon.MoreHorizontalIcon} accessibilityLabel={intl.string(intl2.t.PdRCRg)} />;
+      }} noMargin={flag} IconComponent={MoreHorizontalIcon.MoreHorizontalIcon} accessibilityLabel={intl.string(intl2.t.PdRCRg)} />;
     }
   });
 }
-function AppChannelOverflowMenu(channel) {
-  return <ChannelOverflowMenuButton items={useAppChannelOverflowMenuItemsDefault(arg0.channel)} />;
+function AppChannelOverflowMenu(arg0) {
+  let channel;
+  let noMargin;
+  ({ channel, noMargin } = arg0);
+  return <ChannelOverflowMenuButton items={useAppChannelOverflowMenuItemsDefault(channel)} noMargin={noMargin} />;
 }
 const ChannelTypes = Constants.ChannelTypes;
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/channel/ChannelOverflowMenu.tsx");
 
-export default function ChannelOverflowMenu(channel) {
-  channel = channel.channel;
+export default function ChannelOverflowMenu(arg0) {
+  let channel;
+  let noMargin;
+  ({ channel, noMargin } = arg0);
+  if (noMargin === undefined) {
+    noMargin = true;
+  }
   let tmp = null;
   if (channel.type === ChannelTypes.GUILD_APP) {
-    tmp = <AppChannelOverflowMenu channel={channel} />;
+    tmp = <AppChannelOverflowMenu channel={channel} noMargin={noMargin} />;
   }
   return tmp;
 };

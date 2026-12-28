@@ -1,15 +1,15 @@
-// Module ID: 17779
-// Function ID: 17780
+// Module ID: 17787
+// Function ID: 17788
 // Name: QuestBarPreview
-// Dependencies: [19, 17, 21, 5398, 575, 17684, 17780, 17781, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 17692, 17788, 17789, 2]
 // Exports: QuestBarPreview
 
-// Module 17779 (QuestBarPreview)
+// Module 17787 (QuestBarPreview)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 17684 */;
-import reactDefault from "react" /* 17780 */;
+import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 17692 */;
+import reactDefault from "react" /* 17788 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

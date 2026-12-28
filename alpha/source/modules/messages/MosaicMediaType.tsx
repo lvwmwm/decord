@@ -1,14 +1,14 @@
-// Module ID: 15173
-// Function ID: 15174
+// Module ID: 15181
+// Function ID: 15182
 // Name: MosaicMediaType
-// Dependencies: [1071, 6018, 1410, 12628, 2]
+// Dependencies: [1071, 6018, 1410, 12630, 2]
 // Exports: getMosaicMediaTypeForAttachment, getMosaicMediaTypeForUnfurledMediaItem, isVisualMedia
 
-// Module 15173 (MosaicMediaType)
+// Module 15181 (MosaicMediaType)
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
 import MediaFormatTesters from "MediaFormatTesters" /* 6018 */;
-import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12628 */;
+import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12630 */;
 import size from "module_2" /* 2 */;
 
 const MessageAttachmentFlags = Constants.MessageAttachmentFlags;

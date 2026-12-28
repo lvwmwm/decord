@@ -1,18 +1,18 @@
-// Module ID: 18126
-// Function ID: 18127
+// Module ID: 18134
+// Function ID: 18135
 // Name: IOSNativePhoneIntegrationSetting
-// Dependencies: [8660, 18127, 1383, 1114, 5226, 12313, 16845, 3395, 18122, 2]
+// Dependencies: [8661, 18135, 1383, 1114, 5226, 12315, 16853, 3395, 18130, 2]
 
-// Module 18126 (IOSNativePhoneIntegrationSetting)
+// Module 18134 (IOSNativePhoneIntegrationSetting)
 import intl2 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _modDef3395 from "module_3395" /* 3395 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import SettingsConstants from "SettingsConstants" /* 8660 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16845 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 18122 */;
-import CallKitMetricCollectionExperimentDefault from "CallKitMetricCollectionExperiment" /* 18127 */;
-import SettingBuilders_mod from "SettingBuilders" /* 12313 */;
+import SettingsConstants from "SettingsConstants" /* 8661 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16853 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 18130 */;
+import CallKitMetricCollectionExperimentDefault from "CallKitMetricCollectionExperiment" /* 18135 */;
+import SettingBuilders_mod from "SettingBuilders" /* 12315 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

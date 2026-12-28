@@ -1,10 +1,10 @@
-// Module ID: 9148
-// Function ID: 9149
+// Module ID: 9149
+// Function ID: 9150
 // Name: NativeVideo
-// Dependencies: [109, 32, 19, 17, 21, 5398, 81, 9149, 6121, 2]
+// Dependencies: [109, 32, 19, 17, 21, 5398, 81, 9150, 6121, 2]
 // Exports: default
 
-// Module 9148 (NativeVideo)
+// Module 9149 (NativeVideo)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -48,7 +48,7 @@ export default function NativeVideo(ref) {
   let tmp21;
   let tmp6;
   let type;
-  const f97972 = (item) => {
+  const f98062 = (item) => {
     let tmp;
     let tmp2;
     [tmp, tmp2] = item;
@@ -95,7 +95,7 @@ export default function NativeVideo(ref) {
   }
   const tmp4Result = str(obj.useState(() => {
     let entries;
-    const obj = { id: String(c10), uri: str, headersKey: json, headers: entries.map(f97972) };
+    const obj = { id: String(c10), uri: str, headersKey: json, headers: entries.map(f98062) };
     c10 = c10 + 1;
     const parsed = JSON.parse(json);
     entries = Object.entries(parsed);
@@ -109,7 +109,7 @@ export default function NativeVideo(ref) {
   }
   if (!tmp15) {
     const _JSON2 = JSON;
-    let obj4 = { id: String(sum), uri: str, headersKey: json, headers: entries.map(f97972) };
+    let obj4 = { id: String(sum), uri: str, headersKey: json, headers: entries.map(f98062) };
     const _String = String;
     sum = closure_10 + 1;
     closure_10 = sum;
@@ -358,7 +358,7 @@ export default function NativeVideo(ref) {
   const tmp24 = closure_9;
   const tmp25 = c7;
   const tmp27 = ref1;
-  const tmp29 = ref1(9149);
+  const tmp29 = ref1(9150);
   if (selectedTextTrack != null) {
     type = selectedTextTrack.type;
   }

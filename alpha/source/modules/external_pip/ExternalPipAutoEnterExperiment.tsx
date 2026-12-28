@@ -1,10 +1,10 @@
-// Module ID: 20408
-// Function ID: 20409
+// Module ID: 20413
+// Function ID: 20414
 // Name: ExternalPipAutoEnterExperiment
 // Dependencies: [1456, 2]
 // Exports: isExternalPipAutoEnterEnabled
 
-// Module 20408 (ExternalPipAutoEnterExperiment)
+// Module 20413 (ExternalPipAutoEnterExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

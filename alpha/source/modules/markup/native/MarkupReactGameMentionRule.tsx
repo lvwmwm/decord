@@ -1,15 +1,15 @@
-// Module ID: 11414
-// Function ID: 11415
+// Module ID: 11415
+// Function ID: 11416
 // Name: MarkupReactGameMentionRule
-// Dependencies: [19, 17, 5962, 21, 575, 5398, 5925, 5963, 6997, 11415, 5946, 2161, 1114, 7018, 5924, 2162, 8392, 6121, 9604, 9609, 9575, 2]
+// Dependencies: [19, 17, 5962, 21, 575, 5398, 5925, 5963, 6997, 11416, 5946, 2161, 1114, 7018, 5924, 2162, 8393, 6121, 9605, 9610, 9576, 2]
 // Exports: createFetchingGameMentionRule
 
-// Module 11414 (MarkupReactGameMentionRule)
+// Module 11415 (MarkupReactGameMentionRule)
 import nativeDefault from "native" /* 575 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5962 */;
-import useGame from "useGame" /* 9575 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9604 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9609 */;
+import useGame from "useGame" /* 9576 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9605 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -42,7 +42,7 @@ class MarkupGameMention {
     const muted = state.muted;
     let obj = state(6997);
     const gameMentionData = obj.useGameMentionData(gameId);
-    let obj2 = state(11415);
+    let obj2 = state(11416);
     const previewMentionLayout = obj2.usePreviewMentionLayout();
     let variant;
     const obj3 = state(5946);
@@ -129,7 +129,7 @@ class MarkupGameMention {
     const tmpResult2 = state(2162);
     if (tmpResult2.isNullOrEmpty(tmp13Result)) {
       const obj8 = { size: "custom", color: str, style: tmp11.icon, accessible: false };
-      tmp21Result = tmp21(tmp(8392).UnknownGameIcon, obj8);
+      tmp21Result = tmp21(tmp(8393).UnknownGameIcon, obj8);
       tmp23 = tmp21;
     } else {
       const obj9 = { source: obj10, resizeMode: "contain", style: tmp11.icon, accessible: false };

@@ -1,9 +1,9 @@
-// Module ID: 13697
-// Function ID: 13698
+// Module ID: 13699
+// Function ID: 13700
 // Name: ChatInputActionButton
 // Dependencies: [19, 17, 21, 5398, 575, 5916, 7031, 2]
 
-// Module 13697 (ChatInputActionButton)
+// Module 13699 (ChatInputActionButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

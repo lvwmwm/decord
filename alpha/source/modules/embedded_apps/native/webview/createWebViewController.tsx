@@ -1,17 +1,17 @@
-// Module ID: 14744
-// Function ID: 14745
+// Module ID: 14748
+// Function ID: 14749
 // Name: createWebViewController
-// Dependencies: [5, 14745, 1071, 6083, 8225, 14746, 1245, 14747, 14750, 14749, 1109, 2]
+// Dependencies: [5, 14749, 1071, 6083, 8226, 14750, 1245, 14751, 14754, 14753, 1109, 2]
 // Exports: default
 
-// Module 14744 (createWebViewController)
+// Module 14748 (createWebViewController)
 import Constants2 from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import bridgeProtocol from "bridgeProtocol" /* 14749 */;
-import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 14750 */;
+import bridgeProtocol from "bridgeProtocol" /* 14753 */;
+import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 14754 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedAppConstants from "EmbeddedAppConstants" /* 14745 */;
+import EmbeddedAppConstants from "EmbeddedAppConstants" /* 14749 */;
 import Constants from "Constants" /* 6083 */;
 import size from "module_2" /* 2 */;
 

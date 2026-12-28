@@ -1,9 +1,9 @@
-// Module ID: 13514
-// Function ID: 13515
+// Module ID: 13516
+// Function ID: 13517
 // Name: FrecencySectionStore
 // Dependencies: [504, 572, 2]
 
-// Module 13514 (FrecencySectionStore)
+// Module 13516 (FrecencySectionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

@@ -1,21 +1,21 @@
-// Module ID: 15127
-// Function ID: 15128
+// Module ID: 15132
+// Function ID: 15133
 // Name: useAppChannelOverflowMenuItems
-// Dependencies: [19, 5580, 5581, 15123, 7906, 15128, 15129, 15130, 14284, 15131, 5977, 15134, 1114, 12847, 14282, 4499, 11335, 6138, 11628, 2]
+// Dependencies: [19, 5580, 5581, 14286, 7906, 15133, 15134, 15135, 14287, 15136, 5977, 15139, 1114, 12849, 15141, 4499, 11336, 6138, 11629, 2]
 // Exports: default
 
-// Module 15127 (useAppChannelOverflowMenuItems)
+// Module 15132 (useAppChannelOverflowMenuItems)
 import intl6 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;
-import ShieldIcon from "ShieldIcon" /* 11335 */;
-import FlagIcon from "FlagIcon" /* 11628 */;
-import RefreshIcon from "RefreshIcon" /* 12847 */;
-import DoorExitIcon from "DoorExitIcon" /* 14282 */;
-import closeFrameDefault from "closeFrame" /* 14284 */;
-import restartFrames from "restartFrames" /* 15130 */;
+import ShieldIcon from "ShieldIcon" /* 11336 */;
+import FlagIcon from "FlagIcon" /* 11629 */;
+import RefreshIcon from "RefreshIcon" /* 12849 */;
+import closeFrameDefault from "closeFrame" /* 14287 */;
+import restartFrames from "restartFrames" /* 15135 */;
+import StopIcon from "StopIcon" /* 15141 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ function useAppChannelAppActions(channel) {
     const obj = { type: EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL, channelId: channel.id, guildId: channel.guild_id };
     return obj;
   }, items);
-  const tmp5 = application_id(15123)(application_id, memo);
+  const tmp5 = application_id(14286)(application_id, memo);
   dependencyMap = tmp5;
   const obj2 = require("useAppChannelApplication");
   const appChannelApplication = obj2.useAppChannelApplication(channel);
@@ -46,9 +46,9 @@ function useAppChannelAppActions(channel) {
   if (appChannelApplication != null) {
     bot = appChannelApplication.bot;
   }
-  const tmp8 = application_id(15128)(application_id);
+  const tmp8 = application_id(15133)(application_id);
   let closure_4 = tmp8;
-  const tmp9 = application_id(15129)(application_id).length > 0;
+  const tmp9 = application_id(15134)(application_id).length > 0;
   let closure_5 = tmp9;
   const items1 = [application_id, bot, channel, tmp8, tmp5, tmp9];
   return obj.useMemo(() => {
@@ -74,7 +74,7 @@ function useAppChannelAppActions(channel) {
         return obj.restartFrame(user, { refresh: true });
       };
     }
-    let obj = { reload: fn, close: fn2, devicePermissions: fn3, appInfo: fn4, report: fn5 };
+    let obj = { reload: fn, stop: fn2, devicePermissions: fn3, appInfo: fn4, report: fn5 };
     fn2 = null;
     if (null != tmp2) {
       fn2 = () => closeFrameDefault(user.id);
@@ -115,11 +115,11 @@ const result = size.fileFinishedImporting("modules/app_channels/native/useAppCha
 export default function useAppChannelOverflowMenuItems(channel) {
   const tmp = useAppChannelAppActions(channel);
   const reload = tmp.reload;
-  const close = tmp.close;
+  const stop = tmp.stop;
   const devicePermissions = tmp.devicePermissions;
   const appInfo = tmp.appInfo;
   const report = tmp.report;
-  let items = [reload, close, devicePermissions, appInfo, report];
+  let items = [reload, stop, devicePermissions, appInfo, report];
   return appInfo.useMemo(() => {
     let intl;
     let intl2;
@@ -131,34 +131,34 @@ export default function useAppChannelOverflowMenuItems(channel) {
     } else {
       const items = [];
       if (null != reload) {
-        const push4 = items.push;
-        const obj2 = { label: intl4.string(intl6.t.kHie4V), IconComponent: RefreshIcon.RefreshIcon, action: tmp26 };
-        intl4 = intl6.intl;
-        push4(obj2);
+        const push3 = items.push;
+        const obj2 = { label: intl3.string(intl6.t.kHie4V), IconComponent: RefreshIcon.RefreshIcon, action: tmp19 };
+        intl3 = intl6.intl;
+        push3(obj2);
       }
-      if (null != close) {
-        const push = items.push;
-        const obj = { label: intl.string(intl6.t.VkMnR2), IconComponent: DoorExitIcon.DoorExitIcon, action: tmp2 };
-        intl = intl6.intl;
-        push(obj);
+      if (null != stop) {
+        const push4 = items.push;
+        const obj3 = { label: intl4.string(intl6.t.wP5B4S), IconComponent: StopIcon.StopIcon, action: tmp2 };
+        intl4 = intl6.intl;
+        push4(obj3);
       }
       const items1 = [];
       if (null != devicePermissions) {
-        const push2 = items1.push;
-        const obj3 = { label: intl2.string(_modDef4499.wum6n2), IconComponent: ShieldIcon.ShieldIcon, action: tmp10 };
-        intl2 = intl6.intl;
-        push2(obj3);
+        const push = items1.push;
+        const obj = { label: intl.string(_modDef4499.wum6n2), IconComponent: ShieldIcon.ShieldIcon, action: tmp3 };
+        intl = intl6.intl;
+        push(obj);
       }
       if (null != appInfo) {
         const push5 = items1.push;
-        const obj4 = { label: intl5.string(intl6.t.Sh2z9g), IconComponent: CircleInformationIcon.CircleInformationIcon, action: tmp18 };
+        const obj4 = { label: intl5.string(intl6.t.Sh2z9g), IconComponent: CircleInformationIcon.CircleInformationIcon, action: tmp11 };
         intl5 = intl6.intl;
         push5(obj4);
       }
-      const push3 = items1.push;
-      const obj5 = { label: intl3.string(intl6.t.NgA5vp), IconComponent: FlagIcon.FlagIcon, variant: "destructive", action: tmp };
-      intl3 = intl6.intl;
-      push3(obj5);
+      const push2 = items1.push;
+      const obj5 = { label: intl2.string(intl6.t.NgA5vp), IconComponent: FlagIcon.FlagIcon, variant: "destructive", action: tmp };
+      intl2 = intl6.intl;
+      push2(obj5);
       const items2 = [items, items1];
       return items2.filter((item) => item.length > 0);
     }

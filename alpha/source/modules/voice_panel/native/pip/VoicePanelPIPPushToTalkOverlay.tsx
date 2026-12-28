@@ -1,10 +1,10 @@
-// Module ID: 20573
-// Function ID: 20574
+// Module ID: 20578
+// Function ID: 20579
 // Name: VoicePanelPIPPushToTalkOverlay
-// Dependencies: [32, 19, 17, 2140, 12117, 21, 1662, 6876, 1189, 5398, 575, 12104, 12127, 12116, 20574, 1383, 5936, 20413, 7189, 1715, 1114, 20575, 2]
+// Dependencies: [32, 19, 17, 2140, 12119, 21, 1662, 6876, 1189, 5398, 575, 12106, 12129, 12118, 20579, 1383, 5936, 20418, 7189, 1715, 1114, 20580, 2]
 // Exports: default
 
-// Module 20573 (VoicePanelPIPPushToTalkOverlay)
+// Module 20578 (VoicePanelPIPPushToTalkOverlay)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
@@ -12,7 +12,7 @@ import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import NativeViewDefault from "NativeView" /* 6876 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12117 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12119 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;

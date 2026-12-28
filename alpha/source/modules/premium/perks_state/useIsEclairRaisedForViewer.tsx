@@ -1,11 +1,11 @@
-// Module ID: 10338
-// Function ID: 10339
+// Module ID: 10339
+// Function ID: 10340
 // Name: useIsEclairRaisedForViewer
-// Dependencies: [10195, 2]
+// Dependencies: [10196, 2]
 // Exports: useIsEclairRaisedForViewer
 
-// Module 10338 (useIsEclairRaisedForViewer)
-import EclairExperiment2 from "EclairExperiment" /* 10195 */;
+// Module 10339 (useIsEclairRaisedForViewer)
+import EclairExperiment2 from "EclairExperiment" /* 10196 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/perks_state/useIsEclairRaisedForViewer.tsx");

@@ -1,12 +1,12 @@
-// Module ID: 10501
-// Function ID: 10502
+// Module ID: 10502
+// Function ID: 10503
 // Name: openLinkedUsersChannel
-// Dependencies: [5, 5250, 5965, 8193, 2]
+// Dependencies: [5, 5250, 5965, 8194, 2]
 // Exports: default
 
-// Module 10501 (openLinkedUsersChannel)
+// Module 10502 (openLinkedUsersChannel)
 import transitionToChannel from "transitionToChannel" /* 5965 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8193 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;

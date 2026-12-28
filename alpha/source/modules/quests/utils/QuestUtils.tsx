@@ -1,21 +1,21 @@
-// Module ID: 9943
-// Function ID: 9944
+// Module ID: 9944
+// Function ID: 9945
 // Name: utils/QuestUtils
-// Dependencies: [32, 5588, 5262, 5330, 5590, 9944, 6271, 9945, 9946, 6011, 9947, 9948, 2]
+// Dependencies: [32, 5588, 5262, 5330, 5590, 9945, 6271, 9946, 9947, 6011, 9948, 9949, 2]
 // Exports: canLaunchActivity, filterQuestsForSocialEntrypoints, getQuestType, isPlayAnyActivityQuest, isQuestFeaturedByHero, isShareableQuest, isStreamingAndCanWatch, setQuestHomeUtmContext, shouldShowBountiesGivenFilters
 
-// Module 9943 (utils/QuestUtils)
+// Module 9944 (utils/QuestUtils)
 import StreamPermissionUtils from "StreamPermissionUtils" /* 6011 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9945 */;
-import QuestSharePolicy from "QuestSharePolicy" /* 9946 */;
-import QuestType2 from "QuestType" /* 9947 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9948 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9946 */;
+import QuestSharePolicy from "QuestSharePolicy" /* 9947 */;
+import QuestType2 from "QuestType" /* 9948 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import GameConsoleStore from "GameConsoleStore" /* 5588 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import VoiceStateStore from "VoiceStateStore" /* 5590 */;
-import QuestUtmStore from "QuestUtmStore" /* 9944 */;
+import QuestUtmStore from "QuestUtmStore" /* 9945 */;
 import QuestConstants from "QuestConstants" /* 6271 */;
 import size from "module_2" /* 2 */;
 
@@ -114,13 +114,13 @@ export function isQuestFeaturedByHero(questHomeHero, id) {
 }
 export function shouldShowBountiesGivenFilters(filters) {
   let constants2;
-  const f100236 = (item) => item.filter === constants.VIRTUAL_CURRENCY;
+  const f100327 = (item) => item.filter === constants.VIRTUAL_CURRENCY;
   const found = filters.filter((group) => "task" === group.group);
   const found1 = filters.filter((group) => "reward" === group.group);
   let tmp = 0 === found.length || found.some((item) => item.filter === constants2.VIDEO);
   if (tmp) {
-    tmp = 0 === found1.length || found1.some(f100236);
-    0 === found1.length || found1.some(f100236);
+    tmp = 0 === found1.length || found1.some(f100327);
+    0 === found1.length || found1.some(f100327);
   }
   return tmp;
 }

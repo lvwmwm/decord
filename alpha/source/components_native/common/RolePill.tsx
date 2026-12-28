@@ -1,10 +1,10 @@
-// Module ID: 10994
-// Function ID: 10995
+// Module ID: 10995
+// Function ID: 10996
 // Name: RolePill
 // Dependencies: [19, 17, 1071, 21, 5398, 575, 5226, 7866, 7868, 6115, 7031, 7882, 7885, 5925, 2]
 // Exports: default
 
-// Module 10994 (RolePill)
+// Module 10995 (RolePill)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ToastUtils from "ToastUtils" /* 6115 */;

@@ -1,10 +1,10 @@
-// Module ID: 19648
-// Function ID: 19649
+// Module ID: 19661
+// Function ID: 19662
 // Name: ConjureRepliedMessage
 // Dependencies: [7981, 1114, 4499, 7979, 7982, 2]
 // Exports: canReplyToConjureMessage, conjureMessageReplyId, repliesByMessage
 
-// Module 19648 (ConjureRepliedMessage)
+// Module 19661 (ConjureRepliedMessage)
 import intl3 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import conjureChatTurns from "conjureChatTurns" /* 7979 */;

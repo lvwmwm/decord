@@ -1,9 +1,9 @@
-// Module ID: 8104
-// Function ID: 8105
+// Module ID: 8105
+// Function ID: 8106
 // Name: TwoWayLinkStyles
 // Dependencies: [5398, 575, 2]
 
-// Module 8104 (TwoWayLinkStyles)
+// Module 8105 (TwoWayLinkStyles)
 import nativeDefault from "native" /* 575 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

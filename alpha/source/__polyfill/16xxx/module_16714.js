@@ -1,30 +1,36 @@
 // Module ID: 16714
 // Function ID: 16715
-// Dependencies: [16627, 16715]
-// Exports: getSupportedTimeZones
+// Dependencies: [16635, 16715]
+// Exports: getSupportedCalendars
 
 // Module 16714
 const require = globalThis.__r;
 let _require;
 
 
-export function getSupportedTimeZones(locale) {
+export function getSupportedCalendars(locale) {
   _require = locale;
-  const timezones = require("module_16715").timezones;
-  return timezones.filter((item) => {
-    function isSupported(timeZone, arg1) {
+  const calendars = require("module_16715").calendars;
+  return calendars.filter((item) => {
+    function isSupportedCalendar(item, arg1) {
       let str = arg1;
       if (undefined === arg1) {
         str = "en";
       }
       try {
-        const obj = { timeZone };
-        const memoizedDateTimeFormat = locale(closure_1_1[0]).createMemoizedDateTimeFormat(str, obj);
-        return memoizedDateTimeFormat.resolvedOptions().timeZone === timeZone;
+        const concat = "".concat;
+        const createMemoizedDateTimeFormat = locale(closure_1_1[0]).createMemoizedDateTimeFormat;
+        const combined = "".concat(str, "-u-ca-");
+        const memoizedDateTimeFormat = createMemoizedDateTimeFormat(combined.concat(item));
+        if ("gregory" === item) {
+          if ("gregory" === memoizedDateTimeFormat.resolvedOptions().calendar) {
+            return false;
+          }
+        }
+        return true;
       } catch (err) {
-        return false;
       }
     }
-    return isSupported(item, locale);
+    return isSupportedCalendar(item, locale);
   });
 }

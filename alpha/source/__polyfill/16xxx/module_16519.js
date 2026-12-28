@@ -1,9 +1,19 @@
 // Module ID: 16519
 // Function ID: 16520
-// Dependencies: [16512]
+// Dependencies: [16505]
 
 // Module 16519
-import _mod16512 from "module_16512" /* 16512 */;
+import _mod16505 from "module_16505" /* 16505 */;
 
 
-export default (arg0, arg1, arg2) => _mod16512(arg0, arg1, arg2) < 0;
+export default (arg0, arg1) => {
+  const tmp = _mod16505(arg0, arg1);
+  let prerelease = null;
+  if (tmp) {
+    prerelease = null;
+    if (tmp.prerelease.length) {
+      prerelease = tmp.prerelease;
+    }
+  }
+  return prerelease;
+};

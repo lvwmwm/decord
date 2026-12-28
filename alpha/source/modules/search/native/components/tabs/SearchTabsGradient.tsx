@@ -1,14 +1,14 @@
-// Module ID: 20056
-// Function ID: 20057
+// Module ID: 20061
+// Function ID: 20062
 // Name: SearchTabsGradient
-// Dependencies: [19, 21, 5916, 575, 5395, 14257, 2]
+// Dependencies: [19, 21, 5916, 575, 5395, 14259, 2]
 // Exports: default
 
-// Module 20056 (SearchTabsGradient)
+// Module 20061 (SearchTabsGradient)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
-import TabsGradientDefault from "TabsGradient" /* 14257 */;
+import TabsGradientDefault from "TabsGradient" /* 14259 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

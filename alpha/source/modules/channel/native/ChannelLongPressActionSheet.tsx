@@ -1,19 +1,19 @@
-// Module ID: 10881
-// Function ID: 10882
+// Module ID: 10882
+// Function ID: 10883
 // Name: ChannelLongPressActionSheet
-// Dependencies: [5, 19, 10882, 6097, 5254, 6330, 5253, 7784, 5250, 9992, 5311, 5305, 5262, 5330, 5577, 5340, 5302, 6265, 1392, 1071, 10883, 21, 8179, 2128, 9325, 1114, 10884, 5977, 6128, 8193, 6022, 10178, 10249, 10886, 6130, 5973, 10908, 4077, 10998, 1100, 10272, 6964, 11000, 11018, 4499, 11019, 5834, 11021, 11269, 11146, 11337, 10926, 11339, 7780, 5544, 7106, 11341, 8273, 11342, 11343, 11345, 11347, 11348, 11350, 7151, 7777, 11352, 9465, 7786, 7781, 11354, 8446, 6963, 11356, 11357, 6987, 6961, 11358, 14279, 5969, 8180, 11628, 8494, 14280, 14281, 14282, 14284, 7149, 6800, 10948, 6134, 9404, 11910, 7868, 6115, 7834, 7861, 11002, 504, 5257, 9294, 9315, 5226, 6920, 9458, 14287, 1189, 14288, 12027, 14289, 14307, 7905, 14312, 14313, 1456, 14315, 14316, 9926, 14323, 7876, 1634, 12028, 7878, 2]
+// Dependencies: [5, 19, 10883, 6097, 5254, 6330, 5253, 7784, 5250, 9993, 5311, 5305, 5262, 5330, 5577, 5340, 5302, 6265, 1392, 1071, 10884, 21, 8180, 2128, 9326, 1114, 10885, 5977, 6128, 8194, 6022, 10179, 10250, 10887, 6130, 5973, 10909, 4077, 10999, 1100, 10273, 6964, 11001, 11019, 4499, 11020, 5834, 11022, 11270, 11147, 11338, 10927, 11340, 7780, 5544, 7106, 11342, 8274, 11343, 11344, 11346, 11348, 11349, 11351, 7151, 7777, 11353, 9466, 7786, 7781, 11355, 8447, 6963, 11357, 11358, 6987, 6961, 11359, 14281, 5969, 8181, 11629, 8495, 14282, 14283, 14284, 5547, 7149, 6800, 10949, 6134, 9405, 11911, 7868, 6115, 7834, 7861, 11003, 504, 5257, 9295, 9316, 5226, 6920, 9459, 14291, 1189, 14292, 12028, 14293, 14311, 7905, 14316, 14055, 14317, 1456, 14319, 14320, 9927, 14327, 7876, 1634, 12029, 7878, 2]
 // Exports: default
 
-// Module 10881 (ChannelLongPressActionSheet)
+// Module 10882 (ChannelLongPressActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 5257 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
 import ActionSheetRow2 from "ActionSheetRow" /* 7878 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9458 */;
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10882 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10883 */;
-import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 14315 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9459 */;
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10883 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10884 */;
+import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 14319 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ChannelSpoilerAgreeStore from "ChannelSpoilerAgreeStore" /* 6097 */;
@@ -22,7 +22,7 @@ import ActiveThreadsStore from "ActiveThreadsStore" /* 6330 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import CategoryCollapseStore from "CategoryCollapseStore" /* 7784 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9992 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9993 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -172,14 +172,15 @@ function ChannelLongPressActionSheetConnected(channel) {
   let isOptedIn;
   let isParentOptedIn;
   let isPinned;
-  let items17;
-  let items18;
+  let items19;
   let items20;
-  let items21;
-  let obj59;
+  let items22;
+  let items23;
+  let obj60;
   let tmp29;
   let tmp30;
-  let tmp5Result32;
+  let tmp59;
+  let tmp5Result34;
   channel = channel.channel;
   const onClose = channel.onClose;
   let guildId;
@@ -187,7 +188,7 @@ function ChannelLongPressActionSheetConnected(channel) {
   let locked;
   let isConjureChannelCandidate;
   let frameId;
-  let items16;
+  let items18;
   let tmp = onClose;
   let tmp2 = guildId;
   let tmp3 = onClose(guildId[95]);
@@ -241,28 +242,28 @@ function ChannelLongPressActionSheetConnected(channel) {
   });
   ({ isOptedIn, isPinned, isParentOptedIn } = stateFromStoresObject1);
   const items3 = [UserGuildSettingsStore];
-  const tmp5Result17 = tmp5(tmp2[98]);
-  const stateFromStores1 = tmp5Result17.useStateFromStores(items3, () => UserGuildSettingsStore.isChannelMuted(guildId, channel.id));
-  const items4 = [ReadStateStore];
   const tmp5Result18 = tmp5(tmp2[98]);
-  const stateFromStores2 = tmp5Result18.useStateFromStores(items4, () => ReadStateStore.hasUnreadOrMentions(channel.id));
-  const tmp5Result19 = tmp5(tmp2[63]);
-  const canMarkChannelUnread = tmp5Result19.useCanMarkChannelUnread(channel);
-  const items5 = [items16];
-  const tmp5Result20 = tmp5(tmp2[98]);
-  const stateFromStores3 = tmp5Result20.useStateFromStores(items5, () => {
+  const stateFromStores1 = tmp5Result18.useStateFromStores(items3, () => UserGuildSettingsStore.isChannelMuted(guildId, channel.id));
+  const items4 = [ReadStateStore];
+  const tmp5Result19 = tmp5(tmp2[98]);
+  const stateFromStores2 = tmp5Result19.useStateFromStores(items4, () => ReadStateStore.hasUnreadOrMentions(channel.id));
+  const tmp5Result20 = tmp5(tmp2[63]);
+  const canMarkChannelUnread = tmp5Result20.useCanMarkChannelUnread(channel);
+  const items5 = [items18];
+  const tmp5Result21 = tmp5(tmp2[98]);
+  const stateFromStores3 = tmp5Result21.useStateFromStores(items5, () => {
     const hasThreadsForChannelResult = null != guildId && ActiveThreadsStore.hasThreadsForChannel(tmp, channel.id);
     return hasThreadsForChannelResult;
   });
   const items6 = [CategoryCollapseStore];
-  const tmp5Result21 = tmp5(tmp2[98]);
-  const stateFromStores4 = tmp5Result21.useStateFromStores(items6, () => CategoryCollapseStore.isCollapsed(channel.parent_id));
-  const items7 = [CollapsedVoiceChannelStore];
   const tmp5Result22 = tmp5(tmp2[98]);
-  const stateFromStores5 = tmp5Result22.useStateFromStores(items7, () => CollapsedVoiceChannelStore.isCollapsed(channel.id));
-  const items8 = [frameId];
+  const stateFromStores4 = tmp5Result22.useStateFromStores(items6, () => CategoryCollapseStore.isCollapsed(channel.parent_id));
+  const items7 = [CollapsedVoiceChannelStore];
   const tmp5Result23 = tmp5(tmp2[98]);
-  const stateFromStores6 = tmp5Result23.useStateFromStores(items8, () => StageInstanceStore.isLive(channel.id));
+  const stateFromStores5 = tmp5Result23.useStateFromStores(items7, () => CollapsedVoiceChannelStore.isCollapsed(channel.id));
+  const items8 = [frameId];
+  const tmp5Result24 = tmp5(tmp2[98]);
+  const stateFromStores6 = tmp5Result24.useStateFromStores(items8, () => StageInstanceStore.isLive(channel.id));
   let tmpResult = tmp(tmp2[30]);
   const tmpResultResult = tmpResult(channel, channel.isPrivate());
   const tmp23 = tmp(tmp2[101])(channel);
@@ -272,8 +273,8 @@ function ChannelLongPressActionSheetConnected(channel) {
   locked = tmp25;
   const items9 = [ChannelStore, GuildMemberStore, GuildRoleStore, tmp7, RelationshipStore, UserStore];
   const items10 = [channel, stateFromStores, tmp25];
-  const tmp5Result24 = tmp5(tmp2[98]);
-  const stateFromStoresObject2 = tmp5Result24.useStateFromStoresObject(items9, () => {
+  const tmp5Result25 = tmp5(tmp2[98]);
+  const stateFromStoresObject2 = tmp5Result25.useStateFromStoresObject(items9, () => {
     let rulesChannelId;
     obj = { locked, isRulesChannel: rulesChannelId === channel.id };
     rulesChannelId = undefined;
@@ -287,7 +288,6 @@ function ChannelLongPressActionSheetConnected(channel) {
   }, items10);
   const channelLabel = stateFromStoresObject2.channelLabel;
   const tmp12 = UserGuildSettingsStore;
-  const tmp26 = UserStore;
   if (null != stateFromStores) {
     let combined = channelLabel;
     if (tmp25) {
@@ -307,15 +307,15 @@ function ChannelLongPressActionSheetConnected(channel) {
     const Avatar = tmp5(tmp2[106]).Avatar;
     tmp30 = <Avatar size={tmp5(tmp2[106]).AvatarSizes.LARGE} channel={channel} />;
   }
-  const items11 = [tmp26];
-  const tmp5Result25 = tmp5(tmp2[98]);
-  const stateFromStores7 = tmp5Result25.useStateFromStores(items11, () => currentUser.getCurrentUser());
+  const items11 = [UserStore];
+  const tmp5Result26 = tmp5(tmp2[98]);
+  const stateFromStores7 = tmp5Result26.useStateFromStores(items11, () => currentUser.getCurrentUser());
   const items12 = [tmp12];
   const tmp35 = null != stateFromStores7 && channel.isOwner(stateFromStores7.id);
-  const tmp5Result26 = tmp5(tmp2[98]);
-  const stateFromStores8 = tmp5Result26.useStateFromStores(items12, () => UserGuildSettingsStore.isMessagesFavorite(channel.id));
-  const tmp5Result27 = tmp5(tmp2[107]);
-  const inappropriateConversationsTiers = tmp5Result27.useInappropriateConversationsTiers(channel);
+  const tmp5Result27 = tmp5(tmp2[98]);
+  const stateFromStores8 = tmp5Result27.useStateFromStores(items12, () => UserGuildSettingsStore.isMessagesFavorite(channel.id));
+  const tmp5Result28 = tmp5(tmp2[107]);
+  const inappropriateConversationsTiers = tmp5Result28.useInappropriateConversationsTiers(channel);
   let isTier1;
   if (inappropriateConversationsTiers != null) {
     isTier1 = inappropriateConversationsTiers.isTier1;
@@ -341,8 +341,8 @@ function ChannelLongPressActionSheetConnected(channel) {
     tmp42 = !isTier21;
   }
   const items13 = [isConjureChannelCandidate];
-  const tmp5Result28 = tmp5(tmp2[98]);
-  const stateFromStores9 = tmp5Result28.useStateFromStores(items13, () => ChannelSpoilerAgreeStore.didAgree(channel.id));
+  const tmp5Result29 = tmp5(tmp2[98]);
+  const stateFromStores9 = tmp5Result29.useStateFromStores(items13, () => ChannelSpoilerAgreeStore.didAgree(channel.id));
   const tmp45 = tmp(tmp2[108])(channel);
   const tmp46 = tmp(tmp2[109])(channel);
   const tmp47 = tmp(tmp2[110])(channel);
@@ -358,76 +358,117 @@ function ChannelLongPressActionSheetConnected(channel) {
       tmp49 = tmp47;
     }
   }
-  const tmp5Result29 = tmp5(tmp2[111]);
-  isConjureChannelCandidate = tmp5Result29.useIsConjureChannelCandidate(channel, "ChannelLongPressActionSheet");
+  const tmp5Result30 = tmp5(tmp2[111]);
+  isConjureChannelCandidate = tmp5Result30.useIsConjureChannelCandidate(channel, "ChannelLongPressActionSheet");
   let tmp52 = null;
-  const tmpResult2 = tmp(tmp2[112]);
+  const tmpResult3 = tmp(tmp2[112]);
   if (isConjureChannelCandidate) {
     tmp52 = channel;
   }
-  const tmpResult1Result = tmpResult2(tmp52);
-  const tmp54 = tmp(tmp2[113])(channel);
-  frameId = tmp54.frameId;
-  const userMuted = tmp54.userMuted;
+  const tmpResult1Result = tmpResult3(tmp52);
+  const items14 = [UserStore];
+  const items15 = [channel];
+  const tmp5Result31 = tmp5(tmp2[98]);
+  const stateFromStores10 = tmp5Result31.useStateFromStores(items14, () => {
+    let user = null;
+    obj = channel;
+    if (channel.isDM()) {
+      user = UserStore.getUser(obj.getRecipientId());
+    }
+    return user;
+  }, items15);
+  let tmp56 = null;
+  if (channel.type === constants.GUILD_VOICE) {
+    let application_id = channel.application_id;
+    if (application_id == null) {
+      application_id = null;
+    }
+    tmp56 = application_id;
+  }
+  const obj6 = { applicationId: tmp56, botUser: stateFromStores10, shouldFetch: tmp59, location: "ChannelLongPressActionSheet" };
+  tmp59 = null != tmp56;
+  const tmpResult4 = tmp(tmp2[113]);
+  if (!tmp59) {
+    let bot;
+    if (stateFromStores10 != null) {
+      bot = stateFromStores10.bot;
+    }
+    tmp59 = true === bot;
+  }
+  let tmpResult2Result = tmpResult1Result;
+  if (tmpResult1Result == null) {
+    tmpResult2Result = tmpResult4(obj6);
+  }
+  let str3 = "app_channel";
+  if (!isConjureChannelCandidate) {
+    let str4 = "bot_dm";
+    if (null != tmp56) {
+      str4 = "voice_channel";
+    }
+    str3 = str4;
+  }
+  const tmp62 = tmp(tmp2[114])(channel);
+  frameId = tmp62.frameId;
+  const userMuted = tmp62.userMuted;
   const useStateFromStores = tmp5(tmp2[98]).useStateFromStores;
-  const items14 = [];
+  const items16 = [];
   tmp5(tmp2[98]);
-  items14[0] = tmp5(tmp2[114]).ApexExperimentStore;
-  const items15 = [isConjureChannelCandidate, frameId];
-  const stateFromStores10 = useStateFromStores(items14, () => {
+  items16[0] = tmp5(tmp2[115]).ApexExperimentStore;
+  const items17 = [isConjureChannelCandidate, frameId];
+  const stateFromStores11 = useStateFromStores(items16, () => {
     let tmp = isConjureChannelCandidate && null != frameId;
     if (tmp) {
       obj = EmbeddedAppShimExperiment;
       tmp = 2 === obj.getEmbeddedAppShimVersion("ChannelLongPressActionSheet");
     }
     return tmp;
-  }, items15);
-  const tmp57 = tmp(tmp2[116])(channel, isConjureChannelCandidate, onClose);
-  let tmp59 = null != tmpResult1Result;
-  const useIsConjureMobileEnabled = tmp5(tmp2[117]).useIsConjureMobileEnabled;
-  tmp5(tmp2[117]);
-  if (!tmp59) {
-    tmp59 = null != tmp57.remixProject;
+  }, items17);
+  const tmp65 = tmp(tmp2[117])(channel, isConjureChannelCandidate, onClose);
+  let tmp67 = null != tmpResult2Result;
+  const useIsConjureMobileEnabled = tmp5(tmp2[118]).useIsConjureMobileEnabled;
+  tmp5(tmp2[118]);
+  if (!tmp67) {
+    tmp67 = null != tmp65.remixProject;
   }
-  const isConjureMobileEnabled = useIsConjureMobileEnabled(tmp59, "ChannelLongPressActionSheet");
-  const tmp61 = tmp(tmp2[118])(channel, "ChannelLongPressActionSheet");
+  const isConjureMobileEnabled = useIsConjureMobileEnabled(tmp67, "ChannelLongPressActionSheet");
+  const tmp69 = tmp(tmp2[119])(channel, "ChannelLongPressActionSheet");
   let isStaffResult;
   if (stateFromStores7 != null) {
     isStaffResult = stateFromStores7.isStaff();
   }
-  let tmp63 = null;
+  let tmp71 = null;
   if (isConjureMobileEnabled) {
-    tmp63 = null;
-    if (!tmp57.hasEditButton) {
+    tmp71 = null;
+    if (!tmp65.hasEditButton) {
       let id;
-      if (tmpResult1Result != null) {
-        id = tmpResult1Result.id;
+      if (tmpResult2Result != null) {
+        id = tmpResult2Result.id;
       }
       if (id == null) {
         id = null;
       }
-      tmp63 = id;
+      tmp71 = id;
     }
   }
   let remixProject = null;
   if (isConjureMobileEnabled) {
     remixProject = null;
-    if (!tmp57.hasCopyButton) {
-      remixProject = tmp57.remixProject;
+    if (!tmp65.hasCopyButton) {
+      remixProject = tmp65.remixProject;
     }
   }
-  let tmp66 = null;
-  if (stateFromStores10) {
-    tmp66 = userMuted;
+  let tmp74 = null;
+  if (stateFromStores11) {
+    tmp74 = userMuted;
   }
   let closure_6 = tmp49;
-  id = tmp63;
+  id = tmp71;
   const guildId1 = channel.getGuildId();
-  const obj6 = { sectionKey: "dm", buttons: [] };
+  const obj7 = { sectionKey: "dm", buttons: [] };
   if (channel.isDM()) {
-    let buttons = obj6.buttons;
+    let buttons = obj7.buttons;
     const push = buttons.push;
-    const obj7 = {
+    const obj8 = {
       label: intl2.string(tmp5(tmp2[25]).t.LYju5J),
       IconComponent: tmp5(tmp2[26]).UserCircleIcon,
       onPress() {
@@ -437,11 +478,11 @@ function ChannelLongPressActionSheetConnected(channel) {
         }
     };
     intl2 = tmp5(tmp2[25]).intl;
-    push(obj7);
+    push(obj8);
     if (!isFavoritesGuildSelected) {
-      const buttons1 = obj6.buttons;
+      const buttons1 = obj7.buttons;
       const push2 = buttons1.push;
-      const obj8 = {
+      const obj9 = {
         label: intl3.string(tmp5(tmp2[25]).t.jsvgc3),
         IconComponent: tmp5(tmp2[28]).UserMinusIcon,
         onPress() {
@@ -450,16 +491,16 @@ function ChannelLongPressActionSheetConnected(channel) {
             }
       };
       intl3 = tmp5(tmp2[25]).intl;
-      push2(obj8);
+      push2(obj9);
     }
   }
-  const obj9 = { sectionKey: "gdm", buttons: [] };
-  const obj10 = { sectionKey: "gdm-destructive", buttons: [] };
+  const obj10 = { sectionKey: "gdm", buttons: [] };
+  const obj11 = { sectionKey: "gdm-destructive", buttons: [] };
   if (channel.isGroupDM()) {
     if (!isFavoritesGuildSelected) {
-      const buttons2 = obj10.buttons;
+      const buttons2 = obj11.buttons;
       const push3 = buttons2.push;
-      const obj11 = {
+      const obj12 = {
         label: intl4.string(tmp5(tmp2[25]).t["26C4oi"]),
         IconComponent: tmp5(tmp2[28]).UserMinusIcon,
         isDestructive: true,
@@ -501,11 +542,11 @@ function ChannelLongPressActionSheetConnected(channel) {
             }
       };
       intl4 = tmp5(tmp2[25]).intl;
-      push3(obj11);
+      push3(obj12);
     }
-    const buttons3 = obj9.buttons;
+    const buttons3 = obj10.buttons;
     const push4 = buttons3.push;
-    const obj12 = {
+    const obj13 = {
       label: intl5.string(tmp5(tmp2[25]).t["1r5E+m"]),
       IconComponent: tmp5(tmp2[32]).PencilIcon,
       onPress() {
@@ -514,11 +555,11 @@ function ChannelLongPressActionSheetConnected(channel) {
         }
     };
     intl5 = tmp5(tmp2[25]).intl;
-    push4(obj12);
+    push4(obj13);
     if (tmp35) {
-      const buttons4 = obj9.buttons;
+      const buttons4 = obj10.buttons;
       const push5 = buttons4.push;
-      const obj13 = {
+      const obj14 = {
         label: intl6.string(tmp5(tmp2[25]).t.OQ9MKu),
         IconComponent: tmp5(tmp2[34]).LinkIcon,
         onPress() {
@@ -528,18 +569,18 @@ function ChannelLongPressActionSheetConnected(channel) {
             }
       };
       intl6 = tmp5(tmp2[25]).intl;
-      push5(obj13);
+      push5(obj14);
     }
   }
-  items16 = [];
-  if (obj6.buttons.length > 0) {
-    items16.push(obj6);
+  items18 = [];
+  if (obj7.buttons.length > 0) {
+    items18.push(obj7);
   }
-  const tmp74 = isFavoritesGuildSelected && null != channel.guild_id && !channel.isCategory();
-  if (tmp74) {
-    const obj14 = { sectionKey: "go-to-server", buttons: items17 };
-    const push6 = items16.push;
-    const obj15 = {
+  const tmp82 = isFavoritesGuildSelected && null != channel.guild_id && !channel.isCategory();
+  if (tmp82) {
+    const obj15 = { sectionKey: "go-to-server", buttons: items19 };
+    const push6 = items18.push;
+    const obj16 = {
       label: intl7.string(tmp(tmp2[37])["3KruG3"]),
       IconComponent: tmp5(tmp2[38]).ServerIcon,
       onPress() {
@@ -548,42 +589,42 @@ function ChannelLongPressActionSheetConnected(channel) {
         }
     };
     intl7 = tmp5(tmp2[25]).intl;
-    items17 = [obj15];
-    push6(obj14);
+    items19 = [obj16];
+    push6(obj15);
   }
   if (null != tmp46) {
-    const obj16 = { sectionKey: "favorites-add-to-category", buttons: items18 };
-    const push7 = items16.push;
-    items18 = [{ label: tmp46.label, IconComponent: tmp5(tmp2[40]).PlusLargeIcon, onPress: tmp46.perform }];
-    const obj17 = { label: tmp46.label, IconComponent: tmp5(tmp2[40]).PlusLargeIcon, onPress: tmp46.perform };
-    push7(obj16);
+    const obj17 = { sectionKey: "favorites-add-to-category", buttons: items20 };
+    const push7 = items18.push;
+    items20 = [{ label: tmp46.label, IconComponent: tmp5(tmp2[40]).PlusLargeIcon, onPress: tmp46.perform }];
+    const obj18 = { label: tmp46.label, IconComponent: tmp5(tmp2[40]).PlusLargeIcon, onPress: tmp46.perform };
+    push7(obj17);
   }
-  const items19 = [];
+  const items21 = [];
   if (null != tmp49) {
-    const push8 = items19.push;
-    const obj18 = {
+    const push8 = items21.push;
+    const obj19 = {
       label: tmp49.label,
       IconComponent: tmp5(tmp2[41]).FolderIcon,
       onPress() {
           onClose(guildId[42])(channel.id, closure_6);
         }
     };
-    push8(obj18);
+    push8(obj19);
   }
-  const tmp78 = tmp(tmp2[43])(tmp45);
-  if (null != tmp78) {
-    items19.push(tmp78);
+  const tmp86 = tmp(tmp2[43])(tmp45);
+  if (null != tmp86) {
+    items21.push(tmp86);
   }
-  if (items19.length > 0) {
-    const obj19 = { sectionKey: "favorites", buttons: items19 };
-    items16.push(obj19);
+  if (items21.length > 0) {
+    const obj20 = { sectionKey: "favorites", buttons: items21 };
+    items18.push(obj20);
   }
-  const obj20 = { sectionKey: "conjure", buttons: [] };
-  const tmp81 = null != remixProject && null != guildId1;
-  if (tmp81) {
-    const buttons5 = obj20.buttons;
+  const obj21 = { sectionKey: "conjure", buttons: [] };
+  const tmp89 = null != remixProject && null != guildId1;
+  if (tmp89) {
+    const buttons5 = obj21.buttons;
     const push9 = buttons5.push;
-    const obj21 = {
+    const obj22 = {
       label: intl8.string(tmp(tmp2[44]).XWgAfc),
       IconComponent: tmp5(tmp2[45]).PaperPlusIcon,
       onPress() {
@@ -594,33 +635,33 @@ function ChannelLongPressActionSheetConnected(channel) {
         }
     };
     intl8 = tmp5(tmp2[25]).intl;
-    push9(obj21);
+    push9(obj22);
   }
-  const tmp83 = null != tmp63 && null != guildId1;
-  if (tmp83) {
-    const buttons6 = obj20.buttons;
+  if (null != tmp71) {
+    const buttons6 = obj21.buttons;
     const push10 = buttons6.push;
-    const obj22 = {
+    const obj23 = {
       label: intl9.string(tmp(tmp2[44]).jMMrDM),
       IconComponent: tmp5(tmp2[49]).MagicWandIcon,
       onPress() {
-          onClose(guildId[48])(id);
+          obj = { entryPoint: str3 };
+          onClose(guildId[48])(id, obj);
         }
     };
     intl9 = tmp5(tmp2[25]).intl;
-    push10(obj22);
+    push10(obj23);
   }
-  if (obj20.buttons.length > 0) {
-    items16.push(obj20);
+  if (obj21.buttons.length > 0) {
+    items18.push(obj21);
   }
-  const obj23 = { sectionKey: "channel-actions", buttons: [] };
+  const obj24 = { sectionKey: "channel-actions", buttons: [] };
   if (canCreateInstantInvite) {
-    canCreateInstantInvite = channel.type !== constants.GUILD_CATEGORY;
+    canCreateInstantInvite = channel.type !== tmp55.GUILD_CATEGORY;
   }
   if (canCreateInstantInvite) {
-    const buttons7 = obj23.buttons;
+    const buttons7 = obj24.buttons;
     const push11 = buttons7.push;
-    const obj24 = {
+    const obj25 = {
       label: intl10.string(tmp5(tmp2[25]).t.VINpSK),
       IconComponent: tmp5(tmp2[50]).GroupPlusIcon,
       onPress() {
@@ -630,13 +671,13 @@ function ChannelLongPressActionSheetConnected(channel) {
         }
     };
     intl10 = tmp5(tmp2[25]).intl;
-    push11(obj24);
+    push11(obj25);
   }
-  const tmp88 = isFavoritesGuildSelected || null == guildId1 || channel.isThread();
-  if (!tmp88) {
+  const tmp94 = isFavoritesGuildSelected || null == guildId1 || channel.isThread();
+  if (!tmp94) {
     if (!channel.isCategory()) {
       let string2Result;
-      const buttons8 = obj23.buttons;
+      const buttons8 = obj24.buttons;
       const push12 = buttons8.push;
       const intl11 = tmp5(tmp2[25]).intl;
       const string2 = intl11.string;
@@ -646,7 +687,7 @@ function ChannelLongPressActionSheetConnected(channel) {
       } else {
         string2Result = string2(t2.RMpwZu);
       }
-      const obj25 = {
+      const obj26 = {
         label: string2Result,
         IconComponent: tmp5(tmp2[52]).PinIcon,
         onPress() {
@@ -687,26 +728,26 @@ function ChannelLongPressActionSheetConnected(channel) {
               }
             }
       };
-      push12(obj25);
+      push12(obj26);
     }
     if (optInEnabledForGuild) {
-      const buttons9 = obj23.buttons;
+      const buttons9 = obj24.buttons;
       const push13 = buttons9.push;
-      const obj26 = { label: null, IconComponent: null, onPress: null };
+      const obj27 = { label: null, IconComponent: null, onPress: null };
       const intl12 = tmp5(tmp2[25]).intl;
       const string3 = intl12.string;
       const t3 = tmp5(tmp2[25]).t;
       if (isParentOptedIn) {
-        obj26.label = string3(t3.jNphKT);
-        obj26.IconComponent = tmp5(tmp2[55]).XSmallIcon;
-        obj26.onPress = function onPress() {
+        obj27.label = string3(t3.jNphKT);
+        obj27.IconComponent = tmp5(tmp2[55]).XSmallIcon;
+        obj27.onPress = function onPress() {
           if (null != channel.parent_id) {
             obj = channel(guildId[53]);
             const obj2 = { section: constants3.CHANNEL_ACTION_SHEET };
             obj.setOptInChannel(guildId1, tmp.parent_id, false, obj2);
           }
         };
-        push13(obj26);
+        push13(obj27);
       } else {
         let string3Result;
         let PlusLargeIcon;
@@ -715,27 +756,27 @@ function ChannelLongPressActionSheetConnected(channel) {
         } else {
           string3Result = string3(t3["9mysCh"]);
         }
-        obj26.label = string3Result;
+        obj27.label = string3Result;
         if (isOptedIn) {
           PlusLargeIcon = tmp5(tmp2[55]).XSmallIcon;
         } else {
           PlusLargeIcon = tmp5(tmp2[40]).PlusLargeIcon;
         }
-        obj26.IconComponent = PlusLargeIcon;
-        obj26.onPress = function onPress() {
+        obj27.IconComponent = PlusLargeIcon;
+        obj27.onPress = function onPress() {
           obj = channel(guildId[53]);
           const obj2 = { section: constants3.CHANNEL_ACTION_SHEET };
           obj.setOptInChannel(guildId1, channel.id, !isOptedIn, obj2);
         };
-        push13(obj26);
+        push13(obj27);
       }
     }
   }
   const isForumLikeChannelResult = closure_9(channel.type) || closure_10(channel.type) || channel.isForumLikeChannel();
   if (isForumLikeChannelResult) {
-    const buttons10 = obj23.buttons;
+    const buttons10 = obj24.buttons;
     const push14 = buttons10.push;
-    const obj27 = {
+    const obj28 = {
       label: intl13.string(tmp5(tmp2[25]).t.WqhZss),
       IconComponent: tmp5(tmp2[34]).LinkIcon,
       isDestructive: false,
@@ -745,12 +786,12 @@ function ChannelLongPressActionSheetConnected(channel) {
         }
     };
     intl13 = tmp5(tmp2[25]).intl;
-    push14(obj27);
+    push14(obj28);
   }
-  const tmp98 = !isFavoritesGuildSelected && channel.isPrivate();
-  if (tmp98) {
+  const tmp104 = !isFavoritesGuildSelected && channel.isPrivate();
+  if (tmp104) {
     let string4Result;
-    const buttons11 = obj23.buttons;
+    const buttons11 = obj24.buttons;
     const push15 = buttons11.push;
     const intl14 = tmp5(tmp2[25]).intl;
     const string4 = intl14.string;
@@ -760,7 +801,7 @@ function ChannelLongPressActionSheetConnected(channel) {
     } else {
       string4Result = string4(t4["uKw3A+"]);
     }
-    const obj28 = {
+    const obj29 = {
       label: string4Result,
       IconComponent: tmp5(tmp2[52]).PinIcon,
       onPress() {
@@ -768,13 +809,13 @@ function ChannelLongPressActionSheetConnected(channel) {
           obj.setMessagesFavorite(channel.id, !stateFromStores8);
         }
     };
-    push15(obj28);
+    push15(obj29);
   }
-  const obj29 = { sectionKey: "safety-warning-tooling", buttons: [] };
+  const obj30 = { sectionKey: "safety-warning-tooling", buttons: [] };
   if (tmp39) {
-    const buttons12 = obj29.buttons;
+    const buttons12 = obj30.buttons;
     const push16 = buttons12.push;
-    const obj30 = {
+    const obj31 = {
       label: intl15.string(tmp5(tmp2[25]).t.EuzCET),
       IconComponent: tmp5(tmp2[57]).WarningIcon,
       onPress() {
@@ -783,12 +824,12 @@ function ChannelLongPressActionSheetConnected(channel) {
         }
     };
     intl15 = tmp5(tmp2[25]).intl;
-    push16(obj30);
+    push16(obj31);
   }
   if (tmp42) {
-    const buttons13 = obj29.buttons;
+    const buttons13 = obj30.buttons;
     const push17 = buttons13.push;
-    const obj31 = {
+    const obj32 = {
       label: intl16.string(tmp5(tmp2[25]).t["tBw/1i"]),
       IconComponent: tmp5(tmp2[57]).WarningIcon,
       onPress() {
@@ -797,19 +838,19 @@ function ChannelLongPressActionSheetConnected(channel) {
         }
     };
     intl16 = tmp5(tmp2[25]).intl;
-    push17(obj31);
+    push17(obj32);
   }
-  if (obj29.buttons.length > 0) {
-    items16.push(obj29);
+  if (obj30.buttons.length > 0) {
+    items18.push(obj30);
   }
   if (true === isStaffResult) {
     if (setting) {
       if (channel.isDM()) {
-        const obj32 = { sectionKey: "message-request", buttons: [] };
+        const obj33 = { sectionKey: "message-request", buttons: [] };
         if (true !== channel.isMessageRequest) {
-          const buttons14 = obj32.buttons;
+          const buttons14 = obj33.buttons;
           const push18 = buttons14.push;
-          const obj33 = {
+          const obj34 = {
             label: intl17.string(tmp5(tmp2[25]).t.L6623r),
             IconComponent: tmp5(tmp2[59]).InboxIcon,
             onPress() {
@@ -818,11 +859,11 @@ function ChannelLongPressActionSheetConnected(channel) {
                     }
           };
           intl17 = tmp5(tmp2[25]).intl;
-          push18(obj33);
+          push18(obj34);
         }
-        const buttons15 = obj32.buttons;
+        const buttons15 = obj33.buttons;
         const push19 = buttons15.push;
-        const obj34 = {
+        const obj35 = {
           label: intl18.string(tmp5(tmp2[25]).t["85YWlY"]),
           IconComponent: tmp5(tmp2[59]).InboxIcon,
           onPress() {
@@ -831,26 +872,26 @@ function ChannelLongPressActionSheetConnected(channel) {
                 }
         };
         intl18 = tmp5(tmp2[25]).intl;
-        push19(obj34);
-        if (obj32.buttons.length > 0) {
-          items16.push(obj32);
+        push19(obj35);
+        if (obj33.buttons.length > 0) {
+          items18.push(obj33);
         }
       }
     }
   }
-  if (obj23.buttons.length > 0) {
-    items16.push(obj23);
+  if (obj24.buttons.length > 0) {
+    items18.push(obj24);
   }
-  const obj35 = { sectionKey: "notifications", buttons: [] };
-  const tmp108 = closure_11(channel.type) || channel.isCategory() || channel.isForumLikeChannel();
-  if (tmp108) {
+  const obj36 = { sectionKey: "notifications", buttons: [] };
+  const tmp114 = closure_11(channel.type) || channel.isCategory() || channel.isForumLikeChannel();
+  if (tmp114) {
     const MarkChannelUnreadExperiment = tmp5(tmp2[61]).MarkChannelUnreadExperiment;
     if (MarkChannelUnreadExperiment.getConfig({ location: "channel_action_sheet" }).enabled) {
       if (!stateFromStores2) {
         if (canMarkChannelUnread) {
-          const buttons16 = obj35.buttons;
+          const buttons16 = obj36.buttons;
           const push20 = buttons16.push;
-          const obj36 = {
+          const obj37 = {
             label: intl19.string(tmp5(tmp2[25]).t.RpE9k7),
             IconComponent: tmp5(tmp2[62]).ChatMarkUnreadIcon,
             onPress() {
@@ -858,13 +899,13 @@ function ChannelLongPressActionSheetConnected(channel) {
                     }
           };
           intl19 = tmp5(tmp2[25]).intl;
-          push20(obj36);
+          push20(obj37);
         }
       }
     }
-    const buttons17 = obj35.buttons;
+    const buttons17 = obj36.buttons;
     const push21 = buttons17.push;
-    const obj37 = {
+    const obj38 = {
       label: intl20.string(tmp5(tmp2[25]).t.e6RscS),
       IconComponent: tmp5(tmp2[64]).EyeIcon,
       onPress() {
@@ -874,15 +915,15 @@ function ChannelLongPressActionSheetConnected(channel) {
         }
     };
     intl20 = tmp5(tmp2[25]).intl;
-    push21(obj37);
+    push21(obj38);
   }
   if (!closure_12(channel.type)) {
     let formatToPlainStringResult;
-    const tmp117 = closure_9(channel.type) || channel.isCategory() || channel.isGuildStageVoice() || channel.isForumLikeChannel();
-    if (tmp117) {
-      const buttons18 = obj35.buttons;
+    const tmp123 = closure_9(channel.type) || channel.isCategory() || channel.isGuildStageVoice() || channel.isForumLikeChannel();
+    if (tmp123) {
+      const buttons18 = obj36.buttons;
       const push24 = buttons18.push;
-      const obj38 = {
+      const obj39 = {
         label: intl28.string(tmp5(tmp2[25]).t.h850Ss),
         IconComponent: tmp5(tmp2[70]).ChannelNotificationIcon,
         disableColor: true,
@@ -894,17 +935,17 @@ function ChannelLongPressActionSheetConnected(channel) {
             }
       };
       intl28 = tmp5(tmp2[25]).intl;
-      push24(obj38);
+      push24(obj39);
     }
-    if (obj35.buttons.length > 0) {
-      items16.push(obj35);
+    if (obj36.buttons.length > 0) {
+      items18.push(obj36);
     }
-    const obj39 = { sectionKey: "threads", buttons: [] };
-    const tmp120 = channel.isThread() || channel.isForumLikeChannel() || !stateFromStores3 || tmp23;
-    if (!tmp120) {
-      const buttons19 = obj39.buttons;
+    const obj40 = { sectionKey: "threads", buttons: [] };
+    const tmp126 = channel.isThread() || channel.isForumLikeChannel() || !stateFromStores3 || tmp23;
+    if (!tmp126) {
+      const buttons19 = obj40.buttons;
       const push25 = buttons19.push;
-      const obj40 = {
+      const obj41 = {
         label: intl29.string(tmp5(tmp2[25]).t.B2panI),
         IconComponent: tmp5(tmp2[72]).ThreadIcon,
         onPress() {
@@ -912,16 +953,16 @@ function ChannelLongPressActionSheetConnected(channel) {
             }
       };
       intl29 = tmp5(tmp2[25]).intl;
-      push25(obj40);
+      push25(obj41);
     }
-    if (obj39.buttons.length > 0) {
-      items16.push(obj39);
+    if (obj40.buttons.length > 0) {
+      items18.push(obj40);
     }
-    const obj41 = { sectionKey: "voice", buttons: [] };
-    const tmp124 = closure_10(channel.type) && !stateFromStores4;
-    if (tmp124) {
+    const obj42 = { sectionKey: "voice", buttons: [] };
+    const tmp130 = closure_10(channel.type) && !stateFromStores4;
+    if (tmp130) {
       let string6Result;
-      const buttons20 = obj41.buttons;
+      const buttons20 = obj42.buttons;
       const push26 = buttons20.push;
       const intl30 = tmp5(tmp2[25]).intl;
       const string6 = intl30.string;
@@ -931,7 +972,7 @@ function ChannelLongPressActionSheetConnected(channel) {
       } else {
         string6Result = string6(t6.LxzNiu);
       }
-      const obj42 = {
+      const obj43 = {
         label: string6Result,
         IconComponent: tmp5(tmp2[26]).UserCircleIcon,
         onPress() {
@@ -939,26 +980,26 @@ function ChannelLongPressActionSheetConnected(channel) {
               obj.update(channel.id);
             }
       };
-      push26(obj42);
+      push26(obj43);
     }
     if (channel.isGuildVocal()) {
-      const buttons21 = obj41.buttons;
+      const buttons21 = obj42.buttons;
       const push27 = buttons21.push;
-      const obj43 = { label: null, IconComponent: null, onPress: null };
+      const obj44 = { label: null, IconComponent: null, onPress: null };
       const isGuildStageVoiceResult1 = channel.isGuildStageVoice();
       const intl31 = tmp5(tmp2[25]).intl;
       const string7 = intl31.string;
       const t7 = tmp5(tmp2[25]).t;
       if (isGuildStageVoiceResult1) {
-        obj43.label = string7(t7["7vb2cc"]);
-        obj43.IconComponent = tmp5(tmp2[75]).StageIcon;
-        obj43.onPress = function onPress() {
+        obj44.label = string7(t7["7vb2cc"]);
+        obj44.IconComponent = tmp5(tmp2[75]).StageIcon;
+        obj44.onPress = function onPress() {
           handleVoiceOrStageChannelConnectPress(channel);
         };
-        push27(obj43);
-        const buttons22 = obj41.buttons;
+        push27(obj44);
+        const buttons22 = obj42.buttons;
         const push28 = buttons22.push;
-        const obj44 = {
+        const obj45 = {
           label: intl32.string(tmp5(tmp2[25]).t.ZXxLQg),
           IconComponent: tmp5(tmp2[76]).ChatIcon,
           onPress() {
@@ -971,24 +1012,24 @@ function ChannelLongPressActionSheetConnected(channel) {
                 }
         };
         intl32 = tmp5(tmp2[25]).intl;
-        push28(obj44);
+        push28(obj45);
       } else {
-        obj43.label = string7(t7.ZXxLQg);
-        obj43.IconComponent = tmp5(tmp2[76]).ChatIcon;
-        obj43.onPress = function onPress() {
+        obj44.label = string7(t7.ZXxLQg);
+        obj44.IconComponent = tmp5(tmp2[76]).ChatIcon;
+        obj44.onPress = function onPress() {
           handleVoiceOrStageChannelConnectPress(channel);
           obj = onClose(guildId[79]);
           obj.updateChatOpen(channel.id, true);
           onClose(guildId[78])();
         };
-        push27(obj43);
+        push27(obj44);
       }
     }
-    const tmp131 = channel.isGuildStageVoice() && stateFromStores6 && canModerateStage;
-    if (tmp131) {
-      const buttons23 = obj41.buttons;
+    const tmp137 = channel.isGuildStageVoice() && stateFromStores6 && canModerateStage;
+    if (tmp137) {
+      const buttons23 = obj42.buttons;
       const push29 = buttons23.push;
-      const obj45 = {
+      const obj46 = {
         label: intl33.string(tmp5(tmp2[25]).t.saZaRb),
         IconComponent: tmp5(tmp2[55]).XSmallIcon,
         isDestructive: true,
@@ -1045,13 +1086,13 @@ function ChannelLongPressActionSheetConnected(channel) {
             }
       };
       intl33 = tmp5(tmp2[25]).intl;
-      push29(obj45);
+      push29(obj46);
     }
-    const tmp133 = channel.isGuildStageVoice() && stateFromStores6 && canConnect;
-    if (tmp133) {
-      const buttons24 = obj41.buttons;
+    const tmp139 = channel.isGuildStageVoice() && stateFromStores6 && canConnect;
+    if (tmp139) {
+      const buttons24 = obj42.buttons;
       const push30 = buttons24.push;
-      const obj46 = {
+      const obj47 = {
         label: intl34.string(tmp5(tmp2[25]).t["+78Pfm"]),
         IconComponent: tmp5(tmp2[81]).FlagIcon,
         isDestructive: true,
@@ -1061,15 +1102,15 @@ function ChannelLongPressActionSheetConnected(channel) {
             }
       };
       intl34 = tmp5(tmp2[25]).intl;
-      push30(obj46);
+      push30(obj47);
     }
-    if (obj41.buttons.length > 0) {
-      items16.push(obj41);
+    if (obj42.buttons.length > 0) {
+      items18.push(obj42);
     }
     if (channel.type === constants.GUILD_APP) {
       if (null != channel.application_id) {
-        const obj47 = { sectionKey: "app-channel", buttons: items20 };
-        const obj48 = {
+        const obj48 = { sectionKey: "app-channel", buttons: items22 };
+        const obj49 = {
           label: intl41.string(tmp5(tmp2[25]).t.ZXxLQg),
           IconComponent: tmp5(tmp2[76]).ChatIcon,
           onPress() {
@@ -1078,34 +1119,38 @@ function ChannelLongPressActionSheetConnected(channel) {
                 }
         };
         intl41 = tmp5(tmp2[25]).intl;
-        items20 = [obj48];
-        const tmp137 = null != frameId && null != tmp66;
-        if (tmp137) {
-          const buttons25 = obj47.buttons;
-          buttons25.push(tmp(tmp2[84])(frameId, tmp66));
+        items22 = [obj49];
+        const tmp142 = null != frameId && null != tmp74;
+        if (tmp142) {
+          const buttons25 = obj48.buttons;
+          buttons25.push(tmp(tmp2[84])(frameId, tmp74));
         }
         if (null != frameId) {
-          const buttons26 = obj47.buttons;
+          const buttons26 = obj48.buttons;
           const push31 = buttons26.push;
-          const obj49 = {
+          const obj50 = {
             label: intl35.string(tmp5(tmp2[25]).t.VkMnR2),
-            IconComponent: tmp5(tmp2[85]).DoorExitIcon,
+            IconComponent: tmp5(tmp2[55]).XSmallIcon,
             onPress() {
-                      onClose(guildId[86])(frameId);
+                      let obj2;
+                      obj = { frameId, exitIfSelected: obj2.getChatLayout().isChatBesideChannelList };
+                      const tmp = onClose(guildId[85]);
+                      obj2 = channel(guildId[86]);
+                      tmp(channel, obj);
                     }
           };
           intl35 = tmp5(tmp2[25]).intl;
-          push31(obj49);
+          push31(obj50);
         }
-        items16.push(obj47);
+        items18.push(obj48);
       }
     }
     if (channel.isSpoilerChannel()) {
       if (stateFromStores9) {
-        const obj50 = { sectionKey: "spoiler", buttons: [] };
-        const buttons27 = obj50.buttons;
+        const obj51 = { sectionKey: "spoiler", buttons: [] };
+        const buttons27 = obj51.buttons;
         const push32 = buttons27.push;
-        const obj51 = {
+        const obj52 = {
           label: intl36.string(tmp5(tmp2[25]).t.ix2UVZ),
           IconComponent: tmp5(tmp2[87]).EyeSlashIcon,
           onPress() {
@@ -1114,14 +1159,14 @@ function ChannelLongPressActionSheetConnected(channel) {
                 }
         };
         intl36 = tmp5(tmp2[25]).intl;
-        push32(obj51);
-        items16.push(obj50);
+        push32(obj52);
+        items18.push(obj51);
       }
     }
-    const obj52 = { sectionKey: "admin-actions", buttons: [] };
+    const obj53 = { sectionKey: "admin-actions", buttons: [] };
     if (canEditChannel) {
       let string8Result;
-      const buttons28 = obj52.buttons;
+      const buttons28 = obj53.buttons;
       const push33 = buttons28.push;
       const isCategoryResult = channel.isCategory();
       const intl37 = tmp5(tmp2[25]).intl;
@@ -1132,7 +1177,7 @@ function ChannelLongPressActionSheetConnected(channel) {
       } else {
         string8Result = string8(t8["3gUsJb"]);
       }
-      const obj53 = {
+      const obj54 = {
         label: string8Result,
         IconComponent: tmp5(tmp2[89]).SettingsIcon,
         onPress() {
@@ -1142,7 +1187,7 @@ function ChannelLongPressActionSheetConnected(channel) {
               obj2.open(channel.id);
             }
       };
-      push33(obj53);
+      push33(obj54);
     }
     if (canManageChannel) {
       canManageChannel = closure_9(channel.type) || channel.isForumLikeChannel() || channel.isGuildVoice() || channel.isCategory();
@@ -1150,7 +1195,7 @@ function ChannelLongPressActionSheetConnected(channel) {
     }
     if (canManageChannel) {
       let string9Result;
-      const buttons29 = obj52.buttons;
+      const buttons29 = obj53.buttons;
       const push34 = buttons29.push;
       const isCategoryResult1 = channel.isCategory();
       const intl38 = tmp5(tmp2[25]).intl;
@@ -1161,7 +1206,7 @@ function ChannelLongPressActionSheetConnected(channel) {
       } else {
         string9Result = string9(t9.dEaPc4);
       }
-      const obj54 = {
+      const obj55 = {
         label: string9Result,
         IconComponent: CopyIcon,
         onPress() {
@@ -1185,12 +1230,12 @@ function ChannelLongPressActionSheetConnected(channel) {
       } else {
         CopyIcon = tmp5(tmp2[90]).CopyIcon;
       }
-      push34(obj54);
+      push34(obj55);
     }
     if (setting) {
-      const buttons30 = obj52.buttons;
+      const buttons30 = obj53.buttons;
       const push35 = buttons30.push;
-      const obj55 = {
+      const obj56 = {
         label: intl39.string(tmp5(tmp2[25]).t.gFHI3k),
         IconComponent: tmp5(tmp2[92]).IdIcon,
         onPress() {
@@ -1201,42 +1246,42 @@ function ChannelLongPressActionSheetConnected(channel) {
             }
       };
       intl39 = tmp5(tmp2[25]).intl;
-      push35(obj55);
+      push35(obj56);
     }
-    if (obj52.buttons.length > 0) {
-      items16.push(obj52);
-    }
-    if (obj9.buttons.length > 0) {
-      items16.push(obj9);
+    if (obj53.buttons.length > 0) {
+      items18.push(obj53);
     }
     if (obj10.buttons.length > 0) {
-      items16.push(obj10);
+      items18.push(obj10);
     }
-    if (null != tmp61) {
-      const obj56 = { sectionKey: "report-call", buttons: items21 };
-      items21 = [tmp61];
-      items16.push(obj56);
+    if (obj11.buttons.length > 0) {
+      items18.push(obj11);
+    }
+    if (null != tmp69) {
+      const obj57 = { sectionKey: "report-call", buttons: items23 };
+      items23 = [tmp69];
+      items18.push(obj57);
     }
     if (channel.isGroupDM()) {
       const intl40 = tmp5(tmp2[25]).intl;
-      const obj57 = { members: channel.recipients.length + 1 };
-      formatToPlainStringResult = intl40.formatToPlainString(tmp5(tmp2[25]).t.ABMKx3, obj57);
+      const obj58 = { members: channel.recipients.length + 1 };
+      formatToPlainStringResult = intl40.formatToPlainString(tmp5(tmp2[25]).t.ABMKx3, obj58);
     }
-    const items22 = [items16.length, setting, onClose];
+    const items24 = [items18.length, setting, onClose];
     const effect = setting.useEffect(() => {
-      const tmp = 0 !== items16.length || setting;
+      const tmp = 0 !== items18.length || setting;
       if (!tmp) {
         onClose();
       }
-    }, items22);
-    const obj58 = { value: analyticsLocations, children: tmp29(ActionSheet, obj59) };
+    }, items24);
+    const obj59 = { value: analyticsLocations, children: tmp29(ActionSheet, obj60) };
     const AnalyticsLocationProvider = tmp5(tmp2[95]).AnalyticsLocationProvider;
-    obj59 = {
+    obj60 = {
       showGradient: true,
-      startExpanded: tmp5Result32.isMetaQuest(),
+      startExpanded: tmp5Result34.isMetaQuest(),
       handleDisabled: null,
       header,
-      children: items16.map((buttons) => {
+      children: items18.map((buttons) => {
           buttons = buttons.buttons;
           const Group = ActionSheetRow2.ActionSheetRow.Group;
           return <Group key={arg0.sectionKey} hasIcons>{buttons.map((onPress, index) => {
@@ -1254,7 +1299,7 @@ function ChannelLongPressActionSheetConnected(channel) {
             obj = {
               variant: str,
               label,
-              icon: closure_1_35(channel(guildId[122]).ActionSheetRow.Icon, { IconComponent, style: iconStyle, disableColor }),
+              icon: closure_1_35(channel(guildId[123]).ActionSheetRow.Icon, { IconComponent, style: iconStyle, disableColor }),
               trailing,
               onPress() {
                 if (onPress != null) {
@@ -1263,19 +1308,19 @@ function ChannelLongPressActionSheetConnected(channel) {
                 onClose();
               }
             };
-            const ActionSheetRow = channel(guildId[122]).ActionSheetRow;
+            const ActionSheetRow = channel(guildId[123]).ActionSheetRow;
             return closure_1_35(ActionSheetRow, obj, index);
           })}</Group>;
         })
     };
-    ActionSheet = tmp5(tmp2[119]).ActionSheet;
-    ({ hasCover: obj74.handleDisabled, header } = tmp57);
-    tmp5Result32 = tmp5(tmp2[120]);
+    ActionSheet = tmp5(tmp2[120]).ActionSheet;
+    ({ hasCover: obj76.handleDisabled, header } = tmp65);
+    tmp5Result34 = tmp5(tmp2[121]);
     if (header == null) {
-      const obj60 = { icon: tmp30, title: tmpResultResult, subtitle: formatToPlainStringResult };
-      header = tmp29(tmp5(tmp2[121]).ActionSheetIconHeader, obj60);
+      const obj61 = { icon: tmp30, title: tmpResultResult, subtitle: formatToPlainStringResult };
+      header = tmp29(tmp5(tmp2[122]).ActionSheetIconHeader, obj61);
     }
-    return tmp29(AnalyticsLocationProvider, obj58);
+    return tmp29(AnalyticsLocationProvider, obj59);
   }
   const intl21 = tmp5(tmp2[25]).intl;
   const string5 = intl21.string;
@@ -1299,9 +1344,9 @@ function ChannelLongPressActionSheetConnected(channel) {
       const intl26 = tmp5(tmp2[25]).intl;
       stringResult = intl26.string(tmp5(tmp2[25]).t["s5/5fm"]);
     }
-    const buttons31 = obj35.buttons;
+    const buttons31 = obj36.buttons;
     const push23 = buttons31.push;
-    const obj61 = {
+    const obj62 = {
       label: stringResult,
       IconComponent: tmp5(tmp2[67]).BellIcon,
       onPress() {
@@ -1315,7 +1360,7 @@ function ChannelLongPressActionSheetConnected(channel) {
           const result = updateChannelOverrideSettings(obj);
         }
     };
-    push23(obj61);
+    push23(obj62);
   } else {
     let stringResult1;
     const string5Result1 = string5(t5.tbeRRJ);
@@ -1335,9 +1380,9 @@ function ChannelLongPressActionSheetConnected(channel) {
       const intl23 = tmp5(tmp2[25]).intl;
       stringResult1 = intl23.string(tmp5(tmp2[25]).t.LO3kaK);
     }
-    const buttons32 = obj35.buttons;
+    const buttons32 = obj36.buttons;
     const push22 = buttons32.push;
-    const obj62 = {
+    const obj63 = {
       label: stringResult1,
       IconComponent: tmp5(tmp2[66]).BellSlashIcon,
       onPress() {
@@ -1350,7 +1395,7 @@ function ChannelLongPressActionSheetConnected(channel) {
           }
         }
     };
-    push22(obj62);
+    push22(obj63);
   }
 }
 const SafetyWarningTypes = ChannelSafetyWarningsStore.SafetyWarningTypes;

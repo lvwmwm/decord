@@ -1,14 +1,14 @@
-// Module ID: 18018
-// Function ID: 18019
+// Module ID: 18026
+// Function ID: 18027
 // Name: EmojiPartyingFaceIcon
-// Dependencies: [19, 21, 575, 6120, 18019, 2]
+// Dependencies: [19, 21, 575, 6120, 18027, 2]
 // Exports: EmojiPartyingFaceIcon
 
-// Module 18018 (EmojiPartyingFaceIcon)
+// Module 18026 (EmojiPartyingFaceIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6120 */;
-import AssetRegistry from "AssetRegistry" /* 18019 */;
+import AssetRegistry from "AssetRegistry" /* 18027 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

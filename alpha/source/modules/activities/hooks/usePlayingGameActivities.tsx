@@ -1,11 +1,11 @@
-// Module ID: 9572
-// Function ID: 9573
+// Module ID: 9573
+// Function ID: 9574
 // Name: usePlayingGameActivities
-// Dependencies: [19, 502, 5786, 7973, 504, 9573, 2]
+// Dependencies: [19, 502, 5786, 7973, 504, 9574, 2]
 // Exports: default
 
-// Module 9572 (usePlayingGameActivities)
-import isPlayingGameActivityDefault from "isPlayingGameActivity" /* 9573 */;
+// Module 9573 (usePlayingGameActivities)
+import isPlayingGameActivityDefault from "isPlayingGameActivity" /* 9574 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import PresenceStore from "PresenceStore" /* 5786 */;

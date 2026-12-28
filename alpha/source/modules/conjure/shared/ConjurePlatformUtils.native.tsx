@@ -1,10 +1,11 @@
-// Module ID: 8070
-// Function ID: 8071
+// Module ID: 8072
+// Function ID: 8073
 // Name: ConjurePlatformUtils
-// Dependencies: [5, 5835, 2127, 5552, 5580, 8071, 6042, 8072, 1083, 5834, 8073, 2128, 12890, 6117, 13837, 8002, 15547, 8225, 14746, 15548, 15549, 15550, 15551, 15555, 15130, 2]
-// Exports: inspectConjurePreviewPoint, setConjurePreviewFrameVisibility
+// Dependencies: [5, 5835, 2127, 5552, 1071, 5580, 6042, 8073, 1083, 5834, 8074, 2128, 12892, 6117, 11370, 11385, 11383, 11391, 8002, 15555, 8226, 14750, 15556, 8025, 15557, 15558, 15562, 15135, 2]
+// Exports: inspectConjurePreviewPoint, registerNativeConjurePreviewHost, setConjurePreviewFrameVisibility
 
-// Module 8070 (ConjurePlatformUtils)
+// Module 8072 (ConjurePlatformUtils)
+import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
@@ -12,23 +13,25 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834
 import OAuth2Scopes from "OAuth2Scopes" /* 6042 */;
 import toastUtils from "toastUtils" /* 6117 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 8002 */;
-import Constants from "Constants" /* 8071 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8072 */;
-import ApplicationUtils from "ApplicationUtils" /* 12890 */;
-import PushNotificationDefault from "PushNotification" /* 13837 */;
-import restartFrames from "restartFrames" /* 15130 */;
-import conjurePreviewControlRequests from "conjurePreviewControlRequests" /* 15550 */;
-import conjurePreviewNativeSurfaces from "conjurePreviewNativeSurfaces" /* 15551 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8073 */;
+import NotificationTextUtils from "NotificationTextUtils" /* 11370 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11383 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11385 */;
+import SoundUtils from "SoundUtils" /* 11391 */;
+import ApplicationUtils from "ApplicationUtils" /* 12892 */;
+import restartFrames from "restartFrames" /* 15135 */;
+import conjurePreviewControlRequests from "conjurePreviewControlRequests" /* 15557 */;
+import conjurePreviewNativeSurfaces from "conjurePreviewNativeSurfaces" /* 15558 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import ActionSheetStore from "ActionSheetStore" /* 5835 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15549 */;
-import conjurePreviewOperationSurfaces from "conjurePreviewOperationSurfaces" /* 15555 */;
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 8025 */;
+import conjurePreviewOperationSurfaces from "conjurePreviewOperationSurfaces" /* 15562 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c2, closure_4, closure_7, timeoutMs;
+let _require, c2, closure_4, closure_7, set, timeoutMs;
 
 function previewFrameIdentity(arg0) {
   const project = ConjureProjectStore.getProject(arg0);
@@ -65,7 +68,15 @@ function previewFrameHeld(arg0) {
     }
     tmp3 = tmp7;
   }
-  return null != tmp3;
+  let tmp9 = null != tmp3;
+  if (!tmp9) {
+    let num = map.get(arg0);
+    if (num == null) {
+      num = 0;
+    }
+    tmp9 = num > 0;
+  }
+  return tmp9;
 }
 function waitForPreviewFrameIdentity(arg0, arg1) {
   let resolved;
@@ -89,6 +100,7 @@ function waitForPreviewFrameIdentity(arg0, arg1) {
     tmp3 = iframeId;
   }
   if (null != tmp3) {
+    let tmp20 = globalThis;
     resolved = Promise.resolve(tmp3);
   } else {
     let project1 = obj.getProject(arg0);
@@ -107,26 +119,33 @@ function waitForPreviewFrameIdentity(arg0, arg1) {
       }
       tmp10 = tmp14;
     }
-    if (null != tmp10) {
+    let tmp16 = null != tmp10;
+    if (!tmp16) {
+      let num = map.get(arg0);
+      if (num == null) {
+        num = 0;
+      }
+      tmp16 = num > 0;
+    }
+    if (tmp16) {
       const self = this;
       const self2 = this;
-      resolved = new Promise((arg0) => {
+      resolved = new _Promise((arg0) => {
         let closure_2;
         closure_0 = arg0;
         closure_1 = Date.now() + closure_1;
         const interval = setInterval(() => {
           project = project.getProject(closure_0);
           let prop;
-          const tmp = closure_0;
           if (project != null) {
             prop = project.preview_application_id;
           }
           let tmp4 = null;
           if (null != prop) {
-            obj = closure_0(closure_1_3[15]);
+            obj = closure_0(closure_1_3[18]);
             const conjureBuilderPreviewFrame = obj.getConjureBuilderPreviewFrame(prop);
             let iframeId = null;
-            if (closure_1_8(conjureBuilderPreviewFrame)) {
+            if (closure_1_9(conjureBuilderPreviewFrame)) {
               iframeId = conjureBuilderPreviewFrame.data.iframeId;
             }
             tmp4 = iframeId;
@@ -153,7 +172,15 @@ function waitForPreviewFrameIdentity(arg0, arg1) {
               }
               tmp16 = tmp20;
             }
-            tmp10 = null == tmp16;
+            let tmp22 = null != tmp16;
+            if (!tmp22) {
+              let num = map.get(tmp);
+              if (num == null) {
+                num = 0;
+              }
+              tmp22 = num > 0;
+            }
+            tmp10 = !tmp22;
           }
           if (tmp10) {
             const _clearInterval = clearInterval;
@@ -163,8 +190,7 @@ function waitForPreviewFrameIdentity(arg0, arg1) {
         }, 100);
       });
     } else {
-      let tmp16 = globalThis;
-      resolved = Promise.resolve(null);
+      resolved = _Promise.resolve(null);
     }
   }
   return resolved;
@@ -219,7 +245,7 @@ function callNativePreviewFrame(iframeId, arg1, arg2, signal) {
         }
         const self = this;
         const self2 = this;
-        const previewFrameCallStopped = new closure_3_0(closure_3_3[16]).PreviewFrameCallStopped(c0);
+        const previewFrameCallStopped = new closure_3_0(closure_3_3[19]).PreviewFrameCallStopped(c0);
         closure_1(previewFrameCallStopped);
       }
     }
@@ -236,14 +262,14 @@ function callNativePreviewFrame(iframeId, arg1, arg2, signal) {
       if (signal != null) {
         const removed = obj.removeEventListener("abort", onStop);
       }
-      const previewFrameCallTimeout = new closure_3_0(closure_3_3[16]).PreviewFrameCallTimeout(c0, obj.timeoutMs);
+      const previewFrameCallTimeout = new closure_3_0(closure_3_3[19]).PreviewFrameCallTimeout(c0, obj.timeoutMs);
       closure_1(previewFrameCallTimeout);
     }, timeoutMs.timeoutMs);
     closure_5 = cleanup.addOnMessageListener((data) => {
       try {
         const _JSON = JSON;
         const parsed = JSON.parse(data.data);
-        obj = closure_3_0(closure_3_3[16]);
+        obj = closure_3_0(closure_3_3[19]);
         const tmp4 = closure_3_0;
         const tmp5 = closure_3_3;
         const tmp7 = acks;
@@ -256,7 +282,7 @@ function callNativePreviewFrame(iframeId, arg1, arg2, signal) {
           }
           c2 = null;
         } else {
-          const tmp4Result = tmp4(tmp5[16]);
+          const tmp4Result = tmp4(tmp5[19]);
           if (tmp4Result.isResultEnvelope(parsed, tmp7.results, tmp8.id)) {
             cleanup();
             closure_0(parsed);
@@ -272,8 +298,8 @@ function callNativePreviewFrame(iframeId, arg1, arg2, signal) {
     function post() {
       for (const item10005 of closure_5) {
         let injectJavaScript = cleanup.injectJavaScript;
-        let tmp4 = closure_1(signal[18]);
-        let injectJavaScriptResult = injectJavaScript(tmp4(item10005, c0(signal[18]).ANY_ORIGIN));
+        let tmp4 = closure_1(signal[21]);
+        let injectJavaScriptResult = injectJavaScript(tmp4(item10005, c0(signal[21]).ANY_ORIGIN));
         let catchPromise = injectJavaScriptResult.catch(() => {
 
         });
@@ -368,7 +394,7 @@ let obj = function _relayPreviewCapture() {
                   c8 = 3;
                   return { value: { status: "unavailable" }, done: true };
                 } else if (null == onAccepted) {
-                  obj10 = { uploadToken: "useEffect" };
+                  obj10 = { uploadToken: "isArray" };
                 } else {
                   c7 = 2;
                   c8 = 1;
@@ -390,7 +416,7 @@ let obj = function _relayPreviewCapture() {
             } else if (3 === c7) {
               let obj13;
               c6 = 0;
-              if (tmp45 instanceof closure_132_0(closure_132_3[16]).PreviewFrameCallTimeout) {
+              if (tmp45 instanceof closure_132_0(closure_132_3[19]).PreviewFrameCallTimeout) {
                 obj13 = { status: "failed" };
               } else {
                 obj13 = { status: "unavailable" };
@@ -421,7 +447,7 @@ let obj = function _relayPreviewCapture() {
             } else {
               let obj20;
               c6 = 1;
-              const tmp58 = closure_132_15;
+              const tmp58 = closure_132_16;
               if (null == spec) {
                 obj18 = {};
               } else {
@@ -435,8 +461,8 @@ let obj = function _relayPreviewCapture() {
                 obj20 = { uploadToken: obj10.uploadToken };
               }
               const merged = Object.assign(obj20);
-              const obj21 = { id, timeoutMs: closure_132_0(closure_132_3[16]).CAPTURE_NOW_TIMEOUT_MS, retryMs: obj18 };
-              obj18 = closure_132_0(closure_132_3[16]).CAPTURE_NOW_RETRY_MS;
+              const obj21 = { id, timeoutMs: closure_132_0(closure_132_3[19]).CAPTURE_NOW_TIMEOUT_MS, retryMs: obj18 };
+              obj18 = closure_132_0(closure_132_3[19]).CAPTURE_NOW_RETRY_MS;
               c7 = 4;
               c8 = 1;
               const obj22 = { value: tmp58(closure_3, "capture-now", obj19, obj21), done: false };
@@ -526,7 +552,7 @@ obj = function _inspectConjurePreviewPoint() {
           c4 = 0;
           c6 = 3;
           const obj10 = { value: obj.inspectResultFromResponse(closure_0), done: true };
-          obj = closure_131_0(closure_131_3[19]);
+          obj = closure_131_0(closure_131_3[22]);
           return obj10;
         }
       } catch (tmp10) {
@@ -620,11 +646,11 @@ obj = function _relayPreviewControl() {
             c8 = 1;
             let closure_12 = closure_7;
             STOPPED_CONTROL_ACK = closure_12;
-            if (closure_12 instanceof closure_134_0(closure_134_3[16]).PreviewFrameCallStopped) {
-              STOPPED_CONTROL_ACK = closure_134_0(closure_134_3[21]).STOPPED_CONTROL_ACK;
+            if (closure_12 instanceof closure_134_0(closure_134_3[19]).PreviewFrameCallStopped) {
+              STOPPED_CONTROL_ACK = closure_134_0(closure_134_3[24]).STOPPED_CONTROL_ACK;
             } else {
               STOPPED_CONTROL_ACK = closure_12;
-              if (closure_12 instanceof closure_134_0(closure_134_3[16]).PreviewFrameCallTimeout) {
+              if (closure_12 instanceof closure_134_0(closure_134_3[19]).PreviewFrameCallTimeout) {
                 STOPPED_CONTROL_ACK = { status: "failed", message: "the preview frame did not answer the control batch" };
               } else {
                 STOPPED_CONTROL_ACK = { status: "unavailable" };
@@ -648,7 +674,7 @@ obj = function _relayPreviewControl() {
             } else {
               closure_8 = value;
               if (tmp()) {
-                STOPPED_CONTROL_ACK = closure_134_0(closure_134_3[21]).STOPPED_CONTROL_ACK;
+                STOPPED_CONTROL_ACK = closure_134_0(closure_134_3[24]).STOPPED_CONTROL_ACK;
                 c8 = 0;
                 tmp133();
                 closure_4();
@@ -687,7 +713,7 @@ obj = function _relayPreviewControl() {
               c10 = 3;
               return { value: { status: "unavailable" }, done: true };
             } else if (tmp()) {
-              STOPPED_CONTROL_ACK = closure_134_0(closure_134_3[21]).STOPPED_CONTROL_ACK;
+              STOPPED_CONTROL_ACK = closure_134_0(closure_134_3[24]).STOPPED_CONTROL_ACK;
               c8 = 0;
               tmp133();
               closure_4();
@@ -695,12 +721,12 @@ obj = function _relayPreviewControl() {
               return { value: STOPPED_CONTROL_ACK, done: true };
             } else {
               let listener = signal.addEventListener("abort", () => {
-                obj = { id: "control-abort-" + sum + "-" + Date.now(), timeoutMs: closure_0(closure_3[16]).CONTROL_END_TIMEOUT_MS };
+                obj = { id: "control-abort-" + sum + "-" + Date.now(), timeoutMs: closure_0(closure_3[19]).CONTROL_END_TIMEOUT_MS };
                 sum = sum + 1;
                 let c0 = "control-abort";
                 let closure_1 = {};
                 signal = obj.signal;
-                const obj2 = closure_0(closure_3[16]);
+                const obj2 = closure_0(closure_3[19]);
                 const previewCallTypesResult = obj2.previewCallTypes("control-abort");
                 let c4 = previewCallTypesResult;
                 const requests = previewCallTypesResult.requests;
@@ -709,7 +735,7 @@ obj = function _relayPreviewControl() {
                   const merged = Object.assign(closure_1);
                   return obj;
                 });
-                const obj3 = closure_0(closure_3[17]);
+                const obj3 = closure_0(closure_3[20]);
                 const webViewProxy = obj3.getWebViewProxy(closure_1_8);
                 const timestamp = Date.now();
                 const promise = new Promise((arg0, arg1) => {
@@ -743,7 +769,7 @@ obj = function _relayPreviewControl() {
                       }
                       const self = this;
                       const self2 = this;
-                      const previewFrameCallStopped = new closure_3_0(closure_3_3[16]).PreviewFrameCallStopped(c0);
+                      const previewFrameCallStopped = new closure_3_0(closure_3_3[19]).PreviewFrameCallStopped(c0);
                       closure_1(previewFrameCallStopped);
                     }
                   }
@@ -760,14 +786,14 @@ obj = function _relayPreviewControl() {
                     if (signal != null) {
                       const removed = obj.removeEventListener("abort", onStop);
                     }
-                    const previewFrameCallTimeout = new closure_3_0(closure_3_3[16]).PreviewFrameCallTimeout(c0, obj.timeoutMs);
+                    const previewFrameCallTimeout = new closure_3_0(closure_3_3[19]).PreviewFrameCallTimeout(c0, obj.timeoutMs);
                     closure_1(previewFrameCallTimeout);
                   }, timeoutMs.timeoutMs);
                   closure_5 = cleanup.addOnMessageListener((data) => {
                     try {
                       const _JSON = JSON;
                       const parsed = JSON.parse(data.data);
-                      obj = closure_3_0(closure_3_3[16]);
+                      obj = closure_3_0(closure_3_3[19]);
                       const tmp4 = closure_3_0;
                       const tmp5 = closure_3_3;
                       const tmp7 = acks;
@@ -780,7 +806,7 @@ obj = function _relayPreviewControl() {
                         }
                         c2 = null;
                       } else {
-                        const tmp4Result = tmp4(tmp5[16]);
+                        const tmp4Result = tmp4(tmp5[19]);
                         if (tmp4Result.isResultEnvelope(parsed, tmp7.results, tmp8.id)) {
                           cleanup();
                           closure_0(parsed);
@@ -796,8 +822,8 @@ obj = function _relayPreviewControl() {
                   function post() {
                     for (const item10005 of closure_5) {
                       let injectJavaScript = cleanup.injectJavaScript;
-                      let tmp4 = closure_1(signal[18]);
-                      let injectJavaScriptResult = injectJavaScript(tmp4(item10005, c0(signal[18]).ANY_ORIGIN));
+                      let tmp4 = closure_1(signal[21]);
+                      let injectJavaScriptResult = injectJavaScript(tmp4(item10005, c0(signal[21]).ANY_ORIGIN));
                       let catchPromise = injectJavaScriptResult.catch(() => {
 
                       });
@@ -814,13 +840,13 @@ obj = function _relayPreviewControl() {
 
                 });
               }, { once: true });
-              const obj6 = closure_134_0(closure_134_3[22]);
+              const obj6 = closure_134_0(closure_134_3[25]);
               closure_9 = obj6.beginNativeSurfaceSessionForFrame(closure_8);
               c8 = 3;
-              const obj15 = { id, timeoutMs: obj8.controlAnswerTimeoutMs(closure_2), retryMs: closure_134_0(closure_134_3[16]).CONTROL_RETRY_MS, signal };
+              const obj15 = { id, timeoutMs: obj8.controlAnswerTimeoutMs(closure_2), retryMs: closure_134_0(closure_134_3[19]).CONTROL_RETRY_MS, signal };
               const str = "control";
-              obj8 = closure_134_0(closure_134_3[16]);
-              STOPPED_CONTROL_ACK = closure_134_15(closure_8, "control", closure_2, obj15);
+              obj8 = closure_134_0(closure_134_3[19]);
+              STOPPED_CONTROL_ACK = closure_134_16(closure_8, "control", closure_2, obj15);
               c9 = 6;
               c10 = 1;
               return { value: STOPPED_CONTROL_ACK, done: false };
@@ -848,10 +874,10 @@ obj = function _relayPreviewControl() {
                 let obj18;
                 let tmp5 = STOPPED_CONTROL_ACK;
                 closure_4 = 0;
-                let tmp7 = closure_134_22;
+                let tmp7 = closure_134_23;
                 let tmp8 = closure_0;
                 STOPPED_CONTROL_ACK = [];
-                closure_4 = HermesBuiltin.arraySpread(STOPPED_CONTROL_ACK, closure_134_22.drain(closure_0), closure_4);
+                closure_4 = HermesBuiltin.arraySpread(STOPPED_CONTROL_ACK, closure_134_23.drain(closure_0), closure_4);
                 closure_4 = HermesBuiltin.arraySpread(STOPPED_CONTROL_ACK, closure_9.drain(), closure_4);
                 if (0 === STOPPED_CONTROL_ACK.length) {
                   obj18 = closure_10;
@@ -894,13 +920,14 @@ obj = function _relayPreviewControl() {
   return obj(...arguments);
 };
 let _asyncToGenerator = _asyncToGenerator_mod;
+const InAppNotificationTypes = Constants.InAppNotificationTypes;
 const isLaunched = FramesConstants.isLaunched;
-const LocalNotificationTypes = Constants.LocalNotificationTypes;
 const items = [OAuth2Scopes.OAuth2Scopes.BOT, OAuth2Scopes.OAuth2Scopes.APPLICATIONS_COMMANDS];
 const ConjureAppInstallSheet = "ConjureAppInstallSheet";
-let c17 = 0;
+const map = new Map();
 let c18 = 0;
-let c21 = 0;
+let c19 = 0;
+let c22 = 0;
 let result = conjurePreviewControlLease.subscribeConjureControlReleased(function(arg0) {
   let c0;
   let closure_6;
@@ -923,8 +950,8 @@ let result = conjurePreviewControlLease.subscribeConjureControlReleased(function
   }
   if (null != tmp3) {
     const obj2 = { id: "control-end-" + sum + "-" + Date.now(), timeoutMs: require("conjurePreviewCall").CONTROL_END_TIMEOUT_MS, retryMs: require("conjurePreviewCall").CONTROL_RETRY_MS };
-    sum = c21 + 1;
-    c21 = sum;
+    sum = c22 + 1;
+    c22 = sum;
     const _Date = Date;
     const _HermesInternal = HermesInternal;
     _require = "control-end";
@@ -976,7 +1003,7 @@ let result = conjurePreviewControlLease.subscribeConjureControlReleased(function
           }
           const self = this;
           const self2 = this;
-          const previewFrameCallStopped = new closure_3_0(closure_3_3[16]).PreviewFrameCallStopped(c0);
+          const previewFrameCallStopped = new closure_3_0(closure_3_3[19]).PreviewFrameCallStopped(c0);
           closure_1(previewFrameCallStopped);
         }
       }
@@ -993,14 +1020,14 @@ let result = conjurePreviewControlLease.subscribeConjureControlReleased(function
         if (signal != null) {
           const removed = obj.removeEventListener("abort", onStop);
         }
-        const previewFrameCallTimeout = new closure_3_0(closure_3_3[16]).PreviewFrameCallTimeout(c0, obj.timeoutMs);
+        const previewFrameCallTimeout = new closure_3_0(closure_3_3[19]).PreviewFrameCallTimeout(c0, obj.timeoutMs);
         closure_1(previewFrameCallTimeout);
       }, timeoutMs.timeoutMs);
       closure_5 = cleanup.addOnMessageListener((data) => {
         try {
           const _JSON = JSON;
           const parsed = JSON.parse(data.data);
-          obj = closure_3_0(closure_3_3[16]);
+          obj = closure_3_0(closure_3_3[19]);
           const tmp4 = closure_3_0;
           const tmp5 = closure_3_3;
           const tmp7 = acks;
@@ -1013,7 +1040,7 @@ let result = conjurePreviewControlLease.subscribeConjureControlReleased(function
             }
             c2 = null;
           } else {
-            const tmp4Result = tmp4(tmp5[16]);
+            const tmp4Result = tmp4(tmp5[19]);
             if (tmp4Result.isResultEnvelope(parsed, tmp7.results, tmp8.id)) {
               cleanup();
               closure_0(parsed);
@@ -1029,8 +1056,8 @@ let result = conjurePreviewControlLease.subscribeConjureControlReleased(function
       function post() {
         for (const item10005 of closure_5) {
           let injectJavaScript = cleanup.injectJavaScript;
-          let tmp4 = closure_1(signal[18]);
-          let injectJavaScriptResult = injectJavaScript(tmp4(item10005, c0(signal[18]).ANY_ORIGIN));
+          let tmp4 = closure_1(signal[21]);
+          let injectJavaScriptResult = injectJavaScript(tmp4(item10005, c0(signal[21]).ANY_ORIGIN));
           let catchPromise = injectJavaScriptResult.catch(() => {
 
           });
@@ -1048,7 +1075,7 @@ let result = conjurePreviewControlLease.subscribeConjureControlReleased(function
     });
   }
 });
-let closure_22 = conjurePreviewOperationSurfaces.createPreviewOperationSurfaces((arg0) => {
+let closure_23 = conjurePreviewOperationSurfaces.createPreviewOperationSurfaces((arg0) => {
   let iframeId;
   obj = ConjureProjectStore;
   const project = ConjureProjectStore.getProject(arg0);
@@ -1187,7 +1214,7 @@ obj = {
     if (ActionSheetStore.isOpen()) {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       const obj2 = { sheetKey: ConjureAppInstallSheet, disableHapticOnOpen: true };
-      const tmp17 = asyncRequire(8073, tmp7.paths);
+      const tmp17 = asyncRequire(8074, tmp7.paths);
       const merged = Object.assign(obj);
       openLazyResult = openLazy(tmp17, ConjureAppInstallSheet, obj2, "stack");
     } else {
@@ -1209,25 +1236,43 @@ obj = {
   },
   presentTurnNotification(arg0) {
     let body;
-    let guildId;
-    let obj3;
     let projectId;
+    let sound;
     let title;
+    let tmp9Result;
+    let tmp9Result3;
+    let volume;
     if ("active" === AppStateStore.getState()) {
-      ({ projectId, guildId } = arg0);
-      ({ title, body } = arg0);
-      const obj2 = { category: "local", alertTitle: title, alertBody: body, userInfo: obj3 };
-      obj3 = { type: LocalNotificationTypes.CONJURE, projectId, channel_id: projectId };
-      const presentLocalNotification = PushNotificationDefault.presentLocalNotification;
-      PushNotificationDefault;
-      if (null != guildId) {
-        obj = { guildId };
-        const obj4 = { guildId };
-      } else {
-        obj = {};
+      const obj5 = NotificationTextUtils;
+      if (obj5.allowInAppNotifications()) {
+        ({ projectId, sound } = arg0);
+        const CONJURE_TURN = InAppNotificationTypes.CONJURE_TURN;
+        ({ title, body, volume } = arg0);
+        obj = {
+          type: CONJURE_TURN,
+          key: "conjure-turn-" + projectId + "-" + Date.now(),
+          duration: tmp9Result.getNotificationDuration(CONJURE_TURN),
+          onDismiss() {
+                obj = InAppNotificationActionCreatorsDefault;
+                return obj.clearNotification();
+              },
+          inAppNotificationId: tmp9Result3.generateInAppNotificationId(),
+          projectId,
+          title,
+          body
+        };
+        const _Date = Date;
+        const enqueueNotification = InAppNotificationActionCreatorsDefault.enqueueNotification;
+        const _HermesInternal = HermesInternal;
+        InAppNotificationActionCreatorsDefault;
+        tmp9Result = InAppNotificationUtils;
+        tmp9Result3 = InAppNotificationUtils;
+        enqueueNotification(obj);
+        if (null != sound) {
+          const tmp9Result4 = SoundUtils;
+          tmp9Result4.playSound(sound, volume);
+        }
       }
-      const merged = Object.assign(obj);
-      const result = presentLocalNotification(obj2);
     }
   },
   relayPreviewCapture() {
@@ -1245,10 +1290,10 @@ obj = {
     const result = obj.releaseConjureControlLeases(projectId);
   },
   beginPreviewOperation(projectId) {
-    closure_22.begin(projectId);
+    closure_23.begin(projectId);
   },
   endPreviewOperation(projectId) {
-    closure_22.end(projectId);
+    closure_23.end(projectId);
   },
   reloadAppFrames(application_id, refresh) {
     refresh = undefined;
@@ -1267,12 +1312,34 @@ obj = {
 const result1 = size.fileFinishedImporting("modules/conjure/shared/ConjurePlatformUtils.native.tsx");
 
 export default obj;
+export function registerNativeConjurePreviewHost(projectId) {
+  let closure_0 = projectId;
+  const tmp = map;
+  set = map.set;
+  let num = map.get(projectId);
+  if (num == null) {
+    num = 0;
+  }
+  let result = set(projectId, num + 1);
+  return () => {
+    let num = map.get(projectId);
+    if (num == null) {
+      num = 1;
+    }
+    const diff = num - 1;
+    if (diff <= 0) {
+      map.delete(projectId);
+    } else {
+      const result = obj.set(tmp, diff);
+    }
+  };
+}
 export function setConjurePreviewFrameVisibility(iframeId, visible) {
   let c0;
   let closure_6;
   let signal;
-  const sum = c17 + 1;
-  c17 = sum;
+  const sum = c18 + 1;
+  c18 = sum;
   const obj2 = { id: "visibility-" + sum, timeoutMs: 15000, retryMs: require("conjurePreviewCall").CONTROL_RETRY_MS };
   _require = "set-visibility";
   signal = obj2.signal;
@@ -1319,7 +1386,7 @@ export function setConjurePreviewFrameVisibility(iframeId, visible) {
         }
         const self = this;
         const self2 = this;
-        const previewFrameCallStopped = new closure_3_0(closure_3_3[16]).PreviewFrameCallStopped(c0);
+        const previewFrameCallStopped = new closure_3_0(closure_3_3[19]).PreviewFrameCallStopped(c0);
         closure_1(previewFrameCallStopped);
       }
     }
@@ -1336,14 +1403,14 @@ export function setConjurePreviewFrameVisibility(iframeId, visible) {
       if (signal != null) {
         const removed = obj.removeEventListener("abort", onStop);
       }
-      const previewFrameCallTimeout = new closure_3_0(closure_3_3[16]).PreviewFrameCallTimeout(c0, obj.timeoutMs);
+      const previewFrameCallTimeout = new closure_3_0(closure_3_3[19]).PreviewFrameCallTimeout(c0, obj.timeoutMs);
       closure_1(previewFrameCallTimeout);
     }, timeoutMs.timeoutMs);
     closure_5 = cleanup.addOnMessageListener((data) => {
       try {
         const _JSON = JSON;
         const parsed = JSON.parse(data.data);
-        obj = closure_3_0(closure_3_3[16]);
+        obj = closure_3_0(closure_3_3[19]);
         const tmp4 = closure_3_0;
         const tmp5 = closure_3_3;
         const tmp7 = acks;
@@ -1356,7 +1423,7 @@ export function setConjurePreviewFrameVisibility(iframeId, visible) {
           }
           c2 = null;
         } else {
-          const tmp4Result = tmp4(tmp5[16]);
+          const tmp4Result = tmp4(tmp5[19]);
           if (tmp4Result.isResultEnvelope(parsed, tmp7.results, tmp8.id)) {
             cleanup();
             closure_0(parsed);
@@ -1372,8 +1439,8 @@ export function setConjurePreviewFrameVisibility(iframeId, visible) {
     function post() {
       for (const item10005 of closure_5) {
         let injectJavaScript = cleanup.injectJavaScript;
-        let tmp4 = closure_1(signal[18]);
-        let injectJavaScriptResult = injectJavaScript(tmp4(item10005, c0(signal[18]).ANY_ORIGIN));
+        let tmp4 = closure_1(signal[21]);
+        let injectJavaScriptResult = injectJavaScript(tmp4(item10005, c0(signal[21]).ANY_ORIGIN));
         let catchPromise = injectJavaScriptResult.catch(() => {
 
         });

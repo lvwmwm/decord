@@ -1,10 +1,10 @@
-// Module ID: 11136
-// Function ID: 11137
+// Module ID: 11137
+// Function ID: 11138
 // Name: conjureSaveTimeout
 // Dependencies: [5, 2]
 // Exports: awaitConjureSaveAnswer, handleLateConjureSave
 
-// Module 11136 (conjureSaveTimeout)
+// Module 11137 (conjureSaveTimeout)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -66,7 +66,7 @@ obj = function _awaitConjureSaveAnswer() {
             promise = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === c6) {
           if (arg0 === 1) {

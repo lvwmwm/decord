@@ -1,18 +1,18 @@
-// Module ID: 19889
-// Function ID: 19890
+// Module ID: 19895
+// Function ID: 19896
 // Name: ConjureDebugLogsTab
-// Dependencies: [32, 19, 17, 8044, 21, 5398, 575, 19890, 13428, 7888, 5925, 19879, 1114, 4499, 7031, 7024, 1637, 504, 9482, 19891, 9483, 7586, 19893, 19894, 7792, 2]
+// Dependencies: [32, 19, 17, 8046, 21, 5398, 575, 19896, 13430, 7888, 5925, 19885, 1114, 4499, 7031, 7024, 1637, 504, 9483, 19897, 9484, 7586, 19899, 19900, 7792, 2]
 // Exports: default
 
-// Module 19889 (ConjureDebugLogsTab)
+// Module 19895 (ConjureDebugLogsTab)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureDebugJson from "ConjureDebugJson" /* 19890 */;
-import ConjureDebugLabels from "ConjureDebugLabels" /* 19891 */;
+import ConjureDebugJson from "ConjureDebugJson" /* 19896 */;
+import ConjureDebugLabels from "ConjureDebugLabels" /* 19897 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureDebugLogStore from "ConjureDebugLogStore" /* 8044 */;
+import ConjureDebugLogStore from "ConjureDebugLogStore" /* 8046 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -68,7 +68,7 @@ let closure_11 = react.memo(function LogRow(entry) {
     str = "text-feedback-critical";
   }
   if (expanded) {
-    ChevronSmallRightIcon = tmp3(13428).ChevronSmallDownIcon;
+    ChevronSmallRightIcon = tmp3(13430).ChevronSmallDownIcon;
     tmp6 = tmp3;
   } else {
     ChevronSmallRightIcon = tmp3(7888).ChevronSmallRightIcon;
@@ -77,7 +77,7 @@ let closure_11 = react.memo(function LogRow(entry) {
   let obj = { style: tmp.row, children: items2 };
   const obj2 = { style: tmp.rowHead, children: items1 };
   const Text = tmp6(5925).Text;
-  const tmp6Result = tmp6(19879);
+  const tmp6Result = tmp6(19885);
   let ts = tmp6Result.formatClockTime(entry.ts);
   if (ts == null) {
     ts = entry.ts;

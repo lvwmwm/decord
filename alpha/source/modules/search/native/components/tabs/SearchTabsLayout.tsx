@@ -1,26 +1,26 @@
-// Module ID: 19948
-// Function ID: 19949
+// Module ID: 19953
+// Function ID: 19954
 // Name: SearchTabsLayout
-// Dependencies: [19, 17, 8481, 12406, 12423, 9307, 1071, 21, 5398, 12, 12413, 19949, 12399, 19950, 12414, 12391, 20052, 13866, 7189, 1662, 12421, 12435, 12436, 12422, 1109, 20053, 20055, 20056, 14066, 504, 20057, 20058, 20059, 20060, 2]
+// Dependencies: [19, 17, 8482, 12408, 12425, 9308, 1071, 21, 5398, 12, 12415, 19954, 12401, 19955, 12416, 12393, 20057, 13868, 7189, 1662, 12423, 12437, 12438, 12424, 1109, 20058, 20060, 20061, 14068, 504, 20062, 20063, 20064, 20065, 2]
 // Exports: default
 
-// Module 19948 (SearchTabsLayout)
+// Module 19953 (SearchTabsLayout)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
-import SearchUtils from "SearchUtils" /* 12399 */;
-import TrackingDefault from "Tracking" /* 12413 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12414 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12421 */;
-import SearchActionCreatorsDefault from "SearchActionCreators" /* 12435 */;
-import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 12436 */;
-import SearchTabsPageDefault from "SearchTabsPage" /* 19950 */;
+import SearchUtils from "SearchUtils" /* 12401 */;
+import TrackingDefault from "Tracking" /* 12415 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12416 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12423 */;
+import SearchActionCreatorsDefault from "SearchActionCreators" /* 12437 */;
+import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 12438 */;
+import SearchTabsPageDefault from "SearchTabsPage" /* 19955 */;
 import react from "react" /* 19 */;
-import SearchMessageStore from "SearchMessageStore" /* 8481 */;
-import SearchQueryStore from "SearchQueryStore" /* 12406 */;
-import SearchTabsLayoutStore from "SearchTabsLayoutStore" /* 12423 */;
-import SearchConstants from "SearchConstants" /* 9307 */;
+import SearchMessageStore from "SearchMessageStore" /* 8482 */;
+import SearchQueryStore from "SearchQueryStore" /* 12408 */;
+import SearchTabsLayoutStore from "SearchTabsLayoutStore" /* 12425 */;
+import SearchConstants from "SearchConstants" /* 9308 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import module_12 from "module_12" /* 12 */;
@@ -35,7 +35,7 @@ let closure_14;
 let map1;
 let metroImportAll;
 let tmp;
-const SearchPlatformUtilsDefault = tmp(12391);
+const SearchPlatformUtilsDefault = tmp(12393);
 const View = react_native.View;
 ({ MESSAGE_SEARCH_RESULT_TABS_SET: metroImportAll, SEARCH_MESSAGE_TAB_SENTINEL: c9, SearchTabs: c10 } = SearchConstants);
 const ComponentActions = Constants.ComponentActions;
@@ -330,13 +330,13 @@ export default function ConnectedSearchTabsLayout(searchContext) {
     set = new Set(candidateTabs);
     return set;
   }, items2);
-  const obj3 = searchContext(20057);
+  const obj3 = searchContext(20062);
   const autoSearchGuildChannelTab = obj3.useAutoSearchGuildChannelTab(searchContext, !memo.has(constants.GUILD_CHANNELS));
-  const obj4 = searchContext(20058);
+  const obj4 = searchContext(20063);
   const autoSearchMembersTab = obj4.useAutoSearchMembersTab(searchContext, !memo.has(constants.MEMBERS));
-  const obj5 = searchContext(20059);
+  const obj5 = searchContext(20064);
   const autoSearchPeopleTab = obj5.useAutoSearchPeopleTab(searchContext, !memo.has(constants.PEOPLE));
-  const obj6 = searchContext(20060);
+  const obj6 = searchContext(20065);
   const autoTrackSearchTabCountsViewedAnalytics = obj6.useAutoTrackSearchTabCountsViewedAnalytics({ searchContext, contextualProperties, visibleTabCounts, visibleTabs });
   return closure_12(closure_20, { searchContext, contextualProperties, visibleTabs, visibleTabCounts, width });
 };

@@ -1,14 +1,14 @@
-// Module ID: 9559
-// Function ID: 9560
+// Module ID: 9560
+// Function ID: 9561
 // Name: SecureFramesStreamVerificationBottomSheet
-// Dependencies: [19, 5982, 1071, 21, 504, 9548, 9211, 9560, 1114, 9545, 2]
+// Dependencies: [19, 5982, 1071, 21, 504, 9549, 9212, 9561, 1114, 9546, 2]
 // Exports: default
 
-// Module 9559 (SecureFramesStreamVerificationBottomSheet)
+// Module 9560 (SecureFramesStreamVerificationBottomSheet)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import showShareActionSheet from "showShareActionSheet" /* 9211 */;
-import SecureFramesTracking from "SecureFramesTracking" /* 9548 */;
+import showShareActionSheet from "showShareActionSheet" /* 9212 */;
+import SecureFramesTracking from "SecureFramesTracking" /* 9549 */;
 import react from "react" /* 19 */;
 import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5982 */;
 import size from "module_2" /* 2 */;
@@ -40,13 +40,13 @@ export default function SecureFramesStreamVerificationBottomSheet(channelId) {
     const obj4 = { message };
     obj3.showShareActionSheet(obj4, AnalyticsSections.SECURE_FRAMES_STREAM_BOTTOM_SHEET);
   }, items1);
-  streamKey(9560);
+  streamKey(9561);
   const intl = channelId(1114).intl;
   const intl2 = channelId(1114).intl;
   const intl3 = channelId(1114).intl;
   const format = intl3.format;
   let obj3 = { helpArticle: obj4.getSecureFramesHelpdeskArticle() };
   const prop = channelId(1114).t["H3+ktv"];
-  obj4 = channelId(9545);
+  obj4 = channelId(9546);
   return <tmp3 title={intl.string(channelId(1114).t.QogHld)} subtitle={intl2.string(channelId(1114).t.qODBkW)} footer={format(prop, obj3)} epochAuthenticator={stateFromStores} onShareClick={callback} />;
 };

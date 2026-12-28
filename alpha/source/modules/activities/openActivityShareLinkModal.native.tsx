@@ -1,13 +1,13 @@
-// Module ID: 16899
-// Function ID: 16900
+// Module ID: 16907
+// Function ID: 16908
 // Name: openActivityShareLinkModal
-// Dependencies: [9221, 16900, 2128, 5973, 2]
+// Dependencies: [9222, 16908, 2128, 5973, 2]
 // Exports: closeActivityShareLinkModal, openActivityShareLinkModal
 
-// Module 16899 (openActivityShareLinkModal)
+// Module 16907 (openActivityShareLinkModal)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import showSearchableDestinationListModalDefault from "showSearchableDestinationListModal" /* 9221 */;
+import showSearchableDestinationListModalDefault from "showSearchableDestinationListModal" /* 9222 */;
 import size from "module_2" /* 2 */;
 
 const ACTIVITY_SHARE_LINK_MODAL = "ACTIVITY_SHARE_LINK_MODAL";
@@ -24,7 +24,7 @@ export function openActivityShareLinkModal(arg0) {
   let onShare;
   ({ applicationId, customId, linkId, channelId, message, onShare } = arg0);
   const tmp = showSearchableDestinationListModalDefault;
-  tmp(asyncRequire(16900, dependencyMap.paths), { applicationId, customId, linkId, channelId, message, onShare }, ACTIVITY_SHARE_LINK_MODAL);
+  tmp(asyncRequire(16908, dependencyMap.paths), { applicationId, customId, linkId, channelId, message, onShare }, ACTIVITY_SHARE_LINK_MODAL);
 }
 export function closeActivityShareLinkModal() {
   const obj = ModalActionCreatorsDefault;

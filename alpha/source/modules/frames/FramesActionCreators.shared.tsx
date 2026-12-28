@@ -1,16 +1,16 @@
-// Module ID: 10111
-// Function ID: 10112
+// Module ID: 10112
+// Function ID: 10113
 // Name: launchFrame
-// Dependencies: [32, 5, 5579, 5580, 5582, 8006, 8017, 10112, 572, 5587, 5581, 8018, 8007, 10114, 10119, 8025, 2]
+// Dependencies: [32, 5, 5579, 5580, 5582, 8006, 8017, 10113, 572, 5587, 5581, 8018, 8007, 10115, 10120, 8027, 2]
 // Exports: attachFrameHostWindow, attachFrameIframe, detachFrameHostWindow, detachFrameIframe, getPendingExplicitRefresh, launchFrame, refreshProxyTicket, resetFrameGuestClaims, resetFrameLayoutModes, setFramePictureInPictureInteractive, setFrameRunsInBackground, setFrameUserMuted, updateFramePanelMode
 
-// Module 10111 (launchFrame)
+// Module 10112 (launchFrame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
 import getChannelIdForEmbeddedSurface from "getChannelIdForEmbeddedSurface" /* 5587 */;
 import createProxyTicket2 from "createProxyTicket" /* 8018 */;
-import leaveFrame from "leaveFrame" /* 8025 */;
-import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 10112 */;
+import leaveFrame from "leaveFrame" /* 8027 */;
+import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 10113 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import FramesStore from "FramesStore" /* 5579 */;
@@ -98,7 +98,7 @@ let obj = function _launchFrame() {
               message = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === tmp4) {
             if (arg0 === 1) {
@@ -352,7 +352,7 @@ function promoteFrame(frameId) {
     const tmp4 = require;
     if (null != mainFrame1) {
       if (mainFrame1.intent === metroRequire.MAIN) {
-        const tmp4Result = tmp4(8025);
+        const tmp4Result = tmp4(8027);
         tmp4Result.leaveFrame(mainFrame1.id);
       } else {
         demoteMainFrame(mainFrame1.id);
@@ -422,7 +422,7 @@ obj = function _refreshProxyTicket() {
             value = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === c6) {
           if (arg0 === 1) {

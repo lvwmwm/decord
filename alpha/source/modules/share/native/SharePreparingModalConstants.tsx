@@ -1,9 +1,9 @@
-// Module ID: 9213
-// Function ID: 9214
+// Module ID: 9214
+// Function ID: 9215
 // Name: SharePreparingModalConstants
 // Dependencies: [2]
 
-// Module 9213 (SharePreparingModalConstants)
+// Module 9214 (SharePreparingModalConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/share/native/SharePreparingModalConstants.tsx");

@@ -1,19 +1,19 @@
-// Module ID: 15998
-// Function ID: 15999
+// Module ID: 16005
+// Function ID: 16006
 // Name: CutoutableAvatarImage
-// Dependencies: [19, 17, 15999, 21, 3, 1419, 15342, 16000, 9033, 6121, 1662, 5936, 1273, 8278, 558, 2]
+// Dependencies: [19, 17, 16006, 21, 3, 1419, 15350, 16007, 9034, 6121, 1662, 5936, 1273, 8279, 558, 2]
 
-// Module 15998 (CutoutableAvatarImage)
+// Module 16005 (CutoutableAvatarImage)
 import LoggerDefault from "Logger" /* 3 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import v1 from "v1" /* 1273 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import inlineStyles from "inlineStyles" /* 8278 */;
-import ClipView from "ClipView" /* 9033 */;
-import getChannelIcon from "getChannelIcon" /* 15342 */;
-import ChannelAnimationConstants from "ChannelAnimationConstants" /* 15999 */;
-import getReactNativeSVGImageSourceDefault from "getReactNativeSVGImageSource" /* 16000 */;
+import inlineStyles from "inlineStyles" /* 8279 */;
+import ClipView from "ClipView" /* 9034 */;
+import getChannelIcon from "getChannelIcon" /* 15350 */;
+import ChannelAnimationConstants from "ChannelAnimationConstants" /* 16006 */;
+import getReactNativeSVGImageSourceDefault from "getReactNativeSVGImageSource" /* 16007 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -32,7 +32,7 @@ let tmp;
 let tmp11;
 const _mod1662 = tmp(1662);
 const spring_spring = tmp(5936);
-const inlineStylesDefault = tmp11(8278);
+const inlineStylesDefault = tmp11(8279);
 function StaticNativeCutoutAvatarImage(cutout) {
   let imageStyle;
   let items1;
@@ -222,7 +222,7 @@ function CutoutAvatarImage(arg0) {
     if (null != tintColor) {
       const size1 = { x: "0", y: "0", height: "100%", width: "100%", mask: "url(#" + v4Result + ")", children: metroImportDefault(tmp16, obj2) };
       const _HermesInternal = HermesInternal;
-      const ForeignObject = tmp7(8278).ForeignObject;
+      const ForeignObject = tmp7(8279).ForeignObject;
       obj2 = { style: obj3, source: getReactNativeSVGImageSourceDefault(source), usesSmallCache: true };
       obj3 = { tintColor };
       tmp16 = FastImageDefault;
@@ -231,16 +231,16 @@ function CutoutAvatarImage(arg0) {
     }
     const obj4 = { style, children: metroImportAll(tmp11Result, size5) };
     tmp11Result = inlineStylesDefault;
-    const Defs = tmp7(8278).Defs;
+    const Defs = tmp7(8279).Defs;
     const size2 = { width: size, height: size, id: v4Result, children: items };
-    const Mask = tmp7(8278).Mask;
+    const Mask = tmp7(8279).Mask;
     const tmp17 = hasOwnProperty;
     if (CIRCULAR === obj6.CIRCULAR) {
       obj5 = { cx: result, cy: result, r: result, fill: "white" };
-      tmp12Result = tmp12(tmp7(8278).Circle, obj5);
+      tmp12Result = tmp12(tmp7(8279).Circle, obj5);
     } else {
       const size3 = { x: 0, y: 0, height: size, width: size, fill: "white" };
-      tmp12Result = tmp12(tmp7(8278).Rect, size3);
+      tmp12Result = tmp12(tmp7(8279).Rect, size3);
     }
     obj6 = { children: metroImportAll(Mask, size2) };
     items = [tmp12Result, ];
@@ -253,12 +253,12 @@ function CutoutAvatarImage(arg0) {
       if (CIRCULAR === obj6.CIRCULAR) {
         const _HermesInternal3 = HermesInternal;
         const obj8 = { cx: result, cy: result, r: result, fill: "none", mask: "url(#" + v4Result + ")", stroke: cutout.border.color, strokeWidth: cutout.border.width };
-        const Circle = tmp7(8278).Circle;
+        const Circle = tmp7(8279).Circle;
         tmp12Result2 = tmp12(Circle, obj8);
       } else {
         const size4 = { x: 0, y: 0, height: size, width: size, fill: "none", mask: "url(#" + v4Result + ")", stroke: cutout.border.color, strokeWidth: cutout.border.width };
         const _HermesInternal2 = HermesInternal;
-        const Rect = tmp7(8278).Rect;
+        const Rect = tmp7(8279).Rect;
         tmp12Result2 = tmp12(Rect, size4);
       }
       tmp21 = tmp12Result2;
@@ -268,7 +268,7 @@ function CutoutAvatarImage(arg0) {
     return tmp12(tmp17, obj4);
   }
   const size6 = { x: "0", y: "0", height: "100%", width: "100%", href: getReactNativeSVGImageSourceDefault(source), mask: "url(#" + v4Result + ")" };
-  const Image = tmp7(8278).Image;
+  const Image = tmp7(8279).Image;
   tmp10 = metroImportDefault(Image, size6);
   tmp12 = metroImportDefault;
 }

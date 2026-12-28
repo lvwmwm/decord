@@ -1,15 +1,15 @@
-// Module ID: 15150
-// Function ID: 15151
+// Module ID: 15157
+// Function ID: 15158
 // Name: useActivityStatusLabel
-// Dependencies: [5986, 5250, 5330, 5786, 5340, 5590, 504, 5787, 10833, 10831, 10832, 10839, 1114, 10842, 10847, 2]
+// Dependencies: [5986, 5250, 5330, 5786, 5340, 5590, 504, 5787, 10834, 10832, 10833, 10840, 1114, 10843, 10848, 2]
 // Exports: default
 
-// Module 15150 (useActivityStatusLabel)
-import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10831 */;
-import useUserVoiceActivity from "useUserVoiceActivity" /* 10832 */;
-import isGameActivityDefault from "isGameActivity" /* 10839 */;
-import getActivityStatusTextDefault from "getActivityStatusText" /* 10842 */;
-import VoiceActivityStatus from "VoiceActivityStatus" /* 10847 */;
+// Module 15157 (useActivityStatusLabel)
+import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10832 */;
+import useUserVoiceActivity from "useUserVoiceActivity" /* 10833 */;
+import isGameActivityDefault from "isGameActivity" /* 10840 */;
+import getActivityStatusTextDefault from "getActivityStatusText" /* 10843 */;
+import VoiceActivityStatus from "VoiceActivityStatus" /* 10848 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

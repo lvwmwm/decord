@@ -1,9 +1,9 @@
-// Module ID: 9971
-// Function ID: 9972
+// Module ID: 9972
+// Function ID: 9973
 // Name: ReadStates
 // Dependencies: [5, 5250, 5577, 6266, 3, 5277, 12, 11, 2]
 
-// Module 9971 (ReadStates)
+// Module 9972 (ReadStates)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;

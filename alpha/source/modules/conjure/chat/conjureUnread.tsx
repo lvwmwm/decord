@@ -2,7 +2,7 @@
 // Function ID: 7993
 // Name: conjureUnread
 // Dependencies: [19, 1234, 5577, 5552, 6266, 572, 11, 504, 7993, 2]
-// Exports: ackConjureProject, getConjureProjectMentionCount, isConjureProjectUnread, useAckConjureProjectOnLeave, useAckConjureProjectWhileViewing, useConjureProjectBadge, useConjureUnreadSummary
+// Exports: ackConjureProject, getConjureProjectMentionCount, isConjureProjectUnread, useAckConjureProjectOnLeave, useAckConjureProjectWhileViewing, useConjureProjectBadge, useConjureUnreadSummary, useIsConjureProjectUnread
 
 // Module 7992 (conjureUnread)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
@@ -72,6 +72,26 @@ export function isConjureProjectUnread(c1) {
     tmp3 = tmp5;
   }
   return tmp3;
+}
+export function useIsConjureProjectUnread(projectId) {
+  _require = projectId;
+  let obj = require("get initialized");
+  const items = [ReadStateStore];
+  const items1 = [projectId];
+  return obj.useStateFromStores(items, () => {
+    const mentionCount = ReadStateStore.getMentionCount(projectId, ReadStateTypes.CONJURING_PROJECT);
+    const ackMessageIdResult = ReadStateStore.ackMessageId(projectId, ReadStateTypes.CONJURING_PROJECT);
+    let tmp3 = mentionCount > 0;
+    if (!tmp3) {
+      let tmp5 = null != ackMessageIdResult;
+      if (tmp5) {
+        const obj = SnowflakeUtilsDefault;
+        tmp5 = 0 !== obj.getNonTimestampBits(ackMessageIdResult);
+      }
+      tmp3 = tmp5;
+    }
+    return tmp3;
+  }, items1);
 }
 export function getConjureProjectMentionCount(id) {
   return ReadStateStore.getMentionCount(id, ReadStateTypes.CONJURING_PROJECT);
@@ -149,9 +169,10 @@ export function useAckConjureProjectOnLeave(arg0) {
     };
   }, items);
 }
-export function useAckConjureProjectWhileViewing(projectId, stateFromStores) {
+export function useAckConjureProjectWhileViewing(projectId, arg1) {
+  let stateFromStores;
   _require = projectId;
-  let closure_1 = stateFromStores;
+  let closure_1 = arg1;
   let obj = require("get initialized");
   const items = [ReadStateStore];
   const items1 = [projectId];
@@ -173,7 +194,7 @@ export function useAckConjureProjectWhileViewing(projectId, stateFromStores) {
     }
     return tmp2;
   }, items1);
-  const items2 = [projectId, stateFromStores, stateFromStores];
+  const items2 = [projectId, stateFromStores, arg1];
   const effect = react.useEffect(() => {
     let tmp2 = null != projectId;
     const tmp = projectId;

@@ -1,12 +1,12 @@
-// Module ID: 9001
-// Function ID: 9002
+// Module ID: 9002
+// Function ID: 9003
 // Name: DisplayProfile
-// Dependencies: [1394, 8029, 2183, 1419, 8909, 2]
+// Dependencies: [1394, 8031, 2183, 1419, 8910, 2]
 
-// Module 9001 (DisplayProfile)
+// Module 9002 (DisplayProfile)
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8909 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8910 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,12 +1,12 @@
-// Module ID: 9114
-// Function ID: 9115
+// Module ID: 9115
+// Function ID: 9116
 // Name: MediaModalPortal
-// Dependencies: [19, 17, 21, 5398, 1383, 9115, 7511, 9116, 2]
+// Dependencies: [19, 17, 21, 5398, 1383, 9116, 7511, 9117, 2]
 // Exports: createPortalControls, isPortalExpired, markPortalAlive
 
-// Module 9114 (MediaModalPortal)
+// Module 9115 (MediaModalPortal)
 import Fragment from "Fragment" /* 21 */;
-import PortalViewNativeComponentDefault from "PortalViewNativeComponent" /* 9115 */;
+import PortalViewNativeComponentDefault from "PortalViewNativeComponent" /* 9116 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import createStyles from "createStyles" /* 5398 */;

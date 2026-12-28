@@ -1,10 +1,10 @@
-// Module ID: 14205
-// Function ID: 14206
+// Module ID: 14207
+// Function ID: 14208
 // Name: AcceptInviteContainer
-// Dependencies: [5, 19, 5311, 5262, 6024, 1071, 5317, 21, 3, 5398, 575, 1509, 504, 7050, 1410, 7630, 2128, 6035, 9349, 14206, 8164, 5222, 12512, 14207, 7790, 5431, 2]
+// Dependencies: [5, 19, 5311, 5262, 6024, 1071, 5317, 21, 3, 5398, 575, 1509, 504, 7050, 1410, 7630, 2128, 6035, 9350, 14208, 8165, 5222, 12514, 14209, 7790, 5431, 2]
 // Exports: default
 
-// Module 14205 (AcceptInviteContainer)
+// Module 14207 (AcceptInviteContainer)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

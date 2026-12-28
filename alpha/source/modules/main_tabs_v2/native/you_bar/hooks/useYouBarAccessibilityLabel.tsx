@@ -1,16 +1,16 @@
-// Module ID: 19179
-// Function ID: 19180
+// Module ID: 19187
+// Function ID: 19188
 // Name: useYouBarAccessibilityLabel
-// Dependencies: [5986, 5250, 5330, 5786, 5340, 7973, 5590, 1071, 5598, 5226, 10833, 8905, 504, 10831, 10832, 10839, 1114, 5787, 10842, 2]
+// Dependencies: [5986, 5250, 5330, 5786, 5340, 7973, 5590, 1071, 5598, 5226, 10834, 8906, 504, 10832, 10833, 10840, 1114, 5787, 10843, 2]
 // Exports: useYouBarAccessibilityLabel
 
-// Module 19179 (useYouBarAccessibilityLabel)
+// Module 19187 (useYouBarAccessibilityLabel)
 import Constants from "Constants" /* 1071 */;
 import UserUtils from "UserUtils" /* 5598 */;
-import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10831 */;
-import useUserVoiceActivity from "useUserVoiceActivity" /* 10832 */;
-import isGameActivityDefault from "isGameActivity" /* 10839 */;
-import getActivityStatusTextDefault from "getActivityStatusText" /* 10842 */;
+import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10832 */;
+import useUserVoiceActivity from "useUserVoiceActivity" /* 10833 */;
+import isGameActivityDefault from "isGameActivity" /* 10840 */;
+import getActivityStatusTextDefault from "getActivityStatusText" /* 10843 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
@@ -45,15 +45,15 @@ export function useYouBarAccessibilityLabel(stateFromStores) {
     text = setting.text;
   }
   let tmp7 = null;
-  const useGameMentionsAsPlainText = tmp3(10833).useGameMentionsAsPlainText;
-  tmp3(10833);
+  const useGameMentionsAsPlainText = tmp3(10834).useGameMentionsAsPlainText;
+  tmp3(10834);
   if ("" !== text) {
     tmp7 = text;
   }
   dependencyMap = useGameMentionsAsPlainText(tmp7);
   let primaryGuild;
-  const getUserPrimaryGuild = tmp3(8905).getUserPrimaryGuild;
-  tmp3(8905);
+  const getUserPrimaryGuild = tmp3(8906).getUserPrimaryGuild;
+  tmp3(8906);
   if (stateFromStores != null) {
     primaryGuild = stateFromStores.primaryGuild;
   }

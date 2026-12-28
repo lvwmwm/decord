@@ -1,14 +1,14 @@
-// Module ID: 11265
-// Function ID: 11266
+// Module ID: 11266
+// Function ID: 11267
 // Name: useConjureBotPermissionSettings
-// Dependencies: [32, 5, 19, 5268, 5305, 5262, 5330, 5552, 1071, 504, 8026, 7986, 1083, 7989, 2]
+// Dependencies: [32, 5, 19, 5268, 5305, 5262, 5330, 5552, 1071, 504, 8028, 7986, 1083, 7989, 2]
 // Exports: default
 
-// Module 11265 (useConjureBotPermissionSettings)
+// Module 11266 (useConjureBotPermissionSettings)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
-import conjureAppInServer from "conjureAppInServer" /* 8026 */;
+import conjureAppInServer from "conjureAppInServer" /* 8028 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;

@@ -1,9 +1,9 @@
-// Module ID: 8566
-// Function ID: 8567
+// Module ID: 8567
+// Function ID: 8568
 // Name: CollectiblesShopHomeStore
 // Dependencies: [504, 572, 2]
 
-// Module 8566 (CollectiblesShopHomeStore)
+// Module 8567 (CollectiblesShopHomeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

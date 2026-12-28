@@ -1,9 +1,9 @@
-// Module ID: 12121
-// Function ID: 12122
+// Module ID: 12123
+// Function ID: 12124
 // Name: updateSharedValueIfChanged
 // Dependencies: [1715, 2]
 
-// Module 12121 (updateSharedValueIfChanged)
+// Module 12123 (updateSharedValueIfChanged)
 import _mod1715 from "module_1715" /* 1715 */;
 import size from "module_2" /* 2 */;
 

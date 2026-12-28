@@ -1,9 +1,9 @@
-// Module ID: 12082
-// Function ID: 12083
+// Module ID: 12084
+// Function ID: 12085
 // Name: useChannelStylesShared
 // Dependencies: [5398, 575, 2]
 
-// Module 12082 (useChannelStylesShared)
+// Module 12084 (useChannelStylesShared)
 import nativeDefault from "native" /* 575 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

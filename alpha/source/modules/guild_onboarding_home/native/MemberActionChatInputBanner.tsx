@@ -1,9 +1,9 @@
-// Module ID: 13740
-// Function ID: 13741
+// Module ID: 13742
+// Function ID: 13743
 // Name: MemberActionChatInputBanner
-// Dependencies: [32, 19, 17, 5399, 6283, 5250, 5311, 1071, 1395, 21, 5398, 575, 563, 6022, 5925, 1114, 1189, 12767, 6121, 1419, 5344, 13741, 7937, 1662, 5951, 13742, 7031, 1100, 13739, 7935, 2]
+// Dependencies: [32, 19, 17, 5399, 6283, 5250, 5311, 1071, 1395, 21, 5398, 575, 563, 6022, 5925, 1114, 1189, 12769, 6121, 1419, 5344, 13743, 7937, 1662, 5951, 13744, 7031, 1100, 13741, 7935, 2]
 
-// Module 13740 (MemberActionChatInputBanner)
+// Module 13742 (MemberActionChatInputBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -16,10 +16,10 @@ import Text_Text from "Text/Text" /* 5925 */;
 import useChannelNameDefault from "useChannelName" /* 6022 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import Pressables from "Pressables" /* 7031 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12767 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13739 */;
-import MemberActionUtils from "MemberActionUtils" /* 13741 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 13742 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12769 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13741 */;
+import MemberActionUtils from "MemberActionUtils" /* 13743 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 13744 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -444,7 +444,7 @@ const memoResult = react.memo(function MemberActionChatInputBannerGuarded(channe
     return true === isPending;
   });
   let tmp3 = null;
-  const obj3 = channel(13741);
+  const obj3 = channel(13743);
   if (!obj3.useAllActionsCompleted(channel.guild_id)) {
     tmp3 = null;
     if (!stateFromStores) {

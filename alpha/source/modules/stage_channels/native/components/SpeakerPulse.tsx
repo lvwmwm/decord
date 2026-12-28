@@ -1,10 +1,10 @@
-// Module ID: 16596
-// Function ID: 16597
+// Module ID: 16604
+// Function ID: 16605
 // Name: SpeakerPulse
 // Dependencies: [19, 17, 5399, 21, 5398, 575, 504, 1662, 5951, 2]
 // Exports: default
 
-// Module 16596 (SpeakerPulse)
+// Module 16604 (SpeakerPulse)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;

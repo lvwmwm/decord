@@ -1,13 +1,13 @@
-// Module ID: 14774
-// Function ID: 14775
+// Module ID: 14778
+// Function ID: 14779
 // Name: useEmbeddedAppShell
-// Dependencies: [32, 19, 14745, 14775, 14778, 2]
+// Dependencies: [32, 19, 14749, 14779, 14782, 2]
 // Exports: default, useSyncIframeColorScheme
 
-// Module 14774 (useEmbeddedAppShell)
-import EmbeddedAppConstants from "EmbeddedAppConstants" /* 14745 */;
-import getEmbeddedAppShellUrl from "getEmbeddedAppShellUrl" /* 14775 */;
-import createShellHtml from "createShellHtml" /* 14778 */;
+// Module 14778 (useEmbeddedAppShell)
+import EmbeddedAppConstants from "EmbeddedAppConstants" /* 14749 */;
+import getEmbeddedAppShellUrl from "getEmbeddedAppShellUrl" /* 14779 */;
+import createShellHtml from "createShellHtml" /* 14782 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

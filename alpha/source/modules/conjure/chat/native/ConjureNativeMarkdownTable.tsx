@@ -1,10 +1,10 @@
-// Module ID: 11290
-// Function ID: 11291
+// Module ID: 11291
+// Function ID: 11292
 // Name: ConjureNativeMarkdownTable
-// Dependencies: [32, 19, 17, 21, 5398, 575, 11289, 5925, 11175, 7876, 7817, 1114, 4499, 5834, 8275, 11291, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 11290, 5925, 11176, 7876, 7817, 1114, 4499, 5834, 8276, 11292, 2]
 // Exports: default
 
-// Module 11290 (ConjureNativeMarkdownTable)
+// Module 11291 (ConjureNativeMarkdownTable)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -12,7 +12,7 @@ import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5834 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7817 */;
 import ActionSheet2 from "ActionSheet" /* 7876 */;
-import conjureMarkdownTables from "conjureMarkdownTables" /* 11289 */;
+import conjureMarkdownTables from "conjureMarkdownTables" /* 11290 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -32,7 +32,7 @@ let obj4;
 let obj5;
 let rect;
 let tmp5;
-const conjureMarkup = tmp5(11175);
+const conjureMarkup = tmp5(11176);
 function NativeTableGrid(table) {
   let headers;
   let items1;
@@ -209,8 +209,8 @@ export default function ConjureNativeMarkdownTable(table) {
     tmp11Result = null;
     if (tmp5 > tmp3 + 2) {
       const obj3 = { style: tmp.expandAction, children: closure_7(IconButton, obj4) };
-      obj4 = { icon: closure_7(table(11291).MaximizeIcon, { size: "xs" }), size: "sm", variant: "secondary-overlay", onPress: callback2, accessibilityLabel: intl.string(_modDef4499.y0gNwM) };
-      IconButton = table(8275).IconButton;
+      obj4 = { icon: closure_7(table(11292).MaximizeIcon, { size: "xs" }), size: "sm", variant: "secondary-overlay", onPress: callback2, accessibilityLabel: intl.string(_modDef4499.y0gNwM) };
+      IconButton = table(8276).IconButton;
       intl = table(1114).intl;
       tmp11Result = tmp11(tmp10, obj3);
     }

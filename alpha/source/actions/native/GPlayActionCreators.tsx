@@ -1,10 +1,10 @@
-// Module ID: 10331
-// Function ID: 10332
+// Module ID: 10332
+// Function ID: 10333
 // Name: GPlayActionCreators
-// Dependencies: [109, 5, 17, 10332, 502, 6204, 1071, 6205, 1394, 1082, 3, 8795, 7914, 6056, 572, 2196, 559, 1485, 1383, 1259, 5832, 1114, 1289, 10333, 5214, 2]
+// Dependencies: [109, 5, 17, 10333, 502, 6204, 1071, 6205, 1394, 1082, 3, 8796, 7914, 6056, 572, 2196, 559, 1485, 1383, 1259, 5832, 1114, 1289, 10334, 5214, 2]
 // Exports: downgradeSubscription, ensureSkusLoaded, loadUserCountry, purchase, retainInAppSkus, sendPaymentCompleteAnalytics, subscribe, updatePendingDowngrade, verifyPurchase
 
-// Module 10331 (GPlayActionCreators)
+// Module 10332 (GPlayActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import BackoffDefault from "Backoff" /* 559 */;
@@ -15,10 +15,10 @@ import HTTPUtils from "HTTPUtils" /* 1289 */;
 import NetworkUtilsDefault from "NetworkUtils" /* 1485 */;
 import BillingPlatformUtils from "BillingPlatformUtils" /* 2196 */;
 import BillingUtils from "BillingUtils" /* 5214 */;
-import ProductIds from "ProductIds" /* 8795 */;
+import ProductIds from "ProductIds" /* 8796 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 10332 */;
+import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 10333 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import IAPStore from "IAPStore" /* 6204 */;
 import Constants_mod from "Constants" /* 1071 */;
@@ -36,107 +36,41 @@ let closure_15;
 let closure_18;
 let closure_19;
 let map1;
-const f100950 = (item) => map.set(item, closure_1);
-const f100956 = async () => {
+const f101041 = (item) => map.set(item, closure_1);
+const f101047 = async () => {
   closure_0 = [...arguments];
   let c5 = 0;
   let c6 = 0;
   let c4 = 0;
-  const iter = (async (arg0, value) => {
-    if (c6 === 2) {
-      c6 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp4 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        return { value, done: true };
-      } else {
-        return { value: "JSON", done: null };
+  const iter = (async () => {
+    await "formatToPlainString";
+    const items = [];
+    HermesBuiltin.arraySpread(items, closure_0, 0);
+    await HermesBuiltin.apply(closure_130_0, items, undefined);
+    closure_2 = closure_3;
+    closure_1 = null != closure_2 && typeof closure_2 === "object";
+    const tmp10 = null != closure_2 && typeof closure_2 === "object";
+    const tmp14 = closure_1;
+    if (!tmp14) {
+      let tmp23;
+      const tmp20 = closure_1_53;
+      const tmp21 = closure_2;
+      if (null != closure_130_2) {
+        tmp23 = { source: tmp22 };
       }
-    } else {
-      try {
-        c6 = 2;
-        if (0 === c5) {
-          if (arg0 === 1) {
-            c6 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c6 = 3;
-            return { value, done: true };
-          } else {
-            closure_2 = tmp;
-            closure_1 = undefined;
-            c5 = 1;
-            c6 = 1;
-            return { value: "formatToPlainString", done: true };
-          }
-        } else if (1 === c5) {
-          if (arg0 === 1) {
-            c6 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c6 = 3;
-            return { value, done: true };
-          } else {
-            c4 = 1;
-            const items = [];
-            HermesBuiltin.arraySpread(items, closure_0, 0);
-            c5 = 3;
-            c6 = 1;
-            const obj5 = { value: HermesBuiltin.apply(closure_130_0, items, undefined), done: false };
-            return obj5;
-          }
-        } else if (2 === c5) {
-          c4 = 0;
-          closure_2 = closure_3;
-          closure_1 = null != closure_2 && typeof closure_2 === "object";
-          const tmp10 = null != closure_2 && typeof closure_2 === "object";
-          const tmp14 = closure_1;
-          if (!tmp14) {
-            let tmp23;
-            const tmp20 = closure_1_53;
-            const tmp21 = closure_2;
-            if (null != closure_130_2) {
-              tmp23 = { source: tmp22 };
-              const obj6 = { source: tmp22 };
-            }
-            const obj7 = { tags: tmp23 };
-            tmp20(tmp21, obj7);
-            const tmp25 = closure_1;
-            if (tmp25) {
-              set.add(closure_2);
-            }
-          }
-          const tmp32 = closure_130_1;
-          if (tmp32) {
-            throw closure_2;
-          } else {
-            c6 = 3;
-            return { value: "JSON", done: null };
-          }
-        } else if (arg0 === 1) {
-          c6 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c4 = 0;
-          c6 = 3;
-          return { value, done: true };
-        } else {
-          c4 = 0;
-          c6 = 3;
-          return { value, done: true };
-        }
-      } catch (tmp44) {
-        closure_3 = tmp44;
-        if (0 === c4) {
-          c6 = 3;
-          throw tmp44;
-        } else {
-          c5 = 2;
-        }
+      const obj7 = { tags: tmp23 };
+      tmp20(tmp21, obj7);
+      const tmp25 = closure_1;
+      if (tmp25) {
+        set.add(closure_2);
       }
     }
+    const tmp32 = closure_130_1;
+    if (tmp32) {
+      throw closure_2;
+    }
+    await "JSON";
+    return value;
   })();
   iter.next();
   return iter;
@@ -246,7 +180,7 @@ let obj = function _fetchDesktopSubscriptionSkus() {
             user = undefined;
             c21 = 1;
             c22 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === tmp4) {
           if (arg0 === 1) {
@@ -678,7 +612,7 @@ function retryFailedInAppSkus() {
           }
         }
       });
-      const item2 = found.forEach(f100950);
+      const item2 = found.forEach(f101041);
     } else {
       const tmp6 = c40;
       if (!tmp6) {
@@ -1136,7 +1070,7 @@ _asyncToGenerator(async (arg0, value) => {
           value = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === c5) {
         if (arg0 === 1) {
@@ -1219,7 +1153,7 @@ _asyncToGenerator(async (arg0, value) => {
   }
 });
 const loadSubscriptionSkus = "loadSubscriptionSkus";
-const importDefaultResultResult = _asyncToGenerator(f100956);
+const importDefaultResultResult = _asyncToGenerator(f101047);
 _asyncToGenerator(async () => {
   let closure_0 = arg0;
   let c5 = 0;
@@ -1280,7 +1214,7 @@ _asyncToGenerator(async () => {
             value = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === c5) {
           if (arg0 === 1) {
@@ -1362,7 +1296,7 @@ _asyncToGenerator(async () => {
   return iter;
 });
 const loadInAppSkus = "loadInAppSkus";
-const importDefaultResultResult1 = _asyncToGenerator(f100956);
+const importDefaultResultResult1 = _asyncToGenerator(f101047);
 _asyncToGenerator(async (arg0, value) => {
   if (c0 === 2) {
     c0 = 3;
@@ -1412,7 +1346,7 @@ _asyncToGenerator(async (arg0, value) => {
   }
 });
 const loadSkus = "loadSkus";
-const importDefaultResultResult2 = _asyncToGenerator(f100956);
+const importDefaultResultResult2 = _asyncToGenerator(f101047);
 let tmp11 = new BackoffDefault(5000, 300000, true);
 let closure_29 = tmp11;
 let c30 = 0;
@@ -1623,7 +1557,7 @@ let _require = _asyncToGenerator(async (arg0, value) => {
 });
 let c1 = true;
 const getUserCountry = "getUserCountry";
-const importDefaultResultResult3 = _asyncToGenerator(f100956);
+const importDefaultResultResult3 = _asyncToGenerator(f101047);
 let items1 = [, , , , ];
 ({ SERVICE_DISCONNECTED: arr2[0], SERVICE_TIMEOUT: arr2[1], BILLING_UNAVAILABLE: arr2[2], BILLING_CLIENT_NOT_READY: arr2[3], DEVELOPER_ERROR: arr2[4] } = Constants.GPlayBillingResult);
 const set3 = new Set(items1.map(String));
@@ -1671,7 +1605,7 @@ export function ensureSkusLoaded(items) {
         }
         if (isOnlineResult) {
           const tmp13 = (async (arg0, value) => {
-            const f144828 = (item) => null != product.getProduct(item);
+            const f144993 = (item) => null != product.getProduct(item);
             if (c5 === 2) {
               c5 = 3;
               throw new TypeError("Generator functions may not be called on executing generators");
@@ -1709,7 +1643,7 @@ export function ensureSkusLoaded(items) {
                   c3 = 0;
                   c31 = null;
                   const tmp19 = closure_2;
-                  if (closure_129_0.every(f144828)) {
+                  if (closure_129_0.every(f144993)) {
                     closure_1_29.succeed();
                     let closure_30 = 0;
                   } else {
@@ -1724,7 +1658,7 @@ export function ensureSkusLoaded(items) {
                 } else if (arg0 === 2) {
                   c3 = 0;
                   c31 = null;
-                  if (closure_129_0.every(f144828)) {
+                  if (closure_129_0.every(f144993)) {
                     closure_1_29.succeed();
                     closure_30 = 0;
                   } else {
@@ -1738,7 +1672,7 @@ export function ensureSkusLoaded(items) {
                 } else {
                   c3 = 0;
                   c31 = null;
-                  if (closure_129_0.every(f144828)) {
+                  if (closure_129_0.every(f144993)) {
                     closure_1_29.succeed();
                     closure_30 = 0;
                   } else {
@@ -1885,7 +1819,7 @@ export function retainInAppSkus(c0) {
         }
       }
     });
-    const item2 = found.forEach(f100950);
+    const item2 = found.forEach(f101041);
   }
   const items1 = [...set1];
   if (items1.some(hasInAppSkuRetries)) {

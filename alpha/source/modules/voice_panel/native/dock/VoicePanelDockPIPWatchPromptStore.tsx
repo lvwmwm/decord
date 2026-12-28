@@ -1,9 +1,9 @@
-// Module ID: 20564
-// Function ID: 20565
+// Module ID: 20569
+// Function ID: 20570
 // Name: VoicePanelDockPIPWatchPromptStore
 // Dependencies: [5986, 502, 5302, 5987, 504, 572, 2]
 
-// Module 20564 (VoicePanelDockPIPWatchPromptStore)
+// Module 20569 (VoicePanelDockPIPWatchPromptStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;

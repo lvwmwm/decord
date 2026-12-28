@@ -1,12 +1,12 @@
-// Module ID: 18902
-// Function ID: 18903
+// Module ID: 18910
+// Function ID: 18911
 // Name: useGuildThemeNuxTrigger
-// Dependencies: [19, 5835, 504, 18903, 18903, 2128, 5834, 18908, 2]
+// Dependencies: [19, 5835, 504, 18911, 18911, 2128, 5834, 18916, 2]
 // Exports: default
 
-// Module 18902 (useGuildThemeNuxTrigger)
+// Module 18910 (useGuildThemeNuxTrigger)
 import get_initialized from "get initialized" /* 504 */;
-import useGuildThemeNuxTriggerDefault from "useGuildThemeNuxTrigger" /* 18908 */;
+import useGuildThemeNuxTriggerDefault from "useGuildThemeNuxTrigger" /* 18916 */;
 import react from "react" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5835 */;
 import size from "module_2" /* 2 */;

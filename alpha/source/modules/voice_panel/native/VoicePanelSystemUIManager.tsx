@@ -1,14 +1,14 @@
-// Module ID: 20553
-// Function ID: 20554
+// Module ID: 20558
+// Function ID: 20559
 // Name: VoicePanelSystemUIManager
-// Dependencies: [32, 19, 5578, 12117, 12115, 5592, 21, 12116, 1266, 1383, 551, 1662, 10150, 1715, 10136, 10138, 2]
+// Dependencies: [32, 19, 5578, 12119, 12117, 5592, 21, 12118, 1266, 1383, 551, 1662, 10151, 1715, 10137, 10139, 2]
 
-// Module 20553 (VoicePanelSystemUIManager)
+// Module 20558 (VoicePanelSystemUIManager)
 import react_native from "react-native" /* 1266 */;
 import CallConstants from "CallConstants" /* 5592 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12115 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12116 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12117 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12117 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12118 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12119 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
@@ -22,8 +22,8 @@ let c10;
 let c9;
 let tmp;
 let unpackModuleId;
-const StatusBarDefault = tmp(10136);
-const HomeIndicatorDefault = tmp(10138);
+const StatusBarDefault = tmp(10137);
+const HomeIndicatorDefault = tmp(10139);
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 const VoicePanelControlsModes = VoicePanelControlsConstants.VoicePanelControlsModes;
 const ParticipantTypes = CallConstants.ParticipantTypes;
@@ -190,7 +190,7 @@ const memoResult = react.memo(function VoicePanelSystemUIManager() {
   VoicePanelSystemUIManagerTsx1.__initData = tmp16;
   const items4 = [closure_13, , , ];
   const useAnimatedReaction = tmp15.useAnimatedReaction;
-  items4[1] = tmp14(10150).cheapWorkletShallowEqual;
+  items4[1] = tmp14(10151).cheapWorkletShallowEqual;
   items4[2] = tmp14(1715).scheduleOnRN;
   items4[3] = handleStateChange;
   c0 = undefined;

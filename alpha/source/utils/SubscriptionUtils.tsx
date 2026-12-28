@@ -1,16 +1,16 @@
-// Module ID: 12286
-// Function ID: 12287
+// Module ID: 12288
+// Function ID: 12289
 // Name: SubscriptionUtils
-// Dependencies: [32, 19, 2187, 1071, 1394, 38, 12287, 2183, 7914, 504, 12289, 2178, 2]
+// Dependencies: [32, 19, 2187, 1071, 1394, 38, 12289, 2183, 7914, 504, 12291, 2178, 2]
 // Exports: didBeginPurchaseFlowOnFractionalPremium, getOrFetchSubscriptionPlan, getSubscriptionPauseDurations, getSubscriptionPlans, getSubscriptionSKUs, subscriptionCanDowngrade, subscriptionCanSwitchImmediately, useGetOrFetchSubscriptionPlan
 
-// Module 12286 (SubscriptionUtils)
+// Module 12288 (SubscriptionUtils)
 import _modDef38 from "module_38" /* 38 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
 import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7914 */;
-import CheckoutError from "CheckoutError" /* 12287 */;
-import PauseDuration from "PauseDuration" /* 12289 */;
+import CheckoutError from "CheckoutError" /* 12289 */;
+import PauseDuration from "PauseDuration" /* 12291 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2187 */;
@@ -25,7 +25,7 @@ let c9;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-const f105378 = (planId) => {
+const f105477 = (planId) => {
   const value = SubscriptionPlanStore.get(planId.planId);
   _modDef38(null != value, "Unable to fetch plan");
   return value;
@@ -37,11 +37,11 @@ let result = size.fileFinishedImporting("utils/SubscriptionUtils.tsx");
 
 export function getSubscriptionPlans(items) {
   items = items.items;
-  return items.map(f105378);
+  return items.map(f105477);
 }
 export function getSubscriptionSKUs(items) {
   items = items.items;
-  const mapped = items.map(f105378);
+  const mapped = items.map(f105477);
   return mapped.map((skuId) => skuId.skuId);
 }
 export function subscriptionCanSwitchImmediately(getCurrentSubscriptionPlanIdForGroup, newPlanId, arr) {

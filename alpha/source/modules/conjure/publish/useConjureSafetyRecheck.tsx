@@ -1,10 +1,10 @@
-// Module ID: 19521
-// Function ID: 19522
+// Module ID: 19537
+// Function ID: 19538
 // Name: useConjureSafetyRecheck
 // Dependencies: [7999, 1114, 4499, 504, 2]
 // Exports: default, getConjureSafetyHoldCopy, getConjureSafetyRecheckNotice
 
-// Module 19521 (useConjureSafetyRecheck)
+// Module 19537 (useConjureSafetyRecheck)
 import intl5 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;

@@ -1,15 +1,15 @@
-// Module ID: 19793
-// Function ID: 19794
+// Module ID: 19798
+// Function ID: 19799
 // Name: conjurePickedFiles
-// Dependencies: [5, 6748, 6734, 6735, 19637, 6746, 6736, 2]
+// Dependencies: [5, 6748, 6734, 6735, 19650, 6746, 6736, 2]
 // Exports: pickConjurePhotos, pickedName, uploadConjurePickedFile
 
-// Module 19793 (conjurePickedFiles)
+// Module 19798 (conjurePickedFiles)
 import UploadDefault from "Upload" /* 6734 */;
 import UploadPlatform from "UploadPlatform" /* 6735 */;
 import utils_UploadUtils from "utils/UploadUtils" /* 6746 */;
 import ImagePickerDefault from "ImagePicker" /* 6748 */;
-import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19637 */;
+import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19650 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

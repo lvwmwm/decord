@@ -1,10 +1,10 @@
-// Module ID: 15596
-// Function ID: 15597
+// Module ID: 15603
+// Function ID: 15604
 // Name: GuildBoostingMarketingTierCards
-// Dependencies: [32, 19, 17, 1071, 1394, 21, 9724, 1114, 11405, 13976, 6991, 6987, 11655, 15597, 10339, 6130, 15599, 1662, 5952, 5398, 575, 15591, 6268, 5951, 5925, 6214, 5405, 7031, 8689, 15600, 15602, 5395, 1189, 15604, 15605, 14011, 2]
+// Dependencies: [32, 19, 17, 1071, 1394, 21, 9725, 1114, 11406, 13978, 6991, 6987, 11656, 15604, 10340, 6130, 15606, 1662, 5952, 5398, 575, 15598, 6268, 5951, 5925, 6214, 5405, 7031, 8690, 15607, 15609, 5395, 1189, 15611, 15612, 14013, 2]
 // Exports: default
 
-// Module 15596 (GuildBoostingMarketingTierCards)
+// Module 15603 (GuildBoostingMarketingTierCards)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -18,17 +18,17 @@ import useThemeDefault from "useTheme" /* 6214 */;
 import LegacyTokens from "LegacyTokens" /* 6268 */;
 import StageIcon from "StageIcon" /* 6987 */;
 import VoiceNormalIcon from "VoiceNormalIcon" /* 6991 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8689 */;
-import ReactionIcon from "ReactionIcon" /* 9724 */;
-import UploadIcon from "UploadIcon" /* 10339 */;
-import StickerIcon from "StickerIcon" /* 11405 */;
-import GifIcon from "GifIcon" /* 11655 */;
-import ScreenArrowIcon from "ScreenArrowIcon" /* 13976 */;
-import GuildBoostingMarketingProgressBar from "GuildBoostingMarketingProgressBar" /* 15591 */;
-import ServerGridIcon from "ServerGridIcon" /* 15597 */;
-import ServerBoostStreamQualityMarketingExperiment from "ServerBoostStreamQualityMarketingExperiment" /* 15599 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15604 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 15605 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8690 */;
+import ReactionIcon from "ReactionIcon" /* 9725 */;
+import UploadIcon from "UploadIcon" /* 10340 */;
+import StickerIcon from "StickerIcon" /* 11406 */;
+import GifIcon from "GifIcon" /* 11656 */;
+import ScreenArrowIcon from "ScreenArrowIcon" /* 13978 */;
+import GuildBoostingMarketingProgressBar from "GuildBoostingMarketingProgressBar" /* 15598 */;
+import ServerGridIcon from "ServerGridIcon" /* 15604 */;
+import ServerBoostStreamQualityMarketingExperiment from "ServerBoostStreamQualityMarketingExperiment" /* 15606 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15611 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 15612 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
@@ -313,9 +313,9 @@ function GuildBoostingMarketingTierCard(ref) {
   items5 = [React4(Text_Text.Text, { color: "text-overlay-light", variant: "body-md/semibold", children: stringResult }), ];
   const tmp15 = LinearGradient;
   if (isExpanded) {
-    ChevronLargeDownIcon = tmp8(15600).ChevronLargeUpIcon;
+    ChevronLargeDownIcon = tmp8(15607).ChevronLargeUpIcon;
   } else {
-    ChevronLargeDownIcon = tmp8(15602).ChevronLargeDownIcon;
+    ChevronLargeDownIcon = tmp8(15609).ChevronLargeDownIcon;
   }
   const obj13 = { color: nativeDefault.colors.WHITE, style: tmp2.cardFooterIcon };
   items5[1] = React4(ChevronLargeDownIcon, obj13);
@@ -678,7 +678,7 @@ export default function GuildBoostingMarketingTierCards(guild) {
   let arr2;
   let isExpanded;
   let num;
-  const f112076 = (tier) => tier.tier === closure_0;
+  const f112178 = (tier) => tier.tier === closure_0;
   function handleCardPress() {
     if (onExpandedChange != null) {
       tmp();
@@ -701,7 +701,7 @@ export default function GuildBoostingMarketingTierCards(guild) {
         const _Math = Math;
         const scrollToIndex = current.scrollToIndex;
         premiumTier = Math.min(TIER_3.TIER_3, premiumTier.premiumTier + 1);
-        const findIndexResult = items1.findIndex(f112076);
+        const findIndexResult = items1.findIndex(f112178);
         let num3 = 0;
         if (-1 !== findIndexResult) {
           num3 = findIndexResult;
@@ -730,7 +730,7 @@ export default function GuildBoostingMarketingTierCards(guild) {
   };
   const MarketingCardsScroller = guild(onExpandedChange[35]).MarketingCardsScroller;
   let closure_0 = Math.min(BoostedGuildTiers.TIER_3, guild.premiumTier + 1);
-  let findIndexResult = items1.findIndex(f112076);
+  let findIndexResult = items1.findIndex(f112178);
   num = 0;
   arr2 = items1;
   const tmp5 = closure_9;

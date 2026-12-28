@@ -1,11 +1,11 @@
-// Module ID: 8266
-// Function ID: 8267
+// Module ID: 8267
+// Function ID: 8268
 // Name: AgeVerificationRateLimitExperiment
-// Dependencies: [1456, 8214, 2]
+// Dependencies: [1456, 8215, 2]
 // Exports: isAgeVerificationRateLimitUxEnabled
 
-// Module 8266 (AgeVerificationRateLimitExperiment)
-import SafetyHubUtils from "SafetyHubUtils" /* 8214 */;
+// Module 8267 (AgeVerificationRateLimitExperiment)
+import SafetyHubUtils from "SafetyHubUtils" /* 8215 */;
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

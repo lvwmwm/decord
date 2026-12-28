@@ -1,13 +1,13 @@
-// Module ID: 12828
-// Function ID: 12829
+// Module ID: 12830
+// Function ID: 12831
 // Name: useGuildProfileCTA
-// Dependencies: [19, 502, 5311, 5262, 6024, 1392, 1071, 504, 1410, 8178, 12829, 8905, 6828, 2]
+// Dependencies: [19, 502, 5311, 5262, 6024, 1392, 1071, 504, 1410, 8179, 12831, 8906, 6828, 2]
 // Exports: default, getGuildProfileCTAType
 
-// Module 12828 (useGuildProfileCTA)
+// Module 12830 (useGuildProfileCTA)
 import FlagUtils from "FlagUtils" /* 1410 */;
-import GuildTagUtils from "GuildTagUtils" /* 8905 */;
-import usePendingFolderGuildIds from "usePendingFolderGuildIds" /* 12829 */;
+import GuildTagUtils from "GuildTagUtils" /* 8906 */;
+import usePendingFolderGuildIds from "usePendingFolderGuildIds" /* 12831 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -81,7 +81,7 @@ export default function useGuildProfileCTA(id, arg1, arg2) {
       if (invite.state !== validInviteKey.BANNED) {
         let obj;
         if (invite.state !== tmp9.EXPIRED) {
-          obj = { validInviteKey: inviteKeyForGuildId, isBypassInvite: hasFlag(num, tmp6(8178).GuildInviteFlags.IS_APPLICATION_BYPASS), inviteRoles: invite.roles };
+          obj = { validInviteKey: inviteKeyForGuildId, isBypassInvite: hasFlag(num, tmp6(8179).GuildInviteFlags.IS_APPLICATION_BYPASS), inviteRoles: invite.roles };
           num = invite.flags;
           hasFlag = FlagUtils.hasFlag;
           FlagUtils;
@@ -254,7 +254,7 @@ export function getGuildProfileCTAType(guildProfileFromInvite, code) {
         if (num == null) {
           num = 0;
         }
-        flag = hasFlag(num, tmp13(8178).GuildInviteFlags.IS_APPLICATION_BYPASS);
+        flag = hasFlag(num, tmp13(8179).GuildInviteFlags.IS_APPLICATION_BYPASS);
         tmp11 = inviteKeyForGuildId;
       }
     }

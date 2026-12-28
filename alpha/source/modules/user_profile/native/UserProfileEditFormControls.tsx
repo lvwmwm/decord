@@ -1,17 +1,17 @@
-// Module ID: 17087
-// Function ID: 17088
+// Module ID: 17095
+// Function ID: 17096
 // Name: UserProfileEditFormControls
-// Dependencies: [32, 19, 17, 21, 5398, 575, 5925, 8918, 1189, 1114, 7031, 7035, 7136, 1383, 7880, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 5925, 8919, 1189, 1114, 7031, 7035, 7136, 1383, 7880, 2]
 // Exports: UserProfileEditFormButton, UserProfileEditFormLabelBadges, UserProfileEditFormSwitch
 
-// Module 17087 (UserProfileEditFormControls)
+// Module 17095 (UserProfileEditFormControls)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import Pressables from "Pressables" /* 7031 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8918 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8919 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

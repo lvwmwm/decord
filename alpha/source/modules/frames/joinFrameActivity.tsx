@@ -1,14 +1,14 @@
-// Module ID: 11238
-// Function ID: 11239
+// Module ID: 11239
+// Function ID: 11240
 // Name: joinFrameActivity
-// Dependencies: [5, 2174, 5250, 5590, 5580, 1071, 11197, 572, 11202, 5581, 11239, 10119, 1114, 11235, 11240, 11242, 10114, 6079, 11243, 11040, 7953, 8193, 11244, 2]
+// Dependencies: [5, 2174, 5250, 5590, 5580, 1071, 11198, 572, 11203, 5581, 11240, 10120, 1114, 11236, 11241, 11243, 10115, 6079, 11244, 11041, 7953, 8194, 11245, 2]
 // Exports: default
 
-// Module 11238 (joinFrameActivity)
+// Module 11239 (joinFrameActivity)
 import FramesConstants from "FramesConstants" /* 5580 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8193 */;
-import Constants2 from "Constants" /* 11197 */;
-import UserActivityActionCreators from "UserActivityActionCreators" /* 11244 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
+import Constants2 from "Constants" /* 11198 */;
+import UserActivityActionCreators from "UserActivityActionCreators" /* 11245 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -106,7 +106,7 @@ let obj = function _joinFrameActivity() {
                 };
                 preferredChannelId = 1;
                 c10 = 1;
-                return { value: "formatToPlainString", done: true };
+                return { value: "formatToPlainString", done: null };
               }
               break;
             }

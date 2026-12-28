@@ -1,13 +1,13 @@
-// Module ID: 17334
-// Function ID: 17335
+// Module ID: 17342
+// Function ID: 17343
 // Name: useProfilePrivacyLock
-// Dependencies: [6065, 8512, 6052, 2]
+// Dependencies: [6065, 8513, 6052, 2]
 // Exports: useIsProfilePrivacyLocked, useProfilePrivacyNoticeVariant
 
-// Module 17334 (useProfilePrivacyLock)
+// Module 17342 (useProfilePrivacyLock)
 import AgeVerificationUtils from "AgeVerificationUtils" /* 6052 */;
 import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6065 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8512 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8513 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/age_assurance/age_notice/useProfilePrivacyLock.tsx");

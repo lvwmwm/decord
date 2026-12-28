@@ -1,16 +1,16 @@
-// Module ID: 19959
-// Function ID: 19960
+// Module ID: 19964
+// Function ID: 19965
 // Name: usePlaceholderStyles
-// Dependencies: [5399, 9307, 1503, 504, 1662, 5951, 1189, 2]
+// Dependencies: [5399, 9308, 1503, 504, 1662, 5951, 1189, 2]
 // Exports: useFullscreenPlaceholderCount, usePlaceholderAnimatedStyle
 
-// Module 19959 (usePlaceholderStyles)
+// Module 19964 (usePlaceholderStyles)
 import get_initialized from "get initialized" /* 504 */;
 import native from "native" /* 1189 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import timing_timing from "timing/timing" /* 5951 */;
-import SearchConstants from "SearchConstants" /* 9307 */;
+import SearchConstants from "SearchConstants" /* 9308 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import size from "module_2" /* 2 */;
 

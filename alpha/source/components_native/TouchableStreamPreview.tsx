@@ -1,18 +1,18 @@
-// Module ID: 14969
-// Function ID: 14970
+// Module ID: 14975
+// Function ID: 14976
 // Name: TouchableStreamPreview
-// Dependencies: [19, 17, 5588, 5986, 502, 5250, 5262, 5330, 5590, 1071, 21, 5398, 5395, 575, 14970, 6013, 504, 1114, 6239, 12517, 12520, 5969, 5987, 5934, 14974, 5939, 5925, 2]
+// Dependencies: [19, 17, 5588, 5986, 502, 5250, 5262, 5330, 5590, 1071, 21, 5398, 5395, 575, 14976, 6013, 504, 1114, 6239, 12519, 12522, 5969, 5987, 5934, 14980, 5939, 5925, 2]
 // Exports: default
 
-// Module 14969 (TouchableStreamPreview)
+// Module 14975 (TouchableStreamPreview)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5969 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6239 */;
-import StreamActionCreators from "StreamActionCreators" /* 12517 */;
-import transitionToStreamDefault from "transitionToStream" /* 12520 */;
-import ExperimentalJoinStreamAbstractUI from "ExperimentalJoinStreamAbstractUI" /* 14970 */;
+import StreamActionCreators from "StreamActionCreators" /* 12519 */;
+import transitionToStreamDefault from "transitionToStream" /* 12522 */;
+import ExperimentalJoinStreamAbstractUI from "ExperimentalJoinStreamAbstractUI" /* 14976 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GameConsoleStore from "GameConsoleStore" /* 5588 */;

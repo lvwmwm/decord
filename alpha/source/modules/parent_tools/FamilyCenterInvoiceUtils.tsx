@@ -1,10 +1,10 @@
-// Module ID: 8520
-// Function ID: 8521
+// Module ID: 8521
+// Function ID: 8522
 // Name: FamilyCenterInvoiceUtils
 // Dependencies: [1394, 12, 2]
 // Exports: getPrimaryInvoiceItem
 
-// Module 8520 (FamilyCenterInvoiceUtils)
+// Module 8521 (FamilyCenterInvoiceUtils)
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 

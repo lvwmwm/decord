@@ -1,9 +1,9 @@
-// Module ID: 9510
-// Function ID: 9511
+// Module ID: 9511
+// Function ID: 9512
 // Name: VoicePanelAudioOutputActionSheet
-// Dependencies: [19, 17, 5588, 9502, 5250, 5589, 9509, 1071, 21, 5398, 5834, 563, 9511, 9512, 1114, 7111, 7114, 7034, 9501, 14908, 14801, 15082, 7931, 5234, 15083, 7818, 7817, 6876, 2]
+// Dependencies: [19, 17, 5588, 9503, 5250, 5589, 9510, 1071, 21, 5398, 5834, 563, 9512, 9513, 1114, 7111, 7114, 7034, 9502, 14914, 14805, 15088, 7931, 5234, 15089, 7818, 7817, 6876, 2]
 
-// Module 9510 (VoicePanelAudioOutputActionSheet)
+// Module 9511 (VoicePanelAudioOutputActionSheet)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,11 +12,11 @@ import dismissible_content from "dismissible_content" /* 5234 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import NativeViewDefault from "NativeView" /* 6876 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7931 */;
-import VoicePanelHeaderConstants from "VoicePanelHeaderConstants" /* 9509 */;
-import useOnConnectToConsole from "useOnConnectToConsole" /* 15082 */;
+import VoicePanelHeaderConstants from "VoicePanelHeaderConstants" /* 9510 */;
+import useOnConnectToConsole from "useOnConnectToConsole" /* 15088 */;
 import react from "react" /* 19 */;
 import GameConsoleStore from "GameConsoleStore" /* 5588 */;
-import AudioManagerStore from "AudioManagerStore" /* 9502 */;
+import AudioManagerStore from "AudioManagerStore" /* 9503 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import SessionsStore from "SessionsStore" /* 5589 */;
 import Fragment from "Fragment" /* 21 */;
@@ -50,7 +50,7 @@ function VoicePanelAudioPhoneOutputSection() {
   let tmp5 = null;
   if (availableDevices.length > 0) {
     let obj2 = { style: tmp.sectionContainer, title: intl.string(tmp2(1114).t.CxyS15), hasIcons: true, children: closure_11(TableRadioGroup, obj3) };
-    const VoicePanelFormSection = tmp2(9512).VoicePanelFormSection;
+    const VoicePanelFormSection = tmp2(9513).VoicePanelFormSection;
     intl = tmp2(1114).intl;
     obj3 = {
       value: activeDevice.deviceId,
@@ -103,8 +103,8 @@ function VoicePanelAudioConsoleSection(channel) {
   let awaitingRemoteSessionInfo;
   let tmp2 = dependencyMap;
   let tmp = closure_13();
-  arr = arr(14908)();
-  dependencyMap = arr(14801)();
+  arr = arr(14914)();
+  dependencyMap = arr(14805)();
   let obj = channel(563);
   const items = [awaitingRemoteSessionInfo];
   const stateFromStores = obj.useStateFromStores(items, () => awaitingRemoteSessionInfo.getAwaitingRemoteSessionInfo());
@@ -170,7 +170,7 @@ function VoicePanelAudioConsoleSection(channel) {
   let tmp10 = null;
   if (arr.length > 0) {
     let obj4 = { title: intl.string(tmp3(1114).t.q22XnQ), style: tmp.sectionContainer, hasIcons: true, children: closure_11(TableRadioGroup, obj5) };
-    const VoicePanelFormSection = tmp3(9512).VoicePanelFormSection;
+    const VoicePanelFormSection = tmp3(9513).VoicePanelFormSection;
     intl = tmp3(1114).intl;
     obj5 = { defaultValue: memo, onChange: callback, hasIcons: true, children: mapped.filter((item) => Boolean(item)) };
     TableRadioGroup = tmp3(7111).TableRadioGroup;

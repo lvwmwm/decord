@@ -1,32 +1,32 @@
-// Module ID: 20378
-// Function ID: 20379
+// Module ID: 20383
+// Function ID: 20384
 // Name: LaunchPadSearchResults
-// Dependencies: [19, 17, 2199, 9288, 5262, 6266, 21, 5398, 575, 19976, 9206, 504, 5946, 20379, 7031, 19977, 20380, 6873, 19979, 20381, 9227, 20382, 20387, 20388, 20390, 18853, 5925, 1114, 1503, 19978, 7608, 2]
+// Dependencies: [19, 17, 2199, 9289, 5262, 6266, 21, 5398, 575, 19981, 9207, 504, 5946, 20384, 7031, 19982, 20385, 6873, 19984, 20386, 9228, 20387, 20392, 20393, 20395, 18861, 5925, 1114, 1503, 19983, 7608, 2]
 
-// Module 20378 (LaunchPadSearchResults)
+// Module 20383 (LaunchPadSearchResults)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import ReadStateConstants from "ReadStateConstants" /* 6266 */;
 import GuildIconDefault from "GuildIcon" /* 6873 */;
-import transitionToGuild from "transitionToGuild" /* 9206 */;
-import _mod9227 from "module_9227" /* 9227 */;
-import RedesignCategory from "RedesignCategory" /* 18853 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19976 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19977 */;
-import getScaledChannelRowHeightDefault from "getScaledChannelRowHeight" /* 19978 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19979 */;
-import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 20379 */;
-import UnreadBadgeDefault from "UnreadBadge" /* 20380 */;
-import renderChannelBadgeDefault from "renderChannelBadge" /* 20381 */;
-import shared_TextChannelDefault from "shared/TextChannel" /* 20382 */;
-import shared_DMChannelDefault from "shared/DMChannel" /* 20387 */;
-import VoiceOrStageChannelDefault from "VoiceOrStageChannel" /* 20388 */;
-import LaunchPadSearchResultUserDefault from "LaunchPadSearchResultUser" /* 20390 */;
+import transitionToGuild from "transitionToGuild" /* 9207 */;
+import _mod9228 from "module_9228" /* 9228 */;
+import RedesignCategory from "RedesignCategory" /* 18861 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19981 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19982 */;
+import getScaledChannelRowHeightDefault from "getScaledChannelRowHeight" /* 19983 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19984 */;
+import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 20384 */;
+import UnreadBadgeDefault from "UnreadBadge" /* 20385 */;
+import renderChannelBadgeDefault from "renderChannelBadge" /* 20386 */;
+import shared_TextChannelDefault from "shared/TextChannel" /* 20387 */;
+import shared_DMChannelDefault from "shared/DMChannel" /* 20392 */;
+import VoiceOrStageChannelDefault from "VoiceOrStageChannel" /* 20393 */;
+import LaunchPadSearchResultUserDefault from "LaunchPadSearchResultUser" /* 20395 */;
 import react_mod from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9288 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9289 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -44,23 +44,23 @@ function renderItemJSX(result) {
     return null;
   } else {
     const type = result.type;
-    if (_mod9227.AutocompleterResultTypes.GUILD === type) {
+    if (_mod9228.AutocompleterResultTypes.GUILD === type) {
       const obj2 = { guild: result.record };
       return React4(closure_14, obj2);
-    } else if (_mod9227.AutocompleterResultTypes.TEXT_CHANNEL === type) {
+    } else if (_mod9228.AutocompleterResultTypes.TEXT_CHANNEL === type) {
       const obj3 = { channel: result.record, navigationReplace: true, showGuildBadgeIcon: true };
       return React4(shared_TextChannelDefault, obj3);
-    } else if (_mod9227.AutocompleterResultTypes.GROUP_DM === type) {
+    } else if (_mod9228.AutocompleterResultTypes.GROUP_DM === type) {
       const obj5 = { channel: result.record, navigationReplace: true };
       return React4(shared_DMChannelDefault, obj5);
-    } else if (_mod9227.AutocompleterResultTypes.VOICE_CHANNEL === type) {
+    } else if (_mod9228.AutocompleterResultTypes.VOICE_CHANNEL === type) {
       const obj6 = { channel: result.record };
       return React4(VoiceOrStageChannelDefault, obj6);
-    } else if (_mod9227.AutocompleterResultTypes.USER === type) {
+    } else if (_mod9228.AutocompleterResultTypes.USER === type) {
       const obj7 = { user: null, comparator: null };
       ({ record: obj4.user, comparator: obj4.comparator } = result);
       return React4(LaunchPadSearchResultUserDefault, obj7);
-    } else if (_mod9227.AutocompleterResultTypes.HEADER === type) {
+    } else if (_mod9228.AutocompleterResultTypes.HEADER === type) {
       const obj8 = { name: result.record.text, styles: tmp };
       const tmp13Result = RedesignCategory;
       return tmp13Result.renderCategoryItem(obj8);
@@ -243,7 +243,7 @@ const memoResult = react.memo(function InitialResultsInner(history) {
       } else {
         tmp3 = unreads[arg1];
       }
-      if (tmp3.type === _mod9227.AutocompleterResultTypes.VOICE_CHANNEL) {
+      if (tmp3.type === _mod9228.AutocompleterResultTypes.VOICE_CHANNEL) {
         diff = getScaledChannelRowHeightDefault(fontScale) + voiceUsers.voiceUsers.height - 2;
       } else {
         diff = getScaledChannelRowHeightDefault(fontScale);

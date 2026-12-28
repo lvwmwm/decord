@@ -1,13 +1,13 @@
-// Module ID: 21456
-// Function ID: 21457
+// Module ID: 21462
+// Function ID: 21463
 // Name: pendingRequestTimestamp
-// Dependencies: [1114, 3363, 8585, 2]
+// Dependencies: [1114, 3363, 8586, 2]
 // Exports: formatPendingRequestSentText
 
-// Module 21456 (pendingRequestTimestamp)
+// Module 21462 (pendingRequestTimestamp)
 import intl3 from "intl" /* 1114 */;
 import _modDef3363 from "module_3363" /* 3363 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8585 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8586 */;
 import size from "module_2" /* 2 */;
 
 function SENT_TIMESTAMP_FORMATTER() {

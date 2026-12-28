@@ -1,16 +1,16 @@
-// Module ID: 11056
-// Function ID: 11057
+// Module ID: 11057
+// Function ID: 11058
 // Name: ConjurePublishActionCreators
-// Dependencies: [5, 7987, 5579, 1392, 5552, 7999, 1071, 8056, 1289, 7986, 572, 8037, 5490, 11057, 5553, 8022, 8019, 11058, 8068, 8020, 2]
+// Dependencies: [5, 7987, 5579, 1392, 5552, 7999, 1071, 8058, 1289, 7986, 572, 8039, 5490, 11058, 5553, 8022, 8019, 11059, 8070, 8020, 2]
 // Exports: refreshPreviewApplication, refreshPublishedProject, trackPublishFailed, unpublishLiveApp
 
-// Module 11056 (ConjurePublishActionCreators)
+// Module 11057 (ConjurePublishActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
 import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 8019 */;
 import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 8020 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 8056 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 8058 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7987 */;
 import FramesStore from "FramesStore" /* 5579 */;
@@ -64,7 +64,7 @@ let obj = function _unpublishProject() {
               ({ guildId: c1, alsoRemovePreviewBot: c2, deleteChannels: c3 } = closure_1);
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === c6) {
             if (arg0 === 1) {
@@ -281,7 +281,7 @@ obj = function _refreshPublishedProject() {
               someResult1 = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {

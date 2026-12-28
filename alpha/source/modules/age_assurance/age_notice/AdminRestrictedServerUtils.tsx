@@ -1,18 +1,18 @@
-// Module ID: 12111
-// Function ID: 12112
+// Module ID: 12113
+// Function ID: 12114
 // Name: AdminRestrictedServerUtils
-// Dependencies: [5268, 5330, 6071, 1071, 8209, 6062, 6094, 504, 6093, 1114, 3751, 6072, 8516, 2]
+// Dependencies: [5268, 5330, 6071, 1071, 8210, 6062, 6094, 504, 6093, 1114, 3751, 6072, 8517, 2]
 // Exports: useAdminRestrictedServerGate, useIsAgeRestrictedServerSettingVisible, useRestrictedServerSettingNotice
 
-// Module 12111 (AdminRestrictedServerUtils)
+// Module 12113 (AdminRestrictedServerUtils)
 import Constants from "Constants" /* 1071 */;
 import _modDef3751 from "module_3751" /* 3751 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6062 */;
 import AgeNoticeExperiment from "AgeNoticeExperiment" /* 6072 */;
 import AgeGroup from "AgeGroup" /* 6094 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8209 */;
-import useUserIsTeen from "useUserIsTeen" /* 8516 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8210 */;
+import useUserIsTeen from "useUserIsTeen" /* 8517 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import AgeNoticeConstants from "AgeNoticeConstants" /* 6071 */;
 import size from "module_2" /* 2 */;

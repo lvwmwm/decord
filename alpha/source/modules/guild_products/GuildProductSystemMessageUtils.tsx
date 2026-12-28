@@ -1,10 +1,10 @@
-// Module ID: 8677
-// Function ID: 8678
+// Module ID: 8678
+// Function ID: 8679
 // Name: GuildProductSystemMessageUtils
 // Dependencies: [1071, 1114, 2]
 // Exports: getGuildProductPurchaseSystemMessageContentMobile
 
-// Module 8677 (GuildProductSystemMessageUtils)
+// Module 8678 (GuildProductSystemMessageUtils)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;

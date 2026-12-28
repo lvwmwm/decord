@@ -1,10 +1,10 @@
-// Module ID: 10039
-// Function ID: 10040
+// Module ID: 10040
+// Function ID: 10041
 // Name: VirtualCurrencyUtils
 // Dependencies: [1071, 1073, 5245, 1394, 7922, 7931, 5234, 2]
 // Exports: dismissOrbsOnboardingExperience, get1PShopApplicationIdForSKU
 
-// Module 10039 (VirtualCurrencyUtils)
+// Module 10040 (VirtualCurrencyUtils)
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;

@@ -1,17 +1,17 @@
-// Module ID: 19079
-// Function ID: 19080
+// Module ID: 19087
+// Function ID: 19088
 // Name: useFavoritesGuildSuggestionCandidates
-// Dependencies: [19, 19080, 8818, 5250, 18944, 9241, 19082, 504, 10811, 14292, 14295, 9239, 9227, 2]
+// Dependencies: [19, 19088, 8819, 5250, 18952, 9242, 19090, 504, 10812, 14296, 14299, 9240, 9228, 2]
 // Exports: default
 
-// Module 19079 (useFavoritesGuildSuggestionCandidates)
-import _mod9227 from "module_9227" /* 9227 */;
-import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 9239 */;
-import ShareConstants from "ShareConstants" /* 9241 */;
-import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18944 */;
+// Module 19087 (useFavoritesGuildSuggestionCandidates)
+import _mod9228 from "module_9228" /* 9228 */;
+import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 9240 */;
+import ShareConstants from "ShareConstants" /* 9242 */;
+import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18952 */;
 import react from "react" /* 19 */;
-import ChannelAffinitiesV2Store from "ChannelAffinitiesV2Store" /* 19080 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8818 */;
+import ChannelAffinitiesV2Store from "ChannelAffinitiesV2Store" /* 19088 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8819 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
 
@@ -154,7 +154,7 @@ export default function useFavoritesGuildSuggestionCandidates(arg0) {
               let sum = tmp25 + 1;
               if (null != tmp20) {
                 let tmp24;
-                if (tmp20.type !== _mod9227.AutocompleterResultTypes.HEADER) {
+                if (tmp20.type !== _mod9228.AutocompleterResultTypes.HEADER) {
                   tmp24 = sum;
                   if (!set.has(tmp20.record.id)) {
                     break;

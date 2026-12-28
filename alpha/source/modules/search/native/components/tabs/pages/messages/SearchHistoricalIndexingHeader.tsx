@@ -1,15 +1,15 @@
-// Module ID: 20035
-// Function ID: 20036
+// Module ID: 20040
+// Function ID: 20041
 // Name: SearchHistoricalIndexingHeader
-// Dependencies: [19, 2199, 9307, 21, 5398, 12413, 7024, 5925, 1114, 2]
+// Dependencies: [19, 2199, 9308, 21, 5398, 12415, 7024, 5925, 1114, 2]
 // Exports: default
 
-// Module 20035 (SearchHistoricalIndexingHeader)
+// Module 20040 (SearchHistoricalIndexingHeader)
 import Fragment from "Fragment" /* 21 */;
-import TrackingDefault from "Tracking" /* 12413 */;
+import TrackingDefault from "Tracking" /* 12415 */;
 import react_mod from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import SearchConstants from "SearchConstants" /* 9307 */;
+import SearchConstants from "SearchConstants" /* 9308 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 

@@ -1,11 +1,11 @@
-// Module ID: 14628
-// Function ID: 14629
+// Module ID: 14632
+// Function ID: 14633
 // Name: BoostGemPixel
-// Dependencies: [19, 21, 8278, 2]
+// Dependencies: [19, 21, 8279, 2]
 // Exports: default
 
-// Module 14628 (BoostGemPixel)
-import inlineStyles from "inlineStyles" /* 8278 */;
+// Module 14632 (BoostGemPixel)
+import inlineStyles from "inlineStyles" /* 8279 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;

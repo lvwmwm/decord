@@ -1,15 +1,15 @@
-// Module ID: 14429
-// Function ID: 14430
+// Module ID: 14433
+// Function ID: 14434
 // Name: BadgeProgressSection
-// Dependencies: [19, 17, 21, 5398, 575, 14409, 5925, 1114, 14400, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 14413, 5925, 1114, 14404, 2]
 // Exports: default
 
-// Module 14429 (BadgeProgressSection)
+// Module 14433 (BadgeProgressSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import BadgeArtImageDefault from "BadgeArtImage" /* 14400 */;
-import BadgeDetailsUtils from "BadgeDetailsUtils" /* 14409 */;
+import BadgeArtImageDefault from "BadgeArtImage" /* 14404 */;
+import BadgeDetailsUtils from "BadgeDetailsUtils" /* 14413 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

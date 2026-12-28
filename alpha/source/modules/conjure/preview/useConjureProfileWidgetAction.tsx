@@ -1,14 +1,14 @@
-// Module ID: 19588
-// Function ID: 19589
+// Module ID: 19604
+// Function ID: 19605
 // Name: useConjureProfileWidgetAction
-// Dependencies: [19, 8027, 502, 7991, 5552, 11062, 504, 5553, 5490, 8037, 8031, 2]
+// Dependencies: [19, 8029, 502, 7991, 5552, 11063, 504, 5553, 5490, 8039, 8033, 2]
 // Exports: default
 
-// Module 19588 (useConjureProfileWidgetAction)
+// Module 19604 (useConjureProfileWidgetAction)
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
-import UserActionCreators from "UserActionCreators" /* 8037 */;
+import UserActionCreators from "UserActionCreators" /* 8039 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 8027 */;
+import UserProfileStore from "UserProfileStore" /* 8029 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7991 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -25,7 +25,7 @@ export default function useConjureProfileWidgetAction(install_scope, arg1) {
   let stateFromStores;
   _require = install_scope;
   let tmp = dependencyMap;
-  let tmp2 = stateFromStores(11062)(install_scope);
+  let tmp2 = stateFromStores(11063)(install_scope);
   let obj = require("get initialized");
   const items = [AuthenticationStore];
   stateFromStores = obj.useStateFromStores(items, () => id.getId());

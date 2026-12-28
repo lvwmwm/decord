@@ -1,68 +1,106 @@
 // Module ID: 11779
 // Function ID: 11780
-// Dependencies: [41, 42, 11780, 11711]
+// Dependencies: [11780, 11782, 11783, 11784, 11785, 11786, 11787, 11707, 11714, 11716, 11788, 11789, 11753, 11747]
+// Exports: createCasualConfiguration, parse, parseDate
 
 // Module 11779
-import findMostLikelyADYear from "findMostLikelyADYear" /* 11711 */;
-import NUMBER from "NUMBER" /* 11780 */;
-import _classCallCheck from "_classCallCheck" /* 41 */;
-import _createClass from "_createClass" /* 42 */;
+import includeCommonConfiguration2 from "includeCommonConfiguration" /* 11747 */;
+import _mod11753 from "module_11753" /* 11753 */;
+import _mod11780 from "module_11780" /* 11780 */;
+import _mod11782 from "module_11782" /* 11782 */;
+import _mod11783 from "module_11783" /* 11783 */;
+import _mod11784 from "module_11784" /* 11784 */;
+import _mod11785 from "module_11785" /* 11785 */;
+import _mod11786 from "module_11786" /* 11786 */;
+import _mod11787 from "module_11787" /* 11787 */;
+import _mod11788 from "module_11788" /* 11788 */;
+import _mod11789 from "module_11789" /* 11789 */;
+import { Chrono } from "module_11707" /* 11707 */;
 
-const re3 = /(?:(?:([同今本])|((昭和|平成|令和)?([0-9０-９]{1,4}|元)))年\s*)?([0-9０-９]{1,2})月\s*([0-9０-９]{1,2})日/i;
-class JPStandardParser {
-  constructor() {
-    _classCallCheck(this, JPStandardParser);
+const require = globalThis.__r;
+
+function createConfiguration(flag) {
+  let items;
+  let items1;
+  if (flag === undefined) {
+    flag = true;
   }
+  const obj = { parsers: items, refiners: items1 };
+  const includeCommonConfiguration = includeCommonConfiguration2.includeCommonConfiguration;
+  items = [new module_11780.default(), , , , ];
+  new module_11780.default();
+  items[1] = new module_11784.default();
+  new module_11784.default();
+  items[2] = new module_11789.default();
+  new module_11789.default();
+  items[3] = new module_11785.default();
+  new module_11785.default();
+  items[4] = new module_11786.default();
+  new module_11786.default();
+  items1 = [new module_11788.default(), , ];
+  new module_11788.default();
+  items1[1] = new module_11787.default();
+  new module_11787.default();
+  items1[2] = new module_11782.default();
+  new module_11782.default();
+  const result = includeCommonConfiguration(obj, flag);
+  const refiners = result.refiners;
+  result.refiners = refiners.filter((item) => !(item instanceof module_11753.default));
+  return result;
 }
-const entry = {
-  key: "pattern",
-  value: function pattern() {
-    return re3;
+const fn = this && this.__importDefault || ((__esModule) => {
+  let tmp2;
+  const tmp = __esModule;
+  if (!tmp) {
+    tmp2 = { default: __esModule };
+    const obj = { default: __esModule };
+  } else {
+    tmp2 = __esModule;
   }
-};
-const items = [
-  entry,
-  {
-    key: "extract",
-    value: function extract(createParsingComponents, arg1) {
-      const parsed = parseInt(NUMBER.toHankaku(arg1[5]));
-      const parsed1 = parseInt(NUMBER.toHankaku(arg1[6]));
-      const parsingComponents = createParsingComponents.createParsingComponents({ day: parsed1, month: parsed });
-      let match = arg1[1];
-      if (match) {
-        const str = arg1[1];
-        match = str.match("\u540C|\u4ECA|\u672C");
-      }
-      if (match) {
-        const reference = createParsingComponents.reference;
-        const assign = parsingComponents.assign;
-        const dateWithAdjustedTimezone = reference.getDateWithAdjustedTimezone();
-        assign("year", dateWithAdjustedTimezone.getFullYear());
-      }
-      if (arg1[2]) {
-        let sum;
-        let num = 1;
-        if ("\u5143" != arg1[4]) {
-          const _parseInt = parseInt;
-          num = parseInt(tmp(11780).toHankaku(tmp8));
-        }
-        if ("\u4EE4\u548C" == arg1[3]) {
-          sum = num + 2018;
-        } else if ("\u5E73\u6210" == arg1[3]) {
-          sum = num + 1988;
-        } else {
-          sum = num;
-          if ("\u662D\u548C" == arg1[3]) {
-            sum = num + 1925;
-          }
-        }
-        parsingComponents.assign("year", sum);
-      } else {
-        parsingComponents.imply("year", findMostLikelyADYear.findYearClosestToRef(createParsingComponents.refDate, parsed1, parsed));
-      }
-      return parsingComponents;
-    }
-  }
-];
+  return tmp2;
+});
+function createCasualConfiguration() {
+  const tmp = createConfiguration(false);
+  const parsers = tmp.parsers;
+  const unshift = parsers.unshift;
+  const _default = new module_11783.default();
+  unshift(_default);
+  return tmp;
+}
+const module_11780 = fn(_mod11780);
+const module_11782 = fn(_mod11782);
+const module_11783 = fn(_mod11783);
+const module_11784 = fn(_mod11784);
+const module_11785 = fn(_mod11785);
+const module_11786 = fn(_mod11786);
+const module_11787 = fn(_mod11787);
+const module_11788 = fn(_mod11788);
+const module_11789 = fn(_mod11789);
+const module_11753 = fn(_mod11753);
+const configuration = createConfiguration(false);
+let parsers = configuration.parsers;
+let unshift = parsers.unshift;
+let _default = new module_11783.default();
+unshift(_default);
+const chrono = new Chrono(configuration);
+const chrono1 = new require("module_11707").Chrono(createConfiguration(true));
+const Chrono_export = require("module_11707").Chrono;
 
-export default _createClass(JPStandardParser, items);
+export function parse(arg0, arg1, arg2) {
+  const casual = exports.casual;
+  return casual.parse(arg0, arg1, arg2);
+}
+export function parseDate(arg0, arg1, arg2) {
+  const casual = exports.casual;
+  return casual.parseDate(arg0, arg1, arg2);
+}
+export { createCasualConfiguration };
+export { createConfiguration };
+export { Chrono_export as Chrono };
+export const ParsingResult = require("ReferenceWithTimezone").ParsingResult;
+export const ParsingComponents = require("ReferenceWithTimezone").ParsingComponents;
+export const ReferenceWithTimezone = require("ReferenceWithTimezone").ReferenceWithTimezone;
+export const Meridiem = require("Meridiem").Meridiem;
+export const Weekday = require("Meridiem").Weekday;
+export const casual = chrono;
+export const strict = chrono1;

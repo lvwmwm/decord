@@ -1,9 +1,9 @@
-// Module ID: 21131
-// Function ID: 21132
+// Module ID: 21137
+// Function ID: 21138
 // Name: GameOrganizationsConstants
 // Dependencies: [2]
 
-// Module 21131 (GameOrganizationsConstants)
+// Module 21137 (GameOrganizationsConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organizations/GameOrganizationsConstants.tsx");

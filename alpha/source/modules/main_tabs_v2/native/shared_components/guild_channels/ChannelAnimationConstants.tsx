@@ -1,9 +1,9 @@
-// Module ID: 15999
-// Function ID: 16000
+// Module ID: 16006
+// Function ID: 16007
 // Name: ChannelAnimationConstants
 // Dependencies: [5936, 2]
 
-// Module 15999 (ChannelAnimationConstants)
+// Module 16006 (ChannelAnimationConstants)
 import spring_spring from "spring/spring" /* 5936 */;
 import size from "module_2" /* 2 */;
 

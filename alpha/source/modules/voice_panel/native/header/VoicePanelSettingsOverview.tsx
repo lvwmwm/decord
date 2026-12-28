@@ -1,42 +1,41 @@
-// Module ID: 19237
-// Function ID: 19238
+// Module ID: 19245
+// Function ID: 19246
 // Name: VoicePanelSettingsOverview
-// Dependencies: [19, 5249, 5578, 10141, 502, 5250, 2140, 5330, 1392, 5595, 1071, 5592, 9546, 21, 5398, 575, 504, 19238, 6022, 12077, 14836, 9563, 9526, 6876, 5925, 15080, 1114, 6985, 7, 6116, 19235, 9211, 7022, 7034, 18205, 8492, 7035, 572, 7879, 5226, 5752, 5969, 8446, 14864, 5834, 19239, 2128, 9549, 9566, 19240, 19225, 19226, 12265, 14323, 9512, 19241, 10948, 19242, 9518, 19243, 11403, 14859, 11337, 11338, 19244, 2]
+// Dependencies: [19, 5249, 5578, 10142, 502, 5250, 2140, 5330, 1392, 5595, 1071, 5592, 9547, 21, 5398, 575, 504, 19246, 6022, 12078, 14842, 9564, 9527, 6876, 5925, 15086, 1114, 6985, 7, 6116, 19243, 9212, 7022, 7034, 18213, 8493, 7035, 572, 7879, 5226, 5752, 5969, 8447, 14870, 5834, 19247, 2128, 9550, 9567, 15170, 19248, 19233, 19234, 12267, 14327, 9513, 11147, 19249, 10949, 19250, 9519, 19251, 11404, 14865, 11338, 11339, 19252, 2]
 
-// Module 19237 (VoicePanelSettingsOverview)
+// Module 19245 (VoicePanelSettingsOverview)
 import LogAggregator from "LogAggregator" /* 7 */;
 import get_initialized from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import intl18 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import CallConstants from "CallConstants" /* 5592 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5969 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
 import LockIcon from "LockIcon" /* 6985 */;
-import TableRow6 from "TableRow" /* 7022 */;
-import TableRowIcon7 from "TableRowIcon" /* 7034 */;
+import TableRow7 from "TableRow" /* 7022 */;
+import TableRowIcon8 from "TableRowIcon" /* 7034 */;
 import TableRowArrow from "TableRowArrow" /* 7035 */;
 import TableSwitchRow3 from "TableSwitchRow" /* 7879 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8446 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8492 */;
-import showShareActionSheet from "showShareActionSheet" /* 9211 */;
-import FormComponents from "FormComponents" /* 9512 */;
-import useIsSecureFramesVerified from "useIsSecureFramesVerified" /* 9526 */;
-import SecureFramesConstants from "SecureFramesConstants" /* 9546 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9549 */;
-import useIsSecureFramesUIEnabled from "useIsSecureFramesUIEnabled" /* 9563 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12077 */;
-import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 14864 */;
-import WrenchIcon from "WrenchIcon" /* 18205 */;
-import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 19235 */;
-import getChannelInfoSubtitleDefault from "getChannelInfoSubtitle" /* 19238 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8447 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8493 */;
+import showShareActionSheet from "showShareActionSheet" /* 9212 */;
+import FormComponents from "FormComponents" /* 9513 */;
+import useIsSecureFramesVerified from "useIsSecureFramesVerified" /* 9527 */;
+import SecureFramesConstants from "SecureFramesConstants" /* 9547 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9550 */;
+import useIsSecureFramesUIEnabled from "useIsSecureFramesUIEnabled" /* 9564 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12078 */;
+import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 14870 */;
+import WrenchIcon from "WrenchIcon" /* 18213 */;
+import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 19243 */;
+import getChannelInfoSubtitleDefault from "getChannelInfoSubtitle" /* 19246 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10141 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10142 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
@@ -44,6 +43,7 @@ import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5595 */;
 import Constants from "Constants" /* 1071 */;
+import CallConstants from "CallConstants" /* 5592 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -52,9 +52,11 @@ let set;
 
 let closure_14;
 let closure_15;
-let closure_18;
+let closure_16;
+let closure_17;
 let closure_19;
 let closure_20;
+let closure_21;
 let map1;
 let obj2;
 let obj3;
@@ -67,7 +69,7 @@ class VoicePanelSettingsOverviewHeader {
     let items4;
     let items5;
     ({ guildId: require, channelId } = arg0);
-    const tmp = closure_21();
+    const tmp = closure_22();
     const items = [SortedVoiceStateStore];
     const obj = get_initialized;
     let stateFromStores = obj.useStateFromStores(items, () => {
@@ -83,7 +85,7 @@ class VoicePanelSettingsOverviewHeader {
     const tmp7 = channelId(6022)(stateFromStores1);
     const obj3 = StageChannelUnifiedCallExperiment;
     const isStageUnifiedCall = obj3.useIsStageUnifiedCall(stateFromStores1, "VoicePanelSettingsOverviewHeader");
-    const tmp9 = channelId(14836)(channelId);
+    const tmp9 = channelId(14842)(channelId);
     const obj4 = useIsSecureFramesUIEnabled;
     let isSecureFramesUIEnabled = obj4.useIsSecureFramesUIEnabled({ channelId });
     const obj5 = useIsSecureFramesVerified;
@@ -94,35 +96,35 @@ class VoicePanelSettingsOverviewHeader {
     const obj8 = { style: tmp.channelTitle, variant: "heading-lg/semibold", lineClamp: 1, accessibilityRole: "header", children: tmp7 };
     const tmp13 = channelId(6876);
     const tmp14 = channelId(6876);
-    items3[0] = closure_18(Text_Text.Text, obj8);
+    items3[0] = closure_19(Text_Text.Text, obj8);
     const tmp6 = channelId;
     if (isCallSecureFramesVerified) {
       const obj9 = { style: tmp.secureFramesIcon, size: "xs", accessibilityLabel: intl.string(intl18.t.mR9cf3) };
-      const ShieldLockIcon = tmp2(15080).ShieldLockIcon;
+      const ShieldLockIcon = tmp2(15086).ShieldLockIcon;
       intl = tmp2(1114).intl;
       isCallSecureFramesVerified = tmp15(ShieldLockIcon, obj9);
     }
     items3[1] = isCallSecureFramesVerified;
-    items4 = [closure_19(tmp14, obj7), , ];
+    items4 = [closure_20(tmp14, obj7), , ];
     const obj10 = { style: tmp.channelSubtitle, variant: "body-sm/medium", accessibilityRole: "summary", children: stateFromStores };
     const Text = tmp2(5925).Text;
     if (isStageUnifiedCall) {
       stateFromStores = tmp9;
     }
-    items4[1] = closure_18(Text, obj10);
+    items4[1] = closure_19(Text, obj10);
     if (isSecureFramesUIEnabled) {
       const obj11 = { style: tmp.secureFrames, children: items5 };
       items5 = [, ];
       const tmp6Result = tmp6(6876);
-      items5[0] = closure_18(LockIcon.LockIcon, { size: "xxs", color: "status-positive" });
+      items5[0] = closure_19(LockIcon.LockIcon, { size: "xxs", color: "status-positive" });
       const obj12 = { variant: "body-xs/medium", color: "status-positive", children: intl2.string(intl18.t["3BogKe"]) };
       const Text2 = tmp2(5925).Text;
       intl2 = tmp2(1114).intl;
-      items5[1] = closure_18(Text2, obj12);
+      items5[1] = closure_19(Text2, obj12);
       isSecureFramesUIEnabled = tmp12(tmp6Result, obj11);
     }
     items4[2] = isSecureFramesUIEnabled;
-    return closure_19(tmp13, obj6);
+    return closure_20(tmp13, obj6);
   }
 }
 function ShareActivityLogsButton() {
@@ -148,12 +150,12 @@ function ShareActivityLogsButton() {
       tmpResult2.showShareActionSheet(obj3, "Activity Logs");
     }
   }, []);
-  let obj = { onPress: callback, icon: closure_18(TableRowIcon, obj2), label: intl.string(intl18.t.iQzQs3), trailing: closure_18(TableRowArrow.TableRowArrow, {}) };
-  const TableRow = TableRow6.TableRow;
+  let obj = { onPress: callback, icon: closure_19(TableRowIcon, obj2), label: intl.string(intl18.t.iQzQs3), trailing: closure_19(TableRowArrow.TableRowArrow, {}) };
+  const TableRow = TableRow7.TableRow;
   obj2 = { IconComponent: WrenchIcon.WrenchIcon, source: AssetRegistryDefault };
-  TableRowIcon = TableRowIcon7.TableRowIcon;
+  TableRowIcon = TableRowIcon8.TableRowIcon;
   intl = intl18.intl;
-  return closure_18(TableRow, obj);
+  return closure_19(TableRow, obj);
 }
 function ActivityDebugToggle() {
   let TableRowIcon;
@@ -169,32 +171,34 @@ function ActivityDebugToggle() {
     const obj2 = { type: "EMBEDDED_ACTIVITY_SET_DEBUG_OVERLAY_VISIBILITY", visible };
     obj.dispatch(obj2);
   }, []);
-  let obj2 = { icon: closure_18(TableRowIcon, obj3), accessibilityHint: intl.string(intl18.t["qv5/SP"]), value: stateFromStores, onValueChange: callback, label: intl2.string(intl18.t["qv5/SP"]) };
+  let obj2 = { icon: closure_19(TableRowIcon, obj3), accessibilityHint: intl.string(intl18.t["qv5/SP"]), value: stateFromStores, onValueChange: callback, label: intl2.string(intl18.t["qv5/SP"]) };
   const TableSwitchRow = TableSwitchRow3.TableSwitchRow;
   obj3 = { IconComponent: WrenchIcon.WrenchIcon, source: AssetRegistryDefault };
-  TableRowIcon = TableRowIcon7.TableRowIcon;
+  TableRowIcon = TableRowIcon8.TableRowIcon;
   intl = intl18.intl;
   intl2 = intl18.intl;
-  return closure_18(TableSwitchRow, obj2);
+  return closure_19(TableSwitchRow, obj2);
 }
 ({ AnalyticsSections: map1, Permissions: closure_14, RPC_APPLICATION_LOGGING_CATEGORY: closure_15 } = Constants);
-const isStreamParticipant = CallConstants.isStreamParticipant;
-let closure_17 = SecureFramesConstants.SECURE_FRAMES_CALL_VERIFICATION_BOTTOM_SHEET_KEY;
-({ jsx: closure_18, jsxs: closure_19, Fragment: closure_20 } = Fragment);
+({ isStreamParticipant: closure_16, ParticipantTypes: closure_17 } = CallConstants);
+let closure_18 = SecureFramesConstants.SECURE_FRAMES_CALL_VERIFICATION_BOTTOM_SHEET_KEY;
+({ jsx: closure_19, jsxs: closure_20, Fragment: closure_21 } = Fragment);
 let createStyles = createStyles_mod;
 let obj = { headerContainer: { alignItems: "center" }, channelTitleWrapper: obj2, channelTitle: { flexShrink: 1, textAlign: "center" }, channelSubtitle: { marginTop: 4, marginHorizontal: 16, textAlign: "center" }, secureFrames: obj3, secureFramesIcon: { marginStart: 4 } };
 obj2 = { maxWidth: "100%", paddingHorizontal: nativeDefault.space.PX_16, flexDirection: "row", alignItems: "center", justifyContent: "center", marginTop: 8 };
 createStyles = createStyles.createStyles;
 obj3 = { flexDirection: "row", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.sm, marginTop: 8, padding: 4, gap: 4 };
-let closure_21 = createStyles(obj);
+const authStore5 = createStyles(obj);
 const memoResult = react.memo(function VoicePanelSettingsOverview(guildId) {
   let AWmdd9;
+  let TableRow;
   let TableRowIcon;
   let TableRowIcon2;
   let TableRowIcon3;
   let TableRowIcon4;
   let TableRowIcon5;
   let TableRowIcon6;
+  let TableRowIcon7;
   let formatToPlainString;
   let intl;
   let intl10;
@@ -212,8 +216,10 @@ const memoResult = react.memo(function VoicePanelSettingsOverview(guildId) {
   let intl7;
   let intl8;
   let intl9;
-  let items17;
   let items18;
+  let items19;
+  let obj12;
+  let obj13;
   let obj15;
   let obj19;
   let obj21;
@@ -224,11 +230,13 @@ const memoResult = react.memo(function VoicePanelSettingsOverview(guildId) {
   let obj31;
   let obj34;
   let selfDeaf;
-  let tmp17Result;
+  let str;
+  let tmp20Result;
   guildId = guildId.guildId;
   const channelId = guildId.channelId;
   let stateFromStores;
   let stateFromStores4;
+  let isSecureFramesUIEnabled;
   const tmp = guildId;
   const tmp2 = stateFromStores;
   let obj = guildId(stateFromStores[16]);
@@ -284,7 +292,7 @@ const memoResult = react.memo(function VoicePanelSettingsOverview(guildId) {
   stateFromStores4 = obj6.useStateFromStores(items6, () => {
     const selectedParticipant = ChannelRTCStore.getSelectedParticipant(channelId);
     let id = null;
-    if (isStreamParticipant(selectedParticipant)) {
+    if (authStore3(selectedParticipant)) {
       id = null;
       if (selectedParticipant.stream.ownerId !== AuthenticationStore.getId()) {
         id = selectedParticipant.id;
@@ -316,7 +324,7 @@ const memoResult = react.memo(function VoicePanelSettingsOverview(guildId) {
   const callback4 = stateFromStores1.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { channelId };
-    obj.openLazy(asyncRequire(19239, dependencyMap.paths), closure_17, obj2);
+    obj.openLazy(asyncRequire(19247, dependencyMap.paths), closure_18, obj2);
   }, items10);
   const callback5 = stateFromStores1.useCallback(() => {
     if (null != stateFromStores4) {
@@ -328,85 +336,135 @@ const memoResult = react.memo(function VoicePanelSettingsOverview(guildId) {
   const isCallRTCConnectionEmpty = obj7.useIsCallRTCConnectionEmpty();
   const obj8 = guildId(stateFromStores[48]);
   const isStreamRTCConnectionEmpty = obj8.useIsStreamRTCConnectionEmpty(stateFromStores4);
-  const items12 = [stateFromStores3];
+  const items12 = [stateFromStores4, stateFromStores3];
+  const items13 = [channelId];
   const obj9 = guildId(stateFromStores[16]);
-  const stateFromStores5 = obj9.useStateFromStores(items12, () => null != stateFromStores3.getCurrentEmbeddedActivity(), []);
-  const items13 = [PermissionStore];
-  const items14 = [channelId];
-  const tmp18 = channelId(stateFromStores[49])(stateFromStores);
-  const obj10 = guildId(stateFromStores[16]);
-  const stateFromStores6 = obj10.useStateFromStores(items13, () => {
+  const stateFromStores5 = obj9.useStateFromStores(items12, () => {
+    let applicationId;
+    const selectedParticipant = ChannelRTCStore.getSelectedParticipant(channelId);
+    let type;
+    if (selectedParticipant != null) {
+      type = selectedParticipant.type;
+    }
+    if (type === constants2.ACTIVITY) {
+      applicationId = selectedParticipant.applicationId;
+    } else {
+      const currentEmbeddedActivity = EmbeddedActivitiesStore.getCurrentEmbeddedActivity();
+      applicationId = undefined;
+      if (currentEmbeddedActivity != null) {
+        applicationId = currentEmbeddedActivity.applicationId;
+      }
+      if (applicationId == null) {
+        applicationId = null;
+      }
+    }
+    return applicationId;
+  }, items13);
+  let tmp18 = stateFromStores5;
+  if (stateFromStores5 == null) {
+    let application_id;
+    if (stateFromStores != null) {
+      application_id = stateFromStores.application_id;
+    }
+    tmp18 = application_id;
+  }
+  if (tmp18 == null) {
+    tmp18 = null;
+  }
+  const obj10 = { applicationId: tmp18, shouldFetch: null != tmp18, entryPoint: str, location: "VoicePanelSettingsOverview", onBeforeOpen: tmp(tmp2[30]).closeVoicePanelSettingsActionSheet };
+  str = "voice_channel";
+  const tmp21 = channelId(tmp2[49]);
+  if (null != stateFromStores5) {
+    str = "activity";
+  }
+  const tmp21Result = tmp21(obj10);
+  const items14 = [PermissionStore];
+  const items15 = [channelId];
+  const tmp23 = channelId(tmp2[50])(stateFromStores);
+  const tmpResult = tmp(tmp2[16]);
+  const stateFromStores6 = tmpResult.useStateFromStores(items14, () => {
     const obj = { channelId };
     return PermissionStore.canWithPartialContext(constants.MANAGE_CHANNELS, obj);
-  }, items14);
-  const obj11 = guildId(stateFromStores[50]);
-  const canInviteMembers = obj11.useCanInviteMembers(channelId);
-  const obj12 = guildId(stateFromStores[51]);
-  const inviteMembersCallback = obj12.useInviteMembersCallback(channelId);
-  const tmp22 = channelId(stateFromStores[52])(stateFromStores);
-  const obj13 = guildId(stateFromStores[21]);
-  let isSecureFramesUIEnabled = obj13.useIsSecureFramesUIEnabled({ channelId });
-  const tmp24 = channelId(stateFromStores[53])(stateFromStores, "VoicePanelSettingsOverview");
-  const children = [closure_18(VoicePanelSettingsOverviewHeader, { guildId, channelId }), , , , , , ];
-  let tmp27Result = null;
-  const tmp26 = closure_20;
-  if (tmp22) {
-    const obj14 = { hasIcons: false, children: closure_18(channelId(tmp2[55]), obj15) };
-    const VoicePanelFormSection = tmp(tmp2[54]).VoicePanelFormSection;
-    obj15 = { channel: stateFromStores, analyticsSection: constants.CHANNEL_ACTION_SHEET };
-    tmp27Result = tmp27(VoicePanelFormSection, obj14);
+  }, items15);
+  const tmpResult4 = tmp(tmp2[51]);
+  const canInviteMembers = tmpResult4.useCanInviteMembers(channelId);
+  const tmpResult5 = tmp(tmp2[52]);
+  const inviteMembersCallback = tmpResult5.useInviteMembersCallback(channelId);
+  const tmp27 = channelId(tmp2[53])(stateFromStores);
+  const tmpResult6 = tmp(tmp2[21]);
+  isSecureFramesUIEnabled = tmpResult6.useIsSecureFramesUIEnabled({ channelId });
+  const tmp29 = channelId(tmp2[54])(stateFromStores, "VoicePanelSettingsOverview");
+  const children = [closure_19(VoicePanelSettingsOverviewHeader, { guildId, channelId }), , , , , , , ];
+  let tmp32Result = null;
+  const tmp31 = closure_21;
+  if (null != tmp21Result) {
+    const obj11 = { hasIcons: true, children: closure_19(TableRow, obj12) };
+    const VoicePanelFormSection = tmp(tmp2[55]).VoicePanelFormSection;
+    obj12 = { onPress: tmp21Result.onEdit, icon: closure_19(TableRowIcon, obj13), label: tmp21Result.label, trailing: closure_19(tmp(tmp2[36]).TableRowArrow, {}) };
+    TableRow = tmp(tmp2[32]).TableRow;
+    obj13 = { IconComponent: tmp(tmp2[56]).MagicWandIcon };
+    TableRowIcon = tmp(tmp2[33]).TableRowIcon;
+    tmp32Result = tmp32(VoicePanelFormSection, obj11);
   }
-  children[1] = tmp27Result;
-  let tmp27Result8 = stateFromStores6 || tmp18;
-  if (tmp27Result8) {
-    let tmp27Result7 = stateFromStores6;
-    const VoicePanelFormSection2 = tmp(tmp2[54]).VoicePanelFormSection;
+  children[1] = tmp32Result;
+  let tmp32Result8 = null;
+  if (tmp27) {
+    const obj14 = { hasIcons: false, children: closure_19(channelId(tmp2[57]), obj15) };
+    const VoicePanelFormSection2 = tmp(tmp2[55]).VoicePanelFormSection;
+    obj15 = { channel: stateFromStores, analyticsSection: constants.CHANNEL_ACTION_SHEET };
+    tmp32Result8 = tmp32(VoicePanelFormSection2, obj14);
+  }
+  children[2] = tmp32Result8;
+  let tmp32Result10 = stateFromStores6 || tmp23;
+  if (tmp32Result10) {
+    let tmp32Result9 = stateFromStores6;
+    const VoicePanelFormSection3 = tmp(tmp2[55]).VoicePanelFormSection;
     if (stateFromStores6) {
-      const obj16 = { onPress: callback2, label: intl.string(tmp(tmp2[26]).t.XPDhcc), subLabel: intl2.string(tmp(tmp2[26]).t.w7ZEot), trailing: closure_18(tmp(tmp2[36]).TableRowArrow, {}) };
-      const TableRow = tmp(tmp2[32]).TableRow;
+      const obj16 = { onPress: callback2, label: intl.string(tmp(tmp2[26]).t.XPDhcc), subLabel: intl2.string(tmp(tmp2[26]).t.w7ZEot), trailing: closure_19(tmp(tmp2[36]).TableRowArrow, {}) };
+      const TableRow2 = tmp(tmp2[32]).TableRow;
       intl = tmp(tmp2[26]).intl;
       intl2 = tmp(tmp2[26]).intl;
-      tmp27Result7 = tmp27(TableRow, obj16);
+      tmp32Result9 = tmp32(TableRow2, obj16);
     }
-    const obj17 = { hasIcons: false, children: tmp27Result7 };
-    tmp27Result8 = tmp27(VoicePanelFormSection2, obj17);
+    const obj17 = { hasIcons: false, children: tmp32Result9 };
+    tmp32Result10 = tmp32(VoicePanelFormSection3, obj17);
   }
-  children[2] = tmp27Result8;
-  const VoicePanelFormSection3 = tmp(tmp2[54]).VoicePanelFormSection;
-  const obj18 = { onPress: callback3, icon: closure_18(TableRowIcon, obj19), label: intl3.string(tmp(tmp2[26]).t.dsXapM), subLabel: intl4.string(tmp(tmp2[26]).t["16SG+O"]), trailing: closure_18(tmp(tmp2[36]).TableRowArrow, {}) };
-  const TableRow2 = tmp(tmp2[32]).TableRow;
-  obj19 = { IconComponent: tmp(tmp2[56]).SettingsIcon, source: channelId(tmp2[57]) };
-  TableRowIcon = tmp(tmp2[33]).TableRowIcon;
+  children[3] = tmp32Result10;
+  const VoicePanelFormSection4 = tmp(tmp2[55]).VoicePanelFormSection;
+  const obj18 = { onPress: callback3, icon: closure_19(TableRowIcon2, obj19), label: intl3.string(tmp(tmp2[26]).t.dsXapM), subLabel: intl4.string(tmp(tmp2[26]).t["16SG+O"]), trailing: closure_19(tmp(tmp2[36]).TableRowArrow, {}) };
+  const TableRow3 = tmp(tmp2[32]).TableRow;
+  obj19 = { IconComponent: tmp(tmp2[58]).SettingsIcon, source: channelId(tmp2[59]) };
+  TableRowIcon2 = tmp(tmp2[33]).TableRowIcon;
   intl3 = tmp(tmp2[26]).intl;
   intl4 = tmp(tmp2[26]).intl;
-  const items16 = [closure_18(TableRow2, obj18), , , , ];
-  const obj20 = { icon: closure_18(TableRowIcon2, obj21), accessibilityHint: intl5.string(tmp(tmp2[26]).t.wjcRFX), value: stateFromStores2, onValueChange: callback, label: intl6.string(tmp(tmp2[26]).t.wjcRFX), subLabel: intl7.string(tmp(tmp2[26]).t.M3VN2U) };
+  const items17 = [closure_19(TableRow3, obj18), , , , ];
+  const obj20 = { icon: closure_19(TableRowIcon3, obj21), accessibilityHint: intl5.string(tmp(tmp2[26]).t.wjcRFX), value: stateFromStores2, onValueChange: callback, label: intl6.string(tmp(tmp2[26]).t.wjcRFX), subLabel: intl7.string(tmp(tmp2[26]).t.M3VN2U) };
   const TableSwitchRow = tmp(tmp2[38]).TableSwitchRow;
-  obj21 = { IconComponent: tmp(tmp2[58]).HeadphonesSlashIcon, source: channelId(tmp2[59]) };
-  TableRowIcon2 = tmp(tmp2[33]).TableRowIcon;
+  obj21 = { IconComponent: tmp(tmp2[60]).HeadphonesSlashIcon, source: channelId(tmp2[61]) };
+  TableRowIcon3 = tmp(tmp2[33]).TableRowIcon;
   intl5 = tmp(tmp2[26]).intl;
   intl6 = tmp(tmp2[26]).intl;
   intl7 = tmp(tmp2[26]).intl;
-  items16[1] = closure_18(TableSwitchRow, obj20);
-  const obj22 = { icon: closure_18(TableRowIcon3, obj23), accessibilityHint: intl8.string(tmp(tmp2[26]).t.ZMTRyc), value: stateFromStores3, onValueChange: callback1, label: intl9.string(tmp(tmp2[26]).t.ZMTRyc), subLabel: intl10.string(tmp(tmp2[26]).t.MlpCFS) };
+  items17[1] = closure_19(TableSwitchRow, obj20);
+  const obj22 = { icon: closure_19(TableRowIcon4, obj23), accessibilityHint: intl8.string(tmp(tmp2[26]).t.ZMTRyc), value: stateFromStores3, onValueChange: callback1, label: intl9.string(tmp(tmp2[26]).t.ZMTRyc), subLabel: intl10.string(tmp(tmp2[26]).t.MlpCFS) };
   const TableSwitchRow2 = tmp(tmp2[38]).TableSwitchRow;
-  obj23 = { IconComponent: tmp(tmp2[60]).VideoIcon, source: channelId(tmp2[61]) };
-  TableRowIcon3 = tmp(tmp2[33]).TableRowIcon;
+  obj23 = { IconComponent: tmp(tmp2[62]).VideoIcon, source: channelId(tmp2[63]) };
+  TableRowIcon4 = tmp(tmp2[33]).TableRowIcon;
   intl8 = tmp(tmp2[26]).intl;
   intl9 = tmp(tmp2[26]).intl;
   intl10 = tmp(tmp2[26]).intl;
-  items16[2] = closure_18(TableSwitchRow2, obj22);
-  let tmp27Result9 = isSecureFramesUIEnabled && null == stateFromStores4 && !isCallRTCConnectionEmpty;
-  if (tmp27Result9) {
-    const obj24 = { onPress: callback4, icon: closure_18(TableRowIcon4, obj25), label: intl11.string(tmp(tmp2[26]).t.cTQI5t), subLabel: intl12.string(tmp(tmp2[26]).t.Etxti2), trailing: closure_18(tmp(tmp2[36]).TableRowArrow, {}) };
-    const TableRow3 = tmp(tmp2[32]).TableRow;
-    obj25 = { IconComponent: tmp(tmp2[27]).LockIcon, source: channelId(tmp2[57]) };
-    TableRowIcon4 = tmp(tmp2[33]).TableRowIcon;
+  items17[2] = closure_19(TableSwitchRow2, obj22);
+  let tmp32Result11 = isSecureFramesUIEnabled && null == stateFromStores4 && !isCallRTCConnectionEmpty;
+  if (tmp32Result11) {
+    const obj24 = { onPress: callback4, icon: closure_19(TableRowIcon5, obj25), label: intl11.string(tmp(tmp2[26]).t.cTQI5t), subLabel: intl12.string(tmp(tmp2[26]).t.Etxti2), trailing: closure_19(tmp(tmp2[36]).TableRowArrow, {}) };
+    const TableRow4 = tmp(tmp2[32]).TableRow;
+    obj25 = { IconComponent: tmp(tmp2[27]).LockIcon, source: channelId(tmp2[59]) };
+    TableRowIcon5 = tmp(tmp2[33]).TableRowIcon;
     intl11 = tmp(tmp2[26]).intl;
     intl12 = tmp(tmp2[26]).intl;
-    tmp27Result9 = tmp27(TableRow3, obj24);
+    tmp32Result11 = tmp32(TableRow4, obj24);
   }
-  items16[3] = tmp27Result9;
+  items17[3] = tmp32Result11;
   if (isSecureFramesUIEnabled) {
     isSecureFramesUIEnabled = null != stateFromStores4;
   }
@@ -414,75 +472,75 @@ const memoResult = react.memo(function VoicePanelSettingsOverview(guildId) {
     isSecureFramesUIEnabled = !isStreamRTCConnectionEmpty;
   }
   if (isSecureFramesUIEnabled) {
-    const obj26 = { onPress: callback5, icon: closure_18(TableRowIcon5, obj27), label: intl13.string(tmp(tmp2[26]).t.QogHld), subLabel: intl14.string(tmp(tmp2[26]).t["j5+1ed"]), trailing: closure_18(tmp(tmp2[36]).TableRowArrow, {}) };
-    const TableRow4 = tmp(tmp2[32]).TableRow;
-    obj27 = { IconComponent: tmp(tmp2[27]).LockIcon, source: channelId(tmp2[57]) };
-    TableRowIcon5 = tmp(tmp2[33]).TableRowIcon;
+    const obj26 = { onPress: callback5, icon: closure_19(TableRowIcon6, obj27), label: intl13.string(tmp(tmp2[26]).t.QogHld), subLabel: intl14.string(tmp(tmp2[26]).t["j5+1ed"]), trailing: closure_19(tmp(tmp2[36]).TableRowArrow, {}) };
+    const TableRow5 = tmp(tmp2[32]).TableRow;
+    obj27 = { IconComponent: tmp(tmp2[27]).LockIcon, source: channelId(tmp2[59]) };
+    TableRowIcon6 = tmp(tmp2[33]).TableRowIcon;
     intl13 = tmp(tmp2[26]).intl;
     intl14 = tmp(tmp2[26]).intl;
-    isSecureFramesUIEnabled = tmp27(TableRow4, obj26);
+    isSecureFramesUIEnabled = tmp32(TableRow5, obj26);
   }
-  items16[4] = isSecureFramesUIEnabled;
-  children[3] = closure_19(VoicePanelFormSection3, { hasIcons: true, children: items16 });
-  let tmp25Result = stateFromStores1.length > 0 || canInviteMembers;
-  if (tmp25Result) {
-    const obj28 = { title: "" + formatToPlainString(AWmdd9, obj29), hasIcons: true, children: items17 };
-    const VoicePanelFormSection4 = tmp(tmp2[54]).VoicePanelFormSection;
+  items17[4] = isSecureFramesUIEnabled;
+  children[4] = closure_20(VoicePanelFormSection4, { hasIcons: true, children: items17 });
+  let tmp30Result = stateFromStores1.length > 0 || canInviteMembers;
+  if (tmp30Result) {
+    const obj28 = { title: "" + formatToPlainString(AWmdd9, obj29), hasIcons: true, children: items18 };
+    const VoicePanelFormSection5 = tmp(tmp2[55]).VoicePanelFormSection;
     const intl15 = tmp(tmp2[26]).intl;
     formatToPlainString = intl15.formatToPlainString;
     const _HermesInternal = HermesInternal;
     obj29 = { count: "" + stateFromStores1.length };
     AWmdd9 = tmp(tmp2[26]).t.AWmdd9;
     const _HermesInternal2 = HermesInternal;
-    let tmp27Result10 = null;
+    let tmp32Result12 = null;
     if (canInviteMembers) {
-      const obj30 = { onPress: inviteMembersCallback, icon: closure_18(TableRowIcon6, obj31), label: intl16.string(tmp(tmp2[26]).t["f1+QIK"]), trailing: closure_18(tmp(tmp2[36]).TableRowArrow, {}) };
-      const TableRow5 = tmp(tmp2[32]).TableRow;
-      obj31 = { IconComponent: tmp(tmp2[62]).GroupPlusIcon, source: channelId(tmp2[63]) };
-      TableRowIcon6 = tmp(tmp2[33]).TableRowIcon;
+      const obj30 = { onPress: inviteMembersCallback, icon: closure_19(TableRowIcon7, obj31), label: intl16.string(tmp(tmp2[26]).t["f1+QIK"]), trailing: closure_19(tmp(tmp2[36]).TableRowArrow, {}) };
+      const TableRow6 = tmp(tmp2[32]).TableRow;
+      obj31 = { IconComponent: tmp(tmp2[64]).GroupPlusIcon, source: channelId(tmp2[65]) };
+      TableRowIcon7 = tmp(tmp2[33]).TableRowIcon;
       intl16 = tmp(tmp2[26]).intl;
-      tmp27Result10 = tmp27(TableRow5, obj30);
+      tmp32Result12 = tmp32(TableRow6, obj30);
     }
-    items17 = [
-      tmp27Result10,
+    items18 = [
+      tmp32Result12,
       stateFromStores1.map((user) => {
           let nick;
           const obj = { user: user.user, selfStream: user.voiceState.selfStream, nick, channelId, guildId, showSecureFramesUI: isSecureFramesUIEnabled, showGameActivity: true };
           nick = user.nick;
           const MemberRowItem = FormComponents.MemberRowItem;
-          return closure_18(MemberRowItem, obj, user.user.id);
+          return closure_19(MemberRowItem, obj, user.user.id);
         }),
       stateFromStoresArray.map((user) => {
           const obj = { user, channelId, guildId, notConnected: true, showRing: true };
-          return closure_18(FormComponents.MemberRowItem, obj, user.id);
+          return closure_19(FormComponents.MemberRowItem, obj, user.id);
         })
     ];
-    tmp25Result = tmp25(VoicePanelFormSection4, obj28);
+    tmp30Result = tmp30(VoicePanelFormSection5, obj28);
   }
-  children[4] = tmp25Result;
-  let tmp25Result2 = null;
+  children[5] = tmp30Result;
+  let tmp30Result2 = null;
   if (setting) {
-    const obj32 = { title: intl17.string(tmp(tmp2[26]).t.J6rqB7), hasIcons: true, children: items18 };
-    const VoicePanelFormSection5 = tmp(tmp2[54]).VoicePanelFormSection;
+    const obj32 = { title: intl17.string(tmp(tmp2[26]).t.J6rqB7), hasIcons: true, children: items19 };
+    const VoicePanelFormSection6 = tmp(tmp2[55]).VoicePanelFormSection;
     intl17 = tmp(tmp2[26]).intl;
-    let tmp27Result11 = null;
-    if (stateFromStores5) {
-      tmp27Result11 = tmp27(ShareActivityLogsButton, {});
+    let tmp32Result13 = null;
+    if (null != stateFromStores5) {
+      tmp32Result13 = tmp32(ShareActivityLogsButton, {});
     }
-    items18 = [tmp27Result11, closure_18(ActivityDebugToggle, {})];
-    tmp25Result2 = tmp25(VoicePanelFormSection5, obj32);
+    items19 = [tmp32Result13, closure_19(ActivityDebugToggle, {})];
+    tmp30Result2 = tmp30(VoicePanelFormSection6, obj32);
   }
-  children[5] = tmp25Result2;
-  let tmp27Result12 = null;
-  if (null != tmp24) {
-    const obj33 = { hasIcons: true, children: closure_18(tmp17Result, obj34) };
-    const VoicePanelFormSection6 = tmp(tmp2[54]).VoicePanelFormSection;
-    obj34 = { item: tmp24, onBeforeOpen: tmp(tmp2[30]).closeVoicePanelSettingsActionSheet };
-    tmp17Result = channelId(tmp2[64]);
-    tmp27Result12 = tmp27(VoicePanelFormSection6, obj33);
+  children[6] = tmp30Result2;
+  let tmp32Result14 = null;
+  if (null != tmp29) {
+    const obj33 = { hasIcons: true, children: closure_19(tmp20Result, obj34) };
+    const VoicePanelFormSection7 = tmp(tmp2[55]).VoicePanelFormSection;
+    obj34 = { item: tmp29, onBeforeOpen: tmp(tmp2[30]).closeVoicePanelSettingsActionSheet };
+    tmp20Result = channelId(tmp2[66]);
+    tmp32Result14 = tmp32(VoicePanelFormSection7, obj33);
   }
-  children[6] = tmp27Result12;
-  return closure_19(tmp26, { children });
+  children[7] = tmp32Result14;
+  return closure_20(tmp31, { children });
 });
 let result = size.fileFinishedImporting("modules/voice_panel/native/header/VoicePanelSettingsOverview.tsx");
 

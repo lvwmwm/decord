@@ -1,10 +1,10 @@
-// Module ID: 14659
-// Function ID: 14660
+// Module ID: 14663
+// Function ID: 14664
 // Name: PremiumTierCard
-// Dependencies: [19, 17, 1394, 6207, 21, 5398, 575, 5952, 1091, 6121, 2183, 14660, 14661, 8814, 10356, 10355, 7024, 2]
+// Dependencies: [19, 17, 1394, 6207, 21, 5398, 575, 5952, 1091, 6121, 2183, 14664, 14665, 8815, 10357, 10356, 7024, 2]
 // Exports: default
 
-// Module 14659 (PremiumTierCard)
+// Module 14663 (PremiumTierCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -60,15 +60,15 @@ export default function _default(premiumType) {
     textLogoTier2 = tmp.textLogoTier2;
   }
   if (PremiumTypes.TIER_0 === premiumType) {
-    tmp5Result = tmp5(14660);
+    tmp5Result = tmp5(14664);
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tmp5Result = tmp5(14661);
+    tmp5Result = tmp5(14665);
   } else if (PremiumTypes.TIER_2 === premiumType) {
-    tmp5Result = tmp5(8814);
+    tmp5Result = tmp5(8815);
   }
   const items = [metroRequire(tmp7, obj), , ];
   const items1 = [tmp.wumpusLogo, ];
-  const PremiumImage = tmp8(10356).PremiumImage;
+  const PremiumImage = tmp8(10357).PremiumImage;
   if (PremiumTypes.TIER_0 === premiumType) {
     wumpusLogoTier2 = tmp.wumpusLogoTier0;
   } else if (PremiumTypes.TIER_1 === premiumType) {
@@ -79,11 +79,11 @@ export default function _default(premiumType) {
   const obj4 = { accessible: false, importantForAccessibility: "no", style: items1, image: tier2Wumpus };
   items1[1] = wumpusLogoTier2;
   if (PremiumTypes.TIER_0 === premiumType) {
-    tier2Wumpus = tmp8(10355).PremiumImages.tier0Wumpus;
+    tier2Wumpus = tmp8(10356).PremiumImages.tier0Wumpus;
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tier2Wumpus = tmp8(10355).PremiumImages.tier1Wumpus;
+    tier2Wumpus = tmp8(10356).PremiumImages.tier1Wumpus;
   } else if (PremiumTypes.TIER_2 === premiumType) {
-    tier2Wumpus = tmp8(10355).PremiumImages.tier2Wumpus;
+    tier2Wumpus = tmp8(10356).PremiumImages.tier2Wumpus;
   }
   const obj5 = { children: items };
   items[1] = metroRequire(PremiumImage, obj4);

@@ -1,14 +1,14 @@
-// Module ID: 13439
-// Function ID: 13440
+// Module ID: 13441
+// Function ID: 13442
 // Name: nativeAppMessageEmbedUtil
-// Dependencies: [5395, 575, 8883, 8884, 1419, 2]
+// Dependencies: [5395, 575, 8884, 8885, 1419, 2]
 // Exports: getAppGradientColors, getAppIconSrc
 
-// Module 13439 (nativeAppMessageEmbedUtil)
+// Module 13441 (nativeAppMessageEmbedUtil)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
-import useAvatarColor from "useAvatarColor" /* 8883 */;
-import useHeroColors from "useHeroColors" /* 8884 */;
+import useAvatarColor from "useAvatarColor" /* 8884 */;
+import useHeroColors from "useHeroColors" /* 8885 */;
 import ColorUtils_mod from "ColorUtils" /* 5395 */;
 import size from "module_2" /* 2 */;
 

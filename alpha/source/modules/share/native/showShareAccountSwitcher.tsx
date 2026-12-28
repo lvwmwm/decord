@@ -1,13 +1,13 @@
-// Module ID: 15828
-// Function ID: 15829
+// Module ID: 15835
+// Function ID: 15836
 // Name: showShareAccountSwitcher
-// Dependencies: [15678, 5834, 15829, 2128, 2]
+// Dependencies: [15685, 5834, 15836, 2128, 2]
 // Exports: showShareAccountSwitcher
 
-// Module 15828 (showShareAccountSwitcher)
+// Module 15835 (showShareAccountSwitcher)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import ShareScreenConstants from "ShareScreenConstants" /* 15678 */;
+import ShareScreenConstants from "ShareScreenConstants" /* 15685 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = ShareScreenConstants.SHARE_ACCOUNT_SWITCHER_KEY;
@@ -19,5 +19,5 @@ export function showShareAccountSwitcher(arg0) {
     str = "main";
   }
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(15829, dependencyMap.paths), closure_3, { appEntryKey: str });
+  obj.openLazy(asyncRequire(15836, dependencyMap.paths), closure_3, { appEntryKey: str });
 }

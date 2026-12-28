@@ -1,16 +1,16 @@
-// Module ID: 20021
-// Function ID: 20022
+// Module ID: 20026
+// Function ID: 20027
 // Name: useSearchScreenError
-// Dependencies: [19, 8481, 12406, 9307, 504, 12399, 1114, 6116, 2]
+// Dependencies: [19, 8482, 12408, 9308, 504, 12401, 1114, 6116, 2]
 // Exports: useMessageSearchErrorScreen, useMessageTabCountsErrorText
 
-// Module 20021 (useSearchScreenError)
+// Module 20026 (useSearchScreenError)
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import SearchConstants from "SearchConstants" /* 9307 */;
-import SearchUtils from "SearchUtils" /* 12399 */;
+import SearchConstants from "SearchConstants" /* 9308 */;
+import SearchUtils from "SearchUtils" /* 12401 */;
 import react from "react" /* 19 */;
-import SearchMessageStore from "SearchMessageStore" /* 8481 */;
-import SearchQueryStore from "SearchQueryStore" /* 12406 */;
+import SearchMessageStore from "SearchMessageStore" /* 8482 */;
+import SearchQueryStore from "SearchQueryStore" /* 12408 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

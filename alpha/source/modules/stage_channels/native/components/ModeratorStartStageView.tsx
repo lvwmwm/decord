@@ -1,12 +1,12 @@
-// Module ID: 14793
-// Function ID: 14794
+// Module ID: 14797
+// Function ID: 14798
 // Name: ModeratorStartStageView
-// Dependencies: [32, 19, 5262, 21, 504, 9339, 14794, 9347, 9478, 14795, 9342, 14796, 1114, 14814, 14815, 2]
+// Dependencies: [32, 19, 5262, 21, 504, 9340, 14798, 9348, 9479, 14799, 9343, 14800, 1114, 14818, 14819, 2]
 // Exports: default
 
-// Module 14793 (ModeratorStartStageView)
-import useCanCreateAnEventDefault from "useCanCreateAnEvent" /* 9478 */;
-import useCurrentUserStageRolesDefault from "useCurrentUserStageRoles" /* 14794 */;
+// Module 14797 (ModeratorStartStageView)
+import useCanCreateAnEventDefault from "useCanCreateAnEvent" /* 9479 */;
+import useCurrentUserStageRolesDefault from "useCurrentUserStageRoles" /* 14798 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -17,7 +17,7 @@ let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
 let tmp5;
-const StageViewWithPromptsDefault = tmp5(14796);
+const StageViewWithPromptsDefault = tmp5(14800);
 ({ jsx: hasOwnProperty, Fragment: metroRequire, jsxs: metroImportDefault } = Fragment);
 const result = size.fileFinishedImporting("modules/stage_channels/native/components/ModeratorStartStageView.tsx");
 
@@ -34,15 +34,15 @@ export default function ModeratorStartStageView(channel) {
   const items1 = [guild_id];
   const obj = guild_id(504);
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(guild_id), items1);
-  const obj2 = guild_id(9339);
+  const obj2 = guild_id(9340);
   const first = _slicedToArray(obj2.useGuildChannelScheduledEvents(channel.id), 1)[0];
   const moderator = useCurrentUserStageRolesDefault(channel.id, true).moderator;
-  const obj3 = guild_id(9347);
+  const obj3 = guild_id(9348);
   const canManageGuildEventResult = obj3.useManageResourcePermissions(channel).canManageGuildEvent(first);
   const tmp7 = useCanCreateAnEventDefault(guild_id);
-  const obj4 = guild_id(14795);
+  const obj4 = guild_id(14799);
   const isLive = obj4.useStageChannelStartEvent(channel.id).isLive;
-  const obj5 = guild_id(9342);
+  const obj5 = guild_id(9343);
   const nextRecurrenceIdInEvent = obj5.getNextRecurrenceIdInEvent(first);
   let tmp10Result6 = null;
   if (null != stateFromStores) {
@@ -57,25 +57,25 @@ export default function ModeratorStartStageView(channel) {
       tmp10Result = null;
       if (null != first) {
         const obj7 = { channel, event: first, isLive, guild: stateFromStores, recurrenceId: nextRecurrenceIdInEvent };
-        tmp10Result = tmp10(tmp(14814).StartEventPrompt, obj7);
+        tmp10Result = tmp10(tmp(14818).StartEventPrompt, obj7);
       }
     }
     const items2 = [tmp10Result, , , ];
     let tmp10Result4 = null;
     if (moderator) {
       const obj8 = { channel, isLive };
-      tmp10Result4 = tmp10(tmp(14815).StartStagePrompt, obj8);
+      tmp10Result4 = tmp10(tmp(14819).StartStagePrompt, obj8);
     }
     items2[1] = tmp10Result4;
     let tmp10Result5 = null;
     if (tmp7) {
       const obj9 = { channel, isLive, guild: stateFromStores };
-      tmp10Result5 = tmp10(tmp(14814).ScheduleEventPrompt, obj9);
+      tmp10Result5 = tmp10(tmp(14818).ScheduleEventPrompt, obj9);
     }
     obj10 = { children: items2 };
     items2[2] = tmp10Result5;
     const obj11 = { onContinue: onSkip };
-    items2[3] = closure_5(guild_id(14815).ContinueToStagePrompt, obj11);
+    items2[3] = closure_5(guild_id(14819).ContinueToStagePrompt, obj11);
     tmp10Result6 = tmp10(tmp5Result, obj6);
   }
   return tmp10Result6;

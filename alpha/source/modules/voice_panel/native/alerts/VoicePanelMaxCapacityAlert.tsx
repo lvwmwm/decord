@@ -1,10 +1,10 @@
-// Module ID: 19270
-// Function ID: 19271
+// Module ID: 19278
+// Function ID: 19279
 // Name: VoicePanelMaxCapacityAlert
-// Dependencies: [19, 5250, 21, 563, 5851, 5851, 19268, 1114, 2]
+// Dependencies: [19, 5250, 21, 563, 5851, 5851, 19276, 1114, 2]
 // Exports: default
 
-// Module 19270 (VoicePanelMaxCapacityAlert)
+// Module 19278 (VoicePanelMaxCapacityAlert)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

@@ -1,13 +1,13 @@
-// Module ID: 11213
-// Function ID: 11214
+// Module ID: 11214
+// Function ID: 11215
 // Name: SlateUtils
 // Dependencies: [2]
 // Exports: createEmptyState, createState, toRichValue, voidToOptionValue
 
-// Module 11213 (SlateUtils)
+// Module 11214 (SlateUtils)
 import size from "module_2" /* 2 */;
 
-const f102774 = (text) => {
+const f102866 = (text) => {
   let items;
   const element = { type: "line", children: items };
   items = [];
@@ -28,13 +28,13 @@ export function createEmptyState() {
 }
 export function createState(textValue) {
   let parts;
-  let obj = { textValue, richValue: parts.map(f102774) };
+  let obj = { textValue, richValue: parts.map(f102866) };
   parts = textValue.split("\n");
   return obj;
 }
 export function toRichValue(content) {
   const parts = content.split("\n");
-  return parts.map(f102774);
+  return parts.map(f102866);
 }
 export function voidToOptionValue(type) {
   type = type.type;

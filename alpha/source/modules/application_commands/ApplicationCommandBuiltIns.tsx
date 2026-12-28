@@ -1,10 +1,10 @@
-// Module ID: 10175
-// Function ID: 10176
+// Module ID: 10176
+// Function ID: 10177
 // Name: ApplicationCommandBuiltIns
-// Dependencies: [5, 5250, 5330, 1392, 6895, 1071, 10176, 5313, 5403, 8487, 1114, 10177, 2126, 5226, 10179, 10180, 7946, 10181, 1092, 10183, 6228, 8830, 6800, 5598, 1088, 12997, 2178, 8193, 38, 7903, 14669, 2]
+// Dependencies: [5, 5250, 5330, 1392, 6895, 1071, 10177, 5313, 5403, 8488, 1114, 10178, 2126, 5226, 10180, 10181, 7946, 10182, 1092, 10184, 6228, 8831, 6800, 5598, 1088, 12999, 2178, 8194, 38, 7903, 14673, 2]
 // Exports: getBuiltInCommands
 
-// Module 10175 (ApplicationCommandBuiltIns)
+// Module 10176 (ApplicationCommandBuiltIns)
 import Server from "Server" /* 2126 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5313 */;
@@ -13,15 +13,15 @@ import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6895 */;
 import DiceRollActionCreators from "DiceRollActionCreators" /* 7903 */;
 import ThreadHooks from "ThreadHooks" /* 7946 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8487 */;
-import application_commands_ApplicationCommandBuiltIns from "application_commands/ApplicationCommandBuiltIns" /* 10177 */;
-import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 10179 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8488 */;
+import application_commands_ApplicationCommandBuiltIns from "application_commands/ApplicationCommandBuiltIns" /* 10178 */;
+import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 10180 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
-import DiceRollConstants from "DiceRollConstants" /* 10176 */;
+import DiceRollConstants from "DiceRollConstants" /* 10177 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -615,7 +615,7 @@ let closure_14 = _asyncToGenerator(async (arg0, arg1) => {
             id = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === c6) {
           if (arg0 === 1) {

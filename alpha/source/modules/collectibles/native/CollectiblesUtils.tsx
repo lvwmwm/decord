@@ -1,30 +1,30 @@
-// Module ID: 9748
-// Function ID: 9749
+// Module ID: 9749
+// Function ID: 9750
 // Name: collectibles/CollectiblesUtils
-// Dependencies: [1071, 6193, 2196, 6204, 8536, 2183, 8535, 9101, 9749, 2]
+// Dependencies: [1071, 6193, 2196, 6204, 8537, 2183, 8536, 9102, 9750, 2]
 // Exports: createOrbProfileBadge, extractPriceByPurchaseTypes, filterGPlaySyncedCategories, filterHiddenCategories, getCollectibleGoogleSkuId, getFormattedPriceForCollectiblesProduct, getGoogleSkuIds, isGPlaySynced
 
-// Module 9748 (collectibles/CollectiblesUtils)
+// Module 9749 (collectibles/CollectiblesUtils)
 import Constants from "Constants" /* 1071 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
 import BillingPlatformUtils from "BillingPlatformUtils" /* 2196 */;
 import PriceUtils from "PriceUtils" /* 6193 */;
 import IAPStoreDefault from "IAPStore" /* 6204 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8535 */;
-import types from "types" /* 9101 */;
-import _modDef9749 from "module_9749" /* 9749 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8536 */;
+import types from "types" /* 9102 */;
+import _modDef9750 from "module_9750" /* 9750 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
 let tmp;
-const CollectiblesUtils = tmp(8536);
-const f99584 = (variants) => {
+const CollectiblesUtils = tmp(8537);
+const f99675 = (variants) => {
   let everyResult;
   const obj = closure_1_0(closure_1_2[6]);
   if (obj.getIsVariantProduct(variants)) {
     variants = variants.variants;
-    everyResult = variants.every(f99584);
+    everyResult = variants.every(f99675);
   } else {
     const googleSkuIds = variants.googleSkuIds;
     let tmp5;
@@ -52,7 +52,7 @@ function hasAtLeastOneGPlaySynced(nextResult) {
     let obj = CollectiblesProductUtils;
     if (obj.getIsVariantProduct(variants)) {
       variants = variants.variants;
-      everyResult = variants.every(f99584);
+      everyResult = variants.every(f99675);
     } else {
       const tmp2 = importDefault;
       const tmp3 = require("IAPStore");
@@ -219,7 +219,7 @@ export function isGPlaySynced(variants) {
   const obj = CollectiblesProductUtils;
   if (obj.getIsVariantProduct(variants)) {
     variants = variants.variants;
-    return variants.every(f99584);
+    return variants.every(f99675);
   } else {
     const googleSkuIds = variants.googleSkuIds;
     let tmp5;
@@ -276,6 +276,6 @@ export function filterHiddenCategories(result2) {
   });
 }
 export function createOrbProfileBadge() {
-  const obj = { id: types.OrbBadges.ORB_PROFILE_BADGE, icon: types.OrbBadges.ORB_PROFILE_BADGE, iconSrc: _modDef9749, description: "", isPreviewMode: true };
+  const obj = { id: types.OrbBadges.ORB_PROFILE_BADGE, icon: types.OrbBadges.ORB_PROFILE_BADGE, iconSrc: _modDef9750, description: "", isPreviewMode: true };
   return obj;
 }

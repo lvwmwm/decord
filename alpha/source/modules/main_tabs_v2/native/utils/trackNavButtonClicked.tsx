@@ -1,10 +1,10 @@
-// Module ID: 19113
-// Function ID: 19114
+// Module ID: 19121
+// Function ID: 19122
 // Name: trackNavButtonClicked
 // Dependencies: [1071, 1259, 2]
 // Exports: default
 
-// Module 19113 (trackNavButtonClicked)
+// Module 19121 (trackNavButtonClicked)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import size from "module_2" /* 2 */;

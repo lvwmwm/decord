@@ -1,21 +1,21 @@
-// Module ID: 15363
-// Function ID: 15364
+// Module ID: 15371
+// Function ID: 15372
 // Name: createConjureProjectLinkEmbed
-// Dependencies: [109, 17, 1071, 13434, 5398, 575, 11308, 5790, 12361, 1114, 4499, 13436, 12363, 12367, 2]
+// Dependencies: [109, 17, 1071, 13436, 5398, 575, 11309, 5790, 12363, 1114, 4499, 13438, 12365, 12369, 2]
 // Exports: default
 
-// Module 15363 (createConjureProjectLinkEmbed)
+// Module 15371 (createConjureProjectLinkEmbed)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5790 */;
-import conjureDefaultAppIcon2 from "conjureDefaultAppIcon" /* 11308 */;
-import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12361 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12363 */;
-import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 12367 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 13434 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 13436 */;
+import conjureDefaultAppIcon2 from "conjureDefaultAppIcon" /* 11309 */;
+import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12363 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12365 */;
+import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 12369 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 13436 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 13438 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -125,9 +125,9 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
         const obj6 = { displayType: INFO_ONLY, title: application.name, description: tmp34, descriptionExpanded: tmpResult5.isConjureProjectLinkDescriptionExpanded(arg4, applicationId), creatorLabel: stringResult1, creatorContent: formatToPartsResult, creatorNameContent: tmp45, creatorAvatarUrl, projectTypes: items, noticeText: stringResult2, iconUrl: iconURL, iconFallback: tmp51, coverUrl: coverImageURL, installLabel: stringResult3, accessibilityLabel: application.name };
         const merged3 = Object.assign(obj2);
         if (null != tmp25) {
-          INFO_ONLY = tmp(13436).ConjureProjectEmbedDisplayType.READY;
+          INFO_ONLY = tmp(13438).ConjureProjectEmbedDisplayType.READY;
         } else {
-          INFO_ONLY = tmp(13436).ConjureProjectEmbedDisplayType.INFO_ONLY;
+          INFO_ONLY = tmp(13438).ConjureProjectEmbedDisplayType.INFO_ONLY;
         }
         tmp34 = null;
         if ("" !== str3) {

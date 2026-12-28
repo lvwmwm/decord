@@ -1,9 +1,9 @@
-// Module ID: 16031
-// Function ID: 16032
+// Module ID: 16038
+// Function ID: 16039
 // Name: DispatcherWorkConstants
 // Dependencies: [2]
 
-// Module 16031 (DispatcherWorkConstants)
+// Module 16038 (DispatcherWorkConstants)
 import size from "module_2" /* 2 */;
 
 let c0 = 2.0833333333333335;

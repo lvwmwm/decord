@@ -1,31 +1,32 @@
-// Module ID: 11397
-// Function ID: 11398
+// Module ID: 11398
+// Function ID: 11399
 // Name: InAppNotificationContainer
-// Dependencies: [32, 19, 17, 11398, 11383, 1071, 21, 1662, 5398, 11399, 11443, 11446, 11447, 11492, 11493, 12033, 12070, 12073, 12074, 1363, 12081, 11382, 504, 5934, 5951, 1715, 1259, 7189, 5936, 1189, 7790, 11426, 2]
+// Dependencies: [32, 19, 17, 11399, 11384, 1071, 21, 1662, 5398, 11400, 11444, 11447, 11448, 11493, 11494, 12034, 12071, 12074, 12075, 12082, 1363, 12083, 11383, 504, 5934, 5951, 1715, 1259, 7189, 5936, 1189, 7790, 11427, 2]
 // Exports: default
 
-// Module 11397 (InAppNotificationContainer)
+// Module 11398 (InAppNotificationContainer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import timing_timing from "timing/timing" /* 5951 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11382 */;
-import MessageNotificationDefault from "MessageNotification" /* 11399 */;
-import MessageFailedToSendNotificationDefault from "MessageFailedToSendNotification" /* 11443 */;
-import ForumThreadCreatedNotificationDefault from "ForumThreadCreatedNotification" /* 11446 */;
-import BugReporterNotification from "BugReporterNotification" /* 11447 */;
-import AlertNotificationDefault from "AlertNotification" /* 11492 */;
-import ReactionNotificationDefault from "ReactionNotification" /* 11493 */;
-import ReminderNotificationDefault from "ReminderNotification" /* 12033 */;
-import RestrictedHoursWarningNotificationDefault from "RestrictedHoursWarningNotification" /* 12070 */;
-import MessageRequestNotificationDefault from "MessageRequestNotification" /* 12073 */;
-import StageSpeakInviteNotificationDefault from "StageSpeakInviteNotification" /* 12074 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11383 */;
+import MessageNotificationDefault from "MessageNotification" /* 11400 */;
+import MessageFailedToSendNotificationDefault from "MessageFailedToSendNotification" /* 11444 */;
+import ForumThreadCreatedNotificationDefault from "ForumThreadCreatedNotification" /* 11447 */;
+import BugReporterNotification from "BugReporterNotification" /* 11448 */;
+import AlertNotificationDefault from "AlertNotification" /* 11493 */;
+import ReactionNotificationDefault from "ReactionNotification" /* 11494 */;
+import ReminderNotificationDefault from "ReminderNotification" /* 12034 */;
+import RestrictedHoursWarningNotificationDefault from "RestrictedHoursWarningNotification" /* 12071 */;
+import MessageRequestNotificationDefault from "MessageRequestNotification" /* 12074 */;
+import StageSpeakInviteNotificationDefault from "StageSpeakInviteNotification" /* 12075 */;
+import ConjureTurnNotificationDefault from "ConjureTurnNotification" /* 12082 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import NativeMenuStore from "NativeMenuStore" /* 11398 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 11383 */;
+import NativeMenuStore from "NativeMenuStore" /* 11399 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 11384 */;
 import Constants from "Constants" /* 1071 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -65,6 +66,8 @@ function NotificationWrapper(notification) {
           return jsx(MessageRequestNotificationDefault, { notification });
         } else if (authStore2.STAGE_SPEAK_INVITE === type) {
           return jsx(StageSpeakInviteNotificationDefault, { notification });
+        } else if (authStore2.CONJURE_TURN === type) {
+          return jsx(ConjureTurnNotificationDefault, { notification });
         } else {
           return null;
         }
@@ -142,10 +145,10 @@ export default function InAppNotificationContainer(notification) {
   let tmp = closure_16();
   const tmp2 = notification;
   let tmp3 = channelId;
-  obj = notification(channelId[19]);
+  obj = notification(channelId[20]);
   let isIOSResult = obj.isIOS();
   if (isIOSResult) {
-    const tmp2Result = tmp2(tmp3[20]);
+    const tmp2Result = tmp2(tmp3[21]);
     isIOSResult = tmp2Result.shouldEnableYYTextReplacement({ location: "InAppNotificationContainer" });
   }
   let items = [notification];
@@ -173,7 +176,7 @@ export default function InAppNotificationContainer(notification) {
   first1 = tmp12[0];
   let items1 = [sharedValue1];
   const items2 = [notification, guildId, channelId, messageId];
-  const tmp2Result11 = tmp2(tmp3[22]);
+  const tmp2Result11 = tmp2(tmp3[23]);
   const stateFromStores = tmp2Result11.useStateFromStores(items1, () => sharedValue1.isOpen());
   handleDismissNotification = channelType.useCallback((dismissReason) => {
     if (null != dismissReason) {
@@ -186,7 +189,7 @@ export default function InAppNotificationContainer(notification) {
       onDismiss();
     }
   }, items2);
-  guildId(tmp3[23])(() => {
+  guildId(tmp3[24])(() => {
     let tmp4;
     let tmp5;
     let tmp6;
@@ -226,11 +229,11 @@ export default function InAppNotificationContainer(notification) {
   }, items3);
   const first2 = handleDismissNotification[0];
   const tmp22 = handleDismissNotification[2];
-  const Gesture = tmp2(tmp3[27]).Gesture;
+  const Gesture = tmp2(tmp3[28]).Gesture;
   const items4 = [closure_19, sharedValue2, sharedValue, sharedValue1, , ];
   const onBegin = Gesture.Pan().onBegin;
   Gesture.Pan();
-  items4[4] = tmp2(tmp3[25]).scheduleOnRN;
+  items4[4] = tmp2(tmp3[26]).scheduleOnRN;
   items4[5] = tmp12[1];
   let c0;
   let c1;
@@ -271,15 +274,15 @@ export default function InAppNotificationContainer(notification) {
   const items8 = [closure_22, sharedValue1, first1, closure_9, sharedValue, , , , , , , , , ];
   const onEnd = onBeginResult.onUpdate(InAppNotificationContainerTsx3).onEnd;
   onBeginResult.onUpdate(InAppNotificationContainerTsx3);
-  items8[5] = tmp2(tmp3[24]).withTiming;
+  items8[5] = tmp2(tmp3[25]).withTiming;
   items8[6] = tmp22;
   items8[7] = first2;
   items8[8] = sharedValue3;
   items8[9] = closure_21;
-  items8[10] = tmp2(tmp3[25]).scheduleOnRN;
+  items8[10] = tmp2(tmp3[26]).scheduleOnRN;
   items8[11] = handleDismissNotification;
   items8[12] = tmp12[1];
-  items8[13] = tmp2(tmp3[28]).withSpring;
+  items8[13] = tmp2(tmp3[29]).withSpring;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -338,7 +341,7 @@ export default function InAppNotificationContainer(notification) {
   const items10 = [closure_23, , ];
   const onFinalize = onEnd(InAppNotificationContainerTsx5).onFinalize;
   onEnd(InAppNotificationContainerTsx5);
-  items10[1] = tmp2(tmp3[25]).scheduleOnRN;
+  items10[1] = tmp2(tmp3[26]).scheduleOnRN;
   items10[2] = tmp12[1];
   c0 = undefined;
   c1 = undefined;
@@ -397,15 +400,15 @@ export default function InAppNotificationContainer(notification) {
   const items14 = [handleDismissNotification, initialized, sharedValue, sharedValue1, first1];
   const animatedStyle = useAnimatedStyle(InAppNotificationContainerTsx7);
   const memo1 = obj3.useMemo(() => ({ notificationGestureY: sharedValue, velocityY: sharedValue1, initialized, handleDismissNotification, panning: first1 }), items14);
-  const OverlayView = tmp2(tmp3[29]).OverlayView;
+  const OverlayView = tmp2(tmp3[30]).OverlayView;
   const rect = { top: true, bottom: true, left: true, right: true, style: tmp.safeAreaContainer, pointerEvents: "box-none", importantForAccessibility: str, children: null };
   str = undefined;
-  const SafeAreaPaddingView = tmp2(tmp3[30]).SafeAreaPaddingView;
+  const SafeAreaPaddingView = tmp2(tmp3[31]).SafeAreaPaddingView;
   if (stateFromStores) {
     str = "no-hide-descendants";
   }
-  const Provider = tmp2(tmp3[31]).InAppNotificationContext.Provider;
-  const GestureDetector = tmp2(tmp3[27]).GestureDetector;
+  const Provider = tmp2(tmp3[32]).InAppNotificationContext.Provider;
+  const GestureDetector = tmp2(tmp3[28]).GestureDetector;
   const items15 = [tmp.animatedContainer, animatedStyle];
   const View = tmp17(tmp3[7]).View;
   return <OverlayView style={sharedValue.absoluteFill} pointerEvents="box-none">{null}</OverlayView>;

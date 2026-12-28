@@ -1,10 +1,10 @@
-// Module ID: 14792
-// Function ID: 14793
+// Module ID: 14796
+// Function ID: 14797
 // Name: ModeratorOverlayState
 // Dependencies: [1261, 1266, 5314, 2]
 // Exports: useModeratorOverlayChannelState
 
-// Module 14792 (ModeratorOverlayState)
+// Module 14796 (ModeratorOverlayState)
 import _slicedToArray from "_slicedToArray" /* 5314 */;
 import module_1261 from "module_1261" /* 1261 */;
 import size from "module_2" /* 2 */;

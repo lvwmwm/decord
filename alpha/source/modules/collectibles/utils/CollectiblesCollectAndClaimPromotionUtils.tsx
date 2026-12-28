@@ -1,21 +1,21 @@
-// Module ID: 8969
-// Function ID: 8970
+// Module ID: 8970
+// Function ID: 8971
 // Name: CollectiblesCollectAndClaimPromotionUtils
-// Dependencies: [8970, 8933, 8524, 1073, 8536, 2]
+// Dependencies: [8971, 8934, 8525, 1073, 8537, 2]
 // Exports: getBundleChildSkuIds, getCollectAndClaimPromotionForCollectiblesProduct, getCollectiblesPromotionSurface
 
-// Module 8969 (CollectiblesCollectAndClaimPromotionUtils)
+// Module 8970 (CollectiblesCollectAndClaimPromotionUtils)
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8536 */;
-import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8933 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8970 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8524 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8537 */;
+import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8934 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8971 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8525 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, set;
 
-const f97629 = (skuId) => skuId.skuId;
+const f97719 = (skuId) => skuId.skuId;
 function getCollectionQualifyingSkuCount(bundledProducts, collectionId) {
   let _Set1;
   _require = collectionId;
@@ -47,7 +47,7 @@ function getCollectionQualifyingSkuCount(bundledProducts, collectionId) {
       const self3 = this;
       const self4 = this;
       const items = [];
-      set = new Set(bundledProducts.map(f97629));
+      set = new Set(bundledProducts.map(f97719));
       HermesBuiltin.arraySpread(items, set, 0);
       items1 = items;
     } else {
@@ -99,7 +99,7 @@ export function getBundleChildSkuIds(bundledProducts) {
     const self = this;
     const self2 = this;
     const items = [];
-    set = new Set(bundledProducts.map(f97629));
+    set = new Set(bundledProducts.map(f97719));
     HermesBuiltin.arraySpread(items, set, 0);
     return items;
   } else {

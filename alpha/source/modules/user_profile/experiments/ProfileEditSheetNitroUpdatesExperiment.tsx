@@ -1,10 +1,10 @@
-// Module ID: 17016
-// Function ID: 17017
+// Module ID: 17024
+// Function ID: 17025
 // Name: ProfileEditSheetNitroUpdatesExperiment
 // Dependencies: [1456, 2]
 // Exports: useProfileEditSheetNitroUpdatesConfig
 
-// Module 17016 (ProfileEditSheetNitroUpdatesExperiment)
+// Module 17024 (ProfileEditSheetNitroUpdatesExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

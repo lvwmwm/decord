@@ -1,10 +1,10 @@
-// Module ID: 14094
-// Function ID: 14095
+// Module ID: 14096
+// Function ID: 14097
 // Name: getChatPlaceholderRowHeight
 // Dependencies: [575, 1189, 2]
 // Exports: default
 
-// Module 14094 (getChatPlaceholderRowHeight)
+// Module 14096 (getChatPlaceholderRowHeight)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import size from "module_2" /* 2 */;

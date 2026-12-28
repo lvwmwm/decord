@@ -1,17 +1,17 @@
-// Module ID: 13915
-// Function ID: 13916
+// Module ID: 13917
+// Function ID: 13918
 // Name: ChannelAccessInfo
-// Dependencies: [19, 17, 5268, 5311, 5305, 21, 5398, 575, 1114, 504, 9401, 1258, 5925, 7031, 12666, 1189, 5598, 13914, 6979, 9433, 9431, 13916, 2]
+// Dependencies: [19, 17, 5268, 5311, 5305, 21, 5398, 575, 1114, 504, 9402, 1258, 5925, 7031, 12668, 1189, 5598, 13916, 6979, 9434, 9432, 13918, 2]
 // Exports: default
 
-// Module 13915 (ChannelAccessInfo)
+// Module 13917 (ChannelAccessInfo)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9401 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12666 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9402 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12668 */;
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
@@ -66,7 +66,7 @@ export default function ChannelAccessInfo(guild) {
     id = guild.id;
   }
   const memberIds = getMemberIds(id);
-  const tmp2Result = guild(9401);
+  const tmp2Result = guild(9402);
   const existingMembers = tmp2Result.getExistingMembers(memberIds, channel, guild, channel.accessPermissions);
   const tmp8 = 0 === stateFromStoresArray.length && 1 === existingMembers.length && isGuildOwner(guild, existingMembers[0]);
   let first = null;
@@ -163,17 +163,17 @@ export default function ChannelAccessInfo(guild) {
     obj10 = { children: items5 };
     const MEMBERS = constants.MEMBERS;
     const length = existingMembers.length;
-    channel(13914);
+    channel(13916);
     items5 = [renderCounts(MEMBERS, length, 0, tmp2(6979).GroupIcon), ];
     const ROLES = constants.ROLES;
     const length2 = stateFromStoresArray.length;
-    channel(9433);
-    items5[1] = renderCounts(ROLES, length2, 0, guild(9431).ShieldUserIcon);
+    channel(9434);
+    items5[1] = renderCounts(ROLES, length2, 0, guild(9432).ShieldUserIcon);
     tmp16 = channel;
   }
   const obj11 = { children: items2 };
   items6 = [tmp13(tmp14, obj3), ];
-  const obj12 = { source: tmp16(13916), size: guild(1189).Icon.Sizes.SMALL };
+  const obj12 = { source: tmp16(13918), size: guild(1189).Icon.Sizes.SMALL };
   const Icon = tmp2(1189).Icon;
   items6[1] = tmp13(Icon, obj12);
   items2[1] = closure_9(PressableOpacity, obj2);

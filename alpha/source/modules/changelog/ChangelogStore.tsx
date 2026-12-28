@@ -1,9 +1,9 @@
-// Module ID: 8194
-// Function ID: 8195
+// Module ID: 8195
+// Function ID: 8196
 // Name: ChangelogStore
 // Dependencies: [2199, 1234, 5301, 510, 5226, 504, 572, 2]
 
-// Module 8194 (ChangelogStore)
+// Module 8195 (ChangelogStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

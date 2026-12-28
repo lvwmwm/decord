@@ -1,9 +1,9 @@
-// Module ID: 15139
-// Function ID: 15140
+// Module ID: 15146
+// Function ID: 15147
 // Name: PrivateChannelButtons
-// Dependencies: [19, 17, 5578, 5250, 2140, 5340, 1392, 5590, 9305, 1071, 5592, 5301, 9306, 5602, 21, 1189, 5398, 575, 504, 12208, 15140, 8668, 15141, 11377, 9309, 10823, 15142, 5847, 15143, 1114, 15144, 12390, 12413, 5785, 5834, 15162, 2128, 7031, 7587, 15163, 8160, 6113, 1259, 15164, 9310, 6961, 15126, 10948, 9325, 6991, 9313, 9311, 5925, 15166, 11403, 2]
+// Dependencies: [19, 17, 5578, 5250, 2140, 5340, 1392, 5590, 9306, 1071, 5592, 5301, 9307, 5602, 21, 1189, 5398, 575, 504, 12210, 15147, 8669, 15148, 11378, 9310, 10824, 15149, 5847, 15150, 1114, 15151, 12392, 12415, 5785, 5834, 15169, 2128, 7031, 7587, 15171, 8161, 6113, 1259, 15172, 9311, 6961, 15131, 10949, 9326, 6991, 9314, 9312, 5925, 15174, 11404, 2]
 
-// Module 15139 (PrivateChannelButtons)
+// Module 15146 (PrivateChannelButtons)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
@@ -17,15 +17,15 @@ import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import useAlertStore from "useAlertStore" /* 5847 */;
 import MagnifyingGlassIcon from "MagnifyingGlassIcon" /* 7587 */;
-import ChannelDetailsStore from "ChannelDetailsStore" /* 9305 */;
-import TrackingConstants from "TrackingConstants" /* 9306 */;
-import openChannelSecondaryViewChatDefault from "openChannelSecondaryViewChat" /* 9310 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9325 */;
-import getPrivateChannelCallDefault from "getPrivateChannelCall" /* 10823 */;
-import TrackingDefault from "Tracking" /* 12413 */;
-import ConfirmStartCall from "ConfirmStartCall" /* 15142 */;
-import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 15143 */;
-import ChannelHeader from "ChannelHeader" /* 15144 */;
+import ChannelDetailsStore from "ChannelDetailsStore" /* 9306 */;
+import TrackingConstants from "TrackingConstants" /* 9307 */;
+import openChannelSecondaryViewChatDefault from "openChannelSecondaryViewChat" /* 9311 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9326 */;
+import getPrivateChannelCallDefault from "getPrivateChannelCall" /* 10824 */;
+import TrackingDefault from "Tracking" /* 12415 */;
+import ConfirmStartCall from "ConfirmStartCall" /* 15149 */;
+import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 15150 */;
+import ChannelHeader from "ChannelHeader" /* 15151 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
@@ -48,7 +48,7 @@ let closure_21;
 let closure_22;
 let map1;
 let tmp;
-const useSearchContext = tmp(12390);
+const useSearchContext = tmp(12392);
 const View = react_native.View;
 const NO_PARTICIPANTS = ChannelRTCStore2.NO_PARTICIPANTS;
 let closure_12 = ChannelDetailsStore.setIsChannelDetailsSearchActive;
@@ -119,7 +119,7 @@ const memoResult = react.memo(function PrivateChannelButtons(channelId) {
     const isInChannelResult = null != stateFromStores && VoiceStateStore.isInChannel(tmp.id);
     return isInChannelResult;
   }, items2);
-  const tmp2Result8 = tmp2(12208);
+  const tmp2Result8 = tmp2(12210);
   inappropriateConversationSafetyToolsWarningForChannel = tmp2Result8.useInappropriateConversationSafetyToolsWarningForChannel(channelId);
   let tmp7 = null != inappropriateConversationSafetyToolsWarningForChannel && null != recipientId;
   closure_6 = tmp7;
@@ -149,12 +149,12 @@ const memoResult = react.memo(function PrivateChannelButtons(channelId) {
   const items4 = [callParticipants];
   const tmp2Result10 = tmp2(504);
   const stateFromStores3 = tmp2Result10.useStateFromStores(items4, () => callParticipants.supports(constants2.VIDEO));
-  const VideoGuardExperiment = tmp2(15140).VideoGuardExperiment;
+  const VideoGuardExperiment = tmp2(15147).VideoGuardExperiment;
   const videoEnabled = VideoGuardExperiment.useConfig({ location: "PrivateChannelButtons" }).videoEnabled;
   closure_7 = tmp10;
   let id;
-  const useIsCallActiveNullable = tmp2(8668).useIsCallActiveNullable;
-  tmp2(8668);
+  const useIsCallActiveNullable = tmp2(8669).useIsCallActiveNullable;
+  tmp2(8669);
   if (stateFromStores != null) {
     id = stateFromStores.id;
   }
@@ -203,17 +203,17 @@ const memoResult = react.memo(function PrivateChannelButtons(channelId) {
   }
   closure_11 = tmp16;
   let obj2 = { context: { type: "channel", channel: stateFromStores } };
-  const tmp18 = screenIndex(15141)(obj2);
+  const tmp18 = screenIndex(15148)(obj2);
   application = tmp18.application;
   const isAppDM = tmp18.isAppDM;
-  const tmp2Result13 = tmp2(11377);
+  const tmp2Result13 = tmp2(11378);
   let tmp19 = null != tmp2Result13.useDMAppChannelApplicationId(stateFromStores);
   if (tmp19) {
     tmp19 = "channel-secondary-view-chat" !== screenIndex;
   }
   let tmp21 = null;
-  const useChannelChatUnread = tmp2(9309).useChannelChatUnread;
-  tmp2(9309);
+  const useChannelChatUnread = tmp2(9310).useChannelChatUnread;
+  tmp2(9310);
   if (tmp19) {
     tmp21 = channelId;
   }
@@ -291,7 +291,7 @@ const memoResult = react.memo(function PrivateChannelButtons(channelId) {
       obj.trackWithMetadata(map1.SETTINGS_PANE_VIEWED, obj2);
       const obj4 = { userId: tmp, channel: stateFromStores, application };
       const obj3 = ActionSheetActionCreatorsDefault;
-      obj3.openLazy(asyncRequire(15162, dependencyMap.paths), "AppDMOptionsBottomSheet", obj4);
+      obj3.openLazy(asyncRequire(15169, dependencyMap.paths), "AppDMOptionsBottomSheet", obj4);
     }
   }, items11);
   const useMemo = obj8.useMemo;
@@ -310,7 +310,7 @@ const memoResult = react.memo(function PrivateChannelButtons(channelId) {
     if (closure_6) {
       const obj3 = { channelId, recipientId, warningId: null, warningType: null };
       ({ id: obj2.warningId, type: obj2.warningType } = inappropriateConversationSafetyToolsWarningForChannel);
-      tmpResult = tmp(tmp2(15163).SafetyToolsButton, obj3);
+      tmpResult = tmp(tmp2(15171).SafetyToolsButton, obj3);
     } else {
       obj = { style: button.button, onPress: callback2, accessibilityLabel: intl.string(intl7.t["5h0QOP"]), accessibilityRole: "button", children: closure_21(MagnifyingGlassIcon.MagnifyingGlassIcon, { size: "sm" }) };
       const PressableOpacity = tmp2(7031).PressableOpacity;
@@ -319,7 +319,7 @@ const memoResult = react.memo(function PrivateChannelButtons(channelId) {
     }
     return tmpResult;
   }, items12);
-  if (screenIndex(8160)(channelId)) {
+  if (screenIndex(8161)(channelId)) {
     let obj3 = {
       style: tmp.button,
       onPress: function handleChangelog() {
@@ -330,7 +330,7 @@ const memoResult = react.memo(function PrivateChannelButtons(channelId) {
           obj2.track(callback.CHANGE_LOG_CTA_CLICKED, obj3);
         },
       accessibilityLabel: intl6.string(tmp2(1114).t["+KSnWX"]),
-      children: closure_21(tmp2(15164).WindowLaunchIcon, { size: "sm" })
+      children: closure_21(tmp2(15172).WindowLaunchIcon, { size: "sm" })
     };
     const PressableOpacity6 = tmp2(7031).PressableOpacity;
     intl6 = tmp2(1114).intl;
@@ -357,7 +357,7 @@ const memoResult = react.memo(function PrivateChannelButtons(channelId) {
         items13 = [closure_21(tmp2(6961).ChatIcon, { size: "sm" }), ];
         const tmp48 = closure_21;
         if (hasUnread) {
-          tmp48Result = tmp48(tmp2(15126).ButtonBadge, { badgePosition: "right" });
+          tmp48Result = tmp48(tmp2(15131).ButtonBadge, { badgePosition: "right" });
         } else {
           tmp48Result = null;
         }
@@ -369,7 +369,7 @@ const memoResult = react.memo(function PrivateChannelButtons(channelId) {
       const PressableOpacity4 = tmp2(7031).PressableOpacity;
       intl4 = tmp2(1114).intl;
       items14[1] = closure_21(PressableOpacity4, obj6);
-      const obj7 = { style: tmp.button, onPress: callback3, accessibilityLabel: intl5.string(tmp2(1114).t["+1H47t"]), accessibilityRole: "button", children: closure_21(tmp2(10948).SettingsIcon, { size: "sm" }) };
+      const obj7 = { style: tmp.button, onPress: callback3, accessibilityLabel: intl5.string(tmp2(1114).t["+1H47t"]), accessibilityRole: "button", children: closure_21(tmp2(10949).SettingsIcon, { size: "sm" }) };
       const PressableOpacity5 = tmp2(7031).PressableOpacity;
       intl5 = tmp2(1114).intl;
       items14[2] = closure_21(PressableOpacity5, obj7);
@@ -434,12 +434,12 @@ const memoResult = react.memo(function PrivateChannelButtons(channelId) {
       tmp38 = tmp35;
     } else if (stateFromStores1) {
       const obj13 = { size: "sm", color: screenIndex(575).unsafe_rawColors.RED_400 };
-      const PhoneHangUpIcon = tmp2(9313).PhoneHangUpIcon;
+      const PhoneHangUpIcon = tmp2(9314).PhoneHangUpIcon;
       tmp35Result = tmp35(PhoneHangUpIcon, obj13);
       tmp38 = tmp35;
     } else {
       let GREEN_360;
-      const PhoneCallIcon = tmp2(9311).PhoneCallIcon;
+      const PhoneCallIcon = tmp2(9312).PhoneCallIcon;
       if (isCallActiveNullable) {
         GREEN_360 = tmp17(575).unsafe_rawColors.GREEN_360;
       }
@@ -500,9 +500,9 @@ const memoResult = react.memo(function PrivateChannelButtons(channelId) {
         }
         intl2 = tmp2(1114).intl;
         if (videoEnabled) {
-          VideoDenyIcon = tmp2(11403).VideoIcon;
+          VideoDenyIcon = tmp2(11404).VideoIcon;
         } else {
-          VideoDenyIcon = tmp2(15166).VideoDenyIcon;
+          VideoDenyIcon = tmp2(15174).VideoDenyIcon;
         }
         tmp38Result2 = tmp38(PressableOpacity2, obj17);
       }

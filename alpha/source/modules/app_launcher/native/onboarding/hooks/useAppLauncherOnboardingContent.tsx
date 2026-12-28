@@ -1,14 +1,14 @@
-// Module ID: 13498
-// Function ID: 13499
+// Module ID: 13500
+// Function ID: 13501
 // Name: useAppLauncherOnboardingContent
-// Dependencies: [32, 10168, 5250, 5245, 7931, 5234, 504, 13499, 13504, 9916, 2]
+// Dependencies: [32, 10169, 5250, 5245, 7931, 5234, 504, 13501, 13506, 9917, 2]
 // Exports: default
 
-// Module 13498 (useAppLauncherOnboardingContent)
+// Module 13500 (useAppLauncherOnboardingContent)
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
-import useCanShowAppLauncherOnboardingDefault from "useCanShowAppLauncherOnboarding" /* 13504 */;
+import useCanShowAppLauncherOnboardingDefault from "useCanShowAppLauncherOnboarding" /* 13506 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10168 */;
+import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10169 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
 
@@ -72,7 +72,7 @@ export default function useAppLauncherOnboardingContent(channelId) {
       push(DismissibleContent.APP_LAUNCHER_ONBOARDING_APPS_BANNER);
     }
   }
-  const tmpResult = tmp(9916);
+  const tmpResult = tmp(9917);
   let obj3 = { groupName: constants.APP_LAUNCHER_ONBOARDING };
   const tmp7 = _slicedToArray(tmpResult.useSelectedDismissibleContent(items, obj3), 2);
   let obj4 = { visibleContent: tmp7[0], markAsDismissed: tmp7[1] };

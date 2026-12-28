@@ -1,12 +1,12 @@
-// Module ID: 18428
-// Function ID: 18429
+// Module ID: 18436
+// Function ID: 18437
 // Name: DesignSystemsLegacyButtonSetting
-// Dependencies: [8660, 1071, 12313, 18429, 2]
+// Dependencies: [8661, 1071, 12315, 18437, 2]
 
-// Module 18428 (DesignSystemsLegacyButtonSetting)
+// Module 18436 (DesignSystemsLegacyButtonSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8660 */;
-import SettingBuilders from "SettingBuilders" /* 12313 */;
+import SettingsConstants from "SettingsConstants" /* 8661 */;
+import SettingBuilders from "SettingBuilders" /* 12315 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

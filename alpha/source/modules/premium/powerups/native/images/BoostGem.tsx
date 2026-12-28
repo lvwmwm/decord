@@ -1,11 +1,11 @@
-// Module ID: 13966
-// Function ID: 13967
+// Module ID: 13968
+// Function ID: 13969
 // Name: BoostGem
-// Dependencies: [19, 21, 8278, 2]
+// Dependencies: [19, 21, 8279, 2]
 // Exports: default
 
-// Module 13966 (BoostGem)
-import inlineStyles from "inlineStyles" /* 8278 */;
+// Module 13968 (BoostGem)
+import inlineStyles from "inlineStyles" /* 8279 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;

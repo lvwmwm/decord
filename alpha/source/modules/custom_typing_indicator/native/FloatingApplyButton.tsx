@@ -1,10 +1,10 @@
-// Module ID: 18040
-// Function ID: 18041
+// Module ID: 18048
+// Function ID: 18049
 // Name: FloatingApplyButton
 // Dependencies: [19, 5399, 1633, 21, 575, 504, 1637, 1662, 5936, 5836, 5939, 2]
 // Exports: default
 
-// Module 18040 (FloatingApplyButton)
+// Module 18048 (FloatingApplyButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1633 */;

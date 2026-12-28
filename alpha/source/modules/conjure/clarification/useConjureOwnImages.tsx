@@ -1,12 +1,12 @@
-// Module ID: 19791
-// Function ID: 19792
+// Module ID: 19796
+// Function ID: 19797
 // Name: useConjureOwnImages
-// Dependencies: [109, 32, 19, 1114, 4499, 11186, 2]
+// Dependencies: [109, 32, 19, 1114, 4499, 11187, 2]
 // Exports: inertOwnImageControls, useConjureOwnImages
 
-// Module 19791 (useConjureOwnImages)
+// Module 19796 (useConjureOwnImages)
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11186 */;
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11187 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -131,7 +131,7 @@ export function useConjureOwnImages(projectId, arg1, arg2) {
       let busy;
       let closure_3;
       let error;
-      const f146857 = (arg0) => {
+      const f147029 = (arg0) => {
         obj = {};
         const merged = Object.assign(arg0);
         obj[obj] = true;
@@ -264,7 +264,7 @@ export function useConjureOwnImages(projectId, arg1, arg2) {
                   });
                   const tmp5 = closure_1;
                   if (tmp5) {
-                    closure_1_8(f146857);
+                    closure_1_8(f147029);
                   } else {
                     _null((arg0) => {
                       let tmp2 = arg0;
@@ -327,7 +327,7 @@ export function useConjureOwnImages(projectId, arg1, arg2) {
                 });
                 const tmp3 = closure_1;
                 if (tmp3) {
-                  closure_1_8(f146857);
+                  closure_1_8(f147029);
                 } else {
                   _null((arg0) => {
                     let tmp2 = arg0;

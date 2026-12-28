@@ -1,10 +1,10 @@
-// Module ID: 8237
-// Function ID: 8238
+// Module ID: 8238
+// Function ID: 8239
 // Name: AgeVerificationIncodeExperiment
 // Dependencies: [1456, 2]
 // Exports: isAgeVerificationIncodeEnabled, useIsAgeVerificationIncodeEnabled
 
-// Module 8237 (AgeVerificationIncodeExperiment)
+// Module 8238 (AgeVerificationIncodeExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

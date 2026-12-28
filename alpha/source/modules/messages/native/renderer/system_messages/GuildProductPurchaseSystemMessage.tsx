@@ -1,19 +1,19 @@
-// Module ID: 8723
-// Function ID: 8724
+// Module ID: 8724
+// Function ID: 8725
 // Name: GuildProductPurchaseSystemMessage
-// Dependencies: [5341, 5250, 1071, 6711, 8646, 1421, 1419, 8677, 8648, 1114, 8650, 2]
+// Dependencies: [5341, 5250, 1071, 6711, 8647, 1421, 1419, 8678, 8649, 1114, 8651, 2]
 // Exports: createGuildProductPurchaseSystemMessage
 
-// Module 8723 (GuildProductPurchaseSystemMessage)
+// Module 8724 (GuildProductPurchaseSystemMessage)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1421 */;
 import useMessageAuthor from "useMessageAuthor" /* 6711 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8646 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8648 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8650 */;
-import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8677 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8647 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8649 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8651 */;
+import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8678 */;
 import MessageRecord from "MessageRecord" /* 5341 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;

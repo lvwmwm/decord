@@ -1,10 +1,10 @@
-// Module ID: 18379
-// Function ID: 18380
+// Module ID: 18387
+// Function ID: 18388
 // Name: InappropriateConversationModal
-// Dependencies: [32, 19, 17, 1392, 12162, 21, 5398, 575, 7057, 504, 5598, 1509, 7118, 5925, 1114, 5939, 12175, 8220, 18380, 12181, 18381, 7050, 12207, 5973, 12176, 7534, 2]
+// Dependencies: [32, 19, 17, 1392, 12164, 21, 5398, 575, 7057, 504, 5598, 1509, 7118, 5925, 1114, 5939, 12177, 8221, 18388, 12183, 18389, 7050, 12209, 5973, 12178, 7534, 2]
 // Exports: default
 
-// Module 18379 (InappropriateConversationModal)
+// Module 18387 (InappropriateConversationModal)
 import react2 from "react" /* 19 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -16,15 +16,15 @@ import components_Button_Button from "components/Button/Button" /* 5939 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import _mod7057 from "module_7057" /* 7057 */;
 import TrafficConeSpotIllustration from "TrafficConeSpotIllustration" /* 7118 */;
-import ShieldSpotIllustration from "ShieldSpotIllustration" /* 8220 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 12175 */;
-import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 12176 */;
-import SafetyTipsSectionDefault from "SafetyTipsSection" /* 12181 */;
-import TakeActionScreenDefault from "TakeActionScreen" /* 18380 */;
+import ShieldSpotIllustration from "ShieldSpotIllustration" /* 8221 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 12177 */;
+import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 12178 */;
+import SafetyTipsSectionDefault from "SafetyTipsSection" /* 12183 */;
+import TakeActionScreenDefault from "TakeActionScreen" /* 18388 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1392 */;
-import Constants from "Constants" /* 12162 */;
+import Constants from "Constants" /* 12164 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -170,7 +170,7 @@ function CrisisTextLineScreen(trackAnalyticsEvent) {
   trackAnalyticsEvent = trackAnalyticsEvent.trackAnalyticsEvent;
   const tmp = closure_17();
   const obj = { children: items };
-  items = [closure_14(trackAnalyticsEvent(18381).SafetyChatSpotIllustration, {}), , ];
+  items = [closure_14(trackAnalyticsEvent(18389).SafetyChatSpotIllustration, {}), , ];
   const obj2 = { style: tmp.warningText, children: items1 };
   const obj3 = { variant: "heading-xl/semibold", style: tmp.takeoverHeader, accessibilityRole: "header", children: intl.string(trackAnalyticsEvent(1114).t.NUMAsF) };
   const Text = trackAnalyticsEvent(5925).Text;

@@ -1,19 +1,14 @@
 // Module ID: 16787
 // Function ID: 16788
-// Dependencies: [16739, 16746]
+// Dependencies: [16735, 16736]
 
 // Module 16787
-import _mod16739 from "module_16739" /* 16739 */;
-import _mod16746 from "module_16746" /* 16746 */;
+import _mod16735 from "module_16735" /* 16735 */;
+import _mod16736 from "module_16736" /* 16736 */;
 
-let closure_2 = _mod16739("keys");
+const f69660 = () => 42 !== Object.defineProperty(() => {
 
-export default (arg0) => {
-  let tmp2 = closure_2[arg0];
-  if (!tmp2) {
-    const tmp5 = _mod16746(arg0);
-    tmp[arg0] = tmp5;
-    tmp2 = tmp5;
-  }
-  return tmp2;
-};
+}, "prototype", { value: 42, writable: false }).prototype;
+_mod16735 && _mod16736(f69660);
+
+export default _mod16735 && _mod16736(f69660);

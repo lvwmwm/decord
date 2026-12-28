@@ -1,14 +1,14 @@
-// Module ID: 15790
-// Function ID: 15791
+// Module ID: 15797
+// Function ID: 15798
 // Name: shareGuardianConnectLink
-// Dependencies: [8519, 9211, 1114, 2935, 2]
+// Dependencies: [8520, 9212, 1114, 2935, 2]
 // Exports: shareGuardianConnectLink
 
-// Module 15790 (shareGuardianConnectLink)
+// Module 15797 (shareGuardianConnectLink)
 import intl2 from "intl" /* 1114 */;
 import _modDef2935 from "module_2935" /* 2935 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8519 */;
-import showShareActionSheet2 from "showShareActionSheet" /* 9211 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8520 */;
+import showShareActionSheet2 from "showShareActionSheet" /* 9212 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = FamilyCenterConstants.FAMILY_CENTER_REQUEST_QR_CODE_URL;

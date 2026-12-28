@@ -1,12 +1,12 @@
-// Module ID: 18652
-// Function ID: 18653
+// Module ID: 18660
+// Function ID: 18661
 // Name: MobileNotifSettingsRendererConfig
-// Dependencies: [18122, 18653, 18670, 2]
+// Dependencies: [18130, 18661, 18678, 2]
 
-// Module 18652 (MobileNotifSettingsRendererConfig)
-import MobileNotifSettings from "MobileNotifSettings" /* 18122 */;
-import MobileNotifSettingsRoutesAll from "MobileNotifSettingsRoutes" /* 18653 */;
-import MobileNotifSettingsNodesAll from "MobileNotifSettingsNodes" /* 18670 */;
+// Module 18660 (MobileNotifSettingsRendererConfig)
+import MobileNotifSettings from "MobileNotifSettings" /* 18130 */;
+import MobileNotifSettingsRoutesAll from "MobileNotifSettingsRoutes" /* 18661 */;
+import MobileNotifSettingsNodesAll from "MobileNotifSettingsNodes" /* 18678 */;
 import size from "module_2" /* 2 */;
 
 const obj = {};

@@ -1,13 +1,13 @@
-// Module ID: 12949
-// Function ID: 12950
+// Module ID: 12951
+// Function ID: 12952
 // Name: MediaPostGridThumbnail
-// Dependencies: [19, 17, 21, 6121, 12947, 1383, 2]
+// Dependencies: [19, 17, 21, 6121, 12949, 1383, 2]
 // Exports: default
 
-// Module 12949 (MediaPostGridThumbnail)
+// Module 12951 (MediaPostGridThumbnail)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import ForumPostMedia from "ForumPostMedia" /* 12947 */;
+import ForumPostMedia from "ForumPostMedia" /* 12949 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

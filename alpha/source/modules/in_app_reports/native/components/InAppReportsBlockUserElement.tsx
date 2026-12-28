@@ -1,16 +1,16 @@
-// Module ID: 15496
-// Function ID: 15497
+// Module ID: 15504
+// Function ID: 15505
 // Name: InAppReportsBlockUserElement
-// Dependencies: [19, 5250, 5340, 1071, 21, 504, 6021, 5785, 8196, 8191, 15493, 1114, 12198, 2]
+// Dependencies: [19, 5250, 5340, 1071, 21, 504, 6021, 5785, 8197, 8192, 15501, 1114, 12200, 2]
 // Exports: default
 
-// Module 15496 (InAppReportsBlockUserElement)
+// Module 15504 (InAppReportsBlockUserElement)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8191 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8196 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8192 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8197 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;

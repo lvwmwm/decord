@@ -1,11 +1,11 @@
-// Module ID: 9110
-// Function ID: 9111
+// Module ID: 9111
+// Function ID: 9112
 // Name: useMediaItemHasSpoiler
-// Dependencies: [19, 5250, 9106, 9111, 563, 9117, 2]
+// Dependencies: [19, 5250, 9107, 9112, 563, 9118, 2]
 // Exports: useMediaItemHasSpoiler
 
-// Module 9110 (useMediaItemHasSpoiler)
-import MediaSourceUtil from "MediaSourceUtil" /* 9111 */;
+// Module 9111 (useMediaItemHasSpoiler)
+import MediaSourceUtil from "MediaSourceUtil" /* 9112 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;

@@ -1,14 +1,14 @@
-// Module ID: 19147
-// Function ID: 19148
+// Module ID: 19155
+// Function ID: 19156
 // Name: GuildsBarSeparator
-// Dependencies: [19, 21, 5398, 575, 5916, 18769, 1662, 6876, 2]
+// Dependencies: [19, 21, 5398, 575, 5916, 18777, 1662, 6876, 2]
 
-// Module 19147 (GuildsBarSeparator)
+// Module 19155 (GuildsBarSeparator)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import useToken from "useToken" /* 5916 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18769 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18777 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

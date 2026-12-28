@@ -1,10 +1,10 @@
-// Module ID: 21290
-// Function ID: 21291
+// Module ID: 21296
+// Function ID: 21297
 // Name: CreatorMonetizationAcceptTermCheckboxText
 // Dependencies: [1071, 1114, 2198, 2]
 // Exports: getCreatorMonetizationAcceptTermsCheckboxText
 
-// Module 21290 (CreatorMonetizationAcceptTermCheckboxText)
+// Module 21296 (CreatorMonetizationAcceptTermCheckboxText)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;

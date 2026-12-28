@@ -1,14 +1,14 @@
-// Module ID: 19762
-// Function ID: 19763
+// Module ID: 19767
+// Function ID: 19768
 // Name: useConjureOverlayBackground
-// Dependencies: [5, 32, 19, 8049, 504, 8067, 2]
+// Dependencies: [5, 32, 19, 8051, 504, 8069, 2]
 // Exports: default
 
-// Module 19762 (useConjureOverlayBackground)
+// Module 19767 (useConjureOverlayBackground)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureOverlayBackgroundStore from "ConjureOverlayBackgroundStore" /* 8049 */;
+import ConjureOverlayBackgroundStore from "ConjureOverlayBackgroundStore" /* 8051 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

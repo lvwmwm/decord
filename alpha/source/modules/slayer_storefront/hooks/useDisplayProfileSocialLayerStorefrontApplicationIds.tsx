@@ -1,12 +1,12 @@
-// Module ID: 8999
-// Function ID: 9000
+// Module ID: 9000
+// Function ID: 9001
 // Name: useDisplayProfileSocialLayerStorefrontApplicationIds
-// Dependencies: [19, 7921, 9000, 9002, 504, 8029, 8031, 12, 2]
+// Dependencies: [19, 7921, 9001, 9003, 504, 8031, 8033, 12, 2]
 // Exports: default
 
-// Module 8999 (useDisplayProfileSocialLayerStorefrontApplicationIds)
+// Module 9000 (useDisplayProfileSocialLayerStorefrontApplicationIds)
 import _mod12 from "module_12" /* 12 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8029 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8031 */;
 import react from "react" /* 19 */;
 import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7921 */;
 import size from "module_2" /* 2 */;
@@ -77,7 +77,7 @@ export default function useDisplayProfileSocialLayerStorefrontApplicationIds(use
               set.add(applicationIdFromDetectableId);
             }
           });
-        } else if (tmp5 instanceof tmp6(8031).ApplicationWidget) {
+        } else if (tmp5 instanceof tmp6(8033).ApplicationWidget) {
           let applicationIdFromDetectableId = SocialLayerStorefrontStore.getApplicationIdFromDetectableId(tmp5.applicationId);
           if (null != applicationIdFromDetectableId) {
             let addResult = set.add(tmp12);

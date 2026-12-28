@@ -1,19 +1,19 @@
-// Module ID: 18600
-// Function ID: 18601
+// Module ID: 18608
+// Function ID: 18609
 // Name: SafetyGuildSettingGuildSelect
-// Dependencies: [19, 6262, 17198, 18601, 8660, 5834, 18602, 2128, 18603, 1114, 12313, 2]
+// Dependencies: [19, 6262, 17206, 18609, 8661, 5834, 18610, 2128, 18611, 1114, 12315, 2]
 
-// Module 18600 (SafetyGuildSettingGuildSelect)
+// Module 18608 (SafetyGuildSettingGuildSelect)
 import intl2 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import SettingsConstants from "SettingsConstants" /* 8660 */;
-import useDMPermissionsOverrideCount from "useDMPermissionsOverrideCount" /* 18603 */;
+import SettingsConstants from "SettingsConstants" /* 8661 */;
+import useDMPermissionsOverrideCount from "useDMPermissionsOverrideCount" /* 18611 */;
 import react from "react" /* 19 */;
 import SortedGuildStore from "SortedGuildStore" /* 6262 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 17198 */;
-import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 18601 */;
-import SettingBuilders from "SettingBuilders" /* 12313 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 17206 */;
+import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 18609 */;
+import SettingBuilders from "SettingBuilders" /* 12315 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -53,7 +53,7 @@ let obj = {
   parent: MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   onPress: function onGuildSelectPress() {
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequire(18602, dependencyMap.paths), "SettingsPrivacyAndSafetyGuildSelectActionSheet");
+    obj.openLazy(asyncRequire(18610, dependencyMap.paths), "SettingsPrivacyAndSafetyGuildSelectActionSheet");
   }
 };
 const guildSelector = SettingBuilders.createGuildSelector(obj);

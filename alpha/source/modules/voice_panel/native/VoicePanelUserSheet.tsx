@@ -1,15 +1,15 @@
-// Module ID: 20517
-// Function ID: 20518
+// Module ID: 20522
+// Function ID: 20523
 // Name: VoicePanelUserSheet
-// Dependencies: [5, 19, 17, 5250, 5340, 1392, 1071, 21, 5398, 575, 7834, 7861, 16238, 9095, 504, 13403, 5226, 16236, 5977, 1114, 16252, 8193, 6115, 1662, 10250, 8089, 6021, 16308, 20516, 9060, 7818, 1189, 6121, 5925, 16263, 16311, 2]
+// Dependencies: [5, 19, 17, 5250, 5340, 1392, 1071, 21, 5398, 575, 7834, 7861, 16246, 9096, 504, 13405, 5226, 16244, 5977, 1114, 16260, 8194, 6115, 1662, 10251, 8090, 6021, 16316, 20521, 9061, 7818, 1189, 6121, 5925, 16271, 16319, 2]
 // Exports: default
 
-// Module 20517 (VoicePanelUserSheet)
+// Module 20522 (VoicePanelUserSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import UserProfileActivity from "UserProfileActivity" /* 16263 */;
-import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 20516 */;
+import UserProfileActivity from "UserProfileActivity" /* 16271 */;
+import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 20521 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -269,7 +269,7 @@ export default function VoicePanelUserSheet(userId) {
   const stateFromStores2 = obj4.useStateFromStores(items2, () => currentUser.getCurrentUser());
   const obj5 = channelId(6021);
   const name = obj5.useName(guildId, channelId, stateFromStores);
-  const live = userId(16308)(userId).live;
+  const live = userId(16316)(userId).live;
   let closure_5 = tmp8;
   const items3 = [null == stateFromStores || null == stateFromStores1 || null == stateFromStores2];
   const effect = stateFromStores2.useEffect(() => {
@@ -286,7 +286,7 @@ export default function VoicePanelUserSheet(userId) {
         let tmp11Result;
         const avatarURL = stateFromStores.getAvatarURL(guildId, 48, false);
         if (null != avatarURL) {
-          const tmp2Result = channelId(9060);
+          const tmp2Result = channelId(9061);
           cachedSourceFromURI = tmp2Result.getCachedSourceFromURI(avatarURL);
         }
         const avatarDecoration = stateFromStores.avatarDecoration;
@@ -325,7 +325,7 @@ export default function VoicePanelUserSheet(userId) {
 
         ];
         const obj12 = { user: stateFromStores, channel: stateFromStores1, currentUser: stateFromStores2, style: tmp.card };
-        items6[2] = closure_11(userId(16311), obj12);
+        items6[2] = closure_11(userId(16319), obj12);
         return closure_11(BottomSheet, obj9);
       }
     }

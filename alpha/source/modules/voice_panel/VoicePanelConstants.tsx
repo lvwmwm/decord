@@ -1,10 +1,10 @@
-// Module ID: 12117
-// Function ID: 12118
+// Module ID: 12119
+// Function ID: 12120
 // Name: VoicePanelConstants
 // Dependencies: [1383, 2]
 // Exports: getAnalyticsNameForVoicePanelMode
 
-// Module 12117 (VoicePanelConstants)
+// Module 12119 (VoicePanelConstants)
 import PlatformUtils_mod from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 

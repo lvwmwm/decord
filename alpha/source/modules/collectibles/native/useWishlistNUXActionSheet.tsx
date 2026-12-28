@@ -1,22 +1,22 @@
-// Module ID: 8979
-// Function ID: 8980
+// Module ID: 8980
+// Function ID: 8981
 // Name: useWishlistNUXActionSheet
-// Dependencies: [19, 8027, 502, 5245, 504, 7931, 5234, 5235, 5834, 8980, 2128, 2]
+// Dependencies: [19, 8029, 502, 5245, 504, 7931, 5234, 5235, 5834, 8981, 2128, 2]
 // Exports: default, useHasNeverWishlisted
 
-// Module 8979 (useWishlistNUXActionSheet)
+// Module 8980 (useWishlistNUXActionSheet)
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 8027 */;
+import UserProfileStore from "UserProfileStore" /* 8029 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f97650 = () => id.getId();
-const f97651 = () => UserProfileStore.getFirstWishlistId(closure_0);
-const f97652 = () => {
+const f97740 = () => id.getId();
+const f97741 = () => UserProfileStore.getFirstWishlistId(closure_0);
+const f97742 = () => {
   const userProfile = UserProfileStore.getUserProfile(closure_0);
   return null != userProfile && userProfile.fetchEndedAt > 0;
 };
@@ -30,13 +30,13 @@ export default function useWishlistNUXActionSheet() {
   let paths;
   let obj = require("get initialized");
   const items = [AuthenticationStore];
-  _require = obj.useStateFromStores(items, f97650);
+  _require = obj.useStateFromStores(items, f97740);
   let obj2 = require("get initialized");
   const items1 = [UserProfileStore];
-  const stateFromStores = obj2.useStateFromStores(items1, f97651);
+  const stateFromStores = obj2.useStateFromStores(items1, f97741);
   let obj3 = require("get initialized");
   const items2 = [UserProfileStore];
-  let stateFromStores1 = obj3.useStateFromStores(items2, f97652) && null == stateFromStores;
+  let stateFromStores1 = obj3.useStateFromStores(items2, f97742) && null == stateFromStores;
   const useIsDismissibleContentDismissed_UNSAFE = require("DismissibleContentUnsafeUtils").useIsDismissibleContentDismissed_UNSAFE;
   require("DismissibleContentUnsafeUtils");
   if (stateFromStores1) {
@@ -61,12 +61,12 @@ export function useHasNeverWishlisted() {
   let closure_0;
   const items = [AuthenticationStore];
   const obj = require("get initialized");
-  _require = obj.useStateFromStores(items, f97650);
+  _require = obj.useStateFromStores(items, f97740);
   const items1 = [UserProfileStore];
   const obj2 = require("get initialized");
-  const stateFromStores = obj2.useStateFromStores(items1, f97651);
+  const stateFromStores = obj2.useStateFromStores(items1, f97741);
   const items2 = [UserProfileStore];
   const obj3 = require("get initialized");
-  const stateFromStores1 = obj3.useStateFromStores(items2, f97652) && null == stateFromStores;
+  const stateFromStores1 = obj3.useStateFromStores(items2, f97742) && null == stateFromStores;
   return stateFromStores1;
 }

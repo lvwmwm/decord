@@ -1,10 +1,10 @@
-// Module ID: 10109
-// Function ID: 10110
+// Module ID: 10110
+// Function ID: 10111
 // Name: FramesActionCreators
-// Dependencies: [5, 5590, 10110, 10111, 5581, 2]
+// Dependencies: [5, 5590, 10111, 10112, 5581, 2]
 
-// Module 10109 (FramesActionCreators)
-import launchFrameAll from "launchFrame" /* 10111 */;
+// Module 10110 (FramesActionCreators)
+import launchFrameAll from "launchFrame" /* 10112 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import VoiceStateStore from "VoiceStateStore" /* 5590 */;
 import size from "module_2" /* 2 */;

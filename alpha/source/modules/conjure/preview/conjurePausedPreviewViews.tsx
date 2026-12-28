@@ -1,10 +1,10 @@
-// Module ID: 15556
-// Function ID: 15557
+// Module ID: 15563
+// Function ID: 15564
 // Name: conjurePausedPreviewViews
 // Dependencies: [19, 2]
 // Exports: isConjurePausedPreviewMounted, registerConjurePausedPreview, useConjurePausedPreviewView
 
-// Module 15556 (conjurePausedPreviewViews)
+// Module 15563 (conjurePausedPreviewViews)
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -47,9 +47,9 @@ export function registerConjurePausedPreview(arg0) {
     }
   };
 }
-export function useConjurePausedPreviewView(arg0) {
-  react = arg0;
-  const items = [arg0];
+export function useConjurePausedPreviewView(projectId) {
+  react = projectId;
+  const items = [projectId];
   const layoutEffect = react.useLayoutEffect(() => {
     let tmp = closure_0;
     if (null != closure_0) {

@@ -1,17 +1,17 @@
 // Module ID: 16757
 // Function ID: 16758
-// Dependencies: [16732]
+// Dependencies: [16758]
 
 // Module 16757
-import _mod16732 from "module_16732" /* 16732 */;
+import _mod16758 from "module_16758" /* 16758 */;
 
-let fn;
-if (_mod16732) {
-  fn = call.bind(call);
-} else {
-  fn = function() {
-    return call(...arguments);
-  };
-}
 
-export default fn;
+export default (obj) => {
+  let tmp2;
+  if (typeof obj === "object") {
+    tmp2 = null !== obj;
+  } else {
+    tmp2 = _mod16758(obj);
+  }
+  return tmp2;
+};

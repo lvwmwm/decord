@@ -1,13 +1,13 @@
-// Module ID: 8065
-// Function ID: 8066
+// Module ID: 8067
+// Function ID: 8068
 // Name: conjureManagedCopyConnection
-// Dependencies: [8047, 572, 7995, 2]
+// Dependencies: [8049, 572, 7995, 2]
 // Exports: checkConjureCopySync, saveConjureDownstreamUpdates, setConjureDownstreamUpdates
 
-// Module 8065 (conjureManagedCopyConnection)
+// Module 8067 (conjureManagedCopyConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import conjureProjectSockets from "conjureProjectSockets" /* 7995 */;
-import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8047 */;
+import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8049 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

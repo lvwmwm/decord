@@ -1,10 +1,10 @@
-// Module ID: 14483
-// Function ID: 14484
+// Module ID: 14487
+// Function ID: 14488
 // Name: ReferralProgramShareConfirmationActionSheet
-// Dependencies: [17, 1071, 21, 5398, 575, 5598, 6224, 1189, 5925, 1114, 5939, 6961, 5834, 8193, 2198, 7818, 7817, 5924, 14484, 2]
+// Dependencies: [17, 1071, 21, 5398, 575, 5598, 6224, 1189, 5925, 1114, 5939, 6961, 5834, 8194, 2198, 7818, 7817, 5924, 14488, 2]
 // Exports: default
 
-// Module 14483 (ReferralProgramShareConfirmationActionSheet)
+// Module 14487 (ReferralProgramShareConfirmationActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,7 +13,7 @@ import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import UserUtilsDefault from "UserUtils" /* 5598 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import ReferralTrialActionCreators from "ReferralTrialActionCreators" /* 6224 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8193 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -131,7 +131,7 @@ export default function ReferralProgramShareConfirmationActionSheet(trialCreatio
   const formatResult = format(AwGSWl, obj);
   const BottomSheet = tmp5(7818).BottomSheet;
   obj4 = { children: items };
-  const obj5 = { style: tmp.headerAsset, children: closure_5(tmp5(14484).FistBumpSpotIllustration, {}) };
+  const obj5 = { style: tmp.headerAsset, children: closure_5(tmp5(14488).FistBumpSpotIllustration, {}) };
   Stack = tmp5(5924).Stack;
   items = [closure_5(View, obj5), , , ];
   const obj6 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.header, children: stringResult };

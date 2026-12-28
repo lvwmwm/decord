@@ -1,13 +1,13 @@
-// Module ID: 17676
-// Function ID: 17677
+// Module ID: 17684
+// Function ID: 17685
 // Name: PlayableAnalytics
-// Dependencies: [9937, 6278, 6276, 2]
+// Dependencies: [9938, 6278, 6276, 2]
 // Exports: trackPlayableEvent
 
-// Module 17676 (PlayableAnalytics)
+// Module 17684 (PlayableAnalytics)
 import QuestContent from "QuestContent" /* 6276 */;
 import AdCreativeType from "AdCreativeType" /* 6278 */;
-import AnalyticsActions from "AnalyticsActions" /* 9937 */;
+import AnalyticsActions from "AnalyticsActions" /* 9938 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/native/PlayableAnalytics.tsx");

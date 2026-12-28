@@ -1,10 +1,10 @@
-// Module ID: 10756
-// Function ID: 10757
+// Module ID: 10757
+// Function ID: 10758
 // Name: carouselMediaItems
 // Dependencies: [6155, 7919, 2]
 // Exports: convertCarouselItemsToMediaItems, getThumbnailSrc
 
-// Module 10756 (carouselMediaItems)
+// Module 10757 (carouselMediaItems)
 import StoreUtils from "StoreUtils" /* 6155 */;
 import size from "module_2" /* 2 */;
 

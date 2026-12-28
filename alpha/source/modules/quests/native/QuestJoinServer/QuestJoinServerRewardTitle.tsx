@@ -1,17 +1,17 @@
-// Module ID: 17751
-// Function ID: 17752
+// Module ID: 17759
+// Function ID: 17760
 // Name: QuestJoinServerRewardTitle
-// Dependencies: [32, 19, 17, 1392, 21, 5398, 575, 5925, 504, 5946, 10052, 8959, 1114, 2]
+// Dependencies: [32, 19, 17, 1392, 21, 5398, 575, 5925, 504, 5946, 10053, 8960, 1114, 2]
 // Exports: default
 
-// Module 17751 (QuestJoinServerRewardTitle)
+// Module 17759 (QuestJoinServerRewardTitle)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import useFontScale from "useFontScale" /* 5946 */;
-import OrbsIcon from "OrbsIcon" /* 8959 */;
-import QuestRewardUtils from "QuestRewardUtils" /* 10052 */;
+import OrbsIcon from "OrbsIcon" /* 8960 */;
+import QuestRewardUtils from "QuestRewardUtils" /* 10053 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;

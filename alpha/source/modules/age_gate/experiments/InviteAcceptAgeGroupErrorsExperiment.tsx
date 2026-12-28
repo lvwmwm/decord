@@ -1,10 +1,10 @@
-// Module ID: 12516
-// Function ID: 12517
+// Module ID: 12518
+// Function ID: 12519
 // Name: InviteAcceptAgeGroupErrorsExperiment
 // Dependencies: [1456, 2]
 // Exports: getIsInviteAcceptAgeGroupErrorsEnabled
 
-// Module 12516 (InviteAcceptAgeGroupErrorsExperiment)
+// Module 12518 (InviteAcceptAgeGroupErrorsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

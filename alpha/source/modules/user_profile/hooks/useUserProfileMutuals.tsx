@@ -1,23 +1,23 @@
-// Module ID: 12326
-// Function ID: 12327
+// Module ID: 12328
+// Function ID: 12329
 // Name: useUserProfileMutuals
-// Dependencies: [32, 19, 8818, 6262, 8027, 12, 504, 9488, 2]
+// Dependencies: [32, 19, 8819, 6262, 8029, 12, 504, 9489, 2]
 // Exports: default, sortMutualFriends, sortMutualGuilds
 
-// Module 12326 (useUserProfileMutuals)
+// Module 12328 (useUserProfileMutuals)
 import _mod12 from "module_12" /* 12 */;
 import react from "react" /* 19 */;
-import reactDefault from "react" /* 9488 */;
+import reactDefault from "react" /* 9489 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8818 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8819 */;
 import SortedGuildStore from "SortedGuildStore" /* 6262 */;
-import UserProfileStore from "UserProfileStore" /* 8027 */;
+import UserProfileStore from "UserProfileStore" /* 8029 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, dependencyMap, importDefault, length;
 
-const f105454 = (item, index) => {
+const f105553 = (item, index) => {
   const items = [item, index];
   return items;
 };
@@ -83,7 +83,7 @@ export default function useUserProfileMutuals(arg0) {
       const arr2 = stateFromStores1;
       if (length.length >= 2) {
         const _Object = Object;
-        closure_1 = Object.fromEntries(arr2.map(f105454));
+        closure_1 = Object.fromEntries(arr2.map(f105553));
         const obj = _mod12;
         sortByResult = obj.sortBy(arr, (arg0) => {
           length = closure_1[arg0.guild.id];
@@ -134,7 +134,7 @@ export function sortMutualGuilds(mutualGuilds, flattenedGuildIds) {
     return mutualGuilds;
   } else {
     const _Object = Object;
-    let closure_1 = Object.fromEntries(flattenedGuildIds.map(f105454));
+    let closure_1 = Object.fromEntries(flattenedGuildIds.map(f105553));
     const obj = _mod12;
     return obj.sortBy(mutualGuilds, (arg0) => {
       length = closure_1[arg0.guild.id];

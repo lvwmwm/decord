@@ -1,15 +1,15 @@
-// Module ID: 20795
-// Function ID: 20796
+// Module ID: 20800
+// Function ID: 20801
 // Name: attachJankPanelReporters
-// Dependencies: [5249, 5578, 5579, 8181, 502, 5250, 5302, 5592, 18756, 10131, 20425, 20796, 2]
+// Dependencies: [5249, 5578, 5579, 8182, 502, 5250, 5302, 5592, 18764, 10132, 20430, 20801, 2]
 // Exports: default
 
-// Module 20795 (attachJankPanelReporters)
+// Module 20800 (attachJankPanelReporters)
 import CallConstants from "CallConstants" /* 5592 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import FramesStore from "FramesStore" /* 5579 */;
-import VoicePanelStore from "VoicePanelStore" /* 8181 */;
+import VoicePanelStore from "VoicePanelStore" /* 8182 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
@@ -22,15 +22,15 @@ let c10 = false;
 let result = size.fileFinishedImporting("modules/jank_stats/native/attachJankPanelReporters.native.tsx");
 
 export default function attachJankPanelReporters() {
-  const f1246432 = () => {
+  const f1247812 = () => {
     const tmp = closure_1_1();
     if (tmp !== closure_2) {
       closure_2 = tmp;
-      const obj = voice(f124645[8]);
-      obj.setJankPanelOpen(f124643, tmp);
+      const obj = voice(f124783[8]);
+      obj.setJankPanelOpen(f124781, tmp);
     }
   };
-  const f141544 = (addChangeListener) => addChangeListener.addChangeListener(update);
+  const f141703 = (addChangeListener) => addChangeListener.addChangeListener(update);
   function getVoicePanelFocus() {
     const voicePanelsOpened = state.getState().voicePanelsOpened;
     if (0 === voicePanelsOpened.size) {
@@ -70,7 +70,7 @@ export default function attachJankPanelReporters() {
     c10 = true;
     let str = "voice";
     const voice = "voice";
-    const f124645 = () => {
+    const f124783 = () => {
       state = state.getState();
       return state.isAnyVoicePanelOpen();
     };
@@ -79,21 +79,21 @@ export default function attachJankPanelReporters() {
     let c2 = state.isAnyVoicePanelOpen();
     const isAnyVoicePanelOpenResult = state.isAnyVoicePanelOpen();
     if (c2) {
-      const obj3 = voice(f124645[8]);
+      const obj3 = voice(f124783[8]);
       obj3.setJankPanelOpen("voice", true);
     }
-    const subscription = obj.subscribe(f1246432);
+    const subscription = obj.subscribe(f1247812);
     const items = [c2, , ];
     let tmp8 = ChannelStore;
     items[1] = ChannelStore;
     items[2] = SelectedChannelStore;
     let str2 = "activity";
     const activity = "activity";
-    const f124646 = () => {
-      const obj = activity(f124646[10]);
+    const f124784 = () => {
+      const obj = activity(f124784[10]);
       let result = obj.isConnectedToActivityInText();
       const tmp = activity;
-      const tmp2 = f124646;
+      const tmp2 = f124784;
       if (result) {
         const tmpResult = tmp(tmp2[10]);
         result = tmpResult.isActivityPanelFullscreen();
@@ -102,8 +102,8 @@ export default function attachJankPanelReporters() {
     };
     c2 = undefined;
     let tmp10 = voice;
-    let tmp11 = f124645;
-    let obj4 = voice(f124645[10]);
+    let tmp11 = f124783;
+    let obj4 = voice(f124783[10]);
     let result = obj4.isConnectedToActivityInText();
     const tmp7 = c2;
     if (result) {
@@ -115,8 +115,8 @@ export default function attachJankPanelReporters() {
       const tmp10Result4 = tmp10(tmp11[8]);
       tmp10Result4.setJankPanelOpen("activity", true);
     }
-    let f124643 = f1246432;
-    const item = items.forEach(f141544);
+    let f124781 = f1247812;
+    const item = items.forEach(f141703);
     const isFramePanelFullscreen = tmp10(tmp11[11]).isFramePanelFullscreen;
     let tmp15 = FramesStore;
     const items1 = [FramesStore];
@@ -126,16 +126,16 @@ export default function attachJankPanelReporters() {
       const tmp10Result5 = tmp10(tmp11[8]);
       tmp10Result5.setJankPanelOpen("frame", true);
     }
-    f124643 = f1246432;
-    const item1 = items1.forEach(f141544);
+    f124781 = f1247812;
+    const item1 = items1.forEach(f141703);
     function update() {
-      let obj = voice(f124645[8]);
+      let obj = voice(f124783[8]);
       const result = obj.setJankVoicePanelFocus(getVoicePanelFocus());
     }
     const tmp10Result6 = tmp10(tmp11[8]);
     const result2 = tmp10Result6.setJankVoicePanelFocus(getVoicePanelFocus());
     const subscription1 = obj.subscribe(update);
     const items2 = [ChannelRTCStore, tmp7];
-    const item2 = items2.forEach(f141544);
+    const item2 = items2.forEach(f141703);
   }
 };

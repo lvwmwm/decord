@@ -1,9 +1,9 @@
-// Module ID: 15155
-// Function ID: 15156
+// Module ID: 15162
+// Function ID: 15163
 // Name: GuildChannelHeader
-// Dependencies: [32, 19, 17, 15156, 5980, 5253, 7972, 5250, 5766, 5262, 5340, 1392, 1071, 5245, 21, 5916, 575, 504, 12246, 7154, 11560, 1114, 6022, 15151, 12228, 7906, 15157, 5925, 9916, 5234, 2198, 6920, 11984, 11503, 7905, 15158, 15144, 2]
+// Dependencies: [32, 19, 17, 15163, 5980, 5253, 7972, 5250, 5766, 5262, 5340, 1392, 1071, 5245, 21, 5916, 575, 504, 12248, 7154, 11561, 1114, 6022, 15158, 12230, 7906, 15164, 5925, 9917, 5234, 2198, 6920, 11985, 11504, 7905, 15165, 15151, 2]
 
-// Module 15155 (GuildChannelHeader)
+// Module 15162 (GuildChannelHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -11,12 +11,12 @@ import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import useChannelName from "useChannelName" /* 6022 */;
-import age_gate_AgeGateUtils from "age_gate/AgeGateUtils" /* 11560 */;
-import ChannelHeader from "ChannelHeader" /* 15144 */;
-import openConjureAppChannelSheetDefault from "openConjureAppChannelSheet" /* 15158 */;
+import age_gate_AgeGateUtils from "age_gate/AgeGateUtils" /* 11561 */;
+import ChannelHeader from "ChannelHeader" /* 15151 */;
+import openConjureAppChannelSheetDefault from "openConjureAppChannelSheet" /* 15165 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelMemberCountStore from "ChannelMemberCountStore" /* 15156 */;
+import ChannelMemberCountStore from "ChannelMemberCountStore" /* 15163 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
 import ChannelMemberStore from "ChannelMemberStore" /* 7972 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -98,7 +98,7 @@ function GuildChannelMemberCount(channel) {
     if (null != online) {
       let num2 = 500;
     }
-    const tmpResult = tmp(12246);
+    const tmpResult = tmp(12248);
     let tmp6 = tmpResult;
     let tmp7 = online;
     let tmp8 = total;
@@ -146,7 +146,7 @@ function ChannelLinkedLobbyCoachmark(guild) {
   const channel = guild.channel;
   _slicedToArray = undefined;
   const iconRef = guild.iconRef;
-  let tmp = guild(9916);
+  let tmp = guild(9917);
   const useSelectedDismissibleContent = tmp.useSelectedDismissibleContent;
   const items = [guild(5234).DismissibleContent.CHANNEL_LINKED_LOBBY_EDUCATION_TOOLTIP];
   const tmp2 = _slicedToArray(useSelectedDismissibleContent(items, { bypassAutoDismiss: true }), 2);
@@ -191,7 +191,7 @@ function ChannelLinkedLobbyCoachmark(guild) {
     }
     return obj;
   }, items1);
-  let obj = guild(11984);
+  let obj = guild(11985);
   const coachmark = obj.useCoachmark(iconRef, memo);
   return null;
 }

@@ -1,9 +1,9 @@
-// Module ID: 15212
-// Function ID: 15213
+// Module ID: 15220
+// Function ID: 15221
 // Name: MediaModalLoadingOverlay
 // Dependencies: [19, 17, 21, 5398, 575, 5925, 1114, 2]
 
-// Module 15212 (MediaModalLoadingOverlay)
+// Module 15220 (MediaModalLoadingOverlay)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;

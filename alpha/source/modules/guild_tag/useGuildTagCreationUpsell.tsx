@@ -1,14 +1,14 @@
-// Module ID: 15072
-// Function ID: 15073
+// Module ID: 15078
+// Function ID: 15079
 // Name: useGuildTagCreationUpsell
-// Dependencies: [19, 5262, 5330, 1392, 2184, 2188, 15073, 504, 12, 8905, 13955, 2117, 6156, 2]
+// Dependencies: [19, 5262, 5330, 1392, 2184, 2188, 15079, 504, 12, 8906, 13957, 2117, 6156, 2]
 // Exports: useGuildTagCreationUpsell
 
-// Module 15072 (useGuildTagCreationUpsell)
+// Module 15078 (useGuildTagCreationUpsell)
 import _modDef12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2117 */;
-import ServerTagUpsellOnProfileExperimentDefault from "ServerTagUpsellOnProfileExperiment" /* 15073 */;
+import ServerTagUpsellOnProfileExperimentDefault from "ServerTagUpsellOnProfileExperiment" /* 15079 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

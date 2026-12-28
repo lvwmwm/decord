@@ -1,10 +1,10 @@
-// Module ID: 8033
-// Function ID: 8034
+// Module ID: 8035
+// Function ID: 8036
 // Name: TieredTenureBadgeUtils
 // Dependencies: [1394, 2178, 2]
 // Exports: getEarnedOnDate, getEarnedTenureBadge, getTieredTenureBadge, getTieredTenureBadgeData
 
-// Module 8033 (TieredTenureBadgeUtils)
+// Module 8035 (TieredTenureBadgeUtils)
 import _modDef2178 from "module_2178" /* 2178 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;

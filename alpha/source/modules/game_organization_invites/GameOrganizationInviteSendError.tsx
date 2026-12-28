@@ -1,9 +1,9 @@
-// Module ID: 12691
-// Function ID: 12692
+// Module ID: 12693
+// Function ID: 12694
 // Name: GameOrganizationInviteSendError
 // Dependencies: [2]
 
-// Module 12691 (GameOrganizationInviteSendError)
+// Module 12693 (GameOrganizationInviteSendError)
 import size from "module_2" /* 2 */;
 
 class GameOrganizationInviteSendError extends Error {

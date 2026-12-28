@@ -1,10 +1,10 @@
-// Module ID: 17477
-// Function ID: 17478
+// Module ID: 17485
+// Function ID: 17486
 // Name: UserSettingsAuthedApps
-// Dependencies: [19, 17, 7774, 1071, 21, 5398, 575, 8079, 9421, 15543, 6138, 504, 1510, 7842, 5925, 1114, 1509, 7022, 9412, 7526, 7530, 2]
+// Dependencies: [19, 17, 7774, 1071, 21, 5398, 575, 8080, 9422, 15551, 6138, 504, 1510, 7842, 5925, 1114, 1509, 7022, 9413, 7526, 7530, 2]
 // Exports: AuthorizedAppRow, AuthorizedAppsEmpty, AuthorizedAppsHeader, DisclosureIcon, useAuthorizedApps
 
-// Module 17477 (UserSettingsAuthedApps)
+// Module 17485 (UserSettingsAuthedApps)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
@@ -13,10 +13,10 @@ import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreat
 import UserSettingsUtils from "UserSettingsUtils" /* 7530 */;
 import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7774 */;
 import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7842 */;
-import applications from "applications" /* 8079 */;
-import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9412 */;
-import GlobeEarthIcon from "GlobeEarthIcon" /* 9421 */;
-import EmbedIcon from "EmbedIcon" /* 15543 */;
+import applications from "applications" /* 8080 */;
+import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9413 */;
+import GlobeEarthIcon from "GlobeEarthIcon" /* 9422 */;
+import EmbedIcon from "EmbedIcon" /* 15551 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;

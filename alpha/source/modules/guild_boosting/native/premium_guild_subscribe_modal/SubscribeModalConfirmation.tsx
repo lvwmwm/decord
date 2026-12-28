@@ -1,10 +1,10 @@
-// Module ID: 15617
-// Function ID: 15618
+// Module ID: 15624
+// Function ID: 15625
 // Name: SubscribeModalConfirmation
-// Dependencies: [5, 19, 17, 14009, 5262, 8690, 2188, 1071, 6207, 21, 5398, 5395, 575, 504, 8689, 6121, 15618, 5925, 1114, 15619, 15620, 5939, 15629, 5952, 1091, 1259, 14036, 38, 8692, 5833, 15633, 2128, 2]
+// Dependencies: [5, 19, 17, 14011, 5262, 8691, 2188, 1071, 6207, 21, 5398, 5395, 575, 504, 8690, 6121, 15625, 5925, 1114, 15626, 15627, 5939, 15636, 5952, 1091, 1259, 14038, 38, 8693, 5833, 15640, 2128, 2]
 // Exports: default
 
-// Module 15617 (SubscribeModalConfirmation)
+// Module 15624 (SubscribeModalConfirmation)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
@@ -13,16 +13,16 @@ import Text_Text from "Text/Text" /* 5925 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import ColorConstants from "ColorConstants" /* 6207 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8689 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15618 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 15619 */;
-import PremiumGuildPreviewDefault from "PremiumGuildPreview" /* 15620 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8690 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15625 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 15626 */;
+import PremiumGuildPreviewDefault from "PremiumGuildPreview" /* 15627 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 14009 */;
+import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 14011 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8690 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8691 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -151,7 +151,7 @@ function TransferConfirmation(previousGuildSubscriptionSlots) {
   const onPremiumGuildSubscribe = previousGuildSubscriptionSlots.onPremiumGuildSubscribe;
   ({ guild, isModifyingSubscription } = previousGuildSubscriptionSlots);
   const tmp = closure_20();
-  const obj = prop(15629);
+  const obj = prop(15636);
   const guildSubscriptionRemovalSource = obj.useGuildSubscriptionRemovalSource();
   const items = [GuildStore];
   const obj2 = prop(504);
@@ -188,13 +188,13 @@ function TransferConfirmation(previousGuildSubscriptionSlots) {
     intl3 = tmp2(1114).intl;
     items2 = [closure_17(Text3, obj10), , , ];
     const obj11 = { style: tmp.guildPreview, guild: stateFromStores };
-    items2[1] = closure_17(onPremiumGuildSubscribe(15620), obj11);
+    items2[1] = closure_17(onPremiumGuildSubscribe(15627), obj11);
     const obj12 = { style: tmp.previewHeader, variant: "body-sm/medium", color: "text-default", children: intl4.format(prop(1114).t.ct6oxD, obj13) };
     const Text4 = tmp2(5925).Text;
     intl4 = tmp2(1114).intl;
     obj13 = { slotCount: prop.length };
     items2[2] = closure_17(Text4, obj12);
-    const obj14 = { style: items3, start: prop(1091).HorizontalGradient.START, end: prop(1091).HorizontalGradient.END, colors: Gradients.PREMIUM_GUILD, children: closure_17(onPremiumGuildSubscribe(15620), obj15) };
+    const obj14 = { style: items3, start: prop(1091).HorizontalGradient.START, end: prop(1091).HorizontalGradient.END, colors: Gradients.PREMIUM_GUILD, children: closure_17(onPremiumGuildSubscribe(15627), obj15) };
     items3 = [, ];
     ({ guildPreview: arr5[0], activeTransferGuildCardBorder: arr5[1] } = tmp);
     obj15 = { guild };

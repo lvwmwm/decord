@@ -1,10 +1,10 @@
-// Module ID: 21105
-// Function ID: 21106
+// Module ID: 21111
+// Function ID: 21112
 // Name: GuildSettingsRoleEdit
-// Dependencies: [109, 5, 19, 17, 5306, 502, 5311, 5305, 5262, 9448, 21088, 21083, 1071, 21090, 21, 5398, 575, 5431, 7050, 8095, 1114, 5785, 21092, 12, 1259, 9401, 21106, 6116, 6800, 12472, 5832, 1189, 7113, 7022, 8272, 2771, 21107, 21116, 21118, 21119, 5924, 8422, 1509, 21101, 504, 5335, 7575, 2]
+// Dependencies: [109, 5, 19, 17, 5306, 502, 5311, 5305, 5262, 9449, 21094, 21089, 1071, 21096, 21, 5398, 575, 5431, 7050, 8096, 1114, 5785, 21098, 12, 1259, 9402, 21112, 6116, 6800, 12474, 5832, 1189, 7113, 7022, 8273, 2771, 21113, 21122, 21124, 21125, 5924, 8423, 1509, 21107, 504, 5335, 7575, 2]
 // Exports: default
 
-// Module 21105 (GuildSettingsRoleEdit)
+// Module 21111 (GuildSettingsRoleEdit)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -22,19 +22,19 @@ import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
 import TableRow4 from "TableRow" /* 7022 */;
 import NavigatorHeader2 from "NavigatorHeader" /* 7050 */;
 import TableRowGroup2 from "TableRowGroup" /* 7113 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 8095 */;
-import InlineNotice2 from "InlineNotice" /* 8272 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9401 */;
-import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12472 */;
-import GuildSettingsConstants from "GuildSettingsConstants" /* 21083 */;
-import GuildSettingsRolesStore2 from "GuildSettingsRolesStore" /* 21088 */;
-import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 21090 */;
-import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 21092 */;
-import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 21106 */;
-import GuildSettingsRoleEditDisplayDefault from "GuildSettingsRoleEditDisplay" /* 21107 */;
-import GuildSettingsRoleEditPermissionsDefault from "GuildSettingsRoleEditPermissions" /* 21116 */;
-import GuildSettingsRoleMembersDefault from "GuildSettingsRoleMembers" /* 21118 */;
-import GuildSettingsRoleEditConnectionsControlsDefault from "GuildSettingsRoleEditConnectionsControls" /* 21119 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 8096 */;
+import InlineNotice2 from "InlineNotice" /* 8273 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9402 */;
+import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12474 */;
+import GuildSettingsConstants from "GuildSettingsConstants" /* 21089 */;
+import GuildSettingsRolesStore2 from "GuildSettingsRolesStore" /* 21094 */;
+import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 21096 */;
+import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 21098 */;
+import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 21112 */;
+import GuildSettingsRoleEditDisplayDefault from "GuildSettingsRoleEditDisplay" /* 21113 */;
+import GuildSettingsRoleEditPermissionsDefault from "GuildSettingsRoleEditPermissions" /* 21122 */;
+import GuildSettingsRoleMembersDefault from "GuildSettingsRoleMembers" /* 21124 */;
+import GuildSettingsRoleEditConnectionsControlsDefault from "GuildSettingsRoleEditConnectionsControls" /* 21125 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -42,7 +42,7 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9448 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -643,7 +643,7 @@ class GuildSettingsRoleEdit extends PureComponent {
       tmp22Result = tmp22(Stack2, obj7);
     } else {
       const obj9 = { contentContainerStyle: tmp.form, children: tmp26(Stack, obj17) };
-      const Form = tmp24(8422).Form;
+      const Form = tmp24(8423).Form;
       obj17 = { spacing: nativeDefault.space.PX_24, children: items };
       Stack = tmp24(5924).Stack;
       let result = null;

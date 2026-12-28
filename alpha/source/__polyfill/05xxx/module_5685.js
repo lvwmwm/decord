@@ -4,7 +4,7 @@
 
 // Module 5685
 module.exports.timeout = function(arg0, arg1) {
-  const f92014 = (arg0, arg1) => {
+  const f92089 = (arg0, arg1) => {
     let closure_1;
     closure_0 = arg1;
     const timeout = setTimeout(() => {
@@ -21,8 +21,8 @@ module.exports.timeout = function(arg0, arg1) {
     const items = [arg0, ];
     const self2 = this;
     const self3 = this;
-    items[1] = new Promise(f92014);
-    const promise = new Promise(f92014);
+    items[1] = new Promise(f92089);
+    const promise = new Promise(f92089);
     const raceResult = race(items);
     return raceResult.then((result) => {
       clearTimeout(closure_1_1);

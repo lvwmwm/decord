@@ -1,10 +1,10 @@
-// Module ID: 19553
-// Function ID: 19554
+// Module ID: 19569
+// Function ID: 19570
 // Name: useConjureStartPublish
-// Dependencies: [5, 19, 5552, 7999, 11074, 19554, 11049, 12856, 8026, 19561, 2]
+// Dependencies: [5, 19, 5552, 7999, 11075, 19570, 11050, 12858, 8028, 19577, 2]
 // Exports: default
 
-// Module 19553 (useConjureStartPublish)
+// Module 19569 (useConjureStartPublish)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;

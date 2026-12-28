@@ -1,16 +1,16 @@
-// Module ID: 12358
-// Function ID: 12359
+// Module ID: 12360
+// Function ID: 12361
 // Name: useFetchSocialLayerStorefrontEmbedWishlist
-// Dependencies: [19, 8027, 8988, 502, 1392, 504, 8997, 8995, 8994, 2]
+// Dependencies: [19, 8029, 8989, 502, 1392, 504, 8998, 8996, 8995, 2]
 // Exports: useFetchSocialLayerStorefrontEmbedWishlist
 
-// Module 12358 (useFetchSocialLayerStorefrontEmbedWishlist)
-import WishlistFetchSource from "WishlistFetchSource" /* 8994 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8995 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8997 */;
+// Module 12360 (useFetchSocialLayerStorefrontEmbedWishlist)
+import WishlistFetchSource from "WishlistFetchSource" /* 8995 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8996 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8998 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 8027 */;
-import WishlistStore from "WishlistStore" /* 8988 */;
+import UserProfileStore from "UserProfileStore" /* 8029 */;
+import WishlistStore from "WishlistStore" /* 8989 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
@@ -18,7 +18,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require;
 
-let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "default", wishlist: "\uFEFF", updatedAt: "\u2022", storedUpdatedAt: "\u00A0\u2022\u00A0", fetching: "\u00B7", error: "\u00A0\u00B7\u00A0" };
+let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "default", wishlist: "app", updatedAt: "overlay", storedUpdatedAt: "profile_widget", fetching: "bot", error: "automod" };
 const result = size.fileFinishedImporting("modules/slayer_storefront/native/useFetchSocialLayerStorefrontEmbedWishlist.tsx");
 
 export function useFetchSocialLayerStorefrontEmbedWishlist(arg0) {

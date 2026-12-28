@@ -1,24 +1,24 @@
-// Module ID: 10624
-// Function ID: 10625
+// Module ID: 10625
+// Function ID: 10626
 // Name: PremiumMarketingButtonActions
-// Dependencies: [9830, 1394, 1071, 9839, 10625, 6187, 8795, 10628, 10677, 7861, 8523, 8443, 14396, 10644, 14431, 2]
+// Dependencies: [9831, 1394, 1071, 9840, 10626, 6187, 8796, 10629, 10678, 7861, 8524, 8444, 14400, 10645, 14435, 2]
 // Exports: getButtonActionHandler
 
-// Module 10624 (PremiumMarketingButtonActions)
+// Module 10625 (PremiumMarketingButtonActions)
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6187 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import openUserSettings from "openUserSettings" /* 8443 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8523 */;
-import ProductIds from "ProductIds" /* 8795 */;
-import cta_button from "cta_button" /* 9839 */;
-import navigateToSocialLayerStorefrontDefault from "navigateToSocialLayerStorefront" /* 10625 */;
-import showMarketingMomentRewardScreen from "showMarketingMomentRewardScreen" /* 10628 */;
-import openProfileSettings from "openProfileSettings" /* 10644 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10677 */;
-import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14396 */;
-import openPhoenixSettings from "openPhoenixSettings" /* 14431 */;
-import PromotionsStore from "PromotionsStore" /* 9830 */;
+import openUserSettings from "openUserSettings" /* 8444 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8524 */;
+import ProductIds from "ProductIds" /* 8796 */;
+import cta_button from "cta_button" /* 9840 */;
+import navigateToSocialLayerStorefrontDefault from "navigateToSocialLayerStorefront" /* 10626 */;
+import showMarketingMomentRewardScreen from "showMarketingMomentRewardScreen" /* 10629 */;
+import openProfileSettings from "openProfileSettings" /* 10645 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10678 */;
+import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14400 */;
+import openPhoenixSettings from "openPhoenixSettings" /* 14435 */;
+import PromotionsStore from "PromotionsStore" /* 9831 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

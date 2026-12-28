@@ -1,10 +1,10 @@
-// Module ID: 16313
-// Function ID: 16314
+// Module ID: 16321
+// Function ID: 16322
 // Name: StreamVolumeMovedStore
 // Dependencies: [5995, 2]
 // Exports: clearScrollToStreamVolume, clearStreamVolumeMovedHint, consumeStreamVolumeMovedHint, hideStreamVolumeCoachmark, showStreamVolumeCoachmark, showStreamVolumeMovedHint
 
-// Module 16313 (StreamVolumeMovedStore)
+// Module 16321 (StreamVolumeMovedStore)
 import ZustandStore from "ZustandStore" /* 5995 */;
 import size from "module_2" /* 2 */;
 

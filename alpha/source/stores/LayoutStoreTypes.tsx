@@ -1,9 +1,9 @@
-// Module ID: 16093
-// Function ID: 16094
+// Module ID: 16100
+// Function ID: 16101
 // Name: LayoutStoreTypes
 // Dependencies: [2]
 
-// Module 16093 (LayoutStoreTypes)
+// Module 16100 (LayoutStoreTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("stores/LayoutStoreTypes.tsx");

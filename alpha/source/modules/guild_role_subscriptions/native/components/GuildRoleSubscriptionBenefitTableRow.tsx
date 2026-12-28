@@ -1,19 +1,19 @@
-// Module ID: 21335
-// Function ID: 21336
+// Module ID: 21341
+// Function ID: 21342
 // Name: GuildRoleSubscriptionBenefitTableRow
-// Dependencies: [19, 17, 17827, 21, 5398, 575, 17854, 6022, 5925, 1114, 17866, 7022, 17863, 2]
+// Dependencies: [19, 17, 17835, 21, 5398, 575, 17862, 6022, 5925, 1114, 17874, 7022, 17871, 2]
 // Exports: default
 
-// Module 21335 (GuildRoleSubscriptionBenefitTableRow)
+// Module 21341 (GuildRoleSubscriptionBenefitTableRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import TableRow2 from "TableRow" /* 7022 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17827 */;
-import GuildRoleSubscriptionTierTemplatesUtils from "GuildRoleSubscriptionTierTemplatesUtils" /* 17854 */;
-import EmojiIconDefault from "EmojiIcon" /* 17863 */;
-import GuildRoleSubscriptionBenefitUtils from "GuildRoleSubscriptionBenefitUtils" /* 17866 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17835 */;
+import GuildRoleSubscriptionTierTemplatesUtils from "GuildRoleSubscriptionTierTemplatesUtils" /* 17862 */;
+import EmojiIconDefault from "EmojiIcon" /* 17871 */;
+import GuildRoleSubscriptionBenefitUtils from "GuildRoleSubscriptionBenefitUtils" /* 17874 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

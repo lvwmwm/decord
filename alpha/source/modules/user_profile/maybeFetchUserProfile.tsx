@@ -1,19 +1,19 @@
-// Module ID: 8997
-// Function ID: 8998
+// Module ID: 8998
+// Function ID: 8999
 // Name: maybeFetchUserProfile
-// Dependencies: [5, 5250, 5311, 8027, 8523, 8883, 7858, 8037, 8998, 5490, 2]
+// Dependencies: [5, 5250, 5311, 8029, 8524, 8884, 7858, 8039, 8999, 5490, 2]
 // Exports: default, hasRecentProfileFetchFailure
 
-// Module 8997 (maybeFetchUserProfile)
+// Module 8998 (maybeFetchUserProfile)
 import ConnectionsUtils from "ConnectionsUtils" /* 7858 */;
-import UserActionCreators from "UserActionCreators" /* 8037 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8523 */;
-import useAvatarColor from "useAvatarColor" /* 8883 */;
-import preloadUserBannerImageDefault from "preloadUserBannerImage" /* 8998 */;
+import UserActionCreators from "UserActionCreators" /* 8039 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8524 */;
+import useAvatarColor from "useAvatarColor" /* 8884 */;
+import preloadUserBannerImageDefault from "preloadUserBannerImage" /* 8999 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
-import UserProfileStore from "UserProfileStore" /* 8027 */;
+import UserProfileStore from "UserProfileStore" /* 8029 */;
 import size from "module_2" /* 2 */;
 
 let obj = function _waitForProfileFetch() {

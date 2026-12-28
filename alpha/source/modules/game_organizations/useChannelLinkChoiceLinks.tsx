@@ -1,11 +1,11 @@
-// Module ID: 21152
-// Function ID: 21153
+// Module ID: 21158
+// Function ID: 21159
 // Name: useChannelLinkChoiceLinks
-// Dependencies: [5250, 5340, 1392, 21131, 504, 6022, 2]
+// Dependencies: [5250, 5340, 1392, 21137, 504, 6022, 2]
 // Exports: default
 
-// Module 21152 (useChannelLinkChoiceLinks)
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21131 */;
+// Module 21158 (useChannelLinkChoiceLinks)
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21137 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;

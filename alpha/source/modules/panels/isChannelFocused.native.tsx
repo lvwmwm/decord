@@ -1,21 +1,21 @@
-// Module ID: 11373
-// Function ID: 11374
+// Module ID: 11374
+// Function ID: 11375
 // Name: isChannelFocused
-// Dependencies: [32, 19, 5578, 11374, 8181, 5545, 5543, 5544, 5547, 11375, 11376, 2]
+// Dependencies: [32, 19, 5578, 11375, 8182, 5545, 5543, 5544, 5547, 11376, 11377, 2]
 // Exports: isChannelFocused, isChannelFocusedForReadStateAck, useIsChannelFocused
 
-// Module 11373 (isChannelFocused)
+// Module 11374 (isChannelFocused)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import getInitialNavigationStateDefault from "getInitialNavigationState" /* 5545 */;
 import useChatLayout from "useChatLayout" /* 5547 */;
-import NavigationHistoryStore2 from "NavigationHistoryStore" /* 11374 */;
-import getChannelDetailsFromRouteDefault from "getChannelDetailsFromRoute" /* 11375 */;
-import hasSecondaryViewChatDefault from "hasSecondaryViewChat" /* 11376 */;
+import NavigationHistoryStore2 from "NavigationHistoryStore" /* 11375 */;
+import getChannelDetailsFromRouteDefault from "getChannelDetailsFromRoute" /* 11376 */;
+import hasSecondaryViewChatDefault from "hasSecondaryViewChat" /* 11377 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
-import VoicePanelStore from "VoicePanelStore" /* 8181 */;
+import VoicePanelStore from "VoicePanelStore" /* 8182 */;
 import size from "module_2" /* 2 */;
 
 const useChatLayoutDefault = useChatLayout;

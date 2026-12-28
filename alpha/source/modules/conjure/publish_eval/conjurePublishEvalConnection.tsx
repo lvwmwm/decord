@@ -1,10 +1,10 @@
-// Module ID: 11083
-// Function ID: 11084
+// Module ID: 11084
+// Function ID: 11085
 // Name: conjurePublishEvalConnection
 // Dependencies: [572, 1273, 7995, 2]
 // Exports: releasePublishEvalOnTicketRefused, sendConjurePublishEval
 
-// Module 11083 (conjurePublishEvalConnection)
+// Module 11084 (conjurePublishEvalConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import v1 from "v1" /* 1273 */;
 import size from "module_2" /* 2 */;

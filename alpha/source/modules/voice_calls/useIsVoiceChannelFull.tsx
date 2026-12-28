@@ -1,10 +1,10 @@
-// Module ID: 14852
-// Function ID: 14853
+// Module ID: 14858
+// Function ID: 14859
 // Name: useIsVoiceChannelFull
 // Dependencies: [5262, 5330, 5590, 1082, 504, 6013, 2]
 // Exports: default, useIsVoiceChannelLocked
 
-// Module 14852 (useIsVoiceChannelFull)
+// Module 14858 (useIsVoiceChannelFull)
 import Constants from "Constants" /* 1082 */;
 import ChannelUtils from "ChannelUtils" /* 6013 */;
 import GuildStore from "GuildStore" /* 5262 */;

@@ -1,9 +1,9 @@
-// Module ID: 17932
-// Function ID: 17933
+// Module ID: 17940
+// Function ID: 17941
 // Name: SettingsAppearanceChannelListPreviewNitroUpsell
-// Dependencies: [19, 17, 5399, 1071, 21, 1662, 5952, 5936, 5942, 5398, 575, 7834, 7861, 10451, 10327, 5939, 1114, 1189, 504, 8953, 2]
+// Dependencies: [19, 17, 5399, 1071, 21, 1662, 5952, 5936, 5942, 5398, 575, 7834, 7861, 10452, 10328, 5939, 1114, 1189, 504, 8954, 2]
 
-// Module 17932 (SettingsAppearanceChannelListPreviewNitroUpsell)
+// Module 17940 (SettingsAppearanceChannelListPreviewNitroUpsell)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import spring_spring from "spring/spring" /* 5936 */;
@@ -11,9 +11,9 @@ import springPresets from "springPresets" /* 5942 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8953 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10327 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10451 */;
+import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8954 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10328 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10452 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;

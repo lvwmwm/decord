@@ -1,14 +1,14 @@
-// Module ID: 19256
-// Function ID: 19257
+// Module ID: 19264
+// Function ID: 19265
 // Name: ExperimentalLaptopTransferIcon
-// Dependencies: [19, 21, 575, 6120, 19257, 2]
+// Dependencies: [19, 21, 575, 6120, 19265, 2]
 // Exports: ExperimentalLaptopTransferIcon
 
-// Module 19256 (ExperimentalLaptopTransferIcon)
+// Module 19264 (ExperimentalLaptopTransferIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6120 */;
-import AssetRegistry from "AssetRegistry" /* 19257 */;
+import AssetRegistry from "AssetRegistry" /* 19265 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

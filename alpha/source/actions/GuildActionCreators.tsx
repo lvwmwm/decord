@@ -1,7 +1,7 @@
 // Module ID: 6800
 // Function ID: 6801
 // Name: GuildActionCreators
-// Dependencies: [109, 5, 6801, 502, 6263, 5329, 5262, 5302, 5767, 1392, 1071, 1096, 5832, 1114, 572, 6802, 6804, 1289, 6805, 7630, 2128, 6073, 7891, 7896, 5550, 7902, 15506, 5772, 1267, 5335, 1083, 8205, 5222, 1259, 15576, 1100, 6068, 6096, 2]
+// Dependencies: [109, 5, 6801, 502, 6263, 5329, 5262, 5302, 5767, 1392, 1071, 1096, 5832, 1114, 572, 6802, 6804, 1289, 6805, 7630, 2128, 6073, 7891, 7896, 5550, 7902, 15514, 5772, 1267, 5335, 1083, 8206, 5222, 1259, 15583, 1100, 6068, 6096, 2]
 
 // Module 6800 (GuildActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -15,9 +15,9 @@ import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5772 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
 import AgeGateUtils from "AgeGateUtils" /* 6068 */;
 import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6096 */;
-import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8205 */;
-import LurkerActionCreators from "LurkerActionCreators" /* 15506 */;
-import getPreviousSafeRouteForNsfwReturnDefault from "getPreviousSafeRouteForNsfwReturn" /* 15576 */;
+import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8206 */;
+import LurkerActionCreators from "LurkerActionCreators" /* 15514 */;
+import getPreviousSafeRouteForNsfwReturnDefault from "getPreviousSafeRouteForNsfwReturn" /* 15583 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import BulkBanStore from "BulkBanStore" /* 6801 */;
@@ -133,7 +133,7 @@ let obj = function _joinGuild() {
               closure_11 = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {

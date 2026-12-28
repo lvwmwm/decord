@@ -1,17 +1,17 @@
-// Module ID: 18141
-// Function ID: 18142
+// Module ID: 18149
+// Function ID: 18150
 // Name: UserSettingsCommunityNotifications
-// Dependencies: [19, 11364, 21, 5398, 575, 504, 11, 8422, 5924, 7113, 7879, 1114, 5231, 2]
+// Dependencies: [19, 11365, 21, 5398, 575, 504, 11, 8423, 5924, 7113, 7879, 1114, 5231, 2]
 // Exports: default
 
-// Module 18141 (UserSettingsCommunityNotifications)
+// Module 18149 (UserSettingsCommunityNotifications)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import TableRowGroup2 from "TableRowGroup" /* 7113 */;
 import TableSwitchRow3 from "TableSwitchRow" /* 7879 */;
 import react from "react" /* 19 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 11364 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 11365 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -39,7 +39,7 @@ export default function UserSettingsCommunityNotifications() {
   let tmp5 = null;
   if (0 !== keys.length) {
     let obj3 = { children: closure_4(Stack, obj4) };
-    const Form = tmp2(8422).Form;
+    const Form = tmp2(8423).Form;
     obj4 = {
       spacing: 24,
       style: tmp.container,

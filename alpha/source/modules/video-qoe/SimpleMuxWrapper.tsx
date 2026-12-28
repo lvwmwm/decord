@@ -1,13 +1,13 @@
-// Module ID: 17729
-// Function ID: 17730
+// Module ID: 17737
+// Function ID: 17738
 // Name: modules/SimpleMuxWrapper
-// Dependencies: [4, 17730, 17731, 17732, 2]
+// Dependencies: [4, 17738, 17739, 17740, 2]
 
-// Module 17729 (modules/SimpleMuxWrapper)
+// Module 17737 (modules/SimpleMuxWrapper)
 import logger_Logger from "logger/Logger" /* 4 */;
-import SessionManager2 from "SessionManager" /* 17730 */;
-import MuxIntegration2 from "MuxIntegration" /* 17731 */;
-import _modDef17732 from "module_17732" /* 17732 */;
+import SessionManager2 from "SessionManager" /* 17738 */;
+import MuxIntegration2 from "MuxIntegration" /* 17739 */;
+import _modDef17740 from "module_17740" /* 17740 */;
 import size from "module_2" /* 2 */;
 
 const logger = new logger_Logger.Logger("SimpleMuxWrapper");
@@ -36,7 +36,7 @@ class SimpleMuxWrapper {
       obj.Hls = self.hlsInstance.constructor;
     }
     try {
-      const obj2 = _modDef17732;
+      const obj2 = _modDef17740;
       obj2.monitor(self.videoElement, obj);
       self.isMonitoring = true;
     } catch (tmp4) {
@@ -49,8 +49,8 @@ class SimpleMuxWrapper {
     if (this.isMonitoring) {
       try {
         const tmp = importDefault;
-        if (typeof _modDef17732.destroyMonitor === "function") {
-          const tmpResult = tmp(17732);
+        if (typeof _modDef17740.destroyMonitor === "function") {
+          const tmpResult = tmp(17740);
           tmpResult.destroyMonitor(self.videoElement);
         }
         self.isMonitoring = false;
@@ -64,8 +64,8 @@ class SimpleMuxWrapper {
     if (this.isMonitoring) {
       try {
         const tmp = importDefault;
-        if (typeof _modDef17732.destroyMonitor === "function") {
-          const tmpResult = tmp(17732);
+        if (typeof _modDef17740.destroyMonitor === "function") {
+          const tmpResult = tmp(17740);
           tmpResult.destroyMonitor(self.videoElement);
         }
         self.isMonitoring = false;

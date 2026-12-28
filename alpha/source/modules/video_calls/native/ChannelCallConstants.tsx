@@ -1,9 +1,9 @@
-// Module ID: 10122
-// Function ID: 10123
+// Module ID: 10123
+// Function ID: 10124
 // Name: ChannelCallConstants
 // Dependencies: [1071, 2]
 
-// Module 10122 (ChannelCallConstants)
+// Module 10123 (ChannelCallConstants)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

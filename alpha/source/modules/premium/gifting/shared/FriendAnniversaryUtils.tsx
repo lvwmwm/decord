@@ -1,10 +1,10 @@
-// Module ID: 8827
-// Function ID: 8828
+// Module ID: 8828
+// Function ID: 8829
 // Name: FriendAnniversaryUtils
 // Dependencies: [2178, 2]
 // Exports: categorizeFriendAnniversariesByAffinity, isFriendAnniversary, pruneTimestampMap, yearsSince
 
-// Module 8827 (FriendAnniversaryUtils)
+// Module 8828 (FriendAnniversaryUtils)
 import _modDef2178 from "module_2178" /* 2178 */;
 import size from "module_2" /* 2 */;
 

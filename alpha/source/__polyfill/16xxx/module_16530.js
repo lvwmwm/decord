@@ -1,19 +1,9 @@
 // Module ID: 16530
 // Function ID: 16531
-// Dependencies: [16527]
+// Dependencies: [16520]
 
 // Module 16530
-import _mod16527 from "module_16527" /* 16527 */;
-
-let set;
+import _mod16520 from "module_16520" /* 16520 */;
 
 
-export default (arg0, arg1) => {
-  set = new _mod16527(arg0, arg1).set;
-  return set.map((arr) => {
-    const mapped = arr.map((value) => value.value);
-    const str = mapped.join(" ");
-    const str2 = str.trim();
-    return str2.split(" ");
-  });
-};
+export default (arg0, arg1, arg2) => _mod16520(arg0, arg1, arg2) >= 0;

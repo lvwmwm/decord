@@ -1,10 +1,10 @@
-// Module ID: 9054
-// Function ID: 9055
+// Module ID: 9055
+// Function ID: 9056
 // Name: ProfileFrameConstants
-// Dependencies: [9049, 2]
+// Dependencies: [9050, 2]
 
-// Module 9054 (ProfileFrameConstants)
-import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 9049 */;
+// Module 9055 (ProfileFrameConstants)
+import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 9050 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/profile_frames/native/ProfileFrameConstants.tsx");

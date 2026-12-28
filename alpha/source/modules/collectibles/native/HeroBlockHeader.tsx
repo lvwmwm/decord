@@ -1,16 +1,16 @@
-// Module ID: 18522
-// Function ID: 18523
+// Module ID: 18530
+// Function ID: 18531
 // Name: HeroBlockHeader
-// Dependencies: [19, 17, 1071, 21, 9731, 5398, 575, 9928, 6276, 1509, 8942, 6214, 5916, 5395, 9923, 5405, 18523, 18524, 5952, 6121, 5925, 5939, 1114, 7031, 1259, 7888, 2]
+// Dependencies: [19, 17, 1071, 21, 9732, 5398, 575, 9929, 6276, 1509, 8943, 6214, 5916, 5395, 9924, 5405, 18531, 18532, 5952, 6121, 5925, 5939, 1114, 7031, 1259, 7888, 2]
 // Exports: default
 
-// Module 18522 (HeroBlockHeader)
+// Module 18530 (HeroBlockHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import QuestContent from "QuestContent" /* 6276 */;
-import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9731 */;
-import QuestUtils from "QuestUtils" /* 9928 */;
+import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9732 */;
+import QuestUtils from "QuestUtils" /* 9929 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -72,7 +72,7 @@ export default function HeroBlockHeader(heroBlock) {
   const tmp2 = dependencyMap;
   let obj = heroBlock(1509);
   dependencyMap = obj.useNavigation();
-  let obj2 = heroBlock(8942);
+  let obj2 = heroBlock(8943);
   const analyticsContext = obj2.useCollectiblesAnalyticsContext();
   const tmp4 = category(6214)();
   const tmp5 = closure_10();
@@ -85,7 +85,7 @@ export default function HeroBlockHeader(heroBlock) {
   const hexToRgbaStringResult = hexToRgbaString(obj4.hexWithOpacity(token, 0));
   const obj5 = heroBlock(5916);
   const token1 = obj5.useToken(category(575).colors.BACKGROUND_BASE_LOWEST);
-  const obj6 = heroBlock(9923);
+  const obj6 = heroBlock(9924);
   let isEligibleForQuests = obj6.getIsEligibleForQuests();
   let heroBannerUrl = heroBlock.mobileHeroUrl;
   if (heroBannerUrl == null) {
@@ -98,9 +98,9 @@ export default function HeroBlockHeader(heroBlock) {
     let tmp3Result;
     const tmpResult = tmp(5405);
     if (tmpResult.isThemeDark(tmp4)) {
-      tmp3Result = tmp3(18523);
+      tmp3Result = tmp3(18531);
     } else {
-      tmp3Result = tmp3(18524);
+      tmp3Result = tmp3(18532);
     }
     heroBannerUrl = tmp3Result;
   }

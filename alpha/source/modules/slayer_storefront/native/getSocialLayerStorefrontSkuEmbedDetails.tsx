@@ -1,14 +1,14 @@
-// Module ID: 15356
-// Function ID: 15357
+// Module ID: 15364
+// Function ID: 15365
 // Name: getSocialLayerStorefrontSkuEmbedDetails
-// Dependencies: [17, 1114, 7919, 10768, 2]
+// Dependencies: [17, 1114, 7919, 10769, 2]
 // Exports: getSocialLayerStorefrontSkuEmbedDetails
 
-// Module 15356 (getSocialLayerStorefrontSkuEmbedDetails)
+// Module 15364 (getSocialLayerStorefrontSkuEmbedDetails)
 import react_native from "react-native" /* 17 */;
 import intl3 from "intl" /* 1114 */;
 import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7919 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10768 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10769 */;
 import size from "module_2" /* 2 */;
 
 const Image = react_native.Image;

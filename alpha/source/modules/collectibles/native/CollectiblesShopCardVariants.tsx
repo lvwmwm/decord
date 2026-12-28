@@ -1,15 +1,15 @@
-// Module ID: 9765
-// Function ID: 9766
+// Module ID: 9766
+// Function ID: 9767
 // Name: CollectiblesShopCardVariants
-// Dependencies: [19, 17, 21, 5398, 575, 9062, 9766, 7801, 9767, 9732, 8535, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 9063, 9767, 7801, 9768, 9733, 8536, 2]
 
-// Module 9765 (CollectiblesShopCardVariants)
+// Module 9766 (CollectiblesShopCardVariants)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7801 */;
-import useProductPurchaseState from "useProductPurchaseState" /* 9062 */;
-import useIsVariantColorLightDefault from "useIsVariantColorLight" /* 9766 */;
-import PlusSmallIcon2 from "PlusSmallIcon" /* 9767 */;
+import useProductPurchaseState from "useProductPurchaseState" /* 9063 */;
+import useIsVariantColorLightDefault from "useIsVariantColorLight" /* 9767 */;
+import PlusSmallIcon2 from "PlusSmallIcon" /* 9768 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -87,9 +87,9 @@ const memoResult = react.memo(function CardProductVariants(product) {
   product = product.product;
   let defaultVariantIndex;
   const tmp = closure_6();
-  let obj = defaultVariantIndex(9732);
+  let obj = defaultVariantIndex(9733);
   defaultVariantIndex = obj.useDefaultVariantIndex(product);
-  const obj2 = defaultVariantIndex(8535);
+  const obj2 = defaultVariantIndex(8536);
   if (obj2.getIsVariantProduct(product)) {
     let num3 = 3;
     if (product.variants.length <= 4) {

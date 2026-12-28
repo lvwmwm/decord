@@ -1,12 +1,12 @@
-// Module ID: 19869
-// Function ID: 19870
+// Module ID: 19875
+// Function ID: 19876
 // Name: createConjureVibeyardLinkProject
-// Dependencies: [5, 8038, 7999, 1114, 4499, 11056, 11074, 572, 7986, 7994, 11044, 11050, 11076, 2]
+// Dependencies: [5, 8040, 7999, 1114, 4499, 11057, 11075, 572, 7986, 7994, 11045, 11051, 11077, 2]
 // Exports: default
 
-// Module 19869 (createConjureVibeyardLinkProject)
-import ConjureConnectionStore2 from "ConjureConnectionStore" /* 8038 */;
-import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11056 */;
+// Module 19875 (createConjureVibeyardLinkProject)
+import ConjureConnectionStore2 from "ConjureConnectionStore" /* 8040 */;
+import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11057 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
 import size from "module_2" /* 2 */;
@@ -242,7 +242,7 @@ obj = function _createConjureVibeyardLinkProject() {
                 message = undefined;
                 c5 = 1;
                 c6 = 1;
-                return { value: "formatToPlainString", done: true };
+                return { value: "formatToPlainString", done: null };
               }
             } else if (1 === tmp4) {
               if (arg0 === 1) {

@@ -1,10 +1,10 @@
-// Module ID: 15578
-// Function ID: 15579
+// Module ID: 15585
+// Function ID: 15586
 // Name: compareChannelsByScoreAndPosition
 // Dependencies: [5250, 1071, 2]
 // Exports: default
 
-// Module 15578 (compareChannelsByScoreAndPosition)
+// Module 15585 (compareChannelsByScoreAndPosition)
 import Constants from "Constants" /* 1071 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;

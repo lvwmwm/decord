@@ -1,10 +1,10 @@
-// Module ID: 17973
-// Function ID: 17974
+// Module ID: 17981
+// Function ID: 17982
 // Name: DisplayNameStylesGummyColorPickerSheet
-// Dependencies: [32, 19, 17, 1401, 17974, 1071, 21, 1400, 5398, 575, 10672, 1403, 17975, 558, 5836, 17976, 1259, 5834, 7818, 17970, 5939, 1114, 17979, 17153, 2]
+// Dependencies: [32, 19, 17, 1401, 17982, 1071, 21, 1400, 5398, 575, 10673, 1403, 17983, 558, 5836, 17984, 1259, 5834, 7818, 17978, 5939, 1114, 17987, 17161, 2]
 // Exports: default
 
-// Module 17973 (DisplayNameStylesGummyColorPickerSheet)
+// Module 17981 (DisplayNameStylesGummyColorPickerSheet)
 import shallowEqual from "shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,9 +13,9 @@ import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1401 */;
 import DisplayNameEffect from "DisplayNameEffect" /* 1403 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import HapticUtils from "HapticUtils" /* 5836 */;
-import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10672 */;
-import DisplayNameStylesColorPickerConstants from "DisplayNameStylesColorPickerConstants" /* 17974 */;
-import showGummyCustomColorSheetDefault from "showGummyCustomColorSheet" /* 17976 */;
+import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10673 */;
+import DisplayNameStylesColorPickerConstants from "DisplayNameStylesColorPickerConstants" /* 17982 */;
+import showGummyCustomColorSheetDefault from "showGummyCustomColorSheet" /* 17984 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -94,7 +94,7 @@ export default function DisplayNameStylesGummyColorPickerSheet(arg0) {
   }), 2);
   colors = tmp6[0];
   let closure_5 = tmp6[1];
-  const tmp8 = onSelectColors(17975);
+  const tmp8 = onSelectColors(17983);
   const tmp8Result = tmp8(DisplayNameEffect.DisplayNameEffect.GUMMY);
   const findIndexResult = tmp8Result.findIndex((colors) => {
     colors = colors.colors;
@@ -154,7 +154,7 @@ export default function DisplayNameStylesGummyColorPickerSheet(arg0) {
   const BottomSheet = Sheet_BottomSheet.BottomSheet;
   obj4 = { title: displayNameStylesEffectConfig.name, trailing: closure_9(Button, obj5) };
   obj5 = { variant: "primary", size: "sm", text: intl.string(intl3.t.XqMe3N), onPress: callback2 };
-  tmp7Result = onSelectColors(17970);
+  tmp7Result = onSelectColors(17978);
   Button = components_Button_Button.Button;
   intl = intl3.intl;
   const obj7 = { style: items2, children: items3 };
@@ -162,7 +162,7 @@ export default function DisplayNameStylesGummyColorPickerSheet(arg0) {
   obj6 = { style: tmp.body, children: items4 };
   ({ sheetContentColumn: arr5[0], optionContainer: arr5[1] } = tmp);
   let tmp21;
-  const tmp7Result2 = onSelectColors(17979);
+  const tmp7Result2 = onSelectColors(17987);
   if (colors.length > 0 && findIndexResult < 0) {
     tmp21 = colors;
   }

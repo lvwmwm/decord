@@ -1,12 +1,12 @@
-// Module ID: 20521
-// Function ID: 20522
+// Module ID: 20526
+// Function ID: 20527
 // Name: VoicePanelGridAlignmentSentry
-// Dependencies: [717, 5, 32, 19, 5578, 5594, 12117, 5592, 12116, 12119, 1662, 1715, 12122, 1245, 2]
+// Dependencies: [717, 5, 32, 19, 5578, 5594, 12119, 5592, 12118, 12121, 1662, 1715, 12124, 1245, 2]
 // Exports: useVoicePanelGridAlignmentCardRef, useVoicePanelGridAlignmentSentry
 
-// Module 20521 (VoicePanelGridAlignmentSentry)
+// Module 20526 (VoicePanelGridAlignmentSentry)
 import CallConstants from "CallConstants" /* 5592 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12117 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12119 */;
 import _toArray from "_toArray" /* 717 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

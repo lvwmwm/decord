@@ -1,10 +1,10 @@
-// Module ID: 9191
-// Function ID: 9192
+// Module ID: 9192
+// Function ID: 9193
 // Name: WaterwheelsDiscoverContentTypesExperiment
 // Dependencies: [1088, 1456, 2]
 // Exports: getDiscoverAnnouncementEnabled, trackDiscoverAnnouncementExposure
 
-// Module 9191 (WaterwheelsDiscoverContentTypesExperiment)
+// Module 9192 (WaterwheelsDiscoverContentTypesExperiment)
 import DurationsDefault from "Durations" /* 1088 */;
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;

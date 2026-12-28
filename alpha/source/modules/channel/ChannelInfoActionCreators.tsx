@@ -1,13 +1,13 @@
-// Module ID: 12319
-// Function ID: 12320
+// Module ID: 12321
+// Function ID: 12322
 // Name: ChannelInfoActionCreators
-// Dependencies: [5980, 9994, 572, 2]
+// Dependencies: [5980, 9995, 572, 2]
 // Exports: fetchChannelInfo
 
-// Module 12319 (ChannelInfoActionCreators)
+// Module 12321 (ChannelInfoActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
-import ChannelStatusStore from "ChannelStatusStore" /* 9994 */;
+import ChannelStatusStore from "ChannelStatusStore" /* 9995 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/channel/ChannelInfoActionCreators.tsx");

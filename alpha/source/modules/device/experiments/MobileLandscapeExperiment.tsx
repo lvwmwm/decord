@@ -1,10 +1,10 @@
-// Module ID: 21486
-// Function ID: 21487
+// Module ID: 21492
+// Function ID: 21493
 // Name: MobileLandscapeExperiment
 // Dependencies: [1456, 2]
 // Exports: getIsMobileLandscapeEnabled
 
-// Module 21486 (MobileLandscapeExperiment)
+// Module 21492 (MobileLandscapeExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

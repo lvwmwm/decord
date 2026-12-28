@@ -1,10 +1,10 @@
-// Module ID: 17034
-// Function ID: 17035
+// Module ID: 17042
+// Function ID: 17043
 // Name: useCollectiblesPurchasesLoadFailedToast
 // Dependencies: [19, 6115, 2]
 // Exports: default
 
-// Module 17034 (useCollectiblesPurchasesLoadFailedToast)
+// Module 17042 (useCollectiblesPurchasesLoadFailedToast)
 import ToastUtils from "ToastUtils" /* 6115 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

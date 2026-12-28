@@ -1,9 +1,9 @@
-// Module ID: 10008
-// Function ID: 10009
+// Module ID: 10009
+// Function ID: 10010
 // Name: GuildBasicChannels
-// Dependencies: [32, 5, 5980, 5253, 502, 5250, 5311, 5305, 5262, 5330, 5251, 3, 5277, 10009, 11, 5318, 5335, 1083, 5339, 2]
+// Dependencies: [32, 5, 5980, 5253, 502, 5250, 5311, 5305, 5262, 5330, 5251, 3, 5277, 10010, 11, 5318, 5335, 1083, 5339, 2]
 
-// Module 10008 (GuildBasicChannels)
+// Module 10009 (GuildBasicChannels)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
@@ -620,7 +620,7 @@ class GuildBasicChannels {
                               closure_1 = closure_3;
                               closure_2_16.warn("couldn't optimstically write basic_channel:", closure_1);
                               c6 = 3;
-                              return { value: { v: "useEffect" }, done: true };
+                              return { value: { v: "isArray" }, done: true };
                             } else if (2 === c5) {
                               if (arg0 === 1) {
                                 c6 = 3;

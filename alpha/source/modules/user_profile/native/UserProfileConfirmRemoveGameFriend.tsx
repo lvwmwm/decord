@@ -1,12 +1,12 @@
-// Module ID: 14075
-// Function ID: 14076
+// Module ID: 14077
+// Function ID: 14078
 // Name: UserProfileConfirmRemoveGameFriend
-// Dependencies: [19, 21, 9096, 10824, 5851, 1114, 5851, 2]
+// Dependencies: [19, 21, 9097, 10825, 5851, 1114, 5851, 2]
 // Exports: default
 
-// Module 14075 (UserProfileConfirmRemoveGameFriend)
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9096 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10824 */;
+// Module 14077 (UserProfileConfirmRemoveGameFriend)
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9097 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10825 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

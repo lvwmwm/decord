@@ -1,10 +1,10 @@
-// Module ID: 11024
-// Function ID: 11025
+// Module ID: 11025
+// Function ID: 11026
 // Name: conjureRemixConnection
 // Dependencies: [32, 5, 572, 7996, 1484, 1485, 7995, 2]
 // Exports: acceptRemix, sendRetryRemix
 
-// Module 11024 (conjureRemixConnection)
+// Module 11025 (conjureRemixConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import conjureProjectSockets from "conjureProjectSockets" /* 7995 */;
 import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7996 */;
@@ -69,7 +69,7 @@ let obj = function _acceptRemix() {
               let c9;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === tmp4) {
             if (arg0 === 1) {
@@ -348,7 +348,7 @@ obj = {
   remix_state(pending, projectId) {
     projectId = projectId.projectId;
     obj = DispatcherDefault;
-    const obj2 = { type: "CONJURE_REMIX_STATE_SET", projectId, pending: pending.pending, failed: pending.failed, stage: pending.stage };
+    const obj2 = { type: "CONJURE_REMIX_STATE_SET", projectId, pending: pending.pending, failed: pending.failed, stage: pending.stage, sourceLive: pending.source_live };
     obj.dispatch(obj2);
   }
 };

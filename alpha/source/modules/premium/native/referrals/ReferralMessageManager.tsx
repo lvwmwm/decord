@@ -1,12 +1,12 @@
-// Module ID: 21405
-// Function ID: 21406
+// Module ID: 21411
+// Function ID: 21412
 // Name: ReferralMessageManager
-// Dependencies: [2188, 6221, 1087, 11, 8810, 7785, 20808, 2]
+// Dependencies: [2188, 6221, 1087, 11, 8811, 7785, 20813, 2]
 
-// Module 21405 (ReferralMessageManager)
+// Module 21411 (ReferralMessageManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
-import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20808 */;
+import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20813 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
 import UserOfferStore from "UserOfferStore" /* 6221 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
@@ -14,7 +14,7 @@ import size from "module_2" /* 2 */;
 
 let tmp;
 let tmp3;
-const UserOfferActionCreators = tmp(8810);
+const UserOfferActionCreators = tmp(8811);
 function handleReferralMessages(type) {
   if (type.type === MessageTypes.MessageTypes.PREMIUM_REFERRAL) {
     if (null != type.content) {

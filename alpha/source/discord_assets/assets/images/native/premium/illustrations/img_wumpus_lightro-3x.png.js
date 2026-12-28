@@ -1,8 +1,8 @@
-// Module ID: 10428
-// Function ID: 10429
+// Module ID: 10429
+// Function ID: 10430
 // Dependencies: [2]
 
-// Module 10428
+// Module 10429
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/illustrations/img_wumpus_lightro-3x.png.js");

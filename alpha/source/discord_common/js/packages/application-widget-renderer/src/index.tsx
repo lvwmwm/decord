@@ -1,15 +1,15 @@
-// Module ID: 11089
-// Function ID: 11090
-// Dependencies: [2, 11090, 11091, 11096, 11093, 11097, 11130, 11131]
+// Module ID: 11090
+// Function ID: 11091
+// Dependencies: [2, 11091, 11092, 11097, 11094, 11098, 11131, 11132]
 
-// Module 11089
-import createCompactNumberFormat from "createCompactNumberFormat" /* 11090 */;
-import conjureItemUtils from "conjureItemUtils" /* 11091 */;
-import resolvedValues from "resolvedValues" /* 11093 */;
-import resolvedDisplayField from "resolvedDisplayField" /* 11096 */;
-import schemas from "schemas" /* 11097 */;
-import types from "types" /* 11130 */;
-import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 11131 */;
+// Module 11090
+import createCompactNumberFormat from "createCompactNumberFormat" /* 11091 */;
+import conjureItemUtils from "conjureItemUtils" /* 11092 */;
+import resolvedValues from "resolvedValues" /* 11094 */;
+import resolvedDisplayField from "resolvedDisplayField" /* 11097 */;
+import schemas from "schemas" /* 11098 */;
+import types from "types" /* 11131 */;
+import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 11132 */;
 import size from "module_2" /* 2 */;
 
 const resolvedValuesFromUserApplicationIdentityProfileDefault = resolvedValuesFromUserApplicationIdentityProfile;

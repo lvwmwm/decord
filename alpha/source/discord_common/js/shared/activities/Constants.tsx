@@ -1,9 +1,9 @@
-// Module ID: 11197
-// Function ID: 11198
+// Module ID: 11198
+// Function ID: 11199
 // Name: Constants
 // Dependencies: [2]
 
-// Module 11197 (Constants)
+// Module 11198 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/activities/Constants.tsx");

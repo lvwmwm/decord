@@ -1,9 +1,9 @@
-// Module ID: 15176
-// Function ID: 15177
+// Module ID: 15184
+// Function ID: 15185
 // Name: checkpoint/CheckpointConstants
 // Dependencies: [2]
 
-// Module 15176 (checkpoint/CheckpointConstants)
+// Module 15184 (checkpoint/CheckpointConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/checkpoint/2025/CheckpointConstants.tsx");

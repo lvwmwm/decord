@@ -1,23 +1,23 @@
-// Module ID: 18135
-// Function ID: 18136
+// Module ID: 18143
+// Function ID: 18144
 // Name: AndroidMessageNotificationsSetting
-// Dependencies: [18116, 8660, 1383, 12313, 1114, 16845, 3395, 18122, 2]
+// Dependencies: [18124, 8661, 1383, 12315, 1114, 16853, 3395, 18130, 2]
 // Exports: useAndroidMessageNotificationsSettingValue, useHasAndroidMessageNotificationsSetting
 
-// Module 18135 (AndroidMessageNotificationsSetting)
+// Module 18143 (AndroidMessageNotificationsSetting)
 import intl2 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _modDef3395 from "module_3395" /* 3395 */;
-import SettingsConstants from "SettingsConstants" /* 8660 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 18122 */;
-import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 18116 */;
-import SettingBuilders_mod from "SettingBuilders" /* 12313 */;
+import SettingsConstants from "SettingsConstants" /* 8661 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 18130 */;
+import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 18124 */;
+import SettingBuilders_mod from "SettingBuilders" /* 12315 */;
 import size from "module_2" /* 2 */;
 
 let c3;
 let setAndroidMessageNotificationsEnabled;
 let tmp2;
-const notifications_NotificationSettingsUtils = tmp2(16845);
+const notifications_NotificationSettingsUtils = tmp2(16853);
 function useAndroidMessageNotificationsSettingValue() {
   let flag = _false();
   if (flag == null) {

@@ -1,32 +1,32 @@
-// Module ID: 16894
-// Function ID: 16895
+// Module ID: 16902
+// Function ID: 16903
 // Name: links
-// Dependencies: [5, 5249, 2174, 6083, 1071, 2153, 16883, 1259, 5320, 1383, 16895, 16857, 16896, 5404, 16897, 16884, 6109, 8156, 16898, 7962, 16866, 14759, 14756, 8443, 2160, 16899, 16902, 2]
+// Dependencies: [5, 5249, 2174, 6083, 1071, 2153, 16891, 1259, 5320, 1383, 16903, 16865, 16904, 5404, 16905, 16892, 6109, 8157, 16906, 7962, 16874, 14763, 14760, 8444, 2160, 16907, 16910, 2]
 
-// Module 16894 (links)
+// Module 16902 (links)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5320 */;
 import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5404 */;
 import RPCErrorDefault from "RPCError" /* 7962 */;
-import openUserSettings from "openUserSettings" /* 8443 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14756 */;
-import RPCHelpers from "RPCHelpers" /* 14759 */;
-import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 16857 */;
-import _asyncToGeneratorDefault from "_asyncToGenerator" /* 16883 */;
-import socketFrameVisibility from "socketFrameVisibility" /* 16884 */;
-import getEmbeddedActivityPopoutWindowKeyDefault from "getEmbeddedActivityPopoutWindowKey" /* 16895 */;
-import internalDeepLinks from "internalDeepLinks" /* 16896 */;
-import fetchIsLinkTrusted2 from "fetchIsLinkTrusted" /* 16897 */;
-import openActivityShareLinkModal2 from "openActivityShareLinkModal" /* 16899 */;
-import getFrameChannelIdDefault from "getFrameChannelId" /* 16902 */;
+import openUserSettings from "openUserSettings" /* 8444 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14760 */;
+import RPCHelpers from "RPCHelpers" /* 14763 */;
+import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 16865 */;
+import _asyncToGeneratorDefault from "_asyncToGenerator" /* 16891 */;
+import socketFrameVisibility from "socketFrameVisibility" /* 16892 */;
+import getEmbeddedActivityPopoutWindowKeyDefault from "getEmbeddedActivityPopoutWindowKey" /* 16903 */;
+import internalDeepLinks from "internalDeepLinks" /* 16904 */;
+import fetchIsLinkTrusted2 from "fetchIsLinkTrusted" /* 16905 */;
+import openActivityShareLinkModal2 from "openActivityShareLinkModal" /* 16907 */;
+import getFrameChannelIdDefault from "getFrameChannelId" /* 16910 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import Constants_mod from "Constants" /* 6083 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Constants_mod3 from "Constants" /* 2153 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16866 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16874 */;
 import size from "module_2" /* 2 */;
 
 let c1, currentEmbeddedActivity, getApplication;
@@ -403,9 +403,9 @@ let obj4 = {
     ({ custom_id: importDefault, message: dependencyMap, link_id: _asyncToGenerator } = socket.args);
     let tmp = socket;
     let tmp2 = dependencyMap;
-    let obj = socket(14759);
+    let obj = socket(14763);
     let result = obj.validatePostMessageTransport(socket.transport);
-    let obj2 = socket(14759);
+    let obj2 = socket(14763);
     const validateApplicationResult = obj2.validateApplication(socket.application);
     let c4 = validateApplicationResult;
     if (null == validateApplicationResult) {
@@ -417,7 +417,7 @@ let obj4 = {
     } else {
       const tmpResult = tmp(2160);
       if (tmpResult.isEmbeddedApplication(socket.application)) {
-        const tmpResult2 = tmp(16884);
+        const tmpResult2 = tmp(16892);
         const result1 = tmpResult2.validateSocketFrameVisible(socket);
         const self3 = this;
         const self4 = this;

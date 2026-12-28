@@ -1,10 +1,10 @@
-// Module ID: 16911
-// Function ID: 16912
+// Module ID: 16919
+// Function ID: 16920
 // Name: validateTransportType
 // Dependencies: [6083, 1071, 7962, 2]
 // Exports: validateTransportType
 
-// Module 16911 (validateTransportType)
+// Module 16919 (validateTransportType)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 6083 */;
 import RPCErrorDefault from "RPCError" /* 7962 */;

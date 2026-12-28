@@ -1,11 +1,11 @@
-// Module ID: 18907
-// Function ID: 18908
+// Module ID: 18915
+// Function ID: 18916
 // Name: GuildThemePreviewOverlay
-// Dependencies: [19, 21, 8278, 2]
+// Dependencies: [19, 21, 8279, 2]
 // Exports: default
 
-// Module 18907 (GuildThemePreviewOverlay)
-import inlineStyles from "inlineStyles" /* 8278 */;
+// Module 18915 (GuildThemePreviewOverlay)
+import inlineStyles from "inlineStyles" /* 8279 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 20905
-// Function ID: 20906
+// Module ID: 20910
+// Function ID: 20911
 // Name: GuildSettingsRoleSubscriptionsSection
-// Dependencies: [19, 5268, 1392, 1071, 21, 504, 7113, 1114, 7022, 6138, 11963, 20906, 18014, 7917, 2]
+// Dependencies: [19, 5268, 1392, 1071, 21, 504, 7113, 1114, 7022, 6138, 11964, 20911, 18022, 7917, 2]
 // Exports: default
 
-// Module 20905 (GuildSettingsRoleSubscriptionsSection)
+// Module 20910 (GuildSettingsRoleSubscriptionsSection)
 import get_initialized from "get initialized" /* 504 */;
 import intl6 from "intl" /* 1114 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
@@ -12,9 +12,9 @@ import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;
 import TableRow5 from "TableRow" /* 7022 */;
 import TableRowGroup2 from "TableRowGroup" /* 7113 */;
 import GuildRoleSubscriptionSettingUtils from "GuildRoleSubscriptionSettingUtils" /* 7917 */;
-import TagsIcon from "TagsIcon" /* 11963 */;
-import EmojiMoneyMouthFaceIcon from "EmojiMoneyMouthFaceIcon" /* 18014 */;
-import WalletIcon from "WalletIcon" /* 20906 */;
+import TagsIcon from "TagsIcon" /* 11964 */;
+import EmojiMoneyMouthFaceIcon from "EmojiMoneyMouthFaceIcon" /* 18022 */;
+import WalletIcon from "WalletIcon" /* 20911 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;

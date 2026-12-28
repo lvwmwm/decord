@@ -1,10 +1,10 @@
-// Module ID: 15258
-// Function ID: 15259
+// Module ID: 15266
+// Function ID: 15267
 // Name: NameplateProductPreview
-// Dependencies: [19, 17, 5399, 21, 5398, 575, 8908, 2118, 1114, 5925, 5952, 8926, 8907, 8909, 504, 5598, 6712, 10669, 10670, 1189, 10876, 7022, 2]
+// Dependencies: [19, 17, 5399, 21, 5398, 575, 8909, 2118, 1114, 5925, 5952, 8927, 8908, 8910, 504, 5598, 6712, 10670, 10671, 1189, 10877, 7022, 2]
 // Exports: default
 
-// Module 15258 (NameplateProductPreview)
+// Module 15266 (NameplateProductPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -12,7 +12,7 @@ import native from "native" /* 1189 */;
 import utils from "utils" /* 2118 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
 import TableRow2 from "TableRow" /* 7022 */;
-import useShopProductItems from "useShopProductItems" /* 8908 */;
+import useShopProductItems from "useShopProductItems" /* 8909 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import Fragment from "Fragment" /* 21 */;
@@ -62,7 +62,7 @@ function NameplateUser(arg0) {
   }
   const items1 = [currentUser, tmp5Result, stateFromStores];
   const icon = react.useMemo(() => {
-    const obj = { user: currentUser, guildId: "Array", size: native.AvatarSizes.NORMAL, avatarDecoration, animate: !stateFromStores, autoStatusCutout: "1f3fb", "aria-hidden": "handshake_tone2" };
+    const obj = { user: currentUser, guildId: "Array", size: native.AvatarSizes.NORMAL, avatarDecoration, animate: !stateFromStores, autoStatusCutout: "user", "aria-hidden": null };
     const Avatar = native.Avatar;
     return metroRequire(Avatar, obj);
   }, items1);

@@ -1,20 +1,20 @@
-// Module ID: 14805
-// Function ID: 14806
+// Module ID: 14809
+// Function ID: 14810
 // Name: GlobalStageChannelStatus
-// Dependencies: [5, 32, 19, 17, 5835, 5254, 1071, 21, 5398, 575, 6022, 1114, 504, 5934, 13837, 8420, 14797, 6248, 8209, 6062, 8185, 8180, 1189, 5925, 14806, 5940, 5939, 12075, 10161, 6214, 5420, 10136, 6920, 2]
+// Dependencies: [5, 32, 19, 17, 5835, 5254, 1071, 21, 5398, 575, 6022, 1114, 504, 5934, 13839, 8421, 14801, 6248, 8210, 6062, 8186, 8181, 1189, 5925, 14810, 5940, 5939, 12076, 10162, 6214, 5420, 10137, 6920, 2]
 // Exports: default
 
-// Module 14805 (GlobalStageChannelStatus)
+// Module 14809 (GlobalStageChannelStatus)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
 import useMountEffectDefault from "useMountEffect" /* 5934 */;
 import useChannelNameDefault from "useChannelName" /* 6022 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 8185 */;
-import StatusBarDefault from "StatusBar" /* 10136 */;
-import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 12075 */;
-import PushNotificationDefault from "PushNotification" /* 13837 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 8186 */;
+import StatusBarDefault from "StatusBar" /* 10137 */;
+import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 12076 */;
+import PushNotificationDefault from "PushNotification" /* 13839 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -175,20 +175,20 @@ class StageChannelRaiseHandAck {
     [tmp10, c3] = _slicedToArray(react.useState(false), 2);
     const tmp9 = _slicedToArray(react.useState(false), 2);
     let id1;
-    const useStageBlockedUsersCount = channel(8420).useStageBlockedUsersCount;
-    const tmp11 = channel(8420);
+    const useStageBlockedUsersCount = channel(8421).useStageBlockedUsersCount;
+    const tmp11 = channel(8421);
     if (channel != null) {
       id1 = channel.id;
     }
     const stageBlockedUsersCount = useStageBlockedUsersCount(id1);
     let id2;
-    const useStageIgnoredUsersCount = tmp6(8420).useStageIgnoredUsersCount;
-    channel(8420);
+    const useStageIgnoredUsersCount = tmp6(8421).useStageIgnoredUsersCount;
+    channel(8421);
     if (channel != null) {
       id2 = channel.id;
     }
     const stageIgnoredUsersCount = useStageIgnoredUsersCount(id2);
-    channel(14797);
+    channel(14801);
     if (channel != null) {
       const id = channel.id;
     }
@@ -206,7 +206,7 @@ class StageChannelRaiseHandAck {
       items3 = [closure_10(View, obj4), , ];
       if (stageBlockedUsersCount > 0) {
         const obj6 = { style: tmp.row, children: closure_10(Text, obj7) };
-        obj7 = { variant: "body-xs/medium", color: "text-overlay-light", children: tmp2(14806)(stageBlockedUsersCount, stageIgnoredUsersCount) };
+        obj7 = { variant: "body-xs/medium", color: "text-overlay-light", children: tmp2(14810)(stageBlockedUsersCount, stageIgnoredUsersCount) };
         Text = tmp6(5925).Text;
         tmp22Result = tmp22(tmp21, obj6);
       } else {
@@ -291,7 +291,7 @@ export default function GlobalStageChannelStatus(arg0) {
     stringResult = intl.string(id(1114).t["/YzI63"]);
   }
   const tmp7 = useIsInvitedToSpeakDefault();
-  let invitedHeaderText = tmp3(10161)(id);
+  let invitedHeaderText = tmp3(10162)(id);
   const items = [StageInstanceStore];
   const items1 = [id];
   const obj = id(504);

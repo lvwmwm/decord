@@ -1,9 +1,9 @@
-// Module ID: 11132
-// Function ID: 11133
+// Module ID: 11133
+// Function ID: 11134
 // Name: ProfileDataDynamicType
 // Dependencies: [2]
 
-// Module 11132 (ProfileDataDynamicType)
+// Module 11133 (ProfileDataDynamicType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ProfileDataDynamicType.tsx");

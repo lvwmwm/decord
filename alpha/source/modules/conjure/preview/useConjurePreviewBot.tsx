@@ -1,22 +1,22 @@
-// Module ID: 19514
-// Function ID: 19515
+// Module ID: 19522
+// Function ID: 19523
 // Name: useConjurePreviewBot
-// Dependencies: [32, 5, 19, 5262, 5330, 8038, 5552, 1071, 1114, 4499, 7989, 11074, 15562, 5553, 504, 2]
+// Dependencies: [32, 5, 19, 5262, 5330, 8040, 5552, 1071, 1114, 4499, 7989, 11075, 15569, 5553, 504, 2]
 // Exports: conjurePreviewBotInstallFailedMessage, default, retryConjurePreviewBot
 
-// Module 19514 (useConjurePreviewBot)
+// Module 19522 (useConjurePreviewBot)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import conjureBotPermissions from "conjureBotPermissions" /* 7989 */;
-import useConjurePublishAction from "useConjurePublishAction" /* 11074 */;
-import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15562 */;
+import useConjurePublishAction from "useConjurePublishAction" /* 11075 */;
+import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15569 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8038 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8040 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import size from "module_2" /* 2 */;
 

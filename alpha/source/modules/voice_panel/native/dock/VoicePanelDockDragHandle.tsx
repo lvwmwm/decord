@@ -1,15 +1,15 @@
-// Module ID: 19245
-// Function ID: 19246
+// Module ID: 19253
+// Function ID: 19254
 // Name: VoicePanelDockDragHandle
-// Dependencies: [19, 12141, 21, 5398, 575, 1662, 2]
+// Dependencies: [19, 12143, 21, 5398, 575, 1662, 2]
 // Exports: default
 
-// Module 19245 (VoicePanelDockDragHandle)
+// Module 19253 (VoicePanelDockDragHandle)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import react from "react" /* 19 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12141 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12143 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 

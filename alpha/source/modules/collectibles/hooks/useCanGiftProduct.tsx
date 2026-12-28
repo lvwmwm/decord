@@ -1,15 +1,15 @@
-// Module ID: 15287
-// Function ID: 15288
+// Module ID: 15295
+// Function ID: 15296
 // Name: useCanGiftProduct
-// Dependencies: [8926, 8536, 8535, 2183, 2121, 2196, 2]
+// Dependencies: [8927, 8537, 8536, 2183, 2121, 2196, 2]
 // Exports: useCanGiftProduct
 
-// Module 15287 (useCanGiftProduct)
+// Module 15295 (useCanGiftProduct)
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
 import BillingPlatformUtils from "BillingPlatformUtils" /* 2196 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8535 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8536 */;
-import useCurrentUser from "useCurrentUser" /* 8926 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8536 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8537 */;
+import useCurrentUser from "useCurrentUser" /* 8927 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/collectibles/hooks/useCanGiftProduct.tsx");

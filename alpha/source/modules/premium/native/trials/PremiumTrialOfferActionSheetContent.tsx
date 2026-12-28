@@ -1,9 +1,9 @@
-// Module ID: 18341
-// Function ID: 18342
+// Module ID: 18349
+// Function ID: 18350
 // Name: PremiumTrialOfferActionSheetContent
-// Dependencies: [19, 17, 1394, 21, 5398, 11261, 1114, 15535, 6964, 6737, 2183, 18342, 5925, 18346, 5939, 8918, 575, 2]
+// Dependencies: [19, 17, 1394, 21, 5398, 11262, 1114, 15543, 6964, 6737, 2183, 18350, 5925, 18354, 5939, 8919, 575, 2]
 
-// Module 18341 (PremiumTrialOfferActionSheetContent)
+// Module 18349 (PremiumTrialOfferActionSheetContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1114 */;
@@ -12,10 +12,10 @@ import PremiumUtils from "PremiumUtils" /* 2183 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6737 */;
 import FolderIcon from "FolderIcon" /* 6964 */;
-import UserIcon from "UserIcon" /* 11261 */;
-import ChatSmileIcon from "ChatSmileIcon" /* 15535 */;
-import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 18342 */;
-import PremiumPerksListDefault from "PremiumPerksList" /* 18346 */;
+import UserIcon from "UserIcon" /* 11262 */;
+import ChatSmileIcon from "ChatSmileIcon" /* 15543 */;
+import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 18350 */;
+import PremiumPerksListDefault from "PremiumPerksList" /* 18354 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -109,7 +109,7 @@ const memoResult = react.memo(function PremiumTrialOfferActionSheetContent(onCon
   Button = tmp3(5939).Button;
   intl9 = tmp3(1114).intl;
   obj12 = { size: "md", color: nativeDefault.unsafe_rawColors.WHITE };
-  NitroWheelIcon = tmp3(8918).NitroWheelIcon;
+  NitroWheelIcon = tmp3(8919).NitroWheelIcon;
   items1[3] = hasOwnProperty(View, obj10);
   return tmp6(View, obj7);
 });

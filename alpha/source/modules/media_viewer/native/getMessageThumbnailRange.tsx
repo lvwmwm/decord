@@ -1,10 +1,10 @@
-// Module ID: 9138
-// Function ID: 9139
+// Module ID: 9139
+// Function ID: 9140
 // Name: getMessageThumbnailRange
 // Dependencies: [2]
 // Exports: getMessageThumbnailRange
 
-// Module 9138 (getMessageThumbnailRange)
+// Module 9139 (getMessageThumbnailRange)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_viewer/native/getMessageThumbnailRange.tsx");

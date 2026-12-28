@@ -1,10 +1,10 @@
-// Module ID: 9915
-// Function ID: 9916
+// Module ID: 9916
+// Function ID: 9917
 // Name: AdDecisionUtils
 // Dependencies: [1088, 6278, 2]
 // Exports: getDeliveredAdCreativeId, getDeliveredBounty, getDeliveredPlayable, getDeliveredQuestId, isAdDecisionValid, questAdDecisionFromAdDecision, resolveResponseTtl
 
-// Module 9915 (AdDecisionUtils)
+// Module 9916 (AdDecisionUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import AdCreativeType from "AdCreativeType" /* 6278 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 15703
-// Function ID: 15704
+// Module ID: 15710
+// Function ID: 15711
 // Name: SteamContactSyncConnection
 // Dependencies: [5, 32, 502, 1071, 510, 2]
 // Exports: getLinkedSteamContactSyncConnectionIds, getSteamContactSyncLinkEpoch, hasAppliedSteamContactSyncSettings, hasConfirmedSteamContactSyncConnection, hasDisconnectedSteamContactSyncConnection, hasLinkedSteamContactSyncConnection, registerSteamContactSyncConnection, setSteamContactSyncConnectionLinked, setSteamContactSyncSettingsApplied, takeSteamContactSyncConnection
 
-// Module 15703 (SteamContactSyncConnection)
+// Module 15710 (SteamContactSyncConnection)
 import Storage7 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -15,7 +15,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require, set;
 
-const f112167 = (userId) => {
+const f112269 = (userId) => {
   let tmp = null != userId && typeof userId.userId === "string" && userId.userId.length > 0 && typeof userId.issuedAt === "number";
   if (tmp) {
     const issuedAt = userId.issuedAt;
@@ -211,7 +211,7 @@ export function hasDisconnectedSteamContactSyncConnection(userId) {
     value = Storage.get(steamContactSyncDisconnectedConnections);
     const _Array = Array;
     if (Array.isArray(value)) {
-      found = value.filter(f112167);
+      found = value.filter(f112269);
     } else {
       found = [];
     }
@@ -242,7 +242,7 @@ export function setSteamContactSyncConnectionLinked(userId, arg1) {
   const Storage = Storage7.Storage;
   value = Storage.get(steamContactSyncDisconnectedConnections);
   if (Array.isArray(value)) {
-    found = value.filter(f112167);
+    found = value.filter(f112269);
   } else {
     found = [];
   }

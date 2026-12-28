@@ -1,10 +1,10 @@
-// Module ID: 13367
-// Function ID: 13368
+// Module ID: 13369
+// Function ID: 13370
 // Name: TextWritingAnimation
-// Dependencies: [32, 19, 17, 5399, 21, 5398, 13166, 504, 13348, 2]
+// Dependencies: [32, 19, 17, 5399, 21, 5398, 13168, 504, 13350, 2]
 // Exports: default
 
-// Module 13367 (TextWritingAnimation)
+// Module 13369 (TextWritingAnimation)
 import react_native from "react-native" /* 17 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

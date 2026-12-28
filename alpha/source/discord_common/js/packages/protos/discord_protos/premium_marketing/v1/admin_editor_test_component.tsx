@@ -1,16 +1,16 @@
-// Module ID: 9860
-// Function ID: 9861
+// Module ID: 9861
+// Function ID: 9862
 // Name: admin_editor_test_component
-// Dependencies: [32, 1199, 9837, 9841, 9838, 9839, 9847, 9842, 2]
+// Dependencies: [32, 1199, 9838, 9842, 9839, 9840, 9848, 9843, 2]
 
-// Module 9860 (admin_editor_test_component)
+// Module 9861 (admin_editor_test_component)
 import _mod1199 from "module_1199" /* 1199 */;
-import localized_string from "localized_string" /* 9837 */;
-import help_article from "help_article" /* 9838 */;
-import cta_button from "cta_button" /* 9839 */;
-import theme_aware_asset from "theme_aware_asset" /* 9841 */;
-import tab_gradient_colors from "tab_gradient_colors" /* 9842 */;
-import gradient from "gradient" /* 9847 */;
+import localized_string from "localized_string" /* 9838 */;
+import help_article from "help_article" /* 9839 */;
+import cta_button from "cta_button" /* 9840 */;
+import theme_aware_asset from "theme_aware_asset" /* 9842 */;
+import tab_gradient_colors from "tab_gradient_colors" /* 9843 */;
+import gradient from "gradient" /* 9848 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

@@ -1,18 +1,18 @@
-// Module ID: 8841
-// Function ID: 8842
+// Module ID: 8842
+// Function ID: 8843
 // Name: GuildSpaceLeaderboardSystemMessage
-// Dependencies: [5250, 1392, 5398, 575, 5319, 8638, 6021, 8646, 1114, 8648, 8622, 8842, 8650, 2]
+// Dependencies: [5250, 1392, 5398, 575, 5319, 8639, 6021, 8647, 1114, 8649, 8623, 8843, 8651, 2]
 // Exports: createGuildSpaceLeaderboardSystemMessage
 
-// Module 8841 (GuildSpaceLeaderboardSystemMessage)
+// Module 8842 (GuildSpaceLeaderboardSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5319 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8622 */;
-import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 8638 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8646 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8648 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8842 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8623 */;
+import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 8639 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8647 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8649 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8843 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import UserStore from "UserStore" /* 1392 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -123,7 +123,7 @@ export function createGuildSpaceLeaderboardSystemMessage(theme) {
           }
           const obj5 = { content: formatToParts(message2, obj2), iconUrl: tmpResult10.getAssetUriForEmbed(AssetRegistryDefault), iconTintColor: tmp16.iconTintColor };
           tmpResult10 = renderer_EmbedUtils;
-          const merged1 = Object.assign(tmp26(8650)(theme));
+          const merged1 = Object.assign(tmp26(8651)(theme));
           return obj5;
         }
       }

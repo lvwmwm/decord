@@ -1,10 +1,10 @@
-// Module ID: 17090
-// Function ID: 17091
+// Module ID: 17098
+// Function ID: 17099
 // Name: CustomizeBadgesSheet
-// Dependencies: [19, 17, 8901, 1392, 9097, 1071, 7819, 1394, 21, 5398, 575, 5836, 10251, 17091, 10250, 1114, 7151, 7149, 6138, 7024, 14399, 5925, 14401, 9364, 7510, 1662, 5951, 6861, 16398, 1715, 10252, 15435, 7189, 5407, 1637, 504, 2183, 7834, 7861, 7821, 10451, 10327, 9096, 1259, 17027, 6116, 7818, 17092, 6867, 7817, 7161, 2]
+// Dependencies: [19, 17, 8902, 1392, 9098, 1071, 7819, 1394, 21, 5398, 575, 5836, 10252, 17099, 10251, 1114, 7151, 7149, 6138, 7024, 14403, 5925, 14405, 9365, 7510, 1662, 5951, 6861, 16406, 1715, 10253, 15443, 7189, 5407, 1637, 504, 2183, 7834, 7861, 7821, 10452, 10328, 9097, 1259, 17035, 6116, 7818, 17100, 6867, 7817, 7161, 2]
 // Exports: default
 
-// Module 17090 (CustomizeBadgesSheet)
+// Module 17098 (CustomizeBadgesSheet)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -21,23 +21,23 @@ import timingPresets from "timingPresets" /* 6861 */;
 import Card_Card from "Card/Card" /* 7024 */;
 import EyeSlashIcon2 from "EyeSlashIcon" /* 7149 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7819 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9096 */;
-import native from "native" /* 9364 */;
-import ContextMenu2 from "ContextMenu" /* 10250 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 10251 */;
-import ContextMenuState from "ContextMenuState" /* 10252 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10327 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10451 */;
-import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 14399 */;
-import BadgeUtils from "BadgeUtils" /* 14401 */;
-import useReorderAutoScroll from "useReorderAutoScroll" /* 15435 */;
-import PendingBadgeSettings from "PendingBadgeSettings" /* 16398 */;
-import BadgeGrid from "BadgeGrid" /* 17091 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9097 */;
+import native from "native" /* 9365 */;
+import ContextMenu2 from "ContextMenu" /* 10251 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 10252 */;
+import ContextMenuState from "ContextMenuState" /* 10253 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10328 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10452 */;
+import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 14403 */;
+import BadgeUtils from "BadgeUtils" /* 14405 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 15443 */;
+import PendingBadgeSettings from "PendingBadgeSettings" /* 16406 */;
+import BadgeGrid from "BadgeGrid" /* 17099 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8901 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8902 */;
 import UserStore from "UserStore" /* 1392 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9097 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9098 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -98,7 +98,7 @@ function BadgeVisibilityMenu(badge) {
   }
   const obj2 = { items, align: str, disableGesture: true, triggerOnLongPress: true, children };
   items = [obj];
-  const result = index % tmp2(17091).BADGE_GRID_COLUMNS;
+  const result = index % tmp2(17099).BADGE_GRID_COLUMNS;
   str = "right";
   if (0 !== result) {
     let str2 = "above";

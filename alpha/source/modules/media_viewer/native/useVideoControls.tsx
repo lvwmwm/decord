@@ -1,14 +1,14 @@
-// Module ID: 9108
-// Function ID: 9109
+// Module ID: 9109
+// Function ID: 9110
 // Name: useVideoControls
-// Dependencies: [32, 19, 5399, 21, 560, 1266, 9109, 5398, 504, 9110, 6066, 9111, 9106, 9118, 2]
+// Dependencies: [32, 19, 5399, 21, 560, 1266, 9110, 5398, 504, 9111, 6066, 9112, 9107, 9119, 2]
 // Exports: default, initVideoStateStore, setMuted, setPausedState, setVideoStateControls, toggleMuted, tryPauseCurrentVideo, unpauseCurrentVideoIfNeeded
 
-// Module 9108 (useVideoControls)
+// Module 9109 (useVideoControls)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 1266 */;
-import useMediaViewerSources from "useMediaViewerSources" /* 9106 */;
-import MediaPlayerMuteManager from "MediaPlayerMuteManager" /* 9109 */;
+import useMediaViewerSources from "useMediaViewerSources" /* 9107 */;
+import MediaPlayerMuteManager from "MediaPlayerMuteManager" /* 9110 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -21,7 +21,7 @@ let _require, importDefault;
 
 let _slicedToArray = _slicedToArray_mod;
 const jsx = Fragment.jsx;
-const useVideoStateStore = module_560.create(() => ({ controls: "formatToPlainString", paused: true }));
+const useVideoStateStore = module_560.create(() => ({ controls: "formatToPlainString", paused: null }));
 let closure_8 = createStyles.createStyles({ slider: { marginBottom: 8 } });
 let result = size.fileFinishedImporting("modules/media_viewer/native/useVideoControls.tsx");
 
@@ -82,7 +82,7 @@ export function initVideoStateStore() {
   let state;
   const obj = react_native;
   obj.batchUpdates(() => {
-    state.setState({ controls: "formatToPlainString", paused: true });
+    state.setState({ controls: "formatToPlainString", paused: null });
   });
 }
 export function setMuted(isMuted) {

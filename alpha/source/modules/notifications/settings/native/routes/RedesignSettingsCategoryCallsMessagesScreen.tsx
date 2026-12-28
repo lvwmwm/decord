@@ -1,13 +1,13 @@
-// Module ID: 18664
-// Function ID: 18665
+// Module ID: 18672
+// Function ID: 18673
 // Name: RedesignSettingsCategoryCallsMessagesScreen
-// Dependencies: [19, 21, 12313, 18656, 18657, 2]
+// Dependencies: [19, 21, 12315, 18664, 18665, 2]
 
-// Module 18664 (RedesignSettingsCategoryCallsMessagesScreen)
+// Module 18672 (RedesignSettingsCategoryCallsMessagesScreen)
 import Fragment from "Fragment" /* 21 */;
-import SettingBuilders from "SettingBuilders" /* 12313 */;
-import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 18656 */;
-import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 18657 */;
+import SettingBuilders from "SettingBuilders" /* 12315 */;
+import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 18664 */;
+import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 18665 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

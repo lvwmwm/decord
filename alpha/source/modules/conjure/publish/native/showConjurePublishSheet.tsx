@@ -1,11 +1,11 @@
-// Module ID: 19562
-// Function ID: 19563
+// Module ID: 19578
+// Function ID: 19579
 // Name: showConjurePublishSheet
-// Dependencies: [5, 5552, 7999, 560, 19554, 11074, 5834, 19563, 2128, 19557, 12856, 8026, 5544, 11044, 19576, 1114, 4499, 2]
+// Dependencies: [5, 5552, 7999, 560, 19570, 11075, 5834, 19579, 2128, 19573, 12858, 8028, 5544, 11045, 19592, 1114, 4499, 2]
 // Exports: default, hasReviewableChanges
 
-// Module 19562 (showConjurePublishSheet)
-import publishConjureChanges from "publishConjureChanges" /* 19554 */;
+// Module 19578 (showConjurePublishSheet)
+import publishConjureChanges from "publishConjureChanges" /* 19570 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
@@ -15,7 +15,7 @@ import size from "module_2" /* 2 */;
 let c8, c9, closure_6;
 
 let tmp;
-const useConjurePublishAction = tmp(11074);
+const useConjurePublishAction = tmp(11075);
 function publishInProgress(c0) {
   obj = publishConjureChanges;
   let result = obj.isConjurePublishStarting(c0);
@@ -77,7 +77,7 @@ let obj = function _showConjurePublishSheet() {
             key = undefined;
             c8 = 1;
             c9 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === c8) {
           if (arg0 === 1) {

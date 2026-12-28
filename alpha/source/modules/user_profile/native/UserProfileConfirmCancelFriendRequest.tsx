@@ -1,10 +1,10 @@
-// Module ID: 14073
-// Function ID: 14074
+// Module ID: 14075
+// Function ID: 14076
 // Name: UserProfileConfirmCancelFriendRequest
 // Dependencies: [19, 21, 5851, 1114, 5851, 2]
 // Exports: default
 
-// Module 14073 (UserProfileConfirmCancelFriendRequest)
+// Module 14075 (UserProfileConfirmCancelFriendRequest)
 import intl5 from "intl" /* 1114 */;
 import AlertModal2 from "AlertModal" /* 5851 */;
 import react from "react" /* 19 */;

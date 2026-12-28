@@ -1,9 +1,9 @@
-// Module ID: 8487
-// Function ID: 8488
+// Module ID: 8488
+// Function ID: 8489
 // Name: ApplicationCommandTypes
 // Dependencies: [2]
 
-// Module 8487 (ApplicationCommandTypes)
+// Module 8488 (ApplicationCommandTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/application_commands/ApplicationCommandTypes.tsx");

@@ -1,10 +1,10 @@
-// Module ID: 8902
-// Function ID: 8903
+// Module ID: 8903
+// Function ID: 8904
 // Name: NotificationsInboxConstants
 // Dependencies: [1071, 1088, 1114, 5271, 2]
 // Exports: getFilterMap, getNotificationsInboxGuild
 
-// Module 8902 (NotificationsInboxConstants)
+// Module 8903 (NotificationsInboxConstants)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl4 from "intl" /* 1114 */;

@@ -1,18 +1,18 @@
-// Module ID: 20802
-// Function ID: 20803
+// Module ID: 20807
+// Function ID: 20808
 // Name: MessageCodedLinkManager
-// Dependencies: [32, 5, 6231, 8480, 6333, 5302, 1082, 6023, 6027, 12332, 8206, 20803, 8770, 20804, 12824, 20805, 20806, 7785, 20807, 20808, 2]
+// Dependencies: [32, 5, 6231, 8481, 6333, 5302, 1082, 6023, 6027, 12334, 8207, 20808, 8771, 20809, 12826, 20810, 20811, 7785, 20812, 20813, 2]
 
-// Module 20802 (MessageCodedLinkManager)
+// Module 20807 (MessageCodedLinkManager)
 import Constants from "Constants" /* 1082 */;
 import findCodedLinksDefault from "findCodedLinks" /* 6023 */;
 import CodedLink from "CodedLink" /* 6027 */;
-import resolveMessageInvite from "resolveMessageInvite" /* 20807 */;
-import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20808 */;
+import resolveMessageInvite from "resolveMessageInvite" /* 20812 */;
+import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20813 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GuildTemplateStore from "GuildTemplateStore" /* 6231 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8480 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8481 */;
 import MessageStore from "MessageStore" /* 6333 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
@@ -638,34 +638,34 @@ class MessageCodedLinkManager extends AutomaticLifecycleManager {
     }
   }
   setupInviteSubscriptions() {
-    const f124661 = (arg0) => {
+    const f124799 = (arg0) => {
       if (typeof updateMessageInvites === "function") {
         updateMessageInvites(arg0);
       } else if (updateMessageInvites != null) {
         updateMessageInvites.callback(arg0);
       }
-      f124669(arg0);
+      f124807(arg0);
     };
     const self = this;
     const MESSAGE_CREATE = this.actions.MESSAGE_CREATE;
-    const f124666 = (message) => MESSAGE_CREATE.updateMessageInvites(message.message);
-    const obj = { autoSubscribe: false, callback: f124661 };
+    const f124804 = (message) => MESSAGE_CREATE.updateMessageInvites(message.message);
+    const obj = { autoSubscribe: false, callback: f124799 };
     this.actions.MESSAGE_CREATE = obj;
     const MESSAGE_UPDATE = this.actions.MESSAGE_UPDATE;
-    const f124667 = (message) => MESSAGE_UPDATE.updateMessageInvites(message.message);
-    this.actions.MESSAGE_UPDATE = f124661;
+    const f124805 = (message) => MESSAGE_UPDATE.updateMessageInvites(message.message);
+    this.actions.MESSAGE_UPDATE = f124799;
     const LOAD_MESSAGES_SUCCESS = this.actions.LOAD_MESSAGES_SUCCESS;
-    const f124668 = (messages) => {
+    const f124806 = (messages) => {
       messages = messages.messages;
       return messages.forEach(LOAD_MESSAGES_SUCCESS.updateMessageInvites);
     };
-    this.actions.LOAD_MESSAGES_SUCCESS = f124661;
+    this.actions.LOAD_MESSAGES_SUCCESS = f124799;
     let closure_0 = this.actions.LOAD_MESSAGES_AROUND_SUCCESS;
-    const f124669 = (messages) => {
+    const f124807 = (messages) => {
       messages = messages.messages;
       return messages.forEach(updateMessageInvites.updateMessageInvites);
     };
-    this.actions.LOAD_MESSAGES_AROUND_SUCCESS = f124661;
+    this.actions.LOAD_MESSAGES_AROUND_SUCCESS = f124799;
     this.actions.LOCAL_MESSAGES_LOADED = {
       autoSubscribe: false,
       callback(messages) {

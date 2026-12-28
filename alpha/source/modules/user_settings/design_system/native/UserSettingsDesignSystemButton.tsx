@@ -1,30 +1,30 @@
-// Module ID: 18424
-// Function ID: 18425
+// Module ID: 18432
+// Function ID: 18433
 // Name: UserSettingsDesignSystemButton
-// Dependencies: [32, 19, 17, 1071, 1243, 21, 18425, 5939, 18426, 8275, 10949, 10986, 15977, 8625, 15979, 11353, 15978, 9523, 5398, 575, 1509, 5834, 18427, 2128, 5924, 5925, 11937, 10976, 10982, 10984, 10983, 10981, 10980, 6257, 5431, 1089, 5952, 7024, 10819, 9371, 2]
+// Dependencies: [32, 19, 17, 1071, 1243, 21, 18433, 5939, 18434, 8276, 10950, 10987, 15984, 8626, 15986, 11354, 15985, 9524, 5398, 575, 1509, 5834, 18435, 2128, 5924, 5925, 11938, 10977, 10983, 10985, 10984, 10982, 10981, 6257, 5431, 1089, 5952, 7024, 10820, 9372, 2]
 // Exports: default
 
-// Module 18424 (UserSettingsDesignSystemButton)
+// Module 18432 (UserSettingsDesignSystemButton)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import IconButton4 from "IconButton" /* 8275 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8625 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9523 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 10976 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 10980 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 10981 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 10982 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 10983 */;
-import AssetRegistryDefault9 from "AssetRegistry" /* 10984 */;
-import ImageButton2 from "ImageButton" /* 10986 */;
-import AssetRegistryDefault10 from "AssetRegistry" /* 11353 */;
-import AssetRegistryDefault11 from "AssetRegistry" /* 11937 */;
-import ToggleButton2 from "ToggleButton" /* 15977 */;
-import useToggleButtonProps from "useToggleButtonProps" /* 15978 */;
-import ToggleIconButton2 from "ToggleIconButton" /* 15979 */;
-import useDesignSystemSettingsStateDefault from "useDesignSystemSettingsState" /* 18425 */;
+import IconButton4 from "IconButton" /* 8276 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8626 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9524 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 10977 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 10981 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 10982 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 10983 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 10984 */;
+import AssetRegistryDefault9 from "AssetRegistry" /* 10985 */;
+import ImageButton2 from "ImageButton" /* 10987 */;
+import AssetRegistryDefault10 from "AssetRegistry" /* 11354 */;
+import AssetRegistryDefault11 from "AssetRegistry" /* 11938 */;
+import ToggleButton2 from "ToggleButton" /* 15984 */;
+import useToggleButtonProps from "useToggleButtonProps" /* 15985 */;
+import ToggleIconButton2 from "ToggleIconButton" /* 15986 */;
+import useDesignSystemSettingsStateDefault from "useDesignSystemSettingsState" /* 18433 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -48,8 +48,8 @@ let obj4;
 let obj5;
 let tmp;
 let unpackModuleId;
-const AssetRegistryDefault3 = tmp(10949);
-const AssetRegistryDefault12 = tmp(18426);
+const AssetRegistryDefault3 = tmp(10950);
+const AssetRegistryDefault12 = tmp(18434);
 function ExampleButton(arg0) {
   let buttonScale;
   let buttonSize;

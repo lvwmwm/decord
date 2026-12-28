@@ -1,14 +1,14 @@
-// Module ID: 17017
-// Function ID: 17018
+// Module ID: 17025
+// Function ID: 17026
 // Name: UserProfileUpsellButton
-// Dependencies: [19, 1071, 1394, 21, 5398, 7834, 6217, 1259, 5939, 10193, 1114, 8918, 2]
+// Dependencies: [19, 1071, 1394, 21, 5398, 7834, 6217, 1259, 5939, 10194, 1114, 8919, 2]
 // Exports: default
 
-// Module 17017 (UserProfileUpsellButton)
+// Module 17025 (UserProfileUpsellButton)
 import Fragment from "Fragment" /* 21 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10193 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10194 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import createStyles from "createStyles" /* 5398 */;

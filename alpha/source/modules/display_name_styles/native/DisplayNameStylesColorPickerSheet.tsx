@@ -1,22 +1,22 @@
-// Module ID: 17985
-// Function ID: 17986
+// Module ID: 17993
+// Function ID: 17994
 // Name: DisplayNameStylesColorPickerSheet
-// Dependencies: [32, 19, 17, 17974, 1071, 21, 5398, 575, 8911, 10673, 17975, 1114, 1089, 5836, 5834, 12981, 1259, 7818, 17970, 3491, 5939, 17979, 2]
+// Dependencies: [32, 19, 17, 17982, 1071, 21, 5398, 575, 8912, 10674, 17983, 1114, 1089, 5836, 5834, 12983, 1259, 7818, 17978, 3491, 5939, 17987, 2]
 // Exports: default
 
-// Module 17985 (DisplayNameStylesColorPickerSheet)
+// Module 17993 (DisplayNameStylesColorPickerSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _modDef3491 from "module_3491" /* 3491 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import HapticUtils from "HapticUtils" /* 5836 */;
-import useDisplayNameStylesEffectDefaultColorsDefault from "useDisplayNameStylesEffectDefaultColors" /* 10673 */;
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12981 */;
-import DisplayNameStylesSheetHeaderDefault from "DisplayNameStylesSheetHeader" /* 17970 */;
-import DisplayNameStylesColorPickerConstants from "DisplayNameStylesColorPickerConstants" /* 17974 */;
-import useColorPresetsWithA11yLabelsDefault from "useColorPresetsWithA11yLabels" /* 17975 */;
-import DisplayNameStylesCustomColorButtonDefault from "DisplayNameStylesCustomColorButton" /* 17979 */;
+import useDisplayNameStylesEffectDefaultColorsDefault from "useDisplayNameStylesEffectDefaultColors" /* 10674 */;
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12983 */;
+import DisplayNameStylesSheetHeaderDefault from "DisplayNameStylesSheetHeader" /* 17978 */;
+import DisplayNameStylesColorPickerConstants from "DisplayNameStylesColorPickerConstants" /* 17982 */;
+import useColorPresetsWithA11yLabelsDefault from "useColorPresetsWithA11yLabels" /* 17983 */;
+import DisplayNameStylesCustomColorButtonDefault from "DisplayNameStylesCustomColorButton" /* 17987 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -79,7 +79,7 @@ export default function DisplayNameStylesColorPickerSheet(arg0) {
   const tmp = closure_10();
   importDefault = tmp;
   let tmp3 = dependencyMap;
-  let obj = onSelectColor(8911);
+  let obj = onSelectColor(8912);
   const bottomSheetRef = obj.useBottomSheetRef().bottomSheetRef;
   const tmp5 = useDisplayNameStylesEffectDefaultColorsDefault()[selectedEffectId];
   dependencyMap = tmp5;

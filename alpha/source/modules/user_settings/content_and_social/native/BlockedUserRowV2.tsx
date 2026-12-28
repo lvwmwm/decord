@@ -1,13 +1,13 @@
-// Module ID: 17319
-// Function ID: 17320
+// Module ID: 17327
+// Function ID: 17328
 // Name: BlockedUserRowV2
-// Dependencies: [19, 1392, 21, 8196, 7834, 1114, 5977, 7022, 1189, 17320, 5939, 504, 2]
+// Dependencies: [19, 1392, 21, 8197, 7834, 1114, 5977, 7022, 1189, 17328, 5939, 504, 2]
 // Exports: default
 
-// Module 17319 (BlockedUserRowV2)
+// Module 17327 (BlockedUserRowV2)
 import Fragment from "Fragment" /* 21 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8196 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8197 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;

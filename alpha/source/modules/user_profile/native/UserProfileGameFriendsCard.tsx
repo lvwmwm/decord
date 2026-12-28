@@ -1,13 +1,13 @@
-// Module ID: 16405
-// Function ID: 16406
+// Module ID: 16413
+// Function ID: 16414
 // Name: UserProfileGameFriendsCard
-// Dependencies: [19, 21, 5398, 7840, 1114, 14081, 7886, 5925, 2]
+// Dependencies: [19, 21, 5398, 7840, 1114, 14083, 7886, 5925, 2]
 // Exports: default
 
-// Module 16405 (UserProfileGameFriendsCard)
+// Module 16413 (UserProfileGameFriendsCard)
 import Fragment from "Fragment" /* 21 */;
 import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7840 */;
-import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 14081 */;
+import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 14083 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

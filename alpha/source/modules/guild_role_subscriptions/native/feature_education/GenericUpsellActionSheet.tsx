@@ -1,10 +1,10 @@
-// Module ID: 18999
-// Function ID: 19000
+// Module ID: 19007
+// Function ID: 19008
 // Name: GenericUpsellActionSheet
-// Dependencies: [19, 17, 5245, 21, 5398, 575, 8911, 7818, 6121, 7823, 5925, 1189, 5939, 2]
+// Dependencies: [19, 17, 5245, 21, 5398, 575, 8912, 7818, 6121, 7823, 5925, 1189, 5939, 2]
 // Exports: default
 
-// Module 18999 (GenericUpsellActionSheet)
+// Module 19007 (GenericUpsellActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
@@ -44,7 +44,7 @@ export default function GenericUpsellActionSheet(markAsDismissed) {
   markAsDismissed = markAsDismissed.markAsDismissed;
   ({ imageSource, header, body, onCTAPress, cta } = markAsDismissed);
   const tmp = closure_7();
-  const obj = markAsDismissed(8911);
+  const obj = markAsDismissed(8912);
   const bottomSheetRef1 = obj.useBottomSheetRef();
   ({ bottomSheetRef, bottomSheetClose } = bottomSheetRef1);
   const obj2 = {

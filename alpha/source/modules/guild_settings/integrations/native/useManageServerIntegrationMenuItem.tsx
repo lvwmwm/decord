@@ -1,13 +1,13 @@
-// Module ID: 16246
-// Function ID: 16247
+// Module ID: 16254
+// Function ID: 16255
 // Name: useManageServerIntegrationMenuItem
-// Dependencies: [10167, 5262, 5330, 1071, 504, 1114, 5834, 9447, 2]
+// Dependencies: [10168, 5262, 5330, 1071, 504, 1114, 5834, 9448, 2]
 // Exports: default
 
-// Module 16246 (useManageServerIntegrationMenuItem)
+// Module 16254 (useManageServerIntegrationMenuItem)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9447 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10167 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10168 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import Constants from "Constants" /* 1071 */;

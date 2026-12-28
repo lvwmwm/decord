@@ -1,9 +1,9 @@
-// Module ID: 16855
-// Function ID: 16856
+// Module ID: 16863
+// Function ID: 16864
 // Name: RPCServerManager
-// Dependencies: [32, 9898, 5250, 5311, 5262, 2140, 5786, 5594, 5340, 5302, 1392, 5590, 6083, 1071, 5580, 11197, 5602, 1383, 572, 1259, 16856, 504, 1258, 14760, 16862, 14761, 7955, 6184, 16863, 16865, 7960, 14759, 9945, 2]
+// Dependencies: [32, 9899, 5250, 5311, 5262, 2140, 5786, 5594, 5340, 5302, 1392, 5590, 6083, 1071, 5580, 11198, 5602, 1383, 572, 1259, 16864, 504, 1258, 14764, 16870, 14765, 7955, 6184, 16871, 16873, 7960, 14763, 9946, 2]
 
-// Module 16855 (RPCServerManager)
+// Module 16863 (RPCServerManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -13,16 +13,16 @@ import Constants2 from "Constants" /* 5602 */;
 import Constants3 from "Constants" /* 6083 */;
 import frameDeepLinks from "frameDeepLinks" /* 6184 */;
 import transformUserDefault from "transformUser" /* 7960 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9945 */;
-import Constants4 from "Constants" /* 11197 */;
-import RPCHelpers from "RPCHelpers" /* 14759 */;
-import transformMessage from "transformMessage" /* 14760 */;
-import getRemoteIconURLDefault from "getRemoteIconURL" /* 14761 */;
-import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 16856 */;
-import useThermalState from "useThermalState" /* 16863 */;
-import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16865 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9946 */;
+import Constants4 from "Constants" /* 11198 */;
+import RPCHelpers from "RPCHelpers" /* 14763 */;
+import transformMessage from "transformMessage" /* 14764 */;
+import getRemoteIconURLDefault from "getRemoteIconURL" /* 14765 */;
+import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 16864 */;
+import useThermalState from "useThermalState" /* 16871 */;
+import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16873 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import QuestStore from "QuestStore" /* 9898 */;
+import QuestStore from "QuestStore" /* 9899 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;

@@ -1,10 +1,10 @@
-// Module ID: 17701
-// Function ID: 17702
+// Module ID: 17709
+// Function ID: 17710
 // Name: QuestDisclosureModalInner
-// Dependencies: [17, 1071, 21, 5398, 575, 5226, 10998, 1114, 9421, 11261, 8100, 17702, 5925, 10057, 7024, 2198, 5939, 2]
+// Dependencies: [17, 1071, 21, 5398, 575, 5226, 10999, 1114, 9422, 11262, 8101, 17710, 5925, 10058, 7024, 2198, 5939, 2]
 // Exports: default
 
-// Module 17701 (QuestDisclosureModalInner)
+// Module 17709 (QuestDisclosureModalInner)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5925 */;
@@ -79,7 +79,7 @@ export default function QuestDisclosureModalInner(isTargetedDisclosure) {
     const intl = tmp2(1114).intl;
     obj.text = intl.string(require("intl").t.xQSdPv);
     items1 = [obj, , ];
-    let obj2 = { icon: closure_6(tmp2(11261).UserIcon, { size: "xs" }), text: intl2.string(tmp2(1114).t.mYt7hQ) };
+    let obj2 = { icon: closure_6(tmp2(11262).UserIcon, { size: "xs" }), text: intl2.string(tmp2(1114).t.mYt7hQ) };
     intl2 = tmp2(1114).intl;
     items1[1] = obj2;
     const obj3 = { icon: closure_6(require("GameControllerIcon").GameControllerIcon, { size: "xs" }), text: intl3.string(require("intl").t.XAsWxQ) };

@@ -1,10 +1,10 @@
-// Module ID: 17229
-// Function ID: 17230
+// Module ID: 17237
+// Function ID: 17238
 // Name: AgeNoticePromoSheet
-// Dependencies: [19, 6071, 1071, 5245, 21, 5398, 575, 6052, 17230, 5834, 17228, 8209, 6062, 2198, 8443, 1114, 3751, 11007, 6121, 17231, 6257, 5939, 2]
+// Dependencies: [19, 6071, 1071, 5245, 21, 5398, 575, 6052, 17238, 5834, 17236, 8210, 6062, 2198, 8444, 1114, 3751, 11008, 6121, 17239, 6257, 5939, 2]
 // Exports: default
 
-// Module 17229 (AgeNoticePromoSheet)
+// Module 17237 (AgeNoticePromoSheet)
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import _modDef3751 from "module_3751" /* 3751 */;
@@ -12,9 +12,9 @@ import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6062 */;
 import AgeNoticeConstants from "AgeNoticeConstants" /* 6071 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8209 */;
-import openUserSettings from "openUserSettings" /* 8443 */;
-import openAgeNoticePromoSheet from "openAgeNoticePromoSheet" /* 17228 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8210 */;
+import openUserSettings from "openUserSettings" /* 8444 */;
+import openAgeNoticePromoSheet from "openAgeNoticePromoSheet" /* 17236 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -52,7 +52,7 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
   const tmp = closure_10();
   let obj = dismissOnce(6052);
   const isVerifiedTeen = obj.useIsVerifiedTeen();
-  let obj2 = dismissOnce(17230);
+  let obj2 = dismissOnce(17238);
   dismissOnce = obj2.useDismissOnce(markAsDismissed);
   const items = [dismissOnce];
   const items1 = [dismissOnce];
@@ -112,8 +112,8 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
     tmp15 = obj3;
   }
   const obj4 = { illustration: closure_8(tmp14Result, obj5), title: intl2.string(tmp14(3751).GdTVPF), description: formatResult, onDismiss: callback, actions: closure_9(ButtonGroup, obj8) };
-  const PromoSheet = tmp2(11007).PromoSheet;
-  obj5 = { source: tmp14(17231), style: tmp.illustration, resizeMode: "contain" };
+  const PromoSheet = tmp2(11008).PromoSheet;
+  obj5 = { source: tmp14(17239), style: tmp.illustration, resizeMode: "contain" };
   tmp14Result = tmp14(6121);
   intl2 = tmp2(1114).intl;
   const intl3 = tmp2(1114).intl;

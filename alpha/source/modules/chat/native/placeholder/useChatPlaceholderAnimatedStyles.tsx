@@ -1,10 +1,10 @@
-// Module ID: 14093
-// Function ID: 14094
+// Module ID: 14095
+// Function ID: 14096
 // Name: useChatPlaceholderAnimatedStyles
 // Dependencies: [5399, 1189, 504, 1662, 5951, 6861, 2]
 // Exports: default
 
-// Module 14093 (useChatPlaceholderAnimatedStyles)
+// Module 14095 (useChatPlaceholderAnimatedStyles)
 import get_initialized from "get initialized" /* 504 */;
 import native from "native" /* 1189 */;
 import _mod1662 from "module_1662" /* 1662 */;

@@ -1,10 +1,10 @@
-// Module ID: 20559
-// Function ID: 20560
+// Module ID: 20564
+// Function ID: 20565
 // Name: VoicePanelDockActionCreators
 // Dependencies: [572, 2]
 // Exports: dismissVoicePanelDockVideoPIP, dismissVoicePanelDockWatchPrompt
 
-// Module 20559 (VoicePanelDockActionCreators)
+// Module 20564 (VoicePanelDockActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

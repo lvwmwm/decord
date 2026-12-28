@@ -1,13 +1,13 @@
-// Module ID: 19477
-// Function ID: 19478
+// Module ID: 19485
+// Function ID: 19486
 // Name: HomeWelcomeMessage
-// Dependencies: [19, 17, 5262, 1392, 7936, 21, 5398, 575, 563, 9000, 9074, 12965, 8997, 5598, 5431, 1089, 9093, 1189, 15225, 5925, 6021, 9432, 2]
+// Dependencies: [19, 17, 5262, 1392, 7936, 21, 5398, 575, 563, 9001, 9075, 12967, 8998, 5598, 5431, 1089, 9094, 1189, 15233, 5925, 6021, 9433, 2]
 // Exports: default
 
-// Module 19477 (HomeWelcomeMessage)
+// Module 19485 (HomeWelcomeMessage)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8997 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8998 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;

@@ -1,18 +1,18 @@
-// Module ID: 18879
-// Function ID: 18880
+// Module ID: 18887
+// Function ID: 18888
 // Name: ChannelListStickyHeader
-// Dependencies: [19, 17, 1071, 21, 1662, 5398, 575, 18851, 5601, 1114, 18880, 15833, 18878, 9588, 7033, 5270, 5916, 10087, 5925, 9590, 1189, 7888, 18896, 13750, 18900, 18901, 2]
+// Dependencies: [19, 17, 1071, 21, 1662, 5398, 575, 18859, 5601, 1114, 18888, 15840, 18886, 9589, 7033, 5270, 5916, 10088, 5925, 9591, 1189, 7888, 18904, 13752, 18908, 18909, 2]
 // Exports: default
 
-// Module 18879 (ChannelListStickyHeader)
+// Module 18887 (ChannelListStickyHeader)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import GuildBadgeV2Default from "GuildBadgeV2" /* 9590 */;
-import openGuildActionSheetDefault from "openGuildActionSheet" /* 15833 */;
-import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18851 */;
-import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18878 */;
-import openFavoritesGuildActionSheetDefault from "openFavoritesGuildActionSheet" /* 18880 */;
-import LurkerServerPreviewJoinButtonDefault from "LurkerServerPreviewJoinButton" /* 18900 */;
+import GuildBadgeV2Default from "GuildBadgeV2" /* 9591 */;
+import openGuildActionSheetDefault from "openGuildActionSheet" /* 15840 */;
+import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18859 */;
+import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18886 */;
+import openFavoritesGuildActionSheetDefault from "openFavoritesGuildActionSheet" /* 18888 */;
+import LurkerServerPreviewJoinButtonDefault from "LurkerServerPreviewJoinButton" /* 18908 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -111,7 +111,7 @@ export default function ChannelListStickyHeader(guild) {
     }
   }, items);
   const tmp10 = useStickyServerHeaderSubtitleDefault(guild);
-  const tmp6Result = guild(9588);
+  const tmp6Result = guild(9589);
   const isDiscoverableGuildResult = tmp6Result.isDiscoverableGuild(guild);
   const tmp6Result5 = guild(7033);
   const iOSPressEffects = tmp6Result5.useIOSPressEffects(4);
@@ -150,7 +150,7 @@ export default function ChannelListStickyHeader(guild) {
   const obj4 = { style: tmp.header, children: items2 };
   if (isFavoritesGuildIdResult) {
     const obj5 = { style: tmp.headerIcon, size: "sm", color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY };
-    const StarIcon = tmp6(10087).StarIcon;
+    const StarIcon = tmp6(10088).StarIcon;
     tmp23 = closure_6(StarIcon, obj5);
   }
   items2 = [tmp23, , , ];
@@ -201,14 +201,14 @@ export default function ChannelListStickyHeader(guild) {
   items6 = [tmp16Result2, ];
   let tmp25Result5 = null;
   if (isFavoritesGuildIdResult) {
-    tmp25Result5 = tmp25(tmp6(18896).FavoritesGuildHeaderActionButton, {});
+    tmp25Result5 = tmp25(tmp6(18904).FavoritesGuildHeaderActionButton, {});
   }
   items6[1] = tmp25Result5;
   items7 = [closure_7(closure_4, obj15), , , , ];
   let tmp25Result6 = null;
   if (flag) {
     const obj16 = { guild, useButtonComponent: true, useEventsButton: true };
-    tmp25Result6 = tmp25(tmp2(13750), obj16);
+    tmp25Result6 = tmp25(tmp2(13752), obj16);
   }
   items7[1] = tmp25Result6;
   if (tmp25Result7) {
@@ -222,7 +222,7 @@ export default function ChannelListStickyHeader(guild) {
   let tmp25Result8 = null;
   if (flag3) {
     const obj20 = { targetRef: ref, guild };
-    tmp25Result8 = tmp25(tmp2(18901), obj20);
+    tmp25Result8 = tmp25(tmp2(18909), obj20);
   }
   items7[4] = tmp25Result8;
   return closure_7(closure_4, obj14);

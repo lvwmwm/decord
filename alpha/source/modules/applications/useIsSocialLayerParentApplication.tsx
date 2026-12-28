@@ -1,12 +1,12 @@
-// Module ID: 8081
-// Function ID: 8082
+// Module ID: 8082
+// Function ID: 8083
 // Name: useIsSocialLayerParentApplication
-// Dependencies: [19, 1071, 8082, 2]
+// Dependencies: [19, 1071, 8083, 2]
 // Exports: default, getIsSocialLayerParentApplication
 
-// Module 8081 (useIsSocialLayerParentApplication)
+// Module 8082 (useIsSocialLayerParentApplication)
 import Constants from "Constants" /* 1071 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 8082 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 8083 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

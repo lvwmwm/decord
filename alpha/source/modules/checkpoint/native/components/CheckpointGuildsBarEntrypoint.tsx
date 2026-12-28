@@ -1,21 +1,21 @@
-// Module ID: 19145
-// Function ID: 19146
+// Module ID: 19153
+// Function ID: 19154
 // Name: CheckpointGuildsBarEntrypoint
-// Dependencies: [19, 17, 19089, 6338, 5245, 19086, 21, 1662, 1715, 5398, 575, 19110, 5925, 1114, 3715, 5916, 19098, 13118, 13122, 5543, 19146, 11984, 5952, 15179, 2]
+// Dependencies: [19, 17, 19097, 6338, 5245, 19094, 21, 1662, 1715, 5398, 575, 19118, 5925, 1114, 3715, 5916, 19106, 13120, 13124, 5543, 19154, 11985, 5952, 15187, 2]
 
-// Module 19145 (CheckpointGuildsBarEntrypoint)
+// Module 19153 (CheckpointGuildsBarEntrypoint)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import _modDef3715 from "module_3715" /* 3715 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import CheckpointConstants from "CheckpointConstants" /* 6338 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 19086 */;
-import HomeDrawerShared from "HomeDrawerShared" /* 19110 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19146 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 19094 */;
+import HomeDrawerShared from "HomeDrawerShared" /* 19118 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19154 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 19089 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 19097 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

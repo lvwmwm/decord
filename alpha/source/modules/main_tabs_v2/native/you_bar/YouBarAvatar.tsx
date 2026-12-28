@@ -1,16 +1,16 @@
-// Module ID: 19198
-// Function ID: 19199
+// Module ID: 19206
+// Function ID: 19207
 // Name: YouBarAvatar
-// Dependencies: [5, 32, 19, 17, 5399, 7973, 1392, 17683, 1071, 21, 5398, 575, 504, 1189, 5431, 1662, 10135, 9033, 5936, 1715, 5916, 9032, 8894, 19113, 7861, 5836, 8443, 2128, 7189, 2]
+// Dependencies: [5, 32, 19, 17, 5399, 7973, 1392, 17691, 1071, 21, 5398, 575, 504, 1189, 5431, 1662, 10136, 9034, 5936, 1715, 5916, 9033, 8895, 19121, 7861, 5836, 8444, 2128, 7189, 2]
 
-// Module 19198 (YouBarAvatar)
+// Module 19206 (YouBarAvatar)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1189 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import native2 from "native" /* 5431 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
-import ClipView from "ClipView" /* 9033 */;
+import ClipView from "ClipView" /* 9034 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -18,7 +18,7 @@ import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7973 */;
 import UserStore from "UserStore" /* 1392 */;
-import YouBarConstants from "YouBarConstants" /* 17683 */;
+import YouBarConstants from "YouBarConstants" /* 17691 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -153,7 +153,7 @@ function YouBarAvatarLarge(transitionState) {
     }
     set4(diff);
   }, items2);
-  const tmp2Result15 = tmp2(10135);
+  const tmp2Result15 = tmp2(10136);
   const avatarDecoration = tmp2Result15.useAvatarDecoration(stateFromStores);
   const items3 = [AccessibilityStore];
   const items4 = [OFFLINE];
@@ -264,7 +264,7 @@ function YouBarAvatarLarge(transitionState) {
     items7[2] = animatedStyle;
     const View = tmp40(1662).View;
     let nativeCutouts;
-    const tmp40Result = OFFLINE(9033);
+    const tmp40Result = OFFLINE(9034);
     const tmp45 = closure_23;
     if (memo != null) {
       nativeCutouts = memo.nativeCutouts;
@@ -283,7 +283,7 @@ function YouBarAvatarLarge(transitionState) {
     rect = { right: closure_14 - closure_19, bottom: closure_14 - closure_19 };
     items8[1] = closure_22(Avatar, obj6);
     let mapped;
-    const tmp40Result3 = OFFLINE(9033);
+    const tmp40Result3 = OFFLINE(9034);
     if (memo != null) {
       const nativeCutouts1 = memo.nativeCutouts;
       if (nativeCutouts1 != null) {
@@ -302,14 +302,14 @@ function YouBarAvatarLarge(transitionState) {
     let tmp46Result = null != avatarDecoration;
     if (tmp46Result) {
       const obj9 = { size: tmp2Result20.getDecorationSizeForAvatarSize(size), avatarDecoration, decorationStyle: rect1, animate: stateFromStores1 && "always", cutout: getDecorationCutoutForAvatarCutout(memo, (tmp2Result24.getDecorationSizeForAvatarSize(size) - tmp5) / 2) };
-      const tmp40Result4 = OFFLINE(9032);
-      tmp2Result20 = tmp2(8894);
+      const tmp40Result4 = OFFLINE(9033);
+      tmp2Result20 = tmp2(8895);
       rect1 = { position: "absolute", top: -tmp2Result21.getDecorationSizeForAvatarSize(size) - tmp5 / 2, left: -tmp2Result22.getDecorationSizeForAvatarSize(size) - tmp5 / 2 };
-      tmp2Result21 = tmp2(8894);
-      tmp2Result22 = tmp2(8894);
-      getDecorationCutoutForAvatarCutout = tmp2(8894).getDecorationCutoutForAvatarCutout;
-      tmp2(8894);
-      tmp2Result24 = tmp2(8894);
+      tmp2Result21 = tmp2(8895);
+      tmp2Result22 = tmp2(8895);
+      getDecorationCutoutForAvatarCutout = tmp2(8895).getDecorationCutoutForAvatarCutout;
+      tmp2(8895);
+      tmp2Result24 = tmp2(8895);
       tmp46Result = tmp46(tmp40Result4, obj9, avatarDecoration.asset);
     }
     items8[3] = tmp46Result;
@@ -342,7 +342,7 @@ function YouBarAvatar(transitionState) {
   let items1 = [UserStore];
   const obj2 = transitionState(504);
   const stateFromStores = obj2.useStateFromStores(items1, () => currentUser.getCurrentUser());
-  const obj3 = transitionState(10135);
+  const obj3 = transitionState(10136);
   const avatarDecoration = obj3.useAvatarDecoration(stateFromStores);
   const tmp5 = transitionState(1662);
   const useSharedValue = tmp5.useSharedValue;

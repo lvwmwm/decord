@@ -1,10 +1,10 @@
-// Module ID: 12827
-// Function ID: 12828
+// Module ID: 12829
+// Function ID: 12830
 // Name: GameOrganizationLinkGraphic
 // Dependencies: [19, 17, 21, 5398, 575, 5924, 2]
 // Exports: default
 
-// Module 12827 (GameOrganizationLinkGraphic)
+// Module 12829 (GameOrganizationLinkGraphic)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5924 */;

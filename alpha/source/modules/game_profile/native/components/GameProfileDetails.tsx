@@ -1,10 +1,10 @@
-// Module ID: 9785
-// Function ID: 9786
+// Module ID: 9786
+// Function ID: 9787
 // Name: GameProfileDetails
-// Dependencies: [19, 17, 9185, 21, 9006, 9786, 7506, 9631, 9788, 9790, 9621, 5398, 575, 6113, 9792, 9793, 9642, 1114, 2126, 5223, 9794, 5925, 2]
+// Dependencies: [19, 17, 9186, 21, 9007, 9787, 7506, 9632, 9789, 9791, 9622, 5398, 575, 6113, 9793, 9794, 9643, 1114, 2126, 5223, 9795, 5925, 2]
 // Exports: default
 
-// Module 9785 (GameProfileDetails)
+// Module 9786 (GameProfileDetails)
 import nativeDefault from "native" /* 575 */;
 import intl13 from "intl" /* 1114 */;
 import Server from "Server" /* 2126 */;
@@ -12,14 +12,14 @@ import DateUtilsAll from "DateUtils" /* 5223 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import LinkingDefault from "Linking" /* 6113 */;
 import MobilePhoneIcon from "MobilePhoneIcon" /* 7506 */;
-import PlatformType from "PlatformType" /* 9006 */;
-import ContentInventoryConstants from "ContentInventoryConstants" /* 9185 */;
-import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9621 */;
-import XboxNeutralIcon from "XboxNeutralIcon" /* 9631 */;
-import SKUUtils from "SKUUtils" /* 9642 */;
-import ScreenIcon from "ScreenIcon" /* 9786 */;
-import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9788 */;
-import NintendoSwitchNeutralIcon from "NintendoSwitchNeutralIcon" /* 9790 */;
+import PlatformType from "PlatformType" /* 9007 */;
+import ContentInventoryConstants from "ContentInventoryConstants" /* 9186 */;
+import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9622 */;
+import XboxNeutralIcon from "XboxNeutralIcon" /* 9632 */;
+import SKUUtils from "SKUUtils" /* 9643 */;
+import ScreenIcon from "ScreenIcon" /* 9787 */;
+import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9789 */;
+import NintendoSwitchNeutralIcon from "NintendoSwitchNeutralIcon" /* 9791 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -95,9 +95,9 @@ export default function GameProfileDetails(game) {
   dependencyMap = tmp;
   let tmp2 = game;
   const tmp3 = dependencyMap;
-  obj = game(9792);
+  obj = game(9793);
   const gameProfileLinks = obj.useGameProfileLinks(game);
-  const tmp5 = trackAction(9793)(game);
+  const tmp5 = trackAction(9794)(game);
   const length = tmp5;
   let items = [, , , , , , ];
   ({ linksContainer: arr[0], platformsContainer: arr[1] } = tmp);

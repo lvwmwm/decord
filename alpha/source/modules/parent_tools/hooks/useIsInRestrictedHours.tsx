@@ -1,13 +1,13 @@
-// Module ID: 20669
-// Function ID: 20670
+// Module ID: 20674
+// Function ID: 20675
 // Name: useIsInRestrictedHours
-// Dependencies: [1392, 8518, 504, 2]
+// Dependencies: [1392, 8519, 504, 2]
 // Exports: default
 
-// Module 20669 (useIsInRestrictedHours)
+// Module 20674 (useIsInRestrictedHours)
 import get_initialized from "get initialized" /* 504 */;
 import UserStore from "UserStore" /* 1392 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8518 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8519 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/hooks/useIsInRestrictedHours.tsx");

@@ -1,12 +1,12 @@
-// Module ID: 12831
-// Function ID: 12832
+// Module ID: 12833
+// Function ID: 12834
 // Name: useConjureSharedProjectFrame
-// Dependencies: [5250, 5262, 5330, 5340, 1392, 7999, 12832, 11040, 5490, 504, 6022, 1114, 4499, 2]
+// Dependencies: [5250, 5262, 5330, 5340, 1392, 7999, 12834, 11041, 5490, 504, 6022, 1114, 4499, 2]
 // Exports: default, openConjureSharedProjectFrame, useSharedFrameDestination, useSharedFrameDestinationLabel
 
-// Module 12831 (useConjureSharedProjectFrame)
+// Module 12833 (useConjureSharedProjectFrame)
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
-import getSharedFrameDestinationDefault from "getSharedFrameDestination" /* 12832 */;
+import getSharedFrameDestinationDefault from "getSharedFrameDestination" /* 12834 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
@@ -19,7 +19,7 @@ const require = globalThis.__r;
 let _require, importDefault;
 
 let tmp;
-const openFrameDefault = tmp(11040);
+const openFrameDefault = tmp(11041);
 function areDestinationsEqual(guildId, guildId2) {
   guildId = undefined;
   if (guildId != null) {

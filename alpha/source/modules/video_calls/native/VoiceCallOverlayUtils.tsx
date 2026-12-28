@@ -1,12 +1,12 @@
-// Module ID: 10163
-// Function ID: 10164
+// Module ID: 10164
+// Function ID: 10165
 // Name: VoiceCallOverlayUtils
-// Dependencies: [10122, 572, 2]
+// Dependencies: [10123, 572, 2]
 // Exports: doesTargetPositionIntersectOtherOverlaysWorklet, setPipEnabledWhileFocusedOnActivityOrStream, updateVoiceCallOverlayLayoutState
 
-// Module 10163 (VoiceCallOverlayUtils)
+// Module 10164 (VoiceCallOverlayUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelCallConstants from "ChannelCallConstants" /* 10122 */;
+import ChannelCallConstants from "ChannelCallConstants" /* 10123 */;
 import size from "module_2" /* 2 */;
 
 let tmp3;

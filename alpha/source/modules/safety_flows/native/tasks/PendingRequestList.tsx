@@ -1,17 +1,17 @@
-// Module ID: 21455
-// Function ID: 21456
+// Module ID: 21461
+// Function ID: 21462
 // Name: PendingRequestList
-// Dependencies: [19, 17, 1392, 21, 5398, 575, 1189, 504, 21453, 21456, 1419, 5925, 1114, 3363, 7031, 2935, 9014, 17450, 15789, 6116, 5924, 21457, 12876, 17406, 2]
+// Dependencies: [19, 17, 1392, 21, 5398, 575, 1189, 504, 21459, 21462, 1419, 5925, 1114, 3363, 7031, 2935, 9015, 17458, 15796, 6116, 5924, 21463, 12878, 17414, 2]
 // Exports: default
 
-// Module 21455 (PendingRequestList)
+// Module 21461 (PendingRequestList)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import _modDef2935 from "module_2935" /* 2935 */;
 import _modDef3363 from "module_3363" /* 3363 */;
-import useRefreshLinkCodeOnExpiryDefault from "useRefreshLinkCodeOnExpiry" /* 15789 */;
-import AssetRegistryDefault from "AssetRegistry" /* 17450 */;
+import useRefreshLinkCodeOnExpiryDefault from "useRefreshLinkCodeOnExpiry" /* 15796 */;
+import AssetRegistryDefault from "AssetRegistry" /* 17458 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -99,11 +99,11 @@ class PendingRequestRow {
     if (avatar == null) {
       avatar = request.parent_avatar;
     }
-    const tmp2Result = request(21453);
+    const tmp2Result = request(21459);
     const pendingRequestResolution = tmp2Result.usePendingRequestResolution(request.parent_id);
     ({ isConnected, isResolved } = pendingRequestResolution);
     const obj2 = { style: tmp.row, children: items1 };
-    const tmp2Result2 = request(21456);
+    const tmp2Result2 = request(21462);
     const result = tmp2Result2.formatPendingRequestSentText(request.created_at);
     const obj3 = { avatarStyle: tmp.avatar, source: obj6.getUserAvatarSource(obj4), disablePlaceholder: true };
     const Avatar = tmp2(1189).Avatar;
@@ -151,7 +151,7 @@ class PendingRequestRow {
           tmp13Result6 = tmp13(closure_4, obj12);
         } else {
           const obj13 = { size: "sm", color: nativeDefault.colors.WHITE };
-          const CheckmarkLargeBoldIcon = tmp2(9014).CheckmarkLargeBoldIcon;
+          const CheckmarkLargeBoldIcon = tmp2(9015).CheckmarkLargeBoldIcon;
           tmp13Result6 = tmp13(CheckmarkLargeBoldIcon, obj13);
         }
         tmp13Result7 = tmp13(PressableOpacity, obj10);

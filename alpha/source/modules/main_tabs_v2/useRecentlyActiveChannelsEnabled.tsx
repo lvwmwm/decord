@@ -1,10 +1,10 @@
-// Module ID: 10001
-// Function ID: 10002
+// Module ID: 10002
+// Function ID: 10003
 // Name: useRecentlyActiveChannelsEnabled
 // Dependencies: [7053, 7052, 2]
 // Exports: isRecentlyActiveChannelsEnabled, useRecentlyActiveChannelsEnabled
 
-// Module 10001 (useRecentlyActiveChannelsEnabled)
+// Module 10002 (useRecentlyActiveChannelsEnabled)
 import useDesignToggleDefault from "useDesignToggle" /* 7052 */;
 import DesignTogglesStore from "DesignTogglesStore" /* 7053 */;
 import size from "module_2" /* 2 */;

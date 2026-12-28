@@ -1,11 +1,11 @@
-// Module ID: 20280
-// Function ID: 20281
+// Module ID: 20285
+// Function ID: 20286
 // Name: getPIPBottomOffsetForPIPMode
-// Dependencies: [12118, 2]
+// Dependencies: [12120, 2]
 // Exports: default
 
-// Module 20280 (getPIPBottomOffsetForPIPMode)
-import MorphablePanelConstants from "MorphablePanelConstants" /* 12118 */;
+// Module 20285 (getPIPBottomOffsetForPIPMode)
+import MorphablePanelConstants from "MorphablePanelConstants" /* 12120 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;

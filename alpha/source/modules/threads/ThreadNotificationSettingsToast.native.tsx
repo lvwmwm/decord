@@ -1,9 +1,9 @@
-// Module ID: 8490
-// Function ID: 8491
+// Module ID: 8491
+// Function ID: 8492
 // Name: ThreadNotificationSettingsToast
 // Dependencies: [6116, 2]
 
-// Module 8490 (ThreadNotificationSettingsToast)
+// Module 8491 (ThreadNotificationSettingsToast)
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
 import size from "module_2" /* 2 */;
 

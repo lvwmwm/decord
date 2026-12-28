@@ -1,13 +1,13 @@
-// Module ID: 15274
-// Function ID: 15275
+// Module ID: 15282
+// Function ID: 15283
 // Name: useShopGiftIconMarketing
-// Dependencies: [10619, 9834, 2162, 2]
+// Dependencies: [10620, 9835, 2162, 2]
 // Exports: useShopGiftIconMarketing
 
-// Module 15274 (useShopGiftIconMarketing)
+// Module 15282 (useShopGiftIconMarketing)
 import StringUtils from "StringUtils" /* 2162 */;
-import MarketingSurfaceType from "MarketingSurfaceType" /* 9834 */;
-import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10619 */;
+import MarketingSurfaceType from "MarketingSurfaceType" /* 9835 */;
+import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10620 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/hooks/useShopGiftIconMarketing.tsx");

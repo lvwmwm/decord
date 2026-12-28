@@ -1,19 +1,19 @@
-// Module ID: 14421
-// Function ID: 14422
+// Module ID: 14425
+// Function ID: 14426
 // Name: BadgeUnlockAnimation
-// Dependencies: [32, 19, 17, 5399, 21, 1662, 5398, 14422, 1383, 5395, 14424, 5951, 14400, 7090, 504, 14401, 14425, 8982, 1715, 5405, 14420, 5493, 2]
+// Dependencies: [32, 19, 17, 5399, 21, 1662, 5398, 14426, 1383, 5395, 14428, 5951, 14404, 7090, 504, 14405, 14429, 8983, 1715, 5405, 14424, 5493, 2]
 // Exports: default
 
-// Module 14421 (BadgeUnlockAnimation)
+// Module 14425 (BadgeUnlockAnimation)
 import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import shared from "shared" /* 5405 */;
 import timing_timing from "timing/timing" /* 5951 */;
-import BadgeUtils from "BadgeUtils" /* 14401 */;
-import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14420 */;
-import reactDefault from "react" /* 14424 */;
+import BadgeUtils from "BadgeUtils" /* 14405 */;
+import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14424 */;
+import reactDefault from "react" /* 14428 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -341,15 +341,15 @@ export default function BadgeUnlockAnimation(badge) {
   let obj = badge(504);
   let items = [AccessibilityStore];
   const stateFromStores = obj.useStateFromStores(items, () => AccessibilityStore.useReducedMotion);
-  let obj2 = badge(14401);
+  let obj2 = badge(14405);
   const findTierResult = obj2.findTier(badge, previousTierKey);
-  const getBadgeUnlockArt = badge(14425).getBadgeUnlockArt;
-  badge(14425);
-  let obj3 = badge(14401);
+  const getBadgeUnlockArt = badge(14429).getBadgeUnlockArt;
+  badge(14429);
+  let obj3 = badge(14405);
   const badgeUnlockArt = getBadgeUnlockArt(badge, obj3.getDisplayTier(badge), false);
-  let obj4 = badge(14425);
+  let obj4 = badge(14429);
   const badgeUnlockArt1 = obj4.getBadgeUnlockArt(badge, findTierResult, true);
-  const tmp9 = badge.badge_id === badge(8982).BadgeId.PREMIUM_TENURE && !stateFromStores;
+  const tmp9 = badge.badge_id === badge(8983).BadgeId.PREMIUM_TENURE && !stateFromStores;
   let tmp61Result = null != findTierResult && !stateFromStores;
   let closure_8 = tmp61Result;
   let num = 0;
@@ -432,10 +432,10 @@ export default function BadgeUnlockAnimation(badge) {
   const animatedReaction = useAnimatedReaction(BadgeUnlockAnimationTsx3, BadgeUnlockAnimationTsx4);
   closure_18 = tmp32;
   ref = obj8.useRef(null);
-  const tmp2Result15 = tmp2(14422);
+  const tmp2Result15 = tmp2(14426);
   FALLBACK_BADGE_COLOR = tmp2Result15.useBadgeColor(badgeUnlockArt.rasterUrl);
   if (FALLBACK_BADGE_COLOR == null) {
-    FALLBACK_BADGE_COLOR = tmp2(14422).FALLBACK_BADGE_COLOR;
+    FALLBACK_BADGE_COLOR = tmp2(14426).FALLBACK_BADGE_COLOR;
   }
   const items5 = [FALLBACK_BADGE_COLOR];
   const memo = obj8.useMemo(() => ({ fill: FALLBACK_BADGE_COLOR }), items5);

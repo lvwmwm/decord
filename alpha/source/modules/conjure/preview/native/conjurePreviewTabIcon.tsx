@@ -1,17 +1,17 @@
-// Module ID: 19601
-// Function ID: 19602
+// Module ID: 19615
+// Function ID: 19616
 // Name: conjurePreviewTabIcon
-// Dependencies: [5581, 6996, 6991, 12858, 10345, 8100, 12609, 2]
+// Dependencies: [5581, 6996, 6991, 12860, 10346, 8101, 12611, 2]
 // Exports: previewTabIcon
 
-// Module 19601 (conjurePreviewTabIcon)
+// Module 19615 (conjurePreviewTabIcon)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import VoiceNormalIcon from "VoiceNormalIcon" /* 6991 */;
 import AppsIcon from "AppsIcon" /* 6996 */;
-import GameControllerIcon from "GameControllerIcon" /* 8100 */;
-import UserSquareIcon from "UserSquareIcon" /* 10345 */;
-import RobotIcon from "RobotIcon" /* 12609 */;
-import ActivitiesIcon from "ActivitiesIcon" /* 12858 */;
+import GameControllerIcon from "GameControllerIcon" /* 8101 */;
+import UserSquareIcon from "UserSquareIcon" /* 10346 */;
+import RobotIcon from "RobotIcon" /* 12611 */;
+import ActivitiesIcon from "ActivitiesIcon" /* 12860 */;
 import size from "module_2" /* 2 */;
 
 const obj = {};

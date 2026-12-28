@@ -1,38 +1,44 @@
-// Module ID: 14318
-// Function ID: 14319
+// Module ID: 14322
+// Function ID: 14323
 // Name: useConjureAppProject
-// Dependencies: [19, 5552, 5790, 7986, 504, 14319, 2]
+// Dependencies: [19, 5311, 5262, 5330, 1392, 5552, 5790, 7986, 504, 1456, 14055, 14323, 2]
 // Exports: default
 
-// Module 14318 (useConjureAppProject)
+// Module 14322 (useConjureAppProject)
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5552 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
-import useConjureOpensExternalAppDefault from "useConjureOpensExternalApp" /* 14319 */;
+import useEditableConjureProject from "useEditableConjureProject" /* 14055 */;
+import useConjureOpensExternalAppDefault from "useConjureOpensExternalApp" /* 14323 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore_mod from "ConjureProjectStore" /* 5552 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, dependencyMap, importDefault;
+const ConjureProjectStore = ConjureProjectStore2;
+let _require, closure_6, dependencyMap, importDefault;
 
-let closure_4;
-let hasOwnProperty;
-let ConjureProjectStore = ConjureProjectStore_mod;
-({ canRemixProject: closure_4, isProjectOwner: hasOwnProperty } = ConjureProjectStore);
-ConjureProjectStore = ConjureProjectStore_mod;
+const canRemixProject = ConjureProjectStore2.canRemixProject;
+const ConjureAppHoverCard = "ConjureAppHoverCard";
 let result = size.fileFinishedImporting("modules/conjure/app_hover_card/useConjureAppProject.tsx");
 
 export default function useConjureAppProject(arg0, guildId, arg2) {
+  let canEdit;
   let closure_0;
   let closure_1;
   let closure_2;
+  let isUnavailable;
   let project;
   _require = arg0;
   importDefault = arg2;
-  let tmp2 = dependencyMap;
   let tmp = _require;
+  let tmp2 = dependencyMap;
   const useIsConjureGuildEnabled = require("ConjureGuildExperiment").useIsConjureGuildEnabled;
+  let obj = { guildId, location: ConjureAppHoverCard };
   const tmp3 = require("ConjureGuildExperiment");
-  let tmp5 = useIsConjureGuildEnabled({ guildId, location: "ConjureAppHoverCard" }) && null != guildId;
+  let tmp5 = useIsConjureGuildEnabled(obj) && null != guildId;
   dependencyMap = tmp5;
   let items = [arg2, arg0];
   const effect = project.useEffect(() => {
@@ -43,10 +49,13 @@ export default function useConjureAppProject(arg0, guildId, arg2) {
       const missingConjureProjects = obj.loadMissingConjureProjects(items);
     }
   }, items);
-  const items1 = [ConjureProjectStore];
+  const items1 = [ConjureProjectStore, isUnavailable, canEdit, closure_6, UserStore, ];
+  const useStateFromStoresObject = tmp(504).useStateFromStoresObject;
+  tmp(504);
+  items1[5] = tmp(1456).ApexExperimentStore;
   const items2 = [arg0];
-  const tmpResult = tmp(504);
-  const stateFromStoresObject = tmpResult.useStateFromStoresObject(items1, () => {
+  const stateFromStoresObject = useStateFromStoresObject(items1, () => {
+    let obj2;
     let result;
     let tmp2 = null;
     if (null != closure_0) {
@@ -56,19 +65,21 @@ export default function useConjureAppProject(arg0, guildId, arg2) {
       }
       tmp2 = project;
     }
-    const obj = { project: tmp2, isUnavailable: result };
+    const obj = { project: tmp2, canEdit: obj2.canEditConjureProject(tmp2, ConjureAppHoverCard, { autoTrackExposure: false }), isUnavailable: result };
     result = null != tmp;
+    obj2 = useEditableConjureProject;
     if (result) {
-      const obj2 = ConjureActionCreators;
-      result = obj2.isConjureProjectUnavailable(tmp);
+      const tmp5Result = ConjureActionCreators;
+      result = tmp5Result.isConjureProjectUnavailable(tmp);
     }
     return obj;
   }, items2);
   project = stateFromStoresObject.project;
-  const isUnavailable = stateFromStoresObject.isUnavailable;
-  const tmp8 = useConjureOpensExternalAppDefault(arg0);
-  let closure_5 = tmp8;
-  const items3 = [project, tmp5, tmp8, arg0, isUnavailable];
+  canEdit = stateFromStoresObject.canEdit;
+  isUnavailable = stateFromStoresObject.isUnavailable;
+  const tmp9 = useConjureOpensExternalAppDefault(arg0);
+  closure_6 = tmp9;
+  const items3 = [project, tmp5, tmp9, canEdit, arg0, isUnavailable];
   return project.useMemo(() => {
     let tmp2;
     let tmp5;
@@ -76,22 +87,19 @@ export default function useConjureAppProject(arg0, guildId, arg2) {
     tmp2 = null;
     if (closure_2) {
       tmp2 = null;
-      if (!hasOwnProperty) {
+      if (!closure_6) {
         tmp2 = null;
         if (null != project) {
           tmp2 = null;
-          if (React3(project)) {
+          if (canRemixProject(project)) {
             tmp2 = tmp;
           }
         }
       }
     }
     tmp5 = null;
-    if (null != project) {
-      tmp5 = null;
-      if (hasOwnProperty(project)) {
-        tmp5 = tmp;
-      }
+    if (canEdit) {
+      tmp5 = tmp;
     }
     return obj;
   }, items3);

@@ -1,18 +1,18 @@
-// Module ID: 17222
-// Function ID: 17223
+// Module ID: 17230
+// Function ID: 17231
 // Name: AccountPhoneSetting
-// Dependencies: [1392, 8660, 7579, 504, 5973, 7578, 2128, 7581, 12313, 1114, 2]
+// Dependencies: [1392, 8661, 7579, 504, 5973, 7578, 2128, 7581, 12315, 1114, 2]
 
-// Module 17222 (AccountPhoneSetting)
+// Module 17230 (AccountPhoneSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import PhoneConstants from "PhoneConstants" /* 7579 */;
 import PhoneActionCreators from "PhoneActionCreators" /* 7581 */;
-import SettingsConstants from "SettingsConstants" /* 8660 */;
+import SettingsConstants from "SettingsConstants" /* 8661 */;
 import UserStore from "UserStore" /* 1392 */;
-import SettingBuilders from "SettingBuilders" /* 12313 */;
+import SettingBuilders from "SettingBuilders" /* 12315 */;
 import size from "module_2" /* 2 */;
 
 let currentUser;

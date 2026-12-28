@@ -1,10 +1,10 @@
-// Module ID: 13569
-// Function ID: 13570
+// Module ID: 13571
+// Function ID: 13572
 // Name: CommandRowButton
-// Dependencies: [5, 32, 19, 21, 12972, 11203, 12933, 8487, 7035, 5939, 1114, 6132, 575, 2]
+// Dependencies: [5, 32, 19, 21, 12974, 11204, 12935, 8488, 7035, 5939, 1114, 6132, 575, 2]
 // Exports: default, useCommandRowSend
 
-// Module 13569 (CommandRowButton)
+// Module 13571 (CommandRowButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;

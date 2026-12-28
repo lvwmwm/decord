@@ -1,10 +1,10 @@
-// Module ID: 20828
-// Function ID: 20829
+// Module ID: 20833
+// Function ID: 20834
 // Name: ParentalConsentWarningModal
-// Dependencies: [19, 17, 8518, 8519, 1071, 5245, 21, 5234, 8521, 5544, 8443, 5976, 5398, 575, 1637, 1114, 2935, 1259, 572, 5235, 5834, 5973, 20829, 2128, 7818, 5924, 20830, 5925, 5939, 2]
+// Dependencies: [19, 17, 8519, 8520, 1071, 5245, 21, 5234, 8522, 5544, 8444, 5976, 5398, 575, 1637, 1114, 2935, 1259, 572, 5235, 5834, 5973, 20834, 2128, 7818, 5924, 20835, 5925, 5939, 2]
 // Exports: default
 
-// Module 20828 (ParentalConsentWarningModal)
+// Module 20833 (ParentalConsentWarningModal)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,10 +17,10 @@ import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import ModalDispatchQueueDefault from "ModalDispatchQueue" /* 5976 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8521 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8522 */;
 import react from "react" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8518 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8519 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8519 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8520 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -125,7 +125,7 @@ export default function ParentalConsentWarningModal(daysRemaining) {
       if (null != rootNavigationRef) {
         if (rootNavigationRef.isReady()) {
           let obj2 = { screen: constants2.FAMILY_CENTER };
-          const tmp9Result = tmp9(8443);
+          const tmp9Result = tmp9(8444);
           tmp9Result.openUserSettings(obj2);
         }
       }
@@ -137,7 +137,7 @@ export default function ParentalConsentWarningModal(daysRemaining) {
       });
     } else {
       const tmp2Result4 = ModalActionCreatorsDefault;
-      tmp2Result4.pushLazy(asyncRequire(20829, tmp3.paths));
+      tmp2Result4.pushLazy(asyncRequire(20834, tmp3.paths));
     }
   }, items2);
   const intl = daysRemaining(callback[15]).intl;

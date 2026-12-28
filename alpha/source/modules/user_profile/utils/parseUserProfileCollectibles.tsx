@@ -1,10 +1,10 @@
-// Module ID: 8034
-// Function ID: 8035
+// Module ID: 8036
+// Function ID: 8037
 // Name: parseUserProfileCollectibles
 // Dependencies: [2121, 2]
 // Exports: default
 
-// Module 8034 (parseUserProfileCollectibles)
+// Module 8036 (parseUserProfileCollectibles)
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ export default function parseUserProfileCollectibles(collectibles) {
     collectibles1 = collectibles.collectibles;
   }
   if (null == collectibles1) {
-    return { collectibles: "fileBytes", profileEffect: "AnalyticEvents", profileFrame: "AnalyticEvents" };
+    return { collectibles: "tag", profileEffect: "code", profileFrame: "default" };
   } else {
     const items = [];
     collectibles = collectibles.collectibles;

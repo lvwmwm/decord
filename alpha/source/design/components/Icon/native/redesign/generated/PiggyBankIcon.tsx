@@ -1,14 +1,14 @@
-// Module ID: 13091
-// Function ID: 13092
+// Module ID: 13093
+// Function ID: 13094
 // Name: PiggyBankIcon
-// Dependencies: [19, 21, 575, 6120, 13092, 2]
+// Dependencies: [19, 21, 575, 6120, 13094, 2]
 // Exports: PiggyBankIcon
 
-// Module 13091 (PiggyBankIcon)
+// Module 13093 (PiggyBankIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6120 */;
-import AssetRegistry from "AssetRegistry" /* 13092 */;
+import AssetRegistry from "AssetRegistry" /* 13094 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

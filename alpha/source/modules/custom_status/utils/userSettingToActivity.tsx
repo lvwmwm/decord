@@ -1,10 +1,10 @@
-// Module ID: 9077
-// Function ID: 9078
+// Module ID: 9078
+// Function ID: 9079
 // Name: userSettingToActivity
 // Dependencies: [19, 6283, 5349, 5344, 5787, 5226, 504, 2]
 // Exports: getActivityFromCustomStatus, useCustomStatusActivity
 
-// Module 9077 (userSettingToActivity)
+// Module 9078 (userSettingToActivity)
 import react from "react" /* 19 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5344 */;
 import ActivityTypes from "ActivityTypes" /* 5787 */;

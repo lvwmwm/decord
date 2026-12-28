@@ -1,18 +1,18 @@
-// Module ID: 20534
-// Function ID: 20535
+// Module ID: 20539
+// Function ID: 20540
 // Name: ActivityShelfItemSummary
-// Dependencies: [32, 19, 17, 21, 5398, 575, 5395, 20535, 12471, 1189, 5949, 5925, 1662, 5956, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 5395, 20540, 12473, 1189, 5949, 5925, 1662, 5956, 2]
 // Exports: default
 
-// Module 20534 (ActivityShelfItemSummary)
+// Module 20539 (ActivityShelfItemSummary)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import ButtonPill from "ButtonPill" /* 5949 */;
-import UserSummaryItemDefault from "UserSummaryItem" /* 12471 */;
-import useActivityUsersDefault from "useActivityUsers" /* 20535 */;
+import UserSummaryItemDefault from "UserSummaryItem" /* 12473 */;
+import useActivityUsersDefault from "useActivityUsers" /* 20540 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

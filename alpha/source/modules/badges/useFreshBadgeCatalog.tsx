@@ -1,13 +1,13 @@
-// Module ID: 17027
-// Function ID: 17028
+// Module ID: 17035
+// Function ID: 17036
 // Name: useFreshBadgeCatalog
-// Dependencies: [19, 9097, 504, 9102, 2]
+// Dependencies: [19, 9098, 504, 9103, 2]
 // Exports: default
 
-// Module 17027 (useFreshBadgeCatalog)
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9102 */;
+// Module 17035 (useFreshBadgeCatalog)
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9103 */;
 import react from "react" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9097 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9098 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

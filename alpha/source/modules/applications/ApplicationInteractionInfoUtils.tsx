@@ -1,10 +1,10 @@
-// Module ID: 12523
-// Function ID: 12524
+// Module ID: 12525
+// Function ID: 12526
 // Name: ApplicationInteractionInfoUtils
 // Dependencies: [6342, 2126, 2]
 // Exports: canViewInteractionInfo, isPrimaryEntryPointCommandMessage
 
-// Module 12523 (ApplicationInteractionInfoUtils)
+// Module 12525 (ApplicationInteractionInfoUtils)
 import InteractionTypes from "InteractionTypes" /* 6342 */;
 import size from "module_2" /* 2 */;
 

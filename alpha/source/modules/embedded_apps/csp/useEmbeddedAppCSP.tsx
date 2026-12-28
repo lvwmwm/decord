@@ -1,10 +1,10 @@
-// Module ID: 14768
-// Function ID: 14769
+// Module ID: 14772
+// Function ID: 14773
 // Name: useEmbeddedAppCSP
 // Dependencies: [5, 8009, 504, 8011, 8010, 5583, 2]
 // Exports: default
 
-// Module 14768 (useEmbeddedAppCSP)
+// Module 14772 (useEmbeddedAppCSP)
 import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 8010 */;
 import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 8011 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

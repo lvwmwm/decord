@@ -1,10 +1,10 @@
-// Module ID: 9583
-// Function ID: 9584
+// Module ID: 9584
+// Function ID: 9585
 // Name: GuildProfileView
-// Dependencies: [19, 17, 5262, 1071, 21, 5420, 5431, 5398, 575, 504, 5271, 1503, 1419, 9584, 6121, 6214, 5916, 9585, 5952, 9586, 5925, 9599, 15069, 2]
+// Dependencies: [19, 17, 5262, 1071, 21, 5420, 5431, 5398, 575, 504, 5271, 1503, 1419, 9585, 6121, 6214, 5916, 9586, 5952, 9587, 5925, 9600, 15075, 2]
 // Exports: default, getBackgroundForProfile
 
-// Module 9583 (GuildProfileView)
+// Module 9584 (GuildProfileView)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -17,11 +17,11 @@ import useToken from "useToken" /* 5916 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import useThemeDefault from "useTheme" /* 6214 */;
-import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 9584 */;
-import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9585 */;
-import GuildProfileHeaderDefault from "GuildProfileHeader" /* 9586 */;
-import GuildProfileGamesDefault from "GuildProfileGames" /* 9599 */;
-import GuildProfileTraitsDefault from "GuildProfileTraits" /* 15069 */;
+import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 9585 */;
+import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9586 */;
+import GuildProfileHeaderDefault from "GuildProfileHeader" /* 9587 */;
+import GuildProfileGamesDefault from "GuildProfileGames" /* 9600 */;
+import GuildProfileTraitsDefault from "GuildProfileTraits" /* 15075 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import Fragment from "Fragment" /* 21 */;

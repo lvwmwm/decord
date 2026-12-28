@@ -1,15 +1,15 @@
-// Module ID: 19377
-// Function ID: 19378
+// Module ID: 19385
+// Function ID: 19386
 // Name: GuildDiscoveryCategoryActionCreators
-// Dependencies: [5, 2199, 19378, 1071, 1289, 572, 2]
+// Dependencies: [5, 2199, 19386, 1071, 1289, 572, 2]
 // Exports: addGuildCategory, deleteGuildCategory, fetchMetadataForGuild, fetchSlugForGuild, maybeFetchGuildDiscoveryCategories, saveGuildMetadata, updateGuildDiscoveryMetadataAbout, updateGuildDiscoveryMetadataIsPublished, updateGuildDiscoveryMetadataReasonsToJoin, updateGuildDiscoveryMetadataSocialLinks, updateGuildEmojiDiscoverabilityEnabled, updateGuildKeywords, updateGuildPrimaryCategory
 
-// Module 19377 (GuildDiscoveryCategoryActionCreators)
+// Module 19385 (GuildDiscoveryCategoryActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 19378 */;
+import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 19386 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -261,7 +261,7 @@ obj = function _saveGuildMetadata() {
               about = undefined;
               is_published = 1;
               reasons_to_join = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === is_published) {
             if (arg0 === 1) {

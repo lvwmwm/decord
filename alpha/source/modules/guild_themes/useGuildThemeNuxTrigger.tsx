@@ -1,13 +1,13 @@
-// Module ID: 18908
-// Function ID: 18909
+// Module ID: 18916
+// Function ID: 18917
 // Name: useGuildThemeNuxTrigger
-// Dependencies: [32, 19, 5245, 15838, 9916, 5234, 2]
+// Dependencies: [32, 19, 5245, 15845, 9917, 5234, 2]
 // Exports: default
 
-// Module 18908 (useGuildThemeNuxTrigger)
+// Module 18916 (useGuildThemeNuxTrigger)
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
-import useSelectedDismissibleContent2 from "useSelectedDismissibleContent" /* 9916 */;
-import GuildThemeResolver from "GuildThemeResolver" /* 15838 */;
+import useSelectedDismissibleContent2 from "useSelectedDismissibleContent" /* 9917 */;
+import GuildThemeResolver from "GuildThemeResolver" /* 15845 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

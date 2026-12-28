@@ -1,27 +1,27 @@
-// Module ID: 11207
-// Function ID: 11208
+// Module ID: 11208
+// Function ID: 11209
 // Name: executeCommand
-// Dependencies: [5, 6283, 11208, 2199, 5262, 5577, 8458, 1392, 8479, 1071, 5403, 8487, 572, 8448, 8485, 2126, 11209, 11211, 38, 11212, 5785, 7777, 8477, 10184, 5344, 1258, 11025, 8868, 6342, 6730, 8867, 11214, 8037, 11217, 6228, 6771, 6742, 6736, 1114, 11218, 2]
+// Dependencies: [5, 6283, 11209, 2199, 5262, 5577, 8459, 1392, 8480, 1071, 5403, 8488, 572, 8449, 8486, 2126, 11210, 11212, 38, 11213, 5785, 7777, 8478, 10185, 5344, 1258, 11026, 8869, 6342, 6730, 8868, 11215, 8039, 11218, 6228, 6771, 6742, 6736, 1114, 11219, 2]
 // Exports: default, retryCommandMessage
 
-// Module 11207 (executeCommand)
+// Module 11208 (executeCommand)
 import MessageConstants from "MessageConstants" /* 5403 */;
 import MessageQueue from "MessageQueue" /* 6730 */;
 import UploadUtils from "UploadUtils" /* 6736 */;
 import FileUtils from "FileUtils" /* 6742 */;
 import UploadLimits from "UploadLimits" /* 6771 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8487 */;
-import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8868 */;
-import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11214 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8488 */;
+import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8869 */;
+import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11215 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import EmojiStore from "EmojiStore" /* 6283 */;
-import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11208 */;
+import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11209 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8458 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8459 */;
 import UserStore from "UserStore" /* 1392 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8479 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8480 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -142,7 +142,7 @@ let obj = function _executeCommand() {
               let closure_36;
               c15 = 1;
               c16 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else {
             if (1 === tmp4) {
@@ -808,7 +808,7 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
     message = { applicationId, channelId: id, guildId: id1, data: tmp, nonce, attachments, maxSizeCallback, analytics_location: tmp2, sectionName: tmp3, source: tmp4 };
     nonce = interactionLifecycleOptions.nonce;
     if (nonce == null) {
-      const obj2 = onMessageSuccess(11025);
+      const obj2 = onMessageSuccess(11026);
       nonce = obj2.createNonce();
     }
     const obj4 = { messageId: null, onCreate: null, onSuccess: null, onFailure: null, data: obj5 };

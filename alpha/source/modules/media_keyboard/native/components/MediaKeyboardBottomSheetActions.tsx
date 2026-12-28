@@ -1,9 +1,9 @@
-// Module ID: 11927
-// Function ID: 11928
+// Module ID: 11928
+// Function ID: 11929
 // Name: MediaKeyboardBottomSheetActions
 // Dependencies: [19, 17, 21, 5398, 575, 1383, 5537, 671, 1637, 5916, 5952, 7031, 5925, 2]
 
-// Module 11927 (MediaKeyboardBottomSheetActions)
+// Module 11928 (MediaKeyboardBottomSheetActions)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;

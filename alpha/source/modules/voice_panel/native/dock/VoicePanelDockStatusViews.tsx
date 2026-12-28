@@ -1,10 +1,10 @@
-// Module ID: 19248
-// Function ID: 19249
+// Module ID: 19256
+// Function ID: 19257
 // Name: VoicePanelDockStatusViews
-// Dependencies: [19, 17, 5399, 5593, 5250, 5262, 5340, 6246, 1392, 19247, 12141, 21, 5398, 575, 1383, 16307, 12116, 504, 19249, 6873, 1189, 5925, 1114, 6952, 6022, 6988, 6991, 6021, 1662, 5951, 19250, 7798, 13106, 5916, 5936, 13870, 13874, 6121, 2]
+// Dependencies: [19, 17, 5399, 5593, 5250, 5262, 5340, 6246, 1392, 19255, 12143, 21, 5398, 575, 1383, 16315, 12118, 504, 19257, 6873, 1189, 5925, 1114, 6952, 6022, 6988, 6991, 6021, 1662, 5951, 19258, 7798, 13108, 5916, 5936, 13872, 13876, 6121, 2]
 // Exports: DockChannelIcon, DockChannelTitle, DockFace, DockUserTitle, DockYouTitle
 
-// Module 19248 (VoicePanelDockStatusViews)
+// Module 19256 (VoicePanelDockStatusViews)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
@@ -12,8 +12,8 @@ import spring_spring from "spring/spring" /* 5936 */;
 import timing_timing from "timing/timing" /* 5951 */;
 import useChannelName from "useChannelName" /* 6022 */;
 import isRoleRequiredDefault from "isRoleRequired" /* 6952 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12116 */;
-import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 19247 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12118 */;
+import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 19255 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -23,7 +23,7 @@ import GuildStore from "GuildStore" /* 5262 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SpeakingStore from "SpeakingStore" /* 6246 */;
 import UserStore from "UserStore" /* 1392 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12141 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12143 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -148,7 +148,7 @@ let closure_24 = react.memo(function DockSpeakerHalo(isSpeaking) {
   const tmp3 = closure_19();
   let obj = isSpeaking(5916);
   const token = obj.useToken(ICON_VOICE_SPEAKING);
-  let obj2 = isSpeaking(13870);
+  let obj2 = isSpeaking(13872);
   const voicePanelDockSpeakerLevelProps = obj2.useVoicePanelDockSpeakerLevelProps();
   const obj3 = isSpeaking(1662);
   sharedValue = obj3.useSharedValue(0);
@@ -190,7 +190,7 @@ let closure_24 = react.memo(function DockSpeakerHalo(isSpeaking) {
   items3 = [tmp3.halo, animatedStyle];
   View = sharedValue(1662).View;
   obj6 = { style: StyleSheet.absoluteFill, userId, minScale: 0.84, maxScale: 1, children: closure_16(View, obj7) };
-  tmp14 = sharedValue(13874);
+  tmp14 = sharedValue(13876);
   const merged = Object.assign(voicePanelDockSpeakerLevelProps);
   obj7 = { style: items4 };
   items4 = [tmp3.haloDisc, { backgroundColor: token }];
@@ -216,9 +216,9 @@ export function DockChannelIcon(streaming) {
   let channelId;
   let guildId;
   const tmp = closure_19();
-  const tmp4 = guildId(16307);
+  const tmp4 = guildId(16315);
   const tmp4Result = tmp4(channelId(575).Shadow.SHADOW_MEDIUM);
-  const context = react.useContext(guildId(12116));
+  const context = react.useContext(guildId(12118));
   channelId = context.channelId;
   guildId = context.guildId;
   const items = [GuildStore];
@@ -254,7 +254,7 @@ export function DockChannelIcon(streaming) {
     items4[1] = obj4;
     obj5 = { streaming, children: closure_16(tmp2Result3, obj6) };
     obj6 = { guild: stateFromStores, size: channelId(6873).GuildIconSizes.SMALL_32, style: tmp.guildIconAsset };
-    tmp2Result = guildId(19249);
+    tmp2Result = guildId(19257);
     tmp2Result3 = guildId(6873);
     tmp13 = closure_16(View, obj3);
   } else {
@@ -266,7 +266,7 @@ export function DockChannelIcon(streaming) {
       items5[1] = obj8;
       obj9 = { streaming, children: closure_16(Avatar, obj10) };
       obj10 = { user: stateFromStores1, guildId: "t", size: channelId(1189).AvatarSizes.REFRESH_MEDIUM_32 };
-      tmp2Result4 = guildId(19249);
+      tmp2Result4 = guildId(19257);
       Avatar = tmp5(1189).Avatar;
       tmp13 = closure_16(View, obj7);
     }

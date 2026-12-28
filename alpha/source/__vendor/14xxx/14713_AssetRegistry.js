@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/vc_effects/min/premium", scales: [1], hash: "79cea5ffee11e29d6ad26227f4bf1cba", name: "FrameEffect02_4", type: "lottiejson" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/vc_effects/min/premium", scales: [1], hash: "0b8dee360c79086db07ffc9bd2740cb5", name: "FrameEffect01_5", type: "lottiejson" });

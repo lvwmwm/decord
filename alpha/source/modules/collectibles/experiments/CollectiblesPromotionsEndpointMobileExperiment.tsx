@@ -1,10 +1,10 @@
-// Module ID: 8928
-// Function ID: 8929
+// Module ID: 8929
+// Function ID: 8930
 // Name: CollectiblesPromotionsEndpointMobileExperiment
 // Dependencies: [1456, 2]
 // Exports: useCollectiblesPromotionEndpointReferenceMobile
 
-// Module 8928 (CollectiblesPromotionsEndpointMobileExperiment)
+// Module 8929 (CollectiblesPromotionsEndpointMobileExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

@@ -1,13 +1,13 @@
-// Module ID: 16602
-// Function ID: 16603
+// Module ID: 16610
+// Function ID: 16611
 // Name: NitroWheel
-// Dependencies: [19, 21, 6121, 10326, 2]
+// Dependencies: [19, 21, 6121, 10327, 2]
 // Exports: default
 
-// Module 16602 (NitroWheel)
+// Module 16610 (NitroWheel)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10326 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10327 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,19 +1,19 @@
-// Module ID: 20012
-// Function ID: 20013
+// Module ID: 20017
+// Function ID: 20018
 // Name: SmartSearchFeedback
-// Dependencies: [32, 19, 17, 12395, 21, 5398, 575, 12440, 12414, 504, 7792, 5925, 1114, 4723, 15126, 12495, 12497, 2]
+// Dependencies: [32, 19, 17, 12397, 21, 5398, 575, 12442, 12416, 504, 7792, 5925, 1114, 4723, 15131, 12497, 12499, 2]
 // Exports: SmartSearchFeedback
 
-// Module 20012 (SmartSearchFeedback)
+// Module 20017 (SmartSearchFeedback)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4723 from "module_4723" /* 4723 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12414 */;
-import SmartSearchActionCreators from "SmartSearchActionCreators" /* 12440 */;
-import IconActionButtonDefault from "IconActionButton" /* 15126 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12416 */;
+import SmartSearchActionCreators from "SmartSearchActionCreators" /* 12442 */;
+import IconActionButtonDefault from "IconActionButton" /* 15131 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SmartSearchResultsStore from "SmartSearchResultsStore" /* 12395 */;
+import SmartSearchResultsStore from "SmartSearchResultsStore" /* 12397 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -60,7 +60,7 @@ export function SmartSearchFeedback(smartSearchQuery) {
     if (tmp7Result) {
       const obj5 = { style: tmp.buttonContainer, children: items4 };
       const obj6 = {
-        IconComponent: smartSearchQuery(12495).ThumbsUpIcon,
+        IconComponent: smartSearchQuery(12497).ThumbsUpIcon,
         onPress() {
               const obj = SmartSearchActionCreators;
               const obj2 = { smartSearchQuery, hasPositiveFeedback: true, SearchSessionAnalyticsManager: SearchSessionAnalyticsManagerDefault };
@@ -72,7 +72,7 @@ export function SmartSearchFeedback(smartSearchQuery) {
       intl2 = tmp2(1114).intl;
       items4 = [closure_6(tmp14, obj6), ];
       const obj7 = {
-        IconComponent: smartSearchQuery(12497).ThumbsDownIcon,
+        IconComponent: smartSearchQuery(12499).ThumbsDownIcon,
         noMargin: true,
         onPress() {
               const obj = SmartSearchActionCreators;

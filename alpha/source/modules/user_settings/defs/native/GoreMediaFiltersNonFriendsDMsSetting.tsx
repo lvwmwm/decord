@@ -1,18 +1,18 @@
-// Module ID: 17351
-// Function ID: 17352
+// Module ID: 17359
+// Function ID: 17360
 // Name: GoreMediaFiltersNonFriendsDMsSetting
-// Dependencies: [8660, 17344, 8853, 8515, 17345, 1114, 12313, 17347, 2]
+// Dependencies: [8661, 17352, 8854, 8516, 17353, 1114, 12315, 17355, 2]
 // Exports: onGoreContentNonFriendsDmOnPress, useGoreContentNonFriendsDmSettingValue
 
-// Module 17351 (GoreMediaFiltersNonFriendsDMsSetting)
+// Module 17359 (GoreMediaFiltersNonFriendsDMsSetting)
 import intl4 from "intl" /* 1114 */;
-import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8515 */;
-import SettingsConstants from "SettingsConstants" /* 8660 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8853 */;
-import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 17344 */;
-import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 17345 */;
-import useSensitiveMediaSettingDisabled from "useSensitiveMediaSettingDisabled" /* 17347 */;
-import SettingBuilders from "SettingBuilders" /* 12313 */;
+import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8516 */;
+import SettingsConstants from "SettingsConstants" /* 8661 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8854 */;
+import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 17352 */;
+import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 17353 */;
+import useSensitiveMediaSettingDisabled from "useSensitiveMediaSettingDisabled" /* 17355 */;
+import SettingBuilders from "SettingBuilders" /* 12315 */;
 import size from "module_2" /* 2 */;
 
 function useGoreContentNonFriendsDmSettingValue() {

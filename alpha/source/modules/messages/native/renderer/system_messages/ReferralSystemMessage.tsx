@@ -1,15 +1,15 @@
-// Module ID: 8793
-// Function ID: 8794
+// Module ID: 8794
+// Function ID: 8795
 // Name: ReferralSystemMessage
-// Dependencies: [6223, 502, 5398, 575, 8794, 8650, 8622, 8792, 8813, 2]
+// Dependencies: [6223, 502, 5398, 575, 8795, 8651, 8623, 8793, 8814, 2]
 // Exports: createReferralSystemMessage
 
-// Module 8793 (ReferralSystemMessage)
+// Module 8794 (ReferralSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8650 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8792 */;
-import ReferralTrialEmbedRedesign from "ReferralTrialEmbedRedesign" /* 8794 */;
-import ReferralTrialEmbed from "ReferralTrialEmbed" /* 8813 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8651 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8793 */;
+import ReferralTrialEmbedRedesign from "ReferralTrialEmbedRedesign" /* 8795 */;
+import ReferralTrialEmbed from "ReferralTrialEmbed" /* 8814 */;
 import ReferralTrialStore from "ReferralTrialStore" /* 6223 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -45,7 +45,7 @@ export function createReferralSystemMessage(message) {
         const tmp17 = closure_5(theme);
         const merged = Object.assign(createCommonMessageDefault(message));
         ({ iconTintColor: obj4.iconTintColor, iconDividerColor: obj4.iconDividerColor } = tmp17);
-        tmp8Result = tmp8(8622);
+        tmp8Result = tmp8(8623);
         return obj2;
       }
     } else {
@@ -59,7 +59,7 @@ export function createReferralSystemMessage(message) {
         const tmp4 = closure_5(theme);
         const merged1 = Object.assign(createCommonMessageDefault(message));
         ({ iconTintColor: obj.iconTintColor, iconDividerColor: obj.iconDividerColor } = tmp4);
-        tmp23Result = tmp23(8622);
+        tmp23Result = tmp23(8623);
         return obj;
       }
     }

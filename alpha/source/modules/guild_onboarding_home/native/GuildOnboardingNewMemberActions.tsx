@@ -1,17 +1,17 @@
-// Module ID: 19478
-// Function ID: 19479
+// Module ID: 19486
+// Function ID: 19487
 // Name: GuildOnboardingNewMemberActions
-// Dependencies: [19, 17, 6283, 5250, 5311, 5262, 5330, 7936, 8470, 1071, 1395, 5317, 21, 5398, 575, 5432, 504, 6022, 1419, 13738, 1114, 6121, 5344, 5925, 1189, 12767, 7031, 13742, 19479, 1410, 19480, 2]
+// Dependencies: [19, 17, 6283, 5250, 5311, 5262, 5330, 7936, 8471, 1071, 1395, 5317, 21, 5398, 575, 5432, 504, 6022, 1419, 13740, 1114, 6121, 5344, 5925, 1189, 12769, 7031, 13744, 19487, 1410, 19488, 2]
 // Exports: default
 
-// Module 19478 (GuildOnboardingNewMemberActions)
+// Module 19486 (GuildOnboardingNewMemberActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1395 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
 import GuildMemberConstants from "GuildMemberConstants" /* 5317 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13738 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13740 */;
 import react from "react" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6283 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -19,7 +19,7 @@ import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7936 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8470 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8471 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 18397
-// Function ID: 18398
+// Module ID: 18405
+// Function ID: 18406
 // Name: MountMeasure
 // Dependencies: [19, 17, 21, 5934, 2]
 // Exports: default
 
-// Module 18397 (MountMeasure)
+// Module 18405 (MountMeasure)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import useMountEffect from "useMountEffect" /* 5934 */;

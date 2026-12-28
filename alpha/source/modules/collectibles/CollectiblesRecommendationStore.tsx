@@ -1,9 +1,9 @@
-// Module ID: 8898
-// Function ID: 8899
+// Module ID: 8899
+// Function ID: 8900
 // Name: CollectiblesRecommendationStore
 // Dependencies: [1088, 559, 504, 572, 2]
 
-// Module 8898 (CollectiblesRecommendationStore)
+// Module 8899 (CollectiblesRecommendationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

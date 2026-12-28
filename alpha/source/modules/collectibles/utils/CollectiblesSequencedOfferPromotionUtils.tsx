@@ -1,20 +1,20 @@
-// Module ID: 8966
-// Function ID: 8967
+// Module ID: 8967
+// Function ID: 8968
 // Name: CollectiblesSequencedOfferPromotionUtils
-// Dependencies: [8933, 7926, 8967, 8536, 8964, 2]
+// Dependencies: [8934, 7926, 8968, 8537, 8965, 2]
 // Exports: getActiveSequencedOfferPromotion, getNextSequencedOfferPromotion, getSequencedOfferPromotionForCollectiblesProduct, isOrbsBackPromotion
 
-// Module 8966 (CollectiblesSequencedOfferPromotionUtils)
+// Module 8967 (CollectiblesSequencedOfferPromotionUtils)
 import StorefrontTypes from "StorefrontTypes" /* 7926 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8536 */;
-import CollectiblesPromotionDiscountUtils from "CollectiblesPromotionDiscountUtils" /* 8967 */;
-import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8933 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8537 */;
+import CollectiblesPromotionDiscountUtils from "CollectiblesPromotionDiscountUtils" /* 8968 */;
+import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8934 */;
 import size from "module_2" /* 2 */;
 
 let c2;
 let c3;
 let tmp3;
-const CollectiblesPromoPriceUtils = tmp3(8964);
+const CollectiblesPromoPriceUtils = tmp3(8965);
 function isSequencedOfferRewardAvailable(rewardStatus) {
   let tmp = null != rewardStatus && null != _false(rewardStatus);
   if (tmp) {

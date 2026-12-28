@@ -1,16 +1,16 @@
-// Module ID: 13996
-// Function ID: 13997
+// Module ID: 13998
+// Function ID: 13999
 // Name: usePowerupGroupConfig
-// Dependencies: [19, 5262, 504, 8905, 1114, 2967, 13997, 13998, 1258, 2]
+// Dependencies: [19, 5262, 504, 8906, 1114, 2967, 13999, 14000, 1258, 2]
 // Exports: default
 
-// Module 13996 (usePowerupGroupConfig)
+// Module 13998 (usePowerupGroupConfig)
 import intl4 from "intl" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import _modDef2967 from "module_2967" /* 2967 */;
-import GuildTagUtils from "GuildTagUtils" /* 8905 */;
-import _modDef13997 from "module_13997" /* 13997 */;
-import _modDef13998 from "module_13998" /* 13998 */;
+import GuildTagUtils from "GuildTagUtils" /* 8906 */;
+import _modDef13999 from "module_13999" /* 13999 */;
+import _modDef14000 from "module_14000" /* 14000 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import size from "module_2" /* 2 */;
@@ -47,7 +47,7 @@ export default function usePowerupGroupConfig(arg0, arg1) {
       intl = intl4.intl;
       intl2 = intl4.intl;
       stringResult = undefined;
-      obj3 = { staticUrl: _modDef13997, animatedUrl: _modDef13998 };
+      obj3 = { staticUrl: _modDef13999, animatedUrl: _modDef14000 };
       const tmp7 = importDefault;
       if (!stateFromStores) {
         const intl3 = intl4.intl;

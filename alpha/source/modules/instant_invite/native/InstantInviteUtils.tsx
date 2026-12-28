@@ -1,10 +1,10 @@
-// Module ID: 10926
-// Function ID: 10927
+// Module ID: 10927
+// Function ID: 10928
 // Name: instant_invite/InstantInviteUtils
-// Dependencies: [6231, 5253, 5250, 10927, 5329, 6024, 5786, 1392, 9715, 10931, 1071, 1259, 6038, 9569, 10932, 10933, 6025, 5834, 9211, 6115, 10925, 7868, 6107, 10929, 2]
+// Dependencies: [6231, 5253, 5250, 10928, 5329, 6024, 5786, 1392, 9716, 10932, 1071, 1259, 6038, 9570, 10933, 10934, 6025, 5834, 9212, 6115, 10926, 7868, 6107, 10930, 2]
 // Exports: getShareMessage, handleCopy, handleOpenInviteActionsheet, handleOpenShareSheet, handlePressSettings, hasDeferredInvite, isAppInstalled, showInstantInviteActionSheetForChannel, showVanityUrlInviteActionSheet
 
-// Module 10926 (instant_invite/InstantInviteUtils)
+// Module 10927 (instant_invite/InstantInviteUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
@@ -13,20 +13,20 @@ import InviteTargetTypes from "InviteTargetTypes" /* 6038 */;
 import DCDSendUtils from "DCDSendUtils" /* 6107 */;
 import ToastUtils from "ToastUtils" /* 6115 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9569 */;
-import getInviteURLDefault from "getInviteURL" /* 10925 */;
-import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10929 */;
-import InstantInviteConstants from "InstantInviteConstants" /* 10931 */;
-import CreateInviteModalActionCreatorsDefault from "CreateInviteModalActionCreators" /* 10932 */;
-import openInstantInviteActionSheetDefault from "openInstantInviteActionSheet" /* 10933 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9570 */;
+import getInviteURLDefault from "getInviteURL" /* 10926 */;
+import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10930 */;
+import InstantInviteConstants from "InstantInviteConstants" /* 10932 */;
+import CreateInviteModalActionCreatorsDefault from "CreateInviteModalActionCreators" /* 10933 */;
+import openInstantInviteActionSheetDefault from "openInstantInviteActionSheet" /* 10934 */;
 import GuildTemplateStore from "GuildTemplateStore" /* 6231 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10927 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10928 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import InviteStore from "InviteStore" /* 6024 */;
 import PresenceStore from "PresenceStore" /* 5786 */;
 import UserStore from "UserStore" /* 1392 */;
-import DisplayedInviteStore from "DisplayedInviteStore" /* 9715 */;
+import DisplayedInviteStore from "DisplayedInviteStore" /* 9716 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -286,7 +286,7 @@ export function handleOpenShareSheet(code, channel, message, ADD_FRIENDS_WIDGET)
           }
         }
     };
-    const tmp21Result = tmp21(9211);
+    const tmp21Result = tmp21(9212);
     tmp21Result.showShareActionSheet(obj2, ADD_FRIENDS_WIDGET);
   }
 }

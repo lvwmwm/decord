@@ -4,4 +4,4 @@
 
 // Module 16777
 
-export const f = Object.getOwnPropertySymbols;
+export default {};

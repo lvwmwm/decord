@@ -1,16 +1,16 @@
-// Module ID: 12939
-// Function ID: 12940
+// Module ID: 12941
+// Function ID: 12942
 // Name: ForumChannelStore
-// Dependencies: [5250, 5259, 5258, 5260, 8460, 1266, 38, 8461, 560, 8462, 504, 2]
+// Dependencies: [5250, 5259, 5258, 5260, 8461, 1266, 38, 8462, 560, 8463, 504, 2]
 // Exports: useForumChannelStore, useForumChannelStoreApi
 
-// Module 12939 (ForumChannelStore)
+// Module 12941 (ForumChannelStore)
 import _modDef38 from "module_38" /* 38 */;
 import ThreadSortOrder from "ThreadSortOrder" /* 5258 */;
 import ForumLayout from "ForumLayout" /* 5259 */;
 import ThreadSearchTagSetting from "ThreadSearchTagSetting" /* 5260 */;
-import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8460 */;
-import getForumChannelLayoutDefault from "getForumChannelLayout" /* 8461 */;
+import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8461 */;
+import getForumChannelLayoutDefault from "getForumChannelLayout" /* 8462 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;

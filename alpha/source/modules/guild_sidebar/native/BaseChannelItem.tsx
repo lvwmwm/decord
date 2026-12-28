@@ -1,10 +1,10 @@
-// Module ID: 13800
-// Function ID: 13801
+// Module ID: 13802
+// Function ID: 13803
 // Name: BaseChannelItem
-// Dependencies: [19, 17, 5962, 6266, 21, 5398, 575, 5925, 1363, 1189, 13801, 9364, 13802, 2]
+// Dependencies: [19, 17, 5962, 6266, 21, 5398, 575, 5925, 1363, 1189, 13803, 9365, 13804, 2]
 // Exports: BaseChannelIcon, BaseChannelName, default, getChannelSubtitleTextProps, useChannelNameTextProps
 
-// Module 13800 (BaseChannelItem)
+// Module 13802 (BaseChannelItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
@@ -120,7 +120,7 @@ export default function BaseChannelItem(mode) {
   if (!hideIcon) {
     const obj2 = { style: tmp2.unreadIndicator, unread, resolvedUnreadSetting: ALL_MESSAGES };
     const tmp6 = closure_8;
-    const tmp9 = hideIcon(13801);
+    const tmp9 = hideIcon(13803);
     if (mode === obj.UNREAD_LESS_IMPORTANT) {
       ALL_MESSAGES = UnreadSetting.ONLY_MENTIONS;
     } else {
@@ -131,9 +131,9 @@ export default function BaseChannelItem(mode) {
   items1 = [tmp6Result, !hideIcon && icon, name, channelInfo];
   const tmp3Result = closure_9(tmp4, obj);
   if (flag) {
-    AnimatedPressableHighlight = hideIcon(13802);
+    AnimatedPressableHighlight = hideIcon(13804);
   } else {
-    AnimatedPressableHighlight = mode(9364).AnimatedPressableHighlight;
+    AnimatedPressableHighlight = mode(9365).AnimatedPressableHighlight;
   }
   const obj3 = { children: items2 };
   const merged1 = Object.assign(merged);

@@ -1,24 +1,24 @@
-// Module ID: 19873
-// Function ID: 19874
+// Module ID: 19879
+// Function ID: 19880
 // Name: ConjureDebugScene
-// Dependencies: [32, 19, 17, 8038, 8039, 21, 5398, 575, 1114, 4499, 1509, 1637, 19526, 9482, 504, 8059, 19512, 19874, 7868, 19888, 6116, 6134, 19887, 9483, 19889, 19895, 19898, 2]
+// Dependencies: [32, 19, 17, 8040, 8041, 21, 5398, 575, 1114, 4499, 1509, 1637, 19542, 9483, 504, 8061, 19520, 19880, 7868, 19894, 6116, 6134, 19893, 9484, 19895, 19901, 19904, 2]
 // Exports: default
 
-// Module 19873 (ConjureDebugScene)
+// Module 19879 (ConjureDebugScene)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
 import CopyIcon from "CopyIcon" /* 6134 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;
-import conjureDebugConnection from "conjureDebugConnection" /* 8059 */;
-import conjureTraceRequests2 from "conjureTraceRequests" /* 19512 */;
-import ConjureDebugSnapshot from "ConjureDebugSnapshot" /* 19888 */;
+import conjureDebugConnection from "conjureDebugConnection" /* 8061 */;
+import conjureTraceRequests2 from "conjureTraceRequests" /* 19520 */;
+import ConjureDebugSnapshot from "ConjureDebugSnapshot" /* 19894 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8038 */;
-import ConjureDebugStore from "ConjureDebugStore" /* 8039 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8040 */;
+import ConjureDebugStore from "ConjureDebugStore" /* 8041 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -132,7 +132,7 @@ export default function ConjureDebugScene(projectId) {
       const tmp4 = projectId;
       if (null != result) {
         setActiveIndex(memo.indexOf("trace"), false);
-        const tmp2Result = tmp2(19874);
+        const tmp2Result = tmp2(19880);
         tmp2Result.openPerfTrace(tmp4, result);
       }
     }

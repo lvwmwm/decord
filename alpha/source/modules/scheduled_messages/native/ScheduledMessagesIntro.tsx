@@ -1,17 +1,17 @@
-// Module ID: 10267
-// Function ID: 10268
+// Module ID: 10268
+// Function ID: 10269
 // Name: ScheduledMessagesIntro
-// Dependencies: [17, 21, 5398, 575, 10268, 5925, 1114, 10262, 10265, 10272, 2]
+// Dependencies: [17, 21, 5398, 575, 10269, 5925, 1114, 10263, 10266, 10273, 2]
 // Exports: default
 
-// Module 10267 (ScheduledMessagesIntro)
+// Module 10268 (ScheduledMessagesIntro)
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import AttachmentIcon from "AttachmentIcon" /* 10262 */;
-import CalendarPlusIcon from "CalendarPlusIcon" /* 10265 */;
-import ScheduleMessageSpotIllustration from "ScheduleMessageSpotIllustration" /* 10268 */;
-import PlusLargeIcon2 from "PlusLargeIcon" /* 10272 */;
+import AttachmentIcon from "AttachmentIcon" /* 10263 */;
+import CalendarPlusIcon from "CalendarPlusIcon" /* 10266 */;
+import ScheduleMessageSpotIllustration from "ScheduleMessageSpotIllustration" /* 10269 */;
+import PlusLargeIcon2 from "PlusLargeIcon" /* 10273 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

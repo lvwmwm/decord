@@ -1,9 +1,9 @@
-// Module ID: 13052
-// Function ID: 13053
+// Module ID: 13054
+// Function ID: 13055
 // Name: AppealIngestionModalActionCreators
-// Dependencies: [572, 5973, 13053, 2128, 2]
+// Dependencies: [572, 5973, 13055, 2128, 2]
 
-// Module 13052 (AppealIngestionModalActionCreators)
+// Module 13054 (AppealIngestionModalActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
@@ -16,7 +16,7 @@ let obj = {
     const obj2 = { type: "SAFETY_HUB_APPEAL_OPEN", classificationId: classificationId.classificationId };
     obj.dispatch(obj2);
     const obj3 = ModalActionCreatorsDefault;
-    obj3.pushLazy(asyncRequire(13053, dependencyMap.paths), classificationId, APPEAL_INGESTION_MODAL_KEY);
+    obj3.pushLazy(asyncRequire(13055, dependencyMap.paths), classificationId, APPEAL_INGESTION_MODAL_KEY);
   },
   close() {
     const obj = ModalActionCreatorsDefault;

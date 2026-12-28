@@ -1,13 +1,13 @@
-// Module ID: 10847
-// Function ID: 10848
+// Module ID: 10848
+// Function ID: 10849
 // Name: VoiceActivityStatus
-// Dependencies: [19, 21, 5398, 1114, 10848, 10838, 2]
+// Dependencies: [19, 21, 5398, 1114, 10849, 10839, 2]
 // Exports: default, getVoiceActivityStatusText
 
-// Module 10847 (VoiceActivityStatus)
+// Module 10848 (VoiceActivityStatus)
 import intl3 from "intl" /* 1114 */;
-import ActivityStatusTextDefault from "ActivityStatusText" /* 10838 */;
-import UserProfileVoiceActivityIconDefault from "UserProfileVoiceActivityIcon" /* 10848 */;
+import ActivityStatusTextDefault from "ActivityStatusText" /* 10839 */;
+import UserProfileVoiceActivityIconDefault from "UserProfileVoiceActivityIcon" /* 10849 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

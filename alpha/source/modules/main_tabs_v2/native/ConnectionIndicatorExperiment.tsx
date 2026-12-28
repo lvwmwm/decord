@@ -1,9 +1,9 @@
-// Module ID: 16099
-// Function ID: 16100
+// Module ID: 16106
+// Function ID: 16107
 // Name: ConnectionIndicatorExperiment
 // Dependencies: [1456, 2]
 
-// Module 16099 (ConnectionIndicatorExperiment)
+// Module 16106 (ConnectionIndicatorExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

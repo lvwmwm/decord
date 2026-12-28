@@ -1,10 +1,10 @@
-// Module ID: 8113
-// Function ID: 8114
+// Module ID: 8114
+// Function ID: 8115
 // Name: TwoWayLinkDiscordConsent
-// Dependencies: [5, 32, 19, 17, 1071, 21, 3, 5398, 8104, 1510, 7857, 1259, 8075, 38, 6868, 7790, 5939, 1114, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 21, 3, 5398, 8105, 1510, 7857, 1259, 8076, 38, 6868, 7790, 5939, 1114, 2]
 // Exports: TwoWayLinkDiscordConsent
 
-// Module 8113 (TwoWayLinkDiscordConsent)
+// Module 8114 (TwoWayLinkDiscordConsent)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;

@@ -1,15 +1,15 @@
-// Module ID: 12832
-// Function ID: 12833
+// Module ID: 12834
+// Function ID: 12835
 // Name: getSharedFrameDestination
-// Dependencies: [5268, 5262, 7999, 11049, 11202, 5553, 5581, 12833, 2]
+// Dependencies: [5268, 5262, 7999, 11050, 11203, 5553, 5581, 12835, 2]
 // Exports: default
 
-// Module 12832 (getSharedFrameDestination)
+// Module 12834 (getSharedFrameDestination)
 import GuildRecord from "GuildRecord" /* 5268 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11049 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 11202 */;
-import findLoadedAppChannelDefault from "findLoadedAppChannel" /* 12833 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11050 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 11203 */;
+import findLoadedAppChannelDefault from "findLoadedAppChannel" /* 12835 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
 import size from "module_2" /* 2 */;

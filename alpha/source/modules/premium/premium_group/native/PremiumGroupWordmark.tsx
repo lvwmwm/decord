@@ -1,10 +1,10 @@
-// Module ID: 10351
-// Function ID: 10352
+// Module ID: 10352
+// Function ID: 10353
 // Name: PremiumGroupWordmark
-// Dependencies: [19, 21, 5916, 575, 8278, 2]
+// Dependencies: [19, 21, 5916, 575, 8279, 2]
 // Exports: default
 
-// Module 10351 (PremiumGroupWordmark)
+// Module 10352 (PremiumGroupWordmark)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useToken2 from "useToken" /* 5916 */;
@@ -13,8 +13,8 @@ import size from "module_2" /* 2 */;
 
 let tmp2;
 let tmp5;
-const inlineStyles = tmp2(8278);
-const inlineStylesDefault = tmp5(8278);
+const inlineStyles = tmp2(8279);
+const inlineStylesDefault = tmp5(8279);
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/premium/premium_group/native/PremiumGroupWordmark.tsx");
 

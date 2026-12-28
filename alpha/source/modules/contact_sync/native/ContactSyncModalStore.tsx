@@ -1,12 +1,12 @@
-// Module ID: 14127
-// Function ID: 14128
+// Module ID: 14129
+// Function ID: 14130
 // Name: ContactSyncModalStore
-// Dependencies: [7641, 1392, 14128, 1071, 560, 1266, 2]
+// Dependencies: [7641, 1392, 14130, 1071, 560, 1266, 2]
 // Exports: getIsOnboarding, initialize, setAllowEmail, setAllowPhone, setAllowSync, setError, setName, setPermissionState, setPhone, setPhoneToken, setSuggestions, useIsOnboarding
 
-// Module 14127 (ContactSyncModalStore)
+// Module 14129 (ContactSyncModalStore)
 import Constants from "Constants" /* 1071 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 14128 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 14130 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
 import UserStore from "UserStore" /* 1392 */;
 import module_560 from "module_560" /* 560 */;

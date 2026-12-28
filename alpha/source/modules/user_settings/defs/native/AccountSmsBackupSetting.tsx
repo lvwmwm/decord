@@ -1,9 +1,9 @@
-// Module ID: 17285
-// Function ID: 17286
+// Module ID: 17293
+// Function ID: 17294
 // Name: AccountSmsBackupSetting
-// Dependencies: [1392, 8660, 1071, 7579, 504, 17279, 1114, 17274, 17282, 5833, 5973, 7578, 2128, 7581, 12, 12313, 17191, 2]
+// Dependencies: [1392, 8661, 1071, 7579, 504, 17287, 1114, 17282, 17290, 5833, 5973, 7578, 2128, 7581, 12, 12315, 17199, 2]
 
-// Module 17285 (AccountSmsBackupSetting)
+// Module 17293 (AccountSmsBackupSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
@@ -12,18 +12,18 @@ import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import PhoneConstants from "PhoneConstants" /* 7579 */;
 import PhoneActionCreators from "PhoneActionCreators" /* 7581 */;
-import SettingsConstants from "SettingsConstants" /* 8660 */;
-import SettingsAccountUtils from "SettingsAccountUtils" /* 17191 */;
-import MFAActionCreatorsDefault from "MFAActionCreators" /* 17274 */;
-import showUserSettingsInputAlertDefault from "showUserSettingsInputAlert" /* 17282 */;
+import SettingsConstants from "SettingsConstants" /* 8661 */;
+import SettingsAccountUtils from "SettingsAccountUtils" /* 17199 */;
+import MFAActionCreatorsDefault from "MFAActionCreators" /* 17282 */;
+import showUserSettingsInputAlertDefault from "showUserSettingsInputAlert" /* 17290 */;
 import UserStore from "UserStore" /* 1392 */;
 import module_12 from "module_12" /* 12 */;
-import SettingBuilders from "SettingBuilders" /* 12313 */;
+import SettingBuilders from "SettingBuilders" /* 12315 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const account_MFAUtils = tmp(17279);
-const f115489 = () => currentUser.getCurrentUser();
+const account_MFAUtils = tmp(17287);
+const f115591 = () => currentUser.getCurrentUser();
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
 const UserFlags = Constants.UserFlags;
 let closure_5 = PhoneConstants.PHONE_VERIFICATION_MODAL_KEY;
@@ -75,7 +75,7 @@ let obj = {
     let currentUser;
     const items = [UserStore];
     const obj = get_initialized;
-    const stateFromStores = obj.useStateFromStores(items, f115489);
+    const stateFromStores = obj.useStateFromStores(items, f115591);
     let sMSBackupDisabledMessage = null;
     if (null != stateFromStores) {
       const tmpResult = account_MFAUtils;
@@ -107,7 +107,7 @@ let obj = {
   useDescription: function useAccountSMSBackupSettingDescription() {
     const items = [UserStore];
     const obj = get_initialized;
-    const stateFromStores = obj.useStateFromStores(items, f115489);
+    const stateFromStores = obj.useStateFromStores(items, f115591);
     let sMSBackupDisabledMessage = null;
     if (null != stateFromStores) {
       const tmpResult = account_MFAUtils;

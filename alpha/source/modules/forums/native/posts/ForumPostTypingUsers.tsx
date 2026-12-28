@@ -1,10 +1,10 @@
-// Module ID: 12959
-// Function ID: 12960
+// Module ID: 12961
+// Function ID: 12962
 // Name: ForumPostTypingUsers
-// Dependencies: [19, 17, 21, 5398, 575, 9316, 12960, 12961, 1662, 1189, 5925, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 9317, 12962, 12963, 1662, 1189, 5925, 2]
 // Exports: default
 
-// Module 12959 (ForumPostTypingUsers)
+// Module 12961 (ForumPostTypingUsers)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;

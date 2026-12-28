@@ -1,14 +1,14 @@
-// Module ID: 9508
-// Function ID: 9509
+// Module ID: 9509
+// Function ID: 9510
 // Name: showAudioOutputSelector
-// Dependencies: [17, 9509, 1383, 5834, 9510, 2128, 2]
+// Dependencies: [17, 9510, 1383, 5834, 9511, 2128, 2]
 // Exports: showAudioOutputSelector
 
-// Module 9508 (showAudioOutputSelector)
+// Module 9509 (showAudioOutputSelector)
 import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import VoicePanelHeaderConstants from "VoicePanelHeaderConstants" /* 9509 */;
+import VoicePanelHeaderConstants from "VoicePanelHeaderConstants" /* 9510 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
@@ -23,7 +23,7 @@ export function showAudioOutputSelector(channelId, isConnectedToVoiceChannel) {
   if (obj.isAndroid()) {
     const obj3 = { channelId, isConnectedToVoiceChannel };
     const obj2 = ActionSheetActionCreatorsDefault;
-    obj2.openLazy(asyncRequire(9510, tmp2.paths), closure_4, obj3);
+    obj2.openLazy(asyncRequire(9511, tmp2.paths), closure_4, obj3);
   } else {
     const AudioRoutePicker = NativeModules.AudioRoutePicker;
     if (AudioRoutePicker != null) {

@@ -1,10 +1,10 @@
-// Module ID: 21015
-// Function ID: 21016
+// Module ID: 21020
+// Function ID: 21021
 // Name: GuildSettingsModalStickerInfoActionSheet
-// Dependencies: [5, 32, 19, 17, 6324, 21, 504, 11662, 6116, 1114, 7818, 7817, 575, 7113, 7022, 10249, 21007, 6141, 2]
+// Dependencies: [5, 32, 19, 17, 6324, 21, 504, 11663, 6116, 1114, 7818, 7817, 575, 7113, 7022, 10250, 21012, 6141, 2]
 
-// Module 21015 (GuildSettingsModalStickerInfoActionSheet)
-import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsStickerCreateModal" /* 21007 */;
+// Module 21020 (GuildSettingsModalStickerInfoActionSheet)
+import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsStickerCreateModal" /* 21012 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

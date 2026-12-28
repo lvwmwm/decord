@@ -1,15 +1,15 @@
-// Module ID: 18376
-// Function ID: 18377
+// Module ID: 18384
+// Function ID: 18385
 // Name: ShopSkipCategoriesFilter
-// Dependencies: [19, 17, 8524, 21, 5398, 575, 504, 5924, 5925, 8523, 2]
+// Dependencies: [19, 17, 8525, 21, 5398, 575, 504, 5924, 5925, 8524, 2]
 // Exports: ShopSkipCategoriesFilter
 
-// Module 18376 (ShopSkipCategoriesFilter)
+// Module 18384 (ShopSkipCategoriesFilter)
 import nativeDefault from "native" /* 575 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8523 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8524 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8524 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8525 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

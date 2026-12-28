@@ -1,15 +1,15 @@
-// Module ID: 9390
-// Function ID: 9391
+// Module ID: 9391
+// Function ID: 9392
 // Name: useGetEventChannelsByType
-// Dependencies: [5254, 5329, 5330, 9348, 504, 9347, 2]
+// Dependencies: [5254, 5329, 5330, 9349, 504, 9348, 2]
 // Exports: useCanCreateEventInStageChannel, useCanCreateEventInVoiceChannel, useGetEventChannelsByType
 
-// Module 9390 (useGetEventChannelsByType)
+// Module 9391 (useGetEventChannelsByType)
 import GuildChannelStore2 from "GuildChannelStore" /* 5329 */;
-import useManageResourcePermissions from "useManageResourcePermissions" /* 9347 */;
+import useManageResourcePermissions from "useManageResourcePermissions" /* 9348 */;
 import StageInstanceStore from "StageInstanceStore" /* 5254 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import PermissionsConstants from "PermissionsConstants" /* 9348 */;
+import PermissionsConstants from "PermissionsConstants" /* 9349 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

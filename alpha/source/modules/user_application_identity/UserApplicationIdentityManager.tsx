@@ -1,9 +1,9 @@
-// Module ID: 21462
-// Function ID: 21463
+// Module ID: 21468
+// Function ID: 21469
 // Name: UserApplicationIdentityManager
 // Dependencies: [8020, 7785, 2]
 
-// Module 21462 (UserApplicationIdentityManager)
+// Module 21468 (UserApplicationIdentityManager)
 import UserApplicationIdentityActionCreators from "UserApplicationIdentityActionCreators" /* 8020 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 import size from "module_2" /* 2 */;

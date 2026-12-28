@@ -1,14 +1,14 @@
-// Module ID: 18597
-// Function ID: 18598
+// Module ID: 18605
+// Function ID: 18606
 // Name: DataAndPrivacyScreen
-// Dependencies: [19, 6076, 8660, 1071, 21, 18589, 17334, 1114, 2198, 17332, 9545, 1509, 17373, 17376, 12313, 17330, 17196, 2]
+// Dependencies: [19, 6076, 8661, 1071, 21, 18597, 17342, 1114, 2198, 17340, 9546, 1509, 17381, 17384, 12315, 17338, 17204, 2]
 // Exports: default
 
-// Module 18597 (DataAndPrivacyScreen)
+// Module 18605 (DataAndPrivacyScreen)
 import intl8 from "intl" /* 1114 */;
-import SettingsConstants from "SettingsConstants" /* 8660 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9545 */;
-import SettingBuilders from "SettingBuilders" /* 12313 */;
+import SettingsConstants from "SettingsConstants" /* 8661 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9546 */;
+import SettingBuilders from "SettingBuilders" /* 12315 */;
 import react from "react" /* 19 */;
 import ConsentStore from "ConsentStore" /* 6076 */;
 import Constants from "Constants" /* 1071 */;
@@ -64,9 +64,9 @@ export default function DataAndPrivacySettings() {
   const tmp3 = dependencyMap;
   let obj = stackNavigation(1509);
   stackNavigation = obj.useStackNavigation();
-  let obj2 = stackNavigation(18589);
+  let obj2 = stackNavigation(18597);
   const pinotDataPrivacySections = obj2.usePinotDataPrivacySections();
-  let obj3 = stackNavigation(17334);
+  let obj3 = stackNavigation(17342);
   let obj4 = { settings: items, subLabel: format(prop, obj5) };
   items = [MobileUserSettings.USE_DATA_TO_IMPROVE_DISCORD];
   const isProfilePrivacyLocked = obj3.useIsProfilePrivacyLocked();
@@ -114,7 +114,7 @@ export default function DataAndPrivacySettings() {
   let tmp14;
   const push2 = items1.push;
   if (isProfilePrivacyLocked) {
-    tmp14 = closure_8(tmp2(17332).ProfilePrivacyNotice, {});
+    tmp14 = closure_8(tmp2(17340).ProfilePrivacyNotice, {});
   }
   const obj19 = { label: tmp14, settings: items6, subLabel: intl7.format(tmp2(1114).t.N1P5gE, obj20) };
   items6 = [MobileUserSettings.PROFILE_PRIVACY];
@@ -178,8 +178,8 @@ export default function DataAndPrivacySettings() {
     HermesBuiltin.arraySpread(items, items3, tmp3 + 1);
     return createList(obj);
   }, items8);
-  const obj23 = { screen: tmp2(17330).SettingsScreen.DATA_AND_PRIVACY };
-  const tmp9Result = items1(17330);
-  items9 = [closure_8(tmp9Result, obj23), closure_8(items1(17196), { node: memo })];
+  const obj23 = { screen: tmp2(17338).SettingsScreen.DATA_AND_PRIVACY };
+  const tmp9Result = items1(17338);
+  items9 = [closure_8(tmp9Result, obj23), closure_8(items1(17204), { node: memo })];
   return closure_10(closure_9, obj22);
 };

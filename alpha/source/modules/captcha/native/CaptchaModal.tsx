@@ -1,23 +1,23 @@
-// Module ID: 20654
-// Function ID: 20655
+// Module ID: 20659
+// Function ID: 20660
 // Name: CaptchaModal
-// Dependencies: [19, 17, 18686, 18687, 21, 5398, 7490, 1510, 20655, 7818, 5924, 20656, 5925, 1114, 5939, 6159, 20660, 18693, 2]
+// Dependencies: [19, 17, 18694, 18695, 21, 5398, 7490, 1510, 20660, 7818, 5924, 20661, 5925, 1114, 5939, 6159, 20665, 18701, 2]
 // Exports: default
 
-// Module 20654 (CaptchaModal)
+// Module 20659 (CaptchaModal)
 import intl4 from "intl" /* 1114 */;
 import Link from "Link" /* 1510 */;
 import Stack_Stack from "Stack/Stack" /* 5924 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import SharedCaptchaUtils from "SharedCaptchaUtils" /* 6159 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18686 */;
-import RegistrationUtils from "RegistrationUtils" /* 18693 */;
-import DisguiseSpotIllustration from "DisguiseSpotIllustration" /* 20656 */;
-import CaptchaUtilsDefault from "CaptchaUtils" /* 20660 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18694 */;
+import RegistrationUtils from "RegistrationUtils" /* 18701 */;
+import DisguiseSpotIllustration from "DisguiseSpotIllustration" /* 20661 */;
+import CaptchaUtilsDefault from "CaptchaUtils" /* 20665 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import RegistrationConstants from "RegistrationConstants" /* 18687 */;
+import RegistrationConstants from "RegistrationConstants" /* 18695 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -79,7 +79,7 @@ export default function CaptchaModal(arg0) {
     }
     return str;
   }, items);
-  let closure_9 = onReject(20655)({ onReject, analyticsType: memo });
+  let closure_9 = onReject(20660)({ onReject, analyticsType: memo });
   const effect = react.useEffect(() => {
     closure_4.dismiss();
   }, []);

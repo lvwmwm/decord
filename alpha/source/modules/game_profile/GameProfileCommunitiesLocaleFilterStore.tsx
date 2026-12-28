@@ -1,10 +1,10 @@
-// Module ID: 9821
-// Function ID: 9822
+// Module ID: 9822
+// Function ID: 9823
 // Name: GameProfileCommunitiesLocaleFilterStore
 // Dependencies: [560, 2]
 // Exports: useGameProfileCommunitiesLocaleFilterExclusions
 
-// Module 9821 (GameProfileCommunitiesLocaleFilterStore)
+// Module 9822 (GameProfileCommunitiesLocaleFilterStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

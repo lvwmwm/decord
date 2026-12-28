@@ -1,10 +1,10 @@
-// Module ID: 19572
-// Function ID: 19573
+// Module ID: 19588
+// Function ID: 19589
 // Name: ConjureAddToServerIncludes
-// Dependencies: [32, 19, 17, 7020, 5250, 21, 575, 5398, 5925, 1114, 4499, 9435, 8001, 7113, 6996, 7022, 504, 6022, 12857, 2]
+// Dependencies: [32, 19, 17, 7020, 5250, 21, 575, 5398, 5925, 1114, 4499, 9436, 8001, 7113, 6996, 7022, 504, 6022, 12859, 2]
 // Exports: default
 
-// Module 19572 (ConjureAddToServerIncludes)
+// Module 19588 (ConjureAddToServerIncludes)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -69,7 +69,7 @@ function ChannelName(placement) {
       return _undefined(null);
     }
   };
-  const BottomSheetTextInput = tmp4(9435).BottomSheetTextInput;
+  const BottomSheetTextInput = tmp4(9436).BottomSheetTextInput;
   const children = [metroImportDefault(BottomSheetTextInput, obj), ];
   let tmp10Result = null;
   const tmp8 = React4;

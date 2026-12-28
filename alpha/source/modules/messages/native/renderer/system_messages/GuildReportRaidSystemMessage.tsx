@@ -1,18 +1,18 @@
-// Module ID: 8738
-// Function ID: 8739
+// Module ID: 8739
+// Function ID: 8740
 // Name: GuildReportRaidSystemMessage
-// Dependencies: [5250, 5262, 8639, 8646, 8731, 8648, 8732, 8650, 1114, 1421, 1419, 2]
+// Dependencies: [5250, 5262, 8640, 8647, 8732, 8649, 8733, 8651, 1114, 1421, 1419, 2]
 // Exports: createGuildReportRaidSystemMessage
 
-// Module 8738 (GuildReportRaidSystemMessage)
+// Module 8739 (GuildReportRaidSystemMessage)
 import intl3 from "intl" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1421 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8639 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8646 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8648 */;
-import GuildAlertModeSystemMessage from "GuildAlertModeSystemMessage" /* 8731 */;
-import getTagPropertiesDefault from "getTagProperties" /* 8732 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8640 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8647 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8649 */;
+import GuildAlertModeSystemMessage from "GuildAlertModeSystemMessage" /* 8732 */;
+import getTagPropertiesDefault from "getTagProperties" /* 8733 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import size from "module_2" /* 2 */;
@@ -52,7 +52,7 @@ export function createGuildReportRaidSystemMessage(roleStyle) {
   }
   const obj4 = { content: intl.formatToParts(intl3.t["MTmH+u"], obj3), username: intl2.string(intl3.t.hG1StD), usernameColor: automodUsernameColor, avatarURL: ensureAvatarSource(makeSource(tmp8Result4.getAutomodAvatarURL())).uri };
   const tmp11 = getTagPropertiesDefault({ message, channel, isSystemDM: true, colors: tmp3 });
-  const merged = Object.assign(tmp(8650)(roleStyle));
+  const merged = Object.assign(tmp(8651)(roleStyle));
   intl = tmp8(1114).intl;
   intl2 = tmp8(1114).intl;
   if (automodUsernameColor == null) {

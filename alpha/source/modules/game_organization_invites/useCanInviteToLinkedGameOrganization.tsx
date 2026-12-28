@@ -1,10 +1,10 @@
-// Module ID: 12637
-// Function ID: 12638
+// Module ID: 12639
+// Function ID: 12640
 // Name: useCanInviteToLinkedGameOrganization
-// Dependencies: [5311, 5305, 5330, 1071, 8770, 504, 2]
+// Dependencies: [5311, 5305, 5330, 1071, 8771, 504, 2]
 // Exports: canInviteToLinkedGameOrganization, default, hasCanInviteRole
 
-// Module 12637 (useCanInviteToLinkedGameOrganization)
+// Module 12639 (useCanInviteToLinkedGameOrganization)
 import Constants from "Constants" /* 1071 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;

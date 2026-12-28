@@ -15,7 +15,7 @@ import module_560 from "module_560" /* 560 */;
 import SafeAreaStore from "SafeAreaStore" /* 1638 */;
 import size_mod from "module_2" /* 2 */;
 
-const f85305 = () => state.setState((arg0) => closure_1_4(arg0));
+const f85380 = () => state.setState((arg0) => closure_1_4(arg0));
 function getDimensionsStoreStateForEntry(appEntryKey, arg1) {
   let height2;
   let height4;
@@ -132,16 +132,16 @@ const Dimensions = react_native.Dimensions;
 let byAppEntry = module_560.create(() => getDimensionsStoreState(undefined));
 const subscription = SafeAreaStore.subscribe(() => {
   const obj = react_native2;
-  obj.batchUpdates(f85305);
+  obj.batchUpdates(f85380);
 });
 subscribeToKeyboardUIStore(() => {
   const obj = react_native2;
-  obj.batchUpdates(f85305);
+  obj.batchUpdates(f85380);
 });
 const listener = Dimensions.addEventListener("change", () => {
   let state;
   const obj = react_native2;
-  obj.batchUpdates(f85305);
+  obj.batchUpdates(f85380);
 });
 let size = size_mod;
 const result = size.fileFinishedImporting("modules/screen/native/DimensionsStore.android.tsx");

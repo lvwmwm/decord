@@ -1,10 +1,10 @@
-// Module ID: 9719
-// Function ID: 9720
+// Module ID: 9720
+// Function ID: 9721
 // Name: maybeCreateMessageRecordFromSnapshot
 // Dependencies: [6793, 2]
 // Exports: default
 
-// Module 9719 (maybeCreateMessageRecordFromSnapshot)
+// Module 9720 (maybeCreateMessageRecordFromSnapshot)
 import isForwardMessageDefault from "isForwardMessage" /* 6793 */;
 import size from "module_2" /* 2 */;
 

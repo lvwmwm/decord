@@ -1,7 +1,7 @@
 // Module ID: 7986
 // Function ID: 7987
 // Name: ConjureActionCreators
-// Dependencies: [109, 5, 7987, 5262, 5577, 1392, 7988, 7991, 5552, 1071, 6266, 4, 572, 1289, 7992, 5606, 7994, 559, 7995, 7996, 7998, 5553, 7835, 8019, 8020, 8022, 5490, 8023, 8026, 1083, 8037, 2]
+// Dependencies: [109, 5, 7987, 5262, 5577, 1392, 7988, 7991, 5552, 1071, 6266, 4, 572, 1289, 7992, 5606, 7994, 559, 7995, 7996, 7998, 5553, 7835, 8019, 8020, 8022, 5490, 8023, 8028, 1083, 8039, 2]
 // Exports: applyPublishedPreview, applyRemixPreview, approveConjureBotPermissions, clearGlobalChatProject, createProject, createRemix, deleteProjectInBackground, fetchApplicationChannels, fetchMissingConjureProjectNow, fetchProjectLimit, grantConjureDiscordAccess, installConjureProjectForCollaborator, isConjureProjectReadDone, isConjureProjectUnavailable, listGuildProjects, loadMissingConjureProjects, makeConjureProjectPersonal, prefetchProject, refetchProjectsAfterReconnect, refreshPreviewApplication, selectGlobalChatProject, setConjureProjectServer, setSelectedProjectForGuild, takePrefetchedRead
 
 // Module 7986 (ConjureActionCreators)
@@ -15,7 +15,7 @@ import conjureProjectSockets from "conjureProjectSockets" /* 7995 */;
 import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7996 */;
 import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7998 */;
 import releaseConjurePreviewFrameDefault from "releaseConjurePreviewFrame" /* 8023 */;
-import conjureAppInServer from "conjureAppInServer" /* 8026 */;
+import conjureAppInServer from "conjureAppInServer" /* 8028 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7987 */;

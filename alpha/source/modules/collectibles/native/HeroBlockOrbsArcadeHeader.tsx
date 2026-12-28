@@ -1,10 +1,10 @@
-// Module ID: 18525
-// Function ID: 18526
+// Module ID: 18533
+// Function ID: 18534
 // Name: HeroBlockOrbsArcadeHeader
-// Dependencies: [32, 19, 17, 5399, 9929, 1071, 21, 575, 10047, 18526, 5398, 9928, 6276, 8278, 5916, 671, 5395, 504, 17625, 1510, 5946, 9144, 6121, 18527, 5952, 5925, 1114, 5939, 6214, 5405, 5431, 2]
+// Dependencies: [32, 19, 17, 5399, 9930, 1071, 21, 575, 10048, 18534, 5398, 9929, 6276, 8279, 5916, 671, 5395, 504, 17633, 1510, 5946, 9145, 6121, 18535, 5952, 5925, 1114, 5939, 6214, 5405, 5431, 2]
 // Exports: default
 
-// Module 18525 (HeroBlockOrbsArcadeHeader)
+// Module 18533 (HeroBlockOrbsArcadeHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import shared from "shared" /* 5405 */;
@@ -12,17 +12,17 @@ import native from "native" /* 5431 */;
 import useToken from "useToken" /* 5916 */;
 import useThemeDefault from "useTheme" /* 6214 */;
 import QuestContent from "QuestContent" /* 6276 */;
-import inlineStyles from "inlineStyles" /* 8278 */;
-import QuestUtils from "QuestUtils" /* 9928 */;
-import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9929 */;
-import _modDef18526 from "module_18526" /* 18526 */;
+import inlineStyles from "inlineStyles" /* 8279 */;
+import QuestUtils from "QuestUtils" /* 9929 */;
+import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9930 */;
+import _modDef18534 from "module_18534" /* 18534 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import AssetUtils from "AssetUtils" /* 10047 */;
+import AssetUtils from "AssetUtils" /* 10048 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -104,7 +104,7 @@ function RadialGradientLayer(color) {
       items1 = [authStore(Defs, obj4), ];
       const size2 = { width: "100%", height: "100%", fill: "url(#" + id + ")" };
       const _HermesInternal3 = HermesInternal;
-      const Rect = tmp11(8278).Rect;
+      const Rect = tmp11(8279).Rect;
       items1[1] = authStore(Rect, size2);
       tmp6Result = tmp6(tmp9, size1);
     }
@@ -218,7 +218,7 @@ function HeroBlockOrbsArcadeHeaderContent(bleedsOntoPage) {
         preventsDisplaySleepDuringVideoPlayback: false,
         importantForAccessibility: "no-hide-descendants"
       };
-      obj9 = { uri: require("module_18526") };
+      obj9 = { uri: require("module_18534") };
       const VideoComponent = tmp2(tmp3[21]).VideoComponent;
       tmp28 = !isInView;
       if (isInView) {
@@ -278,7 +278,7 @@ function HeroBlockOrbsArcadeHeaderContent(bleedsOntoPage) {
     return closure_11(fontScale, obj5);
   }
   const obj21 = { source: obj22, style: tmp.image, accessible: false };
-  obj22 = { uri: require("module_18527") };
+  obj22 = { uri: require("module_18535") };
   const tmp4Result = require("FastImage");
   tmp26Result = tmp26(tmp4Result, obj21);
 }
@@ -290,7 +290,7 @@ const QuestHomeSection = QuestHomeNavigationStore.QuestHomeSection;
 ({ jsx: c10, jsxs: unpackModuleId, Fragment: closure_12 } = Fragment);
 let c13 = 289;
 const PX_16 = nativeDefault.space.PX_16;
-const metadata = AssetUtils.convertVideoToFirstFrameImageWithMediaProxy(_modDef18526);
+const metadata = AssetUtils.convertVideoToFirstFrameImageWithMediaProxy(_modDef18534);
 const PX_48 = nativeDefault.space.PX_48;
 const ellipse = { cx: 85.5, cy: 267.5, rx: 329, ry: 217, rotation: 63 };
 const ellipse2 = { cx: 67, cy: 231, rx: 185, ry: 155 };

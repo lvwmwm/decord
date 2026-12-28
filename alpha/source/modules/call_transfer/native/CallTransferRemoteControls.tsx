@@ -1,10 +1,10 @@
-// Module ID: 20548
-// Function ID: 20549
+// Module ID: 20553
+// Function ID: 20554
 // Name: CallTransferRemoteControls
-// Dependencies: [19, 17, 502, 5590, 12144, 1071, 12117, 12141, 21, 5398, 575, 7024, 14886, 19225, 14852, 19226, 504, 19260, 1114, 3651, 12116, 1662, 9113, 19266, 19248, 19246, 19251, 5924, 9520, 9522, 13138, 9501, 5833, 5836, 9516, 9518, 13974, 5939, 13973, 12292, 5231, 19283, 19281, 12143, 5834, 6116, 13972, 6940, 1109, 19230, 6125, 9314, 2]
+// Dependencies: [19, 17, 502, 5590, 12146, 1071, 12119, 12143, 21, 5398, 575, 7024, 14892, 19233, 14858, 19234, 504, 19268, 1114, 3651, 12118, 1662, 9114, 19274, 19256, 19254, 19259, 5924, 9521, 9523, 13140, 9502, 5833, 5836, 9517, 9519, 13976, 5939, 13975, 12294, 5231, 19291, 19289, 12145, 5834, 6116, 13974, 6940, 1109, 19238, 6125, 9315, 2]
 // Exports: CallTransferRemoteControls
 
-// Module 20548 (CallTransferRemoteControls)
+// Module 20553 (CallTransferRemoteControls)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,17 +14,17 @@ import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /*
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
 import HapticUtils from "HapticUtils" /* 5836 */;
 import Card_Card from "Card/Card" /* 7024 */;
-import CallsUtils from "CallsUtils" /* 9501 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12117 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 12292 */;
-import CallTransferActionCreators from "CallTransferActionCreators" /* 19266 */;
-import useSoundboardConfig from "useSoundboardConfig" /* 19281 */;
-import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 19283 */;
+import CallsUtils from "CallsUtils" /* 9502 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12119 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 12294 */;
+import CallTransferActionCreators from "CallTransferActionCreators" /* 19274 */;
+import useSoundboardConfig from "useSoundboardConfig" /* 19289 */;
+import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 19291 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import VoiceStateStore from "VoiceStateStore" /* 5590 */;
-import CallTransferStore from "CallTransferStore" /* 12144 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12141 */;
+import CallTransferStore from "CallTransferStore" /* 12146 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12143 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -112,13 +112,13 @@ export function CallTransferRemoteControls(channel) {
   let closure_10;
   let tmp = closure_12();
   let tmp2 = channel;
-  let obj = channel(14886);
+  let obj = channel(14892);
   const canChannelUseSoundboard = obj.useCanChannelUseSoundboard(channel);
-  let obj2 = channel(19225);
+  let obj2 = channel(19233);
   const canInviteMembers = obj2.useCanInviteMembers(channel.id);
   let tmp6 = sessionId;
-  const tmp7 = sessionId(14852)(channel);
-  let obj3 = channel(19226);
+  const tmp7 = sessionId(14858)(channel);
+  let obj3 = channel(19234);
   dependencyMap = obj3.useInviteMembersCallback(channel.id);
   let obj4 = channel(504);
   const items = [flag3, flag4];
@@ -164,14 +164,14 @@ export function CallTransferRemoteControls(channel) {
   if (flag5 == null) {
     flag5 = false;
   }
-  const tmp2Result = tmp2(19260);
+  const tmp2Result = tmp2(19268);
   const transferDevice = tmp2Result.useTransferDevice(sessionId);
   name = transferDevice.name;
   const glyph = transferDevice.glyph;
   let intl = tmp2(1114).intl;
   const formatToPlainStringResult = intl.formatToPlainString(tmp6(3651).uWHJZf, { deviceName: name });
   let obj6 = flag;
-  const context = flag.useContext(tmp6(12116));
+  const context = flag.useContext(tmp6(12118));
   ({ setMode: c9, safeArea, dockRowInset, isRemoteDrawerShown, dockSheetWidth } = context);
   const items2 = [closure_14, safeArea, dockRowInset];
   let c0;
@@ -221,7 +221,7 @@ export function CallTransferRemoteControls(channel) {
   CallTransferRemoteControlsTsx2.__workletHash = 14813752744504;
   CallTransferRemoteControlsTsx2.__initData = tmp18;
   const animatedStyle1 = tmp2Result6.useAnimatedStyle(CallTransferRemoteControlsTsx2);
-  const tmp24 = tmp6(9113)(isRemoteDrawerShown);
+  const tmp24 = tmp6(9114)(isRemoteDrawerShown);
   closure_10 = tmp24;
   const items6 = [tmp24, sessionId];
   const effect = obj6.useEffect(() => {
@@ -238,16 +238,16 @@ export function CallTransferRemoteControls(channel) {
   View = tmp6(1662).View;
   const obj7 = { style: items8, children: items9 };
   items8 = [tmp.dockRow, animatedStyle1];
-  const obj8 = { style: tmp.tile, children: closure_10(tmp2(19248).DockChannelIcon, { streaming: false }) };
+  const obj8 = { style: tmp.tile, children: closure_10(tmp2(19256).DockChannelIcon, { streaming: false }) };
   const View2 = tmp6(1662).View;
   items9 = [closure_10(flag2, obj8), , ];
   const obj9 = { style: tmp.identity, children: closure_10(TransferStatusText, obj10) };
   obj10 = { status: tmp2Result8.getHeldCallStatus(name, glyph) };
-  TransferStatusText = tmp2(19246).TransferStatusText;
-  tmp2Result8 = tmp2(19251);
+  TransferStatusText = tmp2(19254).TransferStatusText;
+  tmp2Result8 = tmp2(19259);
   items9[1] = closure_10(flag2, obj9);
   const obj11 = { channelId: channel.id, sessionId };
-  items9[2] = closure_10(tmp2(19251).CallTransferButton, obj11);
+  items9[2] = closure_10(tmp2(19259).CallTransferButton, obj11);
   items10 = [closure_11(View2, obj7), ];
   const obj12 = { spacing: tmp6(575).space.PX_8, children: items12 };
   const Stack = tmp2(5924).Stack;
@@ -303,14 +303,14 @@ export function CallTransferRemoteControls(channel) {
   };
   intl2 = tmp2(1114).intl;
   if (flag3) {
-    MicrophoneSlashIcon = tmp2(9520).MicrophoneDenyIcon;
+    MicrophoneSlashIcon = tmp2(9521).MicrophoneDenyIcon;
   } else {
     if (!tmp9) {
       if (!flag5) {
-        MicrophoneSlashIcon = tmp2(13138).MicrophoneIcon;
+        MicrophoneSlashIcon = tmp2(13140).MicrophoneIcon;
       }
     }
-    MicrophoneSlashIcon = tmp2(9522).MicrophoneSlashIcon;
+    MicrophoneSlashIcon = tmp2(9523).MicrophoneSlashIcon;
   }
   items11 = [tmp28(tmp29, obj14), ];
   const obj15 = {
@@ -335,11 +335,11 @@ export function CallTransferRemoteControls(channel) {
   };
   intl3 = tmp2(1114).intl;
   if (flag4) {
-    HeadphonesIcon = tmp2(9516).HeadphonesDenyIcon;
+    HeadphonesIcon = tmp2(9517).HeadphonesDenyIcon;
   } else if (flag) {
-    HeadphonesIcon = tmp2(9518).HeadphonesSlashIcon;
+    HeadphonesIcon = tmp2(9519).HeadphonesSlashIcon;
   } else {
-    HeadphonesIcon = tmp2(13974).HeadphonesIcon;
+    HeadphonesIcon = tmp2(13976).HeadphonesIcon;
   }
   items11[1] = closure_10(ToggleKey, obj15);
   items12 = [closure_11(Stack2, obj13), ];
@@ -350,7 +350,7 @@ export function CallTransferRemoteControls(channel) {
     variant: "secondary",
     text: intl4.string(tmp2(1114).t.ABjMWI),
     collapseText: sharedValue,
-    icon: tmp6(13973),
+    icon: tmp6(13975),
     disabled: tmp30,
     accessibilityHint: stringResult,
     onPress: function openSoundboard() {
@@ -452,7 +452,7 @@ export function CallTransferRemoteControls(channel) {
     variant: "destructive",
     text: intl8.string(tmp2(1114).t["6vrfgt"]),
     collapseText: sharedValue,
-    icon: tmp6(9314),
+    icon: tmp6(9315),
     accessibilityHint: formatToPlainStringResult,
     onPress: function disconnect() {
       _undefined(VoicePanelModes.PIP);

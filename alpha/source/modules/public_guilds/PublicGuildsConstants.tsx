@@ -1,9 +1,9 @@
-// Module ID: 8734
-// Function ID: 8735
+// Module ID: 8735
+// Function ID: 8736
 // Name: PublicGuildsConstants
 // Dependencies: [1071, 1083, 2]
 
-// Module 8734 (PublicGuildsConstants)
+// Module 8735 (PublicGuildsConstants)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;

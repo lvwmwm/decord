@@ -1,18 +1,18 @@
-// Module ID: 8149
-// Function ID: 8150
+// Module ID: 8150
+// Function ID: 8151
 // Name: CrunchyrollLinkSuccess
-// Dependencies: [19, 17, 21, 5398, 8104, 6121, 8150, 5925, 1114, 7790, 5939, 2]
+// Dependencies: [19, 17, 21, 5398, 8105, 6121, 8151, 5925, 1114, 7790, 5939, 2]
 // Exports: default
 
-// Module 8149 (CrunchyrollLinkSuccess)
+// Module 8150 (CrunchyrollLinkSuccess)
 import react_native from "react-native" /* 17 */;
 import intl4 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
-import TwoWayLinkStyles from "TwoWayLinkStyles" /* 8104 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8150 */;
+import TwoWayLinkStyles from "TwoWayLinkStyles" /* 8105 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8151 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

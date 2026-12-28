@@ -1,10 +1,10 @@
-// Module ID: 13879
-// Function ID: 13880
+// Module ID: 13881
+// Function ID: 13882
 // Name: useShouldBlockDMInputForQuarantinedUser
-// Dependencies: [6333, 1071, 13728, 504, 2]
+// Dependencies: [6333, 1071, 13730, 504, 2]
 // Exports: default
 
-// Module 13879 (useShouldBlockDMInputForQuarantinedUser)
+// Module 13881 (useShouldBlockDMInputForQuarantinedUser)
 import Constants from "Constants" /* 1071 */;
 import MessageStore from "MessageStore" /* 6333 */;
 import size from "module_2" /* 2 */;

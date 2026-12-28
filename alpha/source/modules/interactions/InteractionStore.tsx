@@ -1,9 +1,9 @@
-// Module ID: 8610
-// Function ID: 8611
+// Module ID: 8611
+// Function ID: 8612
 // Name: InteractionStore
 // Dependencies: [32, 502, 5250, 1088, 6343, 6342, 6228, 504, 572, 2]
 
-// Module 8610 (InteractionStore)
+// Module 8611 (InteractionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;

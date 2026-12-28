@@ -1,10 +1,10 @@
-// Module ID: 9955
-// Function ID: 9956
+// Module ID: 9956
+// Function ID: 9957
 // Name: TTIAnalyticsUtils
-// Dependencies: [32, 5, 9956, 5823, 1194, 502, 5250, 1365, 1071, 10027, 5256, 21, 5355, 5728, 1273, 1382, 3, 5544, 5543, 10028, 10, 1245, 1259, 10029, 10031, 9, 1088, 10032, 1377, 1383, 10033, 10035, 5833, 5957, 2128, 2]
+// Dependencies: [32, 5, 9957, 5823, 1194, 502, 5250, 1365, 1071, 10028, 5256, 21, 5355, 5728, 1273, 1382, 3, 5544, 5543, 10029, 10, 1245, 1259, 10030, 10032, 9, 1088, 10033, 1377, 1383, 10034, 10036, 5833, 5957, 2128, 2]
 // Exports: currentLoadId, getLastTrackedAppUiViewed2Properties, trackAppLaunchCompleted, trackAppOpened, trackAppUIViewed
 
-// Module 9955 (TTIAnalyticsUtils)
+// Module 9956 (TTIAnalyticsUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import Fragment from "Fragment" /* 21 */;
@@ -15,13 +15,13 @@ import ChannelConstants from "ChannelConstants" /* 5256 */;
 import DeviceUtils from "DeviceUtils" /* 5355 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import getMediaPerformanceClassDefault from "getMediaPerformanceClass" /* 5728 */;
-import AcceptInviteConstants from "AcceptInviteConstants" /* 10027 */;
-import react_nativeDefault from "react-native" /* 10028 */;
-import AppStartInfo2 from "AppStartInfo" /* 10029 */;
-import DidBackgroundAppNativeExperimentDefault from "DidBackgroundAppNativeExperiment" /* 10032 */;
+import AcceptInviteConstants from "AcceptInviteConstants" /* 10028 */;
+import react_nativeDefault from "react-native" /* 10029 */;
+import AppStartInfo2 from "AppStartInfo" /* 10030 */;
+import DidBackgroundAppNativeExperimentDefault from "DidBackgroundAppNativeExperiment" /* 10033 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import CacheStore from "CacheStore" /* 9956 */;
+import CacheStore from "CacheStore" /* 9957 */;
 import ExperimentStore from "ExperimentStore" /* 5823 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

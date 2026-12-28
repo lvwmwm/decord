@@ -1,9 +1,9 @@
-// Module ID: 20697
-// Function ID: 20698
+// Module ID: 20702
+// Function ID: 20703
 // Name: BlockedDomainManager
 // Dependencies: [7785, 1258, 1369, 2]
 
-// Module 20697 (BlockedDomainManager)
+// Module 20702 (BlockedDomainManager)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import shim from "shim" /* 1369 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;

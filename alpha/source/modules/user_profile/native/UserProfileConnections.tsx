@@ -1,10 +1,10 @@
-// Module ID: 16406
-// Function ID: 16407
+// Module ID: 16414
+// Function ID: 16415
 // Name: UserProfileConnections
-// Dependencies: [19, 17, 2199, 5599, 7887, 1071, 7859, 21, 1189, 5398, 575, 12474, 5916, 5405, 12479, 12480, 9095, 7858, 7643, 1419, 8156, 5785, 6113, 5836, 7868, 6115, 1114, 5925, 7022, 6120, 12978, 5431, 504, 16407, 7886, 7113, 16410, 2]
+// Dependencies: [19, 17, 2199, 5599, 7887, 1071, 7859, 21, 1189, 5398, 575, 12476, 5916, 5405, 12481, 12482, 9096, 7858, 7643, 1419, 8157, 5785, 6113, 5836, 7868, 6115, 1114, 5925, 7022, 6120, 12980, 5431, 504, 16415, 7886, 7113, 16418, 2]
 // Exports: UserProfileAccountConnectionsCard, UserProfileApplicationRoleConnectionsCard
 
-// Module 16406 (UserProfileConnections)
+// Module 16414 (UserProfileConnections)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,11 +17,11 @@ import ToastUtils from "ToastUtils" /* 6115 */;
 import TableRowGroup from "TableRowGroup" /* 7113 */;
 import Constants2 from "Constants" /* 7859 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 8156 */;
-import ConnectionMetadataVanityItems from "ConnectionMetadataVanityItems" /* 12474 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12479 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 12480 */;
-import useUserProfileApplicationRoleConnectionsDefault from "useUserProfileApplicationRoleConnections" /* 16410 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 8157 */;
+import ConnectionMetadataVanityItems from "ConnectionMetadataVanityItems" /* 12476 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12481 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 12482 */;
+import useUserProfileApplicationRoleConnectionsDefault from "useUserProfileApplicationRoleConnections" /* 16418 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import StreamerModeStore from "StreamerModeStore" /* 5599 */;
@@ -468,8 +468,8 @@ export function UserProfileAccountConnectionsCard(userId) {
   const items1 = [StreamerModeStore];
   const obj3 = userId(504);
   const stateFromStores = obj3.useStateFromStores(items1, () => StreamerModeStore.hidePersonalInformation);
-  ({ connections, appIdentities } = theme(16407)(userId));
-  theme(16407)(userId);
+  ({ connections, appIdentities } = theme(16415)(userId));
+  theme(16415)(userId);
   const tmp6 = theme;
   if (!stateFromStores) {
     const items2 = [];

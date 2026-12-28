@@ -1,10 +1,10 @@
-// Module ID: 8495
-// Function ID: 8496
+// Module ID: 8496
+// Function ID: 8497
 // Name: VoiceCallReportStore
 // Dependencies: [5594, 572, 504, 2]
 // Exports: getVoiceCallMediaSessionId, markVoiceCallReported
 
-// Module 8495 (VoiceCallReportStore)
+// Module 8496 (VoiceCallReportStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;

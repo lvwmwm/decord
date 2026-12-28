@@ -1,20 +1,20 @@
-// Module ID: 18115
-// Function ID: 18116
+// Module ID: 18123
+// Function ID: 18124
 // Name: SettingsNotificationScreen
-// Dependencies: [19, 17, 18116, 8660, 21, 5398, 575, 13842, 18117, 18118, 5925, 1114, 7024, 7139, 12313, 18119, 18120, 17196, 2]
+// Dependencies: [19, 17, 18124, 8661, 21, 5398, 575, 13844, 18125, 18126, 5925, 1114, 7024, 7139, 12315, 18127, 18128, 17204, 2]
 
-// Module 18115 (SettingsNotificationScreen)
+// Module 18123 (SettingsNotificationScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
-import SettingsConstants from "SettingsConstants" /* 8660 */;
-import SettingBuilders from "SettingBuilders" /* 12313 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13842 */;
-import SettingLayoutDefault from "SettingLayout" /* 17196 */;
-import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 18116 */;
-import ContextualOptInNudgeHoldoutExperimentDefault from "ContextualOptInNudgeHoldoutExperiment" /* 18117 */;
-import SettingsNotificationUtils from "SettingsNotificationUtils" /* 18118 */;
-import NotificationPermissionSettingsHeaderDefault from "NotificationPermissionSettingsHeader" /* 18119 */;
+import SettingsConstants from "SettingsConstants" /* 8661 */;
+import SettingBuilders from "SettingBuilders" /* 12315 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13844 */;
+import SettingLayoutDefault from "SettingLayout" /* 17204 */;
+import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 18124 */;
+import ContextualOptInNudgeHoldoutExperimentDefault from "ContextualOptInNudgeHoldoutExperiment" /* 18125 */;
+import SettingsNotificationUtils from "SettingsNotificationUtils" /* 18126 */;
+import NotificationPermissionSettingsHeaderDefault from "NotificationPermissionSettingsHeader" /* 18127 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

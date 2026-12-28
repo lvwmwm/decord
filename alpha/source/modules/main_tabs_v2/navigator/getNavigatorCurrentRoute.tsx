@@ -1,10 +1,10 @@
-// Module ID: 12711
-// Function ID: 12712
+// Module ID: 12713
+// Function ID: 12714
 // Name: getNavigatorCurrentRoute
 // Dependencies: [5544, 2]
 // Exports: default
 
-// Module 12711 (getNavigatorCurrentRoute)
+// Module 12713 (getNavigatorCurrentRoute)
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import size from "module_2" /* 2 */;
 

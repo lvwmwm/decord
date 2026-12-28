@@ -1,9 +1,9 @@
-// Module ID: 19206
-// Function ID: 19207
+// Module ID: 19214
+// Function ID: 19215
 // Name: YouBarFloatingShade
-// Dependencies: [19, 17, 5422, 17683, 19086, 21, 5398, 504, 5916, 575, 17686, 1503, 5547, 18766, 5537, 1089, 5952, 2]
+// Dependencies: [19, 17, 5422, 17691, 19094, 21, 5398, 504, 5916, 575, 17694, 1503, 5547, 18774, 5537, 1089, 5952, 2]
 
-// Module 19206 (YouBarFloatingShade)
+// Module 19214 (YouBarFloatingShade)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
@@ -12,9 +12,9 @@ import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /*
 import useChatLayoutDefault from "useChatLayout" /* 5547 */;
 import useToken2 from "useToken" /* 5916 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import YouBarConstants from "YouBarConstants" /* 17683 */;
-import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17686 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 19086 */;
+import YouBarConstants from "YouBarConstants" /* 17691 */;
+import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17694 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 19094 */;
 import react from "react" /* 19 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5422 */;
 import Fragment from "Fragment" /* 21 */;

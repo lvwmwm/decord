@@ -1,13 +1,13 @@
-// Module ID: 10005
-// Function ID: 10006
+// Module ID: 10006
+// Function ID: 10007
 // Name: AppDatabaseManager
-// Dependencies: [32, 502, 3, 5294, 5278, 572, 10006, 2]
+// Dependencies: [32, 502, 3, 5294, 5278, 572, 10007, 2]
 
-// Module 10005 (AppDatabaseManager)
+// Module 10006 (AppDatabaseManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import DatabaseManagerDefault from "DatabaseManager" /* 5294 */;
-import actions2 from "actions" /* 10006 */;
+import actions2 from "actions" /* 10007 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;

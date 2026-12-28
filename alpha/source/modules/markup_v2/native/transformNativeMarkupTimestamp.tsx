@@ -1,10 +1,10 @@
-// Module ID: 8778
-// Function ID: 8779
+// Module ID: 8779
+// Function ID: 8780
 // Name: transformNativeMarkupTimestamp
 // Dependencies: [6915, 5959, 2]
 // Exports: transformNativeTimestamp
 
-// Module 8778 (transformNativeMarkupTimestamp)
+// Module 8779 (transformNativeMarkupTimestamp)
 import MarkupTypes from "MarkupTypes" /* 5959 */;
 import TimestampUtils from "TimestampUtils" /* 6915 */;
 import size from "module_2" /* 2 */;

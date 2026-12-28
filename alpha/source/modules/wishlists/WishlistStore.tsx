@@ -1,14 +1,14 @@
-// Module ID: 8988
-// Function ID: 8989
+// Module ID: 8989
+// Function ID: 8990
 // Name: WishlistStore
-// Dependencies: [8989, 1245, 8027, 504, 572, 2]
+// Dependencies: [8990, 1245, 8029, 504, 572, 2]
 
-// Module 8988 (WishlistStore)
+// Module 8989 (WishlistStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import UserProfileStore from "UserProfileStore" /* 8027 */;
-import WishlistRecord_mod from "WishlistRecord" /* 8989 */;
+import UserProfileStore from "UserProfileStore" /* 8029 */;
+import WishlistRecord_mod from "WishlistRecord" /* 8990 */;
 import size from "module_2" /* 2 */;
 
 let c3;

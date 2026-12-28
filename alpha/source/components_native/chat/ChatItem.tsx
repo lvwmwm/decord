@@ -1,10 +1,10 @@
-// Module ID: 10258
-// Function ID: 10259
+// Module ID: 10259
+// Function ID: 10260
 // Name: ChatItem
-// Dependencies: [32, 19, 17, 5399, 1071, 8591, 21, 575, 10259, 1087, 10260, 6792, 10261, 5398, 1383, 8878, 5916, 671, 5952, 2]
+// Dependencies: [32, 19, 17, 5399, 1071, 8592, 21, 575, 10260, 1087, 10261, 6792, 10262, 5398, 1383, 8879, 5916, 671, 5952, 2]
 // Exports: default
 
-// Module 10258 (ChatItem)
+// Module 10259 (ChatItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
@@ -12,13 +12,13 @@ import Constants from "Constants" /* 1071 */;
 import MessageTypes2 from "MessageTypes" /* 1087 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import isSystemMessageDefault from "isSystemMessage" /* 6792 */;
-import AutoModerationSystemMessageViewNativeComponent from "AutoModerationSystemMessageViewNativeComponent" /* 10259 */;
-import MessageViewNativeComponent from "MessageViewNativeComponent" /* 10260 */;
-import SystemMessageViewNativeComponent from "SystemMessageViewNativeComponent" /* 10261 */;
+import AutoModerationSystemMessageViewNativeComponent from "AutoModerationSystemMessageViewNativeComponent" /* 10260 */;
+import MessageViewNativeComponent from "MessageViewNativeComponent" /* 10261 */;
+import SystemMessageViewNativeComponent from "SystemMessageViewNativeComponent" /* 10262 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore_mod from "AccessibilityStore" /* 5399 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8591 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8592 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -28,7 +28,7 @@ let c9;
 let metroImportAll;
 let tmp;
 let unpackModuleId;
-const RowGeneratorTypes = tmp(8878);
+const RowGeneratorTypes = tmp(8879);
 function DCDChatItem(message) {
   let tmp3Result;
   message = message.message;

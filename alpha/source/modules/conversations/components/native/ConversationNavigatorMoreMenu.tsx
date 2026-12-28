@@ -1,22 +1,22 @@
-// Module ID: 12494
-// Function ID: 12495
+// Module ID: 12496
+// Function ID: 12497
 // Name: ConversationNavigatorMoreMenu
-// Dependencies: [19, 17, 8614, 12345, 21, 5398, 575, 504, 1114, 12495, 12484, 12487, 6115, 12497, 6130, 7868, 12483, 10250, 8275, 8089, 2]
+// Dependencies: [19, 17, 8615, 12347, 21, 5398, 575, 504, 1114, 12497, 12486, 12489, 6115, 12499, 6130, 7868, 12485, 10251, 8276, 8090, 2]
 // Exports: default
 
-// Module 12494 (ConversationNavigatorMoreMenu)
+// Module 12496 (ConversationNavigatorMoreMenu)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import LinkIcon from "LinkIcon" /* 6130 */;
-import MoreHorizontalIcon from "MoreHorizontalIcon" /* 8089 */;
-import IconButton2 from "IconButton" /* 8275 */;
-import ThumbsUpIcon from "ThumbsUpIcon" /* 12495 */;
-import ThumbsDownIcon from "ThumbsDownIcon" /* 12497 */;
+import MoreHorizontalIcon from "MoreHorizontalIcon" /* 8090 */;
+import IconButton2 from "IconButton" /* 8276 */;
+import ThumbsUpIcon from "ThumbsUpIcon" /* 12497 */;
+import ThumbsDownIcon from "ThumbsDownIcon" /* 12499 */;
 import react_mod from "react" /* 19 */;
-import ConversationStore from "ConversationStore" /* 8614 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 12345 */;
+import ConversationStore from "ConversationStore" /* 8615 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 12347 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 

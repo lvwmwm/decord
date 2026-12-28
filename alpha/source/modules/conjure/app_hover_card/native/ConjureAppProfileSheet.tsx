@@ -1,20 +1,20 @@
-// Module ID: 12835
-// Function ID: 12836
+// Module ID: 12837
+// Function ID: 12838
 // Name: ConjureAppProfileSheet
-// Dependencies: [19, 17, 5302, 21, 5398, 575, 5834, 12834, 12836, 12363, 12837, 6867, 5924, 6985, 5925, 1114, 4499, 12838, 7876, 12831, 12842, 12862, 12880, 12881, 2]
+// Dependencies: [19, 17, 5302, 21, 5398, 575, 5834, 12836, 12838, 12365, 12839, 6867, 5924, 6985, 5925, 1114, 4499, 12840, 7876, 12833, 12844, 12864, 12882, 12883, 2]
 // Exports: default
 
-// Module 12835 (ConjureAppProfileSheet)
+// Module 12837 (ConjureAppProfileSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12363 */;
-import useConjureSharedProjectFrameDefault from "useConjureSharedProjectFrame" /* 12831 */;
-import openConjureAppProfileSheet from "openConjureAppProfileSheet" /* 12834 */;
-import ConjureAppProfileDefault from "ConjureAppProfile" /* 12838 */;
-import ConjureAppProfileActionsDefault from "ConjureAppProfileActions" /* 12862 */;
-import useConjureProjectPeople from "useConjureProjectPeople" /* 12880 */;
-import ConjureAppProfileCreatorDefault from "ConjureAppProfileCreator" /* 12881 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12365 */;
+import useConjureSharedProjectFrameDefault from "useConjureSharedProjectFrame" /* 12833 */;
+import openConjureAppProfileSheet from "openConjureAppProfileSheet" /* 12836 */;
+import ConjureAppProfileDefault from "ConjureAppProfile" /* 12840 */;
+import ConjureAppProfileActionsDefault from "ConjureAppProfileActions" /* 12864 */;
+import useConjureProjectPeople from "useConjureProjectPeople" /* 12882 */;
+import ConjureAppProfileCreatorDefault from "ConjureAppProfileCreator" /* 12883 */;
 import react from "react" /* 19 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import Fragment from "Fragment" /* 21 */;
@@ -80,7 +80,7 @@ function ReadyProfileSheetContent(arg0) {
   } else {
     const obj2 = { accessibilityViewIsModal: true, onAccessibilityEscape: hideSheet, children: items1 };
     const obj3 = { shared, guildId, channelId, ticket, onClose: hideSheet };
-    items1 = [closure_6(tmp3(12842), obj3), ];
+    items1 = [closure_6(tmp3(12844), obj3), ];
     const obj4 = { application: shared.application, coverURL: null, onCoverError, onClose: hideSheet, types: [], hasFullDescription: true, actions: closure_7(Stack, obj5), footer: closure_6(Creator, obj8) };
     obj5 = { spacing: nativeDefault.space.PX_16, children: items2 };
     const tmp3Result = ConjureAppProfileDefault;

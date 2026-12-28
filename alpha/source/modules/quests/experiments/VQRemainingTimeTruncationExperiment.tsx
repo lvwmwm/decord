@@ -1,9 +1,9 @@
-// Module ID: 10104
-// Function ID: 10105
+// Module ID: 10105
+// Function ID: 10106
 // Name: VQRemainingTimeTruncationExperiment
 // Dependencies: [1456, 2]
 
-// Module 10104 (VQRemainingTimeTruncationExperiment)
+// Module 10105 (VQRemainingTimeTruncationExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

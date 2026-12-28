@@ -1,10 +1,10 @@
-// Module ID: 13881
-// Function ID: 13882
+// Module ID: 13883
+// Function ID: 13884
 // Name: useRequiredLinkedLobbyApplicationAuthorization
 // Dependencies: [19, 2174, 7774, 504, 7842, 7835, 2]
 // Exports: default
 
-// Module 13881 (useRequiredLinkedLobbyApplicationAuthorization)
+// Module 13883 (useRequiredLinkedLobbyApplicationAuthorization)
 import react from "react" /* 19 */;
 import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7774 */;
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7835 */;

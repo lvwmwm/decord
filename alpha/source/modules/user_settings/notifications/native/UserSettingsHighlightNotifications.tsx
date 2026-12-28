@@ -1,10 +1,10 @@
-// Module ID: 18143
-// Function ID: 18144
+// Module ID: 18151
+// Function ID: 18152
 // Name: UserSettingsHighlightNotifications
-// Dependencies: [19, 5262, 6262, 6265, 1071, 21, 7786, 7781, 504, 6873, 7879, 8422, 2]
+// Dependencies: [19, 5262, 6262, 6265, 1071, 21, 7786, 7781, 504, 6873, 7879, 8423, 2]
 // Exports: default
 
-// Module 18143 (UserSettingsHighlightNotifications)
+// Module 18151 (UserSettingsHighlightNotifications)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import GuildIconDefault from "GuildIcon" /* 6873 */;
@@ -71,7 +71,7 @@ export default function UserSettingsHighlightNotifications() {
   [][0] = stateFromStoresArray;
   let tmp4 = null;
   if (0 !== stateFromStoresArray.length) {
-    tmp4 = jsx(tmp(8422).Form, { children: tmp3 });
+    tmp4 = jsx(tmp(8423).Form, { children: tmp3 });
   }
   return tmp4;
 };

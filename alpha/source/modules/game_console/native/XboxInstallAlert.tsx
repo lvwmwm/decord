@@ -1,18 +1,18 @@
-// Module ID: 14925
-// Function ID: 14926
+// Module ID: 14931
+// Function ID: 14932
 // Name: XboxInstallAlert
-// Dependencies: [19, 8111, 21, 5398, 575, 5957, 1114, 1189, 8119, 1383, 6113, 2]
+// Dependencies: [19, 8112, 21, 5398, 575, 5957, 1114, 1189, 8120, 1383, 6113, 2]
 // Exports: default
 
-// Module 14925 (XboxInstallAlert)
+// Module 14931 (XboxInstallAlert)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import AlertDefault from "Alert" /* 5957 */;
 import LinkingDefault from "Linking" /* 6113 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8119 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8120 */;
 import react from "react" /* 19 */;
-import GameConsoleConstants from "GameConsoleConstants" /* 8111 */;
+import GameConsoleConstants from "GameConsoleConstants" /* 8112 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 

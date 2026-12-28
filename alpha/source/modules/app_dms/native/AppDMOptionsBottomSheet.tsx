@@ -1,16 +1,16 @@
-// Module ID: 15162
-// Function ID: 15163
+// Module ID: 15169
+// Function ID: 15170
 // Name: AppDMOptionsBottomSheet
-// Dependencies: [19, 17, 7774, 1071, 21, 5398, 575, 504, 5977, 5834, 8443, 7842, 7818, 7113, 7022, 1114, 2]
+// Dependencies: [19, 17, 7774, 1071, 21, 5398, 575, 504, 15170, 5977, 5834, 8444, 7842, 7818, 7113, 7022, 1114, 2]
 // Exports: default
 
-// Module 15162 (AppDMOptionsBottomSheet)
+// Module 15169 (AppDMOptionsBottomSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import openUserSettings from "openUserSettings" /* 8443 */;
+import openUserSettings from "openUserSettings" /* 8444 */;
 import react from "react" /* 19 */;
 import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7774 */;
 import Fragment from "Fragment" /* 21 */;
@@ -30,11 +30,14 @@ const result = size.fileFinishedImporting("modules/app_dms/native/AppDMOptionsBo
 
 export default function AppDMOptionsBottomSheet(userId) {
   let TableRowGroup;
+  let conjureProjectId;
   let intl;
   let intl2;
   let items3;
-  let obj3;
   let obj4;
+  let obj7;
+  let tmp13;
+  let tmp14;
   userId = userId.userId;
   const channel = userId.channel;
   const application = userId.application;
@@ -49,6 +52,17 @@ export default function AppDMOptionsBottomSheet(userId) {
     }
     return getNewestTokenForApplication(id);
   });
+  let id;
+  const tmp5 = channel(application[8]);
+  if (application != null) {
+    id = application.id;
+  }
+  let obj2 = { applicationId: id, projectId: conjureProjectId, shouldFetch: true, entryPoint: "bot_dm", location: "AppDMOptionsBottomSheet" };
+  conjureProjectId = undefined;
+  if (application != null) {
+    conjureProjectId = application.conjureProjectId;
+  }
+  const tmp5Result = tmp5(obj2);
   const items1 = [channel.id, userId];
   const items2 = [application, stateFromStores];
   const callback = stateFromStores.useCallback(() => {
@@ -70,21 +84,30 @@ export default function AppDMOptionsBottomSheet(userId) {
     }
   }, items2);
   const effect = stateFromStores.useEffect(() => {
-    const obj = channel(application[11]);
+    const obj = channel(application[12]);
     const response = obj.fetch();
   }, []);
-  let obj2 = { startExpanded: true, backgroundStyles: tmp.sheet, children: closure_7(View, obj3) };
-  obj3 = { style: tmp.content, children: closure_8(TableRowGroup, obj4) };
-  const BottomSheet = userId(application[12]).BottomSheet;
-  obj4 = { hasIcons: false, children: items3 };
-  TableRowGroup = userId(application[13]).TableRowGroup;
-  const obj5 = { label: intl.string(userId(application[15]).t.iXAna6), onPress: callback };
-  const TableRow = userId(application[14]).TableRow;
-  intl = userId(application[15]).intl;
-  items3 = [closure_7(TableRow, obj5), ];
-  const obj6 = { label: intl2.string(userId(application[15]).t.KUsDNI), onPress: callback1, disabled: null == stateFromStores };
-  const TableRow2 = userId(application[14]).TableRow;
-  intl2 = userId(application[15]).intl;
-  items3[1] = closure_7(TableRow2, obj6);
-  return closure_7(BottomSheet, obj2);
+  let obj3 = { startExpanded: true, backgroundStyles: tmp.sheet, children: closure_7(tmp13, obj4) };
+  obj4 = { style: tmp.content, children: tmp14(TableRowGroup, obj7) };
+  const BottomSheet = tmp2(tmp3[13]).BottomSheet;
+  let tmp12Result = null;
+  TableRowGroup = tmp2(tmp3[14]).TableRowGroup;
+  tmp13 = View;
+  tmp14 = closure_8;
+  if (null != tmp5Result) {
+    const obj6 = { label: null, onPress: null };
+    ({ label: obj5.label, onEdit: obj5.onPress } = tmp5Result);
+    tmp12Result = tmp12(tmp2(tmp3[15]).TableRow, obj6);
+  }
+  obj7 = { hasIcons: false, children: items3 };
+  items3 = [tmp12Result, , ];
+  const obj8 = { label: intl.string(userId(application[16]).t.iXAna6), onPress: callback };
+  const TableRow = tmp2(tmp3[15]).TableRow;
+  intl = tmp2(tmp3[16]).intl;
+  items3[1] = closure_7(TableRow, obj8);
+  const obj15 = { label: intl2.string(userId(application[16]).t.KUsDNI), onPress: callback1, disabled: null == stateFromStores };
+  const TableRow2 = tmp2(tmp3[15]).TableRow;
+  intl2 = tmp2(tmp3[16]).intl;
+  items3[2] = closure_7(TableRow2, obj15);
+  return closure_7(BottomSheet, obj3);
 };

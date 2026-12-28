@@ -1,19 +1,19 @@
-// Module ID: 17791
-// Function ID: 17792
+// Module ID: 17799
+// Function ID: 17800
 // Name: QuestDockBountyIllustration
-// Dependencies: [19, 17, 5399, 17680, 21, 5398, 504, 17792, 17677, 6121, 17793, 2]
+// Dependencies: [19, 17, 5399, 17688, 21, 5398, 504, 17800, 17685, 6121, 17801, 2]
 
-// Module 17791 (QuestDockBountyIllustration)
+// Module 17799 (QuestDockBountyIllustration)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import QuestDockHooks from "QuestDockHooks" /* 17677 */;
-import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 17792 */;
-import _modDef17793 from "module_17793" /* 17793 */;
+import QuestDockHooks from "QuestDockHooks" /* 17685 */;
+import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 17800 */;
+import _modDef17801 from "module_17801" /* 17801 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import QuestDockConstants from "QuestDockConstants" /* 17680 */;
+import QuestDockConstants from "QuestDockConstants" /* 17688 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -35,7 +35,7 @@ const memoResult = react.memo(function QuestDockBountyIllustration() {
   let tmp3 = useIsQuestDockContentVisibleDefault();
   const obj2 = QuestDockHooks;
   const isQuestDockExpanded = obj2.useIsQuestDockExpanded();
-  const obj5 = { uri: _modDef17793 };
+  const obj5 = { uri: _modDef17801 };
   FastImageDefault;
   if (tmp3) {
     tmp3 = !isQuestDockExpanded;

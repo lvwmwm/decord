@@ -1,9 +1,9 @@
-// Module ID: 11034
-// Function ID: 11035
+// Module ID: 11035
+// Function ID: 11036
 // Name: UserWidgetLimits
 // Dependencies: [2]
 
-// Module 11034 (UserWidgetLimits)
+// Module 11035 (UserWidgetLimits)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/UserWidgetLimits.tsx");

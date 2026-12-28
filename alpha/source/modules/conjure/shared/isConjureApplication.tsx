@@ -1,10 +1,10 @@
-// Module ID: 11221
-// Function ID: 11222
+// Module ID: 11222
+// Function ID: 11223
 // Name: isConjureApplication
 // Dependencies: [2174, 5552, 2]
 // Exports: default
 
-// Module 11221 (isConjureApplication)
+// Module 11222 (isConjureApplication)
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import size from "module_2" /* 2 */;

@@ -1,16 +1,16 @@
-// Module ID: 12197
-// Function ID: 12198
+// Module ID: 12199
+// Function ID: 12200
 // Name: StrangerDangerMoreTipsModalActionItems
-// Dependencies: [32, 19, 5340, 1392, 10882, 21, 504, 5598, 12175, 8196, 1114, 7151, 7149, 12198, 7113, 12199, 2]
+// Dependencies: [32, 19, 5340, 1392, 10883, 21, 504, 5598, 12177, 8197, 1114, 7151, 7149, 12200, 7113, 12201, 2]
 // Exports: default
 
-// Module 12197 (StrangerDangerMoreTipsModalActionItems)
+// Module 12199 (StrangerDangerMoreTipsModalActionItems)
 import Fragment2 from "Fragment" /* 21 */;
 import intl5 from "intl" /* 1114 */;
 import UserUtilsDefault from "UserUtils" /* 5598 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8196 */;
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10882 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 12175 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8197 */;
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10883 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 12177 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;

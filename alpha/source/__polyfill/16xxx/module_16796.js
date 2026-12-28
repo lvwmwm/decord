@@ -1,26 +1,48 @@
 // Module ID: 16796
 // Function ID: 16797
-// Dependencies: [16797, 16801, 16804]
+// Dependencies: [16739, 16736, 16735, 16797, 16756, 16785, 16770, 16738, 16765]
 
 // Module 16796
-import _mod16797 from "module_16797" /* 16797 */;
-import _mod16801 from "module_16801" /* 16801 */;
-import _mod16804 from "module_16804" /* 16804 */;
+import _mod16735 from "module_16735" /* 16735 */;
+import _mod16736 from "module_16736" /* 16736 */;
+import _mod16738 from "module_16738" /* 16738 */;
+import _mod16739 from "module_16739" /* 16739 */;
+import _mod16756 from "module_16756" /* 16756 */;
+import _mod16785 from "module_16785" /* 16785 */;
 
-const obj = {};
-const _URL = _mod16797.URL;
-_URL.install(obj);
-const _URLSearchParams = _mod16797.URLSearchParams;
-_URLSearchParams.install(obj);
-({ URL: exports.URL, URLSearchParams: exports.URLSearchParams } = obj);
+let closure_4 = _mod16739([].concat);
+if (!assign) {
+  assign = function assign(arg0, arg1) {
+    let num;
+    const tmp = _mod16756(arg0);
+    const length = arguments.length;
+    const f = _mod16785.f;
+    for (let num = 1; length > num; num = num + 1) {
+      let arr;
+      let num2;
+      let tmp3 = require;
+      let tmp5 = _mod16738(arguments[num]);
+      if (f) {
+        let tmp8 = tmp3(16797)(tmp5);
+        arr = closure_4(tmp8, f(tmp5));
+      } else {
+        arr = tmp3(16797)(tmp5);
+      }
+      let length2 = arr.length;
+      for (let num2 = 0; length2 > num2; num2 = num2 + 1) {
+        let tmp9 = arr[num2];
+        let tmp10 = require;
+        let tmp12 = _mod16735;
+        if (tmp12) {
+          tmp12 = !tmp10(16765)(tmp2, tmp5, tmp9);
+        }
+        if (!tmp12) {
+          tmp[tmp9] = tmp5[tmp9];
+        }
+      }
+    }
+    return tmp;
+  };
+}
 
-export const parseURL = _mod16801.parseURL;
-export const basicURLParse = _mod16801.basicURLParse;
-export const serializeURL = _mod16801.serializeURL;
-export const serializeHost = _mod16801.serializeHost;
-export const serializeInteger = _mod16801.serializeInteger;
-export const serializeURLOrigin = _mod16801.serializeURLOrigin;
-export const setTheUsername = _mod16801.setTheUsername;
-export const setThePassword = _mod16801.setThePassword;
-export const cannotHaveAUsernamePasswordPort = _mod16801.cannotHaveAUsernamePasswordPort;
-export const percentDecode = _mod16804.percentDecode;
+export default assign;

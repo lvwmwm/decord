@@ -1,10 +1,10 @@
-// Module ID: 10126
-// Function ID: 10127
+// Module ID: 10127
+// Function ID: 10128
 // Name: isOrientationLockSupported
 // Dependencies: [5355, 1634, 2]
 // Exports: default
 
-// Module 10126 (isOrientationLockSupported)
+// Module 10127 (isOrientationLockSupported)
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
 import DeviceUtils from "DeviceUtils" /* 5355 */;
 import size from "module_2" /* 2 */;

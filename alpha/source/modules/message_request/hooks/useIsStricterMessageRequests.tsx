@@ -1,11 +1,11 @@
-// Module ID: 13889
-// Function ID: 13890
+// Module ID: 13891
+// Function ID: 13892
 // Name: useIsStricterMessageRequests
-// Dependencies: [13850, 2]
+// Dependencies: [13852, 2]
 // Exports: default
 
-// Module 13889 (useIsStricterMessageRequests)
-import RegionalTeenUtils from "RegionalTeenUtils" /* 13850 */;
+// Module 13891 (useIsStricterMessageRequests)
+import RegionalTeenUtils from "RegionalTeenUtils" /* 13852 */;
 import size from "module_2" /* 2 */;
 
 const set = new Set(["GB"]);

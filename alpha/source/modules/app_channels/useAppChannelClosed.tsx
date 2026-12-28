@@ -1,16 +1,17 @@
-// Module ID: 19929
-// Function ID: 19930
+// Module ID: 14285
+// Function ID: 14286
 // Name: useAppChannelClosed
-// Dependencies: [32, 19, 5580, 15123, 2]
-// Exports: default, isAppChannelRememberedClosed
+// Dependencies: [32, 19, 5580, 14286, 2]
+// Exports: default, markAppChannelExiting
 
-// Module 19929 (useAppChannelClosed)
+// Module 14285 (useAppChannelClosed)
+import useFrameBySurfaceDefault from "useFrameBySurface" /* 14286 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
 import size from "module_2" /* 2 */;
 
-let dependencyMap;
+let dependencyMap, importDefault;
 
 let closure_4;
 let hasOwnProperty;
@@ -19,68 +20,80 @@ const set = new Set();
 const result = size.fileFinishedImporting("modules/app_channels/useAppChannelClosed.tsx");
 
 export default function useAppChannelClosed(shouldStartClosed) {
+  let _undefined;
   let applicationId;
-  let closure_1;
+  let closure_0;
+  let isActive;
   let surface;
-  let tmp17;
-  ({ applicationId, surface } = shouldStartClosed);
-  let first;
+  let tmp4;
+  let tmp5;
+  ({ applicationId, surface, isActive } = shouldStartClosed);
   shouldStartClosed = shouldStartClosed.shouldStartClosed;
+  if (isActive === undefined) {
+    isActive = true;
+  }
   let tmp = closure_5(applicationId, surface);
-  const tmp2 = first(15123)(applicationId, surface);
+  importDefault = tmp;
+  const tmp2 = useFrameBySurfaceDefault(applicationId, surface);
   let obj = react;
-  const tmp3 = _slicedToArray(react.useState(null), 2);
-  first = tmp3[0];
+  [tmp4, tmp5] = _slicedToArray(react.useState(null), 2);
   dependencyMap = tmp5;
   let frameId;
-  if (first != null) {
-    frameId = first.frameId;
+  const tmp3 = _slicedToArray(react.useState(null), 2);
+  if (tmp4 != null) {
+    frameId = tmp4.frameId;
   }
   if (frameId !== tmp) {
-    const obj2 = { frameId: tmp, hasLaunched: false, isClosed: tmp17 };
-    tmp17 = null == tmp2;
-    if (tmp17) {
-      tmp17 = set.has(tmp) || shouldStartClosed();
-      set.has(tmp) || shouldStartClosed();
-    }
-    tmp3[1](obj2);
+    set.delete(tmp);
+    const obj3 = { frameId: tmp, hasLaunched: false, isClosed: null == tmp2 && shouldStartClosed(), wasActive: isActive };
+    null == tmp2 && shouldStartClosed();
+    tmp5(obj3);
   } else {
-    if (closure_4(tmp2)) {
-      if (!first.hasLaunched) {
-        const obj3 = { hasLaunched: true };
-        let merged = Object.assign(first);
-        tmp3[1](obj3);
+    if (isActive) {
+      if (!tmp4.wasActive) {
+        const obj2 = set;
+        if (set.has(tmp)) {
+          obj2.delete(tmp);
+          const obj4 = { frameId: tmp, hasLaunched: closure_4(tmp2), isClosed: false, wasActive: true };
+          tmp5(obj4);
+        }
       }
     }
-    const tmp12 = null == tmp2 && first.hasLaunched && !first.isClosed;
-    if (tmp12) {
-      const obj4 = { isClosed: true };
-      const merged1 = Object.assign(first);
-      tmp3[1](obj4);
+    if (!closure_4(tmp2)) {
+      if (null == tmp2) {
+        if (tmp4.hasLaunched) {
+          if (!tmp4.isClosed) {
+            const obj5 = { isClosed: true, wasActive: isActive };
+            let merged = Object.assign(tmp4);
+            tmp5(obj5);
+          }
+        }
+      }
+      if (tmp4.wasActive !== isActive) {
+        const obj6 = { wasActive: isActive };
+        const merged1 = Object.assign(tmp4);
+        tmp5(obj6);
+      }
+    } else {
+      set.delete(tmp);
+      const obj7 = { hasLaunched: true, isClosed: false, wasActive: isActive };
+      const merged2 = Object.assign(tmp4);
+      tmp5(obj7);
     }
   }
-  const items = [first];
-  const effect = obj.useEffect(() => {
-    let hasLaunched;
-    if (first != null) {
-      hasLaunched = tmp.hasLaunched;
-    }
-    if (true === hasLaunched) {
-      if (first.isClosed) {
-        set.add(first.frameId);
-      } else {
-        set.delete(first.frameId);
-      }
-    }
+  const items = [tmp];
+  const effect = obj.useEffect(() => () => {
+    set.delete(closure_1_0);
   }, items);
   let frameId1;
-  if (first != null) {
-    frameId1 = first.frameId;
+  if (tmp4 != null) {
+    frameId1 = tmp4.frameId;
   }
   return {
-    isClosed: frameId1 === tmp && first.isClosed,
+    isClosed: frameId1 === tmp && tmp4.isClosed,
     launch() {
-      let tmp = closure_1((arg0) => {
+      set.delete(closure_0);
+      _undefined((arg0) => {
         let tmp = arg0;
         if (null != arg0) {
           const obj = { hasLaunched: false, isClosed: false };
@@ -92,6 +105,6 @@ export default function useAppChannelClosed(shouldStartClosed) {
     }
   };
 };
-export function isAppChannelRememberedClosed(arg0) {
-  return set.has(arg0);
+export function markAppChannelExiting(frameId) {
+  set.add(frameId);
 }

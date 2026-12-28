@@ -1,15 +1,15 @@
-// Module ID: 11329
-// Function ID: 11330
+// Module ID: 11330
+// Function ID: 11331
 // Name: publishConjureCopy
-// Dependencies: [5, 502, 5262, 5330, 5552, 1071, 11085, 7986, 7989, 11028, 11074, 11044, 11076, 1114, 4499, 572, 11056, 11330, 11029, 2]
+// Dependencies: [5, 502, 5262, 5330, 5552, 1071, 11086, 7986, 7989, 11029, 11075, 11045, 11077, 1114, 4499, 572, 11057, 11331, 11030, 2]
 // Exports: publishConjureCopy, resolveConjureCopyDestination
 
-// Module 11329 (publishConjureCopy)
+// Module 11330 (publishConjureCopy)
 import Constants from "Constants" /* 1071 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
-import openConjureDestination from "openConjureDestination" /* 11029 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 11085 */;
-import pickPrimaryRemixDestination2 from "pickPrimaryRemixDestination" /* 11330 */;
+import openConjureDestination from "openConjureDestination" /* 11030 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 11086 */;
+import pickPrimaryRemixDestination2 from "pickPrimaryRemixDestination" /* 11331 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -640,7 +640,7 @@ export { allowConjureRemixPermissions };
 export function publishConjureCopy() {
   return obj(...arguments);
 }
-export function resolveConjureCopyDestination(projectId, c17, appChannelId) {
+export function resolveConjureCopyDestination(projectId, c18, appChannelId) {
   let obj2;
   let tmp = appChannelId;
   if (appChannelId === undefined) {
@@ -648,11 +648,11 @@ export function resolveConjureCopyDestination(projectId, c17, appChannelId) {
   }
   let guild = null;
   const project = ConjureProjectStore.getProject(projectId);
-  if (null != c17) {
-    guild = GuildStore.getGuild(c17);
+  if (null != c18) {
+    guild = GuildStore.getGuild(c18);
   }
   const canResult = null != guild && PermissionStore.can(Permissions.MANAGE_GUILD, guild);
-  obj = { project, guildId: c17, appChannelId: tmp, canManageGuild: canResult, canOpenOverlay: obj2.canOpenConjureOverlay() };
+  obj = { project, guildId: c18, appChannelId: tmp, canManageGuild: canResult, canOpenOverlay: obj2.canOpenConjureOverlay() };
   const pickPrimaryRemixDestination = pickPrimaryRemixDestination2.pickPrimaryRemixDestination;
   pickPrimaryRemixDestination2;
   obj2 = openConjureDestination;

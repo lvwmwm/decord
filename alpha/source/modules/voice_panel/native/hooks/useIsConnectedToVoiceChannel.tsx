@@ -1,10 +1,10 @@
-// Module ID: 19305
-// Function ID: 19306
+// Module ID: 19313
+// Function ID: 19314
 // Name: useIsConnectedToVoiceChannel
 // Dependencies: [502, 5594, 5590, 1071, 504, 2]
 // Exports: default
 
-// Module 19305 (useIsConnectedToVoiceChannel)
+// Module 19313 (useIsConnectedToVoiceChannel)
 import Constants from "Constants" /* 1071 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;

@@ -1,17 +1,17 @@
-// Module ID: 13795
-// Function ID: 13796
+// Module ID: 13797
+// Function ID: 13798
 // Name: useEventsButtonProps
-// Dependencies: [19, 5577, 6265, 6266, 504, 9339, 6949, 6850, 9349, 5834, 13796, 2128, 1114, 13800, 2]
+// Dependencies: [19, 5577, 6265, 6266, 504, 9340, 6949, 6850, 9350, 5834, 13798, 2128, 1114, 13802, 2]
 // Exports: default
 
-// Module 13795 (useEventsButtonProps)
+// Module 13797 (useEventsButtonProps)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import ReadStateConstants from "ReadStateConstants" /* 6266 */;
 import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6850 */;
 import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 6949 */;
-import useGuildScheduledEventsDefault from "useGuildScheduledEvents" /* 9339 */;
-import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9349 */;
+import useGuildScheduledEventsDefault from "useGuildScheduledEvents" /* 9340 */;
+import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9350 */;
 import react from "react" /* 19 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
@@ -61,7 +61,7 @@ export default function useEventsButtonProps(id) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     ActionSheetActionCreatorsDefault;
     const obj = { guildId: user.id };
-    const tmp2 = asyncRequire(13796, dependencyMap.paths);
+    const tmp2 = asyncRequire(13798, dependencyMap.paths);
     openLazy(tmp2, "UpcomingEventsLongPress-" + user.id, obj);
   }, items4);
   if (arr4.length > 0) {
@@ -72,10 +72,10 @@ export default function useEventsButtonProps(id) {
     const intl = tmp(1114).intl;
     name = intl.string(tmp(1114).t.tlopTM);
   }
-  let mode = tmp(13800).ChannelModes.DEFAULT;
+  let mode = tmp(13802).ChannelModes.DEFAULT;
   const tmp8 = hasUnread && !eventsMuted;
   if (tmp8) {
-    mode = tmp(13800).ChannelModes.UNREAD_IMPORTANT;
+    mode = tmp(13802).ChannelModes.UNREAD_IMPORTANT;
   }
   return { hasUnread, mentionCount, mode, name, eventsMuted, handlePress, handleLongPress };
 };

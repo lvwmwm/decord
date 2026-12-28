@@ -1,9 +1,9 @@
-// Module ID: 14114
-// Function ID: 14115
+// Module ID: 14116
+// Function ID: 14117
 // Name: WelcomeScreenConstants
 // Dependencies: [2]
 
-// Module 14114 (WelcomeScreenConstants)
+// Module 14116 (WelcomeScreenConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/welcome_screen/WelcomeScreenConstants.tsx");

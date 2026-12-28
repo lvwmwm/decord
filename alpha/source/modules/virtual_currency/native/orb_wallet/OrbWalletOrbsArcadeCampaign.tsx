@@ -1,16 +1,16 @@
-// Module ID: 17531
-// Function ID: 17532
+// Module ID: 17539
+// Function ID: 17540
 // Name: OrbWalletOrbsArcadeCampaign
-// Dependencies: [1234, 1081, 504, 9920, 5234, 17532, 17533, 2]
+// Dependencies: [1234, 1081, 504, 9921, 5234, 17540, 17541, 2]
 // Exports: useCanShowOrbsArcadeCard
 
-// Module 17531 (OrbWalletOrbsArcadeCampaign)
+// Module 17539 (OrbWalletOrbsArcadeCampaign)
 import get_initialized from "get initialized" /* 504 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
-import DismissibleContentAvailability from "DismissibleContentAvailability" /* 9920 */;
-import OrbsArcadeExperiment2 from "OrbsArcadeExperiment" /* 17532 */;
-import OrbsHoldoutExperiment2 from "OrbsHoldoutExperiment" /* 17533 */;
+import DismissibleContentAvailability from "DismissibleContentAvailability" /* 9921 */;
+import OrbsArcadeExperiment2 from "OrbsArcadeExperiment" /* 17540 */;
+import OrbsHoldoutExperiment2 from "OrbsHoldoutExperiment" /* 17541 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import size from "module_2" /* 2 */;
 

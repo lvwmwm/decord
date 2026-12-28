@@ -1,13 +1,13 @@
-// Module ID: 20718
-// Function ID: 20719
+// Module ID: 20723
+// Function ID: 20724
 // Name: ConversationCacheManager
-// Dependencies: [12485, 16101, 8614, 12345, 7785, 2]
+// Dependencies: [12487, 16108, 8615, 12347, 7785, 2]
 
-// Module 20718 (ConversationCacheManager)
-import SelectedConversationStoreDefault from "SelectedConversationStore" /* 12345 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 12485 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 16101 */;
-import ConversationStore from "ConversationStore" /* 8614 */;
+// Module 20723 (ConversationCacheManager)
+import SelectedConversationStoreDefault from "SelectedConversationStore" /* 12347 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 12487 */;
+import ConversationPreviewStore from "ConversationPreviewStore" /* 16108 */;
+import ConversationStore from "ConversationStore" /* 8615 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 import size from "module_2" /* 2 */;
 

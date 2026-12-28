@@ -1,17 +1,17 @@
-// Module ID: 21156
-// Function ID: 21157
+// Module ID: 21162
+// Function ID: 21163
 // Name: GameOrganizationGenericErrorActionSheet
-// Dependencies: [21131, 21, 11007, 7817, 1114, 2771, 21157, 5939, 5834, 2]
+// Dependencies: [21137, 21, 11008, 7817, 1114, 2771, 21163, 5939, 5834, 2]
 // Exports: default
 
-// Module 21156 (GameOrganizationGenericErrorActionSheet)
+// Module 21162 (GameOrganizationGenericErrorActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1114 */;
 import _modDef2771 from "module_2771" /* 2771 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import PromoSheet2 from "PromoSheet" /* 11007 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21131 */;
-import getGameOrganizationServerErrorMessageDefault from "getGameOrganizationServerErrorMessage" /* 21157 */;
+import PromoSheet2 from "PromoSheet" /* 11008 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21137 */;
+import getGameOrganizationServerErrorMessageDefault from "getGameOrganizationServerErrorMessage" /* 21163 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = GameOrganizationsConstants.GAME_ORGANIZATION_GENERIC_ERROR_ACTION_SHEET_KEY;

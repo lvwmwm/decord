@@ -1,10 +1,10 @@
-// Module ID: 9304
-// Function ID: 9305
+// Module ID: 9305
+// Function ID: 9306
 // Name: ChannelActions
-// Dependencies: [19, 17, 6330, 5253, 5250, 5590, 9305, 1071, 9306, 21, 5398, 9309, 6961, 9310, 1114, 9311, 575, 9313, 6991, 9315, 9316, 9323, 504, 7946, 9324, 15119, 12964, 15122, 15125, 9325, 15136, 7587, 13752, 9319, 1383, 5991, 12390, 12413, 12311, 1109, 5544, 12720, 6963, 11356, 15137, 15126, 6068, 15138, 15139, 2]
+// Dependencies: [19, 17, 6330, 5253, 5250, 5590, 9306, 1071, 9307, 21, 5398, 9310, 6961, 9311, 1114, 9312, 575, 9314, 6991, 1510, 9316, 9317, 9324, 504, 7946, 9325, 15125, 12966, 15128, 15130, 9326, 15143, 7587, 13754, 9320, 1383, 5991, 12392, 12415, 12313, 1109, 5544, 12722, 6963, 11357, 15144, 15131, 7106, 14284, 6068, 15145, 15146, 2]
 // Exports: default
 
-// Module 9304 (ChannelActions)
+// Module 9305 (ChannelActions)
 import react_native from "react-native" /* 17 */;
 import react2 from "react" /* 19 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,20 +12,21 @@ import PlatformUtils from "PlatformUtils" /* 1383 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import ChatInputUtils from "ChatInputUtils" /* 5991 */;
 import VoiceNormalIcon2 from "VoiceNormalIcon" /* 6991 */;
-import ChannelDetailsStore from "ChannelDetailsStore" /* 9305 */;
-import TrackingConstants from "TrackingConstants" /* 9306 */;
-import PhoneCallIcon2 from "PhoneCallIcon" /* 9311 */;
-import PhoneHangUpIcon2 from "PhoneHangUpIcon" /* 9313 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9319 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9325 */;
-import showThreadBrowserModalDefault from "showThreadBrowserModal" /* 11356 */;
-import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 12311 */;
-import useSearchContext from "useSearchContext" /* 12390 */;
-import TrackingDefault from "Tracking" /* 12413 */;
-import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13752 */;
-import IconActionButtonDefault from "IconActionButton" /* 15126 */;
-import ConversationCoachmark from "ConversationCoachmark" /* 15137 */;
-import PrivateChannelButtonsDefault from "PrivateChannelButtons" /* 15139 */;
+import ChannelDetailsStore from "ChannelDetailsStore" /* 9306 */;
+import TrackingConstants from "TrackingConstants" /* 9307 */;
+import PhoneCallIcon2 from "PhoneCallIcon" /* 9312 */;
+import PhoneHangUpIcon2 from "PhoneHangUpIcon" /* 9314 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9320 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9326 */;
+import showThreadBrowserModalDefault from "showThreadBrowserModal" /* 11357 */;
+import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 12313 */;
+import useSearchContext from "useSearchContext" /* 12392 */;
+import TrackingDefault from "Tracking" /* 12415 */;
+import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13754 */;
+import closeAndExitAppChannelDefault from "closeAndExitAppChannel" /* 14284 */;
+import IconActionButtonDefault from "IconActionButton" /* 15131 */;
+import ConversationCoachmark from "ConversationCoachmark" /* 15144 */;
+import PrivateChannelButtonsDefault from "PrivateChannelButtons" /* 15146 */;
 import ActiveThreadsStore from "ActiveThreadsStore" /* 6330 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -34,6 +35,8 @@ import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
+
+let navigation;
 
 let c10;
 let closure_12;
@@ -70,47 +73,56 @@ function ChannelActionButtons(channel) {
   let intl5;
   let intl6;
   let intl7;
+  let intl8;
   let items4;
   let mentionCount;
   let string2Result;
   let stringResult;
   channel = channel.channel;
   const screenIndex = channel.screenIndex;
+  let flag = channel.isNavigationScreen;
+  if (flag === undefined) {
+    flag = true;
+  }
   let items1;
+  let closure_6;
   let hasChannelOverflowMenu;
-  const tmp2 = screenIndex;
-  const tmp3 = items1;
+  const tmp2 = channel;
+  const tmp3 = flag;
   let tmp = closure_17();
-  const tmp4 = screenIndex(items1[19])(channel);
-  let obj = channel(items1[20]);
-  const canSearchForumPosts = obj.useCanSearchForumPosts(channel);
-  let tmp7 = screenIndex(items1[21])();
-  let obj2 = channel(items1[22]);
-  const items = [hasChannelOverflowMenu];
+  let obj = channel(flag[19]);
+  navigation = obj.useNavigation();
+  const tmp5 = screenIndex(flag[20])(channel);
+  let obj2 = channel(flag[21]);
+  const canSearchForumPosts = obj2.useCanSearchForumPosts(channel);
+  let tmp7 = screenIndex(flag[22])();
+  let obj3 = channel(flag[23]);
+  const items = [items1];
   items1 = [];
-  const stateFromStores = obj2.useStateFromStores(items, () => ActiveThreadsStore.hasThreadsForChannel(channel.guild_id, channel.id));
-  let obj3 = channel(items1[23]);
-  const canJoinThreadVoice = obj3.useCanJoinThreadVoice(channel);
-  let obj4 = channel(items1[22]);
+  const stateFromStores = obj3.useStateFromStores(items, () => ActiveThreadsStore.hasThreadsForChannel(channel.guild_id, channel.id));
+  let obj4 = channel(flag[24]);
+  const canJoinThreadVoice = obj4.useCanJoinThreadVoice(channel);
+  let obj5 = channel(flag[23]);
   const items2 = [VoiceStateStore];
-  const stateFromStores1 = obj4.useStateFromStores(items2, () => VoiceStateStore.isInChannel(channel.id));
-  let obj5 = channel(items1[22]);
+  const stateFromStores1 = obj5.useStateFromStores(items2, () => VoiceStateStore.isInChannel(channel.id));
+  let obj6 = channel(flag[23]);
   const items3 = [VoiceStateStore];
-  const stateFromStores2 = obj5.useStateFromStores(items3, () => Object.keys(VoiceStateStore.getVoiceStatesForChannel(channel.id)).length);
-  let fn = screenIndex(items1[24])(channel);
-  let obj6 = channel(items1[25]);
-  const conversationsHeaderButton = obj6.useConversationsHeaderButton(channel);
-  const obj7 = channel(items1[26]);
-  const isGameInvitePostVoiceEnabled = obj7.useIsGameInvitePostVoiceEnabled(channel);
-  const obj8 = channel(items1[26]);
-  const isGameInvitesPost = obj8.useIsGameInvitesPost(channel);
+  const stateFromStores2 = obj6.useStateFromStores(items3, () => Object.keys(VoiceStateStore.getVoiceStatesForChannel(channel.id)).length);
+  let fn = screenIndex(flag[25])(channel);
+  const obj7 = channel(flag[26]);
+  const conversationsHeaderButton = obj7.useConversationsHeaderButton(channel);
+  const obj8 = channel(flag[27]);
+  const isGameInvitePostVoiceEnabled = obj8.useIsGameInvitePostVoiceEnabled(channel);
+  const obj9 = channel(flag[27]);
+  const isGameInvitesPost = obj9.useIsGameInvitesPost(channel);
   let tmp16 = closure_6(channel.type);
   if (tmp16) {
     tmp16 = "channel-secondary-view-chat" !== screenIndex;
   }
+  closure_6 = tmp16;
+  let tmp2Result = tmp2(tmp3[11]);
   let id = null;
-  const useChannelChatUnread = tmp5(tmp3[11]).useChannelChatUnread;
-  channel(tmp3[11]);
+  const useChannelChatUnread = tmp2Result.useChannelChatUnread;
   if (tmp16) {
     id = channel.id;
   }
@@ -121,18 +133,18 @@ function ChannelActionButtons(channel) {
     if (!hasUnread) {
       hasUnread = mentionCount > 0;
     }
-    const obj9 = {
-      IconComponent: channel(tmp3[12]).ChatIcon,
+    const obj10 = {
+      IconComponent: tmp2(tmp3[12]).ChatIcon,
       iconSize: "md",
       onPress() {
-          screenIndex(items1[13])(channel.guild_id, channel.id);
+          screenIndex(flag[13])(channel.guild_id, channel.id);
         },
-      accessibilityLabel: intl.string(channel(tmp3[14]).t.kkKapG),
+      accessibilityLabel: intl.string(tmp2(tmp3[14]).t.kkKapG),
       badge: hasUnread,
       badgePosition: "right",
       buttonText: StringResult
     };
-    intl = tmp5(tmp3[14]).intl;
+    intl = tmp2(tmp3[14]).intl;
     StringResult = undefined;
     if (hasUnread) {
       if (mentionCount > 0) {
@@ -140,15 +152,15 @@ function ChannelActionButtons(channel) {
         StringResult = String(mentionCount);
       }
     }
-    tmp20 = obj9;
+    tmp20 = obj10;
   }
-  const tmp23 = tmp2(tmp3[27])(channel, tmp16);
-  const tmp5Result2 = channel(tmp3[28]);
-  hasChannelOverflowMenu = tmp5Result2.useHasChannelOverflowMenu(channel, screenIndex);
+  const tmp23 = screenIndex(tmp3[28])(channel, tmp16);
+  const tmp2Result2 = tmp2(tmp3[29]);
+  hasChannelOverflowMenu = tmp2Result2.useHasChannelOverflowMenu(channel, screenIndex);
   if (canJoinThreadVoice) {
     if (isGameInvitesPost) {
       if (isGameInvitePostVoiceEnabled) {
-        const obj10 = { IconComponent: stateFromStores1 || stateFromStores2 > 0 ? LfgVoiceActiveIcon : LfgVoiceInactiveIcon, buttonText: StringResult1, buttonTextColor: "text-feedback-positive", onPress: fn, accessibilityLabel: string2Result };
+        const obj11 = { IconComponent: stateFromStores1 || stateFromStores2 > 0 ? LfgVoiceActiveIcon : LfgVoiceInactiveIcon, buttonText: StringResult1, buttonTextColor: "text-feedback-positive", onPress: fn, accessibilityLabel: string2Result };
         StringResult1 = undefined;
         const push2 = items1.push;
         if (stateFromStores1 || stateFromStores2 > 0) {
@@ -163,20 +175,20 @@ function ChannelActionButtons(channel) {
             return obj.openChannelCallModal(channel);
           };
         }
-        const intl3 = tmp5(tmp3[14]).intl;
+        const intl3 = tmp2(tmp3[14]).intl;
         const string2 = intl3.string;
-        const t2 = tmp5(tmp3[14]).t;
+        const t2 = tmp2(tmp3[14]).t;
         if (stateFromStores1) {
           string2Result = string2(t2["4ry6yi"]);
         } else {
           string2Result = string2(t2.My50nf);
         }
-        push2(obj10);
+        push2(obj11);
       }
     } else {
       const tmp25 = channel.isVocalThread() && stateFromStores2 > 0;
       if (tmp25) {
-        const obj11 = { IconComponent: stateFromStores1 ? EndCallIcon : JoinCallIcon, onPress: fn2, accessibilityLabel: stringResult };
+        const obj12 = { IconComponent: stateFromStores1 ? EndCallIcon : JoinCallIcon, onPress: fn2, accessibilityLabel: stringResult };
         fn2 = fn;
         const push = items1.push;
         if (!stateFromStores1) {
@@ -185,33 +197,33 @@ function ChannelActionButtons(channel) {
             return obj.openChannelCallModal(channel);
           };
         }
-        const intl2 = tmp5(tmp3[14]).intl;
+        const intl2 = tmp2(tmp3[14]).intl;
         const string = intl2.string;
-        const t = tmp5(tmp3[14]).t;
+        const t = tmp2(tmp3[14]).t;
         if (stateFromStores1) {
           stringResult = string(t["4ry6yi"]);
         } else {
           stringResult = string(t.My50nf);
         }
-        push(obj11);
+        push(obj12);
       }
     }
   }
   const type = channel.type;
   if (constants.GUILD_DIRECTORY === type) {
     const push5 = items1.push;
-    const obj12 = {
-      source: tmp2(tmp3[30]),
-      IconComponent: channel(tmp3[31]).MagnifyingGlassIcon,
+    const obj13 = {
+      source: screenIndex(tmp3[31]),
+      IconComponent: tmp2(tmp3[32]).MagnifyingGlassIcon,
       onPress() {
           const obj = GuildDirectorySearchModalActionCreatorsDefault;
           const obj2 = { channel };
           obj.open(obj2);
         },
-      accessibilityLabel: intl6.string(channel(tmp3[14]).t["5h0QOP"])
+      accessibilityLabel: intl6.string(tmp2(tmp3[14]).t["5h0QOP"])
     };
-    intl6 = tmp5(tmp3[14]).intl;
-    push5(obj12);
+    intl6 = tmp2(tmp3[14]).intl;
+    push5(obj13);
   } else {
     if (constants.GUILD_FORUM !== type) {
       if (constants.GUILD_MEDIA !== type) {
@@ -220,9 +232,9 @@ function ChannelActionButtons(channel) {
             items1.push(conversationsHeaderButton);
           }
           const push3 = items1.push;
-          const obj13 = {
-            source: tmp2(tmp3[30]),
-            IconComponent: channel(tmp3[31]).MagnifyingGlassIcon,
+          const obj14 = {
+            source: screenIndex(tmp3[31]),
+            IconComponent: tmp2(tmp3[32]).MagnifyingGlassIcon,
             onPress() {
                       closure_9(channel.id, true, "initial");
                       const obj2 = PlatformUtils;
@@ -256,26 +268,26 @@ function ChannelActionButtons(channel) {
                         }
                       }
                     },
-            accessibilityLabel: intl4.string(channel(tmp3[14]).t["5h0QOP"])
+            accessibilityLabel: intl4.string(tmp2(tmp3[14]).t["5h0QOP"])
           };
-          intl4 = tmp5(tmp3[14]).intl;
-          push3(obj13);
+          intl4 = tmp2(tmp3[14]).intl;
+          push3(obj14);
         }
       }
     }
     if (canSearchForumPosts) {
       const push4 = items1.push;
-      const obj14 = {
-        source: tmp2(tmp3[30]),
-        IconComponent: channel(tmp3[31]).MagnifyingGlassIcon,
+      const obj15 = {
+        source: screenIndex(tmp3[31]),
+        IconComponent: tmp2(tmp3[32]).MagnifyingGlassIcon,
         onPress() {
               const obj = ForumActionCreatorsDefault;
               const result = obj.updateForumSearchQuery(channel.id, "");
             },
-        accessibilityLabel: intl5.string(channel(tmp3[14]).t["5h0QOP"])
+        accessibilityLabel: intl5.string(tmp2(tmp3[14]).t["5h0QOP"])
       };
-      intl5 = tmp5(tmp3[14]).intl;
-      push4(obj14);
+      intl5 = tmp2(tmp3[14]).intl;
+      push4(obj15);
     }
   }
   if (null != tmp23) {
@@ -288,14 +300,14 @@ function ChannelActionButtons(channel) {
     tmp7 = 0 !== items1.length;
   }
   if (!tmp7) {
-    let hasItem = set.has(channel.type);
+    let hasItem = conversationsHeaderButton.has(channel.type);
     let tmp42 = !hasItem && stateFromStores;
     if (tmp42) {
       const GUILD_THREADS_ONLY = constants2.GUILD_THREADS_ONLY;
       tmp42 = !GUILD_THREADS_ONLY.has(channel.type);
     }
     if (hasItem) {
-      hasItem = !tmp4;
+      hasItem = !tmp5;
     }
     if (hasItem) {
       hasItem = !channel.isForumLikeChannel();
@@ -307,23 +319,26 @@ function ChannelActionButtons(channel) {
   }
   if (!tmp7) {
     const unshift = items1.unshift;
-    const obj15 = {
-      source: tmp2(tmp3[41]),
-      IconComponent: channel(tmp3[42]).ThreadIcon,
+    const obj16 = {
+      source: screenIndex(tmp3[42]),
+      IconComponent: tmp2(tmp3[43]).ThreadIcon,
       onPress() {
           return showThreadBrowserModalDefault(channel);
         },
-      accessibilityLabel: intl7.string(channel(tmp3[14]).t.B2panI)
+      accessibilityLabel: intl7.string(tmp2(tmp3[14]).t.B2panI)
     };
-    intl7 = tmp5(tmp3[14]).intl;
-    unshift(obj15);
+    intl7 = tmp2(tmp3[14]).intl;
+    unshift(obj16);
   }
-  const obj16 = { style: tmp.actionWrapper, children: items4 };
+  const obj17 = { style: tmp.actionWrapper, children: items4 };
   items4 = [
     items1.map((accessibilityLabel, index) => {
-      let tmp10;
+      let tmp11;
       let closure_0 = accessibilityLabel;
       let tmp = index === items1.length - 1 && !hasChannelOverflowMenu;
+      if (tmp) {
+        tmp = !closure_6;
+      }
       if (accessibilityLabel === conversationsHeaderButton) {
         const obj2 = {
           isLast: tmp,
@@ -339,35 +354,53 @@ function ChannelActionButtons(channel) {
                   }
                 }
               };
-              const tmp = closure_1_1(closure_1_2[45]);
+              const tmp = closure_1_1(closure_1_2[46]);
               const merged = Object.assign(closure_0);
               return closure_1_14(tmp, obj);
             }
         };
-        tmp10 = gesture(ConversationCoachmark.ConversationCoachmark, obj2, accessibilityLabel.accessibilityLabel);
+        tmp11 = gesture(ConversationCoachmark.ConversationCoachmark, obj2, accessibilityLabel.accessibilityLabel);
       } else {
         IconActionButtonDefault;
         let merged = Object.assign(accessibilityLabel);
-        tmp10 = <tmp6 noMargin={tmp} key={arg0.accessibilityLabel} />;
+        tmp11 = <tmp7 noMargin={tmp} key={arg0.accessibilityLabel} />;
       }
-      return tmp10;
+      return tmp11;
     }),
+  ,
 
   ];
   const tmp45 = closure_15;
-  const tmp46 = conversationsHeaderButton;
+  const tmp46 = navigation;
   if (hasChannelOverflowMenu) {
-    const obj17 = { channel };
-    hasChannelOverflowMenu = closure_14(tmp2(tmp3[28]), obj17);
+    const obj18 = { channel, noMargin: !tmp16 };
+    hasChannelOverflowMenu = closure_14(tmp4(tmp3[29]), obj18);
   }
   items4[1] = hasChannelOverflowMenu;
-  return tmp45(tmp46, obj16);
+  if (tmp16) {
+    const obj19 = {
+      noMargin: true,
+      IconComponent: tmp2(tmp3[47]).XSmallIcon,
+      iconSize: "md",
+      onPress() {
+          const obj = { exit: true, navigation, isNavigationScreen: flag };
+          return closeAndExitAppChannelDefault(channel, obj);
+        },
+      accessibilityLabel: intl8.string(tmp2(tmp3[14]).t.VkMnR2)
+    };
+    const tmp4Result = screenIndex(tmp3[46]);
+    intl8 = tmp2(tmp3[14]).intl;
+    tmp16 = closure_14(tmp4Result, obj19);
+  }
+  items4[2] = tmp16;
+  return tmp45(tmp46, obj17);
 }
 function WrappedChannelNavButtons(channelId) {
+  let isNavigationScreen;
   let screenIndex;
   let showCreateThread;
   channelId = channelId.channelId;
-  ({ screenIndex, showCreateThread } = channelId);
+  ({ screenIndex, isNavigationScreen, showCreateThread } = channelId);
   const items = [ChannelStore];
   const obj = channelId(504);
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channelId));
@@ -378,7 +411,7 @@ function WrappedChannelNavButtons(channelId) {
     if (!tmp3) {
       tmp4 = null;
       if (!showCreateThread) {
-        const obj2 = { channel: stateFromStores, screenIndex };
+        const obj2 = { channel: stateFromStores, screenIndex, isNavigationScreen };
         tmp4 = closure_14(ChannelActionButtons, obj2);
       }
     }
@@ -399,11 +432,12 @@ export default function ChannelActions(channelId) {
   let containerStyle;
   let isDM;
   let isMultiUserDM;
+  let isNavigationScreen;
   let showCreateThread;
   let tmp4Result;
   channelId = channelId.channelId;
   const screenIndex = channelId.screenIndex;
-  ({ containerStyle, showCreateThread } = channelId);
+  ({ containerStyle, isNavigationScreen, showCreateThread } = channelId);
   let tmp = channelId;
   let obj = channelId(504);
   const items = [ChannelStore];
@@ -431,16 +465,16 @@ export default function ChannelActions(channelId) {
     return obj2;
   });
   ({ isMultiUserDM, isDM } = stateFromStoresObject);
-  let obj2 = channelId(9316);
+  let obj2 = channelId(9317);
   const obj3 = { style: containerStyle, children: tmp4Result };
   const tmp5 = View;
   if (obj2.useHasForumSearchQuery(channelId)) {
     const obj4 = { channelId };
-    tmp4Result = tmp4(tmp(15138).ForumChannelCloseSearchButton, obj4);
+    tmp4Result = tmp4(tmp(15145).ForumChannelCloseSearchButton, obj4);
   } else {
     if (!isDM) {
       if (!isMultiUserDM) {
-        const obj5 = { channelId, screenIndex, showCreateThread };
+        const obj5 = { channelId, screenIndex, isNavigationScreen, showCreateThread };
         tmp4Result = tmp4(WrappedChannelNavButtons, obj5);
       }
     }

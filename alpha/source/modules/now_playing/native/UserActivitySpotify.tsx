@@ -1,14 +1,14 @@
-// Module ID: 12722
-// Function ID: 12723
+// Module ID: 12724
+// Function ID: 12725
 // Name: UserActivitySpotify
-// Dependencies: [5, 19, 17, 7950, 21, 1382, 1289, 6113, 11245, 5939, 8890, 1114, 1189, 2]
+// Dependencies: [5, 19, 17, 7950, 21, 1382, 1289, 6113, 11246, 5939, 8891, 1114, 1189, 2]
 // Exports: SpotifyPlayButton
 
-// Module 12722 (UserActivitySpotify)
+// Module 12724 (UserActivitySpotify)
 import native from "native" /* 1189 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import react_nativeAll from "react-native" /* 1382 */;
-import SpotifyUtils from "SpotifyUtils" /* 11245 */;
+import SpotifyUtils from "SpotifyUtils" /* 11246 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -141,7 +141,7 @@ obj = function _openUrl() {
             closure_3 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === c6) {
           if (arg0 === 1) {
@@ -631,7 +631,7 @@ export function SpotifyPlayButton(activity) {
     grow: true
   };
   Button = activity(5939).Button;
-  obj3 = { source: obj(8890) };
+  obj3 = { source: obj(8891) };
   Icon = activity(5939).Button.Icon;
   intl = activity(1114).intl;
   obj4 = { platform: activity.name };

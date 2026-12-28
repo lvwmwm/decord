@@ -1,10 +1,10 @@
-// Module ID: 17168
-// Function ID: 17169
+// Module ID: 17176
+// Function ID: 17177
 // Name: UserProfileFrameEditButton
-// Dependencies: [32, 19, 17, 7887, 5245, 1082, 21, 575, 5398, 9916, 5234, 8909, 12290, 2121, 5834, 17169, 2128, 1114, 17087, 6867, 9042, 1189, 8919, 2]
+// Dependencies: [32, 19, 17, 7887, 5245, 1082, 21, 575, 5398, 9917, 5234, 8910, 12292, 2121, 5834, 17177, 2128, 1114, 17095, 6867, 9043, 1189, 8920, 2]
 // Exports: default
 
-// Module 17168 (UserProfileFrameEditButton)
+// Module 17176 (UserProfileFrameEditButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -56,17 +56,17 @@ export default function UserProfileFrameEditButton(arg0) {
   ({ pendingProfileFrame, guildId } = arg0);
   let userProfileFrame;
   const tmp = closure_11();
-  const useSelectedDismissibleContent = user(9916).useSelectedDismissibleContent;
+  const useSelectedDismissibleContent = user(9917).useSelectedDismissibleContent;
   const items = [];
-  user(9916);
+  user(9917);
   items[0] = user(5234).DismissibleContent.PROFILE_FRAME_USER_PROFILE_NEW_BADGE;
   const tmp5 = userProfileFrame(useSelectedDismissibleContent(items), 2);
   dependencyMap = tmp7;
   const first = tmp5[0];
   let obj = { pendingValue: pendingProfileFrame, userValue: profileFrame, guildValue: profileFrame1, guildId };
   profileFrame = undefined;
-  const getProfilePreviewValue = user(8909).getProfilePreviewValue;
-  user(8909);
+  const getProfilePreviewValue = user(8910).getProfilePreviewValue;
+  user(8910);
   if (displayProfile != null) {
     const _userProfile = displayProfile._userProfile;
     if (_userProfile != null) {
@@ -82,8 +82,8 @@ export default function UserProfileFrameEditButton(arg0) {
   }
   const profilePreviewValue = getProfilePreviewValue(obj);
   let skuId;
-  const useFetchCollectiblesProduct = tmp2(12290).useFetchCollectiblesProduct;
-  user(12290);
+  const useFetchCollectiblesProduct = tmp2(12292).useFetchCollectiblesProduct;
+  user(12292);
   if (profilePreviewValue != null) {
     skuId = profilePreviewValue.skuId;
   }
@@ -100,7 +100,7 @@ export default function UserProfileFrameEditButton(arg0) {
   if (type === user(2121).CollectiblesItemType.PROFILE_FRAME) {
     first2 = product.items[0];
   }
-  const tmp2Result2 = user(8909);
+  const tmp2Result2 = user(8910);
   userProfileFrame = tmp2Result2.useUserProfileFrame({ user, guildId });
   if (undefined !== pendingProfileFrame) {
     userProfileFrame = pendingProfileFrame;
@@ -110,7 +110,7 @@ export default function UserProfileFrameEditButton(arg0) {
   const callback = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { user, currentProfileFrame: userProfileFrame, guildId };
-    obj.openLazy(asyncRequire(17169, dependencyMap.paths), "Profile Frame", obj2);
+    obj.openLazy(asyncRequire(17177, dependencyMap.paths), "Profile Frame", obj2);
     closure_2(ContentDismissActionType.TAKE_ACTION);
   }, items1);
   if (product != null) {
@@ -129,7 +129,7 @@ export default function UserProfileFrameEditButton(arg0) {
       formatToPlainStringResult = intl2.formatToPlainString(tmp2(1114).t.ep5D4i, obj2);
     }
   }
-  const UserProfileEditFormButton = tmp2(17087).UserProfileEditFormButton;
+  const UserProfileEditFormButton = tmp2(17095).UserProfileEditFormButton;
   if (isFetching) {
     const obj3 = { label: intl4.string(user(1114).t.GWrZOd), buttonText: intl5.string(user(1114).t.MKDeyL), onPress: NOOP, leading: null, loading: true, disabled: true, hideArrow: true };
     intl4 = tmp2(1114).intl;
@@ -139,15 +139,15 @@ export default function UserProfileFrameEditButton(arg0) {
     obj4 = { label: intl3.string(tmp2(1114).t.GWrZOd), labelTrailing: null, buttonText: formatToPlainStringResult, accessibilityValue: obj6, onPress: callback, leading: tmp22Result };
     intl3 = tmp2(1114).intl;
     ({ showNewBadge: first === user(5234).DismissibleContent.PROFILE_FRAME_USER_PROFILE_NEW_BADGE });
-    const UserProfileEditFormLabelBadges = tmp2(17087).UserProfileEditFormLabelBadges;
+    const UserProfileEditFormLabelBadges = tmp2(17095).UserProfileEditFormLabelBadges;
     obj6 = { text: formatToPlainStringResult };
     if (null != first2) {
       const obj7 = { style: tmp.previewContainer, children: null };
       ({ profileFrame: first2, previewWidth: COLLECTIBLES_PREVIEW_SIZE - 2 * guildId(575).space.PX_8, previewHeight: COLLECTIBLES_PREVIEW_SIZE - 2 * PX_4, profileBackgroundColor: guildId(575).colors.BACKGROUND_SURFACE_HIGH });
-      guildId(9042);
+      guildId(9043);
       tmp22Result = tmp22(View, obj7);
     } else {
-      const obj9 = { source: guildId(8919), style: tmp.noneIcon };
+      const obj9 = { source: guildId(8920), style: tmp.noneIcon };
       const Icon = tmp2(1189).Icon;
       tmp22Result = tmp22(Icon, obj9);
     }

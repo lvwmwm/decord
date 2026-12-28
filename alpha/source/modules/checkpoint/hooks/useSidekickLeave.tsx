@@ -1,10 +1,10 @@
-// Module ID: 13401
-// Function ID: 13402
+// Module ID: 13403
+// Function ID: 13404
 // Name: useSidekickLeave
 // Dependencies: [19, 6708, 2]
 // Exports: useSidekickLeave
 
-// Module 13401 (useSidekickLeave)
+// Module 13403 (useSidekickLeave)
 import CheckpointNavigation from "CheckpointNavigation" /* 6708 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;

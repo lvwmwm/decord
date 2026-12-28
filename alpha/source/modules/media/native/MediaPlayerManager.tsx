@@ -1,10 +1,10 @@
-// Module ID: 16965
-// Function ID: 16966
+// Module ID: 16973
+// Function ID: 16974
 // Name: MediaPlayerManager
-// Dependencies: [17, 5249, 8181, 5250, 6333, 5330, 2127, 1071, 5582, 16966, 1082, 3, 560, 1266, 2130, 5544, 572, 1383, 558, 6228, 11373, 2]
+// Dependencies: [17, 5249, 8182, 5250, 6333, 5330, 2127, 1071, 5582, 16974, 1082, 3, 560, 1266, 2130, 5544, 572, 1383, 558, 6228, 11374, 2]
 // Exports: isPlaybackComplete
 
-// Module 16965 (MediaPlayerManager)
+// Module 16973 (MediaPlayerManager)
 import LoggerDefault from "Logger" /* 3 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -16,12 +16,12 @@ import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
 import react_native2 from "react-native" /* 17 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
-import VoicePanelStore from "VoicePanelStore" /* 8181 */;
+import VoicePanelStore from "VoicePanelStore" /* 8182 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MessageStore from "MessageStore" /* 6333 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
-import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16966 */;
+import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16974 */;
 import module_560 from "module_560" /* 560 */;
 import LifecycleManager from "LifecycleManager" /* 2130 */;
 import size from "module_2" /* 2 */;
@@ -53,13 +53,13 @@ const useMediaPlayerManagerStore = module_560.create((arg0) => {
     wasPipClosedByUser: null,
     progress: null,
     rate: "formatToPlainString",
-    showPip: "couple_with_heart_person_person_tone1_tone3",
+    showPip: "UPDATE_THEME_PREFERENCES",
     closePip() {
       const obj = react_native;
       obj.batchUpdates(() => closure_1_0({ showPip: false }));
     },
     displayedMediaItemIdsPerChannel: {},
-    currentlyDisplayedChannelId: "[holnap] LT[-kor]"
+    currentlyDisplayedChannelId: true
   };
   return obj;
 });
@@ -321,7 +321,7 @@ class MediaPlayerManager extends LifecycleManager {
       const tmp8 = source;
       if (!tmp7(activeMediaPlayerSource, tmp8)) {
         const setState = tmp.setState;
-        obj = { activeMediaPlayerSource: source, mediaSourceMessage: orFetchMediaSourceMessage, progress: "fileBytes", rate: false, isPlaying: false, wasPipClosedByUser: "onResponderEnd" };
+        obj = { activeMediaPlayerSource: source, mediaSourceMessage: orFetchMediaSourceMessage, progress: "fileBytes", rate: false, isPlaying: false, wasPipClosedByUser: "KeyboardBackgroundView" };
         orFetchMediaSourceMessage = undefined;
         if (null != source) {
           orFetchMediaSourceMessage = self.getOrFetchMediaSourceMessage(tmp4);

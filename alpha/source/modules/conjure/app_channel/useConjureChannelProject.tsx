@@ -1,29 +1,26 @@
-// Module ID: 14312
-// Function ID: 14313
+// Module ID: 14316
+// Function ID: 14317
 // Name: useConjureChannelProject
-// Dependencies: [5311, 5262, 5330, 5552, 1071, 7905, 504, 11, 5553, 2]
+// Dependencies: [5311, 5262, 5330, 1392, 5552, 7905, 504, 1456, 14055, 2]
 // Exports: default
 
-// Module 14312 (useConjureChannelProject)
-import Constants from "Constants" /* 1071 */;
+// Module 14316 (useConjureChannelProject)
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5552 */;
+import useEditableConjureProject from "useEditableConjureProject" /* 14055 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const ConjureProjectStore = ConjureProjectStore2;
 
 const isProjectOwner = ConjureProjectStore2.isProjectOwner;
-const Permissions = Constants.Permissions;
 let result = size.fileFinishedImporting("modules/conjure/app_channel/useConjureChannelProject.tsx");
 
 export default function useConjureChannelProject(guild_id) {
-  let stateFromStores;
-  let stateFromStoresArray;
   const tmp = require;
-  const tmp2 = stateFromStores;
-  let obj = require("ConjureUtils");
+  const obj = require("ConjureUtils");
   const conjureChannelAppIdResult = obj.conjureChannelAppId(guild_id);
   require = conjureChannelAppIdResult;
   guild_id = undefined;
@@ -33,74 +30,28 @@ export default function useConjureChannelProject(guild_id) {
   if (guild_id == null) {
     guild_id = null;
   }
-  let items = [GuildStore, PermissionStore];
-  const items1 = [guild_id];
-  const tmpResult = tmp(tmp2[6]);
-  stateFromStores = tmpResult.useStateFromStores(items, () => {
-    let guild = null;
-    if (null != guild_id) {
-      guild = GuildStore.getGuild(tmp);
-    }
-    const canResult = null != guild && PermissionStore.can(Permissions.MANAGE_GUILD, guild);
-    return canResult;
-  }, items1);
-  const items2 = [stateFromStoresArray];
-  const items3 = [guild_id];
-  const tmpResult3 = tmp(tmp2[6]);
-  stateFromStoresArray = tmpResult3.useStateFromStoresArray(items2, () => {
-    let items;
-    if (null != guild_id) {
-      const selfMember = GuildMemberStore.getSelfMember(tmp);
-      let roles;
-      if (selfMember != null) {
-        roles = selfMember.roles;
-      }
-      if (roles == null) {
-        roles = [];
-      }
-      items = roles;
-    } else {
-      items = [];
-    }
-    return items;
-  }, items3);
-  const items4 = [ConjureProjectStore];
-  const items5 = [conjureChannelAppIdResult, stateFromStores, stateFromStoresArray, guild_id];
-  const tmpResult4 = tmp(tmp2[6]);
-  return tmpResult4.useStateFromStores(items4, () => {
-    let result1;
-    if (null == result1) {
+  const items = [ConjureProjectStore, GuildStore, GuildMemberStore, PermissionStore, UserStore, ];
+  const useStateFromStores = tmp(tmp2[6]).useStateFromStores;
+  tmp(guild_id[6]);
+  items[5] = tmp(guild_id[7]).ApexExperimentStore;
+  const items1 = [conjureChannelAppIdResult, guild_id];
+  return useStateFromStores(items, () => {
+    if (null == require) {
       return null;
     } else {
       const result = ConjureProjectStore.findProjectByApplicationId(tmp);
       if (null != result) {
+        let tmp6;
         if (!isProjectOwner(result)) {
-          result1 = null;
-          if (null != guild_id) {
-            const obj = guild_id(stateFromStores[7]);
-            result1 = obj.castGuildIdAsEveryoneGuildRoleId(tmp2);
-          }
-          let prop = result.collaborator_role_ids;
-          if (prop == null) {
-            prop = [];
-          }
-          let tmp7 = null;
+          tmp6 = null;
           if (result.guild_id === guild_id) {
-            tmp7 = null;
-            const obj2 = require("ConjureProjectTypes");
-            if (obj2.isProjectGuildCollaborationEnabled(result)) {
-              const tmp10 = stateFromStores;
-              if (tmp10) {
-                tmp7 = result;
-              } else {
-                tmp7 = null;
-              }
-            }
+            tmp6 = null;
+            useEditableConjureProject;
           }
-          return tmp7;
         }
+        return tmp6;
       }
-      return result;
+      tmp6 = result;
     }
-  }, items5);
+  }, items1);
 };

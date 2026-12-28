@@ -1,8 +1,8 @@
-// Module ID: 18542
-// Function ID: 18543
+// Module ID: 18550
+// Function ID: 18551
 // Dependencies: [2]
 
-// Module 18542
+// Module 18550
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/orbs/orb_coachmark_asset_2x_animated.png.js");

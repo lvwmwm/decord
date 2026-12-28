@@ -1,10 +1,10 @@
-// Module ID: 19912
-// Function ID: 19913
+// Module ID: 19918
+// Function ID: 19919
 // Name: AppChannel
-// Dependencies: [19, 17, 19913, 1071, 21, 575, 5398, 19505, 9302, 19914, 9303, 1114, 2030, 12140, 7518, 19580, 19915, 19918, 19579, 12845, 7905, 5965, 12849, 12853, 19925, 8068, 19926, 7835, 6121, 1419, 11306, 5939, 5581, 19929, 9310, 11377, 19930, 12106, 2]
+// Dependencies: [19, 17, 19919, 1071, 21, 575, 5398, 19513, 9303, 19920, 9304, 1114, 2030, 12142, 7518, 19596, 19921, 19924, 19595, 12847, 7905, 5965, 12851, 12855, 19931, 8070, 19932, 7835, 6121, 1419, 11307, 5939, 5581, 14285, 9311, 11378, 19935, 12108, 2]
 // Exports: default
 
-// Module 19912 (AppChannel)
+// Module 19918 (AppChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,19 +14,19 @@ import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import transitionToChannel from "transitionToChannel" /* 5965 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import ApplicationActionCreators from "ApplicationActionCreators" /* 7835 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 8068 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9302 */;
-import useActiveTheme from "useActiveTheme" /* 9303 */;
-import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9310 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11306 */;
-import conjureDMAppChannel from "conjureDMAppChannel" /* 11377 */;
-import useChannelContentGate from "useChannelContentGate" /* 12106 */;
-import InsetFrame from "InsetFrame" /* 19505 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19580 */;
-import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 19913 */;
-import FrameSurfaceState from "FrameSurfaceState" /* 19914 */;
-import useAppChannelClosedDefault from "useAppChannelClosed" /* 19929 */;
-import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19930 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 8070 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9303 */;
+import useActiveTheme from "useActiveTheme" /* 9304 */;
+import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9311 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11307 */;
+import conjureDMAppChannel from "conjureDMAppChannel" /* 11378 */;
+import useChannelContentGate from "useChannelContentGate" /* 12108 */;
+import useAppChannelClosedDefault from "useAppChannelClosed" /* 14285 */;
+import InsetFrame from "InsetFrame" /* 19513 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19596 */;
+import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 19919 */;
+import FrameSurfaceState from "FrameSurfaceState" /* 19920 */;
+import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19935 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -249,12 +249,14 @@ function ClosedAppChannel(arg0) {
   intl = tmp2(1114).intl;
   return metroImportDefault(FrameSurfaceExplanation, obj14);
 }
-function AppChannel(arg0) {
+function AppChannel(isActive) {
   let applicationId;
   let channel;
-  let tmp4Result;
-  ({ applicationId, channel } = arg0);
+  let tmp5Result;
+  ({ applicationId, channel } = isActive);
+  isActive = isActive.isActive;
   const items = [, ];
+  const tmp = undefined === isActive || isActive;
   ({ id: arr[0], guild_id: arr[1] } = channel);
   const memo = react.useMemo(() => {
     const obj = { type: EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL, channelId: channel.id, guildId: channel.guild_id };
@@ -266,18 +268,19 @@ function AppChannel(arg0) {
     shouldStartClosed() {
       const obj = openChannelSecondaryViewChat;
       return -1 !== obj.getChannelSecondaryViewChatIndex(channel.id);
-    }
+    },
+    isActive: tmp
   };
-  const tmp2 = useAppChannelClosedDefault(obj);
-  if (tmp2.isClosed) {
-    const obj2 = { applicationId, onLaunch: tmp3 };
-    tmp4Result = tmp4(ClosedAppChannel, obj2);
+  const tmp3 = useAppChannelClosedDefault(obj);
+  if (tmp3.isClosed) {
+    const obj2 = { applicationId, onLaunch: tmp4 };
+    tmp5Result = tmp5(ClosedAppChannel, obj2);
   } else {
     const obj3 = { surface: memo };
-    const merged = Object.assign(arg0);
-    tmp4Result = tmp4(OpenAppChannel, obj3);
+    const merged = Object.assign(isActive);
+    tmp5Result = tmp5(OpenAppChannel, obj3);
   }
-  return tmp4Result;
+  return tmp5Result;
 }
 const View = react_native.View;
 let closure_5 = ConjureFrameUpdateStore.useConjureFrameUpdateAvailable;
@@ -307,6 +310,7 @@ export default function ConnectedAppChannel(channel) {
   let intl2;
   let result;
   channel = channel.channel;
+  const isActive = channel.isActive;
   let application_id = channel.application_id;
   const obj = conjureDMAppChannel;
   if (application_id == null) {
@@ -324,7 +328,7 @@ export default function ConnectedAppChannel(channel) {
     intl2 = tmp(1114).intl;
     result = metroImportDefault(AppChannelMessage, obj2);
   } else {
-    const obj3 = { applicationId: application_id, channel };
+    const obj3 = { applicationId: application_id, channel, isActive };
     result = metroImportDefault(AppChannel, obj3);
   }
   return result;

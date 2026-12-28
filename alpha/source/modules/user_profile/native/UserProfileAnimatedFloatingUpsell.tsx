@@ -1,10 +1,10 @@
-// Module ID: 17178
-// Function ID: 17179
+// Module ID: 17186
+// Function ID: 17187
 // Name: UserProfileAnimatedFloatingUpsell
 // Dependencies: [19, 21, 5398, 1637, 1662, 5936, 2]
 // Exports: default
 
-// Module 17178 (UserProfileAnimatedFloatingUpsell)
+// Module 17186 (UserProfileAnimatedFloatingUpsell)
 import Fragment from "Fragment" /* 21 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1662 from "module_1662" /* 1662 */;

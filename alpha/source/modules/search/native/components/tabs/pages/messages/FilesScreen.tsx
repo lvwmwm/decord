@@ -1,14 +1,14 @@
-// Module ID: 20038
-// Function ID: 20039
+// Module ID: 20043
+// Function ID: 20044
 // Name: FilesScreen
-// Dependencies: [19, 9307, 21, 20023, 20030, 20039, 19953, 20032, 20031, 12391, 20037, 19962, 2]
+// Dependencies: [19, 9308, 21, 20028, 20035, 20044, 19958, 20037, 20036, 12393, 20042, 19967, 2]
 
-// Module 20038 (FilesScreen)
+// Module 20043 (FilesScreen)
 import Fragment from "Fragment" /* 21 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 12391 */;
-import BaseMessagesScreen from "BaseMessagesScreen" /* 20032 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 12393 */;
+import BaseMessagesScreen from "BaseMessagesScreen" /* 20037 */;
 import react from "react" /* 19 */;
-import SearchConstants from "SearchConstants" /* 9307 */;
+import SearchConstants from "SearchConstants" /* 9308 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

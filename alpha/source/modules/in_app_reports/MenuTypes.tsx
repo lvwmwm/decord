@@ -1,9 +1,9 @@
-// Module ID: 8496
-// Function ID: 8497
+// Module ID: 8497
+// Function ID: 8498
 // Name: MenuTypes
 // Dependencies: [2, 6059]
 
-// Module 8496 (MenuTypes)
+// Module 8497 (MenuTypes)
 import MediaTakedownRegulation from "MediaTakedownRegulation" /* 6059 */;
 import size from "module_2" /* 2 */;
 

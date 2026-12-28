@@ -1,10 +1,10 @@
-// Module ID: 12842
-// Function ID: 12843
+// Module ID: 12844
+// Function ID: 12845
 // Name: ConjureRecipientFrame
-// Dependencies: [19, 17, 5399, 5580, 21, 575, 5398, 1662, 5951, 1503, 12843, 12844, 504, 12831, 12845, 6138, 5925, 1114, 4499, 8275, 12847, 5939, 12849, 12853, 6867, 5924, 12250, 12855, 12857, 2]
+// Dependencies: [19, 17, 5399, 5580, 21, 575, 5398, 1662, 5951, 1503, 12845, 12846, 504, 12833, 12847, 6138, 5925, 1114, 4499, 8276, 12849, 5939, 12851, 12855, 6867, 5924, 12252, 12857, 12859, 2]
 // Exports: ConjureShareIncludes, default
 
-// Module 12842 (ConjureRecipientFrame)
+// Module 12844 (ConjureRecipientFrame)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import _modDef1662 from "module_1662" /* 1662 */;
@@ -13,14 +13,14 @@ import FramesConstants from "FramesConstants" /* 5580 */;
 import Stack_Stack from "Stack/Stack" /* 5924 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import timing_timing from "timing/timing" /* 5951 */;
-import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 12250 */;
-import useConjureSharedProjectFrameDefault from "useConjureSharedProjectFrame" /* 12831 */;
-import useConjureRecipientFrameDefault from "useConjureRecipientFrame" /* 12843 */;
-import useConjureDemoProgressDefault from "useConjureDemoProgress" /* 12844 */;
-import useInlineFrameOAuthNavigationDefault from "useInlineFrameOAuthNavigation" /* 12845 */;
-import FrameRenderTargetDefault from "FrameRenderTarget" /* 12849 */;
-import conjureShareIncludesDefault from "conjureShareIncludes" /* 12855 */;
-import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12857 */;
+import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 12252 */;
+import useConjureSharedProjectFrameDefault from "useConjureSharedProjectFrame" /* 12833 */;
+import useConjureRecipientFrameDefault from "useConjureRecipientFrame" /* 12845 */;
+import useConjureDemoProgressDefault from "useConjureDemoProgress" /* 12846 */;
+import useInlineFrameOAuthNavigationDefault from "useInlineFrameOAuthNavigation" /* 12847 */;
+import FrameRenderTargetDefault from "FrameRenderTarget" /* 12851 */;
+import conjureShareIncludesDefault from "conjureShareIncludes" /* 12857 */;
+import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12859 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -152,7 +152,7 @@ export default function ConjureRecipientFrame(onClose) {
   const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   const tmp10 = useConjureSharedProjectFrameDefault(shared.project, shared.application, obj2);
   importDefault = tmp10;
-  const obj3 = onClose(12831);
+  const obj3 = onClose(12833);
   const sharedFrameDestinationLabel = obj3.useSharedFrameDestinationLabel(shared.project, shared.application, obj2);
   let id = null;
   const tmp12 = useInlineFrameOAuthNavigationDefault;
@@ -191,8 +191,8 @@ export default function ConjureRecipientFrame(onClose) {
   const items3 = [closure_8(closure_4, obj5), ];
   if (demo) {
     if ("ready" === state) {
-      const obj9 = { variant: "tertiary", size: "sm", icon: closure_7(onClose(12847).RefreshIcon, { size: "xs" }), accessibilityLabel: intl4.string(_modDef4499["jq/Gas"]), onPress: reset };
-      const IconButton = tmp8(8275).IconButton;
+      const obj9 = { variant: "tertiary", size: "sm", icon: closure_7(onClose(12849).RefreshIcon, { size: "xs" }), accessibilityLabel: intl4.string(_modDef4499["jq/Gas"]), onPress: reset };
+      const IconButton = tmp8(8276).IconButton;
       intl4 = tmp8(1114).intl;
       tmp17Result = tmp17(IconButton, obj9);
     }
@@ -204,7 +204,7 @@ export default function ConjureRecipientFrame(onClose) {
     const obj11 = { height: 0.46 * height };
     items5[1] = obj11;
     if ("ready" === state) {
-      const obj12 = { frameId, level: onClose(12853).FrameStackLevel.AboveAppContent, presentation: obj13 };
+      const obj12 = { frameId, level: onClose(12855).FrameStackLevel.AboveAppContent, presentation: obj13 };
       obj13 = { layoutMode: FrameLayoutModes.FOCUSED };
       const tmp2Result6 = FrameRenderTargetDefault;
       const items6 = [closure_7(tmp2Result6, obj12), ];

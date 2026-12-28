@@ -1,12 +1,12 @@
-// Module ID: 13494
-// Function ID: 13495
+// Module ID: 13496
+// Function ID: 13497
 // Name: useWindowDimensionsSharedValue
-// Dependencies: [1662, 1503, 13495, 12121, 2]
+// Dependencies: [1662, 1503, 13497, 12123, 2]
 // Exports: default, getWindowDimensionsWorklet
 
-// Module 13494 (useWindowDimensionsSharedValue)
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12121 */;
-import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 13495 */;
+// Module 13496 (useWindowDimensionsSharedValue)
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12123 */;
+import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 13497 */;
 import module_1662_mod from "module_1662" /* 1662 */;
 import useWindowDimensions_mod from "useWindowDimensions" /* 1503 */;
 import size from "module_2" /* 2 */;

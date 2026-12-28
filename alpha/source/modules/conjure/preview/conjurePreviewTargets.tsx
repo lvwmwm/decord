@@ -1,15 +1,15 @@
-// Module ID: 19516
-// Function ID: 19517
+// Module ID: 19523
+// Function ID: 19524
 // Name: conjurePreviewTargets
-// Dependencies: [5581, 11086, 1114, 4499, 19517, 2]
+// Dependencies: [5581, 11087, 1114, 4499, 19524, 2]
 // Exports: activePreviewTarget, getPreviewTabLabel, previewTargetKey, previewTargets, selectPreviewTarget
 
-// Module 19516 (conjurePreviewTargets)
+// Module 19523 (conjurePreviewTargets)
 import intl5 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import ConjurePreviewMode from "ConjurePreviewMode" /* 11086 */;
-import slugConjureChannelNameDefault from "slugConjureChannelName" /* 19517 */;
+import ConjurePreviewMode from "ConjurePreviewMode" /* 11087 */;
+import slugConjureChannelNameDefault from "slugConjureChannelName" /* 19524 */;
 import size from "module_2" /* 2 */;
 
 function getPreviewTargetLabel(mode) {
@@ -132,7 +132,7 @@ export function activePreviewTarget(activeMode, frameSurface, appChannel, view) 
   return tmp3;
 }
 export { getPreviewTargetLabel };
-export function getPreviewTabLabel(mode, item) {
+export function getPreviewTabLabel(mode, previewTargetKeyResult) {
   if ("bot" === mode.mode) {
     const intl = intl5.intl;
     return intl.string(_modDef4499.gThNz6);
@@ -146,7 +146,7 @@ export function getPreviewTabLabel(mode, item) {
       if (mode.surface === EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL) {
         let appChannel = mode.appChannel;
         if (appChannel == null) {
-          appChannel = slugConjureChannelNameDefault(item);
+          appChannel = slugConjureChannelNameDefault(previewTargetKeyResult);
         }
         if ("" !== appChannel) {
           const _HermesInternal = HermesInternal;

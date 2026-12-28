@@ -1,15 +1,15 @@
-// Module ID: 9098
-// Function ID: 9099
+// Module ID: 9099
+// Function ID: 9100
 // Name: BadgeIdResolution
-// Dependencies: [9099, 8981, 9100, 8982, 9101, 2]
+// Dependencies: [9100, 8982, 9101, 8983, 9102, 2]
 // Exports: isLegacyBadgeId, legacyBadgeIdToBadgeId, resolveProfileBadgeId, toProfileBadgeLegacyId
 
-// Module 9098 (BadgeIdResolution)
-import Constants from "Constants" /* 8981 */;
-import BadgeId from "BadgeId" /* 8982 */;
-import Constants2 from "Constants" /* 9099 */;
-import LegacyBadgeIdMap from "LegacyBadgeIdMap" /* 9100 */;
-import types from "types" /* 9101 */;
+// Module 9099 (BadgeIdResolution)
+import Constants from "Constants" /* 8982 */;
+import BadgeId from "BadgeId" /* 8983 */;
+import Constants2 from "Constants" /* 9100 */;
+import LegacyBadgeIdMap from "LegacyBadgeIdMap" /* 9101 */;
+import types from "types" /* 9102 */;
 import size from "module_2" /* 2 */;
 
 const DEFAULT_PREMIUM_BADGE_ID = Constants2.DEFAULT_PREMIUM_BADGE_ID;

@@ -1,9 +1,9 @@
-// Module ID: 17217
-// Function ID: 17218
+// Module ID: 17225
+// Function ID: 17226
 // Name: UniqueUsernamesStore
 // Dependencies: [1460, 1088, 504, 572, 2]
 
-// Module 17217 (UniqueUsernamesStore)
+// Module 17225 (UniqueUsernamesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
@@ -17,7 +17,7 @@ let tmp2;
 let closure_2 = { taken: null, error: "JSON", rateLimited: null };
 let obj = { validations: tmp2, currentUsernameInvalid: false, retryAfterTime: null, suggestions: obj2 };
 tmp2 = new LRUCacheDefault({ max: 100, maxAge: 60000 });
-obj2 = { migration: { suggestion: { username: "useEffect" }, fetched: false, usernameSuggestionLoading: false }, registration: { suggestion: { username: "useEffect" }, source: "formatToPlainString", fetched: null } };
+obj2 = { migration: { suggestion: { username: "isArray" }, fetched: false, usernameSuggestionLoading: false }, registration: { suggestion: { username: "isArray" }, source: "formatToPlainString", fetched: null } };
 const Store = get_initializedDefault.Store;
 class UniqueUsernamesStore extends Store {
   isRateLimited() {
@@ -97,8 +97,8 @@ const obj3 = {
     }
   },
   UNIQUE_USERNAME_SUGGESTIONS_RESET: function handleUniqueUsernameSuggestionsReset() {
-    obj.suggestions.migration = { suggestion: { username: "useEffect" }, fetched: false, usernameSuggestionLoading: false };
-    obj.suggestions.registration = { suggestion: { username: "useEffect" }, source: "formatToPlainString", fetched: null };
+    obj.suggestions.migration = { suggestion: { username: "isArray" }, fetched: false, usernameSuggestionLoading: false };
+    obj.suggestions.registration = { suggestion: { username: "isArray" }, source: "formatToPlainString", fetched: null };
   },
   UNIQUE_USERNAME_SUGGESTIONS_SUCCESS: function handleUniqueUsernameSuggestionsSuccess(suggestion) {
     suggestion = suggestion.suggestion;

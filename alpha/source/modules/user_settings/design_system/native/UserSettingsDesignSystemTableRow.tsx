@@ -1,10 +1,10 @@
-// Module ID: 18437
-// Function ID: 18438
+// Module ID: 18445
+// Function ID: 18446
 // Name: UserSettingsDesignSystemTableRow
-// Dependencies: [32, 19, 17, 5767, 1392, 1071, 21, 7022, 10948, 504, 1637, 5924, 7113, 5925, 6121, 1419, 1189, 7879, 7021, 7111, 7114, 7034, 16593, 16590, 16591, 16592, 8424, 5952, 2]
+// Dependencies: [32, 19, 17, 5767, 1392, 1071, 21, 7022, 10949, 504, 1637, 5924, 7113, 5925, 6121, 1419, 1189, 7879, 7021, 7111, 7114, 7034, 16601, 16598, 16599, 16600, 8425, 5952, 2]
 // Exports: default
 
-// Module 18437 (UserSettingsDesignSystemTableRow)
+// Module 18445 (UserSettingsDesignSystemTableRow)
 import get_initialized from "get initialized" /* 504 */;
 import native from "native" /* 1189 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
@@ -20,12 +20,12 @@ import TableRadioGroup3 from "TableRadioGroup" /* 7111 */;
 import TableRowGroup6 from "TableRowGroup" /* 7113 */;
 import TableRadioRow5 from "TableRadioRow" /* 7114 */;
 import TableSwitchRow4 from "TableSwitchRow" /* 7879 */;
-import RowButton3 from "RowButton" /* 8424 */;
-import SettingsIcon from "SettingsIcon" /* 10948 */;
-import AssetRegistryDefault from "AssetRegistry" /* 16590 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 16591 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 16592 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 16593 */;
+import RowButton3 from "RowButton" /* 8425 */;
+import SettingsIcon from "SettingsIcon" /* 10949 */;
+import AssetRegistryDefault from "AssetRegistry" /* 16598 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 16599 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 16600 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 16601 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

@@ -1,10 +1,10 @@
-// Module ID: 13743
-// Function ID: 13744
+// Module ID: 13745
+// Function ID: 13746
 // Name: DoubleTapToReactChatInputBanner
-// Dependencies: [32, 19, 17, 5399, 5245, 1395, 21, 5398, 575, 1383, 563, 7798, 1419, 5925, 1114, 13744, 7031, 7106, 5932, 1267, 1662, 5951, 1189, 5834, 13803, 2128, 6066, 5935, 9364, 5226, 8657, 8654, 11906, 5234, 2]
+// Dependencies: [32, 19, 17, 5399, 5245, 1395, 21, 5398, 575, 1383, 563, 7798, 1419, 5925, 1114, 13746, 7031, 7106, 5932, 1267, 1662, 5951, 1189, 5834, 13805, 2128, 6066, 5935, 9365, 5226, 8658, 8655, 11907, 5234, 2]
 // Exports: DoubleTapToReactChatInputBanner
 
-// Module 13743 (DoubleTapToReactChatInputBanner)
+// Module 13745 (DoubleTapToReactChatInputBanner)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
@@ -18,8 +18,8 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834
 import Text_Text from "Text/Text" /* 5925 */;
 import XSmallIcon from "XSmallIcon" /* 7106 */;
 import EmojiDefault from "Emoji" /* 7798 */;
-import canAddNewReactionsDefault from "canAddNewReactions" /* 8657 */;
-import _mod13744 from "module_13744" /* 13744 */;
+import canAddNewReactionsDefault from "canAddNewReactions" /* 8658 */;
+import _mod13746 from "module_13746" /* 13746 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -84,7 +84,7 @@ function DoubleTapToReactChatInputBannerInner(emoji) {
   const obj8 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl.string(intl4.t["6RUX7d"]) };
   const Text = tmp2(5925).Text;
   intl = tmp2(1114).intl;
-  items3 = [React4(Text, obj8), React4(_mod13744.NewBadge, {})];
+  items3 = [React4(Text, obj8), React4(_mod13746.NewBadge, {})];
   items4 = [authStore(View, obj7), ];
   const obj9 = { variant: "body-xs/medium", color: "text-default", children: intl2.format(intl4.t["5/l2rR"], obj10) };
   const Text2 = tmp2(5925).Text;
@@ -192,7 +192,7 @@ function DoubleTapToReactChatInputBannerAnimationContainer(channel) {
   const callback1 = obj.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { emoji };
-    obj.openLazy(asyncRequire(13803, dependencyMap.paths), "DoubleTapToReactActionSheet", obj2);
+    obj.openLazy(asyncRequire(13805, dependencyMap.paths), "DoubleTapToReactActionSheet", obj2);
     markAsDismissed(ContentDismissActionType.TAKE_ACTION);
   }, items4);
   const callback2 = obj.useCallback(() => {

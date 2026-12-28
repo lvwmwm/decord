@@ -1,15 +1,15 @@
-// Module ID: 19060
-// Function ID: 19061
+// Module ID: 19068
+// Function ID: 19069
 // Name: DiscoverAnnouncementCard
-// Dependencies: [19, 17, 1071, 21, 575, 5398, 18783, 5925, 1114, 5271, 2178, 2773, 6121, 9590, 6984, 2]
+// Dependencies: [19, 17, 1071, 21, 575, 5398, 18791, 5925, 1114, 5271, 2178, 2773, 6121, 9591, 6984, 2]
 // Exports: default
 
-// Module 19060 (DiscoverAnnouncementCard)
+// Module 19068 (DiscoverAnnouncementCard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import useRelativeTimestamp from "useRelativeTimestamp" /* 18783 */;
+import useRelativeTimestamp from "useRelativeTimestamp" /* 18791 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -159,7 +159,7 @@ export default function DiscoverAnnouncementCard(announcement) {
   items3[0] = tmp18(announcement(5925).Heading, obj10);
   let tmp18Result = null;
   if (null != memo) {
-    const obj11 = { accessible: false, style: tmp.badgeContainer, children: tmp18(title(9590), obj12) };
+    const obj11 = { accessible: false, style: tmp.badgeContainer, children: tmp18(title(9591), obj12) };
     obj12 = { guild: memo, style: tmp.badge };
     tmp18Result = tmp18(tmp4, obj11);
   }

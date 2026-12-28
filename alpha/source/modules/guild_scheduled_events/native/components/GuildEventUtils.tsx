@@ -1,12 +1,12 @@
-// Module ID: 9457
-// Function ID: 9458
+// Module ID: 9458
+// Function ID: 9459
 // Name: GuildEventUtils
-// Dependencies: [9356, 9378, 6920, 9379, 2]
+// Dependencies: [9357, 9379, 6920, 9380, 2]
 // Exports: getEventLocationIconComponent, getEventLocationIconSource
 
-// Module 9457 (GuildEventUtils)
-import EntityUtils from "EntityUtils" /* 9356 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9378 */;
+// Module 9458 (GuildEventUtils)
+import EntityUtils from "EntityUtils" /* 9357 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9379 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
@@ -37,7 +37,7 @@ export function getEventLocationIconComponent(event, channel, stateFromStores1) 
   let LocationIcon;
   const obj = EntityUtils;
   if (null != obj.getLocationFromEvent(event)) {
-    LocationIcon = tmp(9379).LocationIcon;
+    LocationIcon = tmp(9380).LocationIcon;
   } else {
     LocationIcon = null;
     if (null != channel) {

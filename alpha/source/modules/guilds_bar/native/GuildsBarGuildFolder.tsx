@@ -1,9 +1,9 @@
-// Module ID: 19097
-// Function ID: 19098
+// Module ID: 19105
+// Function ID: 19106
 // Name: GuildsBarGuildFolder
-// Dependencies: [19, 5399, 9288, 5262, 5767, 6262, 19089, 19094, 19086, 21, 5398, 575, 5916, 504, 6873, 5936, 5395, 1089, 1662, 5431, 1715, 6121, 6923, 19098, 19101, 14071, 19108, 1114, 5836, 6800, 6876, 19091, 19109, 2]
+// Dependencies: [19, 5399, 9289, 5262, 5767, 6262, 19097, 19102, 19094, 21, 5398, 575, 5916, 504, 6873, 5936, 5395, 1089, 1662, 5431, 1715, 6121, 6923, 19106, 19109, 14073, 19116, 1114, 5836, 6800, 6876, 19099, 19117, 2]
 
-// Module 19097 (GuildsBarGuildFolder)
+// Module 19105 (GuildsBarGuildFolder)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
@@ -14,16 +14,16 @@ import FastImageDefault from "FastImage" /* 6121 */;
 import SortedGuildStore2 from "SortedGuildStore" /* 6262 */;
 import NativeViewDefault from "NativeView" /* 6876 */;
 import AssetRegistryDefault from "AssetRegistry" /* 6923 */;
-import ListUtils from "ListUtils" /* 14071 */;
-import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 19091 */;
+import ListUtils from "ListUtils" /* 14073 */;
+import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 19099 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9288 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9289 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 19089 */;
-import GuildsBarConstants_mod from "guilds_bar/GuildsBarConstants" /* 19094 */;
-import GuildsBarConstants_mod2 from "GuildsBarConstants" /* 19086 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 19097 */;
+import GuildsBarConstants_mod from "guilds_bar/GuildsBarConstants" /* 19102 */;
+import GuildsBarConstants_mod2 from "GuildsBarConstants" /* 19094 */;
 import Fragment_mod from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

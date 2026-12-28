@@ -1,10 +1,10 @@
-// Module ID: 8505
-// Function ID: 8506
+// Module ID: 8506
+// Function ID: 8507
 // Name: InAppReportsOptionRow
 // Dependencies: [19, 17, 21, 5398, 575, 7031, 5925, 2]
 // Exports: default
 
-// Module 8505 (InAppReportsOptionRow)
+// Module 8506 (InAppReportsOptionRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;

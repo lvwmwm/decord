@@ -1,10 +1,10 @@
-// Module ID: 8805
-// Function ID: 8806
+// Module ID: 8806
+// Function ID: 8807
 // Name: usePlayStoreOfferIds
 // Dependencies: [6204, 563, 2]
 // Exports: usePlayStoreOfferIds
 
-// Module 8805 (usePlayStoreOfferIds)
+// Module 8806 (usePlayStoreOfferIds)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import IAPStore from "IAPStore" /* 6204 */;
 import size from "module_2" /* 2 */;

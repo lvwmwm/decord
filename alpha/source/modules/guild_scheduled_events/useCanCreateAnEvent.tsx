@@ -1,13 +1,13 @@
-// Module ID: 9478
-// Function ID: 9479
+// Module ID: 9479
+// Function ID: 9480
 // Name: useCanCreateAnEvent
-// Dependencies: [32, 5329, 5262, 5330, 1071, 504, 9347, 2]
+// Dependencies: [32, 5329, 5262, 5330, 1071, 504, 9348, 2]
 // Exports: default
 
-// Module 9478 (useCanCreateAnEvent)
+// Module 9479 (useCanCreateAnEvent)
 import Constants from "Constants" /* 1071 */;
 import GuildChannelStore2 from "GuildChannelStore" /* 5329 */;
-import useManageResourcePermissions from "useManageResourcePermissions" /* 9347 */;
+import useManageResourcePermissions from "useManageResourcePermissions" /* 9348 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

@@ -1,10 +1,10 @@
-// Module ID: 12895
-// Function ID: 12896
+// Module ID: 12897
+// Function ID: 12898
 // Name: ReferralMessageUtils
 // Dependencies: [2188, 6221, 2]
 // Exports: canOpenPremiumPlanDirectlyForReferralTrial
 
-// Module 12895 (ReferralMessageUtils)
+// Module 12897 (ReferralMessageUtils)
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
 import UserOfferStore from "UserOfferStore" /* 6221 */;
 import size from "module_2" /* 2 */;

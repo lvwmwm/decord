@@ -1,18 +1,9 @@
 // Module ID: 16529
 // Function ID: 16530
-// Dependencies: [16527]
+// Dependencies: [16520]
 
 // Module 16529
-import _mod16527 from "module_16527" /* 16527 */;
+import _mod16520 from "module_16520" /* 16520 */;
 
 
-export default function(arg0, arg1, arg2) {
-  try {
-    const self = this;
-    const self2 = this;
-    const tmp5 = new _mod16527(arg1, arg2);
-    return tmp5.test(arg0);
-  } catch (err) {
-    return false;
-  }
-};
+export default (arg0, arg1, arg2) => 0 !== _mod16520(arg0, arg1, arg2);

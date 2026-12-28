@@ -1,23 +1,21 @@
-// Module ID: 11312
-// Function ID: 11313
+// Module ID: 11313
+// Function ID: 11314
 // Name: ConjureModelSettingsSheet
-// Dependencies: [32, 19, 17, 8038, 8048, 21, 504, 8066, 11313, 5924, 575, 11314, 5925, 1114, 4499, 7876, 7817, 2]
+// Dependencies: [32, 19, 17, 8040, 8050, 21, 504, 8068, 11314, 5924, 575, 11315, 5925, 1114, 4499, 7984, 7876, 7817, 7113, 7879, 2]
 // Exports: default
 
-// Module 11312 (ConjureModelSettingsSheet)
+// Module 11313 (ConjureModelSettingsSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7817 */;
-import ActionSheet2 from "ActionSheet" /* 7876 */;
-import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 8066 */;
-import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 11313 */;
-import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 11314 */;
+import conjureAgentHiddenMessages from "conjureAgentHiddenMessages" /* 7984 */;
+import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 8068 */;
+import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 11314 */;
+import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 11315 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8038 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 8048 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8040 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 8050 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -82,17 +80,41 @@ const result = size.fileFinishedImporting("modules/conjure/model_settings/native
 
 export default function ConjureModelSettingsSheet(projectId) {
   let BottomSheetTitleHeader;
+  let Stack;
+  let TableSwitchRow;
   let intl;
-  let obj2;
+  let intl2;
+  let intl3;
+  let items1;
   let obj3;
+  let obj4;
+  let obj5;
+  let obj7;
   projectId = projectId.projectId;
-  const obj = { header: metroImportAll(BottomSheetTitleHeader, obj2), children: metroImportAll(View, obj3) };
-  const ActionSheet = ActionSheet2.ActionSheet;
-  obj2 = { title: intl.string(_modDef4499["3E7Yc0"]) };
-  BottomSheetTitleHeader = BottomSheetTitleHeader2.BottomSheetTitleHeader;
-  intl = intl2.intl;
-  obj3 = { children: metroImportAll(ConjureModelSettingsContent, { projectId }) };
-  return metroImportAll(ActionSheet, obj);
+  let obj = projectId(7984);
+  const items = [projectId];
+  const conjureAgentHiddenMode = obj.useConjureAgentHiddenMode(projectId);
+  const callback = react.useCallback((arg0) => {
+    const obj = conjureAgentHiddenMessages;
+    return obj.setConjureAgentHiddenMode(projectId, arg0);
+  }, items);
+  const obj2 = { header: closure_8(BottomSheetTitleHeader, obj3), children: closure_8(View, obj4) };
+  const ActionSheet = projectId(7876).ActionSheet;
+  obj3 = { title: intl.string(_modDef4499["3E7Yc0"]) };
+  BottomSheetTitleHeader = projectId(7817).BottomSheetTitleHeader;
+  intl = projectId(1114).intl;
+  obj4 = { children: closure_9(Stack, obj5) };
+  obj5 = { direction: "vertical", spacing: nativeDefault.space.PX_16, children: items1 };
+  Stack = projectId(5924).Stack;
+  items1 = [closure_8(ConjureModelSettingsContent, { projectId }), ];
+  const obj6 = { hasIcons: false, children: closure_8(TableSwitchRow, obj7) };
+  const TableRowGroup = projectId(7113).TableRowGroup;
+  obj7 = { label: intl2.string(_modDef4499["GXR2+3"]), subLabel: intl3.string(_modDef4499["6iSAlk"]), value: conjureAgentHiddenMode, onValueChange: callback };
+  TableSwitchRow = projectId(7879).TableSwitchRow;
+  intl2 = projectId(1114).intl;
+  intl3 = projectId(1114).intl;
+  items1[1] = closure_8(TableRowGroup, obj6);
+  return closure_8(ActionSheet, obj2);
 };
 export const CONJURE_MODEL_SETTINGS_SHEET_KEY = "ConjureModelSettingsSheet";
 export { ConjureModelSettingsContent };

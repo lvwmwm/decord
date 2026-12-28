@@ -1,17 +1,17 @@
-// Module ID: 18354
-// Function ID: 18355
+// Module ID: 18362
+// Function ID: 18363
 // Name: OrbWalletEntryRow
-// Dependencies: [19, 17, 16179, 21, 5398, 575, 7038, 1114, 2503, 7024, 8959, 5925, 7888, 2]
+// Dependencies: [19, 17, 16187, 21, 5398, 575, 7038, 1114, 2503, 7024, 8960, 5925, 7888, 2]
 // Exports: OrbWalletEntryRow
 
-// Module 18354 (OrbWalletEntryRow)
+// Module 18362 (OrbWalletEntryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef2503 from "module_2503" /* 2503 */;
 import Card_Card from "Card/Card" /* 7024 */;
 import Badge_Badge from "Badge/Badge" /* 7038 */;
-import OrbChallengesStore from "OrbChallengesStore" /* 16179 */;
+import OrbChallengesStore from "OrbChallengesStore" /* 16187 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -82,7 +82,7 @@ export function OrbWalletEntryRow(onPress) {
   obj2 = { style: tmp.row, children: items1 };
   const obj3 = { style: tmp.balance, children: items };
   const obj4 = { size: "sm", color: nativeDefault.colors.ICON_SUBTLE, accessible: false };
-  const OrbsIcon = tmp3(8959).OrbsIcon;
+  const OrbsIcon = tmp3(8960).OrbsIcon;
   items = [hasOwnProperty(OrbsIcon, obj4), ];
   const obj5 = { variant: "body-sm/medium", color: "text-subtle", lineClamp: 1, style: tmp.balanceText, children: intl2.formatToPlainString(intl3.t["8xDISf"], { balance: str }) };
   const Text = tmp3(5925).Text;

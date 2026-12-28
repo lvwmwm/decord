@@ -1,11 +1,11 @@
-// Module ID: 10456
-// Function ID: 10457
+// Module ID: 10457
+// Function ID: 10458
 // Name: premium/ProductIds
-// Dependencies: [1394, 10457, 2]
+// Dependencies: [1394, 10458, 2]
 // Exports: getPlanIdForGift, getProductIdForGift
 
-// Module 10456 (premium/ProductIds)
-import AppleProductIds from "AppleProductIds" /* 10457 */;
+// Module 10457 (premium/ProductIds)
+import AppleProductIds from "AppleProductIds" /* 10458 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 16238
-// Function ID: 16239
+// Module ID: 16246
+// Function ID: 16247
 // Name: useSheetDismissPointerEvents
 // Dependencies: [7161, 7189, 1662, 2]
 // Exports: default
 
-// Module 16238 (useSheetDismissPointerEvents)
+// Module 16246 (useSheetDismissPointerEvents)
 import _mod1662 from "module_1662" /* 1662 */;
 import BottomSheetModal from "BottomSheetModal" /* 7161 */;
 import size from "module_2" /* 2 */;

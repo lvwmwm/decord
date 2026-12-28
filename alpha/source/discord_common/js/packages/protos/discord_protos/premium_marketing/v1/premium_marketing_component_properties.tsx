@@ -1,47 +1,47 @@
-// Module ID: 9835
-// Function ID: 9836
+// Module ID: 9836
+// Function ID: 9837
 // Name: premium_marketing_component_properties
-// Dependencies: [32, 1199, 9836, 9840, 9843, 9844, 9845, 9846, 9848, 9849, 9850, 9851, 9852, 9853, 9854, 9855, 9856, 9857, 9858, 9859, 9860, 9861, 9862, 9863, 9864, 9865, 9866, 9867, 9868, 9869, 9870, 9871, 9872, 9873, 9874, 9876, 9877, 9878, 9879, 2]
+// Dependencies: [32, 1199, 9837, 9841, 9844, 9845, 9846, 9847, 9849, 9850, 9851, 9852, 9853, 9854, 9855, 9856, 9857, 9858, 9859, 9860, 9861, 9862, 9863, 9864, 9865, 9866, 9867, 9868, 9869, 9870, 9871, 9872, 9873, 9874, 9875, 9877, 9878, 9879, 9880, 2]
 
-// Module 9835 (premium_marketing_component_properties)
+// Module 9836 (premium_marketing_component_properties)
 import _mod1199 from "module_1199" /* 1199 */;
-import announcement_modal_variant_1_properties from "announcement_modal_variant_1_properties" /* 9836 */;
-import premium_tab from "premium_tab" /* 9840 */;
-import marketing_page_banner from "marketing_page_banner" /* 9843 */;
-import payment_modal_banner from "payment_modal_banner" /* 9844 */;
-import mobile_bottom_sheet from "mobile_bottom_sheet" /* 9845 */;
-import gift_icon from "gift_icon" /* 9846 */;
-import gift_icon_coachmark from "gift_icon_coachmark" /* 9848 */;
-import gift_plan_selection_card_banner from "gift_plan_selection_card_banner" /* 9849 */;
-import gift_customization_banner from "gift_customization_banner" /* 9850 */;
-import billing_settings_nitro_gift_banner from "billing_settings_nitro_gift_banner" /* 9851 */;
-import gift_reminder_nagbar from "gift_reminder_nagbar" /* 9852 */;
-import gift_reminder_coachmark from "gift_reminder_coachmark" /* 9853 */;
-import premium_tab_tooltip from "premium_tab_tooltip" /* 9854 */;
-import premium_tab_popover from "premium_tab_popover" /* 9855 */;
-import nagbar2 from "nagbar" /* 9856 */;
-import plan_select_card_banner from "plan_select_card_banner" /* 9857 */;
-import billing_settings_banner from "billing_settings_banner" /* 9858 */;
-import shop_nagbar from "shop_nagbar" /* 9859 */;
-import admin_editor_test_component from "admin_editor_test_component" /* 9860 */;
-import guild_header_coachmark from "guild_header_coachmark" /* 9861 */;
-import guild_boost_checkout_banner from "guild_boost_checkout_banner" /* 9862 */;
-import guild_boost_marketing_page_banner from "guild_boost_marketing_page_banner" /* 9863 */;
-import guild_boost_tab_banner from "guild_boost_tab_banner" /* 9864 */;
-import shop_tab_tooltip from "shop_tab_tooltip" /* 9865 */;
-import premium_home_perk_card from "premium_home_perk_card" /* 9866 */;
-import marketing_page_bento_box from "marketing_page_bento_box" /* 9867 */;
-import outbound_promotion_popover from "outbound_promotion_popover" /* 9868 */;
-import outbound_promotion_claim_modal_card from "outbound_promotion_claim_modal_card" /* 9869 */;
-import shop_coachmark from "shop_coachmark" /* 9870 */;
-import nitro_perk_card from "nitro_perk_card" /* 9871 */;
-import collection_page_marketing_block from "collection_page_marketing_block" /* 9872 */;
-import game_exit_panel from "game_exit_panel" /* 9873 */;
-import announcement_modal_video_led from "announcement_modal_video_led" /* 9874 */;
-import announcement_modal_two_panel from "announcement_modal_two_panel" /* 9876 */;
-import nitro_home_section_header from "nitro_home_section_header" /* 9877 */;
-import orbs_confirmation_modal from "orbs_confirmation_modal" /* 9878 */;
-import shop_gift_icon from "shop_gift_icon" /* 9879 */;
+import announcement_modal_variant_1_properties from "announcement_modal_variant_1_properties" /* 9837 */;
+import premium_tab from "premium_tab" /* 9841 */;
+import marketing_page_banner from "marketing_page_banner" /* 9844 */;
+import payment_modal_banner from "payment_modal_banner" /* 9845 */;
+import mobile_bottom_sheet from "mobile_bottom_sheet" /* 9846 */;
+import gift_icon from "gift_icon" /* 9847 */;
+import gift_icon_coachmark from "gift_icon_coachmark" /* 9849 */;
+import gift_plan_selection_card_banner from "gift_plan_selection_card_banner" /* 9850 */;
+import gift_customization_banner from "gift_customization_banner" /* 9851 */;
+import billing_settings_nitro_gift_banner from "billing_settings_nitro_gift_banner" /* 9852 */;
+import gift_reminder_nagbar from "gift_reminder_nagbar" /* 9853 */;
+import gift_reminder_coachmark from "gift_reminder_coachmark" /* 9854 */;
+import premium_tab_tooltip from "premium_tab_tooltip" /* 9855 */;
+import premium_tab_popover from "premium_tab_popover" /* 9856 */;
+import nagbar2 from "nagbar" /* 9857 */;
+import plan_select_card_banner from "plan_select_card_banner" /* 9858 */;
+import billing_settings_banner from "billing_settings_banner" /* 9859 */;
+import shop_nagbar from "shop_nagbar" /* 9860 */;
+import admin_editor_test_component from "admin_editor_test_component" /* 9861 */;
+import guild_header_coachmark from "guild_header_coachmark" /* 9862 */;
+import guild_boost_checkout_banner from "guild_boost_checkout_banner" /* 9863 */;
+import guild_boost_marketing_page_banner from "guild_boost_marketing_page_banner" /* 9864 */;
+import guild_boost_tab_banner from "guild_boost_tab_banner" /* 9865 */;
+import shop_tab_tooltip from "shop_tab_tooltip" /* 9866 */;
+import premium_home_perk_card from "premium_home_perk_card" /* 9867 */;
+import marketing_page_bento_box from "marketing_page_bento_box" /* 9868 */;
+import outbound_promotion_popover from "outbound_promotion_popover" /* 9869 */;
+import outbound_promotion_claim_modal_card from "outbound_promotion_claim_modal_card" /* 9870 */;
+import shop_coachmark from "shop_coachmark" /* 9871 */;
+import nitro_perk_card from "nitro_perk_card" /* 9872 */;
+import collection_page_marketing_block from "collection_page_marketing_block" /* 9873 */;
+import game_exit_panel from "game_exit_panel" /* 9874 */;
+import announcement_modal_video_led from "announcement_modal_video_led" /* 9875 */;
+import announcement_modal_two_panel from "announcement_modal_two_panel" /* 9877 */;
+import nitro_home_section_header from "nitro_home_section_header" /* 9878 */;
+import orbs_confirmation_modal from "orbs_confirmation_modal" /* 9879 */;
+import shop_gift_icon from "shop_gift_icon" /* 9880 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -395,7 +395,7 @@ class PremiumMarketingComponentProperties$Type extends MessageType {
     return tmp2;
   }
   create(partialSettings) {
-    const obj = { properties: { oneofKind: "useEffect" }, contentIdentifier: "", isDefaultBase: false };
+    const obj = { properties: { oneofKind: "isArray" }, contentIdentifier: "", isDefaultBase: false };
     const _Object = Object;
     const obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, obj2);

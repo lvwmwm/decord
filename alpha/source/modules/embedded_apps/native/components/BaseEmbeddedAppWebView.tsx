@@ -1,10 +1,10 @@
-// Module ID: 14767
-// Function ID: 14768
+// Module ID: 14771
+// Function ID: 14772
 // Name: BaseEmbeddedAppWebView
-// Dependencies: [32, 5, 19, 5585, 1194, 1071, 21, 5398, 3, 14768, 14769, 8225, 14770, 14315, 1382, 14755, 14771, 14772, 1384, 14773, 563, 5405, 14774, 1259, 5832, 1114, 14780, 14746, 6066, 2]
+// Dependencies: [32, 5, 19, 5585, 1194, 1071, 21, 5398, 3, 14772, 14773, 8226, 14774, 14319, 1382, 14759, 14775, 14776, 1384, 14777, 563, 5405, 14778, 1259, 5832, 1114, 14784, 14750, 6066, 2]
 // Exports: BaseEmbeddedAppWebView
 
-// Module 14767 (BaseEmbeddedAppWebView)
+// Module 14771 (BaseEmbeddedAppWebView)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,9 +12,9 @@ import intl4 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
-import WebView2 from "WebView" /* 8225 */;
-import getPostMessageJavaScriptDefault from "getPostMessageJavaScript" /* 14746 */;
-import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14768 */;
+import WebView2 from "WebView" /* 8226 */;
+import getPostMessageJavaScriptDefault from "getPostMessageJavaScript" /* 14750 */;
+import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14772 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;

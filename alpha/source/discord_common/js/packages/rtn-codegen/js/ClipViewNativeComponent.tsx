@@ -1,9 +1,9 @@
-// Module ID: 9036
-// Function ID: 9037
+// Module ID: 9037
+// Function ID: 9038
 // Name: ClipViewNativeComponent
 // Dependencies: [17, 65, 2]
 
-// Module 9036 (ClipViewNativeComponent)
+// Module 9037 (ClipViewNativeComponent)
 import react_native from "react-native" /* 17 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;

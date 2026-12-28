@@ -1,9 +1,9 @@
-// Module ID: 14752
-// Function ID: 14753
+// Module ID: 14756
+// Function ID: 14757
 // Name: PostMessageTransport
-// Dependencies: [32, 5, 5249, 5579, 6083, 1071, 5580, 1088, 14753, 568, 1109, 1259, 5320, 7962, 5581, 572, 8006, 8017, 5586, 14754, 8018, 5587, 7958, 2128, 14756, 14757, 2]
+// Dependencies: [32, 5, 5249, 5579, 6083, 1071, 5580, 1088, 14757, 568, 1109, 1259, 5320, 7962, 5581, 572, 8006, 8017, 5586, 14758, 8018, 5587, 7958, 2128, 14760, 14761, 2]
 
-// Module 14752 (PostMessageTransport)
+// Module 14756 (PostMessageTransport)
 import _mod568 from "module_568" /* 568 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
@@ -11,7 +11,7 @@ import FramesConstants from "FramesConstants" /* 5580 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import RPCErrorDefault from "RPCError" /* 7962 */;
 import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 8006 */;
-import RPCOpcodesDefault from "RPCOpcodes" /* 14753 */;
+import RPCOpcodesDefault from "RPCOpcodes" /* 14757 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;

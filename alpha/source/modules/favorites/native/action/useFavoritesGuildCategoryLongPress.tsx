@@ -1,10 +1,10 @@
-// Module ID: 18855
-// Function ID: 18856
+// Module ID: 18863
+// Function ID: 18864
 // Name: useFavoritesGuildCategoryLongPress
-// Dependencies: [19, 1071, 5601, 1114, 18856, 2]
+// Dependencies: [19, 1071, 5601, 1114, 18864, 2]
 // Exports: default
 
-// Module 18855 (useFavoritesGuildCategoryLongPress)
+// Module 18863 (useFavoritesGuildCategoryLongPress)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import FavoritesUtils from "FavoritesUtils" /* 5601 */;

@@ -1,10 +1,10 @@
-// Module ID: 8058
-// Function ID: 8059
+// Module ID: 8060
+// Function ID: 8061
 // Name: conjureBrowserSessionsConnection
 // Dependencies: [572, 7995, 2]
 // Exports: refreshBrowserSessions
 
-// Module 8058 (conjureBrowserSessionsConnection)
+// Module 8060 (conjureBrowserSessionsConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import conjureProjectSockets from "conjureProjectSockets" /* 7995 */;
 import size from "module_2" /* 2 */;

@@ -1,16 +1,16 @@
-// Module ID: 20679
-// Function ID: 20680
+// Module ID: 20684
+// Function ID: 20685
 // Name: AgeGateVerify
-// Dependencies: [19, 21, 5398, 575, 12113, 6068, 5939, 8209, 6062, 7790, 5925, 6257, 2]
+// Dependencies: [19, 21, 5398, 575, 12115, 6068, 5939, 8210, 6062, 7790, 5925, 6257, 2]
 // Exports: default
 
-// Module 20679 (AgeGateVerify)
+// Module 20684 (AgeGateVerify)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6062 */;
 import AgeGateUtils from "AgeGateUtils" /* 6068 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8209 */;
-import GatedContent from "GatedContent" /* 12113 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8210 */;
+import GatedContent from "GatedContent" /* 12115 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

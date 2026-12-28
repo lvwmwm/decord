@@ -1,21 +1,21 @@
-// Module ID: 18912
-// Function ID: 18913
+// Module ID: 18920
+// Function ID: 18921
 // Name: useGuildPowerupsCoachmark
-// Dependencies: [19, 5399, 5262, 8700, 1071, 5245, 1082, 21, 5398, 575, 504, 6214, 8695, 13955, 13943, 18913, 13927, 13965, 1114, 2967, 13967, 18914, 13964, 8619, 18915, 18916, 18917, 13998, 18918, 11984, 2]
+// Dependencies: [19, 5399, 5262, 8701, 1071, 5245, 1082, 21, 5398, 575, 504, 6214, 8696, 13957, 13945, 18921, 13929, 13967, 1114, 2967, 13969, 18922, 13966, 8620, 18923, 18924, 18925, 14000, 18926, 11985, 2]
 // Exports: default
 
-// Module 18912 (useGuildPowerupsCoachmark)
+// Module 18920 (useGuildPowerupsCoachmark)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1082 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
-import useGetGuildPowerupBannerImage from "useGetGuildPowerupBannerImage" /* 13964 */;
-import GuildPowerupsBoostGemDefault from "GuildPowerupsBoostGem" /* 13965 */;
-import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13967 */;
+import useGetGuildPowerupBannerImage from "useGetGuildPowerupBannerImage" /* 13966 */;
+import GuildPowerupsBoostGemDefault from "GuildPowerupsBoostGem" /* 13967 */;
+import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13969 */;
 import react_mod from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8700 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8701 */;
 import Constants from "Constants" /* 1071 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -29,8 +29,8 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp2;
-const _modDef18914 = tmp2(18914);
-const _modDef18915 = tmp2(18915);
+const _modDef18922 = tmp2(18922);
+const _modDef18923 = tmp2(18923);
 let react = react_mod;
 ({ GUILD_TAG_BADGE_PACKS_WAVE_ONE_SKU_ID_SET: metroRequire, GUILD_TAG_BADGE_PACKS_WAVE_TWO_SKU_ID_SET: metroImportDefault, GuildPowerupType: metroImportAll } = GuildPowerupsConstants);
 ({ AnalyticsPages: c9, AnalyticsSections: c10 } = Constants);
@@ -229,7 +229,7 @@ export default function useGuildPowerupsCoachmark(targetRef, arg1, type) {
                     const tmp = jsx;
                     const tmp4 = GuildPowerupsImageDefault;
                     if (powerups.length > 1) {
-                      str = _modDef18914;
+                      str = _modDef18922;
                     } else {
                       const obj = useGetGuildPowerupBannerImage;
                       str = obj.getGuildPowerupBannerImage(arr[0], stateFromStores1, true);
@@ -299,7 +299,7 @@ export default function useGuildPowerupsCoachmark(targetRef, arg1, type) {
                     const tmp = jsx;
                     const tmp5 = stateFromStores1;
                     if (guildPowerupBannerImage == null) {
-                      guildPowerupBannerImage = _modDef18915;
+                      guildPowerupBannerImage = _modDef18923;
                     }
                     const obj2 = { imageUrl: guildPowerupBannerImage, isAnimated: !tmp5, style: items };
                     items = [, ];

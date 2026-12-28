@@ -1,10 +1,10 @@
-// Module ID: 13435
-// Function ID: 13436
+// Module ID: 13437
+// Function ID: 13438
 // Name: ContentClassificationVisibility
 // Dependencies: [1392, 7003, 7005, 504, 2]
 // Exports: getContentClassificationVisibility, useContentClassificationVisibility
 
-// Module 13435 (ContentClassificationVisibility)
+// Module 13437 (ContentClassificationVisibility)
 import get_initialized from "get initialized" /* 504 */;
 import ContentClassificationToAgeRestriction from "ContentClassificationToAgeRestriction" /* 7003 */;
 import AgeRestrictionStatus from "AgeRestrictionStatus" /* 7005 */;

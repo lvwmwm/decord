@@ -1,15 +1,15 @@
-// Module ID: 14432
-// Function ID: 14433
+// Module ID: 14436
+// Function ID: 14437
 // Name: PhoenixEntrypoint
-// Dependencies: [5, 9939, 14433, 14434, 14438, 2]
+// Dependencies: [5, 9940, 14437, 14438, 14442, 2]
 // Exports: getIsPhoenixEntrypointVisible, useIsPhoenixEntrypointVisible
 
-// Module 14432 (PhoenixEntrypoint)
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14433 */;
-import PhoenixLaunchState from "PhoenixLaunchState" /* 14434 */;
-import PhoenixSwitchEntrypointExperimentDefault from "PhoenixSwitchEntrypointExperiment" /* 14438 */;
+// Module 14436 (PhoenixEntrypoint)
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14437 */;
+import PhoenixLaunchState from "PhoenixLaunchState" /* 14438 */;
+import PhoenixSwitchEntrypointExperimentDefault from "PhoenixSwitchEntrypointExperiment" /* 14442 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9939 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9940 */;
 import size from "module_2" /* 2 */;
 
 let closure_3, closure_4, obj6;
@@ -65,7 +65,7 @@ let obj = function _getIsPhoenixEntrypointVisible() {
               closure_2 = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {

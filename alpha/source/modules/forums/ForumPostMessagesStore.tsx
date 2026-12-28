@@ -1,9 +1,9 @@
-// Module ID: 8453
-// Function ID: 8454
+// Module ID: 8454
+// Function ID: 8455
 // Name: ForumPostMessagesStore
 // Dependencies: [7948, 1392, 11, 6335, 504, 572, 2]
 
-// Module 8453 (ForumPostMessagesStore)
+// Module 8454 (ForumPostMessagesStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

@@ -1,19 +1,19 @@
-// Module ID: 19302
-// Function ID: 19303
+// Module ID: 19310
+// Function ID: 19311
 // Name: SoundboardSoundPickerCategories
-// Dependencies: [19, 17, 1392, 1071, 21, 9033, 5398, 575, 6912, 6873, 1114, 11667, 6143, 19300, 9647, 7031, 1189, 6985, 9016, 7189, 504, 2183, 10293, 1637, 5998, 10975, 7792, 2]
+// Dependencies: [19, 17, 1392, 1071, 21, 9034, 5398, 575, 6912, 6873, 1114, 11668, 6143, 19308, 9648, 7031, 1189, 6985, 9017, 7189, 504, 2183, 10294, 1637, 5998, 10976, 7792, 2]
 
-// Module 19302 (SoundboardSoundPickerCategories)
+// Module 19310 (SoundboardSoundPickerCategories)
 import nativeDefault from "native" /* 575 */;
 import GuildIconDefault from "GuildIcon" /* 6873 */;
 import SoundboardTypes from "SoundboardTypes" /* 6912 */;
 import LockIcon from "LockIcon" /* 6985 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
-import IndicatorDot from "IndicatorDot" /* 9016 */;
-import ClipView from "ClipView" /* 9033 */;
-import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10293 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11667 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 19300 */;
+import IndicatorDot from "IndicatorDot" /* 9017 */;
+import ClipView from "ClipView" /* 9034 */;
+import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10294 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11668 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 19308 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -74,7 +74,7 @@ function SoundCategoryItem(style) {
     const tmp15 = importDefault;
     if (flag) {
       const obj3 = { style: tmp.guildItem, cutouts: items, children: tmp16 };
-      tmp18Result = tmp14(tmp15(9033), obj3);
+      tmp18Result = tmp14(tmp15(9034), obj3);
       tmp5 = null;
       tmp6 = null;
       stringResult = name;
@@ -109,7 +109,7 @@ function SoundCategoryItem(style) {
     const obj = { guildName: category.categoryInfo.guild.name };
     stringResult = intl.formatToPlainString(tmp2(1114).t.GXs41w, obj);
     const obj5 = { style: tmp.keyboardItem };
-    tmp6 = React4(tmp2(9647).TrophyIcon, obj5);
+    tmp6 = React4(tmp2(9648).TrophyIcon, obj5);
     tmp5 = null;
     tmp18Result = null;
   } else {

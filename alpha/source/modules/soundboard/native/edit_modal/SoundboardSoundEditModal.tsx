@@ -1,9 +1,9 @@
-// Module ID: 21021
-// Function ID: 21022
+// Module ID: 21026
+// Function ID: 21027
 // Name: SoundboardSoundEditModal
-// Dependencies: [19, 1071, 21, 5973, 1114, 7050, 21022, 5934, 1259, 7534, 2]
+// Dependencies: [19, 1071, 21, 5973, 1114, 7050, 21027, 5934, 1259, 7534, 2]
 
-// Module 21021 (SoundboardSoundEditModal)
+// Module 21026 (SoundboardSoundEditModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;

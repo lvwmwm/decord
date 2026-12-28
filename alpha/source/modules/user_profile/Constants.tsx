@@ -1,12 +1,12 @@
-// Module ID: 8981
-// Function ID: 8982
+// Module ID: 8982
+// Function ID: 8983
 // Name: Constants
-// Dependencies: [1071, 8982, 2]
+// Dependencies: [1071, 8983, 2]
 // Exports: getBadgeAssetFromCDN, getBadgeName, getUserProfileWidgetScrollTarget
 
-// Module 8981 (Constants)
+// Module 8982 (Constants)
 import Constants from "Constants" /* 1071 */;
-import BadgeId from "BadgeId" /* 8982 */;
+import BadgeId from "BadgeId" /* 8983 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;

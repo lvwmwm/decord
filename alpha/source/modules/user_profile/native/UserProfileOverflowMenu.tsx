@@ -1,10 +1,10 @@
-// Module ID: 16229
-// Function ID: 16230
+// Module ID: 16237
+// Function ID: 16238
 // Name: UserProfileOverflowMenu
-// Dependencies: [32, 19, 17, 5578, 12017, 5250, 5340, 5302, 7887, 1071, 5592, 12014, 21, 504, 12635, 16230, 13403, 12636, 12638, 12643, 16236, 16237, 9095, 7834, 7861, 9000, 16219, 14391, 16238, 16239, 16240, 8203, 5977, 16246, 1114, 5834, 16247, 8193, 5973, 16251, 2128, 16252, 2769, 12672, 8195, 5226, 7868, 5598, 6115, 2160, 5581, 11203, 13597, 16254, 1662, 10250, 16244, 8275, 8089, 575, 16255, 2]
+// Dependencies: [32, 19, 17, 5578, 12018, 5250, 5340, 5302, 7887, 1071, 5592, 12015, 21, 504, 12637, 16238, 13405, 12638, 12640, 12645, 16244, 16245, 9096, 7834, 7861, 9001, 16227, 14395, 16246, 16247, 16248, 8204, 5977, 15170, 16254, 1114, 5834, 16255, 8194, 5973, 16259, 2128, 16260, 2769, 12674, 8196, 5226, 7868, 5598, 6115, 2160, 5581, 11204, 13599, 16262, 11147, 1662, 10251, 16252, 8276, 8090, 575, 16263, 2]
 // Exports: default
 
-// Module 16229 (UserProfileOverflowMenu)
+// Module 16237 (UserProfileOverflowMenu)
 import react_native from "react-native" /* 17 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import CallConstants from "CallConstants" /* 5592 */;
@@ -15,21 +15,21 @@ import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 59
 import ToastUtils from "ToastUtils" /* 6115 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;
 import Constants2 from "Constants" /* 7887 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8193 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 8195 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12014 */;
-import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12635 */;
-import openGameOrganizationInvitePickerDefault from "openGameOrganizationInvitePicker" /* 12672 */;
-import getApplicationInstallURL2 from "getApplicationInstallURL" /* 13597 */;
-import GuildInviteUtils from "GuildInviteUtils" /* 16230 */;
-import openShopThisLookActionSheet from "openShopThisLookActionSheet" /* 16240 */;
-import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 16244 */;
-import openShareUserProfileModal from "openShareUserProfileModal" /* 16247 */;
-import openUserContextMenuCommandsDefault from "openUserContextMenuCommands" /* 16254 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 8196 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12015 */;
+import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12637 */;
+import openGameOrganizationInvitePickerDefault from "openGameOrganizationInvitePicker" /* 12674 */;
+import getApplicationInstallURL2 from "getApplicationInstallURL" /* 13599 */;
+import GuildInviteUtils from "GuildInviteUtils" /* 16238 */;
+import openShopThisLookActionSheet from "openShopThisLookActionSheet" /* 16248 */;
+import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 16252 */;
+import openShareUserProfileModal from "openShareUserProfileModal" /* 16255 */;
+import openUserContextMenuCommandsDefault from "openUserContextMenuCommands" /* 16262 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 12017 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 12018 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
@@ -60,6 +60,7 @@ export default function UserProfileOverflowMenu(user) {
   let displayProfile;
   let guildId1;
   let id4;
+  let id5;
   let intl;
   let intl10;
   let intl11;
@@ -76,10 +77,10 @@ export default function UserProfileOverflowMenu(user) {
   let items8;
   let items9;
   let markAsDismissed;
-  let obj24;
-  let obj25;
+  let obj26;
+  let obj27;
   let relationshipType;
-  let tmp78;
+  let tmp82;
   user = user.user;
   const currentUser = user.currentUser;
   const application = user.application;
@@ -158,11 +159,11 @@ export default function UserProfileOverflowMenu(user) {
   newestAnalyticsLocation = tmp7ResultResult.newestAnalyticsLocation;
   let guild_id;
   let id = user.id;
-  const tmp7Result3 = currentUser(tmp2[25]);
+  const tmp7Result4 = currentUser(tmp2[25]);
   if (channel != null) {
     guild_id = channel.guild_id;
   }
-  const tmp7Result1Result = tmp7Result3(id, guild_id);
+  const tmp7Result1Result = tmp7Result4(id, guild_id);
   guildId = undefined;
   if (displayProfile != null) {
     guildId = displayProfile.guildId;
@@ -232,24 +233,31 @@ export default function UserProfileOverflowMenu(user) {
     id4 = channel.id;
   }
   closure_15 = tmp36;
-  let id5;
-  const tmp7Result4 = currentUser(tmp2[33]);
+  let obj5 = { botUser: user, applicationId: id5, shouldFetch: user.bot, entryPoint: "bot_profile", location: "UserProfileOverflowMenu" };
+  id5 = undefined;
+  const tmp7Result5 = currentUser(tmp2[33]);
   if (application != null) {
     id5 = application.id;
+  }
+  const tmp7Result2Result = tmp7Result5(obj5);
+  let id6;
+  const tmp7Result6 = currentUser(tmp2[34]);
+  if (application != null) {
+    id6 = application.id;
   }
   let guildId2;
   if (displayProfile != null) {
     guildId2 = displayProfile.guildId;
   }
-  const tmp7Result2Result = tmp7Result4(user, id5, guildId2);
+  const tmp7Result3Result = tmp7Result6(user, id6, guildId2);
   let guildId3;
   if (displayProfile != null) {
     guildId3 = displayProfile.guildId;
   }
   const items6 = [];
   if (null != guildId3) {
-    let obj5 = {
-      label: intl.string(tmp(tmp2[34]).t.GISTta),
+    let obj6 = {
+      label: intl.string(tmp(tmp2[35]).t.GISTta),
       action() {
           const obj = { action: "PRESS_VIEW_MAIN_PROFILE", analyticsLocations };
           trackUserProfileAction(obj);
@@ -257,38 +265,38 @@ export default function UserProfileOverflowMenu(user) {
         }
     };
     const push = items6.push;
-    intl = tmp(tmp2[34]).intl;
-    push(obj5);
+    intl = tmp(tmp2[35]).intl;
+    push(obj6);
   }
   let guildId4;
   if (tmp7Result1Result != null) {
     guildId4 = tmp7Result1Result.guildId;
   }
-  let tmp44 = null != guildId4;
-  if (tmp44) {
+  let tmp47 = null != guildId4;
+  if (tmp47) {
     let guildId5;
     if (displayProfile != null) {
       guildId5 = displayProfile.guildId;
     }
-    tmp44 = null == guildId5;
+    tmp47 = null == guildId5;
   }
-  if (tmp44) {
-    let obj6 = {
-      label: intl2.string(tmp(tmp2[34]).t.DisZzB),
+  if (tmp47) {
+    const push2 = items6.push;
+    const obj7 = {
+      label: intl2.string(tmp(tmp2[35]).t.DisZzB),
       action() {
           const obj = { action: "PRESS_VIEW_SERVER_PROFILE", analyticsLocations };
           trackUserProfileAction(obj);
           callback1();
         }
     };
-    const push2 = items6.push;
-    intl2 = tmp(tmp2[34]).intl;
-    push2(obj6);
+    intl2 = tmp(tmp2[35]).intl;
+    push2(obj7);
   }
   if (isProfileEmbedShareButtonMobileEnabled) {
     const push3 = items6.push;
-    const obj7 = {
-      label: intl3.string(tmp(tmp2[34]).t["sFN1/M"]),
+    const obj8 = {
+      label: intl3.string(tmp(tmp2[35]).t["sFN1/M"]),
       action() {
           const obj = ActionSheetActionCreatorsDefault;
           obj.hideActionSheet();
@@ -297,24 +305,24 @@ export default function UserProfileOverflowMenu(user) {
           const result = obj2.openShareUserProfileModal(obj3);
         }
     };
-    intl3 = tmp(tmp2[34]).intl;
-    push3(obj7);
+    intl3 = tmp(tmp2[35]).intl;
+    push3(obj8);
   }
   const items7 = [];
   if (id3 !== id2) {
-    let tmp48 = null != channel && !channel.isThread() && channel.isOwner(currentUser.id);
-    if (tmp48) {
+    let tmp51 = null != channel && !channel.isThread() && channel.isOwner(currentUser.id);
+    if (tmp51) {
       const recipients = channel.recipients;
       let hasItem;
       if (recipients != null) {
         hasItem = recipients.includes(id2);
       }
-      tmp48 = hasItem;
+      tmp51 = hasItem;
     }
-    if (tmp48) {
+    if (tmp51) {
       const push4 = items7.push;
-      const obj8 = {
-        label: intl4.string(tmp(tmp2[34]).t["n5zMI+"]),
+      const obj9 = {
+        label: intl4.string(tmp(tmp2[35]).t["n5zMI+"]),
         variant: "destructive",
         action() {
               const obj = ChannelActionCreatorsDefault;
@@ -323,69 +331,69 @@ export default function UserProfileOverflowMenu(user) {
               obj2.hideActionSheet();
             }
       };
-      intl4 = tmp(tmp2[34]).intl;
-      push4(obj8);
+      intl4 = tmp(tmp2[35]).intl;
+      push4(obj9);
     }
     if (relationshipType === tmp34.FRIEND) {
       let stringResult;
       const push5 = items6.push;
-      const intl5 = tmp(tmp2[34]).intl;
+      const intl5 = tmp(tmp2[35]).intl;
       const string = intl5.string;
-      const t = tmp(tmp2[34]).t;
+      const t = tmp(tmp2[35]).t;
       if (tmp6) {
         stringResult = string(t["8pOYUE"]);
       } else {
         stringResult = string(t.BGYkaH);
       }
-      const obj9 = {
+      const obj10 = {
         label: stringResult,
         action() {
               const obj = { action: "PRESS_SET_FRIEND_NICKNAME", analyticsLocations };
               trackUserProfileAction(obj);
               const obj2 = ModalActionCreatorsDefault;
               const obj3 = { userId: id2, showUserProfile: callback1 };
-              obj2.pushLazy(asyncRequire(16251, dependencyMap.paths), obj3);
+              obj2.pushLazy(asyncRequire(16259, dependencyMap.paths), obj3);
               const obj4 = ActionSheetActionCreatorsDefault;
               obj4.hideActionSheet();
             }
       };
-      push5(obj9);
+      push5(obj10);
     }
     if (isShopThisLookMobileEnabled && equippedCollectibleSkuIds.length > 0) {
       const push6 = items6.push;
-      const obj10 = {
-        label: intl6.string(tmp(tmp2[34]).t.xNdRDO),
+      const obj11 = {
+        label: intl6.string(tmp(tmp2[35]).t.xNdRDO),
         action() {
               const obj = openShopThisLookActionSheet;
               const obj2 = { userId: id2, guildId };
               const result = obj.openShopThisLookActionSheet(obj2);
             }
       };
-      intl6 = tmp(tmp2[34]).intl;
-      push6(obj10);
+      intl6 = tmp(tmp2[35]).intl;
+      push6(obj11);
     }
-    const obj11 = { isIgnored, isBlocked: relationshipType === BLOCKED };
-    const tmpResult27 = tmp(tmp2[41]);
-    const ignoreMenuItem = tmpResult27.getIgnoreMenuItem(obj4, obj11);
+    const obj12 = { isIgnored, isBlocked: relationshipType === BLOCKED };
+    const tmpResult27 = tmp(tmp2[42]);
+    const ignoreMenuItem = tmpResult27.getIgnoreMenuItem(obj4, obj12);
     if (null != ignoreMenuItem) {
       items7.push(ignoreMenuItem);
     }
     const push7 = items7.push;
-    const obj12 = { isBlocked: relationshipType === BLOCKED };
-    const tmpResult28 = tmp(tmp2[41]);
-    push7(tmpResult28.getBlockMenuItem(obj4, obj12));
+    const obj13 = { isBlocked: relationshipType === BLOCKED };
+    const tmpResult28 = tmp(tmp2[42]);
+    push7(tmpResult28.getBlockMenuItem(obj4, obj13));
     if (relationshipType !== BLOCKED) {
-      const obj13 = { isInIarUserReportingExperiment: result, guildId: guildId1, reportEntrypoint: "UserProfileOverflowMenu" };
-      const tmpResult29 = tmp(tmp2[41]);
-      const reportMenuItem = tmpResult29.getReportMenuItem(obj4, obj13);
+      const obj14 = { isInIarUserReportingExperiment: result, guildId: guildId1, reportEntrypoint: "UserProfileOverflowMenu" };
+      const tmpResult29 = tmp(tmp2[42]);
+      const reportMenuItem = tmpResult29.getReportMenuItem(obj4, obj14);
       if (null != reportMenuItem) {
         items7.push(reportMenuItem);
       }
-      const tmp60 = !user.bot && tmp9;
-      if (tmp60) {
+      const tmp63 = !user.bot && tmp9;
+      if (tmp63) {
         const push8 = items6.push;
-        const obj14 = {
-          label: intl7.string(tmp(tmp2[34]).t.Sd8Ixw),
+        const obj15 = {
+          label: intl7.string(tmp(tmp2[35]).t.Sd8Ixw),
           action() {
                   const obj = { action: "PRESS_INVITE_TO_SERVER", analyticsLocations };
                   trackUserProfileAction(obj);
@@ -393,43 +401,43 @@ export default function UserProfileOverflowMenu(user) {
                   const result = obj2.showGuildInviteActionSheet(id2, newestAnalyticsLocation);
                 }
         };
-        intl7 = tmp(tmp2[34]).intl;
-        push8(obj14);
+        intl7 = tmp(tmp2[35]).intl;
+        push8(obj15);
       }
       if (isLinkedGameOrganizationInviteRecipient) {
         const push9 = items6.push;
-        const obj15 = {
-          label: intl8.string(currentUser(tmp2[42])["wkSug+"]),
+        const obj16 = {
+          label: intl8.string(currentUser(tmp2[43])["wkSug+"]),
           subLabel: invitableGameOrganizationsFullSubLabel,
           disabled: null != invitableGameOrganizationsFullSubLabel,
           action() {
                   return openGameOrganizationInvitePickerDefault(id2, constants.USER_PROFILE);
                 }
         };
-        intl8 = tmp(tmp2[34]).intl;
-        push9(obj15);
+        intl8 = tmp(tmp2[35]).intl;
+        push9(obj16);
       }
     }
   }
-  let tmp63 = !canRing;
+  let tmp66 = !canRing;
   if (canRing) {
-    tmp63 = null == selectedVoiceChannelId;
+    tmp66 = null == selectedVoiceChannelId;
   }
-  if (!tmp63) {
-    tmp63 = userIsInCall && !isUserRinging;
+  if (!tmp66) {
+    tmp66 = userIsInCall && !isUserRinging;
   }
-  if (!tmp63) {
+  if (!tmp66) {
     let string2Result;
     const push10 = items6.push;
-    const intl9 = tmp(tmp2[34]).intl;
+    const intl9 = tmp(tmp2[35]).intl;
     const string2 = intl9.string;
-    const t2 = tmp(tmp2[34]).t;
+    const t2 = tmp(tmp2[35]).t;
     if (userIsInCall) {
       string2Result = string2(t2.ygslb0);
     } else {
       string2Result = string2(t2.bHa9kN);
     }
-    const obj16 = {
+    const obj17 = {
       label: string2Result,
       action() {
           let str = "RING";
@@ -449,14 +457,14 @@ export default function UserProfileOverflowMenu(user) {
           }
         }
     };
-    push10(obj16);
+    push10(obj17);
   }
-  const DeveloperMode = tmp(tmp2[45]).DeveloperMode;
+  const DeveloperMode = tmp(tmp2[46]).DeveloperMode;
   const setting = DeveloperMode.getSetting();
   if (!setting) {
     const push11 = items6.push;
-    const obj17 = {
-      label: intl10.string(tmp(tmp2[34]).t.y5MwJy),
+    const obj18 = {
+      label: intl10.string(tmp(tmp2[35]).t.y5MwJy),
       action() {
           const obj = { action: "COPY_USERNAME", analyticsLocations };
           trackUserProfileAction(obj);
@@ -468,18 +476,18 @@ export default function UserProfileOverflowMenu(user) {
           const result = obj3.presentUsernameCopied();
         }
     };
-    intl10 = tmp(tmp2[34]).intl;
-    push11(obj17);
+    intl10 = tmp(tmp2[35]).intl;
+    push11(obj18);
   }
   if (user.bot) {
     if (null != application) {
-      const tmpResult30 = tmp(tmp2[49]);
-      constants = tmpResult30.supportsEmbeddedSurface(application, tmp(tmp2[50]).EmbeddedSurfaceType.MAIN);
-      const tmpResult31 = tmp(tmp2[51]);
+      const tmpResult30 = tmp(tmp2[50]);
+      constants = tmpResult30.supportsEmbeddedSurface(application, tmp(tmp2[51]).EmbeddedSurfaceType.MAIN);
+      const tmpResult31 = tmp(tmp2[52]);
       installAppPropsFromProfileApplication = tmpResult31.getInstallAppPropsFromProfileApplication(application);
-      const push14 = items6.push;
-      const obj18 = {
-        label: intl12.string(tmp(tmp2[34]).t.WqhZss),
+      const push15 = items6.push;
+      const obj19 = {
+        label: intl12.string(tmp(tmp2[35]).t.WqhZss),
         action() {
               let activityLaunchURL;
               const obj = { action: "COPY_APP_LINK", analyticsLocations };
@@ -500,25 +508,25 @@ export default function UserProfileOverflowMenu(user) {
               obj6.presentLinkCopied();
             }
       };
-      intl12 = tmp(tmp2[34]).intl;
-      push14(obj18);
+      intl12 = tmp(tmp2[35]).intl;
+      push15(obj19);
     }
   }
   if (setting) {
     const push12 = items6.push;
     let guildId6;
-    const getDeveloperCopyMenuItem = tmp(tmp2[41]).getDeveloperCopyMenuItem;
-    tmp(tmp2[41]);
+    const getDeveloperCopyMenuItem = tmp(tmp2[42]).getDeveloperCopyMenuItem;
+    tmp(tmp2[42]);
     if (displayProfile != null) {
       guildId6 = displayProfile.guildId;
     }
-    const obj19 = { avatarGuildId: guildId6, bannerUrl: bannerURL };
+    const obj20 = { avatarGuildId: guildId6, bannerUrl: bannerURL };
     bannerURL = undefined;
     if (displayProfile != null) {
-      const obj20 = { canAnimate: true, size: userIsInCall };
-      bannerURL = displayProfile.getBannerURL(obj20);
+      const obj21 = { canAnimate: true, size: userIsInCall };
+      bannerURL = displayProfile.getBannerURL(obj21);
     }
-    push12(getDeveloperCopyMenuItem(obj4, obj19));
+    push12(getDeveloperCopyMenuItem(obj4, obj20));
   }
   let hasItem1 = null != channel && null != selectedChannel;
   if (hasItem1) {
@@ -527,26 +535,31 @@ export default function UserProfileOverflowMenu(user) {
   }
   if (hasItem1) {
     const push13 = items6.push;
-    const obj21 = {
-      label: intl11.string(tmp(tmp2[34]).t.PHjkRE),
+    const obj22 = {
+      label: intl11.string(tmp(tmp2[35]).t.PHjkRE),
       action() {
           const obj = { userId: id2, selectedChannel, showUserProfile: callback1, analyticsLocations };
           return openUserContextMenuCommandsDefault(obj);
         }
     };
-    intl11 = tmp(tmp2[34]).intl;
-    push13(obj21);
+    intl11 = tmp(tmp2[35]).intl;
+    push13(obj22);
   }
   if (null != tmp7Result2Result) {
-    items6.push(tmp7Result2Result);
+    const push14 = items6.push;
+    const obj23 = { label: tmp7Result2Result.label, IconComponent: tmp(tmp2[55]).MagicWandIcon, action: tmp7Result2Result.onEdit };
+    push14(obj23);
+  }
+  if (null != tmp7Result3Result) {
+    items6.push(tmp7Result3Result);
   }
   if (0 !== items6.length) {
-    const obj22 = { value: analyticsLocations, children: items9 };
-    const obj23 = { ref, children: installAppPropsFromProfileApplication(View, obj24) };
+    const obj24 = { value: analyticsLocations, children: items9 };
+    const obj25 = { ref, children: installAppPropsFromProfileApplication(View, obj26) };
     const AnalyticsLocationProvider = tmp(tmp2[23]).AnalyticsLocationProvider;
-    obj24 = { style: tmp26, children: installAppPropsFromProfileApplication(tmp(tmp2[55]).ContextMenu, obj25) };
-    View = tmp7(tmp2[54]).View;
-    obj25 = {
+    obj26 = { style: tmp26, children: installAppPropsFromProfileApplication(tmp(tmp2[57]).ContextMenu, obj27) };
+    View = tmp7(tmp2[56]).View;
+    obj27 = {
       items: items8,
       onOpen() {
           const tmp = closure_15;
@@ -561,22 +574,22 @@ export default function UserProfileOverflowMenu(user) {
           let obj2;
           ref = ref.ref;
           const merged = Object.assign(ref, Object.assign({ ref: 0 }));
-          const obj = { ref, size: "sm", variant: "secondary-overlay", accessibilityLabel: intl.string(user(application[34]).t["+zofAD"]), icon: closure_17(MoreHorizontalIcon, obj2) };
-          const IconButton = user(application[57]).IconButton;
+          const obj = { ref, size: "sm", variant: "secondary-overlay", accessibilityLabel: intl.string(user(application[35]).t["+zofAD"]), icon: closure_17(MoreHorizontalIcon, obj2) };
+          const IconButton = user(application[59]).IconButton;
           const merged1 = Object.assign(merged);
-          intl = user(application[34]).intl;
-          obj2 = { size: "sm", color: currentUser(application[59]).colors.WHITE };
-          MoreHorizontalIcon = user(application[58]).MoreHorizontalIcon;
+          intl = user(application[35]).intl;
+          obj2 = { size: "sm", color: currentUser(application[61]).colors.WHITE };
+          MoreHorizontalIcon = user(application[60]).MoreHorizontalIcon;
           return closure_17(IconButton, obj);
         }
     };
     items8 = [items6, items7];
-    items9 = [installAppPropsFromProfileApplication(selectedVoiceChannelId, obj23), ];
-    const obj26 = { targetRef: ref, visible: isVisible, onDismiss: markAsDismissed, onPress: callback };
-    items9[1] = installAppPropsFromProfileApplication(currentUser(tmp2[60]), obj26);
-    tmp78 = closure_18(AnalyticsLocationProvider, obj22);
+    items9 = [installAppPropsFromProfileApplication(selectedVoiceChannelId, obj25), ];
+    const obj28 = { targetRef: ref, visible: isVisible, onDismiss: markAsDismissed, onPress: callback };
+    items9[1] = installAppPropsFromProfileApplication(currentUser(tmp2[62]), obj28);
+    tmp82 = closure_18(AnalyticsLocationProvider, obj24);
   } else {
-    tmp78 = null;
+    tmp82 = null;
   }
-  return tmp78;
+  return tmp82;
 };

@@ -1,17 +1,17 @@
-// Module ID: 15501
-// Function ID: 15502
+// Module ID: 15509
+// Function ID: 15510
 // Name: InAppReportsExternalLinkElement
-// Dependencies: [17, 21, 5398, 575, 5925, 1114, 8505, 15502, 6113, 2]
+// Dependencies: [17, 21, 5398, 575, 5925, 1114, 8506, 15510, 6113, 2]
 // Exports: default
 
-// Module 15501 (InAppReportsExternalLinkElement)
+// Module 15509 (InAppReportsExternalLinkElement)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import LinkingDefault from "Linking" /* 6113 */;
-import InAppReportsOptionRowDefault from "InAppReportsOptionRow" /* 8505 */;
-import LinkExternalMediumIcon2 from "LinkExternalMediumIcon" /* 15502 */;
+import InAppReportsOptionRowDefault from "InAppReportsOptionRow" /* 8506 */;
+import LinkExternalMediumIcon2 from "LinkExternalMediumIcon" /* 15510 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

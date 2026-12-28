@@ -1,10 +1,10 @@
-// Module ID: 16896
-// Function ID: 16897
+// Module ID: 16904
+// Function ID: 16905
 // Name: internalDeepLinks
-// Dependencies: [32, 1384, 6109, 8163, 2]
+// Dependencies: [32, 1384, 6109, 8164, 2]
 // Exports: openInternalDeepLink, resolveInternalDeepLink
 
-// Module 16896 (internalDeepLinks)
+// Module 16904 (internalDeepLinks)
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import openURL from "openURL" /* 6109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

@@ -1,10 +1,10 @@
-// Module ID: 20861
-// Function ID: 20862
+// Module ID: 20866
+// Function ID: 20867
 // Name: BlockedUserInGdmActionSheet
-// Dependencies: [19, 17, 5250, 1392, 16174, 1071, 21, 5398, 575, 5925, 6021, 1114, 504, 1258, 1189, 11261, 10256, 7850, 6138, 1259, 7876, 6121, 12179, 7113, 7022, 5939, 5834, 20862, 8193, 2]
+// Dependencies: [19, 17, 5250, 1392, 16182, 1071, 21, 5398, 575, 5925, 6021, 1114, 504, 1258, 1189, 11262, 10257, 7850, 6138, 1259, 7876, 6121, 12181, 7113, 7022, 5939, 5834, 20867, 8194, 2]
 // Exports: default
 
-// Module 20861 (BlockedUserInGdmActionSheet)
+// Module 20866 (BlockedUserInGdmActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,12 +14,12 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834
 import Text_Text from "Text/Text" /* 5925 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
 import TableRow2 from "TableRow" /* 7022 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8193 */;
-import SharedSpacesWarningActionCreators from "SharedSpacesWarningActionCreators" /* 20862 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
+import SharedSpacesWarningActionCreators from "SharedSpacesWarningActionCreators" /* 20867 */;
 import react_mod from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import UserStore from "UserStore" /* 1392 */;
-import SharedSpaceWarningConstants from "SharedSpaceWarningConstants" /* 16174 */;
+import SharedSpaceWarningConstants from "SharedSpaceWarningConstants" /* 16182 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -146,12 +146,12 @@ function UserCalloutAvatars(userIds) {
       const Avatar = tmp(1189).Avatar;
       tmp8 = closure_10(Avatar, obj3);
     } else {
-      tmp8 = closure_10(tmp(11261).UserIcon, {});
+      tmp8 = closure_10(tmp(11262).UserIcon, {});
     }
     tmp5 = tmp8;
   } else {
     const obj4 = { users: found, size: userIds(1189).AvatarSizes.REFRESH_MEDIUM_32 };
-    const FacepileGroupDMAvatar = tmp(10256).FacepileGroupDMAvatar;
+    const FacepileGroupDMAvatar = tmp(10257).FacepileGroupDMAvatar;
     tmp5 = closure_10(FacepileGroupDMAvatar, obj4);
   }
   return tmp5;

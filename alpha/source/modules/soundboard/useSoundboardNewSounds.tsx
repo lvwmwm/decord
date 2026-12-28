@@ -1,10 +1,10 @@
-// Module ID: 19277
-// Function ID: 19278
+// Module ID: 19285
+// Function ID: 19286
 // Name: useSoundboardNewSounds
 // Dependencies: [32, 19, 1234, 5262, 1392, 5593, 5245, 11, 5234, 504, 7931, 2]
 // Exports: default, useGuildHasNewSounds
 
-// Module 19277 (useSoundboardNewSounds)
+// Module 19285 (useSoundboardNewSounds)
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7931 */;

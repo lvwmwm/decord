@@ -1,15 +1,15 @@
-// Module ID: 10808
-// Function ID: 10809
+// Module ID: 10809
+// Function ID: 10810
 // Name: UnifiedGiftModalRecipientSelectScreen
-// Dependencies: [19, 17, 9224, 21, 5398, 575, 1509, 10809, 10776, 2]
+// Dependencies: [19, 17, 9225, 21, 5398, 575, 1509, 10810, 10777, 2]
 // Exports: default
 
-// Module 10808 (UnifiedGiftModalRecipientSelectScreen)
+// Module 10809 (UnifiedGiftModalRecipientSelectScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import UserRowConstants from "UserRowConstants" /* 9224 */;
-import UnifiedGiftModalTypes from "UnifiedGiftModalTypes" /* 10776 */;
+import UserRowConstants from "UserRowConstants" /* 9225 */;
+import UnifiedGiftModalTypes from "UnifiedGiftModalTypes" /* 10777 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

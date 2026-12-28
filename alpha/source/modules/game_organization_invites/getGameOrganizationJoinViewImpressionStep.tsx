@@ -1,11 +1,11 @@
-// Module ID: 12789
-// Function ID: 12790
+// Module ID: 12791
+// Function ID: 12792
 // Name: getGameOrganizationJoinViewImpressionStep
-// Dependencies: [12014, 2]
+// Dependencies: [12015, 2]
 // Exports: default
 
-// Module 12789 (getGameOrganizationJoinViewImpressionStep)
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12014 */;
+// Module 12791 (getGameOrganizationJoinViewImpressionStep)
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12015 */;
 import size from "module_2" /* 2 */;
 
 const constants = GameOrganizationInviteConstants.GameOrganizationInviteJoinImpressionSteps;

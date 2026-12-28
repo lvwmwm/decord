@@ -1,12 +1,12 @@
-// Module ID: 21472
-// Function ID: 21473
+// Module ID: 21478
+// Function ID: 21479
 // Name: CapGuildDescriptor
-// Dependencies: [21473, 21474, 1071, 2]
+// Dependencies: [21479, 21480, 1071, 2]
 
-// Module 21472 (CapGuildDescriptor)
+// Module 21478 (CapGuildDescriptor)
 import Constants from "Constants" /* 1071 */;
-import CapGuildConstants from "CapGuildConstants" /* 21474 */;
-import CapGuildViewStore from "CapGuildViewStore" /* 21473 */;
+import CapGuildConstants from "CapGuildConstants" /* 21480 */;
+import CapGuildViewStore from "CapGuildViewStore" /* 21479 */;
 import size from "module_2" /* 2 */;
 
 let items;

@@ -1,10 +1,10 @@
-// Module ID: 14864
-// Function ID: 14865
+// Module ID: 14870
+// Function ID: 14871
 // Name: ChannelCallConnectingScreen
-// Dependencies: [19, 17, 5588, 2140, 5330, 5589, 10121, 1071, 1082, 21, 5398, 10151, 5834, 7818, 1634, 7161, 14865, 6022, 14852, 10926, 14902, 14903, 1114, 2027, 5752, 6239, 6214, 14904, 14801, 504, 14908, 13873, 14909, 14910, 14926, 575, 14728, 14927, 2]
+// Dependencies: [19, 17, 5588, 2140, 5330, 5589, 10122, 1071, 1082, 21, 5398, 10152, 5834, 7818, 1634, 7161, 14871, 6022, 14858, 10927, 14908, 14909, 1114, 2027, 5752, 6239, 6214, 14910, 14805, 504, 14914, 13875, 14915, 14916, 14932, 575, 14732, 14933, 2]
 // Exports: CallConnectingActionBar, ChannelCallConnectingHeader, showVoiceSettingsActionSheet
 
-// Module 14864 (ChannelCallConnectingScreen)
+// Module 14870 (ChannelCallConnectingScreen)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
@@ -17,15 +17,15 @@ import useThemeDefault from "useTheme" /* 6214 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6239 */;
 import BottomSheetModal from "BottomSheetModal" /* 7161 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
-import ChannelCallStore from "ChannelCallStore" /* 10121 */;
-import useActionBarHeight from "useActionBarHeight" /* 10151 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10926 */;
-import UserSettingsVoiceDefault from "UserSettingsVoice" /* 14865 */;
-import VoiceChatHeaderIconDefault from "VoiceChatHeaderIcon" /* 14902 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14903 */;
-import ChannelCallMicButton from "ChannelCallMicButton" /* 14904 */;
-import coercePlatformTypeToConsoleType from "coercePlatformTypeToConsoleType" /* 14909 */;
-import beginConsoleTransfer from "beginConsoleTransfer" /* 14910 */;
+import ChannelCallStore from "ChannelCallStore" /* 10122 */;
+import useActionBarHeight from "useActionBarHeight" /* 10152 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10927 */;
+import UserSettingsVoiceDefault from "UserSettingsVoice" /* 14871 */;
+import VoiceChatHeaderIconDefault from "VoiceChatHeaderIcon" /* 14908 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14909 */;
+import ChannelCallMicButton from "ChannelCallMicButton" /* 14910 */;
+import coercePlatformTypeToConsoleType from "coercePlatformTypeToConsoleType" /* 14915 */;
+import beginConsoleTransfer from "beginConsoleTransfer" /* 14916 */;
 import react_mod from "react" /* 19 */;
 import GameConsoleStore from "GameConsoleStore" /* 5588 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
@@ -169,7 +169,7 @@ export function ChannelCallConnectingHeader(channel) {
   channel = channel.channel;
   const tmp = closure_15();
   const tmp4 = useChannelNameDefault(channel);
-  let obj = channel(14852);
+  let obj = channel(14858);
   const isVoiceChannelLocked = obj.useIsVoiceChannelLocked(channel);
   let fn = null;
   if (PermissionStore.can(Permissions.CREATE_INSTANT_INVITE, channel)) {

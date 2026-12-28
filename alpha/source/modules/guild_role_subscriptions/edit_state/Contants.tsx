@@ -1,9 +1,9 @@
-// Module ID: 17851
-// Function ID: 17852
+// Module ID: 17859
+// Function ID: 17860
 // Name: Contants
 // Dependencies: [1071, 5307, 2]
 
-// Module 17851 (Contants)
+// Module 17859 (Contants)
 import Constants from "Constants" /* 1071 */;
 import GuildRoleRecordUtils from "GuildRoleRecordUtils" /* 5307 */;
 import size from "module_2" /* 2 */;

@@ -1,15 +1,15 @@
-// Module ID: 15700
-// Function ID: 15701
+// Module ID: 15707
+// Function ID: 15708
 // Name: BuildOverrideModal
-// Dependencies: [19, 17, 12269, 21, 5398, 575, 6214, 5405, 15701, 15702, 504, 12769, 2178, 7790, 6121, 5925, 1114, 5939, 5973, 2]
+// Dependencies: [19, 17, 12271, 21, 5398, 575, 6214, 5405, 15708, 15709, 504, 12771, 2178, 7790, 6121, 5925, 1114, 5939, 5973, 2]
 // Exports: default
 
-// Module 15700 (BuildOverrideModal)
+// Module 15707 (BuildOverrideModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12769 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12771 */;
 import react from "react" /* 19 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 12269 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 12271 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -56,9 +56,9 @@ export default function BuildOverrideModal(overrideUrl) {
   const tmp4 = stateFromStores(6214)();
   const obj = str(5405);
   if (obj.isThemeDark(tmp4)) {
-    tmp2Result = tmp2(15701);
+    tmp2Result = tmp2(15708);
   } else {
-    tmp2Result = tmp2(15702);
+    tmp2Result = tmp2(15709);
   }
   const items = [BuildOverrideStore];
   const items1 = [str];
@@ -69,7 +69,7 @@ export default function BuildOverrideModal(overrideUrl) {
   if (override != null) {
     const targetBuildOverride = override.targetBuildOverride;
     if (targetBuildOverride != null) {
-      const tmp9 = targetBuildOverride[str(undefined, 12769).DEVICE_FIELD];
+      const tmp9 = targetBuildOverride[str(undefined, 12771).DEVICE_FIELD];
       if (tmp9 != null) {
         id = tmp9.id;
       }

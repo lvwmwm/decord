@@ -1,10 +1,10 @@
-// Module ID: 17860
-// Function ID: 17861
+// Module ID: 17868
+// Function ID: 17869
 // Name: GuildRoleSubscriptionMemberPreview
-// Dependencies: [19, 17, 1392, 21, 5398, 575, 1114, 504, 6021, 1419, 7867, 6121, 5925, 1089, 1189, 7885, 17861, 2]
+// Dependencies: [19, 17, 1392, 21, 5398, 575, 1114, 504, 6021, 1419, 7867, 6121, 5925, 1089, 1189, 7885, 17869, 2]
 // Exports: GuildRoleSubscriptionMemberPreview
 
-// Module 17860 (GuildRoleSubscriptionMemberPreview)
+// Module 17868 (GuildRoleSubscriptionMemberPreview)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,7 +17,7 @@ import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import RoleIconUtils from "RoleIconUtils" /* 7867 */;
 import RoleIconDefault from "RoleIcon" /* 7885 */;
-import getGuildRoleSubscriptionPreviewTimeDefault from "getGuildRoleSubscriptionPreviewTime" /* 17861 */;
+import getGuildRoleSubscriptionPreviewTimeDefault from "getGuildRoleSubscriptionPreviewTime" /* 17869 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;

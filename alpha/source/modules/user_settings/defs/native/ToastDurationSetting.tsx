@@ -1,16 +1,16 @@
-// Module ID: 18048
-// Function ID: 18049
+// Module ID: 18056
+// Function ID: 18057
 // Name: ToastDurationSetting
-// Dependencies: [19, 5399, 8660, 1071, 21, 1114, 504, 16832, 17942, 12432, 12313, 2]
+// Dependencies: [19, 5399, 8661, 1071, 21, 1114, 504, 16840, 17950, 12434, 12315, 2]
 
-// Module 18048 (ToastDurationSetting)
+// Module 18056 (ToastDurationSetting)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import SettingsConstants from "SettingsConstants" /* 8660 */;
+import SettingsConstants from "SettingsConstants" /* 8661 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import SettingBuilders from "SettingBuilders" /* 12313 */;
+import SettingBuilders from "SettingBuilders" /* 12315 */;
 import size from "module_2" /* 2 */;
 
 function formatToastDuration(seconds) {

@@ -1,17 +1,17 @@
-// Module ID: 17180
-// Function ID: 17181
+// Module ID: 17188
+// Function ID: 17189
 // Name: UserSettingsEditGuildProfile
-// Dependencies: [19, 17, 8901, 1392, 21, 5398, 575, 7834, 7861, 504, 17043, 10646, 8997, 17181, 7022, 6873, 15236, 5834, 17183, 2128, 17184, 2]
+// Dependencies: [19, 17, 8902, 1392, 21, 5398, 575, 7834, 7861, 504, 17051, 10647, 8998, 17189, 7022, 6873, 15244, 5834, 17191, 2128, 17192, 2]
 // Exports: default
 
-// Module 17180 (UserSettingsEditGuildProfile)
+// Module 17188 (UserSettingsEditGuildProfile)
 import nativeDefault from "native" /* 575 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8997 */;
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10646 */;
-import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 15236 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8998 */;
+import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10647 */;
+import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 15244 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8901 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8902 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -67,7 +67,7 @@ export default function UserSettingsEditGuildProfile(arg0) {
   let obj = stateFromStores(504);
   const items = [UserStore];
   stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
-  const tmp7 = guild(17043)();
+  const tmp7 = guild(17051)();
   guild = tmp7.guild;
   ({ resetPending: c2, handleSubmit: c3 } = tmp7);
   let obj2 = stateFromStores(504);
@@ -128,12 +128,12 @@ export default function UserSettingsEditGuildProfile(arg0) {
       items3 = [showGuildSelector, ];
       const _HermesInternal = HermesInternal;
       const obj7 = { currentUser: stateFromStores, header };
-      const tmp2Result2 = tmp2(17184);
+      const tmp2Result2 = tmp2(17192);
       items3[1] = tmp11(tmp2Result2, obj7, "" + stateFromStores.id + "-" + guild.id);
       return tmp15(AnalyticsLocationProvider, obj6);
     }
   }
   const obj8 = { children: items4 };
-  items4 = [header, closure_7(tmp2(17181), {})];
+  items4 = [header, closure_7(tmp2(17189), {})];
   return closure_9(closure_8, obj8);
 };

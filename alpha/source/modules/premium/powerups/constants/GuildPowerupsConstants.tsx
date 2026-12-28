@@ -1,15 +1,15 @@
-// Module ID: 8700
-// Function ID: 8701
+// Module ID: 8701
+// Function ID: 8702
 // Name: GuildPowerupsConstants
-// Dependencies: [1394, 1071, 8701, 8619, 5234, 1114, 7943, 2]
+// Dependencies: [1394, 1071, 8702, 8620, 5234, 1114, 7943, 2]
 // Exports: GUILD_FEATURE_TO_PERK
 
-// Module 8700 (GuildPowerupsConstants)
+// Module 8701 (GuildPowerupsConstants)
 import intl15 from "intl" /* 1114 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import GameServerExperiment from "GameServerExperiment" /* 7943 */;
-import Powerups from "Powerups" /* 8619 */;
-import GameServerConstants from "GameServerConstants" /* 8701 */;
+import Powerups from "Powerups" /* 8620 */;
+import GameServerConstants from "GameServerConstants" /* 8702 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

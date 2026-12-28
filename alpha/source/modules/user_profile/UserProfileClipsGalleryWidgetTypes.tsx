@@ -1,11 +1,11 @@
-// Module ID: 8032
-// Function ID: 8033
+// Module ID: 8034
+// Function ID: 8035
 // Name: UserProfileClipsGalleryWidgetTypes
-// Dependencies: [8028, 1348, 2]
+// Dependencies: [8030, 1348, 2]
 
-// Module 8032 (UserProfileClipsGalleryWidgetTypes)
+// Module 8034 (UserProfileClipsGalleryWidgetTypes)
 import _modDef1348 from "module_1348" /* 1348 */;
-import WidgetType from "WidgetType" /* 8028 */;
+import WidgetType from "WidgetType" /* 8030 */;
 import size from "module_2" /* 2 */;
 
 function isUploadedWidgetClip(status) {

@@ -1,18 +1,18 @@
 // Module ID: 16750
 // Function ID: 16751
-// Dependencies: []
+// Dependencies: [16751]
 
 // Module 16750
-let all = typeof document === "object";
-if (typeof document === "object") {
-  const _document = document;
-  all = document.all;
+import prop_mod from "module_16751" /* 16751 */;
+
+let prop = prop_mod;
+if (prop) {
+  const _Symbol = Symbol;
+  prop = !Symbol.sham;
 }
-if (undefined === all) {
-  let fn;
-  if (undefined !== all) {
-    fn = (fn) => typeof fn === "function" || fn === all;
-  }
-  module.exports = fn;
+if (prop) {
+  const _Symbol2 = Symbol;
+  prop = typeof Symbol.iterator === "symbol";
 }
-fn = (fn) => typeof fn === "function";
+
+export default prop;

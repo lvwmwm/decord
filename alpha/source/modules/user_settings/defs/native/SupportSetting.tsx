@@ -1,13 +1,13 @@
-// Module ID: 18179
-// Function ID: 18180
+// Module ID: 18187
+// Function ID: 18188
 // Name: SupportSetting
-// Dependencies: [12313, 1114, 10663, 18180, 2]
+// Dependencies: [12315, 1114, 10664, 18188, 2]
 
-// Module 18179 (SupportSetting)
+// Module 18187 (SupportSetting)
 import intl2 from "intl" /* 1114 */;
-import CircleQuestionIcon from "CircleQuestionIcon" /* 10663 */;
-import SupportUtils from "SupportUtils" /* 18180 */;
-import SettingBuilders from "SettingBuilders" /* 12313 */;
+import CircleQuestionIcon from "CircleQuestionIcon" /* 10664 */;
+import SupportUtils from "SupportUtils" /* 18188 */;
+import SettingBuilders from "SettingBuilders" /* 12315 */;
 import size from "module_2" /* 2 */;
 
 const obj = {

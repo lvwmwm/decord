@@ -1,8 +1,8 @@
-// Module ID: 20321
-// Function ID: 20322
+// Module ID: 20326
+// Function ID: 20327
 // Dependencies: [2]
 
-// Module 20321
+// Module 20326
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/FileUploadSpotIllustration-1x.png.js");

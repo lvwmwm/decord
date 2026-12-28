@@ -1,10 +1,10 @@
-// Module ID: 12517
-// Function ID: 12518
+// Module ID: 12519
+// Function ID: 12520
 // Name: StreamActionCreators
-// Dependencies: [5, 5588, 12518, 12519, 5804, 5986, 502, 5250, 5262, 5302, 5590, 1071, 5983, 572, 5987, 38, 6013, 5969, 12520, 1289, 1088, 5772, 1267, 5803, 6239, 8193, 8195, 2]
+// Dependencies: [5, 5588, 12520, 12521, 5804, 5986, 502, 5250, 5262, 5302, 5590, 1071, 5983, 572, 5987, 38, 6013, 5969, 12522, 1289, 1088, 5772, 1267, 5803, 6239, 8194, 8196, 2]
 // Exports: changeStreamRegion, closeStream, fetchStreamPreview, joinPrivateChannelAndWatchStream, notifyStreamStart, setLayout, setStreamPaused, startStream, stopOwnStream, stopStream, toggleSelfStreamHidden, updateStreamSettings, watchStreamAndTransitionToStream
 
-// Module 12517 (StreamActionCreators)
+// Module 12519 (StreamActionCreators)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
@@ -14,13 +14,13 @@ import Constants2 from "Constants" /* 5983 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;
 import ChannelUtils from "ChannelUtils" /* 6013 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6239 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8193 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 8195 */;
-import transitionToStreamDefault from "transitionToStream" /* 12520 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 8196 */;
+import transitionToStreamDefault from "transitionToStream" /* 12522 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GameConsoleStore from "GameConsoleStore" /* 5588 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 12518 */;
-import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12519 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 12520 */;
+import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12521 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5804 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

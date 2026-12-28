@@ -1,14 +1,14 @@
-// Module ID: 19941
-// Function ID: 19942
+// Module ID: 19946
+// Function ID: 19947
 // Name: CalendarMinusIcon
-// Dependencies: [19, 21, 575, 6120, 19942, 2]
+// Dependencies: [19, 21, 575, 6120, 19947, 2]
 // Exports: CalendarMinusIcon
 
-// Module 19941 (CalendarMinusIcon)
+// Module 19946 (CalendarMinusIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6120 */;
-import AssetRegistry from "AssetRegistry" /* 19942 */;
+import AssetRegistry from "AssetRegistry" /* 19947 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

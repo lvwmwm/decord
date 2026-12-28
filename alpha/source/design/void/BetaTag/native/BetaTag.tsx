@@ -1,10 +1,10 @@
-// Module ID: 10296
-// Function ID: 10297
+// Module ID: 10297
+// Function ID: 10298
 // Name: BetaTag
 // Dependencies: [19, 17, 6207, 21, 5398, 575, 5952, 1091, 5925, 1114, 2]
 // Exports: default
 
-// Module 10296 (BetaTag)
+// Module 10297 (BetaTag)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

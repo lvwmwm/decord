@@ -1,10 +1,10 @@
-// Module ID: 12246
-// Function ID: 12247
+// Module ID: 12248
+// Function ID: 12249
 // Name: ChannelHeaderShared
-// Dependencies: [32, 19, 17, 5340, 1392, 21, 5398, 575, 5925, 7031, 1383, 1189, 12247, 10669, 10256, 5916, 6920, 12248, 1114, 6022, 12249, 2]
+// Dependencies: [32, 19, 17, 5340, 1392, 21, 5398, 575, 5925, 7031, 1383, 1189, 12249, 10670, 10257, 5916, 6920, 12250, 1114, 6022, 12251, 2]
 // Exports: AppChannelTitle, renderChannelIcon, renderChannelIconRaw, renderChannelTitle, renderEmptyIcon, renderGroupDMIcon, renderMemberCountText, renderParentChannelSubTitle, renderTitleWrapper, renderUserAvatar
 
-// Module 12246 (ChannelHeaderShared)
+// Module 12248 (ChannelHeaderShared)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -14,11 +14,11 @@ import Text_Text from "Text/Text" /* 5925 */;
 import useChannelName from "useChannelName" /* 6022 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
 import Pressables from "Pressables" /* 7031 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10256 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10669 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12247 */;
-import GuildActionSheetMemberCount from "GuildActionSheetMemberCount" /* 12248 */;
-import AppChannelIconDefault from "AppChannelIcon" /* 12249 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10257 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10670 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12249 */;
+import GuildActionSheetMemberCount from "GuildActionSheetMemberCount" /* 12250 */;
+import AppChannelIconDefault from "AppChannelIcon" /* 12251 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

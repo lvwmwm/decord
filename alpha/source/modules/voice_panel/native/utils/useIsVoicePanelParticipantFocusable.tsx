@@ -1,12 +1,12 @@
-// Module ID: 20472
-// Function ID: 20473
+// Module ID: 20477
+// Function ID: 20478
 // Name: useIsVoicePanelParticipantFocusable
-// Dependencies: [5249, 5578, 5986, 2140, 5592, 12122, 1258, 504, 2]
+// Dependencies: [5249, 5578, 5986, 2140, 5592, 12124, 1258, 504, 2]
 // Exports: default
 
-// Module 20472 (useIsVoicePanelParticipantFocusable)
+// Module 20477 (useIsVoicePanelParticipantFocusable)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import participantHasVideo from "participantHasVideo" /* 12122 */;
+import participantHasVideo from "participantHasVideo" /* 12124 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;

@@ -1,16 +1,16 @@
-// Module ID: 10452
-// Function ID: 10453
+// Module ID: 10453
+// Function ID: 10454
 // Name: PremiumModal
-// Dependencies: [19, 1071, 21, 1114, 7050, 10453, 14562, 14569, 14614, 14631, 7834, 7534, 2]
+// Dependencies: [19, 1071, 21, 1114, 7050, 10454, 14566, 14573, 14618, 14635, 7834, 7534, 2]
 // Exports: default
 
-// Module 10452 (PremiumModal)
+// Module 10453 (PremiumModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import NavigatorHeader from "NavigatorHeader" /* 7050 */;
-import UserSettingsPremiumDefault from "UserSettingsPremium" /* 10453 */;
-import PremiumPlanSelectDefault from "PremiumPlanSelect" /* 14614 */;
-import UserSettingsPremiumGiftingDefault from "UserSettingsPremiumGifting" /* 14631 */;
+import UserSettingsPremiumDefault from "UserSettingsPremium" /* 10454 */;
+import PremiumPlanSelectDefault from "PremiumPlanSelect" /* 14618 */;
+import UserSettingsPremiumGiftingDefault from "UserSettingsPremiumGifting" /* 14635 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

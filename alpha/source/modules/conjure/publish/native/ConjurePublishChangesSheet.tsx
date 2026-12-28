@@ -1,10 +1,10 @@
-// Module ID: 19576
-// Function ID: 19577
+// Module ID: 19592
+// Function ID: 19593
 // Name: ConjurePublishChangesSheet
-// Dependencies: [5, 19, 17, 21, 12857, 9065, 6138, 6977, 18090, 11335, 1114, 4499, 5398, 575, 5925, 5834, 19562, 9068, 5916, 11074, 19557, 19554, 5952, 671, 7790, 5939, 7876, 7817, 2]
+// Dependencies: [5, 19, 17, 21, 12859, 9066, 6138, 6977, 18098, 11336, 1114, 4499, 5398, 575, 5925, 5834, 19578, 9069, 5916, 11075, 19573, 19570, 5952, 671, 7790, 5939, 7876, 7817, 2]
 // Exports: default
 
-// Module 19576 (ConjurePublishChangesSheet)
+// Module 19592 (ConjurePublishChangesSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
@@ -13,11 +13,11 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834
 import Text_Text from "Text/Text" /* 5925 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;
 import ImageIcon from "ImageIcon" /* 6977 */;
-import TagIcon from "TagIcon" /* 9065 */;
-import ShieldIcon from "ShieldIcon" /* 11335 */;
-import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12857 */;
-import ImageTextIcon from "ImageTextIcon" /* 18090 */;
-import showConjurePublishSheet from "showConjurePublishSheet" /* 19562 */;
+import TagIcon from "TagIcon" /* 9066 */;
+import ShieldIcon from "ShieldIcon" /* 11336 */;
+import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12859 */;
+import ImageTextIcon from "ImageTextIcon" /* 18098 */;
+import showConjurePublishSheet from "showConjurePublishSheet" /* 19578 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

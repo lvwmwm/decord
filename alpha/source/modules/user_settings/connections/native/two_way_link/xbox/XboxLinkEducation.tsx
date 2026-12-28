@@ -1,10 +1,10 @@
-// Module ID: 8120
-// Function ID: 8121
+// Module ID: 8121
+// Function ID: 8122
 // Name: XboxLinkEducation
-// Dependencies: [19, 17, 1071, 21, 5398, 8104, 2198, 8121, 6121, 5925, 1114, 7790, 5939, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 8105, 2198, 8122, 6121, 5925, 1114, 7790, 5939, 2]
 // Exports: default
 
-// Module 8120 (XboxLinkEducation)
+// Module 8121 (XboxLinkEducation)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
@@ -13,8 +13,8 @@ import Text_Text from "Text/Text" /* 5925 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
-import TwoWayLinkStyles from "TwoWayLinkStyles" /* 8104 */;
-import _modDef8121 from "module_8121" /* 8121 */;
+import TwoWayLinkStyles from "TwoWayLinkStyles" /* 8105 */;
+import _modDef8122 from "module_8122" /* 8122 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -46,7 +46,7 @@ export default function XboxLinkEducation(onClose) {
   const obj3 = { style: twoWayLinkStyles.container, children: items1 };
   const obj4 = { style: twoWayLinkStyles.content, children: items };
   const memo = react.useMemo(() => {
-    const obj = { uri: _modDef8121 };
+    const obj = { uri: _modDef8122 };
     return obj;
   }, []);
   items = [, , ];

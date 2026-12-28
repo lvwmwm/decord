@@ -1,9 +1,9 @@
-// Module ID: 8050
-// Function ID: 8051
+// Module ID: 8052
+// Function ID: 8053
 // Name: ConjureLastPublishStatusStore
 // Dependencies: [504, 558, 8000, 572, 2]
 
-// Module 8050 (ConjureLastPublishStatusStore)
+// Module 8052 (ConjureLastPublishStatusStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import shallowEqual from "shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -109,7 +109,7 @@ let obj2 = {
     const statuses1 = closure_3.statuses;
     const obj3 = { statuses: items.slice(-20) };
     items = [];
-    items[HermesBuiltin.arraySpread(items, statuses1.filter((projectId) => projectId.projectId !== f95928), 0)] = { projectId, status };
+    items[HermesBuiltin.arraySpread(items, statuses1.filter((projectId) => projectId.projectId !== f96016), 0)] = { projectId, status };
     closure_3 = obj3;
   },
   CONJURE_PROJECT_DELETE_SUCCESS: function handleProjectDeleteSuccess(projectId) {

@@ -1,20 +1,20 @@
-// Module ID: 20829
-// Function ID: 20830
+// Module ID: 20834
+// Function ID: 20835
 // Name: ConnectGuardianShareModal
-// Dependencies: [19, 17, 8518, 21, 5398, 575, 1114, 2935, 6115, 5973, 13083, 563, 17405, 8217, 8219, 5924, 5925, 15788, 6867, 7050, 12629, 2]
+// Dependencies: [19, 17, 8519, 21, 5398, 575, 1114, 2935, 6115, 5973, 13085, 563, 17413, 8218, 8220, 5924, 5925, 15795, 6867, 7050, 12631, 2]
 // Exports: default
 
-// Module 20829 (ConnectGuardianShareModal)
+// Module 20834 (ConnectGuardianShareModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import _modDef2935 from "module_2935" /* 2935 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import NavigatorHeader from "NavigatorHeader" /* 7050 */;
-import Modal2 from "Modal" /* 12629 */;
-import useOnNewPendingRequestDefault from "useOnNewPendingRequest" /* 17405 */;
+import Modal2 from "Modal" /* 12631 */;
+import useOnNewPendingRequestDefault from "useOnNewPendingRequest" /* 17413 */;
 import react from "react" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8518 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8519 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -40,7 +40,7 @@ function ConnectGuardianShareScreen() {
     const arr = ModalActionCreatorsDefault;
     arr.pop();
   }, []);
-  const obj2 = getLinkCode(13083);
+  const obj2 = getLinkCode(13085);
   getLinkCode = obj2.useFamilyCenterActions({ onError: callback }).getLinkCode;
   const items = [FamilyCenterStore];
   const obj3 = getLinkCode(563);
@@ -53,8 +53,8 @@ function ConnectGuardianShareScreen() {
   }, []);
   const tmp9 = useOnNewPendingRequestDefault;
   tmp9(ModalActionCreatorsDefault.pop);
-  const ModalScreen = getLinkCode(8217).ModalScreen;
-  const ModalContent = getLinkCode(8219).ModalContent;
+  const ModalScreen = getLinkCode(8218).ModalScreen;
+  const ModalContent = getLinkCode(8220).ModalContent;
   const obj5 = { spacing: nativeDefault.space.PX_40, children: null };
   const Stack = getLinkCode(5924).Stack;
   const obj6 = { spacing: nativeDefault.space.PX_8, children: items2 };
@@ -78,7 +78,7 @@ function ConnectGuardianShareScreen() {
     let tmp11Result;
     if (null != stateFromStores1) {
       const obj11 = { shareActions: "full", linkCode: stateFromStores, expiresAt: stateFromStores1, onRefresh: getLinkCode };
-      tmp11Result = tmp11(tmp2(15788).ConnectGuardianCard, obj11);
+      tmp11Result = tmp11(tmp2(15795).ConnectGuardianCard, obj11);
     }
     const obj12 = { children: closure_6(ModalContent, obj13) };
     items4[1] = tmp11Result;
