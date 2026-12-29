@@ -1,12 +1,12 @@
-// Module ID: 6017
-// Function ID: 6018
+// Module ID: 6018
+// Function ID: 6019
 // Name: MediaPostThumbnailUtils
-// Dependencies: [6018, 6020, 2]
+// Dependencies: [6019, 6021, 2]
 // Exports: getBackgroundImageUrl, getEmbedPreviewImageUrl, getThumbnailImage
 
-// Module 6017 (MediaPostThumbnailUtils)
-import MediaFormatTesters from "MediaFormatTesters" /* 6018 */;
-import MediaFormatParamUtils from "MediaFormatParamUtils" /* 6020 */;
+// Module 6018 (MediaPostThumbnailUtils)
+import MediaFormatTesters from "MediaFormatTesters" /* 6019 */;
+import MediaFormatParamUtils from "MediaFormatParamUtils" /* 6021 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_channel/MediaPostThumbnailUtils.tsx");
@@ -59,7 +59,7 @@ export function getThumbnailImage(thumbnail) {
         const obj = MediaFormatTesters;
         const tmp2 = require;
         if (obj.isVideoUrl(url)) {
-          const tmp2Result = tmp2(6020);
+          const tmp2Result = tmp2(6021);
           withMediaFormatResult = tmp2Result.withMediaFormat(proxy_url, "webp");
         }
         tmp = withMediaFormatResult;

@@ -1,28 +1,28 @@
-// Module ID: 15110
-// Function ID: 15111
+// Module ID: 15165
+// Function ID: 15166
 // Name: VoiceMemberUser
-// Dependencies: [19, 17, 5593, 1194, 502, 8205, 5250, 5311, 2140, 5786, 1071, 1193, 21, 5398, 575, 9515, 7969, 504, 5405, 15111, 15112, 1189, 15113, 15114, 15115, 15116, 12993, 5925, 1114, 8423, 9570, 14975, 5543, 9326, 5834, 7031, 8196, 6021, 8204, 5598, 2]
+// Dependencies: [19, 17, 5594, 1194, 502, 8205, 5250, 5311, 2140, 5787, 1071, 1193, 21, 5398, 575, 9515, 7970, 504, 5405, 15166, 15167, 1189, 15168, 15169, 15170, 15171, 13065, 5926, 1114, 8423, 9570, 15034, 5543, 9326, 5835, 7032, 8196, 6022, 8204, 5599, 2]
 
-// Module 15110 (VoiceMemberUser)
+// Module 15165 (VoiceMemberUser)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import FormConstants from "FormConstants" /* 1193 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import CallActionCreatorsDefault from "CallActionCreators" /* 8196 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9326 */;
 import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9570 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SoundboardStore from "SoundboardStore" /* 5593 */;
+import SoundboardStore from "SoundboardStore" /* 5594 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import CallStore from "CallStore" /* 8205 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -91,7 +91,7 @@ function StreamingUserRow(user) {
     let guildId;
     const obj5 = { style: tmp.streamPreview, children: tmp10(tmp17, obj6) };
     const tmp15 = closure_3;
-    tmp17 = channel(14975);
+    tmp17 = channel(15034);
     if (channel != null) {
       guildId = channel.getGuildId();
     }
@@ -144,7 +144,7 @@ function RingButton(channelId) {
         style: isActionSheet ? tmp2.ringingButton : tmp.ringingButton,
         children: closure_12(LegacyText, obj2)
       };
-      const PressableOpacity = channelId(7031).PressableOpacity;
+      const PressableOpacity = channelId(7032).PressableOpacity;
       obj2 = { style: isActionSheet ? tmp2.ringingButtonLabel : tmp.ringingButtonLabel, children: intl.string(channelId(1114).t.bHa9kN) };
       LegacyText = tmp5(1189).LegacyText;
       intl = tmp5(1114).intl;
@@ -176,7 +176,7 @@ function StopRingButton(channelId) {
         style: isActionSheet ? tmp2.ringingButton : tmp.ringingButton,
         children: closure_12(LegacyText, obj2)
       };
-      const PressableOpacity = channelId(7031).PressableOpacity;
+      const PressableOpacity = channelId(7032).PressableOpacity;
       obj2 = { style: isActionSheet ? tmp2.ringingButtonLabel : tmp.ringingButtonLabel, children: intl.string(channelId(1114).t.ygslb0) };
       LegacyText = tmp5(1189).LegacyText;
       intl = tmp5(1114).intl;
@@ -248,7 +248,7 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
   const id = AuthenticationStore.getId();
   const obj2 = { userId: user.id };
   const items = [SoundboardStore];
-  const tmp9 = channel(7969)(obj2);
+  const tmp9 = channel(7970)(obj2);
   const obj5 = user(504);
   const stateFromStores = obj5.useStateFromStores(items, () => SoundboardStore.isUserPlayingSounds(user.id));
   const items1 = [ThemeStore];
@@ -334,7 +334,7 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
       const tmp26 = closure_13;
       const tmp27 = id;
       if (isSpectating) {
-        const obj11 = { size: user(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(15116), style: tmp22 };
+        const obj11 = { size: user(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(15171), style: tmp22 };
         const Icon = tmp2(1189).Icon;
         tmp23Result = tmp23(Icon, obj11);
       }
@@ -344,9 +344,9 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
         let tmp8Result;
         const tmp2Result = user(5405);
         if (tmp2Result.isThemeDark(stateFromStores1)) {
-          tmp8Result = tmp8(15111);
+          tmp8Result = tmp8(15166);
         } else {
-          tmp8Result = tmp8(15112);
+          tmp8Result = tmp8(15167);
         }
         const obj12 = { size: user(1189).Icon.Sizes.REFRESH_SMALL_16, source: tmp8Result, style: tmp5.voiceStatusIconMargin, color: tmp22.tintColor, disableColor: localMute };
         const Icon2 = tmp2(1189).Icon;
@@ -355,7 +355,7 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
       items4[1] = tmp23Result5;
       let tmp23Result6 = null;
       if (tmp16) {
-        const obj13 = { size: user(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(15113), style: tmp22 };
+        const obj13 = { size: user(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(15168), style: tmp22 };
         const Icon3 = tmp2(1189).Icon;
         tmp23Result6 = tmp23(Icon3, obj13);
       }
@@ -365,10 +365,10 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
         let obj15;
         const Icon4 = tmp2(1189).Icon;
         if (localVideoDisabled) {
-          obj15 = { size: user(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(15114), style: tmp5.voiceStatusIconMargin, disableColor: true };
-          const obj14 = { size: user(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(15114), style: tmp5.voiceStatusIconMargin, disableColor: true };
+          obj15 = { size: user(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(15169), style: tmp5.voiceStatusIconMargin, disableColor: true };
+          const obj14 = { size: user(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(15169), style: tmp5.voiceStatusIconMargin, disableColor: true };
         } else {
-          obj15 = { size: user(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(15115), style: tmp22 };
+          obj15 = { size: user(1189).Icon.Sizes.REFRESH_SMALL_16, source: channel(15170), style: tmp22 };
         }
         tmp23Result7 = tmp23(Icon4, obj15);
       }
@@ -392,7 +392,7 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
     const obj18 = { children: items5 };
     items5 = [name, ];
     const obj19 = { variant: "body-md/semibold", lineClamp: 1, color: "status-positive", children: items6 };
-    const Text = tmp2(5925).Text;
+    const Text = tmp2(5926).Text;
     const intl = tmp2(1114).intl;
     items6 = ["\u00A0", intl.string(user(1114).t["pFO/Ph"])];
     items5[1] = closure_13(Text, obj19);
@@ -405,11 +405,11 @@ let closure_17 = react.memo(function VoiceMemberUserRow(user) {
   }
   if (localVideoAutoDisabled) {
     const obj21 = { style: tmp5.autoDisabledVideo, children: items7 };
-    const obj22 = { source: channel(12993), size: user(1189).Icon.Sizes.EXTRA_SMALL, disableColor: true };
+    const obj22 = { source: channel(13065), size: user(1189).Icon.Sizes.EXTRA_SMALL, disableColor: true };
     const Icon5 = tmp2(1189).Icon;
     items7 = [closure_12(Icon5, obj22), ];
     const obj23 = { variant: "body-xs/medium", color: "text-default", style: tmp5.autoDisabledVideoLabel, children: intl3.string(user(1114).t.m2Hyj0) };
-    const Text2 = tmp2(5925).Text;
+    const Text2 = tmp2(5926).Text;
     intl3 = tmp2(1114).intl;
     items7[1] = closure_12(Text2, obj23);
     stringResult = closure_13(id, obj21);
@@ -446,7 +446,7 @@ const memoResult = react.memo(function DisconnectedUserRow(user) {
     }
     return hasItem;
   }, items1);
-  const obj2 = channel(6021);
+  const obj2 = channel(6022);
   const name = obj2.getName(channel.guild_id, channel.id, user);
   const obj4 = {
     onPress() {

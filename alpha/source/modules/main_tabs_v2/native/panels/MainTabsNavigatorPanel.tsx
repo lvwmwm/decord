@@ -1,19 +1,19 @@
-// Module ID: 18749
-// Function ID: 18750
+// Module ID: 18763
+// Function ID: 18764
 // Name: MainTabsNavigatorPanel
-// Dependencies: [32, 19, 17, 1071, 5256, 21, 3, 5398, 575, 18750, 5544, 1510, 5547, 12352, 12350, 12353, 18751, 5991, 18752, 5965, 1109, 18753, 8194, 18756, 1662, 7052, 9304, 12151, 18757, 18758, 7189, 18765, 18766, 19442, 19443, 19444, 20079, 19228, 2]
+// Dependencies: [32, 19, 17, 1071, 5256, 21, 3, 5398, 575, 18764, 5544, 1510, 5547, 12186, 12428, 12187, 18765, 5992, 18766, 5966, 1109, 18767, 8194, 18770, 1662, 7053, 9304, 12150, 18771, 18772, 7190, 18779, 18780, 19465, 19466, 19467, 20104, 19251, 12151, 2]
 
-// Module 18749 (MainTabsNavigatorPanel)
+// Module 18763 (MainTabsNavigatorPanel)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import transitionToChannel from "transitionToChannel" /* 5965 */;
-import ChatInputUtils from "ChatInputUtils" /* 5991 */;
+import transitionToChannel from "transitionToChannel" /* 5966 */;
+import ChatInputUtils from "ChatInputUtils" /* 5992 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
-import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18750 */;
-import PanelsNavigationUtils from "PanelsNavigationUtils" /* 18751 */;
-import ChannelScreenAnimatedFrameDefault from "ChannelScreenAnimatedFrame" /* 18756 */;
+import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18764 */;
+import PanelsNavigationUtils from "PanelsNavigationUtils" /* 18765 */;
+import ChannelScreenAnimatedFrameDefault from "ChannelScreenAnimatedFrame" /* 18770 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -68,15 +68,16 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
   let ref;
   let tmp25;
   let tmp41;
-  let tmp59;
   let tmp60;
   let tmp61;
-  let tmp71;
+  let tmp62;
   let tmp72;
-  let tmp77;
+  let tmp73;
   let tmp78;
+  let tmp79;
+  let tmp81;
   let type1;
-  const f139220 = () => first4;
+  const f139528 = () => first4;
   let flag = showHeaderGradient.showHeaderGradient;
   if (flag === undefined) {
     flag = true;
@@ -191,9 +192,9 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
     const obj = navigation(drawerWidth[9]);
     return obj.isActiveTabsGuilds(navigation.getState());
   });
-  [tmp25, c3] = obj3.useState(f139220);
+  [tmp25, c3] = obj3.useState(f139528);
   const items3 = [navigation];
-  _slicedToArray(obj3.useState(f139220), 2);
+  _slicedToArray(obj3.useState(f139528), 2);
   const effect1 = obj3.useEffect(() => {
     let addListenerResult1;
     let state;
@@ -382,7 +383,7 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
           movePanel(true, false, 0, true);
         }
       } else if (movePanel(false, false, 0, false)) {
-        const tmp4Result = tmp4(5991);
+        const tmp4Result = tmp4(5992);
         tmp4Result.dismissKeyboard();
       }
     }
@@ -419,13 +420,14 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
   const items11 = [callback4, first1, isChatLockedOpen, tmp30];
   if (tmp30) {
     let tmp52;
-    let tmp70Result4;
+    let tmp71Result4;
     if (isChatLockedOpen) {
       let num = 1;
       tmp52 = arr2.length <= 1;
     }
-    if (!first1) {
-      first1 = tmp25 && isChatLockedOpen;
+    let tmp53 = first1;
+    if (!tmp53) {
+      tmp53 = tmp25 && isChatLockedOpen;
     }
     const items12 = [isChatLockedOpen, tmp30, maxWidth, translateX];
     const memo1 = obj3.useMemo(() => {
@@ -447,7 +449,7 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
     const items13 = [translateX, translateX, sharedValue];
     let c0;
     let c1;
-    [tmp59, tmp60, tmp61] = items13;
+    [tmp60, tmp61, tmp62] = items13;
     const tmp2Result6 = tmp2(tmp3[24]);
     class MainTabsNavigatorPanelTsx1 {
       constructor() {
@@ -461,24 +463,24 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
         return { opacity };
       }
     }
-    const items14 = [tmp60, tmp61];
+    const items14 = [tmp61, tmp62];
     MainTabsNavigatorPanelTsx1.__closure = items14;
     let num4 = 9133325578128;
     MainTabsNavigatorPanelTsx1.__workletHash = 9133325578128;
-    MainTabsNavigatorPanelTsx1.__initData = tmp59;
+    MainTabsNavigatorPanelTsx1.__initData = tmp60;
     const animatedStyle = tmp2Result6.useAnimatedStyle(MainTabsNavigatorPanelTsx1);
-    const tmp63 = isChatLockedOpen(tmp3[25])("channel_list_scrim");
+    const tmp64 = isChatLockedOpen(tmp3[25])("channel_list_scrim");
     const tmp2Result7 = tmp2(tmp3[26]);
     const isCustomThemeActive = tmp2Result7.useIsCustomThemeActive();
     const obj6 = { value: memo, children: items15 };
     const Provider = tmp5(tmp3[27]).Provider;
-    let tmp67Result = null;
+    let tmp68Result = null;
     const tmp2Result8 = tmp2(tmp3[28]);
     if (tmp2Result8.isJankScreenReportingEnabled()) {
       const obj7 = { translateX, maxWidth, channelId: channelId1, showCreateThread: flag2 };
       channelId1 = undefined;
-      const tmp5Result3 = isChatLockedOpen(tmp3[29]);
-      const tmp67 = isNavigatorPanelsBesideChannelList;
+      const tmp5Result4 = isChatLockedOpen(tmp3[29]);
+      const tmp68 = isNavigatorPanelsBesideChannelList;
       if (first2 != null) {
         channelId1 = first2.channelId;
       }
@@ -489,68 +491,79 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
       if (flag2 == null) {
         flag2 = false;
       }
-      tmp67Result = tmp67(tmp5Result3, obj7);
+      tmp68Result = tmp68(tmp5Result4, obj7);
     }
-    items15 = [tmp67Result, ];
+    items15 = [tmp68Result, ];
     const items16 = [tmp.container, ];
     let containerBackground = !isCustomThemeActive;
-    const obj8 = { gesture, children: isNavigatorPanelsBesideChannelList(tmp71, obj9) };
+    const obj8 = { gesture, children: isNavigatorPanelsBesideChannelList(tmp72, obj9) };
     const GestureDetector = tmp2(tmp3[30]).GestureDetector;
-    tmp71 = first1;
+    tmp72 = first1;
     if (!isCustomThemeActive) {
       containerBackground = tmp.containerBackground;
     }
     items16[1] = containerBackground;
     obj9 = { style: items16, collapsable: false, children: ref3(SidebarCoachmarkOverlay, obj10) };
     SidebarCoachmarkOverlay = tmp2(tmp3[31]).SidebarCoachmarkOverlay;
-    const obj11 = { style: items17, accessibilityElementsHidden: tmp72, importantForAccessibility: str2, children: items18 };
+    const obj11 = { style: items17, accessibilityElementsHidden: tmp73, importantForAccessibility: str2, children: items18 };
     items17 = [tmp.tabsContainer, animatedStyle];
     obj10 = { enabled: tmp25, children: items19 };
-    tmp72 = !tmp52;
+    tmp73 = !tmp52;
     const View = tmp5(tmp3[24]).View;
     items18 = [isNavigatorPanelsBesideChannelList(tmp5(tmp3[32]), {}), ];
-    let tmp70Result;
-    if (tmp63) {
+    let tmp71Result;
+    if (tmp64) {
       const obj12 = { translateX, maxWidth };
-      tmp70Result = tmp70(tmp2(tmp3[33]).MainTabsContentScrim, obj12);
+      tmp71Result = tmp71(tmp2(tmp3[33]).MainTabsContentScrim, obj12);
     }
-    items18[1] = tmp70Result;
-    items19 = [ref3(View, obj11), , , ];
-    let tmp70Result3 = null;
+    items18[1] = tmp71Result;
+    items19 = [ref3(View, obj11), , , , ];
+    let tmp71Result3 = null;
     if (flag) {
-      tmp70Result3 = tmp70(tmp5(tmp3[34]), {});
+      tmp71Result3 = tmp71(tmp5(tmp3[34]), {});
     }
-    items19[1] = tmp70Result3;
+    items19[1] = tmp71Result3;
     if (arr2.length > 0) {
-      const obj13 = { screens: arr2, screenStackActive: first1, screenStackVisible: tmp77, navigationTTIStackVisible: first1, translateX, isDragging, maxWidth, highestFullyRenderedScreenIndex: sharedValue, shouldFreeze: !tmp30, focusChatPressableComponent: tmp51, firstScreenWidth: tmp78, firstScreenFrame: memo1 };
-      tmp77 = first1;
-      const tmp5Result4 = isChatLockedOpen(tmp3[35]);
-      if (!first1) {
-        tmp77 = tmp30;
+      const obj13 = { screens: arr2, screenStackActive: tmp53, screenStackVisible: tmp78, navigationTTIStackVisible: tmp53, translateX, isDragging, maxWidth, highestFullyRenderedScreenIndex: sharedValue, shouldFreeze: !tmp30, focusChatPressableComponent: tmp51, firstScreenWidth: tmp79, firstScreenFrame: memo1 };
+      tmp78 = tmp53;
+      const tmp5Result5 = isChatLockedOpen(tmp3[35]);
+      if (!tmp53) {
+        tmp78 = tmp30;
       }
-      if (!first1) {
-        first1 = first3;
+      if (!tmp53) {
+        tmp53 = first3;
       }
-      tmp78 = undefined;
+      tmp79 = undefined;
       if (tmp30) {
         if (isChatLockedOpen) {
-          tmp78 = tmp8;
+          tmp79 = tmp8;
         }
       }
-      tmp70Result4 = tmp70(tmp5Result4, obj13);
+      tmp71Result4 = tmp71(tmp5Result5, obj13);
     } else {
-      tmp70Result4 = null;
+      tmp71Result4 = null;
       if (tmp30) {
-        tmp70Result4 = null;
+        tmp71Result4 = null;
         if (isChatLockedOpen) {
           const obj14 = { children: isNavigatorPanelsBesideChannelList(isChatLockedOpen(tmp3[36]), {}) };
           const BackgroundChatPortal = tmp2(tmp3[18]).BackgroundChatPortal;
-          tmp70Result4 = tmp70(BackgroundChatPortal, obj14);
+          tmp71Result4 = tmp71(BackgroundChatPortal, obj14);
         }
       }
     }
-    items19[2] = tmp70Result4;
+    items19[2] = tmp71Result4;
     items19[3] = isNavigatorPanelsBesideChannelList(isChatLockedOpen(tmp3[37]), { placement: "main-tabs" });
+    const obj15 = { placement: "main-tabs", isChannelOpen: first1, activeChannelId: tmp81 };
+    tmp81 = undefined;
+    const tmp5Result6 = isChatLockedOpen(tmp3[38]);
+    if (first1) {
+      let channelId2;
+      if (arr2[arr2.length - 1] != null) {
+        channelId2 = tmp82.channelId;
+      }
+      tmp81 = channelId2;
+    }
+    items19[4] = isNavigatorPanelsBesideChannelList(tmp5Result6, obj15);
     items15[1] = isNavigatorPanelsBesideChannelList(GestureDetector, obj8);
     return ref3(Provider, obj6);
   }

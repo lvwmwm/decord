@@ -1,10 +1,10 @@
-// Module ID: 21170
-// Function ID: 21171
+// Module ID: 21192
+// Function ID: 21193
 // Name: LinkedGameOrganizationManagement
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 1509, 21171, 5924, 21164, 21173, 21165, 1114, 2771, 21166, 10995, 21167, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 1509, 21193, 5925, 21186, 21195, 21187, 1114, 2771, 21188, 10995, 21189, 2]
 // Exports: default
 
-// Module 21170 (LinkedGameOrganizationManagement)
+// Module 21192 (LinkedGameOrganizationManagement)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -56,7 +56,7 @@ export default function LinkedGameOrganizationManagement(arg0) {
   let obj = require("useNavigation");
   _require = obj.useNavigation();
   const id = guild.id;
-  const tmp5 = id(21171)(guild, gameOrganization);
+  const tmp5 = id(21193)(guild, gameOrganization);
   ({ roles, channelLinks } = tmp5);
   let tmp9Result6 = channelLinks.length > 0;
   let tmp9Result5 = roles.length > 0;
@@ -65,17 +65,17 @@ export default function LinkedGameOrganizationManagement(arg0) {
   const Stack = require("Stack/Stack").Stack;
   const obj3 = { gameOrganization, application, game, trailing: tmp9Result };
   tmp9Result = null;
-  const tmp10 = id(21164);
+  const tmp10 = id(21186);
   const tmp8 = closure_6;
   if (canUnlink) {
     const obj4 = { guildId: id, gameOrganization };
-    tmp9Result = tmp9(tmp4(21173), obj4);
+    tmp9Result = tmp9(tmp4(21195), obj4);
   }
   items = [closure_5(tmp10, obj3), , , ];
   let tmp9Result4 = tmp9Result5;
   if (tmp9Result4) {
     const obj5 = { title: intl.string(id(2771).WAlYvN), description: intl2.string(id(2771).YS7wFr), onPress: fn, children: closure_5(tmp4Result3, obj6) };
-    const tmp4Result = id(21165);
+    const tmp4Result = id(21187);
     intl = tmp2(1114).intl;
     intl2 = tmp2(1114).intl;
     fn = null;
@@ -88,7 +88,7 @@ export default function LinkedGameOrganizationManagement(arg0) {
           return hasOwnProperty(RolePillDefault, obj, role.id);
         })
     };
-    tmp4Result3 = id(21166);
+    tmp4Result3 = id(21188);
     tmp9Result4 = tmp9(tmp4Result, obj5);
   }
   items[1] = tmp9Result4;
@@ -101,8 +101,8 @@ export default function LinkedGameOrganizationManagement(arg0) {
   }
   items[2] = tmp9Result5;
   if (tmp9Result6) {
-    const obj8 = { title: intl3.string(id(2771)["/HzaEf"]), description: intl4.string(id(2771)["6w1vpt"]), onPress: fn2, children: closure_5(id(21167), obj9) };
-    const tmp4Result4 = id(21165);
+    const obj8 = { title: intl3.string(id(2771)["/HzaEf"]), description: intl4.string(id(2771)["6w1vpt"]), onPress: fn2, children: closure_5(id(21189), obj9) };
+    const tmp4Result4 = id(21187);
     intl3 = tmp2(1114).intl;
     intl4 = tmp2(1114).intl;
     fn2 = null;

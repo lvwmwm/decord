@@ -1,15 +1,15 @@
-// Module ID: 20615
-// Function ID: 20616
+// Module ID: 20638
+// Function ID: 20639
 // Name: VoicePanelStageAudienceButton
-// Dependencies: [19, 1191, 21, 5398, 12118, 20595, 6243, 6255, 6249, 20596, 20616, 1114, 4629, 20599, 6876, 6979, 1189, 2]
+// Dependencies: [19, 1191, 21, 5398, 12117, 20618, 6244, 6256, 6250, 20619, 20639, 1114, 4629, 20622, 6877, 6980, 1189, 2]
 // Exports: default
 
-// Module 20615 (VoicePanelStageAudienceButton)
-import NativeViewDefault from "NativeView" /* 6876 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12118 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20596 */;
-import CircleWithCutoutDefault from "CircleWithCutout" /* 20599 */;
-import openStageAudienceSheetDefault from "openStageAudienceSheet" /* 20616 */;
+// Module 20638 (VoicePanelStageAudienceButton)
+import NativeViewDefault from "NativeView" /* 6877 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12117 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20619 */;
+import CircleWithCutoutDefault from "CircleWithCutout" /* 20622 */;
+import openStageAudienceSheetDefault from "openStageAudienceSheet" /* 20639 */;
 import react from "react" /* 19 */;
 import BadgeConstants from "BadgeConstants" /* 1191 */;
 import Fragment from "Fragment" /* 21 */;
@@ -36,15 +36,15 @@ export default function StageAudienceButton(props) {
   const wrapperSpecs = props.wrapperSpecs;
   const channelId = react.useContext(VoicePanelStateContextDefault).channelId;
   const tmp3 = closure_8();
-  const obj = channelId(20595);
+  const obj = channelId(20618);
   const voicePanelButtonStyles = obj.useVoicePanelButtonStyles(wrapperSpecs);
-  const obj2 = channelId(6243);
+  const obj2 = channelId(6244);
   const canModerateRequestToSpeak = obj2.useCanModerateRequestToSpeak(channelId);
-  const useStageParticipantsCount = channelId(6255).useStageParticipantsCount;
+  const useStageParticipantsCount = channelId(6256).useStageParticipantsCount;
   let num = 0;
-  channelId(6255);
+  channelId(6256);
   if (canModerateRequestToSpeak) {
-    num = useStageParticipantsCount(channelId, channelId(6249).StageChannelParticipantNamedIndex.REQUESTED_TO_SPEAK_ONLY);
+    num = useStageParticipantsCount(channelId, channelId(6250).StageChannelParticipantNamedIndex.REQUESTED_TO_SPEAK_ONLY);
   }
   const element = {
     onPress() {
@@ -66,7 +66,7 @@ export default function StageAudienceButton(props) {
   items = [, , ];
   const obj4 = { fill: voicePanelButtonStyles.iconBg.backgroundColor, circleRadius: props.width / 2, cutoutRadius, enableCutout: num > 0, cutoutPositionInDegrees: 45, alignBadgeEdgeWithCircleEdge: true, badgeRadius, scaleToPixelDensity: true };
   items[0] = closure_4(CircleWithCutoutDefault, obj4);
-  const obj5 = { style: tmp3.iconContainer, children: closure_4(channelId(6979).GroupIcon, obj6) };
+  const obj5 = { style: tmp3.iconContainer, children: closure_4(channelId(6980).GroupIcon, obj6) };
   obj6 = { color: voicePanelButtonStyles.iconFill.color };
   const tmpResult3 = NativeViewDefault;
   items[1] = closure_4(tmpResult3, obj5);

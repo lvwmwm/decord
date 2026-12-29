@@ -1,24 +1,24 @@
-// Module ID: 18474
-// Function ID: 18475
+// Module ID: 18488
+// Function ID: 18489
 // Name: UserSettingsDesignSystemNavigator
-// Dependencies: [32, 19, 17, 21, 5398, 575, 8220, 5925, 8218, 7113, 7022, 7057, 12795, 16003, 6257, 5939, 7534, 7050, 5973, 18475, 8096, 5924, 7111, 7114, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 8220, 5926, 8218, 7114, 7023, 7058, 12871, 16055, 6258, 5940, 7535, 7051, 5974, 18489, 8096, 5925, 7112, 7115, 2]
 // Exports: default
 
-// Module 18474 (UserSettingsDesignSystemNavigator)
+// Module 18488 (UserSettingsDesignSystemNavigator)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import ButtonGroup2 from "ButtonGroup" /* 6257 */;
-import TableRow from "TableRow" /* 7022 */;
-import NavigatorHeader2 from "NavigatorHeader" /* 7050 */;
-import _mod7057 from "module_7057" /* 7057 */;
-import TableRowGroup2 from "TableRowGroup" /* 7113 */;
-import Navigator from "Navigator" /* 7534 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import ButtonGroup2 from "ButtonGroup" /* 6258 */;
+import TableRow from "TableRow" /* 7023 */;
+import NavigatorHeader2 from "NavigatorHeader" /* 7051 */;
+import _mod7058 from "module_7058" /* 7058 */;
+import TableRowGroup2 from "TableRowGroup" /* 7114 */;
+import Navigator from "Navigator" /* 7535 */;
 import ModalScreen2 from "ModalScreen" /* 8218 */;
 import ModalContent2 from "ModalContent" /* 8220 */;
-import ModalFooter2 from "ModalFooter" /* 12795 */;
-import ModalDisclaimer from "ModalDisclaimer" /* 16003 */;
+import ModalFooter2 from "ModalFooter" /* 12871 */;
+import ModalDisclaimer from "ModalDisclaimer" /* 16055 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -74,7 +74,7 @@ function HomeScreen(navigation) {
       return closure_1_7(navigation(dependencyMap[10]).TableRow, obj, screen);
     })
   };
-  TableRowGroup = navigation(7113).TableRowGroup;
+  TableRowGroup = navigation(7114).TableRowGroup;
   return closure_7(ModalScreen, obj);
 }
 function SimpleScreen(arg0) {
@@ -88,7 +88,7 @@ function SimpleScreen(arg0) {
 function FullscreenScreen() {
   let obj3;
   const tmp = closure_9();
-  const obj = _mod7057;
+  const obj = _mod7058;
   const headerHeight = obj.useHeaderHeight();
   const obj2 = { children: metroImportDefault(metroRequire, obj3) };
   obj3 = { style: items, children: metroImportDefault(DemoScreen, obj4) };
@@ -343,7 +343,7 @@ export default function UserSettingsDesignSystemNavigator() {
   [first1, tmp7] = react.useState("center");
   let obj = { children: closure_8(Stack, obj2) };
   obj2 = { spacing: first1(575).space.PX_16, style: tmp.container, children: items };
-  Stack = value(5924).Stack;
+  Stack = value(5925).Stack;
   const obj3 = {
     title: "Gradient",
     value,
@@ -354,11 +354,11 @@ export default function UserSettingsDesignSystemNavigator() {
       return closure_1_7(first(dependencyMap[23]).TableRadioRow, { label: label.label, value }, value);
     })
   };
-  const TableRadioGroup = value(7111).TableRadioGroup;
+  const TableRadioGroup = value(7112).TableRadioGroup;
   items = [closure_7(TableRadioGroup, obj3), , ];
   obj4 = { title: "Title alignment", value: first1, onChange: tmp7, hasIcons: false, children: items1 };
-  const TableRadioGroup2 = value(7111).TableRadioGroup;
-  items1 = [closure_7(value(7114).TableRadioRow, { label: "Center", value: "center" }), closure_7(value(7114).TableRadioRow, { label: "Left", value: "left" })];
+  const TableRadioGroup2 = value(7112).TableRadioGroup;
+  items1 = [closure_7(value(7115).TableRadioRow, { label: "Center", value: "center" }), closure_7(value(7115).TableRadioRow, { label: "Left", value: "left" })];
   items[1] = closure_8(TableRadioGroup2, obj4);
   const obj5 = {
     onPress: function openNavigator() {
@@ -374,6 +374,6 @@ export default function UserSettingsDesignSystemNavigator() {
     },
     text: "Show Navigator"
   };
-  items[2] = closure_7(value(5939).Button, obj5);
+  items[2] = closure_7(value(5940).Button, obj5);
   return closure_7(closure_5, obj);
 };

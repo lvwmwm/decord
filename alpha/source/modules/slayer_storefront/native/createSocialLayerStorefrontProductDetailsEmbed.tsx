@@ -1,31 +1,31 @@
-// Module ID: 15366
-// Function ID: 15367
+// Module ID: 15420
+// Function ID: 15421
 // Name: createSocialLayerStorefrontProductDetailsEmbed
-// Dependencies: [17, 2174, 8029, 8989, 502, 1392, 6794, 6037, 13436, 1394, 8621, 1114, 14052, 7924, 7919, 4369, 15364, 12357, 2183, 7928, 8961, 15365, 8979, 8977, 12358, 2]
+// Dependencies: [17, 2174, 8029, 8989, 502, 1392, 6795, 6038, 13506, 1394, 8621, 1114, 14120, 7925, 7920, 4369, 15418, 12433, 2183, 7929, 8961, 15419, 8979, 8977, 12434, 2]
 // Exports: createSocialLayerStorefrontProductDetailsEmbed
 
-// Module 15366 (createSocialLayerStorefrontProductDetailsEmbed)
+// Module 15420 (createSocialLayerStorefrontProductDetailsEmbed)
 import react_native from "react-native" /* 17 */;
 import intl6 from "intl" /* 1114 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
-import Constants from "Constants" /* 6037 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7919 */;
-import StorefrontUtils from "StorefrontUtils" /* 7924 */;
-import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7928 */;
+import Constants from "Constants" /* 6038 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7920 */;
+import StorefrontUtils from "StorefrontUtils" /* 7925 */;
+import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7929 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8621 */;
-import socialLayerStorefrontEmbedPrice2 from "socialLayerStorefrontEmbedPrice" /* 12357 */;
-import SocialLayerStorefrontMobileEmbedExperiment from "SocialLayerStorefrontMobileEmbedExperiment" /* 12358 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 13436 */;
-import isSocialLayerApplicationDefault from "isSocialLayerApplication" /* 14052 */;
-import getSocialLayerStorefrontSkuEmbedDetails from "getSocialLayerStorefrontSkuEmbedDetails" /* 15364 */;
-import socialLayerStorefrontEmbedColors from "socialLayerStorefrontEmbedColors" /* 15365 */;
+import socialLayerStorefrontEmbedPrice2 from "socialLayerStorefrontEmbedPrice" /* 12433 */;
+import SocialLayerStorefrontMobileEmbedExperiment from "SocialLayerStorefrontMobileEmbedExperiment" /* 12434 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 13506 */;
+import isSocialLayerApplicationDefault from "isSocialLayerApplication" /* 14120 */;
+import getSocialLayerStorefrontSkuEmbedDetails from "getSocialLayerStorefrontSkuEmbedDetails" /* 15418 */;
+import socialLayerStorefrontEmbedColors from "socialLayerStorefrontEmbedColors" /* 15419 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import UserProfileStore from "UserProfileStore" /* 8029 */;
 import WishlistStore from "WishlistStore" /* 8989 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1392 */;
-import SKUStore from "SKUStore" /* 6794 */;
+import SKUStore from "SKUStore" /* 6795 */;
 import size from "module_2" /* 2 */;
 
 const Image = react_native.Image;

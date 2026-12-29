@@ -1,7 +1,7 @@
 // Module ID: 10297
 // Function ID: 10298
 // Name: BetaTag
-// Dependencies: [19, 17, 6207, 21, 5398, 575, 5952, 1091, 5925, 1114, 2]
+// Dependencies: [19, 17, 6208, 21, 5398, 575, 5953, 1091, 5926, 1114, 2]
 // Exports: default
 
 // Module 10297 (BetaTag)
@@ -10,9 +10,9 @@ import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl3 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import ColorConstants from "ColorConstants" /* 6207 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import ColorConstants from "ColorConstants" /* 6208 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

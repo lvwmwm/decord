@@ -1,12 +1,12 @@
-// Module ID: 6101
-// Function ID: 6102
+// Module ID: 6102
+// Function ID: 6103
 // Name: VideoStreamStats
-// Dependencies: [5804, 1071, 5246, 5606, 2]
+// Dependencies: [5805, 1071, 5246, 5607, 2]
 
-// Module 6101 (VideoStreamStats)
+// Module 6102 (VideoStreamStats)
 import Constants from "Constants" /* 1071 */;
-import TimeUtils from "TimeUtils" /* 5606 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5804 */;
+import TimeUtils from "TimeUtils" /* 5607 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5805 */;
 import size from "module_2" /* 2 */;
 
 const StreamLayouts = Constants.StreamLayouts;

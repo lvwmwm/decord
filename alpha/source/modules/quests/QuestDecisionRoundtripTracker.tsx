@@ -1,17 +1,17 @@
 // Module ID: 10042
 // Function ID: 10043
 // Name: QuestDecisionRoundtripTracker
-// Dependencies: [9933, 5739, 1071, 6278, 9916, 6235, 1259, 9955, 10043, 2]
+// Dependencies: [9933, 5740, 1071, 6279, 9916, 6236, 1259, 9955, 10043, 2]
 
 // Module 10042 (QuestDecisionRoundtripTracker)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import NetStats from "NetStats" /* 6235 */;
-import AdCreativeType from "AdCreativeType" /* 6278 */;
+import NetStats from "NetStats" /* 6236 */;
+import AdCreativeType from "AdCreativeType" /* 6279 */;
 import AdDecisionUtils from "AdDecisionUtils" /* 9916 */;
 import getDeviceMetadataDefault from "getDeviceMetadata" /* 9955 */;
 import AdDeliveryStore from "AdDeliveryStore" /* 9933 */;
-import NetworkStore from "NetworkStore" /* 5739 */;
+import NetworkStore from "NetworkStore" /* 5740 */;
 import size from "module_2" /* 2 */;
 
 function trackRoundtrip(apiResponseTimestamp, transition_case, fetched_at) {

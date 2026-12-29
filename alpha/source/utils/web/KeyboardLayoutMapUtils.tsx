@@ -1,13 +1,13 @@
-// Module ID: 16556
-// Function ID: 16557
+// Module ID: 16607
+// Function ID: 16608
 // Name: KeyboardLayoutMapUtils
-// Dependencies: [32, 5, 1365, 9985, 3, 1383, 16555, 510, 2]
+// Dependencies: [32, 5, 1365, 9985, 3, 1383, 16606, 510, 2]
 // Exports: __DEV_overrideLayoutMapKey, getKeyboardEventShapeFromAny, getKeyboardEventShapeFromKey, getKeyboardEventShapeFromKeycode, getLayoutMap, initializeKeyboardMapper, resetKeyboardMapper
 
-// Module 16556 (KeyboardLayoutMapUtils)
+// Module 16607 (KeyboardLayoutMapUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage2 from "Storage" /* 510 */;
-import keyCodeDefault from "keyCode" /* 16555 */;
+import keyCodeDefault from "keyCode" /* 16606 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1365 */;
@@ -23,7 +23,7 @@ let WindowsKeyToCode;
 function createKeyboardMapper() {
   return obj(...arguments);
 }
-const f114209 = (item) => {
+const f114477 = (item) => {
   let tmp;
   [tmp, obj] = item;
   const items = [tmp, ];
@@ -389,8 +389,8 @@ class DiscordKeyboardLayoutMap {
     }
     obj = Object.create(new.target.prototype);
     const entries = Object.entries(tmp);
-    obj.map = new Map(entries.map(f114209));
-    new Map(entries.map(f114209));
+    obj.map = new Map(entries.map(f114477));
+    new Map(entries.map(f114477));
     return obj;
   }
   get(arg0) {
@@ -430,7 +430,7 @@ Object.defineProperty(DiscordKeyboardLayoutMap.prototype, "size", {
 });
 obj = Object.create(DiscordKeyboardLayoutMap.prototype);
 let entries = Object.entries(frozen);
-let map = new Map(entries.map(f114209));
+let map = new Map(entries.map(f114477));
 obj.map = map;
 let c15 = "keyboard-layout-map";
 class BaseKeyboardMapper {

@@ -1,19 +1,19 @@
-// Module ID: 21381
-// Function ID: 21382
+// Module ID: 21403
+// Function ID: 21404
 // Name: MediaPostEmbedManager
-// Dependencies: [5303, 502, 5311, 12274, 1071, 1093, 6016, 1410, 13044, 7785, 20813, 2]
+// Dependencies: [5303, 502, 5311, 12352, 1071, 1093, 6017, 1410, 13116, 7786, 20836, 2]
 
-// Module 21381 (MediaPostEmbedManager)
+// Module 21403 (MediaPostEmbedManager)
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
-import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 6016 */;
-import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 12274 */;
-import MediaChannelActionCreators from "MediaChannelActionCreators" /* 13044 */;
-import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20813 */;
+import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 6017 */;
+import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 12352 */;
+import MediaChannelActionCreators from "MediaChannelActionCreators" /* 13116 */;
+import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20836 */;
 import GatedChannelStore from "GatedChannelStore" /* 5303 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 
 let first_message, id, isMember;

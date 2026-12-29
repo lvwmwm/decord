@@ -1,26 +1,26 @@
-// Module ID: 18861
-// Function ID: 18862
+// Module ID: 18875
+// Function ID: 18876
 // Name: RedesignCategory
-// Dependencies: [19, 17, 9997, 7784, 6265, 5962, 21, 5398, 575, 1383, 5925, 14252, 7031, 13430, 12457, 10881, 504, 6022, 14293, 18862, 18863, 7780, 1114, 7874, 12458, 7145, 2]
+// Dependencies: [19, 17, 9997, 7785, 6266, 5963, 21, 5398, 575, 1383, 5926, 14320, 7032, 13500, 12533, 10881, 504, 6023, 14357, 18876, 18877, 7781, 1114, 7875, 12534, 7146, 2]
 // Exports: CategoryChannel, RecentlyActiveCategory, SuggestedCategory, useCategoryPressEvents
 
-// Module 18861 (RedesignCategory)
+// Module 18875 (RedesignCategory)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import useChannelNameDefault from "useChannelName" /* 6022 */;
-import CircleXIcon from "CircleXIcon" /* 7145 */;
-import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7780 */;
-import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7874 */;
-import useFavoritesGuildCategoryAddActionDefault from "useFavoritesGuildCategoryAddAction" /* 14293 */;
-import useFavoritesGuildCategoryFullNoticeDefault from "useFavoritesGuildCategoryFullNotice" /* 18862 */;
-import useFavoritesGuildCategoryLongPressDefault from "useFavoritesGuildCategoryLongPress" /* 18863 */;
+import useChannelNameDefault from "useChannelName" /* 6023 */;
+import CircleXIcon from "CircleXIcon" /* 7146 */;
+import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7781 */;
+import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7875 */;
+import useFavoritesGuildCategoryAddActionDefault from "useFavoritesGuildCategoryAddAction" /* 14357 */;
+import useFavoritesGuildCategoryFullNoticeDefault from "useFavoritesGuildCategoryFullNotice" /* 18876 */;
+import useFavoritesGuildCategoryLongPressDefault from "useFavoritesGuildCategoryLongPress" /* 18877 */;
 import react from "react" /* 19 */;
 import RecentlyActiveCollapseStore from "RecentlyActiveCollapseStore" /* 9997 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7784 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5962 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7785 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5963 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -71,7 +71,7 @@ function renderCategoryItem(muted) {
   const tmp3 = marginBottom;
   if (typeof name === "string") {
     let str = "text-subtle";
-    const Text = trailingAction(5925).Text;
+    const Text = trailingAction(5926).Text;
     const tmp33 = closure_12;
     if (flag) {
       str = "text-muted";
@@ -89,14 +89,14 @@ function renderCategoryItem(muted) {
     Icon = trailingAction.Icon;
   }
   if (Icon == null) {
-    Icon = trailingAction(14252).PlusMediumIcon;
+    Icon = trailingAction(14320).PlusMediumIcon;
   }
   let tmp11Result = null;
   if (null != trailingAction) {
     const obj4 = { style: styles.endAlignedWrapper, children: closure_12(PressableOpacity, obj6) };
     ({ label: obj5.accessibilityLabel, perform: obj5.onPress } = trailingAction);
     obj6 = { accessibilityRole: "button", accessibilityLabel: null, onPress: null, hitSlop, androidRippleConfig, children: closure_12(Icon, obj7) };
-    PressableOpacity = trailingAction(7031).PressableOpacity;
+    PressableOpacity = trailingAction(7032).PressableOpacity;
     const colors = tmp(575).colors;
     obj7 = { accessible: false, size: "xxs", color: flag ? colors.ICON_MUTED : colors.TEXT_SUBTLE };
     tmp11Result = tmp11(View, obj4);
@@ -150,7 +150,7 @@ function renderCategoryItem(muted) {
   }
   const obj25 = { accessibilityRole: "header", accessibilityState, accessibilityActions: tmp30, onAccessibilityAction: handleAccessibilityAction, onPress, onLongPress, style: items, children: tmp16Result };
   tmp30 = undefined;
-  const PressableHighlight = trailingAction(7031).PressableHighlight;
+  const PressableHighlight = trailingAction(7032).PressableHighlight;
   const tmp29 = closure_12;
   if (items2.length > 0) {
     tmp30 = items2;
@@ -279,13 +279,13 @@ export function CategoryChannel(channel) {
   if (null != tmp10) {
     const obj4 = { variant: "body-xs/medium", color: "text-muted", accessibilityLabel: null, children: null };
     ({ tooltip: obj3.accessibilityLabel, label: obj3.children } = tmp10);
-    tmp13 = closure_12(tmp2(5925).Text, obj4);
+    tmp13 = closure_12(tmp2(5926).Text, obj4);
   }
   const collapsed2 = obj2.collapsed;
   const merged = Object.assign(obj2, Object.assign({ collapsed: 0 }));
   const muted2 = merged.muted;
   const colors = nativeDefault.colors;
-  const obj7 = { icon: closure_12(channel(13430).ChevronSmallDownIcon, { size: "xxs", color: tmp16, style: tmp17 }), accessibilityState: { expanded: !collapsed2 } };
+  const obj7 = { icon: closure_12(channel(13500).ChevronSmallDownIcon, { size: "xxs", color: tmp16, style: tmp17 }), accessibilityState: { expanded: !collapsed2 } };
   tmp16 = muted2 ? colors.ICON_MUTED : colors.TEXT_SUBTLE;
   tmp17 = collapsed2 ? obj2 : obj3;
   const merged1 = Object.assign(merged);
@@ -313,7 +313,7 @@ export function RecentlyActiveCategory(guildId) {
   const merged = Object.assign(obj2, Object.assign({ collapsed: 0 }));
   const muted = merged.muted;
   const colors = stateFromStores(575).colors;
-  obj3 = { icon: closure_12(guildId(13430).ChevronSmallDownIcon, { size: "xxs", color: tmp7, style: tmp8 }), accessibilityState: { expanded: !collapsed } };
+  obj3 = { icon: closure_12(guildId(13500).ChevronSmallDownIcon, { size: "xxs", color: tmp7, style: tmp8 }), accessibilityState: { expanded: !collapsed } };
   tmp7 = muted ? colors.ICON_MUTED : colors.TEXT_SUBTLE;
   tmp8 = collapsed ? obj2 : obj3;
   const merged1 = Object.assign(merged);

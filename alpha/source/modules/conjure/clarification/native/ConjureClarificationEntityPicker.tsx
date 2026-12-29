@@ -1,22 +1,22 @@
-// Module ID: 19799
-// Function ID: 19800
+// Module ID: 19836
+// Function ID: 19837
 // Name: ConjureClarificationEntityPicker
-// Dependencies: [19, 5329, 5262, 5330, 21, 18969, 7113, 7022, 19639, 6873, 5834, 11333, 19656, 19800, 11165, 19801, 504, 7905, 11060, 1114, 4499, 11260, 2]
+// Dependencies: [19, 5329, 5262, 5330, 21, 18985, 7114, 7023, 19673, 6874, 5835, 11332, 19688, 19837, 11165, 19838, 504, 7906, 11060, 1114, 4499, 11259, 2]
 // Exports: default
 
-// Module 19799 (ConjureClarificationEntityPicker)
+// Module 19836 (ConjureClarificationEntityPicker)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5834 */;
-import TableRow2 from "TableRow" /* 7022 */;
-import TableRowGroup2 from "TableRowGroup" /* 7113 */;
-import ConjureUtils from "ConjureUtils" /* 7905 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
+import TableRow2 from "TableRow" /* 7023 */;
+import TableRowGroup2 from "TableRowGroup" /* 7114 */;
+import ConjureUtils from "ConjureUtils" /* 7906 */;
 import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11060 */;
-import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 11260 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11333 */;
-import ConjureClarification from "ConjureClarification" /* 19639 */;
-import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19656 */;
+import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 11259 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11332 */;
+import ConjureClarification from "ConjureClarification" /* 19673 */;
+import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19688 */;
 import react from "react" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -91,7 +91,7 @@ function ProjectPicker(arg0) {
       name = first.name;
     }
     if (name == null) {
-      const tmp4Result = tmp4(19639);
+      const tmp4Result = tmp4(19673);
       name = tmp4Result.clarificationPickerPlaceholder("project", false);
     }
     let obj = { hasIcons: false, children: null };

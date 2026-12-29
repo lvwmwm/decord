@@ -1,35 +1,35 @@
-// Module ID: 12449
-// Function ID: 12450
+// Module ID: 12525
+// Function ID: 12526
 // Name: CustomizeCommunity
-// Dependencies: [19, 17, 6283, 5262, 5577, 5767, 7634, 7635, 1071, 1395, 6266, 21, 5398, 575, 6010, 5420, 6214, 504, 6121, 12450, 12451, 1189, 1114, 5925, 7640, 7793, 7832, 7861, 1637, 12452, 7633, 7777, 7639, 7798, 1419, 1258, 5916, 1662, 5951, 12453, 5834, 7803, 2128, 7031, 7830, 7794, 2]
+// Dependencies: [19, 17, 6284, 5262, 5577, 5768, 7635, 7636, 1071, 1395, 6267, 21, 5398, 575, 6011, 5420, 6215, 504, 6122, 12526, 12527, 1189, 1114, 5926, 7641, 7794, 7833, 7862, 1637, 12528, 7634, 7778, 7640, 7799, 1419, 1258, 5917, 1662, 5952, 12529, 5835, 7804, 2128, 7032, 7831, 7795, 2]
 // Exports: default
 
-// Module 12449 (CustomizeCommunity)
+// Module 12525 (CustomizeCommunity)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1395 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import useThemeDefault from "useTheme" /* 6214 */;
-import ReadStateConstants from "ReadStateConstants" /* 6266 */;
-import GuildOnboardingPromptsActionCreators from "GuildOnboardingPromptsActionCreators" /* 7633 */;
-import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7640 */;
-import EmojiDefault from "Emoji" /* 7798 */;
-import ConnectionCardDefault from "ConnectionCard" /* 7832 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import useThemeDefault from "useTheme" /* 6215 */;
+import ReadStateConstants from "ReadStateConstants" /* 6267 */;
+import GuildOnboardingPromptsActionCreators from "GuildOnboardingPromptsActionCreators" /* 7634 */;
+import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7641 */;
+import EmojiDefault from "Emoji" /* 7799 */;
+import ConnectionCardDefault from "ConnectionCard" /* 7833 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import EmojiStore from "EmojiStore" /* 6283 */;
+import EmojiStore from "EmojiStore" /* 6284 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7634 */;
-import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7635 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7635 */;
+import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7636 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
-import TextStyles from "TextStyles" /* 6010 */;
+import TextStyles from "TextStyles" /* 6011 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -74,7 +74,7 @@ function EmptyCustomizeCommunity(setTab) {
   const tmp4 = importDefault;
   importDefault = obj2.useStateFromStores(items, () => guildId.getGuildId());
   const obj3 = { style: tmp.emptyContainer, children: items1 };
-  const obj4 = { style: tmp.emptyContainerImage, source: tmp4(isThemeDarkResult ? 12450 : 12451) };
+  const obj4 = { style: tmp.emptyContainerImage, source: tmp4(isThemeDarkResult ? 12526 : 12527) };
   const tmp9 = FastImageDefault;
   items1 = [closure_15(tmp9, obj4), , ];
   const obj5 = { style: tmp.emptyContainerHeader, children: intl.string(setTab(1114).t.leKHQz) };
@@ -82,7 +82,7 @@ function EmptyCustomizeCommunity(setTab) {
   intl = tmp2(1114).intl;
   items1[1] = closure_15(LegacyText, obj5);
   const obj6 = { variant: "body-sm/medium", color: "text-subtle", children: intl2.format(setTab(1114).t["jH+ktB"], obj7) };
-  const Text = tmp2(5925).Text;
+  const Text = tmp2(5926).Text;
   intl2 = tmp2(1114).intl;
   obj7 = {
     onBrowseChannels() {
@@ -193,11 +193,11 @@ function ConnectionsPrompt(guildId) {
   if (0 !== stateFromStores.length) {
     const obj2 = { style: tmp.connectionsPromptContainer, children: items1 };
     const obj3 = { style: tmp.connectionsTitle, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl.string(guildId(1114).t.eDVMrA) };
-    const Text = tmp2(5925).Text;
+    const Text = tmp2(5926).Text;
     intl = tmp2(1114).intl;
     items1 = [closure_15(Text, obj3), , ];
     const obj4 = { variant: "body-xs/medium", color: "text-muted", children: intl2.string(guildId(1114).t.BozOXu) };
-    const Text2 = tmp2(5925).Text;
+    const Text2 = tmp2(5926).Text;
     intl2 = tmp2(1114).intl;
     items1[1] = closure_15(Text2, obj4);
     const obj5 = {
@@ -284,7 +284,7 @@ function DropdownOption(option) {
   }
   items1 = [tmp10Result, ];
   const obj12 = { variant: "body-md/semibold", children: option.title };
-  items1[1] = closure_15(tmp2(5925).Text, obj12);
+  items1[1] = closure_15(tmp2(5926).Text, obj12);
   return tmp8(closure_4, obj2);
 }
 function DropdownPrompt(guildId) {
@@ -386,7 +386,7 @@ function DropdownPrompt(guildId) {
       canBeNew: !_prompt.isNew,
       returnToCustomize: true
     };
-    obj.openLazy(asyncRequire(7803, dependencyMap.paths), "DropdownOptions", obj2);
+    obj.openLazy(asyncRequire(7804, dependencyMap.paths), "DropdownOptions", obj2);
   }, items3);
   let obj3 = { style: items4, children: items5 };
   items4 = [tmp.promptContainer, animatedStyle];
@@ -607,7 +607,7 @@ export default function CustomizeCommunity(guildId) {
     }
     return prop;
   });
-  const tmp7 = stateFromStores(12452)(guildId);
+  const tmp7 = stateFromStores(12528)(guildId);
   ({ newOnboardingPrompts, onboardingPromptsWithNewAnswers, onboardingPrompts } = tmp7);
   const items2 = [guildId, stateFromStores, stateFromStores1];
   ({ onboardingPromptsRaw, newAnswersCount } = tmp7);
@@ -653,7 +653,7 @@ export default function CustomizeCommunity(guildId) {
     if (tmp24Result) {
       const obj8 = { children: items5 };
       const obj9 = { style: tmp.sheetTitle, variant: "body-md/medium", color: "mobile-text-heading-primary", children: intl.format(tmp4(1114).t.iB5Gqe, obj10) };
-      const Text = tmp4(5925).Text;
+      const Text = tmp4(5926).Text;
       intl = tmp4(1114).intl;
       obj10 = { count: newOnboardingPrompts.length + newAnswersCount };
       items5 = [closure_15(Text, obj9), newOnboardingPrompts.map(callback), onboardingPromptsWithNewAnswers.map(callback), ];
@@ -666,11 +666,11 @@ export default function CustomizeCommunity(guildId) {
     if (tmp24Result3) {
       const obj12 = { children: items7 };
       const obj13 = { style: tmp.sheetTitle, variant: "body-md/medium", color: "mobile-text-heading-primary", children: intl2.string(tmp4(1114).t.BGkaer) };
-      const Text2 = tmp4(5925).Text;
+      const Text2 = tmp4(5926).Text;
       intl2 = tmp4(1114).intl;
       items7 = [closure_15(Text2, obj13), , ];
       const obj14 = { variant: "body-xs/medium", color: "text-muted", children: intl3.string(tmp4(1114).t.r6Vm8T) };
-      const Text3 = tmp4(5925).Text;
+      const Text3 = tmp4(5926).Text;
       intl3 = tmp4(1114).intl;
       items7[1] = closure_15(Text3, obj14);
       items7[2] = onboardingPrompts.map(callback);

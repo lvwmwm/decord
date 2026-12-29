@@ -1,7 +1,7 @@
 // Module ID: 8729
 // Function ID: 8730
 // Name: StageRaiseHandSystemMessage
-// Dependencies: [6245, 5250, 5330, 1071, 1114, 2198, 8647, 11, 6015, 8649, 8651, 2]
+// Dependencies: [6246, 5250, 5330, 1071, 1114, 2198, 8647, 11, 6016, 8649, 8651, 2]
 // Exports: createStageRaiseHandSystemMessage
 
 // Module 8729 (StageRaiseHandSystemMessage)
@@ -10,7 +10,7 @@ import intl5 from "intl" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8647 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8649 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6245 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6246 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import Constants from "Constants" /* 1071 */;
@@ -61,7 +61,7 @@ export function createStageRaiseHandSystemMessage(message) {
     if (participant != null) {
       rtsState = participant.rtsState;
     }
-    canResult = rtsState === tmp(6015).RequestToSpeakStates.REQUESTED_TO_SPEAK;
+    canResult = rtsState === tmp(6016).RequestToSpeakStates.REQUESTED_TO_SPEAK;
   }
   if (canResult) {
     canResult = toISOStringResult === toISOStringResult1;

@@ -1,17 +1,17 @@
-// Module ID: 18396
-// Function ID: 18397
+// Module ID: 18410
+// Function ID: 18411
 // Name: DevToolsDisplayNameEffectsBenchmarkScreen
-// Dependencies: [32, 19, 17, 1392, 1401, 21, 1403, 10677, 1114, 10673, 3491, 5398, 575, 5924, 5925, 5939, 10670, 10671, 504, 18397, 7113, 7022, 12978, 6714, 2]
+// Dependencies: [32, 19, 17, 1392, 1401, 21, 1403, 10677, 1114, 10673, 3491, 5398, 575, 5925, 5926, 5940, 10670, 10671, 504, 18411, 7114, 7023, 13050, 6715, 2]
 // Exports: default
 
-// Module 18396 (DevToolsDisplayNameEffectsBenchmarkScreen)
+// Module 18410 (DevToolsDisplayNameEffectsBenchmarkScreen)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1401 */;
 import DisplayNameEffect from "DisplayNameEffect" /* 1403 */;
 import _modDef3491 from "module_3491" /* 3491 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10670 */;
 import types from "types" /* 10671 */;
 import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10673 */;

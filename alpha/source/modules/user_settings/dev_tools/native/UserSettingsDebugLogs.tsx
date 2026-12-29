@@ -1,18 +1,18 @@
-// Module ID: 18215
-// Function ID: 18216
+// Module ID: 18229
+// Function ID: 18230
 // Name: UserSettingsDebugLogs
-// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 7156, 1637, 6116, 510, 7, 5925, 7586, 17549, 1114, 18216, 5834, 18217, 7792, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 7157, 1637, 6117, 510, 7, 5926, 7587, 17597, 1114, 18230, 5835, 18231, 7793, 2]
 // Exports: default
 
-// Module 18215 (UserSettingsDebugLogs)
+// Module 18229 (UserSettingsDebugLogs)
 import LogAggregator from "LogAggregator" /* 7 */;
 import Storage2 from "Storage" /* 510 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import InputTypes from "InputTypes" /* 7156 */;
-import UserSettingsDebugLogsActionSheet from "UserSettingsDebugLogsActionSheet" /* 18216 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
+import InputTypes from "InputTypes" /* 7157 */;
+import UserSettingsDebugLogsActionSheet from "UserSettingsDebugLogsActionSheet" /* 18230 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -173,9 +173,9 @@ export default function UserSettingsDebugLogs() {
     items[2] = str;
     items1 = [metroImportDefault(Text, obj2), ];
     const obj3 = { style: closure_0.code, variant: "body-sm/normal", children: items2 };
-    const Text2 = tmp4(5925).Text;
+    const Text2 = tmp4(5926).Text;
     const obj4 = { style: closure_0.code, variant: "body-sm/normal", color: "text-brand", children: "[" + item.category + "]: " };
-    const Text3 = tmp4(5925).Text;
+    const Text3 = tmp4(5926).Text;
     items2 = [metroImportAll(Text3, obj4), item.message];
     items1[1] = metroImportDefault(Text2, obj3);
     return metroImportDefault(tmp2, obj, index);

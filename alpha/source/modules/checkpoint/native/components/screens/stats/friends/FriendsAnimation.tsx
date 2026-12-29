@@ -1,17 +1,17 @@
-// Module ID: 13406
-// Function ID: 13407
+// Module ID: 13478
+// Function ID: 13479
 // Name: FriendsAnimation
-// Dependencies: [17, 1392, 6338, 21, 1363, 5398, 1419, 504, 1503, 5598, 5507, 2]
+// Dependencies: [17, 1392, 6339, 21, 1363, 5398, 1419, 504, 1503, 5599, 5507, 2]
 // Exports: default
 
-// Module 13406 (FriendsAnimation)
+// Module 13478 (FriendsAnimation)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
-import UserUtils from "UserUtils" /* 5598 */;
-import CheckpointConstants from "CheckpointConstants" /* 6338 */;
+import UserUtils from "UserUtils" /* 5599 */;
+import CheckpointConstants from "CheckpointConstants" /* 6339 */;
 import UserStore from "UserStore" /* 1392 */;
 import PlatformUtils from "utils/PlatformUtils" /* 1363 */;
 import createStyles from "createStyles" /* 5398 */;

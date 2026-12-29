@@ -1,9 +1,9 @@
-// Module ID: 5826
-// Function ID: 5827
+// Module ID: 5827
+// Function ID: 5828
 // Name: AuthInviteStore
 // Dependencies: [5271, 504, 572, 2]
 
-// Module 5826 (AuthInviteStore)
+// Module 5827 (AuthInviteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;

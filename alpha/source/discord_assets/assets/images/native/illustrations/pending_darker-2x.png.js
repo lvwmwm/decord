@@ -1,8 +1,8 @@
-// Module ID: 20245
-// Function ID: 20246
+// Module ID: 20270
+// Function ID: 20271
 // Dependencies: [2]
 
-// Module 20245
+// Module 20270
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/illustrations/pending_darker-2x.png.js");

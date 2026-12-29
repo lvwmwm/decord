@@ -1,10 +1,10 @@
-// Module ID: 15304
-// Function ID: 15305
+// Module ID: 15358
+// Function ID: 15359
 // Name: CollectiblesProductOptionTile
 // Dependencies: [19, 1392, 21, 504, 2183, 8922, 8537, 8918, 2]
 // Exports: CollectiblesProductOptionTile
 
-// Module 15304 (CollectiblesProductOptionTile)
+// Module 15358 (CollectiblesProductOptionTile)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;

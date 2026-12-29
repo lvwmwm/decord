@@ -1,12 +1,12 @@
-// Module ID: 7835
-// Function ID: 7836
+// Module ID: 7836
+// Function ID: 7837
 // Name: ApplicationActionCreators
-// Dependencies: [5, 7836, 2151, 2174, 1071, 572, 1289, 504, 2]
+// Dependencies: [5, 7837, 2151, 2174, 1071, 572, 1289, 504, 2]
 // Exports: useApplication, useApplicationWithLoggedOutContext
 
-// Module 7835 (ApplicationActionCreators)
+// Module 7836 (ApplicationActionCreators)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7836 */;
+import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7837 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import Constants from "Constants" /* 1071 */;
@@ -20,7 +20,7 @@ let _require, c0, c1, c4, c5, c9, closure_3, constants;
 let QueryIds;
 let metroImportAll;
 let metroImportDefault;
-const f131070 = async function(arg0, value) {
+const f131365 = async function(arg0, value) {
   let closure_0;
   let closure_5;
   let obj5;
@@ -339,7 +339,7 @@ let obj = function _fetchApplication() {
               closure_3 = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {
@@ -836,7 +836,7 @@ class OpportunisticApplicationQueue {
     obj.isDispatchingOwnFetch = false;
     obj.sessionGeneration = 0;
     new Set();
-    obj.sendBatch = _asyncToGenerator(f131070);
+    obj.sendBatch = _asyncToGenerator(f131365);
     return obj;
   }
   isNotFound(application_id) {
@@ -1048,7 +1048,7 @@ const set1 = new Set();
 obj3.otherFetchIds = set1;
 obj3.isDispatchingOwnFetch = false;
 obj3.sessionGeneration = 0;
-obj3.sendBatch = _asyncToGenerator(f131070);
+obj3.sendBatch = _asyncToGenerator(f131365);
 let Dispatcher = Dispatcher_mod;
 const subscription = Dispatcher.subscribe("APPLICATION_FETCH", (applicationId) => {
   const items = [applicationId.applicationId];

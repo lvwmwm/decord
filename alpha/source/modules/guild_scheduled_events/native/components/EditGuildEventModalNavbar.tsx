@@ -1,7 +1,7 @@
 // Module ID: 9361
 // Function ID: 9362
 // Name: EditGuildEventModalNavbar
-// Dependencies: [32, 19, 17, 21, 5398, 9356, 1258, 7790, 5925, 1114, 8096, 8097, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 9356, 1258, 7791, 5926, 1114, 8096, 8097, 2]
 // Exports: default
 
 // Module 9361 (EditGuildEventModalNavbar)
@@ -49,10 +49,10 @@ export default function EditGuildEventModalNavbar(screen) {
   const obj = { top: true, style: tmp.header, children: items1 };
   const obj2 = { style: tmp.buttonContainer };
   _slicedToArray(items, 2);
-  const SafeAreaPaddingView = tmp2(7790).SafeAreaPaddingView;
+  const SafeAreaPaddingView = tmp2(7791).SafeAreaPaddingView;
   items1 = [hasOwnProperty(View, obj2), , ];
   const obj3 = { style: tmp.headerTitle, variant: "body-sm/medium", color: "text-default", children: intl.format(intl3.t["42HaFY"], { step: tmp6, total: tmp7 }) };
-  const Text = tmp2(5925).Text;
+  const Text = tmp2(5926).Text;
   intl = tmp2(1114).intl;
   items1[1] = hasOwnProperty(Text, obj3);
   const obj4 = { style: tmp.buttonContainer, children: hasOwnProperty(HeaderActionButton, obj5) };

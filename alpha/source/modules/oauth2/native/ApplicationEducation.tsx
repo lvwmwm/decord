@@ -1,21 +1,21 @@
-// Module ID: 15542
-// Function ID: 15543
+// Module ID: 15594
+// Function ID: 15595
 // Name: ApplicationEducation
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 8082, 6042, 1114, 6119, 15543, 8101, 10949, 5925, 15545, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 8082, 6043, 1114, 6120, 15595, 8101, 10949, 5926, 15597, 2]
 // Exports: default
 
-// Module 15542 (ApplicationEducation)
+// Module 15594 (ApplicationEducation)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 6042 */;
-import FriendsIcon from "FriendsIcon" /* 6119 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 6043 */;
+import FriendsIcon from "FriendsIcon" /* 6120 */;
 import useIsSocialLayerParentApplicationDefault from "useIsSocialLayerParentApplication" /* 8082 */;
 import GameControllerIcon from "GameControllerIcon" /* 8101 */;
 import SettingsIcon from "SettingsIcon" /* 10949 */;
-import ChatSmileIcon from "ChatSmileIcon" /* 15543 */;
-import AuthorizeFormSeparator from "AuthorizeFormSeparator" /* 15545 */;
+import ChatSmileIcon from "ChatSmileIcon" /* 15595 */;
+import AuthorizeFormSeparator from "AuthorizeFormSeparator" /* 15597 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -171,7 +171,7 @@ export default function ApplicationEducation(arg0) {
       tmp26 = null;
       if (arr2.length > 0) {
         const obj15 = { variant: "body-sm/normal", color: "text-default", children: arr2 };
-        tmp26 = hasOwnProperty(tmp4(5925).Text, obj15);
+        tmp26 = hasOwnProperty(tmp4(5926).Text, obj15);
       }
     }
     const obj16 = { children: items2 };

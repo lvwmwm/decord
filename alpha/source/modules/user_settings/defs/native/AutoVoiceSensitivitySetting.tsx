@@ -1,15 +1,15 @@
-// Module ID: 17881
-// Function ID: 17882
+// Module ID: 17895
+// Function ID: 17896
 // Name: AutoVoiceSensitivitySetting
-// Dependencies: [2140, 8661, 504, 5752, 12315, 1114, 2]
+// Dependencies: [2140, 8661, 504, 5753, 12393, 1114, 2]
 
-// Module 17881 (AutoVoiceSensitivitySetting)
+// Module 17895 (AutoVoiceSensitivitySetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1114 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5752 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5753 */;
 import SettingsConstants from "SettingsConstants" /* 8661 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import SettingBuilders from "SettingBuilders" /* 12315 */;
+import SettingBuilders from "SettingBuilders" /* 12393 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

@@ -1,7 +1,7 @@
 // Module ID: 10463
 // Function ID: 10464
 // Name: IAPUtils
-// Dependencies: [5, 17, 5928, 6054, 1392, 6204, 1071, 1394, 1383, 10464, 10465, 3, 38, 10484, 8796, 12, 1273, 5214, 504, 10485, 1382, 5355, 10486, 2]
+// Dependencies: [5, 17, 5929, 6055, 1392, 6205, 1071, 1394, 1383, 10464, 10465, 3, 38, 10484, 8796, 12, 1273, 5214, 504, 10485, 1382, 5355, 10486, 2]
 // Exports: makeIAPRequest, manageSubscription, shouldMockIAPForceEnable, useCanPurchaseIAP
 
 // Module 10463 (IAPUtils)
@@ -13,16 +13,16 @@ import v1 from "v1" /* 1273 */;
 import react_nativeAll from "react-native" /* 1382 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import DeviceUtils from "DeviceUtils" /* 5355 */;
-import CountryCodeUtils from "CountryCodeUtils" /* 6054 */;
+import CountryCodeUtils from "CountryCodeUtils" /* 6055 */;
 import react_native2 from "react-native" /* 10464 */;
 import _mod10465 from "module_10465" /* 10465 */;
 import StorekitIAPQueueDefault from "StorekitIAPQueue" /* 10484 */;
 import GeneratedPaymentCurrencies from "GeneratedPaymentCurrencies" /* 10485 */;
 import iapProducts from "iapProducts" /* 10486 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import DevSettingsStore from "DevSettingsStore" /* 5928 */;
+import DevSettingsStore from "DevSettingsStore" /* 5929 */;
 import UserStore from "UserStore" /* 1392 */;
-import IAPStore from "IAPStore" /* 6204 */;
+import IAPStore from "IAPStore" /* 6205 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
@@ -290,7 +290,7 @@ obj = function _restorePurchases() {
               closure_3 = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {

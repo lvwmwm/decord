@@ -1,9 +1,9 @@
-// Module ID: 18902
-// Function ID: 18903
+// Module ID: 18916
+// Function ID: 18917
 // Name: SortableChannels
 // Dependencies: [19, 17, 21, 12, 1503, 2]
 
-// Module 18902 (SortableChannels)
+// Module 18916 (SortableChannels)
 import react2 from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

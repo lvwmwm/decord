@@ -1,17 +1,17 @@
-// Module ID: 20219
-// Function ID: 20220
+// Module ID: 20244
+// Function ID: 20245
 // Name: SearchNavigator
-// Dependencies: [19, 9307, 19959, 1071, 21, 10893, 7534, 12415, 12492, 20220, 9286, 20214, 20215, 12494, 12495, 1363, 12507, 2]
+// Dependencies: [19, 9307, 19984, 1071, 21, 10893, 7535, 12491, 12568, 20245, 9286, 20239, 20240, 12570, 12571, 1363, 12583, 2]
 
-// Module 20219 (SearchNavigator)
+// Module 20244 (SearchNavigator)
 import Constants from "Constants" /* 1071 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
 import TrackingConstants from "TrackingConstants" /* 9307 */;
-import TrackingDefault from "Tracking" /* 12415 */;
-import AppFrameContainerDefault from "AppFrameContainer" /* 12492 */;
-import ConversationNavigatorHeader from "ConversationNavigatorHeader" /* 12495 */;
-import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19959 */;
-import SearchNavigatorPreviewHeaderDefault from "SearchNavigatorPreviewHeader" /* 20214 */;
+import TrackingDefault from "Tracking" /* 12491 */;
+import AppFrameContainerDefault from "AppFrameContainer" /* 12568 */;
+import ConversationNavigatorHeader from "ConversationNavigatorHeader" /* 12571 */;
+import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19984 */;
+import SearchNavigatorPreviewHeaderDefault from "SearchNavigatorPreviewHeader" /* 20239 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import NativeStackView from "NativeStackView" /* 10893 */;
@@ -33,7 +33,7 @@ const memoResult = react.memo(function SearchNavigator(route) {
   let obj3;
   let obj4;
   const searchContext = route.route.params.searchContext;
-  let obj = searchContext(7534);
+  let obj = searchContext(7535);
   const accessibilityNativeStackOptions = obj.useAccessibilityNativeStackOptions();
   const items = [searchContext];
   const effect = react.useEffect(() => {
@@ -93,7 +93,7 @@ const memoResult = react.memo(function SearchNavigator(route) {
   };
   items1[1] = closure_7(closure_9.Screen, obj6);
   const obj7 = {
-    name: searchContext(12494).ConversationNavigatorScreens.FOCUS,
+    name: searchContext(12570).ConversationNavigatorScreens.FOCUS,
     options(arg0) {
       let route;
       ({ route, navigation } = arg0);

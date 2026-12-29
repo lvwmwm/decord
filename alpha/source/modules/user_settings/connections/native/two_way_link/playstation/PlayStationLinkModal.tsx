@@ -1,7 +1,7 @@
 // Module ID: 8129
 // Function ID: 8130
 // Name: PlayStationLinkModal
-// Dependencies: [19, 8130, 21, 8096, 8097, 8128, 1114, 8131, 8106, 8133, 8135, 8137, 8138, 8105, 8127, 7534, 2]
+// Dependencies: [19, 8130, 21, 8096, 8097, 8128, 1114, 8131, 8106, 8133, 8135, 8137, 8138, 8105, 8127, 7535, 2]
 // Exports: default
 
 // Module 8129 (PlayStationLinkModal)

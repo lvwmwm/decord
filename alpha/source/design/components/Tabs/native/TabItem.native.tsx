@@ -1,14 +1,14 @@
-// Module ID: 11275
-// Function ID: 11276
+// Module ID: 11274
+// Function ID: 11275
 // Name: TabItem
-// Dependencies: [19, 17, 21, 1662, 5398, 575, 5936, 5925, 1715, 11276, 1383, 1114, 9017, 2]
+// Dependencies: [19, 17, 21, 1662, 5398, 575, 5937, 5926, 1715, 11275, 1383, 1114, 9017, 2]
 // Exports: TabItem
 
-// Module 11275 (TabItem)
+// Module 11274 (TabItem)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import spring_spring from "spring/spring" /* 5936 */;
+import spring_spring from "spring/spring" /* 5937 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -25,7 +25,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp2;
-const Text_Text = tmp2(5925);
+const Text_Text = tmp2(5926);
 function useAnimatedTextStyle(arg0) {
   let active;
   let activeIndex;
@@ -231,14 +231,14 @@ export function TabItem(arg0) {
   items2[1] = { flexGrow: num };
   const merged1 = Object.assign(merged);
   formatToPlainStringResult = undefined;
-  tmp3Result = index(11276);
+  tmp3Result = index(11275);
   const tmp3Result2 = index(1383);
   if (tmp3Result2.isAndroid()) {
     const intl = tmp3(1114).intl;
     const obj3 = { position: index + 1, tabCount: itemCount };
     formatToPlainStringResult = intl.formatToPlainString(tmp3(1114).t["4EsQA1"], obj3);
   }
-  items3 = [closure_5(index(5925).Text, { animated: true, variant: "body-sm/semibold", style: tmp9, lineClamp: 1, children: label }), , ];
+  items3 = [closure_5(index(5926).Text, { animated: true, variant: "body-sm/semibold", style: tmp9, lineClamp: 1, children: label }), , ];
   let tmp14Result = null;
   if (null != count) {
     const obj4 = { count, index, activeIndex, pressed, variant };

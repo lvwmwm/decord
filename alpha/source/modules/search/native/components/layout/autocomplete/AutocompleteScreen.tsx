@@ -1,23 +1,23 @@
-// Module ID: 20066
-// Function ID: 20067
+// Module ID: 20091
+// Function ID: 20092
 // Name: AutocompleteScreen
-// Dependencies: [32, 19, 5250, 5340, 1392, 20067, 12408, 9308, 1071, 21, 504, 19964, 12393, 12424, 12415, 5598, 6022, 12401, 20068, 12399, 12402, 20026, 20024, 1114, 19968, 2]
+// Dependencies: [32, 19, 5250, 5340, 1392, 20092, 12484, 9308, 1071, 21, 504, 19989, 12469, 12500, 12491, 5599, 6023, 12477, 20093, 12475, 12478, 20051, 20049, 1114, 19993, 2]
 
-// Module 20066 (AutocompleteScreen)
+// Module 20091 (AutocompleteScreen)
 import Fragment from "Fragment" /* 21 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import useChannelName from "useChannelName" /* 6022 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12393 */;
-import TrackingDefault from "Tracking" /* 12415 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12424 */;
-import AutocompleteScreenUtils from "AutocompleteScreenUtils" /* 20068 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import useChannelName from "useChannelName" /* 6023 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12469 */;
+import TrackingDefault from "Tracking" /* 12491 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12500 */;
+import AutocompleteScreenUtils from "AutocompleteScreenUtils" /* 20093 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import SearchAutocompleteStore from "SearchAutocompleteStore" /* 20067 */;
-import SearchQueryStore from "SearchQueryStore" /* 12408 */;
+import SearchAutocompleteStore from "SearchAutocompleteStore" /* 20092 */;
+import SearchQueryStore from "SearchQueryStore" /* 12484 */;
 import SearchConstants from "SearchConstants" /* 9308 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

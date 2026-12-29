@@ -1,7 +1,7 @@
 // Module ID: 8397
 // Function ID: 8398
 // Name: AppStoreAgeSignalReport
-// Dependencies: [5, 1392, 2127, 1071, 8398, 8249, 1245, 8402, 8403, 8409, 8410, 8413, 6065, 1383, 2]
+// Dependencies: [5, 1392, 2127, 1071, 8398, 8249, 1245, 8402, 8403, 8409, 8410, 8413, 6066, 1383, 2]
 // Exports: beginAppStoreAgeSignalReport, isAppStoreAgeSignalColdLaunch, isAppStoreAgeSignalLaunchPending, queueAppStoreAgeSignalSubmit, resumeAppStoreAgeSignalReport, startPendingAppStoreAgeSignalReport
 
 // Module 8397 (AppStoreAgeSignalReport)

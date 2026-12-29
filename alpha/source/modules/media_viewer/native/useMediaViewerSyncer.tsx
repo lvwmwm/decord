@@ -1,7 +1,7 @@
 // Module ID: 9137
 // Function ID: 9138
 // Name: useMediaViewerSyncer
-// Dependencies: [19, 9138, 9108, 1662, 5936, 5942, 9139, 9140, 1637, 1715, 9112, 9141, 9114, 2]
+// Dependencies: [19, 9138, 9108, 1662, 5937, 5943, 9139, 9140, 1637, 1715, 9112, 9141, 9114, 2]
 // Exports: useHasThumbnails, useMediaViewerSyncer
 
 // Module 9137 (useMediaViewerSyncer)

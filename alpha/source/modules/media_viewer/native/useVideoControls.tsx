@@ -1,7 +1,7 @@
 // Module ID: 9109
 // Function ID: 9110
 // Name: useVideoControls
-// Dependencies: [32, 19, 5399, 21, 560, 1266, 9110, 5398, 504, 9111, 6066, 9112, 9107, 9119, 2]
+// Dependencies: [32, 19, 5399, 21, 560, 1266, 9110, 5398, 504, 9111, 6067, 9112, 9107, 9119, 2]
 // Exports: default, initVideoStateStore, setMuted, setPausedState, setVideoStateControls, toggleMuted, tryPauseCurrentVideo, unpauseCurrentVideoIfNeeded
 
 // Module 9109 (useVideoControls)
@@ -21,7 +21,7 @@ let _require, importDefault;
 
 let _slicedToArray = _slicedToArray_mod;
 const jsx = Fragment.jsx;
-const useVideoStateStore = module_560.create(() => ({ controls: "formatToPlainString", paused: null }));
+const useVideoStateStore = module_560.create(() => ({ controls: "formatToPlainString", paused: true }));
 let closure_8 = createStyles.createStyles({ slider: { marginBottom: 8 } });
 let result = size.fileFinishedImporting("modules/media_viewer/native/useVideoControls.tsx");
 
@@ -82,7 +82,7 @@ export function initVideoStateStore() {
   let state;
   const obj = react_native;
   obj.batchUpdates(() => {
-    state.setState({ controls: "formatToPlainString", paused: null });
+    state.setState({ controls: "formatToPlainString", paused: true });
   });
 }
 export function setMuted(isMuted) {

@@ -1,21 +1,21 @@
-// Module ID: 13515
-// Function ID: 13516
+// Module ID: 13584
+// Function ID: 13585
 // Name: FrecencySection
-// Dependencies: [32, 19, 17, 5249, 13516, 1071, 21, 5398, 575, 11204, 1258, 7840, 13517, 12710, 504, 11206, 5785, 1662, 5951, 1114, 9499, 13518, 13514, 2126, 9365, 13519, 5925, 10251, 13430, 7031, 13520, 8488, 6121, 13526, 2]
+// Dependencies: [32, 19, 17, 5249, 13585, 1071, 21, 5398, 575, 11204, 1258, 7841, 13586, 12786, 504, 11206, 5786, 1662, 5952, 1114, 9499, 13587, 13583, 2126, 9365, 13588, 5926, 10251, 13500, 7032, 13589, 8488, 6122, 13595, 2]
 // Exports: default
 
-// Module 13515 (FrecencySection)
+// Module 13584 (FrecencySection)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
 import _modDef1662 from "module_1662" /* 1662 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import AppLauncherUtils from "AppLauncherUtils" /* 11204 */;
 import AppLauncherTypes from "AppLauncherTypes" /* 11206 */;
-import FrecencySectionStore2 from "FrecencySectionStore" /* 13516 */;
-import react2 from "react" /* 13517 */;
-import FrecencySectionStoreActionCreators from "FrecencySectionStoreActionCreators" /* 13518 */;
+import FrecencySectionStore2 from "FrecencySectionStore" /* 13585 */;
+import react2 from "react" /* 13586 */;
+import FrecencySectionStoreActionCreators from "FrecencySectionStoreActionCreators" /* 13587 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -42,7 +42,7 @@ let size1;
 let size2;
 let tmp6;
 let unpackModuleId;
-const ChevronSmallDownIcon = tmp6(13430);
+const ChevronSmallDownIcon = tmp6(13500);
 function Placeholder() {
   let items;
   let items1;
@@ -72,7 +72,7 @@ function FrecentActivityOneClickCTA(context) {
   let onActivityItemSelected;
   let tmp6;
   let tmp7;
-  const f107890 = () => {
+  const f108191 = () => {
     const items = [EmbeddedActivitiesStore.isLaunchingActivity(), ];
     let id;
     const getLaunchState = EmbeddedActivitiesStore.getLaunchState;
@@ -92,8 +92,8 @@ function FrecentActivityOneClickCTA(context) {
   let id = react.useId();
   let items = [EmbeddedActivitiesStore];
   const obj3 = context(handleActivityItemSelected[14]);
-  [tmp6, tmp7] = obj3.useStateFromStoresArray(items, f107890);
-  _slicedToArray(obj3.useStateFromStoresArray(items, f107890), 2);
+  [tmp6, tmp7] = obj3.useStateFromStoresArray(items, f108191);
+  _slicedToArray(obj3.useStateFromStoresArray(items, f108191), 2);
   let isLaunching = null != tmp7;
   const obj4 = context(handleActivityItemSelected[30]);
   const obj5 = { context, applicationId: app.applicationId };
@@ -135,7 +135,7 @@ function FrecentApp(app) {
   if (null == app.section) {
     return null;
   } else {
-    const obj4 = app(13514);
+    const obj4 = app(13583);
     const appLauncherIconSource = obj4.getAppLauncherIconSource(app.section.application);
     let obj = {
       style: disabled ? tmp.appContainerDisabled : tmp.appContainer,
@@ -158,7 +158,7 @@ function FrecentApp(app) {
     };
     const application = app.section.application;
     name = undefined;
-    const PressableOpacity = app(7031).PressableOpacity;
+    const PressableOpacity = app(7032).PressableOpacity;
     const tmp10 = closure_12;
     const tmp7 = app;
     if (application != null) {
@@ -167,11 +167,11 @@ function FrecentApp(app) {
     let tmp3 = null != appLauncherIconSource;
     if (tmp3) {
       const obj2 = { style: tmp.appIcon, source: appLauncherIconSource };
-      tmp3 = closure_11(onAppSelected(6121), obj2);
+      tmp3 = closure_11(onAppSelected(6122), obj2);
     }
     items = [tmp3, ];
     const obj3 = { submitting, style: tmp.submittingOverlay };
-    items[1] = closure_11(tmp7(13526).SubmittingOverlay, obj3);
+    items[1] = closure_11(tmp7(13595).SubmittingOverlay, obj3);
     return tmp10(PressableOpacity, obj, app.applicationId);
   }
 }

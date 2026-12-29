@@ -1,7 +1,7 @@
 // Module ID: 10675
 // Function ID: 10676
 // Name: PerLetterEffect
-// Dependencies: [19, 17, 21, 5398, 10676, 10677, 5925, 2]
+// Dependencies: [19, 17, 21, 5398, 10676, 10677, 5926, 2]
 // Exports: default
 
 // Module 10675 (PerLetterEffect)
@@ -66,7 +66,7 @@ export default function PerLetterEffect(name) {
     });
   }, items);
   obj2 = { textBreakStrategy: "simple", accessibilityLabel, style: items2, children: memo };
-  Text = name(5925).Text;
+  Text = name(5926).Text;
   const merged = Object.assign(textProps);
   accessibilityLabel = textProps.accessibilityLabel;
   const tmp4 = closure_4;

@@ -1,13 +1,13 @@
 // Module ID: 9595
 // Function ID: 9596
 // Name: GuildBadgeImageSource
-// Dependencies: [9590, 6878, 6879, 9596, 9597, 9598, 9599, 5405, 9589, 2]
+// Dependencies: [9590, 6879, 6880, 9596, 9597, 9598, 9599, 5405, 9589, 2]
 // Exports: getGuildBadgeImageSource, resolveImageSource
 
 // Module 9595 (GuildBadgeImageSource)
 import shared from "shared" /* 5405 */;
-import AssetRegistryDefault from "AssetRegistry" /* 6878 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 6879 */;
+import AssetRegistryDefault from "AssetRegistry" /* 6879 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 6880 */;
 import GuildTraits from "GuildTraits" /* 9589 */;
 import BadgeCategory from "BadgeCategory" /* 9590 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 9596 */;

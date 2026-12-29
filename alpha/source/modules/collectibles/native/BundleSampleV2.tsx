@@ -1,7 +1,7 @@
 // Module ID: 9019
 // Function ID: 9020
 // Name: BundleSampleV2
-// Dependencies: [19, 17, 9020, 21, 6121, 5398, 575, 38, 2121, 2118, 9021, 9031, 9038, 1189, 2]
+// Dependencies: [19, 17, 9020, 21, 6122, 5398, 575, 38, 2121, 2118, 9021, 9031, 9038, 1189, 2]
 // Exports: default
 
 // Module 9019 (BundleSampleV2)
@@ -9,7 +9,7 @@ import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import utils from "utils" /* 2118 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 9020 */;
 import ProfileEffectSampleV2Default from "ProfileEffectSampleV2" /* 9021 */;
 import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 9031 */;

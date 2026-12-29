@@ -1,17 +1,17 @@
-// Module ID: 12429
-// Function ID: 12430
+// Module ID: 12505
+// Function ID: 12506
 // Name: NewMessageUserList
-// Dependencies: [32, 19, 17, 5250, 5340, 1392, 9225, 21, 5398, 575, 6797, 5598, 6022, 12, 10811, 1114, 5925, 10815, 10817, 12430, 12431, 2]
+// Dependencies: [32, 19, 17, 5250, 5340, 1392, 9225, 21, 5398, 575, 6798, 5599, 6023, 12, 10811, 1114, 5926, 10815, 10817, 12506, 12507, 2]
 // Exports: default, useSearchGDMNames
 
-// Module 12429 (NewMessageUserList)
+// Module 12505 (NewMessageUserList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useChannelName from "useChannelName" /* 6022 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6797 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useChannelName from "useChannelName" /* 6023 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6798 */;
 import UserRowConstants from "UserRowConstants" /* 9225 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -42,14 +42,14 @@ function matchGroupDMRecipients(trimmed1, recipients) {
         obj.return();
         return 1;
       } else {
-        let tmp19Result = tmp19(5598);
+        let tmp19Result = tmp19(5599);
         let globalName = tmp19Result.getGlobalName(tmp4);
         let toLocaleLowerCaseResult1;
         if (globalName != null) {
           toLocaleLowerCaseResult1 = globalName.toLocaleLowerCase();
         }
         if (null != toLocaleLowerCaseResult1) {
-          if (tmp19(6797)(trimmed1, tmp7)) {
+          if (tmp19(6798)(trimmed1, tmp7)) {
             obj.return();
             return 1;
           }
@@ -60,7 +60,7 @@ function matchGroupDMRecipients(trimmed1, recipients) {
           toLocaleLowerCaseResult2 = nickname.toLocaleLowerCase();
         }
         if (null != toLocaleLowerCaseResult2) {
-          if (tmp19(6797)(trimmed1, tmp12)) {
+          if (tmp19(6798)(trimmed1, tmp12)) {
             obj.return();
             return 1;
           }

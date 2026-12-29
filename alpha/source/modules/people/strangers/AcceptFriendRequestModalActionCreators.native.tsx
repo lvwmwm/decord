@@ -1,7 +1,7 @@
 // Module ID: 10827
 // Function ID: 10828
 // Name: AcceptFriendRequestModalActionCreators
-// Dependencies: [10828, 1071, 21, 1259, 5833, 10829, 2128, 2]
+// Dependencies: [10828, 1071, 21, 1259, 5834, 10829, 2128, 2]
 // Exports: openAcceptFriendRequestConfirmModal
 
 // Module 10827 (AcceptFriendRequestModalActionCreators)
@@ -9,7 +9,7 @@ import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
 import Constants2 from "Constants" /* 10828 */;
 import size from "module_2" /* 2 */;
 

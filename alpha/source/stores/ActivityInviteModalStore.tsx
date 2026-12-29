@@ -1,17 +1,17 @@
-// Module ID: 16191
-// Function ID: 16192
+// Module ID: 16241
+// Function ID: 16242
 // Name: ActivityInviteModalStore
-// Dependencies: [5250, 5262, 7974, 5786, 5340, 1392, 5574, 1071, 9228, 1114, 6022, 11243, 504, 572, 2]
+// Dependencies: [5250, 5262, 7975, 5787, 5340, 1392, 5574, 1071, 9228, 1114, 6023, 11242, 504, 572, 2]
 
-// Module 16191 (ActivityInviteModalStore)
+// Module 16241 (ActivityInviteModalStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl3 from "intl" /* 1114 */;
 import _mod9228 from "module_9228" /* 9228 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import LocalActivityStore from "LocalActivityStore" /* 7974 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
+import LocalActivityStore from "LocalActivityStore" /* 7975 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5574 */;
@@ -23,7 +23,7 @@ let _null, _null2, activity, channel, guild, privateChannelIds, set, user;
 
 let closure_12;
 let unpackModuleId;
-const f113494 = (type) => {
+const f113760 = (type) => {
   if (type.type === _mod9228.AutocompleterResultTypes.USER) {
     let tmp7;
     const status = PresenceStore.getStatus(type.data.record.id);
@@ -95,7 +95,7 @@ function handlePresenceReset() {
     flag = false;
     if (null != c3) {
       let c0 = null;
-      mapped = mapped.map(f113494);
+      mapped = mapped.map(f113760);
       let flag2 = !mapped.every((item, index) => item === mapped[index]);
       mapped.every((item, index) => item === mapped[index]);
       if (flag2) {
@@ -267,7 +267,7 @@ let obj = {
     return false;
   },
   ACTIVITY_INVITE_MODAL_SEND: function handleActivityInviteSend(channelId) {
-    const f113489 = (type) => {
+    const f113755 = (type) => {
       let tmp = type;
       if (type.type !== channelId(closure_1_2[8]).AutocompleterResultTypes.HEADER) {
         const obj = { sent: closure_1_16.includes(type.data.record.id) };
@@ -283,24 +283,24 @@ let obj = {
       const userId = channelId.userId;
       if (null != channelId) {
         let tmp = userId;
-        let obj = userId(11243);
+        let obj = userId(11242);
         const obj2 = { channelId, type: constants.JOIN, activity, location: "Channel Text Area - Invite to Join Modal" };
         const sendActivityInviteResult = obj.sendActivityInvite(obj2);
         sendActivityInviteResult.then(() => {
           items = [];
           items[HermesBuiltin.arraySpread(items, items, 0)] = channelId;
-          mapped = mapped.map(f113489);
+          mapped = mapped.map(f113755);
           closure_18 = withSameGameSection(mapped);
           activityInviteModalStoreClass.emitChange();
         });
       } else if (null != userId) {
         const obj4 = { userId, type: constants.JOIN, activity, location: "Channel Text Area - Invite to Join Modal" };
-        const obj3 = userId(11243);
+        const obj3 = userId(11242);
         const result = obj3.sendActivityInviteUser(obj4);
         result.then(() => {
           items = [];
           items[HermesBuiltin.arraySpread(items, items, 0)] = userId;
-          mapped = mapped.map(f113489);
+          mapped = mapped.map(f113755);
           closure_18 = withSameGameSection(mapped);
           activityInviteModalStoreClass.emitChange();
         });
@@ -366,7 +366,7 @@ let obj = {
           const self2 = this;
           set = new Set(updates.map((user) => user.user.id));
         }
-        mapped = mapped.map(f113494);
+        mapped = mapped.map(f113760);
         let flag2 = !mapped.every((item, index) => item === mapped[index]);
         mapped.every((item, index) => item === mapped[index]);
         if (flag2) {

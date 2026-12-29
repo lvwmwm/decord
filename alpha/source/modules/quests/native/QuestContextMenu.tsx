@@ -1,18 +1,18 @@
-// Module ID: 17751
-// Function ID: 17752
+// Module ID: 17765
+// Function ID: 17766
 // Name: QuestContextMenu
-// Dependencies: [109, 19, 9899, 1071, 21, 8276, 8091, 1114, 1662, 9932, 504, 6274, 10073, 10058, 9944, 1383, 6149, 9929, 10075, 9949, 5407, 17707, 6278, 9935, 12980, 17679, 6134, 9946, 7868, 7045, 9937, 10039, 10251, 2]
+// Dependencies: [109, 19, 9899, 1071, 21, 8276, 8091, 1114, 1662, 9932, 504, 6275, 10073, 10058, 9944, 1383, 6150, 9929, 10075, 9949, 5407, 12219, 6279, 9935, 13052, 17727, 6135, 9946, 7869, 7046, 9937, 10039, 10251, 2]
 
-// Module 17751 (QuestContextMenu)
+// Module 17765 (QuestContextMenu)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl7 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
-import CopyIcon from "CopyIcon" /* 6134 */;
-import parseURLDefault from "parseURL" /* 6149 */;
-import QuestTypes from "QuestTypes" /* 6274 */;
-import AdCreativeType from "AdCreativeType" /* 6278 */;
+import CopyIcon from "CopyIcon" /* 6135 */;
+import parseURLDefault from "parseURL" /* 6150 */;
+import QuestTypes from "QuestTypes" /* 6275 */;
+import AdCreativeType from "AdCreativeType" /* 6279 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8091 */;
 import IconButton2 from "IconButton" /* 8276 */;
 import QuestUtils from "QuestUtils" /* 9929 */;
@@ -23,16 +23,16 @@ import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
 import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10039 */;
 import QuestCopyUtils from "QuestCopyUtils" /* 10058 */;
 import QuestPlatformUtils from "QuestPlatformUtils" /* 10075 */;
-import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12980 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 17679 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17707 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 12219 */;
+import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 13052 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 17727 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import QuestStore from "QuestStore" /* 9899 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const CheckmarkLargeIcon2 = tmp(7045);
+const CheckmarkLargeIcon2 = tmp(7046);
 function renderDefaultButton(ref) {
   ref = ref.ref;
   const tmp = _objectWithoutProperties(ref, closure_3);

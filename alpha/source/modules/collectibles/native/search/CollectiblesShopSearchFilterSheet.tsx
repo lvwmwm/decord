@@ -1,10 +1,10 @@
-// Module ID: 18563
-// Function ID: 18564
+// Module ID: 18577
+// Function ID: 18578
 // Name: CollectiblesShopSearchFilterSheet
-// Dependencies: [32, 19, 17, 1073, 21, 1114, 1075, 1076, 1077, 5398, 575, 18559, 18561, 7111, 7114, 7021, 6257, 5939, 5908, 1637, 5934, 5834, 5405, 2669, 7876, 7817, 7161, 5924, 7113, 2]
+// Dependencies: [32, 19, 17, 1073, 21, 1114, 1075, 1076, 1077, 5398, 575, 18573, 18575, 7112, 7115, 7022, 6258, 5940, 5909, 1637, 5935, 5835, 5405, 2669, 7877, 7818, 7162, 5925, 7114, 2]
 // Exports: default
 
-// Module 18563 (CollectiblesShopSearchFilterSheet)
+// Module 18577 (CollectiblesShopSearchFilterSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectibleSearchItemType from "CollectibleSearchItemType" /* 1075 */;
@@ -13,11 +13,11 @@ import CollectibleSearchSortDirection from "CollectibleSearchSortDirection" /* 1
 import intl3 from "intl" /* 1114 */;
 import _modDef2669 from "module_2669" /* 2669 */;
 import shared from "shared" /* 5405 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import ButtonGroup2 from "ButtonGroup" /* 6257 */;
-import useFilterState2 from "useFilterState" /* 18559 */;
-import CollectiblesShopSearchFilterSheetUtils from "CollectiblesShopSearchFilterSheetUtils" /* 18561 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import ButtonGroup2 from "ButtonGroup" /* 6258 */;
+import useFilterState2 from "useFilterState" /* 18573 */;
+import CollectiblesShopSearchFilterSheetUtils from "CollectiblesShopSearchFilterSheetUtils" /* 18575 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
@@ -86,7 +86,7 @@ function SortSection(analyticsContext) {
   dependencyMap = undefined;
   let POPULARITY;
   let tmp = analyticsContext;
-  obj = analyticsContext(18559);
+  obj = analyticsContext(18573);
   const filterState = obj.useFilterState();
   ({ sort, onSetSort } = filterState);
   const hasRelevanceFiltersResult = filterState.hasRelevanceFilters();
@@ -164,7 +164,7 @@ function SortSection(analyticsContext) {
       return closure_1_8(TableRadioRow, obj, value);
     })
   };
-  const TableRadioGroup = tmp(7111).TableRadioGroup;
+  const TableRadioGroup = tmp(7112).TableRadioGroup;
   intl = tmp(1114).intl;
   return closure_8(TableRadioGroup, obj2);
 }

@@ -1,13 +1,13 @@
 // Module ID: 9331
 // Function ID: 9332
 // Name: NUFTemplateV2
-// Dependencies: [19, 17, 21, 5398, 5925, 5939, 2]
+// Dependencies: [19, 17, 21, 5398, 5926, 5940, 2]
 // Exports: default
 
 // Module 9331 (NUFTemplateV2)
 import react_native from "react-native" /* 17 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

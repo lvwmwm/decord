@@ -1,9 +1,9 @@
-// Module ID: 19412
-// Function ID: 19413
+// Module ID: 19435
+// Function ID: 19436
 // Name: ICYMIMessageRowPreview
-// Dependencies: [19, 1071, 21, 9202, 9309, 8593, 6793, 6214, 5398, 575, 5226, 8591, 10259, 8879, 1114, 2]
+// Dependencies: [19, 1071, 21, 9202, 9309, 8593, 6794, 6215, 5398, 575, 5226, 8591, 10259, 8879, 1114, 2]
 
-// Module 19412 (ICYMIMessageRowPreview)
+// Module 19435 (ICYMIMessageRowPreview)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
@@ -29,7 +29,7 @@ function ICYMIMessageRowPreview(pointerEvents) {
   if (str === undefined) {
     str = "none";
   }
-  let tmp = messageOptions(6214)();
+  let tmp = messageOptions(6215)();
   let obj = createStyles;
   const obj2 = { seeMoreLabelColor: messageOptions(575).colors.TEXT_DEFAULT };
   dependencyMap = obj.createNativeStyleProperties(obj2)(tmp);
@@ -164,7 +164,7 @@ const memoResult2 = react.memo(function MessageRowPreview(message) {
     }
     return obj;
   }, items);
-  const tmp3 = merged(6793)(message);
+  const tmp3 = merged(6794)(message);
   const merged1 = Object.assign(memo);
   const obj2 = { ignoreMentioned: true, renderReplies: false, renderThreadEmbeds: false, renderReactions: false, gifAutoPlay: true, animateEmoji: true, renderPolls: true, renderForumPostActions: false, renderAttachments: tmp3, renderEmbeds: tmp3, inlineEmbedMedia: tmp3 };
   const merged2 = Object.assign(message(8593).DEFAULT_OPTIONS);

@@ -1,14 +1,14 @@
-// Module ID: 13743
-// Function ID: 13744
+// Module ID: 13811
+// Function ID: 13812
 // Name: MemberActionUtils
-// Dependencies: [5311, 7936, 8471, 5317, 7938, 563, 1410, 2]
+// Dependencies: [5311, 7937, 8471, 5317, 7939, 563, 1410, 2]
 // Exports: useAllActionsCompleted, useMemberActionsForChannel, useNextMemberAction
 
-// Module 13743 (MemberActionUtils)
+// Module 13811 (MemberActionUtils)
 import GuildMemberConstants from "GuildMemberConstants" /* 5317 */;
-import useIsNewMemberDefault from "useIsNewMember" /* 7938 */;
+import useIsNewMemberDefault from "useIsNewMember" /* 7939 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7936 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7937 */;
 import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8471 */;
 import size from "module_2" /* 2 */;
 

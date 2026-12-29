@@ -1,10 +1,10 @@
-// Module ID: 20072
-// Function ID: 20073
+// Module ID: 20097
+// Function ID: 20098
 // Name: ChannelDetailsMoreButton
 // Dependencies: [19, 21, 10881, 9296, 9286, 1114, 9491, 2]
 // Exports: default
 
-// Module 20072 (ChannelDetailsMoreButton)
+// Module 20097 (ChannelDetailsMoreButton)
 import Fragment from "Fragment" /* 21 */;
 import PressableNavigatorButtonWrapperDefault from "PressableNavigatorButtonWrapper" /* 9296 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9491 */;

@@ -1,11 +1,11 @@
 // Module ID: 9785
 // Function ID: 9786
 // Name: GameProfileVisibilityUtils
-// Dependencies: [9602, 7001, 2]
+// Dependencies: [9602, 7002, 2]
 // Exports: isGameDisplayable
 
 // Module 9785 (GameProfileVisibilityUtils)
-import useGameProfileObscured from "useGameProfileObscured" /* 7001 */;
+import useGameProfileObscured from "useGameProfileObscured" /* 7002 */;
 import useShouldOpenGameProfileModal from "useShouldOpenGameProfileModal" /* 9602 */;
 import size from "module_2" /* 2 */;
 

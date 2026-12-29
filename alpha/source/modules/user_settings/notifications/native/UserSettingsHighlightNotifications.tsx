@@ -1,19 +1,19 @@
-// Module ID: 18151
-// Function ID: 18152
+// Module ID: 18165
+// Function ID: 18166
 // Name: UserSettingsHighlightNotifications
-// Dependencies: [19, 5262, 6262, 6265, 1071, 21, 7786, 7781, 504, 6873, 7879, 8423, 2]
+// Dependencies: [19, 5262, 6263, 6266, 1071, 21, 7787, 7782, 504, 6874, 7880, 8423, 2]
 // Exports: default
 
-// Module 18151 (UserSettingsHighlightNotifications)
+// Module 18165 (UserSettingsHighlightNotifications)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import GuildIconDefault from "GuildIcon" /* 6873 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7781 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7786 */;
+import GuildIconDefault from "GuildIcon" /* 6874 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7782 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7787 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import SortedGuildStore from "SortedGuildStore" /* 6262 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import SortedGuildStore from "SortedGuildStore" /* 6263 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import size from "module_2" /* 2 */;
 
 function Row(guildId) {
@@ -54,7 +54,7 @@ function Row(guildId) {
     }
     const tmp7 = !muted;
     jsx(GuildIconDefault, { guild });
-    return jsx(tmp2(7879).TableSwitchRow, { label: name, icon: jsx(GuildIconDefault, { guild }), value: tmp7, onValueChange: callback, start: isStart, end: isEnd });
+    return jsx(tmp2(7880).TableSwitchRow, { label: name, icon: jsx(GuildIconDefault, { guild }), value: tmp7, onValueChange: callback, start: isStart, end: isEnd });
   }
 }
 const HighlightSettings = Constants.HighlightSettings;

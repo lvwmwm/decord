@@ -1,23 +1,23 @@
-// Module ID: 15640
-// Function ID: 15641
+// Module ID: 15692
+// Function ID: 15693
 // Name: SubscribeModalSuccessAlert
-// Dependencies: [32, 19, 17, 5262, 6207, 21, 5398, 575, 15641, 15642, 504, 6214, 5957, 1114, 5833, 6258, 5952, 1091, 6121, 5405, 15643, 15644, 5925, 2]
+// Dependencies: [32, 19, 17, 5262, 6208, 21, 5398, 575, 15693, 15694, 504, 6215, 5958, 1114, 5834, 6259, 5953, 1091, 6122, 5405, 15695, 15696, 5926, 2]
 // Exports: default
 
-// Module 15640 (SubscribeModalSuccessAlert)
+// Module 15692 (SubscribeModalSuccessAlert)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl4 from "intl" /* 1114 */;
 import shared from "shared" /* 5405 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import AlertDefault from "Alert" /* 5957 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import ColorConstants from "ColorConstants" /* 6207 */;
-import useThemeDefault from "useTheme" /* 6214 */;
-import SequencedLottieAnimationViewDefault from "SequencedLottieAnimationView" /* 15641 */;
-import AssetRegistry from "AssetRegistry" /* 15642 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import AlertDefault from "Alert" /* 5958 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import ColorConstants from "ColorConstants" /* 6208 */;
+import useThemeDefault from "useTheme" /* 6215 */;
+import SequencedLottieAnimationViewDefault from "SequencedLottieAnimationView" /* 15693 */;
+import AssetRegistry from "AssetRegistry" /* 15694 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -127,14 +127,14 @@ export default function SubscribeModalSuccessAlert(arg0) {
   tmp17 = FastImageDefault;
   const tmp2Result = shared;
   if (tmp2Result.isThemeLight(tmp11)) {
-    tmp10Result = tmp10(15643);
+    tmp10Result = tmp10(15695);
   } else {
-    tmp10Result = tmp10(15644);
+    tmp10Result = tmp10(15696);
   }
   const items2 = [closure_8(tmp16, obj4), ];
   const obj7 = { style: tmp.successInfo, children: items3 };
   const obj8 = { style: tmp.text, variant: "body-sm/medium", children: stringResult };
-  const Text = tmp2(5925).Text;
+  const Text = tmp2(5926).Text;
   const intl2 = tmp2(1114).intl;
   const string = intl2.string;
   const t = tmp2(1114).t;
@@ -146,7 +146,7 @@ export default function SubscribeModalSuccessAlert(arg0) {
   const obj9 = { children: items2 };
   items3 = [closure_8(Text, obj8), ];
   const obj10 = { style: tmp.text, variant: "body-sm/medium", children: intl3.format(intl4.t.r0IGsP, obj11) };
-  const Text2 = tmp2(5925).Text;
+  const Text2 = tmp2(5926).Text;
   intl3 = tmp2(1114).intl;
   obj11 = { guildName: stateFromStores.name, guildSubscriptionQuantity: num };
   items3[1] = closure_8(Text2, obj10);

@@ -1,19 +1,19 @@
-// Module ID: 21491
-// Function ID: 21492
+// Module ID: 21513
+// Function ID: 21514
 // Name: LocalPushNotificationActionCreators
-// Dependencies: [16158, 1071, 9956, 572, 1245, 1259, 6800, 11242, 2128, 5965, 6724, 11270, 2]
+// Dependencies: [16208, 1071, 9956, 572, 1245, 1259, 6801, 11241, 2128, 5966, 6725, 11269, 2]
 // Exports: receiveLocalNotification
 
-// Module 21491 (LocalPushNotificationActionCreators)
+// Module 21513 (LocalPushNotificationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import Constants2 from "Constants" /* 16158 */;
+import Constants2 from "Constants" /* 16208 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const GuildActionCreatorsDefault = tmp(6800);
+const GuildActionCreatorsDefault = tmp(6801);
 const LocalNotificationTypes = Constants2.LocalNotificationTypes;
 const AnalyticEvents = Constants.AnalyticEvents;
 let result = size.fileFinishedImporting("modules/local_push_notification/native/LocalPushNotificationActionCreators.tsx");

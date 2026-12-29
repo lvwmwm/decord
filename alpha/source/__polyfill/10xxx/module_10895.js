@@ -1,6 +1,6 @@
 // Module ID: 10895
 // Function ID: 10896
-// Dependencies: [32, 19, 17, 21, 1510, 1640, 7057, 10896, 5853, 10897, 10899, 10900, 10901, 10902]
+// Dependencies: [32, 19, 17, 21, 1510, 1640, 7058, 10896, 5854, 10897, 10899, 10900, 10901, 10902]
 // Exports: NativeStackView
 
 // Module 10895
@@ -185,10 +185,10 @@ function SceneView(arg0) {
   const colors = obj.useTheme().colors;
   const obj2 = num6(1640);
   safeAreaInsets = obj2.useSafeAreaInsets();
-  const context = react.useContext(num6(7057).HeaderShownContext);
-  let num5 = react.useContext(num6(7057).HeaderHeightContext);
-  const context1 = react.useContext(num6(7057).HeaderBackContext);
-  const obj4 = num6(7057);
+  const context = react.useContext(num6(7058).HeaderShownContext);
+  let num5 = react.useContext(num6(7058).HeaderHeightContext);
+  const context1 = react.useContext(num6(7058).HeaderBackContext);
+  const obj4 = num6(7058);
   const frameSize = obj4.useFrameSize((width) => width.width > width.height);
   num6 = 0;
   if (!context) {
@@ -201,7 +201,7 @@ function SceneView(arg0) {
       num6 = safeAreaInsets.top;
     }
   }
-  const tmp8Result = num6(7057);
+  const tmp8Result = num6(7058);
   const frameSize1 = tmp8Result.useFrameSize((arg0) => 56 + num6);
   const tmp8Result5 = num6(1510);
   const preventedRoutes = tmp8Result5.usePreventRemoveContext().preventedRoutes;
@@ -214,7 +214,7 @@ function SceneView(arg0) {
   const callback = useCallback(tmp8Result6.debounce(tmp18, 100), []);
   _slicedToArray = 0;
   let num8 = 0;
-  const tmp21 = "usesNewAndroidHeaderHeightImplementation" in tmp8(5853).compatibilityFlags && true === tmp8(5853).compatibilityFlags.usesNewAndroidHeaderHeightImplementation;
+  const tmp21 = "usesNewAndroidHeaderHeightImplementation" in tmp8(5854).compatibilityFlags && true === tmp8(5854).compatibilityFlags.usesNewAndroidHeaderHeightImplementation;
   if (null == header) {
     num8 = 0;
     if (!tmp21) {
@@ -237,7 +237,7 @@ function SceneView(arg0) {
   }
   set = tmp27;
   if (previousDescriptor) {
-    const tmp8Result7 = num6(7057);
+    const tmp8Result7 = num6(7058);
     title = tmp8Result7.getHeaderTitle(previousDescriptor.options, previousDescriptor.route.name);
   } else if (context1 != null) {
     title = context1.title;
@@ -296,7 +296,7 @@ function SceneView(arg0) {
   const obj9 = { route, navigation, children: closure_10(ScreenStackItem, obj10) };
   const NavigationProvider = tmp8(1510).NavigationProvider;
   obj10 = { screenId: route.key, activityState: num7, style: StyleSheet.absoluteFill, "aria-hidden": !focused, customAnimationOnSwipe: animationMatchesGesture, fullScreenSwipeEnabled: fullScreenGestureEnabled, fullScreenSwipeShadowEnabled: tmp2, freezeOnBlur, gestureEnabled: false, homeIndicatorHidden: autoHideHomeIndicator, hideKeyboardOnSwipe: keyboardHandlingEnabled, navigationBarColor, navigationBarTranslucent, navigationBarHidden, replaceAnimation: str4, stackPresentation: str3, stackAnimation: animation, screenOrientation: orientation, sheetAllowedDetents, sheetLargestUndimmedDetentIndex: num2, sheetGrabberVisible: tmp3, sheetInitialDetentIndex: num4, sheetCornerRadius: num, sheetElevation: num3, sheetExpandsWhenScrolledToEdge: tmp4, sheetShouldOverflowTopInset: tmp5, sheetDefaultResizeAnimationEnabled: tmp6, statusBarAnimation, statusBarHidden, statusBarStyle, statusBarColor: statusBarBackgroundColor, statusBarTranslucent, swipeDirection: gestureDirection, transitionDuration: animationDuration, onWillAppear, onWillDisappear, onAppear, onDisappear, onDismissed, onGestureCancel, onSheetDetentChanged, gestureResponseDistance, nativeBackButtonDismissalEnabled: false, onHeaderBackButtonClicked, preventNativeDismiss: preventRemove, scrollEdgeEffects: rect, onNativeDismissCancelled, onHeaderHeightChange: eventResult, contentStyle: items3, headerConfig: headerConfigProps, unstable_sheetFooter, shouldFreeze, children: closure_10(Provider, obj12) };
-  ScreenStackItem = tmp8(5853).ScreenStackItem;
+  ScreenStackItem = tmp8(5854).ScreenStackItem;
   if (isPreloaded) {
     num7 = 0;
   }
@@ -341,7 +341,7 @@ function SceneView(arg0) {
   obj12 = { value: memo, children: tmp39(Provider2, obj13) };
   Provider = tmp8(10899).AnimatedHeaderHeightContext.Provider;
   let tmp41 = tmp17;
-  Provider2 = tmp8(7057).HeaderHeightContext.Provider;
+  Provider2 = tmp8(7058).HeaderHeightContext.Provider;
   tmp39 = closure_11;
   if (false === headerShown) {
     if (num5 == null) {
@@ -394,13 +394,13 @@ function SceneView(arg0) {
   }
   items5[1] = tmp37Result2;
   let tmp48 = context;
-  const Provider3 = tmp8(7057).HeaderShownContext.Provider;
+  const Provider3 = tmp8(7058).HeaderShownContext.Provider;
   if (!context) {
     tmp48 = tmp40;
   }
   const obj20 = { value: tmp48, children: closure_10(Provider4, obj21) };
   obj21 = { value: memo1, children: render() };
-  Provider4 = tmp8(7057).HeaderBackContext.Provider;
+  Provider4 = tmp8(7058).HeaderBackContext.Provider;
   items5[2] = closure_10(Provider3, obj20);
   return closure_10(NavigationProvider, obj9);
 }
@@ -432,7 +432,7 @@ export function NativeStackView(state) {
     return acc;
   }, {});
   const obj4 = { children: closure_10(ScreenStack, obj5) };
-  const SafeAreaProviderCompat = require("module_7057").SafeAreaProviderCompat;
+  const SafeAreaProviderCompat = require("module_7058").SafeAreaProviderCompat;
   const routes = state.routes;
   obj5 = {
     style: closure_13.container,

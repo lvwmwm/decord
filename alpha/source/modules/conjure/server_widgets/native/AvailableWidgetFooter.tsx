@@ -1,19 +1,19 @@
-// Module ID: 16373
-// Function ID: 16374
+// Module ID: 16424
+// Function ID: 16425
 // Name: AvailableWidgetFooter
-// Dependencies: [19, 17, 5399, 5329, 5311, 7887, 21, 5398, 575, 504, 8648, 5925, 5977, 1114, 4499, 5598, 6121, 1419, 9207, 5834, 5939, 9768, 2]
+// Dependencies: [19, 17, 5399, 5329, 5311, 7888, 21, 5398, 575, 504, 8648, 5926, 5978, 1114, 4499, 5599, 6122, 1419, 9207, 5835, 5940, 9768, 2]
 // Exports: ServerWidgetAttribution, default
 
-// Module 16373 (AvailableWidgetFooter)
+// Module 16424 (AvailableWidgetFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import Constants from "Constants" /* 7887 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
+import Constants from "Constants" /* 7888 */;
 import transitionToGuild from "transitionToGuild" /* 9207 */;
 import PlusSmallIcon from "PlusSmallIcon" /* 9768 */;
 import react from "react" /* 19 */;
@@ -90,7 +90,7 @@ function CreatorLine(creator) {
     },
     children: format(v9Gdk53, obj3)
   };
-  let Text = tmp(5925).Text;
+  let Text = tmp(5926).Text;
   const intl = tmp(1114).intl;
   format = intl.format;
   let nick;
@@ -100,7 +100,7 @@ function CreatorLine(creator) {
     nick = member.nick;
   }
   if (nick == null) {
-    const tmpResult4 = tmp(5598);
+    const tmpResult4 = tmp(5599);
     nick = tmpResult4.getName(creator);
   }
   obj3 = {
@@ -191,7 +191,7 @@ export function ServerWidgetAttribution(guild) {
   if (tmp9Result) {
     let guildMemberAvatarSource;
     let avatar;
-    const tmp11 = id(6121);
+    const tmp11 = id(6122);
     const tmp9 = closure_7;
     if (stateFromStores != null) {
       avatar = stateFromStores.avatar;
@@ -227,7 +227,7 @@ export function ServerWidgetAttribution(guild) {
     },
     children: intl.formatToPlainString(id(4499).CbSGXO, obj7)
   };
-  const Text = tmp3(5925).Text;
+  const Text = tmp3(5926).Text;
   intl = tmp3(1114).intl;
   obj7 = {
     guildName: guild.name,

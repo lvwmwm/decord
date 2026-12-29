@@ -1,14 +1,14 @@
-// Module ID: 11497
-// Function ID: 11498
+// Module ID: 11496
+// Function ID: 11497
 // Name: ForumPostRecentMessageStore
-// Dependencies: [5250, 1392, 11, 6335, 1258, 504, 572, 2]
+// Dependencies: [5250, 1392, 11, 6336, 1258, 504, 572, 2]
 
-// Module 11497 (ForumPostRecentMessageStore)
+// Module 11496 (ForumPostRecentMessageStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6335 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6336 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;

@@ -1,18 +1,18 @@
-// Module ID: 12833
-// Function ID: 12834
+// Module ID: 12909
+// Function ID: 12910
 // Name: useConjureSharedProjectFrame
-// Dependencies: [5250, 5262, 5330, 5340, 1392, 7999, 12834, 11041, 5490, 504, 6022, 1114, 4499, 2]
+// Dependencies: [5250, 5262, 5330, 5340, 1392, 8000, 12910, 11041, 5490, 504, 6023, 1114, 4499, 2]
 // Exports: default, openConjureSharedProjectFrame, useSharedFrameDestination, useSharedFrameDestinationLabel
 
-// Module 12833 (useConjureSharedProjectFrame)
+// Module 12909 (useConjureSharedProjectFrame)
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
-import getSharedFrameDestinationDefault from "getSharedFrameDestination" /* 12834 */;
+import getSharedFrameDestinationDefault from "getSharedFrameDestination" /* 12910 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

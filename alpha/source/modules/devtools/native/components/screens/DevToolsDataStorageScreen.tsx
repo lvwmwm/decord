@@ -1,10 +1,10 @@
-// Module ID: 18266
-// Function ID: 18267
+// Module ID: 18280
+// Function ID: 18281
 // Name: DevToolsDataStorageScreen
-// Dependencies: [32, 19, 17, 505, 502, 21, 5398, 575, 7022, 5277, 6116, 504, 5294, 1510, 7518, 7585, 10822, 10819, 7586, 5834, 5925, 7591, 7876, 7817, 7878, 2]
+// Dependencies: [32, 19, 17, 505, 502, 21, 5398, 575, 7023, 5277, 6117, 504, 5294, 1510, 7519, 7586, 10822, 10819, 7587, 5835, 5926, 7592, 7877, 7818, 7879, 2]
 // Exports: default
 
-// Module 18266 (DevToolsDataStorageScreen)
+// Module 18280 (DevToolsDataStorageScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
@@ -13,10 +13,10 @@ import nativeDefault from "native" /* 575 */;
 import Link from "Link" /* 1510 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5277 */;
 import DatabaseManagerDefault from "DatabaseManager" /* 5294 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import TableRow3 from "TableRow" /* 7022 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
+import TableRow3 from "TableRow" /* 7023 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -28,10 +28,10 @@ let obj3;
 function DevToolsPersistedStoresActionSheet(store) {
   store = store.store;
   const close = store.close;
-  const ActionSheet = store(7876).ActionSheet;
+  const ActionSheet = store(7877).ActionSheet;
   ({ title: store.getName() });
-  const BottomSheetTitleHeader = store(7817).BottomSheetTitleHeader;
-  const Group = store(7878).ActionSheetRow.Group;
+  const BottomSheetTitleHeader = store(7818).BottomSheetTitleHeader;
+  const Group = store(7879).ActionSheetRow.Group;
   return <ActionSheet header={null}>{null}</ActionSheet>;
 }
 const View = react_native.View;

@@ -1,10 +1,10 @@
-// Module ID: 15399
-// Function ID: 15400
+// Module ID: 15453
+// Function ID: 15454
 // Name: Separator
 // Dependencies: [8592, 5398, 575, 5537, 1258, 2]
 // Exports: generateSeparatorRowData
 
-// Module 15399 (Separator)
+// Module 15453 (Separator)
 import nativeDefault from "native" /* 575 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5537 */;

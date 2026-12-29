@@ -1,10 +1,10 @@
-// Module ID: 17051
-// Function ID: 17052
+// Module ID: 17099
+// Function ID: 17100
 // Name: useGuildProfileEditForm
-// Dependencies: [109, 5, 19, 8902, 8029, 5311, 5262, 6262, 1392, 1071, 5423, 504, 13041, 5246, 10647, 17052, 10639, 5426, 7524, 17048, 6274, 17049, 6078, 1114, 10641, 2]
+// Dependencies: [109, 5, 19, 8902, 8029, 5311, 5262, 6263, 1392, 1071, 5423, 504, 13113, 5246, 10647, 17100, 10639, 5426, 7525, 17096, 6275, 17097, 6079, 1114, 10641, 2]
 // Exports: default
 
-// Module 17051 (useGuildProfileEditForm)
+// Module 17099 (useGuildProfileEditForm)
 import Constants from "Constants" /* 1071 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5423 */;
 import UserProfileSettingsStore2 from "UserProfileSettingsStore" /* 8902 */;
@@ -14,7 +14,7 @@ import react from "react" /* 19 */;
 import UserProfileStore from "UserProfileStore" /* 8029 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import SortedGuildStore from "SortedGuildStore" /* 6262 */;
+import SortedGuildStore from "SortedGuildStore" /* 6263 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 

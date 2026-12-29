@@ -1,11 +1,11 @@
-// Module ID: 21149
-// Function ID: 21150
+// Module ID: 21171
+// Function ID: 21172
 // Name: getLinkGameOrganizationSteps
-// Dependencies: [21137, 2]
+// Dependencies: [21159, 2]
 // Exports: default, hasSelectChannelsStep
 
-// Module 21149 (getLinkGameOrganizationSteps)
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21137 */;
+// Module 21171 (getLinkGameOrganizationSteps)
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21159 */;
 import size from "module_2" /* 2 */;
 
 const LinkGameOrganizationStep = GameOrganizationsConstants.LinkGameOrganizationStep;

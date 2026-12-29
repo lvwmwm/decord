@@ -1,12 +1,12 @@
 // Module ID: 10839
 // Function ID: 10840
 // Name: ActivityStatusText
-// Dependencies: [19, 21, 5398, 5925, 2]
+// Dependencies: [19, 21, 5398, 5926, 2]
 // Exports: default
 
 // Module 10839 (ActivityStatusText)
 import Fragment from "Fragment" /* 21 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

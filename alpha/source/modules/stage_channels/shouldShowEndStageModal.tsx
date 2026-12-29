@@ -1,13 +1,13 @@
-// Module ID: 14831
-// Function ID: 14832
+// Module ID: 14890
+// Function ID: 14891
 // Name: shouldShowEndStageModal
-// Dependencies: [502, 6245, 6247, 5254, 6249, 2]
+// Dependencies: [502, 6246, 6248, 5254, 6250, 2]
 // Exports: default
 
-// Module 14831 (shouldShowEndStageModal)
+// Module 14890 (shouldShowEndStageModal)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6245 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6247 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6246 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6248 */;
 import StageInstanceStore from "StageInstanceStore" /* 5254 */;
 import size from "module_2" /* 2 */;
 

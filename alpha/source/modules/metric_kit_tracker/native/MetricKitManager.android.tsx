@@ -1,10 +1,10 @@
-// Module ID: 20815
-// Function ID: 20816
+// Module ID: 20838
+// Function ID: 20839
 // Name: MetricKitManager
-// Dependencies: [7785, 2]
+// Dependencies: [7786, 2]
 
-// Module 20815 (MetricKitManager)
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+// Module 20838 (MetricKitManager)
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 
 class MetricKitManager extends AutomaticLifecycleManager {

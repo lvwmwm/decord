@@ -1,14 +1,14 @@
 // Module ID: 8611
 // Function ID: 8612
 // Name: InteractionStore
-// Dependencies: [32, 502, 5250, 1088, 6343, 6342, 6228, 504, 572, 2]
+// Dependencies: [32, 502, 5250, 1088, 6344, 6343, 6229, 504, 572, 2]
 
 // Module 8611 (InteractionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
-import InteractionTypes from "InteractionTypes" /* 6342 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
+import InteractionTypes from "InteractionTypes" /* 6343 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -17,7 +17,7 @@ import size from "module_2" /* 2 */;
 let closure_10, closure_8, closure_9;
 
 let tmp4;
-const interactions_InteractionTypes = tmp4(6343);
+const interactions_InteractionTypes = tmp4(6344);
 function markInteractionByNonceCompleted(nonce) {
   if (null == nonce) {
     return false;
@@ -27,7 +27,7 @@ function markInteractionByNonceCompleted(nonce) {
     let tmp2 = tmp14.data.interactionType === InteractionTypes.InteractionTypes.MESSAGE_COMPONENT;
     const tmp17 = require;
     if (tmp2) {
-      tmp2 = tmp14.state === tmp17(6343).InteractionState.FAILED;
+      tmp2 = tmp14.state === tmp17(6344).InteractionState.FAILED;
     }
     if (tmp2) {
       return false;
@@ -176,7 +176,7 @@ obj = {
       if (null != closure_8[nonce]) {
         const tmp4 = require;
         if (closure_8[nonce].state === interactions_InteractionTypes.InteractionState.QUEUED) {
-          closure_8[nonce].state = tmp4(6343).InteractionState.CREATED;
+          closure_8[nonce].state = tmp4(6344).InteractionState.CREATED;
           const onCreate = tmp3.onCreate;
           if (onCreate != null) {
             onCreate(tmp);
@@ -200,7 +200,7 @@ obj = {
       return false;
     } else {
       if (null != closure_8[nonce]) {
-        const tmp = tmp22.data.interactionType === InteractionTypes.InteractionTypes.MESSAGE_COMPONENT && tmp22.state === tmp23(6343).InteractionState.FAILED;
+        const tmp = tmp22.data.interactionType === InteractionTypes.InteractionTypes.MESSAGE_COMPONENT && tmp22.state === tmp23(6344).InteractionState.FAILED;
         if (!tmp) {
           const onFailure = tmp22.onFailure;
           if (onFailure != null) {

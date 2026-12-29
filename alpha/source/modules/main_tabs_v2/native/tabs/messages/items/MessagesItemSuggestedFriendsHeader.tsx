@@ -1,12 +1,12 @@
-// Module ID: 18853
-// Function ID: 18854
+// Module ID: 18867
+// Function ID: 18868
 // Name: MessagesItemSuggestedFriendsHeader
-// Dependencies: [19, 17, 21, 5925, 575, 5398, 1662, 9114, 10820, 1114, 2]
+// Dependencies: [19, 17, 21, 5926, 575, 5398, 1662, 9114, 10820, 1114, 2]
 
-// Module 18853 (MessagesItemSuggestedFriendsHeader)
+// Module 18867 (MessagesItemSuggestedFriendsHeader)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9114 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

@@ -1,8 +1,8 @@
-// Module ID: 14191
-// Function ID: 14192
+// Module ID: 14259
+// Function ID: 14260
 // Dependencies: [2]
 
-// Module 14191
+// Module 14259
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/LeafIllocon-3x.png.js");

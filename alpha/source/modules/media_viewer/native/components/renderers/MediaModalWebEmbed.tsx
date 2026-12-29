@@ -1,14 +1,14 @@
-// Module ID: 15213
-// Function ID: 15214
+// Module ID: 15267
+// Function ID: 15268
 // Name: MediaModalWebEmbed
-// Dependencies: [32, 19, 21, 15214, 15217, 9143, 1384, 2]
+// Dependencies: [32, 19, 21, 15268, 15271, 9143, 1384, 2]
 
-// Module 15213 (MediaModalWebEmbed)
+// Module 15267 (MediaModalWebEmbed)
 import Fragment from "Fragment" /* 21 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import MediaModalWebViewBase from "MediaModalWebViewBase" /* 9143 */;
-import escapeDefault from "escape" /* 15214 */;
-import EmbedIFrameConfig from "EmbedIFrameConfig" /* 15217 */;
+import escapeDefault from "escape" /* 15268 */;
+import EmbedIFrameConfig from "EmbedIFrameConfig" /* 15271 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -39,7 +39,7 @@ function WebEmbed(onLoad) {
   const callback1 = react.useCallback(() => {
 
   }, []);
-  const obj2 = { html: "\n<html>\n  <head>\n    <meta name=\"viewport\" content=\"initial-scale=1\">\n    <style>\n      * {\n        margin: 0;\n        padding: 0;\n        background-color: #000;\n      }\n      iframe {\n        width: 100%;\n        height: 100%;\n        border: 0;\n      }\n    </style>\n  </head>\n  <body>\n    <iframe src=\"" + tmp6 + "\" allow=\"autoplay\" sandbox=\"" + onLoad(15217).EMBED_IFRAME_SANDBOX + "\" scrolling=\"no\"></iframe>\n  </body>\n</html>\n", baseUrl: baseURL };
+  const obj2 = { html: "\n<html>\n  <head>\n    <meta name=\"viewport\" content=\"initial-scale=1\">\n    <style>\n      * {\n        margin: 0;\n        padding: 0;\n        background-color: #000;\n      }\n      iframe {\n        width: 100%;\n        height: 100%;\n        border: 0;\n      }\n    </style>\n  </head>\n  <body>\n    <iframe src=\"" + tmp6 + "\" allow=\"autoplay\" sandbox=\"" + onLoad(15271).EMBED_IFRAME_SANDBOX + "\" scrolling=\"no\"></iframe>\n  </body>\n</html>\n", baseUrl: baseURL };
   MediaModalWebViewBaseDefault;
   tmp6 = escapeDefault(src);
   return <tmp5 style={style} source={obj2} baseURL={baseURL} playerState={first} onDataReceived={callback1} onToggleOverlay={onToggleOverlay} onError={onError} onLoad={callback} onLoadStart={onLoadStart} />;

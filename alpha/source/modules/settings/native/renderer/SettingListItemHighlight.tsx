@@ -1,14 +1,14 @@
-// Module ID: 17211
-// Function ID: 17212
+// Module ID: 17259
+// Function ID: 17260
 // Name: SettingListItemHighlight
-// Dependencies: [19, 17, 17206, 21, 5398, 575, 1662, 5951, 1715, 2]
+// Dependencies: [19, 17, 17254, 21, 5398, 575, 1662, 5952, 1715, 2]
 
-// Module 17211 (SettingListItemHighlight)
+// Module 17259 (SettingListItemHighlight)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 17206 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 17254 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
@@ -70,7 +70,7 @@ const memoResult = react.memo(function SettingListItemHighlight(start) {
   const useAnimatedStyle = tmp5.useAnimatedStyle;
   items1[1] = start(1662).withSequence;
   items1[2] = start(1662).withDelay;
-  items1[3] = start(5951).withTiming;
+  items1[3] = start(5952).withTiming;
   items1[4] = ease;
   items1[5] = closure_8;
   items1[6] = start(1715).scheduleOnRN;

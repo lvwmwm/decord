@@ -1,13 +1,13 @@
 // Module ID: 9339
 // Function ID: 9340
 // Name: GuildEventVoiceBanner
-// Dependencies: [19, 17, 5302, 6036, 21, 5398, 575, 9340, 504, 9348, 9343, 5834, 9350, 9326, 9480, 7031, 9461, 5939, 1114, 2]
+// Dependencies: [19, 17, 5302, 6037, 21, 5398, 575, 9340, 504, 9348, 9343, 5835, 9350, 9326, 9480, 7032, 9461, 5940, 1114, 2]
 
 // Module 9339 (GuildEventVoiceBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6036 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6037 */;
 import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9350 */;
 import guild_scheduled_events_GuildScheduledEventModalActionCreators from "guild_scheduled_events/GuildScheduledEventModalActionCreators" /* 9480 */;
 import react from "react" /* 19 */;

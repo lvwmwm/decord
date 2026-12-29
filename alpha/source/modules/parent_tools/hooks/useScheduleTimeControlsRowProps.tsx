@@ -1,14 +1,14 @@
-// Module ID: 17442
-// Function ID: 17443
+// Module ID: 17490
+// Function ID: 17491
 // Name: useScheduleTimeControlsRowProps
-// Dependencies: [21, 5925, 1114, 2935, 2]
+// Dependencies: [21, 5926, 1114, 2935, 2]
 // Exports: default
 
-// Module 17442 (useScheduleTimeControlsRowProps)
+// Module 17490 (useScheduleTimeControlsRowProps)
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1114 */;
 import _modDef2935 from "module_2935" /* 2935 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

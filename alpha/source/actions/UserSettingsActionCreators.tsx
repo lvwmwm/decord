@@ -1,10 +1,10 @@
-// Module ID: 5793
-// Function ID: 5794
+// Module ID: 5794
+// Function ID: 5795
 // Name: UserSettingsActionCreators
 // Dependencies: [5, 5422, 1195, 1194, 1071, 1197, 5231, 1198, 1229, 572, 5430, 5226, 2]
 // Exports: saveClientTheme, saveGuildFolders
 
-// Module 5793 (UserSettingsActionCreators)
+// Module 5794 (UserSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;

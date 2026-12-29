@@ -1,12 +1,12 @@
-// Module ID: 18747
-// Function ID: 18748
+// Module ID: 18761
+// Function ID: 18762
 // Name: useOrientationLock
-// Dependencies: [19, 5355, 1634, 7490, 9175, 2]
+// Dependencies: [19, 5355, 1634, 7491, 9175, 2]
 // Exports: default
 
-// Module 18747 (useOrientationLock)
+// Module 18761 (useOrientationLock)
 import DeviceUtils from "DeviceUtils" /* 5355 */;
-import useWideAuthViewDefault from "useWideAuthView" /* 7490 */;
+import useWideAuthViewDefault from "useWideAuthView" /* 7491 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

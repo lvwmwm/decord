@@ -1,27 +1,27 @@
-// Module ID: 12669
-// Function ID: 12670
+// Module ID: 12745
+// Function ID: 12746
 // Name: ChannelMembersActionSheet
-// Dependencies: [19, 17, 5250, 5311, 5305, 5262, 5330, 1071, 21, 5398, 575, 1637, 504, 1509, 6022, 12670, 9402, 1114, 7818, 7817, 7031, 5834, 8447, 12671, 10949, 8425, 12668, 11338, 8273, 7161, 9431, 5925, 2]
+// Dependencies: [19, 17, 5250, 5311, 5305, 5262, 5330, 1071, 21, 5398, 575, 1637, 504, 1509, 6023, 12746, 9402, 1114, 7819, 7818, 7032, 5835, 8447, 12747, 10949, 8425, 12744, 11337, 8273, 7162, 9431, 5926, 2]
 // Exports: default
 
-// Module 12669 (ChannelMembersActionSheet)
+// Module 12745 (ChannelMembersActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import useNavigation from "useNavigation" /* 1509 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useChannelNameDefault from "useChannelName" /* 6022 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useChannelNameDefault from "useChannelName" /* 6023 */;
 import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8447 */;
 import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9402 */;
 import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9431 */;
 import SettingsIcon from "SettingsIcon" /* 10949 */;
-import GroupPlusIcon from "GroupPlusIcon" /* 11338 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12668 */;
-import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12670 */;
-import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12671 */;
+import GroupPlusIcon from "GroupPlusIcon" /* 11337 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12744 */;
+import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12746 */;
+import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12747 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -132,9 +132,9 @@ export default function ChannelMembersActionSheet(arg0) {
         const obj7 = { title: intl5.string(intl7.t["9Oq93m"]), data: existingMembersRows };
         intl5 = tmp5(1114).intl;
         push2(obj7);
-        const BottomSheet = tmp5(7818).BottomSheet;
+        const BottomSheet = tmp5(7819).BottomSheet;
         const obj8 = { title: intl6.string(intl7.t.ES4CC6), subtitle: "#" + tmp9, trailing: tmp32Result };
-        const BottomSheetTitleHeader = tmp5(7817).BottomSheetTitleHeader;
+        const BottomSheetTitleHeader = tmp5(7818).BottomSheetTitleHeader;
         intl6 = tmp5(1114).intl;
         const _HermesInternal = HermesInternal;
         tmp32Result = canResult;
@@ -152,7 +152,7 @@ export default function ChannelMembersActionSheet(arg0) {
             accessibilityLabel: intl.string(intl7.t.XPDhcc),
             children: closure_11(SettingsIcon.SettingsIcon, {})
           };
-          const PressableOpacity = tmp5(7031).PressableOpacity;
+          const PressableOpacity = tmp5(7032).PressableOpacity;
           intl = tmp5(1114).intl;
           tmp32Result = tmp32(PressableOpacity, obj9);
         }
@@ -205,7 +205,7 @@ export default function ChannelMembersActionSheet(arg0) {
           stickySectionHeadersEnabled: false
         };
         obj16 = { paddingBottom: tmp4.bottom + nativeDefault.space.PX_16 };
-        const BottomSheetSectionList = tmp5(7161).BottomSheetSectionList;
+        const BottomSheetSectionList = tmp5(7162).BottomSheetSectionList;
         items6[1] = closure_11(BottomSheetSectionList, obj15);
         return closure_11(BottomSheet, obj10);
       }

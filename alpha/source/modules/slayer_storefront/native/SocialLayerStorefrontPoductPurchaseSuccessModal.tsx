@@ -1,27 +1,27 @@
-// Module ID: 14338
-// Function ID: 14339
+// Module ID: 14402
+// Function ID: 14403
 // Name: SocialLayerStorefrontPoductPurchaseSuccessModal
-// Dependencies: [32, 717, 19, 17, 5399, 6794, 7922, 1071, 21, 5398, 575, 1662, 5936, 5951, 5836, 1503, 504, 10163, 7919, 5925, 5939, 1114, 6121, 5952, 7790, 7057, 7106, 9060, 7840, 7837, 12293, 7861, 1259, 5934, 10754, 4369, 9711, 5598, 2]
+// Dependencies: [32, 717, 19, 17, 5399, 6795, 7923, 1071, 21, 5398, 575, 1662, 5937, 5952, 5837, 1503, 504, 10163, 7920, 5926, 5940, 1114, 6122, 5953, 7791, 7058, 7107, 9060, 7841, 7838, 12371, 7862, 1259, 5935, 10754, 4369, 9711, 5599, 2]
 // Exports: SocialLayerStorefrontProductGiftPurchaseSuccessModal, SocialLayerStorefrontProductSelfPurchaseSuccessModal
 
-// Module 14338 (SocialLayerStorefrontPoductPurchaseSuccessModal)
+// Module 14402 (SocialLayerStorefrontPoductPurchaseSuccessModal)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _modDef4369 from "module_4369" /* 4369 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import XSmallIcon from "XSmallIcon" /* 7106 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7919 */;
-import SocialLayerStorefrontConstants from "SocialLayerStorefrontConstants" /* 7922 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import XSmallIcon from "XSmallIcon" /* 7107 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7920 */;
+import SocialLayerStorefrontConstants from "SocialLayerStorefrontConstants" /* 7923 */;
 import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10754 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _toArray from "_toArray" /* 717 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import SKUStore from "SKUStore" /* 6794 */;
+import SKUStore from "SKUStore" /* 6795 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

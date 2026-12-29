@@ -1,19 +1,19 @@
-// Module ID: 11906
-// Function ID: 11907
+// Module ID: 11905
+// Function ID: 11906
 // Name: HorizontalAutocomplete
-// Dependencies: [19, 17, 5399, 5305, 5262, 5340, 1392, 1071, 21, 5398, 6010, 575, 1662, 5934, 5951, 504, 1189, 5925, 5598, 7867, 7885, 8877, 6920, 6022, 6121, 2]
+// Dependencies: [19, 17, 5399, 5305, 5262, 5340, 1392, 1071, 21, 5398, 6011, 575, 1662, 5935, 5952, 504, 1189, 5926, 5599, 7868, 7886, 8877, 6921, 6023, 6122, 2]
 
-// Module 11906 (HorizontalAutocomplete)
+// Module 11905 (HorizontalAutocomplete)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useMountEffectDefault from "useMountEffect" /* 5934 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import RoleIconUtils from "RoleIconUtils" /* 7867 */;
-import RoleIconDefault from "RoleIcon" /* 7885 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useMountEffectDefault from "useMountEffect" /* 5935 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import RoleIconUtils from "RoleIconUtils" /* 7868 */;
+import RoleIconDefault from "RoleIcon" /* 7886 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8877 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -25,7 +25,7 @@ import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
-import TextStyles from "TextStyles" /* 6010 */;
+import TextStyles from "TextStyles" /* 6011 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -184,16 +184,16 @@ let obj5 = {
     if (channel.type === constants.GUILD_CATEGORY) {
       channelIconWithGuild = AssetRegistryDefault;
     } else {
-      const tmp2Result = channel(6920);
+      const tmp2Result = channel(6921);
       channelIconWithGuild = tmp2Result.getChannelIconWithGuild(channel, tmp5);
     }
     const obj = { onPress, children: items };
     items = [closure_11(channel(1189).Icon, { source: channelIconWithGuild }), ];
     const tmp8 = closure_11(channel(1189).Icon, { source: channelIconWithGuild });
-    const tmp2Result2 = channel(6022);
+    const tmp2Result2 = channel(6023);
     const channelName = tmp2Result2.computeChannelName(channel, UserStore, RelationshipStore);
     const obj2 = { style: tmp.channelName, variant: "body-sm/semibold", children: channelName };
-    items[1] = closure_11(channel(5925).Text, obj2);
+    items[1] = closure_11(channel(5926).Text, obj2);
     return closure_12(HorizontalAutocompleteOption, obj);
   },
   Emoji(url) {

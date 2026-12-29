@@ -1,19 +1,19 @@
-// Module ID: 18975
-// Function ID: 18976
+// Module ID: 18998
+// Function ID: 18999
 // Name: GuildPowerupsProgressBar
-// Dependencies: [19, 17, 18976, 5262, 21, 575, 1662, 5952, 5398, 563, 18977, 18978, 5951, 13929, 7861, 1114, 2967, 9365, 5925, 7888, 2]
+// Dependencies: [19, 17, 18999, 5262, 21, 575, 1662, 5953, 5398, 563, 19000, 19001, 5952, 13997, 7862, 1114, 2967, 9365, 5926, 7889, 2]
 // Exports: default
 
-// Module 18975 (GuildPowerupsProgressBar)
+// Module 18998 (GuildPowerupsProgressBar)
 import nativeDefault from "native" /* 575 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13929 */;
-import GuildBoostingProgressBarActionCreators from "GuildBoostingProgressBarActionCreators" /* 18978 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13997 */;
+import GuildBoostingProgressBarActionCreators from "GuildBoostingProgressBarActionCreators" /* 19001 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildBoostingProgressBarPersistedStore from "GuildBoostingProgressBarPersistedStore" /* 18976 */;
+import GuildBoostingProgressBarPersistedStore from "GuildBoostingProgressBarPersistedStore" /* 18999 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1662 from "module_1662" /* 1662 */;

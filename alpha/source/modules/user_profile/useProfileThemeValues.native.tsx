@@ -1,10 +1,10 @@
-// Module ID: 7863
-// Function ID: 7864
+// Module ID: 7864
+// Function ID: 7865
 // Name: useProfileThemeValues
 // Dependencies: [19, 5399, 563, 575, 574, 2]
 // Exports: useProfileThemeValues
 
-// Module 7863 (useProfileThemeValues)
+// Module 7864 (useProfileThemeValues)
 import react from "react" /* 19 */;
 import shims from "shims" /* 574 */;
 import nativeDefault from "native" /* 575 */;

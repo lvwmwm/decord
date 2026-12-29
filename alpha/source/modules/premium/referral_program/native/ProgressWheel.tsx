@@ -1,17 +1,17 @@
-// Module ID: 14495
-// Function ID: 14496
+// Module ID: 14559
+// Function ID: 14560
 // Name: ProgressWheel
-// Dependencies: [19, 17, 21, 5398, 5916, 575, 14478, 6121, 14496, 8279, 14497, 2]
+// Dependencies: [19, 17, 21, 5398, 5917, 575, 14542, 6122, 14560, 8279, 14561, 2]
 // Exports: default
 
-// Module 14495 (ProgressWheel)
+// Module 14559 (ProgressWheel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5916 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import useToken from "useToken" /* 5917 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import inlineStyles from "inlineStyles" /* 8279 */;
-import useReferralProgramBannerDetails from "useReferralProgramBannerDetails" /* 14478 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14496 */;
+import useReferralProgramBannerDetails from "useReferralProgramBannerDetails" /* 14542 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14560 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -59,7 +59,7 @@ export default function ProgressWheel(arg0) {
   const tmp13 = React3;
   const tmp4Result4 = FastImageDefault;
   if (altImage == null) {
-    altImage = tmp4(14497);
+    altImage = tmp4(14561);
   }
   const obj6 = { source: { uri: altImage }, style: tmp.progressCircleImage };
   items[2] = tmp13(tmp4Result4, obj6);

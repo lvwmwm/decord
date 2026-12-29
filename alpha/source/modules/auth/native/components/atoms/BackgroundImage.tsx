@@ -1,10 +1,10 @@
-// Module ID: 6862
-// Function ID: 6863
+// Module ID: 6863
+// Function ID: 6864
 // Name: BackgroundImage
-// Dependencies: [19, 17, 21, 6214, 5405, 6863, 6864, 6121, 2]
+// Dependencies: [19, 17, 21, 6215, 5405, 6864, 6865, 6122, 2]
 // Exports: default
 
-// Module 6862 (BackgroundImage)
+// Module 6863 (BackgroundImage)
 import Fragment from "Fragment" /* 21 */;
 import shared from "shared" /* 5405 */;
 import react from "react" /* 19 */;
@@ -26,7 +26,7 @@ export default function BackgroundImage(backgroundImageSource) {
   if (flag === undefined) {
     flag = false;
   }
-  let tmp = flag(6214)();
+  let tmp = flag(6215)();
   dependencyMap = tmp;
   let items = [backgroundImageSource, flag, tmp];
   const memo = react.useMemo(() => {
@@ -39,16 +39,16 @@ export default function BackgroundImage(backgroundImageSource) {
       let tmp5Result;
       const obj2 = shared;
       if (obj2.isThemeDark(closure_2)) {
-        tmp5Result = tmp5(6863);
-      } else {
         tmp5Result = tmp5(6864);
+      } else {
+        tmp5Result = tmp5(6865);
       }
       tmp = tmp5Result;
     }
     return obj;
   }, items);
   let obj2 = {};
-  flag(6121);
+  flag(6122);
   const merged = Object.assign(memo);
   return <closure_4 style={closure_5.absoluteFill}>{null}</closure_4>;
 };

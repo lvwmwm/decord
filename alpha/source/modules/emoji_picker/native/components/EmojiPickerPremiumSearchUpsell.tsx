@@ -1,15 +1,15 @@
-// Module ID: 11579
-// Function ID: 11580
+// Module ID: 11578
+// Function ID: 11579
 // Name: EmojiPickerPremiumSearchUpsell
-// Dependencies: [19, 1392, 1071, 1394, 21, 5398, 1259, 10194, 10294, 10233, 10275, 2183, 11580, 1114, 8919, 575, 2]
+// Dependencies: [19, 1392, 1071, 1394, 21, 5398, 1259, 10194, 10294, 10233, 10275, 2183, 11579, 1114, 8919, 575, 2]
 // Exports: useEmojiPickerPremiumSearchUpsellClick, useEmojiPickerPremiumSearchUpsellViewed
 
-// Module 11579 (EmojiPickerPremiumSearchUpsell)
+// Module 11578 (EmojiPickerPremiumSearchUpsell)
 import Fragment from "Fragment" /* 21 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
 import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10275 */;
-import PremiumExpressionPickerSearchUpsellDefault from "PremiumExpressionPickerSearchUpsell" /* 11580 */;
+import PremiumExpressionPickerSearchUpsellDefault from "PremiumExpressionPickerSearchUpsell" /* 11579 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;

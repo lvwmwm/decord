@@ -1,10 +1,11 @@
-// Module ID: 11327
-// Function ID: 11328
+// Module ID: 11326
+// Function ID: 11327
 // Name: ConjureWebSocket
-// Dependencies: [1194, 5405, 2]
+// Dependencies: [1194, 5405, 8058, 2]
 
-// Module 11327 (ConjureWebSocket)
+// Module 11326 (ConjureWebSocket)
 import shared from "shared" /* 5405 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 8058 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import size from "module_2" /* 2 */;
 
@@ -530,6 +531,24 @@ class ConjureWebSocket {
     const error = new Error("WebSocket not open");
     throw error;
   }
+  sendPreviewActivity(activity) {
+    const self = this;
+    if (null != this.socket) {
+      const _WebSocket = WebSocket;
+      if (self.socket.readyState === WebSocket.OPEN) {
+        try {
+          const socket = self.socket;
+          const _JSON = JSON;
+          const obj = { type: "preview_activity", activity };
+          socket.send(JSON.stringify(obj));
+          return true;
+        } catch (err) {
+          return false;
+        }
+      }
+    }
+    return false;
+  }
   sendRestartSandbox() {
     const self = this;
     if (null != this.socket) {
@@ -594,15 +613,20 @@ class ConjureWebSocket {
     }
   }
   sendControlAck(id, failed, response, message) {
+    let obj3;
     const self = this;
     if (null != this.socket) {
       const _WebSocket = WebSocket;
       if (self.socket.readyState === WebSocket.OPEN) {
+        const obj2 = { platform: obj3.clientPlatform(), build_number: "36120900000000" };
+        obj3 = ConjureAnalytics;
         try {
           const socket = self.socket;
           const _JSON = JSON;
+          const send = socket.send;
           const obj = { type: "control_ack", id, status: failed, response, message };
-          socket.send(JSON.stringify(obj));
+          const merged = Object.assign(obj2);
+          send(stringify(obj));
         } catch (err) {
         }
       }

@@ -1,15 +1,15 @@
 // Module ID: 8482
 // Function ID: 8483
 // Name: SearchMessageStore
-// Dependencies: [502, 5250, 5340, 1071, 6078, 6335, 5342, 504, 572, 2]
+// Dependencies: [502, 5250, 5340, 1071, 6079, 6336, 5342, 504, 572, 2]
 
 // Module 8482 (SearchMessageStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ReactionUtils from "ReactionUtils" /* 5342 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6078 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6335 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6079 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6336 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;

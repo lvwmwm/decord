@@ -1,15 +1,15 @@
 // Module ID: 10922
 // Function ID: 10923
 // Name: DetailedGuildIdentityUserRow
-// Dependencies: [19, 17, 1392, 21, 5398, 575, 6021, 5598, 9497, 1189, 504, 8423, 7022, 2]
+// Dependencies: [19, 17, 1392, 21, 5398, 575, 6022, 5599, 9497, 1189, 504, 8423, 7023, 2]
 
 // Module 10922 (DetailedGuildIdentityUserRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
 import DiscordTagDefault from "DiscordTag" /* 9497 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -109,7 +109,7 @@ const memoResult1 = react.memo(function DetailedGuildIdentityUserRow(arrow) {
     } else {
       const obj5 = { accessibilityLabel, arrow, disabled, end, icon: tmp4Result2, label: closure_5(closure_8, obj7), onPress, start, subLabel, trailing, accessibilityRole, accessibilityState };
       tmp4Result2 = leading;
-      const TableRow = tmp(7022).TableRow;
+      const TableRow = tmp(7023).TableRow;
       if (leading == null) {
         const obj6 = { source: stateFromStores.getAvatarSource(guildId), size: native.AvatarSizes.SMALL };
         const Avatar = tmp(1189).Avatar;

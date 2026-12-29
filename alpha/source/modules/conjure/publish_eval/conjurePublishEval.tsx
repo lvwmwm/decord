@@ -1,7 +1,7 @@
 // Module ID: 11078
 // Function ID: 11079
 // Name: conjurePublishEval
-// Dependencies: [32, 5, 19, 5262, 1392, 7978, 5552, 7999, 11079, 11080, 1071, 11081, 504, 11082, 11083, 572, 4499, 1114, 11084, 2]
+// Dependencies: [32, 5, 19, 5262, 1392, 7979, 5552, 8000, 11079, 11080, 1071, 11081, 504, 11082, 11083, 572, 4499, 1114, 11084, 2]
 // Exports: conjurePublishEvalDimensionLabel, conjurePublishEvalScoreLabel, dismissConjurePublishEval, getPendingConjurePublishEval, requestConjurePublishEval, useActiveConjurePublishEval, useConjurePublishEvalForm, usePendingConjurePublishEval, useVisibleConjurePublishEval
 
 // Module 11078 (conjurePublishEval)
@@ -16,9 +16,9 @@ import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjureChatStore from "ConjureChatStore" /* 7978 */;
+import ConjureChatStore from "ConjureChatStore" /* 7979 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
 import ConjurePublishEvalCooldownStore from "ConjurePublishEvalCooldownStore" /* 11079 */;
 import ConjurePublishEvalStore from "ConjurePublishEvalStore" /* 11080 */;
 import size from "module_2" /* 2 */;

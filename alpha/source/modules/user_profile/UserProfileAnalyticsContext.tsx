@@ -1,13 +1,13 @@
 // Module ID: 9096
 // Function ID: 9097
 // Name: UserProfileAnalyticsContext
-// Dependencies: [19, 21, 7834, 9097, 1273, 2]
+// Dependencies: [19, 21, 7835, 9097, 1273, 2]
 // Exports: UserProfileAnalyticsProvider, useCreateUserProfileAnalyticsContext, useUserProfileAnalyticsContext
 
 // Module 9096 (UserProfileAnalyticsContext)
 import Fragment from "Fragment" /* 21 */;
 import v1 from "v1" /* 1273 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9097 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -116,7 +116,7 @@ export function useUserProfileAnalyticsContext() {
   let items2;
   let items3;
   const context = react.useContext(closure_5);
-  analyticsLocations = analyticsLocations(7834)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7835)().analyticsLocations;
   let obj = {
     context,
     trackUserProfileAction: react.useCallback((arg0) => {

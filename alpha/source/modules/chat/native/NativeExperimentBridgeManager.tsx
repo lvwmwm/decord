@@ -1,9 +1,9 @@
-// Module ID: 21400
-// Function ID: 21401
+// Module ID: 21422
+// Function ID: 21423
 // Name: NativeExperimentBridgeManager
-// Dependencies: [5, 17, 1249, 2199, 502, 9147, 1383, 12083, 10035, 504, 10034, 1259, 21401, 1289, 7785, 2]
+// Dependencies: [5, 17, 1249, 2199, 502, 9147, 1383, 12082, 10035, 504, 10034, 1259, 21423, 1289, 7786, 2]
 
-// Module 21400 (NativeExperimentBridgeManager)
+// Module 21422 (NativeExperimentBridgeManager)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -11,19 +11,19 @@ import HTTPUtils from "HTTPUtils" /* 1289 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 10034 */;
 import react_nativeDefault from "react-native" /* 10035 */;
-import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21401 */;
+import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21423 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaPlaybackExperiment_mod from "MediaPlaybackExperiment" /* 9147 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, result;
 
 let tmp;
-const YYTextReplacementExperiment = tmp(12083);
+const YYTextReplacementExperiment = tmp(12082);
 function initializeExperiments() {
   return obj(...arguments);
 }

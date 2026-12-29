@@ -1,7 +1,7 @@
 // Module ID: 11204
 // Function ID: 11205
 // Name: AppLauncherUtils
-// Dependencies: [109, 5, 10168, 2151, 11205, 1071, 6895, 5403, 1114, 2160, 5581, 8083, 11207, 1383, 2126, 8488, 11208, 8831, 6228, 5832, 1419, 11206, 11220, 8486, 11221, 2]
+// Dependencies: [109, 5, 10168, 2151, 11205, 1071, 6896, 5403, 1114, 2160, 5581, 8083, 11207, 1383, 2126, 8488, 11208, 8831, 6229, 5833, 1419, 11206, 11220, 8486, 11221, 2]
 // Exports: appLauncherShowsRecommendations, ensureRecommendationSectionsOnlyContainActivities, executeAppLauncherCommand, formatPrimaryEntryPointCommandName, getApplicationDetails, getConjureProjectId, getEmbeddedActivityConfig, getInstallAppProps, getInstallAppPropsFromProfileApplication, getInstallableApplication, getSectionDescription, getSectionName, getShelfBadgeNameIfActive, isActivityApp, isAppAvailableInAppLauncher, isApplicationAdSupported, isApplicationMonetizedWithIAP, isConjureAppWithoutIcon, isPartnerApplication, isPromotedApplication, isRealApplication
 
 // Module 11204 (AppLauncherUtils)
@@ -13,7 +13,7 @@ import Server from "Server" /* 2126 */;
 import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2160 */;
 import MessageConstants from "MessageConstants" /* 5403 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6895 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6896 */;
 import ApplicationFlagUtils from "ApplicationFlagUtils" /* 8083 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8486 */;
 import AppLauncherTypes from "AppLauncherTypes" /* 11206 */;

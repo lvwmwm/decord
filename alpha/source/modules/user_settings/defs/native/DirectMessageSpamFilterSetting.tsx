@@ -1,16 +1,16 @@
-// Module ID: 17363
-// Function ID: 17364
+// Module ID: 17411
+// Function ID: 17412
 // Name: DirectMessageSpamFilterSetting
-// Dependencies: [19, 8661, 17364, 5226, 12315, 1114, 17366, 2]
+// Dependencies: [19, 8661, 17412, 5226, 12393, 1114, 17414, 2]
 
-// Module 17363 (DirectMessageSpamFilterSetting)
+// Module 17411 (DirectMessageSpamFilterSetting)
 import intl3 from "intl" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import SettingsConstants from "SettingsConstants" /* 8661 */;
-import ModerationUtils from "ModerationUtils" /* 17364 */;
-import useDerivedDMSpamFilterSetting from "useDerivedDMSpamFilterSetting" /* 17366 */;
+import ModerationUtils from "ModerationUtils" /* 17412 */;
+import useDerivedDMSpamFilterSetting from "useDerivedDMSpamFilterSetting" /* 17414 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 12315 */;
+import SettingBuilders from "SettingBuilders" /* 12393 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

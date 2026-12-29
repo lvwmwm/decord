@@ -1,7 +1,7 @@
 // Module ID: 8439
 // Function ID: 8440
 // Name: CardSection
-// Dependencies: [19, 17, 1071, 21, 5398, 6010, 575, 8440, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 6011, 575, 8440, 2]
 // Exports: default
 
 // Module 8439 (CardSection)
@@ -12,7 +12,7 @@ import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8440 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
-import TextStyles_mod from "TextStyles" /* 6010 */;
+import TextStyles_mod from "TextStyles" /* 6011 */;
 import size from "module_2" /* 2 */;
 
 let DISPLAY_EXTRABOLD;

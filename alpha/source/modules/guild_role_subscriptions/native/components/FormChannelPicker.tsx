@@ -1,14 +1,14 @@
-// Module ID: 21336
-// Function ID: 21337
+// Module ID: 21358
+// Function ID: 21359
 // Name: FormChannelPicker
-// Dependencies: [19, 5250, 21, 504, 6022, 17874, 6970, 7022, 5925, 1114, 5834, 21337, 2128, 2]
+// Dependencies: [19, 5250, 21, 504, 6023, 17888, 6971, 7023, 5926, 1114, 5835, 21359, 2128, 2]
 // Exports: default
 
-// Module 21336 (FormChannelPicker)
+// Module 21358 (FormChannelPicker)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import useChannelNameDefault from "useChannelName" /* 6022 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import useChannelNameDefault from "useChannelName" /* 6023 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
@@ -31,15 +31,15 @@ export default function FormChannelPicker(channelId) {
   stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
   let tmp5Result = useChannelNameDefault(stateFromStores);
   if (null != stateFromStores) {
-    const tmpResult = tmp(17874);
+    const tmpResult = tmp(17888);
     let TextIcon = tmpResult.getChannelIconComponentOrDefault(stateFromStores);
   } else {
-    TextIcon = tmp(6970).TextIcon;
+    TextIcon = tmp(6971).TextIcon;
   }
-  const TableRow = tmp(7022).TableRow;
+  const TableRow = tmp(7023).TableRow;
   if (tmp5Result == null) {
     const obj3 = { variant: "body-md/medium", color: "text-muted", children: intl.string(tmp(1114).t.r2ptsz) };
-    const Text = tmp(5925).Text;
+    const Text = tmp(5926).Text;
     intl = tmp(1114).intl;
     tmp5Result = tmp5(Text, obj3);
   }
@@ -49,7 +49,7 @@ export default function FormChannelPicker(channelId) {
     const obj = { guildId: importDefault, selectedChannelId: id, onChannelSelected: dependencyMap };
     id = undefined;
     ActionSheetActionCreatorsDefault;
-    const tmp2 = asyncRequire(21337, dependencyMap.paths);
+    const tmp2 = asyncRequire(21359, dependencyMap.paths);
     if (stateFromStores != null) {
       id = stateFromStores.id;
     }

@@ -1,9 +1,9 @@
-// Module ID: 17165
-// Function ID: 17166
+// Module ID: 17213
+// Function ID: 17214
 // Name: HexagonCampaignPromoGradient
 // Dependencies: [2]
 
-// Module 17165 (HexagonCampaignPromoGradient)
+// Module 17213 (HexagonCampaignPromoGradient)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/hexagon_campaign/HexagonCampaignPromoGradient.tsx");

@@ -1,10 +1,10 @@
-// Module ID: 13599
-// Function ID: 13600
+// Module ID: 13668
+// Function ID: 13669
 // Name: getApplicationInstallURL
 // Dependencies: [1071, 2]
 // Exports: getActivityLaunchURL, getApplicationInstallURL
 
-// Module 13599 (getApplicationInstallURL)
+// Module 13668 (getApplicationInstallURL)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

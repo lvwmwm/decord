@@ -1,10 +1,10 @@
-// Module ID: 12952
-// Function ID: 12953
+// Module ID: 13024
+// Function ID: 13025
 // Name: MessageAttachmentUtils
 // Dependencies: [5330, 1071, 8848, 8853, 8852, 9202, 563, 5226, 9118, 1114, 2]
 // Exports: getObscureReasonForAttachment, getObscureReasonForEmbed, getObscureReasonForUnfurledMediaItem, getObscuredAlt, useShouldObscure
 
-// Module 12952 (MessageAttachmentUtils)
+// Module 13024 (MessageAttachmentUtils)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8848 */;

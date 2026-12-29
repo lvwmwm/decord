@@ -1,22 +1,22 @@
-// Module ID: 5778
-// Function ID: 5779
+// Module ID: 5779
+// Function ID: 5780
 // Name: applyBackgroundOption
-// Dependencies: [5, 1392, 5779, 5780, 1071, 5781, 5623, 5794, 1419, 5799, 5784, 5783, 5800, 2]
+// Dependencies: [5, 1392, 5780, 5781, 1071, 5782, 5624, 5795, 1419, 5800, 5785, 5784, 5801, 2]
 // Exports: applyBackgroundOptionPreview, applyInitialVideoBackgroundOption
 
-// Module 5778 (applyBackgroundOption)
+// Module 5779 (applyBackgroundOption)
 import Constants from "Constants" /* 1071 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5623 */;
-import VideoBackgroundActionCreators from "VideoBackgroundActionCreators" /* 5781 */;
-import LastUsedVideoBackgroundOption from "LastUsedVideoBackgroundOption" /* 5783 */;
-import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 5794 */;
-import getFilterImageDefault from "getFilterImage" /* 5799 */;
-import isVideoBackgroundEnabledDefault from "isVideoBackgroundEnabled" /* 5800 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5624 */;
+import VideoBackgroundActionCreators from "VideoBackgroundActionCreators" /* 5782 */;
+import LastUsedVideoBackgroundOption from "LastUsedVideoBackgroundOption" /* 5784 */;
+import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 5795 */;
+import getFilterImageDefault from "getFilterImage" /* 5800 */;
+import isVideoBackgroundEnabledDefault from "isVideoBackgroundEnabled" /* 5801 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;
-import VideoBackgroundStore from "VideoBackgroundStore" /* 5779 */;
-import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5780 */;
+import VideoBackgroundStore from "VideoBackgroundStore" /* 5780 */;
+import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5781 */;
 import size from "module_2" /* 2 */;
 
 let c8, c9;
@@ -203,83 +203,31 @@ function applyBackgroundOptionLive() {
 }
 obj = function _applyBackgroundOptionLive() {
   obj = _asyncToGenerator(async (arg0, arg1) => {
+    let closure_2;
+    let closure_3;
     let closure_0 = arg0;
     const track = arg1;
     let c4 = 0;
     let c5 = 0;
     const iter = (async (arg0, value) => {
-      if (c5 === 2) {
-        c5 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
-        if (arg0 === 1) {
-          throw value;
-        } else if (arg0 === 2) {
-          return { value, done: true };
-        } else {
-          return { value: "JSON", done: null };
-        }
-      } else {
-        try {
-          let location;
-          let flag;
-          c5 = 2;
-          if (0 === c4) {
-            if (arg0 === 1) {
-              c5 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c5 = 3;
-              return { value, done: true };
-            } else {
-              closure_3 = tmp4;
-              closure_2 = tmp;
-              location = undefined;
-              flag = track.track;
-              const tmp22 = track;
-              if (flag === undefined) {
-                flag = true;
-              }
-              location = tmp22.location;
-              c4 = 1;
-              c5 = 1;
-              return { value: "formatToPlainString", done: null };
-            }
-          } else if (1 === c4) {
-            if (arg0 === 1) {
-              c5 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c5 = 3;
-              return { value, done: true };
-            } else {
-              const obj5 = { type: closure_131_0(closure_131_2[6]).FilterTargetType.INPUT_DEVICE };
-              const CAMERA_BACKGROUND_LIVE = closure_131_0(closure_131_2[6]).FilterSettingsKey.CAMERA_BACKGROUND_LIVE;
-              c4 = 2;
-              c5 = 1;
-              const obj6 = { value: closure_131_11(CAMERA_BACKGROUND_LIVE, obj5, closure_0), done: false };
-              return obj6;
-            }
-          } else if (arg0 === 1) {
-            c5 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 3;
-            return { value, done: true };
-          } else {
-            const tmp6 = flag;
-            if (tmp6) {
-              obj = closure_131_0(closure_131_2[10]);
-              const result = obj.trackBackgroundOptionUpdated(closure_0, location, "Enabled");
-            }
-            c5 = 3;
-            return { value: "JSON", done: null };
-          }
-        } catch (tmp23) {
-          c5 = 3;
-          throw tmp23;
-        }
+      let flag;
+      let location;
+      const obj5 = { type: closure_131_0(closure_131_2[6]).FilterTargetType.INPUT_DEVICE };
+      const CAMERA_BACKGROUND_LIVE = closure_131_0(closure_131_2[6]).FilterSettingsKey.CAMERA_BACKGROUND_LIVE;
+      await closure_131_11(CAMERA_BACKGROUND_LIVE, obj5, closure_0);
+      const tmp6 = flag;
+      if (tmp6) {
+        obj = closure_131_0(closure_131_2[10]);
+        const result = obj.trackBackgroundOptionUpdated(closure_0, location, "Enabled");
       }
+      await "JSON";
+      flag = track.track;
+      const tmp22 = track;
+      if (flag === undefined) {
+        flag = true;
+      }
+      location = tmp22.location;
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -288,85 +236,33 @@ obj = function _applyBackgroundOptionLive() {
 };
 obj = function _applyBackgroundOptionPreview() {
   obj = _asyncToGenerator(async (arg0, streamId, arg2) => {
+    let closure_3;
+    let closure_4;
     let closure_0 = arg0;
     const track = arg2;
     let c5 = 0;
     let c6 = 0;
     const iter = (async (arg0, value, arg2) => {
-      if (c6 === 2) {
-        c6 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
-        if (arg0 === 1) {
-          throw value;
-        } else if (arg0 === 2) {
-          return { value, done: true };
-        } else {
-          return { value: "JSON", done: null };
-        }
-      } else {
-        try {
-          let location;
-          let flag;
-          c6 = 2;
-          if (0 === c5) {
-            if (arg0 === 1) {
-              c6 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c6 = 3;
-              return { value, done: true };
-            } else {
-              closure_4 = tmp4;
-              closure_3 = tmp;
-              location = undefined;
-              flag = track.track;
-              const tmp15 = track;
-              if (flag === undefined) {
-                flag = true;
-              }
-              location = tmp15.location;
-              c5 = 1;
-              c6 = 1;
-              return { value: "formatToPlainString", done: null };
-            }
-          } else if (1 === c5) {
-            if (arg0 === 1) {
-              c6 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c6 = 3;
-              return { value, done: true };
-            } else {
-              const obj7 = closure_132_0(closure_132_2[5]);
-              const result = obj7.startApplyMediaFilterSettings();
-              const obj5 = { type: closure_132_0(closure_132_2[6]).FilterTargetType.STREAM, streamId };
-              const CAMERA_BACKGROUND_PREVIEW = closure_132_0(closure_132_2[6]).FilterSettingsKey.CAMERA_BACKGROUND_PREVIEW;
-              c5 = 2;
-              c6 = 1;
-              const obj6 = { value: closure_132_11(CAMERA_BACKGROUND_PREVIEW, obj5, closure_0), done: false };
-              return obj6;
-            }
-          } else if (arg0 === 1) {
-            c6 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c6 = 3;
-            return { value, done: true };
-          } else {
-            const tmp6 = flag;
-            if (tmp6) {
-              obj = closure_132_0(closure_132_2[10]);
-              const result1 = obj.trackBackgroundOptionUpdated(closure_0, location, "Preview");
-            }
-            c6 = 3;
-            return { value: "JSON", done: null };
-          }
-        } catch (tmp16) {
-          c6 = 3;
-          throw tmp16;
-        }
+      let flag;
+      let location;
+      const obj7 = closure_132_0(closure_132_2[5]);
+      const result = obj7.startApplyMediaFilterSettings();
+      const obj5 = { type: closure_132_0(closure_132_2[6]).FilterTargetType.STREAM, streamId };
+      const CAMERA_BACKGROUND_PREVIEW = closure_132_0(closure_132_2[6]).FilterSettingsKey.CAMERA_BACKGROUND_PREVIEW;
+      await closure_132_11(CAMERA_BACKGROUND_PREVIEW, obj5, closure_0);
+      const tmp6 = flag;
+      if (tmp6) {
+        obj = closure_132_0(closure_132_2[10]);
+        const result1 = obj.trackBackgroundOptionUpdated(closure_0, location, "Preview");
       }
+      await "JSON";
+      flag = track.track;
+      const tmp15 = track;
+      if (flag === undefined) {
+        flag = true;
+      }
+      location = tmp15.location;
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;

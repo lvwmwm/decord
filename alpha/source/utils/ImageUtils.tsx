@@ -361,9 +361,9 @@ export function makeCssUrlString(arg0) {
   return str;
 }
 export { getPalette };
-export function getPaletteForAvatar(automodAvatarURL) {
+export function getPaletteForAvatar(src) {
   const _default = utils_ImageUtils.default;
-  return _default.getPaletteForAvatarMobile(automodAvatarURL);
+  return _default.getPaletteForAvatarMobile(src);
 }
 export function readFileAsBase64(value) {
   let closure_0 = value;

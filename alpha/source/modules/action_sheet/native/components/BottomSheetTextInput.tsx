@@ -1,9 +1,9 @@
-// Module ID: 13648
-// Function ID: 13649
+// Module ID: 13716
+// Function ID: 13717
 // Name: components/BottomSheetTextInput
 // Dependencies: [2, 9436]
 
-// Module 13648 (components/BottomSheetTextInput)
+// Module 13716 (components/BottomSheetTextInput)
 import Sheet_BottomSheetTextInput from "Sheet/BottomSheetTextInput" /* 9436 */;
 import size from "module_2" /* 2 */;
 

@@ -1,11 +1,11 @@
-// Module ID: 5701
-// Function ID: 5702
+// Module ID: 5702
+// Function ID: 5703
 // Name: DaveKeyHolderLingerTracker
-// Dependencies: [5606, 2]
+// Dependencies: [5607, 2]
 // Exports: classifyDaveLinger
 
-// Module 5701 (DaveKeyHolderLingerTracker)
-import TimeUtils from "TimeUtils" /* 5606 */;
+// Module 5702 (DaveKeyHolderLingerTracker)
+import TimeUtils from "TimeUtils" /* 5607 */;
 import size from "module_2" /* 2 */;
 
 let set = new Set();
@@ -68,7 +68,7 @@ class DaveKeyHolderLingerTracker {
         detail.removalTransition = undefined;
         detail.readdedAfterRemoval = true;
         const _Object = Object;
-        const merged = Object.assign(detail.detail, { commit_ms: "tag", commit_callback_ms: "code", ready_ms: "call", execute_received_ms: "count", execute_answered_ms: "color" });
+        const merged = Object.assign(detail.detail, { commit_ms: "t", commit_callback_ms: "code", ready_ms: "pointerEvents", execute_received_ms: "useMemo", execute_answered_ms: "_desired" });
       }
     });
     self.installed = installedUsers;

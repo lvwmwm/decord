@@ -1,22 +1,22 @@
-// Module ID: 12967
-// Function ID: 12968
+// Module ID: 13039
+// Function ID: 13040
 // Name: subscribeGuildMembers
-// Dependencies: [19, 6250, 12, 1245, 12634, 2]
+// Dependencies: [19, 6251, 12, 1245, 12710, 2]
 // Exports: useEnsureHydratedGuildUsers, useSubscribeGuildMembers
 
-// Module 12967 (subscribeGuildMembers)
+// Module 13039 (subscribeGuildMembers)
 import react from "react" /* 19 */;
-import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6250 */;
+import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6251 */;
 import size from "module_2" /* 2 */;
 
 let c5 = false;
 const result = size.fileFinishedImporting("lib/guild/subscribeGuildMembers.tsx");
 
 export const MAX_GUILD_MEMBER_SUBSCRIPTIONS = 50;
-export function useSubscribeGuildMembers(memo, AddMembersActionSheet) {
+export function useSubscribeGuildMembers(memo, ConjureOtherActiveUsers) {
   let closure_0 = memo;
-  let closure_1 = AddMembersActionSheet;
-  const items = [memo, AddMembersActionSheet];
+  let closure_1 = ConjureOtherActiveUsers;
+  const items = [memo, ConjureOtherActiveUsers];
   const effect = react.useEffect(() => {
     let reason;
     let arr = useEnsureHydratedGuildUsers(dependencyMap[2]);

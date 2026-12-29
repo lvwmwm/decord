@@ -1,24 +1,24 @@
-// Module ID: 15735
-// Function ID: 15736
+// Module ID: 15787
+// Function ID: 15788
 // Name: PresetAvatarSelect
-// Dependencies: [19, 17, 21, 15736, 15737, 15738, 15739, 15740, 15741, 15742, 15743, 1150, 1114, 5398, 575, 5925, 7031, 6121, 2]
+// Dependencies: [19, 17, 21, 15788, 15789, 15790, 15791, 15792, 15793, 15794, 15795, 1150, 1114, 5398, 575, 5926, 7032, 6122, 2]
 // Exports: default, getDefaultAvatar
 
-// Module 15735 (PresetAvatarSelect)
+// Module 15787 (PresetAvatarSelect)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import react_nativeDefault from "react-native" /* 1150 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import Pressables from "Pressables" /* 7031 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15736 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 15737 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 15738 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 15739 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 15740 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 15741 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 15742 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 15743 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import Pressables from "Pressables" /* 7032 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15788 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 15789 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 15790 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 15791 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 15792 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 15793 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 15794 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 15795 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,12 +1,12 @@
 // Module ID: 9766
 // Function ID: 9767
 // Name: CollectiblesShopCardVariants
-// Dependencies: [19, 17, 21, 5398, 575, 9063, 9767, 7801, 9768, 9733, 8536, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 9063, 9767, 7802, 9768, 9733, 8536, 2]
 
 // Module 9766 (CollectiblesShopCardVariants)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7801 */;
+import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7802 */;
 import useProductPurchaseState from "useProductPurchaseState" /* 9063 */;
 import useIsVariantColorLightDefault from "useIsVariantColorLight" /* 9767 */;
 import PlusSmallIcon2 from "PlusSmallIcon" /* 9768 */;

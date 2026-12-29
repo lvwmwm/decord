@@ -1,15 +1,15 @@
-// Module ID: 14433
-// Function ID: 14434
+// Module ID: 14497
+// Function ID: 14498
 // Name: BadgeProgressSection
-// Dependencies: [19, 17, 21, 5398, 575, 14413, 5925, 1114, 14404, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 14477, 5926, 1114, 14468, 2]
 // Exports: default
 
-// Module 14433 (BadgeProgressSection)
+// Module 14497 (BadgeProgressSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import BadgeArtImageDefault from "BadgeArtImage" /* 14404 */;
-import BadgeDetailsUtils from "BadgeDetailsUtils" /* 14413 */;
+import BadgeArtImageDefault from "BadgeArtImage" /* 14468 */;
+import BadgeDetailsUtils from "BadgeDetailsUtils" /* 14477 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -83,7 +83,7 @@ export default function BadgeProgressSection(arg0) {
   }
   const obj2 = { style: tmp.section, children: items };
   const obj3 = { variant: "body-sm/medium", color: "text-default", children: intl.string(intl3.t["2m/g2c"]) };
-  const Text = tmp2(5925).Text;
+  const Text = tmp2(5926).Text;
   intl = tmp2(1114).intl;
   items = [React3(Text, obj3), ];
   let tmp9Result = null != currentArtUrl;
@@ -97,7 +97,7 @@ export default function BadgeProgressSection(arg0) {
   const obj6 = { style: tmp.content, children: items2 };
   if (tmp9Result4) {
     const obj7 = { variant: "body-sm/medium", "aria-hidden": null != threshold, children: helperText };
-    tmp9Result4 = tmp9(tmp2(5925).Text, obj7);
+    tmp9Result4 = tmp9(tmp2(5926).Text, obj7);
   }
   items2 = [tmp9Result4, ];
   let tmp9Result5 = null != threshold;

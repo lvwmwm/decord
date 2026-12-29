@@ -1,25 +1,25 @@
-// Module ID: 19335
-// Function ID: 19336
+// Module ID: 19358
+// Function ID: 19359
 // Name: ForYouItemActionButtons
-// Dependencies: [5, 32, 19, 17, 5250, 1392, 1071, 21, 5398, 1109, 1662, 1715, 5951, 5924, 5939, 1114, 563, 8662, 18798, 6149, 6185, 10825, 9293, 8194, 8197, 6116, 12567, 1259, 2]
+// Dependencies: [5, 32, 19, 17, 5250, 1392, 1071, 21, 5398, 1109, 1662, 1715, 5952, 5925, 5940, 1114, 563, 8662, 18812, 6150, 6186, 10825, 9293, 8194, 8197, 6117, 12643, 1259, 2]
 // Exports: ForYouItemActionButtons, useItemActionButtonPropsV2
 
-// Module 19335 (ForYouItemActionButtons)
+// Module 19358 (ForYouItemActionButtons)
 import react_native from "react-native" /* 17 */;
 import intl20 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import parseURLDefault from "parseURL" /* 6149 */;
-import handleSupportedURLDefault from "handleSupportedURL" /* 6185 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
+import parseURLDefault from "parseURL" /* 6150 */;
+import handleSupportedURLDefault from "handleSupportedURL" /* 6186 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8197 */;
 import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9293 */;
 import PeopleUtilsDefault from "PeopleUtils" /* 10825 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18798 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18812 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -318,9 +318,9 @@ class IncomingFriendRequestActions {
       },
       children: map1(Button, obj3, "accept_friend_request")
     };
-    Stack = tmp5(5924).Stack;
+    Stack = tmp5(5925).Stack;
     obj3 = { text: intl.string(intl20.t.zf5jU5), variant: "primary", size: str2, onPress: onAccept };
-    Button = tmp5(5939).Button;
+    Button = tmp5(5940).Button;
     intl = tmp5(1114).intl;
     let str = "md";
     str2 = "md";
@@ -329,7 +329,7 @@ class IncomingFriendRequestActions {
     }
     const items15 = [map1(View2, obj2), ];
     const obj4 = { text: intl2.string(intl20.t.EBN847), variant: "secondary", size: str3, onPress: onIgnore };
-    const Button2 = tmp5(5939).Button;
+    const Button2 = tmp5(5940).Button;
     intl2 = tmp5(1114).intl;
     str3 = str;
     if (compactMode) {
@@ -349,7 +349,7 @@ class IncomingFriendRequestActions {
     View2 = tmp50(1662).View;
     const merged = Object.assign(animatedProps);
     obj7 = { variant: "secondary", text: intl3.string(intl20.t.n8nU4W), icon: map1(View3, obj8), size: str, onPress: onWavePress };
-    Button3 = tmp5(5939).Button;
+    Button3 = tmp5(5940).Button;
     intl3 = tmp5(1114).intl;
     obj8 = { style: animatedStyle1, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: map1(View4, obj9) };
     View3 = tmp50(1662).View;

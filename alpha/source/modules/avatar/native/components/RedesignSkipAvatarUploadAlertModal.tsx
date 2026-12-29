@@ -1,12 +1,12 @@
-// Module ID: 15726
-// Function ID: 15727
+// Module ID: 15778
+// Function ID: 15779
 // Name: RedesignSkipAvatarUploadAlertModal
-// Dependencies: [19, 21, 5851, 1114, 5851, 2]
+// Dependencies: [19, 21, 5852, 1114, 5852, 2]
 // Exports: default
 
-// Module 15726 (RedesignSkipAvatarUploadAlertModal)
+// Module 15778 (RedesignSkipAvatarUploadAlertModal)
 import intl5 from "intl" /* 1114 */;
-import AlertModal2 from "AlertModal" /* 5851 */;
+import AlertModal2 from "AlertModal" /* 5852 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

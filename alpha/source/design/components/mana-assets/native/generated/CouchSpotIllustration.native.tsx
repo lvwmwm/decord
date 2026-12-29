@@ -1,14 +1,14 @@
-// Module ID: 14687
-// Function ID: 14688
+// Module ID: 14751
+// Function ID: 14752
 // Name: CouchSpotIllustration
-// Dependencies: [19, 21, 14688, 14689, 14690, 7122, 6121, 2]
+// Dependencies: [19, 21, 14752, 14753, 14754, 7123, 6122, 2]
 
-// Module 14687 (CouchSpotIllustration)
+// Module 14751 (CouchSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7122 */;
-import _modDef14688 from "module_14688" /* 14688 */;
-import _modDef14689 from "module_14689" /* 14689 */;
-import _modDef14690 from "module_14690" /* 14690 */;
+import react_native from "react-native" /* 7123 */;
+import _modDef14752 from "module_14752" /* 14752 */;
+import _modDef14753 from "module_14753" /* 14753 */;
+import _modDef14754 from "module_14754" /* 14754 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class CouchSpotIllustration {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef14688 };
+let obj2 = { uri: _modDef14752 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef14689 };
+let obj3 = { uri: _modDef14753 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef14690 };
+obj[3] = { uri: _modDef14754 };
 CouchSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
-({ uri: _modDef14690 });
+({ uri: _modDef14754 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/CouchSpotIllustration.native.tsx");
 

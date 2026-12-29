@@ -1,12 +1,12 @@
 // Module ID: 9568
 // Function ID: 9569
 // Name: useDisplayNameStylesFont
-// Dependencies: [1402, 6713, 9569, 2]
+// Dependencies: [1402, 6714, 9569, 2]
 // Exports: useDisplayNameStylesFont
 
 // Module 9568 (useDisplayNameStylesFont)
 import DisplayNameFont from "DisplayNameFont" /* 1402 */;
-import useDisplayNameStylesEnabled from "useDisplayNameStylesEnabled" /* 6713 */;
+import useDisplayNameStylesEnabled from "useDisplayNameStylesEnabled" /* 6714 */;
 import useDisplayNameFontsAvailable from "useDisplayNameFontsAvailable" /* 9569 */;
 import size from "module_2" /* 2 */;
 

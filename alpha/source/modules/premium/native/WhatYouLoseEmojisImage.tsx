@@ -1,13 +1,13 @@
 // Module ID: 10532
 // Function ID: 10533
 // Name: WhatYouLoseEmojisImage
-// Dependencies: [19, 21, 10533, 10534, 6121, 7122, 2]
+// Dependencies: [19, 21, 10533, 10534, 6122, 7123, 2]
 // Exports: WhatYouLoseEmojisImage
 
 // Module 10532 (WhatYouLoseEmojisImage)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import react_native from "react-native" /* 7122 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import react_native from "react-native" /* 7123 */;
 import _modDef10533 from "module_10533" /* 10533 */;
 import _modDef10534 from "module_10534" /* 10534 */;
 import react from "react" /* 19 */;

@@ -1,7 +1,7 @@
 // Module ID: 9092
 // Function ID: 9093
 // Name: Banner
-// Dependencies: [19, 17, 1071, 21, 5398, 1089, 6121, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 1089, 6122, 2]
 // Exports: default
 
 // Module 9092 (Banner)
@@ -9,7 +9,7 @@ import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

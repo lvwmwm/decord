@@ -1,15 +1,15 @@
-// Module ID: 19545
-// Function ID: 19546
+// Module ID: 19578
+// Function ID: 19579
 // Name: useConjurePreviewMenu
-// Dependencies: [19, 8054, 15479, 19546, 6115, 504, 19547, 19549, 1114, 4499, 2]
+// Dependencies: [19, 8054, 19579, 6116, 504, 19580, 19582, 1114, 4499, 2]
 // Exports: default
 
-// Module 19545 (useConjurePreviewMenu)
+// Module 19578 (useConjurePreviewMenu)
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ToastUtils from "ToastUtils" /* 6115 */;
-import conjureExternalConnections from "conjureExternalConnections" /* 19547 */;
-import conjureProjectMenuItems from "conjureProjectMenuItems" /* 19549 */;
+import ToastUtils from "ToastUtils" /* 6116 */;
+import conjureExternalConnections from "conjureExternalConnections" /* 19580 */;
+import conjureProjectMenuItems from "conjureProjectMenuItems" /* 19582 */;
 import react from "react" /* 19 */;
 import ConjureSettingsStore from "ConjureSettingsStore" /* 8054 */;
 import size from "module_2" /* 2 */;
@@ -18,49 +18,42 @@ const result = size.fileFinishedImporting("modules/conjure/preview/native/useCon
 
 export default function useConjurePreviewMenu(projectId) {
   projectId = projectId.projectId;
-  const refreshApplicationId = projectId.refreshApplicationId;
-  let pending;
-  const tmp = refreshApplicationId(pending[2])(refreshApplicationId);
-  pending = tmp.pending;
-  const refresh = tmp.refresh;
-  let obj = projectId(pending[3]);
-  const conjureConnectActions = obj.useConjureConnectActions(projectId, projectId(pending[4]).presentError);
-  const pending2 = conjureConnectActions.pending;
-  const connect = conjureConnectActions.connect;
-  let obj2 = projectId(pending[5]);
-  const items = [pending2];
+  let connect;
+  let memo;
+  let obj = projectId(connect[2]);
+  const conjureConnectActions = obj.useConjureConnectActions(projectId, projectId(connect[3]).presentError);
+  const pending = conjureConnectActions.pending;
+  connect = conjureConnectActions.connect;
+  let obj2 = projectId(connect[4]);
+  const items = [memo];
   const items1 = [projectId];
   const stateFromStores = obj2.useStateFromStores(items, () => ConjureSettingsStore.getDeclaredConnections(projectId), items1);
   const items2 = [stateFromStores];
-  const memo = refresh.useMemo(() => {
+  memo = stateFromStores.useMemo(() => {
     const obj = conjureExternalConnections;
     return obj.externalConnectionOffers(stateFromStores);
   }, items2);
-  const items3 = [pending2, memo, refreshApplicationId, pending];
-  const memo1 = refresh.useMemo(() => {
+  const items3 = [pending, memo];
+  const memo1 = stateFromStores.useMemo(() => {
     const obj = conjureProjectMenuItems;
-    const obj2 = { canRefresh: null != refreshApplicationId, refreshPending: pending, offers: memo, connectPending: pending2 };
+    const obj2 = { canRefresh: false, refreshPending: false, offers: memo, connectPending: pending };
     return obj.previewMenuItems(obj2);
   }, items3);
-  const items4 = [connect, stateFromStores, refresh];
-  const onPress = refresh.useCallback((kind) => {
-    let closure_0 = kind;
-    if ("refresh" !== kind.kind) {
-      const found = stateFromStores.find((type) => type.type === connectionType.connectionType);
-      if (null != found) {
-        if (found.configured) {
-          connect(found);
-        } else {
-          const presentError = ToastUtils.presentError;
-          ToastUtils;
-          const intl = intl2.intl;
-          presentError(intl.string(_modDef4499["jCQ/1B"]));
-        }
+  const items4 = [connect, stateFromStores];
+  const onPress = stateFromStores.useCallback((arg0) => {
+    let closure_0 = arg0;
+    const found = stateFromStores.find((type) => type.type === connectionType.connectionType);
+    if (null != found) {
+      if (found.configured) {
+        connect(found);
+      } else {
+        const presentError = ToastUtils.presentError;
+        ToastUtils;
+        const intl = intl2.intl;
+        presentError(intl.string(_modDef4499["jCQ/1B"]));
       }
-    } else {
-      refresh();
     }
   }, items4);
   const items5 = [memo1, onPress];
-  return refresh.useMemo(() => ({ items: memo1, onPress }), items5);
+  return stateFromStores.useMemo(() => ({ items: memo1, onPress }), items5);
 };

@@ -1,15 +1,15 @@
 // Module ID: 10748
 // Function ID: 10749
 // Name: PremiumGiftWishlistBanner
-// Dependencies: [5, 19, 17, 7920, 1394, 1071, 1073, 8982, 21, 575, 5398, 9732, 8988, 10749, 10753, 7834, 7861, 1259, 5977, 10701, 10754, 5544, 6116, 1114, 8524, 14339, 5598, 5925, 14365, 14370, 2]
+// Dependencies: [5, 19, 17, 7921, 1394, 1071, 1073, 8982, 21, 575, 5398, 9732, 8988, 10749, 10753, 7835, 7862, 1259, 5978, 10701, 10754, 5544, 6117, 1114, 8524, 14403, 5599, 5926, 14429, 14434, 2]
 // Exports: PremiumGiftWishlistBanner
 
 // Module 10748 (PremiumGiftWishlistBanner)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7920 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
+import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7921 */;
 import Constants2 from "Constants" /* 8982 */;
 import WishlistBannerUtils from "WishlistBannerUtils" /* 10753 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

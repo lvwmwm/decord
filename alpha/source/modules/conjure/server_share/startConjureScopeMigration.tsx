@@ -1,20 +1,20 @@
-// Module ID: 11325
-// Function ID: 11326
+// Module ID: 11324
+// Function ID: 11325
 // Name: startConjureScopeMigration
-// Dependencies: [5, 7999, 4, 4499, 1114, 11323, 11026, 1495, 7996, 11326, 11050, 11324, 11328, 2]
+// Dependencies: [5, 8000, 4, 4499, 1114, 11322, 11026, 1495, 7997, 11325, 11050, 11323, 11327, 2]
 // Exports: conjureScopeMigrationMessage, conjureScopeMigrationRequestMaxLength, default, sendConjureCopyConversion, sendConjureScopeMigrationMessage
 
-// Module 11325 (startConjureScopeMigration)
+// Module 11324 (startConjureScopeMigration)
 import logger_Logger from "logger/Logger" /* 4 */;
 import intl2 from "intl" /* 1114 */;
 import retryAsyncDefault from "retryAsync" /* 1495 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import createNonce from "createNonce" /* 11026 */;
-import conjureUserMessageLimit from "conjureUserMessageLimit" /* 11323 */;
-import conjureSendToProject from "conjureSendToProject" /* 11326 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11328 */;
+import conjureUserMessageLimit from "conjureUserMessageLimit" /* 11322 */;
+import conjureSendToProject from "conjureSendToProject" /* 11325 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11327 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
 import size from "module_2" /* 2 */;
 
 let closure_3, closure_5, err;
@@ -129,7 +129,7 @@ function sendConjureScopeMigration(id, removed) {
   } else {
     stringResult1 = string(obj2[removed]);
   }
-  const tmpResult = id(11324);
+  const tmpResult = id(11323);
   id = id.id;
   tmpResult.watchConjureMoveTurn(id.id, sendWithRetry(id, "scope migration message failed", (nonce) => {
     obj = conjureSendToProject;

@@ -1,19 +1,19 @@
-// Module ID: 15682
-// Function ID: 15683
+// Module ID: 15734
+// Function ID: 15735
 // Name: NitroOrbsDeliveredModal
-// Dependencies: [32, 19, 17, 1071, 1073, 21, 5398, 575, 5932, 1267, 8524, 7861, 8444, 15030, 7790, 7877, 6121, 15683, 5925, 1114, 5939, 2]
+// Dependencies: [32, 19, 17, 1071, 1073, 21, 5398, 575, 5933, 1267, 8524, 7862, 8444, 15085, 7791, 7878, 6122, 15735, 5926, 1114, 5940, 2]
 // Exports: default
 
-// Module 15682 (NitroOrbsDeliveredModal)
+// Module 15734 (NitroOrbsDeliveredModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5932 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5933 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import openUserSettings from "openUserSettings" /* 8444 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8524 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15683 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15735 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -97,7 +97,7 @@ export default function NitroOrbsDeliveredModal(arg0) {
   }, items1);
   [tmp10, c1] = react.useState(false);
   let obj2 = { style: tmp.root, children: items2 };
-  const obj3 = { style: StyleSheet.absoluteFill, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_10(onClose(15030).OrbsRewardBackground, obj4) };
+  const obj3 = { style: StyleSheet.absoluteFill, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_10(onClose(15085).OrbsRewardBackground, obj4) };
   _slicedToArray(react.useState(false), 2);
   const callback2 = react.useCallback(() => _undefined(true), []);
   obj4 = { style: tmp.background, onReady: callback2 };
@@ -110,8 +110,8 @@ export default function NitroOrbsDeliveredModal(arg0) {
   items2[1] = tmp14Result;
   if (tmp12Result) {
     const rect = { style: tmp.main, top: true, bottom: true, left: true, right: true, children: items3 };
-    const obj6 = { style: tmp.header, children: closure_10(onClose(7877).ActionSheetCloseButton, obj7) };
-    const SafeAreaPaddingView = tmp5(7790).SafeAreaPaddingView;
+    const obj6 = { style: tmp.header, children: closure_10(onClose(7878).ActionSheetCloseButton, obj7) };
+    const SafeAreaPaddingView = tmp5(7791).SafeAreaPaddingView;
     obj7 = { onPress: onClose, variant: "overlay" };
     items3 = [closure_10(View, obj6), , ];
     const obj8 = { style: tmp.body, children: items4 };
@@ -120,12 +120,12 @@ export default function NitroOrbsDeliveredModal(arg0) {
     items4 = [closure_10(tmp2Result, obj9), ];
     const obj10 = { children: items5 };
     const obj11 = { variant: "heading-lg/semibold", color: "text-overlay-light", style: tmp.title, children: intl.formatToPlainString(onClose(1114).t["O2/Bj8"], obj12) };
-    const Text = tmp5(5925).Text;
+    const Text = tmp5(5926).Text;
     intl = tmp5(1114).intl;
     obj12 = { orbAmount: orbsAmount };
     items5 = [closure_10(Text, obj11), ];
     const obj13 = { variant: "body-md/normal", color: "text-overlay-light", style: tmp.description, children: intl2.format(onClose(1114).t.qiZPb6, obj14) };
-    const Text2 = tmp5(5925).Text;
+    const Text2 = tmp5(5926).Text;
     intl2 = tmp5(1114).intl;
     obj14 = { orbAmount: orbsAmount };
     items5[1] = closure_10(Text2, obj13);
@@ -133,11 +133,11 @@ export default function NitroOrbsDeliveredModal(arg0) {
     items3[1] = closure_11(View, obj8);
     const obj15 = { style: tmp.footer, children: items6 };
     const obj16 = { text: intl3.string(onClose(1114).t.OhOWfI), variant: "primary", size: "lg", onPress: callback };
-    const Button = tmp5(5939).Button;
+    const Button = tmp5(5940).Button;
     intl3 = tmp5(1114).intl;
     items6 = [closure_10(Button, obj16), ];
     const obj17 = { text: intl4.string(onClose(1114).t.CvXwDY), variant: "secondary-overlay", size: "lg", onPress: callback1 };
-    const Button2 = tmp5(5939).Button;
+    const Button2 = tmp5(5940).Button;
     intl4 = tmp5(1114).intl;
     items6[1] = closure_10(Button2, obj17);
     items3[2] = closure_11(View, obj15);

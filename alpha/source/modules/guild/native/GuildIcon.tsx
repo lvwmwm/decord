@@ -1,13 +1,13 @@
-// Module ID: 6873
-// Function ID: 6874
+// Module ID: 6874
+// Function ID: 6875
 // Name: GuildIcon
-// Dependencies: [32, 19, 6874, 5268, 1071, 21, 5398, 575, 2162, 6875, 2032, 6121, 6876, 299, 2]
+// Dependencies: [32, 19, 6875, 5268, 1071, 21, 5398, 575, 2162, 6876, 2032, 6122, 6877, 299, 2]
 
-// Module 6873 (GuildIcon)
+// Module 6874 (GuildIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ExpressionSourceRecord from "ExpressionSourceRecord" /* 6874 */;
+import ExpressionSourceRecord from "ExpressionSourceRecord" /* 6875 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildRecord from "GuildRecord" /* 5268 */;

@@ -1,10 +1,10 @@
-// Module ID: 7834
-// Function ID: 7835
+// Module ID: 7835
+// Function ID: 7836
 // Name: useAnalyticsLocations
 // Dependencies: [32, 19, 21, 12, 1348, 2]
 // Exports: AnalyticsLocationProvider, default, useLocationStackFromLocationContext
 
-// Module 7834 (useAnalyticsLocations)
+// Module 7835 (useAnalyticsLocations)
 import _modDef12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
 import _modDef1348 from "module_1348" /* 1348 */;

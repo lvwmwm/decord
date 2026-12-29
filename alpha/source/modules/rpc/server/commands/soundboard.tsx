@@ -1,16 +1,16 @@
-// Module ID: 16932
-// Function ID: 16933
+// Module ID: 16980
+// Function ID: 16981
 // Name: soundboard
-// Dependencies: [5, 5593, 1392, 6083, 1082, 6042, 12294, 6912, 14760, 14890, 14885, 7962, 14892, 7861, 2]
+// Dependencies: [5, 5594, 1392, 6084, 1082, 6043, 12372, 6913, 14823, 14949, 14944, 7963, 14951, 7862, 2]
 
-// Module 16932 (soundboard)
-import OAuth2Scopes from "OAuth2Scopes" /* 6042 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 12294 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14760 */;
+// Module 16980 (soundboard)
+import OAuth2Scopes from "OAuth2Scopes" /* 6043 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 12372 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14823 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SoundboardStore from "SoundboardStore" /* 5593 */;
+import SoundboardStore from "SoundboardStore" /* 5594 */;
 import UserStore from "UserStore" /* 1392 */;
-import Constants_mod from "Constants" /* 6083 */;
+import Constants_mod from "Constants" /* 6084 */;
 import Constants_mod2 from "Constants" /* 1082 */;
 import size from "module_2" /* 2 */;
 

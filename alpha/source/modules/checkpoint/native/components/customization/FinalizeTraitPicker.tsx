@@ -1,24 +1,24 @@
-// Module ID: 13416
-// Function ID: 13417
+// Module ID: 13486
+// Function ID: 13487
 // Name: FinalizeTraitPicker
-// Dependencies: [19, 17, 21, 5398, 13417, 575, 6706, 13419, 5925, 1114, 3715, 13418, 13426, 13427, 13422, 13428, 6383, 6384, 2]
+// Dependencies: [19, 17, 21, 5398, 13487, 575, 6707, 13489, 5926, 1114, 3715, 13488, 13496, 13497, 13492, 13498, 6384, 6385, 2]
 // Exports: default
 
-// Module 13416 (FinalizeTraitPicker)
+// Module 13486 (FinalizeTraitPicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef3715 from "module_3715" /* 3715 */;
-import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6383 */;
-import CheckpointTrait from "CheckpointTrait" /* 6384 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6706 */;
-import TraitOptionList from "TraitOptionList" /* 13417 */;
-import TraitOptionItem from "TraitOptionItem" /* 13418 */;
-import TraitPicker from "TraitPicker" /* 13419 */;
-import useTraitPicker from "useTraitPicker" /* 13422 */;
-import useLastColorwayIdByOutfitIdDefault from "useLastColorwayIdByOutfitId" /* 13426 */;
-import useLastMoreTabOptionDefault from "useLastMoreTabOption" /* 13427 */;
-import FinalizeTraitTabs from "FinalizeTraitTabs" /* 13428 */;
+import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6384 */;
+import CheckpointTrait from "CheckpointTrait" /* 6385 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6707 */;
+import TraitOptionList from "TraitOptionList" /* 13487 */;
+import TraitOptionItem from "TraitOptionItem" /* 13488 */;
+import TraitPicker from "TraitPicker" /* 13489 */;
+import useTraitPicker from "useTraitPicker" /* 13492 */;
+import useLastColorwayIdByOutfitIdDefault from "useLastColorwayIdByOutfitId" /* 13496 */;
+import useLastMoreTabOptionDefault from "useLastMoreTabOption" /* 13497 */;
+import FinalizeTraitTabs from "FinalizeTraitTabs" /* 13498 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -30,7 +30,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp6;
-const Text_Text = tmp6(5925);
+const Text_Text = tmp6(5926);
 function ColorwayDetails(option) {
   let combined;
   let items;

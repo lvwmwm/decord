@@ -1,16 +1,16 @@
 // Module ID: 11055
 // Function ID: 11056
 // Name: ConjurePublishBlockedSheet
-// Dependencies: [19, 17, 5835, 21, 5398, 575, 11052, 5834, 7876, 7817, 5925, 5939, 2]
+// Dependencies: [19, 17, 5836, 21, 5398, 575, 11052, 5835, 7877, 7818, 5926, 5940, 2]
 // Exports: default
 
 // Module 11055 (ConjurePublishBlockedSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
 import conjurePublishBlockedReason from "conjurePublishBlockedReason" /* 11052 */;
 import react from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5835 */;
+import ActionSheetStore from "ActionSheetStore" /* 5836 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -33,13 +33,13 @@ function ConjurePublishBlockedSheet(onConfirm) {
   const tmp = closure_8();
   let obj = onConfirm(11052);
   const conjurePublishBlockedCopy = obj.getConjurePublishBlockedCopy(reason, override);
-  const obj2 = { header: closure_5(onConfirm(7817).BottomSheetTitleHeader, obj3), children: tmp6(tmp7, obj4) };
-  const ActionSheet = onConfirm(7876).ActionSheet;
+  const obj2 = { header: closure_5(onConfirm(7818).BottomSheetTitleHeader, obj3), children: tmp6(tmp7, obj4) };
+  const ActionSheet = onConfirm(7877).ActionSheet;
   obj4 = { style: tmp.content, children: items };
   items = [, , ];
   obj3 = { title: conjurePublishBlockedCopy.title };
   const obj5 = { variant: "body-md/normal", color: "text-muted", children: conjurePublishBlockedCopy.body };
-  items[0] = closure_5(onConfirm(5925).Text, obj5);
+  items[0] = closure_5(onConfirm(5926).Text, obj5);
   const obj6 = {
     variant: "primary",
     text: conjurePublishBlockedCopy.action,
@@ -51,7 +51,7 @@ function ConjurePublishBlockedSheet(onConfirm) {
       }
     }
   };
-  items[1] = closure_5(onConfirm(5939).Button, obj6);
+  items[1] = closure_5(onConfirm(5940).Button, obj6);
   let tmp5Result = null;
   const tmp2 = onConfirm;
   tmp6 = closure_6;
@@ -62,7 +62,7 @@ function ConjurePublishBlockedSheet(onConfirm) {
       obj.hideActionSheet(ConjurePublishBlockedSheet_str);
     }
     const obj7 = { variant: "secondary", text: conjurePublishBlockedCopy.cancel, onPress: close };
-    tmp5Result = tmp5(tmp2(5939).Button, obj7);
+    tmp5Result = tmp5(tmp2(5940).Button, obj7);
   }
   items[2] = tmp5Result;
   return closure_5(ActionSheet, obj2);

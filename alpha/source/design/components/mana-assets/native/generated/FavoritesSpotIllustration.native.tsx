@@ -1,11 +1,11 @@
 // Module ID: 11010
 // Function ID: 11011
 // Name: FavoritesSpotIllustration
-// Dependencies: [19, 21, 11011, 11012, 11013, 7122, 6121, 2]
+// Dependencies: [19, 21, 11011, 11012, 11013, 7123, 6122, 2]
 
 // Module 11010 (FavoritesSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7122 */;
+import react_native from "react-native" /* 7123 */;
 import _modDef11011 from "module_11011" /* 11011 */;
 import _modDef11012 from "module_11012" /* 11012 */;
 import _modDef11013 from "module_11013" /* 11013 */;

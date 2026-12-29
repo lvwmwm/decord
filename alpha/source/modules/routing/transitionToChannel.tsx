@@ -1,15 +1,15 @@
-// Module ID: 5965
-// Function ID: 5966
+// Module ID: 5966
+// Function ID: 5967
 // Name: transitionToChannel
-// Dependencies: [5250, 1071, 5966, 5968, 1100, 5969, 38, 2]
+// Dependencies: [5250, 1071, 5967, 5969, 1100, 5970, 38, 2]
 // Exports: transitionToChannel, transitionToChannelFromDirectNavigation, transitionToMessage, transitionToMessageFromDirectNavigation, transitionToStaticChannelRoute, transitionToThread, transitionToThreadMessage, tryTransitionToThreadMessage
 
-// Module 5965 (transitionToChannel)
+// Module 5966 (transitionToChannel)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1100 */;
-import useGuildIdForChannelRoute from "useGuildIdForChannelRoute" /* 5966 */;
-import preloadChannelDefault from "preloadChannel" /* 5968 */;
+import useGuildIdForChannelRoute from "useGuildIdForChannelRoute" /* 5967 */;
+import preloadChannelDefault from "preloadChannel" /* 5969 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
 
@@ -37,7 +37,7 @@ export function transitionToChannel(id, openTextInVoiceIfVoiceChannel) {
       prop = channel.isGuildVocal();
     }
     if (prop) {
-      const tmp7Result = tmp7(5969);
+      const tmp7Result = tmp7(5970);
       tmp7Result.updateChatOpen(channel.id, true);
     }
   }
@@ -63,7 +63,7 @@ export function transitionToChannelFromDirectNavigation(id2, openTextInVoiceIfVo
       prop = channel.isGuildVocal();
     }
     if (prop) {
-      const tmp5Result = tmp5(5969);
+      const tmp5Result = tmp5(5970);
       tmp5Result.updateChatOpen(channel.id, true);
     }
     return guildIdForDirectNavigation;
@@ -125,7 +125,7 @@ export function tryTransitionToThreadMessage(parentChannelId, threadId, messageI
         prop = channel1.isGuildVocal();
       }
       if (prop) {
-        const tmp21Result = tmp21(5969);
+        const tmp21Result = tmp21(5970);
         tmp21Result.updateChatOpen(channel1.id, true);
       }
     }

@@ -1,13 +1,13 @@
-// Module ID: 18564
-// Function ID: 18565
+// Module ID: 18578
+// Function ID: 18579
 // Name: useCollectiblesShopSearchRequests
-// Dependencies: [19, 18559, 18560, 18565, 2]
+// Dependencies: [19, 18573, 18574, 18579, 2]
 // Exports: useCollectiblesShopSearchRequests
 
-// Module 18564 (useCollectiblesShopSearchRequests)
-import useFilterState2 from "useFilterState" /* 18559 */;
-import usePageState2 from "usePageState" /* 18560 */;
-import useTrackCollectiblesSearchQuery from "useTrackCollectiblesSearchQuery" /* 18565 */;
+// Module 18578 (useCollectiblesShopSearchRequests)
+import useFilterState2 from "useFilterState" /* 18573 */;
+import usePageState2 from "usePageState" /* 18574 */;
+import useTrackCollectiblesSearchQuery from "useTrackCollectiblesSearchQuery" /* 18579 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

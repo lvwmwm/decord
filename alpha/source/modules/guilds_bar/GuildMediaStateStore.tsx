@@ -1,9 +1,9 @@
-// Module ID: 16140
-// Function ID: 16141
+// Module ID: 16190
+// Function ID: 16191
 // Name: GuildMediaStateStore
-// Dependencies: [5249, 6036, 5254, 5253, 5986, 502, 5250, 5262, 5330, 5340, 5302, 6265, 5590, 1071, 1092, 5320, 16141, 9340, 11, 6012, 11237, 504, 558, 572, 2]
+// Dependencies: [5249, 6037, 5254, 5253, 5987, 502, 5250, 5262, 5330, 5340, 5302, 6266, 5591, 1071, 1092, 5320, 16191, 9340, 11, 6013, 11236, 504, 558, 572, 2]
 
-// Module 16140 (GuildMediaStateStore)
+// Module 16190 (GuildMediaStateStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
@@ -11,19 +11,19 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5320 */;
-import BlockedUserUtils from "BlockedUserUtils" /* 16141 */;
+import BlockedUserUtils from "BlockedUserUtils" /* 16191 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6036 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6037 */;
 import StageInstanceStore from "StageInstanceStore" /* 5254 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -257,7 +257,7 @@ function computeGuildMediaState(id) {
           _location = first.location;
         }
         let embeddedActivityLocationChannelId = getEmbeddedActivityLocationChannelId(_location);
-        let tmp29Result = tmp29(11237);
+        let tmp29Result = tmp29(11236);
         if (tmp29Result.isActivitiesInTextEnabled(ChannelStore.getChannel(embeddedActivityLocationChannelId))) {
           someResult2 = found.length > 0;
         } else {

@@ -1,18 +1,18 @@
-// Module ID: 18314
-// Function ID: 18315
+// Module ID: 18328
+// Function ID: 18329
 // Name: DevToolsProfilingScreen
-// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 11459, 5924, 7113, 7022, 5925, 18315, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 11458, 5925, 7114, 7023, 5926, 18329, 2]
 // Exports: default
 
-// Module 18314 (DevToolsProfilingScreen)
+// Module 18328 (DevToolsProfilingScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import TableRow2 from "TableRow" /* 7022 */;
-import TableRowGroup3 from "TableRowGroup" /* 7113 */;
-import ComponentProfiler from "ComponentProfiler" /* 11459 */;
-import DevToolsProfilingUseStateFromStores from "DevToolsProfilingUseStateFromStores" /* 18315 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import TableRow2 from "TableRow" /* 7023 */;
+import TableRowGroup3 from "TableRowGroup" /* 7114 */;
+import ComponentProfiler from "ComponentProfiler" /* 11458 */;
+import DevToolsProfilingUseStateFromStores from "DevToolsProfilingUseStateFromStores" /* 18329 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -72,7 +72,7 @@ export default function DevToolsProfilingScreen() {
   if (tmp7) {
     let obj3 = { children: items };
     let obj4 = { title: "Component Profiler", hasIcons: false, children: closure_5(TableRow2.TableRow, obj5) };
-    const TableRowGroup2 = tmp4(7113).TableRowGroup;
+    const TableRowGroup2 = tmp4(7114).TableRowGroup;
     obj5 = { variant: "danger", arrow: true, label: "Reset Stats", onPress: callback };
     items = [closure_5(TableRowGroup2, obj4), ];
     const _Object = Object;
@@ -110,11 +110,11 @@ export default function DevToolsProfilingScreen() {
     tmp8Result = tmp10(closure_6, obj3);
   } else {
     const obj6 = { title: "Component Profiler", hasIcons: false, children: closure_5(TableRow, obj7) };
-    let TableRowGroup = tmp4(7113).TableRowGroup;
+    let TableRowGroup = tmp4(7114).TableRowGroup;
     obj7 = { label: "No components rendered yet.", subLabel: closure_7(Text, obj8) };
-    TableRow = tmp4(7022).TableRow;
+    TableRow = tmp4(7023).TableRow;
     obj8 = { variant: "body-xs/medium", color: "text-subtle", children: items1 };
-    Text = tmp4(5925).Text;
+    Text = tmp4(5926).Text;
     const obj9 = { variant: "body-xs/semibold", style: tmp3.monospace, children: "<ComponentProfiler />" };
     items1 = ["Make sure you wrap your component in ", closure_5(Text_Text.Text, obj9), " to enable measurements."];
     tmp8Result = tmp8(TableRowGroup, obj6);

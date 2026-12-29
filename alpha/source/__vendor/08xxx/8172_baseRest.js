@@ -1,12 +1,12 @@
 // Module ID: 8172
 // Function ID: 8173
 // Name: baseRest
-// Dependencies: [5672, 5676, 549]
+// Dependencies: [5673, 5677, 549]
 
 // Module 8172 (baseRest)
 import identity from "identity" /* 549 */;
-import shortOut from "shortOut" /* 5672 */;
-import overRest from "overRest" /* 5676 */;
+import shortOut from "shortOut" /* 5673 */;
+import overRest from "overRest" /* 5677 */;
 
 
 export default function baseRest(arg0, arg1) {

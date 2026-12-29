@@ -1,15 +1,15 @@
-// Module ID: 15249
-// Function ID: 15250
+// Module ID: 15303
+// Function ID: 15304
 // Name: useMaxDisplayNameLineHeight
-// Dependencies: [10670, 1258, 5946, 5925, 5963, 1363, 2]
+// Dependencies: [10670, 1258, 5947, 5926, 5964, 1363, 2]
 // Exports: useMaxDisplayNameLineHeight
 
-// Module 15249 (useMaxDisplayNameLineHeight)
+// Module 15303 (useMaxDisplayNameLineHeight)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useFontScale from "useFontScale" /* 5946 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5963 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useFontScale from "useFontScale" /* 5947 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5964 */;
 import UsernameWithEffects from "UsernameWithEffects" /* 10670 */;
 import size from "module_2" /* 2 */;
 

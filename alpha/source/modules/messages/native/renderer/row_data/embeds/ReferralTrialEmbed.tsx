@@ -1,7 +1,7 @@
 // Module ID: 8814
 // Function ID: 8815
 // Name: ReferralTrialEmbed
-// Dependencies: [5250, 1392, 2188, 6221, 6204, 1071, 1394, 5398, 575, 8796, 8623, 8815, 1114, 8816, 5598, 2183, 8798, 2198, 1634, 8793, 2]
+// Dependencies: [5250, 1392, 2188, 6222, 6205, 1071, 1394, 5398, 575, 8796, 8623, 8815, 1114, 8816, 5599, 2183, 8798, 2198, 1634, 8793, 2]
 // Exports: createReferralTrialEmbedRedeemable
 
 // Module 8814 (ReferralTrialEmbed)
@@ -13,7 +13,7 @@ import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import createStyles from "createStyles" /* 5398 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8623 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8793 */;
 import ReferralProgramUtils from "ReferralProgramUtils" /* 8798 */;
@@ -22,8 +22,8 @@ import AssetRegistryDefault3 from "AssetRegistry" /* 8816 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import UserStore from "UserStore" /* 1392 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
-import UserOfferStore from "UserOfferStore" /* 6221 */;
-import IAPStore from "IAPStore" /* 6204 */;
+import UserOfferStore from "UserOfferStore" /* 6222 */;
+import IAPStore from "IAPStore" /* 6205 */;
 import size from "module_2" /* 2 */;
 
 const PremiumUtilsDefault = PremiumUtils;

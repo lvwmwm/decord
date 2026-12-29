@@ -1,16 +1,16 @@
-// Module ID: 12733
-// Function ID: 12734
+// Module ID: 12809
+// Function ID: 12810
 // Name: getRemoteJoinableActivityPlatform
-// Dependencies: [7775, 5589, 1071, 1363, 8113, 1410, 12734, 2]
+// Dependencies: [7776, 5590, 1071, 1363, 8113, 1410, 12810, 2]
 // Exports: getRemoteJoinableActivityPlatform
 
-// Module 12733 (getRemoteJoinableActivityPlatform)
+// Module 12809 (getRemoteJoinableActivityPlatform)
 import Constants from "Constants" /* 1071 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
-import ActivityFlagUtils from "ActivityFlagUtils" /* 12734 */;
-import ConnectedAppsStore from "ConnectedAppsStore" /* 7775 */;
-import SessionsStore from "SessionsStore" /* 5589 */;
+import ActivityFlagUtils from "ActivityFlagUtils" /* 12810 */;
+import ConnectedAppsStore from "ConnectedAppsStore" /* 7776 */;
+import SessionsStore from "SessionsStore" /* 5590 */;
 import size from "module_2" /* 2 */;
 
 const ActivityFlags = Constants.ActivityFlags;

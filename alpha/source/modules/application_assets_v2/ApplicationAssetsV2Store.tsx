@@ -1,19 +1,19 @@
-// Module ID: 15476
-// Function ID: 15477
+// Module ID: 15530
+// Function ID: 15531
 // Name: ApplicationAssetsV2Store
-// Dependencies: [7987, 12, 504, 572, 2]
+// Dependencies: [7988, 12, 504, 572, 2]
 
-// Module 15476 (ApplicationAssetsV2Store)
+// Module 15530 (ApplicationAssetsV2Store)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7987 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7988 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, resolved_assets, set;
 
-const f111971 = (application_id) => application_id.application_id;
-const f111972 = (item) => {
+const f112242 = (application_id) => application_id.application_id;
+const f112243 = (item) => {
   let obj;
   let tmp;
   [tmp, obj] = item;
@@ -47,12 +47,12 @@ const f111972 = (item) => {
   });
   return items;
 };
-const f111973 = (item) => {
+const f112244 = (item) => {
   let arr;
   [, arr] = item;
   return arr.length > 0;
 };
-const f111974 = (item) => {
+const f112245 = (item) => {
   let arr;
   let tmp;
   [tmp, arr] = item;
@@ -72,10 +72,10 @@ function handleFeaturedOrDeveloperFetchSuccess(configs) {
   _require = false;
   const flatResult = values.flat();
   const obj2 = require("module_12");
-  const entries1 = entries(obj2.groupBy(flatResult, f111971));
-  const mapped = entries1.map(f111972);
-  const found = mapped.filter(f111973);
-  const item = found.forEach(f111974);
+  const entries1 = entries(obj2.groupBy(flatResult, f112242));
+  const mapped = entries1.map(f112243);
+  const found = mapped.filter(f112244);
+  const item = found.forEach(f112245);
   return _require;
 }
 const map = new Map();
@@ -88,10 +88,10 @@ class ApplicationAssetsV2Store extends Store {
     _require = false;
     const flatResult = values.flat();
     const obj2 = require("module_12");
-    const entries1 = entries(obj2.groupBy(flatResult, f111971));
-    const mapped = entries1.map(f111972);
-    const found = mapped.filter(f111973);
-    const item = found.forEach(f111974);
+    const entries1 = entries(obj2.groupBy(flatResult, f112242));
+    const mapped = entries1.map(f112243);
+    const found = mapped.filter(f112244);
+    const item = found.forEach(f112245);
   }
   getAssets(arg0) {
     return map.get(arg0);
@@ -107,10 +107,10 @@ let obj = {
     _require = false;
     configs = configs.configs;
     let obj = require("module_12");
-    const entries1 = entries(obj.groupBy(configs, f111971));
-    const mapped = entries1.map(f111972);
-    const found = mapped.filter(f111973);
-    const item = found.forEach(f111974);
+    const entries1 = entries(obj.groupBy(configs, f112242));
+    const mapped = entries1.map(f112243);
+    const found = mapped.filter(f112244);
+    const item = found.forEach(f112245);
     return _require;
   },
   APPLICATION_WIDGET_CONFIG_FEATURED_FETCH_SUCCESS: handleFeaturedOrDeveloperFetchSuccess,

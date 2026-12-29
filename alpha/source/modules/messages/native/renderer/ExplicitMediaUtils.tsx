@@ -1,14 +1,14 @@
 // Module ID: 8878
 // Function ID: 8879
 // Name: ExplicitMediaUtils
-// Dependencies: [1071, 1410, 8848, 8853, 6052, 1114, 2]
+// Dependencies: [1071, 1410, 8848, 8853, 6053, 1114, 2]
 // Exports: getAttachmentObscurityDefaults, getAttachmentObscurityProps, getUnfurledMediaItemObscurityProps
 
 // Module 8878 (ExplicitMediaUtils)
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1114 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 6052 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6053 */;
 import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8848 */;
 import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8853 */;
 import size from "module_2" /* 2 */;

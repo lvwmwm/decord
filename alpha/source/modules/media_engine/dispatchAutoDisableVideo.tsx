@@ -1,12 +1,12 @@
-// Module ID: 5817
-// Function ID: 5818
+// Module ID: 5818
+// Function ID: 5819
 // Name: dispatchAutoDisableVideo
-// Dependencies: [5602, 572, 2]
+// Dependencies: [5603, 572, 2]
 // Exports: default
 
-// Module 5817 (dispatchAutoDisableVideo)
+// Module 5818 (dispatchAutoDisableVideo)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Constants from "Constants" /* 5602 */;
+import Constants from "Constants" /* 5603 */;
 import size from "module_2" /* 2 */;
 
 const MediaEngineContextTypes = Constants.MediaEngineContextTypes;

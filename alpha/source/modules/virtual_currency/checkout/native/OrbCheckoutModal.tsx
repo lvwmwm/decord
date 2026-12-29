@@ -1,17 +1,17 @@
-// Module ID: 15283
-// Function ID: 15284
+// Module ID: 15337
+// Function ID: 15338
 // Name: OrbCheckoutModal
-// Dependencies: [19, 1071, 1082, 21, 15284, 5924, 15286, 15288, 10040, 10508, 1259, 5973, 8218, 8220, 12795, 38, 1273, 15289, 1114, 7050, 12631, 2]
+// Dependencies: [19, 1071, 1082, 21, 15338, 5925, 15340, 15342, 10040, 10508, 1259, 5974, 8218, 8220, 12871, 38, 1273, 15343, 1114, 7051, 12707, 2]
 // Exports: default
 
-// Module 15283 (OrbCheckoutModal)
+// Module 15337 (OrbCheckoutModal)
 import Constants2 from "Constants" /* 1082 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 10040 */;
-import OrbCheckoutModalContext from "OrbCheckoutModalContext" /* 15284 */;
-import OrbCheckoutModalComponents from "OrbCheckoutModalComponents" /* 15286 */;
+import OrbCheckoutModalContext from "OrbCheckoutModalContext" /* 15338 */;
+import OrbCheckoutModalComponents from "OrbCheckoutModalComponents" /* 15340 */;
 import "react";
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
@@ -40,12 +40,12 @@ function OrbCheckoutModalContent(orbBalance) {
   const tmp4 = authStore2;
   if (tmp5) {
     const obj2 = { error: orbCheckoutErrorMessage };
-    tmp5 = unpackModuleId(tmp(15286).OrbCheckoutErrorCard, obj2);
+    tmp5 = unpackModuleId(tmp(15340).OrbCheckoutErrorCard, obj2);
   }
   const items = [tmp5, , ];
   const obj3 = { skuId, orbPriceAmount };
   orbPriceAmount = undefined;
-  const OrbCheckoutOrderSummary = tmp(15286).OrbCheckoutOrderSummary;
+  const OrbCheckoutOrderSummary = tmp(15340).OrbCheckoutOrderSummary;
   if (orbProductContext != null) {
     orbPriceAmount = orbProductContext.orbPriceAmount;
   }

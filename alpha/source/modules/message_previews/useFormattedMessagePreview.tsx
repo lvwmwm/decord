@@ -1,15 +1,15 @@
-// Module ID: 11382
-// Function ID: 11383
+// Module ID: 11381
+// Function ID: 11382
 // Name: useFormattedMessagePreview
-// Dependencies: [502, 5340, 1392, 1071, 1087, 504, 8669, 6711, 1114, 6018, 6793, 12, 8674, 8818, 2]
+// Dependencies: [502, 5340, 1392, 1071, 1087, 504, 8669, 6712, 1114, 6019, 6794, 12, 8674, 8818, 2]
 // Exports: isMessageContentPreviewable, useFormattedMessagePreview
 
-// Module 11382 (useFormattedMessagePreview)
+// Module 11381 (useFormattedMessagePreview)
 import Constants from "Constants" /* 1071 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
 import intl31 from "intl" /* 1114 */;
-import useMessageAuthorDefault from "useMessageAuthor" /* 6711 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6793 */;
+import useMessageAuthorDefault from "useMessageAuthor" /* 6712 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6794 */;
 import useIsCallActiveDefault from "useIsCallActive" /* 8669 */;
 import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8674 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -501,12 +501,12 @@ export function useFormattedMessagePreview(message, channel) {
     }
     return user;
   });
-  const tmpResult3 = tmp(6711);
+  const tmpResult3 = tmp(6712);
   const nick2 = tmpResult3.useNullableUserAuthor(stateFromStores1, channel).nick;
   const obj3 = { message, channel, currentUserId: stateFromStores, authorNick: stringResult, actorNick: nick1, otherUser: stateFromStores1, otherUserNick: nick2, isBlocked, isIgnored, isCallActive: tmp4 };
   nick1 = undefined;
   const tmp8 = formatMessagePreview;
-  const tmpResult4 = tmp(6711);
+  const tmpResult4 = tmp(6712);
   if (null != message.actor) {
     nick1 = tmpResult4.useNullableUserAuthor(message.actor, channel).nick;
   }

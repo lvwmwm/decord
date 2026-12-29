@@ -1,19 +1,19 @@
-// Module ID: 15344
-// Function ID: 15345
+// Module ID: 15398
+// Function ID: 15399
 // Name: InviteEmbed
-// Dependencies: [6024, 1392, 1071, 6037, 15345, 6035, 15349, 15351, 15352, 15355, 15357, 2]
+// Dependencies: [6025, 1392, 1071, 6038, 15399, 6036, 15403, 15405, 15406, 15409, 15411, 2]
 // Exports: createInviteEmbed
 
-// Module 15344 (InviteEmbed)
-import InviteTypeUtils from "InviteTypeUtils" /* 6035 */;
-import Constants2 from "Constants" /* 6037 */;
-import GuildInvite from "GuildInvite" /* 15345 */;
-import GroupDMInvite from "GroupDMInvite" /* 15349 */;
-import FriendInvite from "FriendInvite" /* 15351 */;
-import GuildScheduledEventEmbed from "GuildScheduledEventEmbed" /* 15352 */;
-import EmbeddedActivityInviteEmbed from "EmbeddedActivityInviteEmbed" /* 15355 */;
-import GuildProfileInvite from "GuildProfileInvite" /* 15357 */;
-import InviteStore from "InviteStore" /* 6024 */;
+// Module 15398 (InviteEmbed)
+import InviteTypeUtils from "InviteTypeUtils" /* 6036 */;
+import Constants2 from "Constants" /* 6038 */;
+import GuildInvite from "GuildInvite" /* 15399 */;
+import GroupDMInvite from "GroupDMInvite" /* 15403 */;
+import FriendInvite from "FriendInvite" /* 15405 */;
+import GuildScheduledEventEmbed from "GuildScheduledEventEmbed" /* 15406 */;
+import EmbeddedActivityInviteEmbed from "EmbeddedActivityInviteEmbed" /* 15409 */;
+import GuildProfileInvite from "GuildProfileInvite" /* 15411 */;
+import InviteStore from "InviteStore" /* 6025 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

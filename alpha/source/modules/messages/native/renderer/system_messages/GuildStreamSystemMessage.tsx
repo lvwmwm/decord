@@ -1,12 +1,12 @@
 // Module ID: 8706
 // Function ID: 8707
 // Name: GuildStreamSystemMessage
-// Dependencies: [5983, 8668, 8647, 8649, 1114, 8651, 2]
+// Dependencies: [5984, 8668, 8647, 8649, 1114, 8651, 2]
 // Exports: createGuildStreamSystemMessage
 
 // Module 8706 (GuildStreamSystemMessage)
 import intl2 from "intl" /* 1114 */;
-import Constants from "Constants" /* 5983 */;
+import Constants from "Constants" /* 5984 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8647 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8649 */;
 import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 8668 */;

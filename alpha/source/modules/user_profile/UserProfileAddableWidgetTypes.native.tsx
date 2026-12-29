@@ -1,9 +1,9 @@
-// Module ID: 16368
-// Function ID: 16369
+// Module ID: 16419
+// Function ID: 16420
 // Name: UserProfileAddableWidgetTypes
 // Dependencies: [8030, 2]
 
-// Module 16368 (UserProfileAddableWidgetTypes)
+// Module 16419 (UserProfileAddableWidgetTypes)
 import WidgetType from "WidgetType" /* 8030 */;
 import size from "module_2" /* 2 */;
 

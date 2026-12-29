@@ -1,13 +1,13 @@
-// Module ID: 20270
-// Function ID: 20271
+// Module ID: 20295
+// Function ID: 20296
 // Name: usePlayableRewardProgress
-// Dependencies: [32, 19, 17683, 504, 2]
+// Dependencies: [32, 19, 12195, 504, 2]
 // Exports: default
 
-// Module 20270 (usePlayableRewardProgress)
+// Module 20295 (usePlayableRewardProgress)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import PlayableStore from "PlayableStore" /* 17683 */;
+import PlayableStore from "PlayableStore" /* 12195 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

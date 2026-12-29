@@ -1,11 +1,11 @@
-// Module ID: 20523
-// Function ID: 20524
+// Module ID: 20546
+// Function ID: 20547
 // Name: computeCardBorderRadius
-// Dependencies: [12119, 2]
+// Dependencies: [12118, 2]
 // Exports: default
 
-// Module 20523 (computeCardBorderRadius)
-import VoicePanelConstants from "VoicePanelConstants" /* 12119 */;
+// Module 20546 (computeCardBorderRadius)
+import VoicePanelConstants from "VoicePanelConstants" /* 12118 */;
 import size from "module_2" /* 2 */;
 
 let tmp3;

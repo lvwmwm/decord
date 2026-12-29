@@ -1,10 +1,10 @@
-// Module ID: 5747
-// Function ID: 5748
+// Module ID: 5748
+// Function ID: 5749
 // Name: getFrontierTuningConfigIfEligible
-// Dependencies: [5262, 1071, 2117, 2183, 5748, 2]
+// Dependencies: [5262, 1071, 2117, 2183, 5749, 2]
 // Exports: default
 
-// Module 5747 (getFrontierTuningConfigIfEligible)
+// Module 5748 (getFrontierTuningConfigIfEligible)
 import Constants from "Constants" /* 1071 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2117 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
@@ -28,7 +28,7 @@ export default function getFrontierTuningConfigIfEligible(location, currentUser,
         const tmp3 = importDefault;
         if (!obj.canStreamQuality(PremiumUtilsDefault.StreamQuality.MID, currentUser)) {
           const obj2 = { location, guildId };
-          const tmp3Result = tmp3(5748);
+          const tmp3Result = tmp3(5749);
           const config = tmp3Result.getConfig(obj2);
           let tmp6 = null;
           if (null != config.maxBitrate) {

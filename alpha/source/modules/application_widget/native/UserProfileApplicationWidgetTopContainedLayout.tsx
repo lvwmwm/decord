@@ -1,15 +1,15 @@
-// Module ID: 15469
-// Function ID: 15470
+// Module ID: 15523
+// Function ID: 15524
 // Name: UserProfileApplicationWidgetTopContainedLayout
-// Dependencies: [19, 17, 21, 5398, 575, 11090, 15464, 6121, 15465, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 11090, 15518, 6122, 15519, 2]
 // Exports: default
 
-// Module 15469 (UserProfileApplicationWidgetTopContainedLayout)
+// Module 15523 (UserProfileApplicationWidgetTopContainedLayout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import _mod11090 from "module_11090" /* 11090 */;
-import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 15464 */;
+import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 15518 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -87,7 +87,7 @@ export default function UserProfileApplicationWidgetTopContainedLayout(header) {
   } else {
     const items5 = [tmp.imageSkeleton, ];
     let compactImage = compact;
-    const ImageSkeleton = tmp2(15465).ImageSkeleton;
+    const ImageSkeleton = tmp2(15519).ImageSkeleton;
     if (compact) {
       compactImage = tmp.compactImage;
     }

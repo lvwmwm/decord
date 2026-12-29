@@ -1,7 +1,7 @@
 // Module ID: 9340
 // Function ID: 9341
 // Name: useGuildScheduledEvents
-// Dependencies: [32, 19, 5250, 5262, 5330, 6036, 9341, 5255, 1071, 1088, 504, 9343, 9342, 9346, 2]
+// Dependencies: [32, 19, 5250, 5262, 5330, 6037, 9341, 5255, 1071, 1088, 504, 9343, 9342, 9346, 2]
 // Exports: default, getGuildActiveEvent, useActiveEvent, useActiveEventsByChannel, useFirstActiveEventChannel, useGuildActiveEvent, useGuildChannelScheduledEvents, useGuildUpcomingEvents, useGuildUpcomingEventsNotice, useImminentUpcomingGuildEvents
 
 // Module 9340 (useGuildScheduledEvents)
@@ -11,7 +11,7 @@ import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 6036 */;
+import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 6037 */;
 import UpcomingEventNoticesStore from "UpcomingEventNoticesStore" /* 9341 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5255 */;
 import Constants from "Constants" /* 1071 */;
@@ -26,7 +26,7 @@ let map1;
 let metroImportAll;
 let metroImportDefault;
 let unpackModuleId;
-const f98767 = () => {
+const f98936 = () => {
   let constants3;
   guildScheduledEventsByIndex = guildScheduledEventsByIndex.getGuildScheduledEventsByIndex(closure_2_8.GUILD_EVENT_UPCOMING(closure_0));
   return guildScheduledEventsByIndex.filter((entity_type) => {
@@ -142,7 +142,7 @@ export function useGuildUpcomingEvents(arg0) {
   const items = [GuildScheduledEventStore, ChannelStore, PermissionStore];
   const items1 = [arg0];
   const obj = require("get initialized");
-  return obj.useStateFromStoresArray(items, f98767, items1);
+  return obj.useStateFromStoresArray(items, f98936, items1);
 }
 export function useGuildUpcomingEventsNotice(arg0) {
   let closure_0;
@@ -153,7 +153,7 @@ export function useGuildUpcomingEventsNotice(arg0) {
   let obj = require("get initialized");
   const items = [GuildScheduledEventStore, ChannelStore, PermissionStore];
   const items1 = [arg0];
-  stateFromStoresArray = obj.useStateFromStoresArray(items, f98767, items1);
+  stateFromStoresArray = obj.useStateFromStoresArray(items, f98936, items1);
   let obj2 = require("get initialized");
   const items2 = [UpcomingEventNoticesStore];
   const stateFromStoresObject = obj2.useStateFromStoresObject(items2, () => UpcomingEventNoticesStore.getAllEventDismissals());

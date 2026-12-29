@@ -1,10 +1,10 @@
-// Module ID: 19359
-// Function ID: 19360
+// Module ID: 19382
+// Function ID: 19383
 // Name: ForYouLoadMore
-// Dependencies: [19, 17, 9292, 21, 5398, 563, 5939, 1114, 2]
+// Dependencies: [19, 17, 9292, 21, 5398, 563, 5940, 1114, 2]
 // Exports: ForYouLoadMore
 
-// Module 19359 (ForYouLoadMore)
+// Module 19382 (ForYouLoadMore)
 import Fragment from "Fragment" /* 21 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import intl2 from "intl" /* 1114 */;
@@ -33,7 +33,7 @@ export function ForYouLoadMore(onPressLoad) {
     tmp4Result = tmp4(React2, {});
   } else {
     const obj3 = { variant: "secondary", grow: true, size: "md", text: intl.string(intl2.t["Q/LSXp"]), onPress: onPressLoad };
-    const Button = tmp2(5939).Button;
+    const Button = tmp2(5940).Button;
     intl = tmp2(1114).intl;
     tmp4Result = tmp4(Button, obj3);
   }

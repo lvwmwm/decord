@@ -1,10 +1,10 @@
-// Module ID: 15988
-// Function ID: 15989
+// Module ID: 16040
+// Function ID: 16041
 // Name: ContextMenuItem
-// Dependencies: [19, 17, 21, 1662, 5398, 10252, 575, 10253, 5936, 5942, 5941, 1715, 5925, 2]
+// Dependencies: [19, 17, 21, 1662, 5398, 10252, 575, 10253, 5937, 5943, 5942, 1715, 5926, 2]
 // Exports: ContextMenuItem
 
-// Module 15988 (ContextMenuItem)
+// Module 16040 (ContextMenuItem)
 import nativeDefault from "native" /* 575 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import ContextMenuConstants from "ContextMenuConstants" /* 10252 */;

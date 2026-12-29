@@ -1,14 +1,14 @@
 // Module ID: 9218
 // Function ID: 9219
 // Name: MediaModalOverlayHeaderWrapper
-// Dependencies: [19, 17, 21, 5398, 7108, 1637, 2]
+// Dependencies: [19, 17, 21, 5398, 7109, 1637, 2]
 // Exports: MediaModalOverlayHeaderWrapper
 
 // Module 9218 (MediaModalOverlayHeaderWrapper)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import NavigatorConstants from "NavigatorConstants" /* 7108 */;
+import NavigatorConstants from "NavigatorConstants" /* 7109 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

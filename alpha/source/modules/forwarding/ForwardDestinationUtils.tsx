@@ -1,17 +1,17 @@
 // Module ID: 9243
 // Function ID: 9244
 // Name: ForwardDestinationUtils
-// Dependencies: [19, 6324, 5253, 5250, 5330, 5340, 1392, 1071, 9226, 1258, 504, 1092, 6720, 2126, 6068, 6052, 6065, 6064, 9244, 1114, 6718, 9245, 5598, 6022, 2]
+// Dependencies: [19, 6325, 5253, 5250, 5330, 5340, 1392, 1071, 9226, 1258, 504, 1092, 6721, 2126, 6069, 6053, 6066, 6065, 9244, 1114, 6719, 9245, 5599, 6023, 2]
 // Exports: getDestinationIsUnavailable, isRatelimitedInChannel, useDestinationNamesWithSlowmode, useSelectedDestinationChannel, useSelectedDestinationNames
 
 // Module 9243 (ForwardDestinationUtils)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import StickersUtils from "StickersUtils" /* 6720 */;
+import StickersUtils from "StickersUtils" /* 6721 */;
 import ForwardAgeRestrictedDestinationsExperimentDefault from "ForwardAgeRestrictedDestinationsExperiment" /* 9244 */;
 import SlowmodeUtils from "SlowmodeUtils" /* 9245 */;
 import react from "react" /* 19 */;
-import StickersStore from "StickersStore" /* 6324 */;
+import StickersStore from "StickersStore" /* 6325 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
@@ -101,7 +101,7 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
           let needsAgeVerificationResult = tmp13Result9.needsAgeVerification();
           if (needsAgeVerificationResult) {
             const tmp13Result10 = require("RegionalFeatureConfigUtils");
-            needsAgeVerificationResult = tmp13Result10.isFeatureAgeGated(tmp13(6064).AgeGatedFeature.AGE_GATED_SPACES);
+            needsAgeVerificationResult = tmp13Result10.isFeatureAgeGated(tmp13(6065).AgeGatedFeature.AGE_GATED_SPACES);
           }
           let disableAgeRestrictedDestinations = !(false !== nsfwAllowed && !needsAgeVerificationResult);
           if (disableAgeRestrictedDestinations) {

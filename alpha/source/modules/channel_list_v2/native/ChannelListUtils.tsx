@@ -1,12 +1,12 @@
-// Module ID: 18933
-// Function ID: 18934
+// Module ID: 18947
+// Function ID: 18948
 // Name: channel_list_v2/ChannelListUtils
-// Dependencies: [1071, 9994, 5785, 2]
+// Dependencies: [1071, 9994, 5786, 2]
 // Exports: isFavoritesSection, isNamedCategorySection, isRecentsSection, isVoiceChannelsSection, logChannelListEndReached
 
-// Module 18933 (channel_list_v2/ChannelListUtils)
+// Module 18947 (channel_list_v2/ChannelListUtils)
 import Constants from "Constants" /* 1071 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
 import ChannelListState from "ChannelListState" /* 9994 */;
 import size from "module_2" /* 2 */;
 

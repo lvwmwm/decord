@@ -1,14 +1,14 @@
 // Module ID: 10749
 // Function ID: 10750
 // Name: useWishlistRecommendations
-// Dependencies: [32, 19, 8029, 502, 10750, 7920, 1088, 504, 8988, 1258, 8996, 8995, 12, 8997, 8998, 10751, 10752, 2]
+// Dependencies: [32, 19, 8029, 502, 10750, 7921, 1088, 504, 8988, 1258, 8996, 8995, 12, 8997, 8998, 10751, 10752, 2]
 // Exports: useRecommendationsForApplicationIds, useRecommendationsForSingleUser, useWishlistRecommendationsForSingleUser
 
 // Module 10749 (useWishlistRecommendations)
 import _mod12 from "module_12" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import WishlistRecommendationRecord2 from "WishlistRecommendationRecord" /* 7920 */;
+import WishlistRecommendationRecord2 from "WishlistRecommendationRecord" /* 7921 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8998 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

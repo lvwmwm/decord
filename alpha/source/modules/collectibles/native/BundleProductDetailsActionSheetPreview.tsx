@@ -1,15 +1,15 @@
 // Module ID: 9070
 // Function ID: 9071
 // Name: BundleProductDetailsActionSheetPreview
-// Dependencies: [32, 19, 17, 1073, 21, 5398, 575, 9071, 7189, 1114, 8909, 8537, 9072, 5925, 2]
+// Dependencies: [32, 19, 17, 1073, 21, 5398, 575, 9071, 7190, 1114, 8909, 8537, 9072, 5926, 2]
 // Exports: default
 
 // Module 9070 (BundleProductDetailsActionSheetPreview)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl2 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 8537 */;
 import useShopProductItems from "useShopProductItems" /* 8909 */;
 import IndividualProductPreview from "IndividualProductPreview" /* 9072 */;
@@ -208,7 +208,7 @@ export default function BundleProductDetailsActionSheetPreview(arg0) {
   const obj5 = { variant: "heading-xl/semibold", children: product.name };
   items4[0] = authStore2(Text_Text.Text, obj5);
   const obj6 = { variant: "body-sm/medium", color: "text-default", children: intl.formatToPlainString(intl2.t["/0Yndu"], obj7) };
-  const Text = tmp7(5925).Text;
+  const Text = tmp7(5926).Text;
   intl = tmp7(1114).intl;
   obj7 = { num: items.length };
   items4[1] = authStore2(Text, obj6);
@@ -217,12 +217,12 @@ export default function BundleProductDetailsActionSheetPreview(arg0) {
   items6 = [authStore2(closure_16, { items, bundledProducts, activeIndex: num, onSelect: tmp3, onTrackPress }), ];
   const items7 = [name, ];
   let tmp20Result = null != collectibleTypeLabel;
-  const Text2 = tmp7(5925).Text;
+  const Text2 = tmp7(5926).Text;
   const tmp20 = authStore2;
   if (tmp20Result) {
     const _HermesInternal = HermesInternal;
     const obj9 = { variant: "body-sm/medium", color: "text-muted", children: " - " + collectibleTypeLabel };
-    const Text3 = tmp7(5925).Text;
+    const Text3 = tmp7(5926).Text;
     tmp20Result = tmp20(Text3, obj9);
   }
   items7[1] = tmp20Result;

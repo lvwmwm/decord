@@ -1,13 +1,13 @@
-// Module ID: 19625
-// Function ID: 19626
+// Module ID: 19659
+// Function ID: 19660
 // Name: ConjureShimmer
-// Dependencies: [32, 19, 17, 5399, 2127, 21, 5398, 504, 1662, 5951, 671, 7090, 5952, 2]
+// Dependencies: [32, 19, 17, 5399, 2127, 21, 5398, 504, 1662, 5952, 671, 7091, 5953, 2]
 // Exports: default
 
-// Module 19625 (ConjureShimmer)
+// Module 19659 (ConjureShimmer)
 import _modDef671 from "module_671" /* 671 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import timing_timing from "timing/timing" /* 5951 */;
+import timing_timing from "timing/timing" /* 5952 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -161,7 +161,7 @@ export default function ConjureShimmer(epoch) {
     const obj6 = { style: closure_5.absoluteFill, pointerEvents: "none", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_9(tmp23, obj7) };
     obj7 = { style: closure_5.absoluteFill, androidRenderingMode: "software", maskElement: closure_9(closure_6, obj8), children: closure_9(View, obj9) };
     obj8 = { children: renderFace() };
-    tmp23 = require("module_7090");
+    tmp23 = require("module_7091");
     obj9 = { style: items7, children: closure_9(require("LinearGradient"), obj11) };
     items7 = [tmp.band, , ];
     const obj10 = { width: result };

@@ -1,32 +1,32 @@
-// Module ID: 19918
-// Function ID: 19919
+// Module ID: 19950
+// Function ID: 19951
 // Name: AppChannel
-// Dependencies: [19, 17, 19919, 1071, 21, 575, 5398, 19513, 9303, 19920, 9304, 1114, 2030, 12142, 7518, 19596, 19921, 19924, 19595, 12847, 7905, 5965, 12851, 12855, 19931, 8070, 19932, 7835, 6121, 1419, 11307, 5939, 5581, 14285, 9311, 11378, 19935, 12108, 2]
+// Dependencies: [19, 17, 19951, 1071, 21, 575, 5398, 19537, 9303, 19952, 9304, 1114, 2030, 7519, 12151, 12141, 19628, 19953, 12178, 19627, 12924, 7906, 5966, 12928, 12176, 19956, 8070, 19957, 7836, 6122, 1419, 11306, 5940, 5581, 14352, 9311, 11377, 19960, 12107, 2]
 // Exports: default
 
-// Module 19918 (AppChannel)
+// Module 19950 (AppChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import transitionToChannel from "transitionToChannel" /* 5965 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7835 */;
+import transitionToChannel from "transitionToChannel" /* 5966 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7836 */;
 import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 8070 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9303 */;
 import useActiveTheme from "useActiveTheme" /* 9304 */;
 import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9311 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11307 */;
-import conjureDMAppChannel from "conjureDMAppChannel" /* 11378 */;
-import useChannelContentGate from "useChannelContentGate" /* 12108 */;
-import useAppChannelClosedDefault from "useAppChannelClosed" /* 14285 */;
-import InsetFrame from "InsetFrame" /* 19513 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19596 */;
-import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 19919 */;
-import FrameSurfaceState from "FrameSurfaceState" /* 19920 */;
-import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19935 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11306 */;
+import conjureDMAppChannel from "conjureDMAppChannel" /* 11377 */;
+import useChannelContentGate from "useChannelContentGate" /* 12107 */;
+import useAppChannelClosedDefault from "useAppChannelClosed" /* 14352 */;
+import InsetFrame from "InsetFrame" /* 19537 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19628 */;
+import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 19951 */;
+import FrameSurfaceState from "FrameSurfaceState" /* 19952 */;
+import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19960 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -93,20 +93,22 @@ function OpenAppChannel(applicationId) {
   let num2;
   let id;
   const tmp3 = headerVisible(top[12])();
-  let obj = applicationId(top[13]);
-  const channelDockHeight = obj.useChannelDockHeight();
-  const tmp6 = closure_12(Math.max(tmp3, channelDockHeight));
-  const insets = headerVisible(top[14])().insets;
+  const insets = headerVisible(top[13])().insets;
   top = insets.top;
   ({ bottom, left } = insets);
   const right = insets.right;
+  const useConnectedConjureAppsDockHeight = applicationId(top[14]).useConnectedConjureAppsDockHeight;
+  applicationId(top[14]);
+  let obj = applicationId(top[15]);
+  const connectedConjureAppsDockHeight = useConnectedConjureAppsDockHeight(obj.useChannelDockHeight(), bottom, channel.id);
+  const tmp7 = closure_12(Math.max(tmp3, connectedConjureAppsDockHeight));
   let bound = bottom;
   if (channel.type === id.GUILD_APP) {
     const _Math = Math;
     bound = Math.max(0, bottom - PX_20);
   }
   num2 = 0;
-  if (channelDockHeight <= 0) {
+  if (connectedConjureAppsDockHeight <= 0) {
     num2 = bound;
   }
   const items = [top, num2, left, right, headerVisible];
@@ -114,43 +116,43 @@ function OpenAppChannel(applicationId) {
     const rect = { top, bottom: num2, left, right };
     return getInlineFramePresentationDefault(rect, headerVisible);
   }, items);
-  ({ frame, state } = headerVisible(top[16])({ applicationId, surface }));
-  headerVisible(top[16])({ applicationId, surface });
-  headerVisible(top[17])(applicationId, surface);
-  const tmpResult = headerVisible(top[18]);
-  tmpResult(state === applicationId(top[16]).FrameLifecycleState.Launched);
-  let tmp16 = null;
+  ({ frame, state } = headerVisible(top[17])({ applicationId, surface }));
+  headerVisible(top[17])({ applicationId, surface });
+  headerVisible(top[18])(applicationId, surface);
+  const tmpResult = headerVisible(top[19]);
+  tmpResult(state === applicationId(top[17]).FrameLifecycleState.Launched);
+  let tmp17 = null;
   const obj2 = left;
-  const tmpResult3 = headerVisible(top[19]);
-  if (state === applicationId(top[16]).FrameLifecycleState.Launched) {
-    tmp16 = applicationId;
+  const tmpResult3 = headerVisible(top[20]);
+  if (state === applicationId(top[17]).FrameLifecycleState.Launched) {
+    tmp17 = applicationId;
   }
-  tmpResult3(tmp16);
+  tmpResult3(tmp17);
   let id1;
-  const tmp4Result = applicationId(top[20]);
+  const tmp4Result = applicationId(top[21]);
   const isConjureChannelCandidate = tmp4Result.useIsConjureChannelCandidate(channel, "AppChannel");
-  const tmp19 = num2;
+  const tmp20 = num2;
   if (frame != null) {
     id1 = frame.id;
   }
   id = channel.id;
   const items1 = [id];
-  const tmp19Result = tmp19(id1);
+  const tmp20Result = tmp20(id1);
   const callback = obj2.useCallback((id) => {
     const obj = transitionToChannel;
     obj.transitionToMessage(id, id.id);
   }, items1);
-  if (applicationId(top[16]).FrameLifecycleState.Launched === state) {
-    let tmp37Result;
-    const obj3 = { frameId: frame.id, level: applicationId(top[23]).FrameStackLevel.WithinAppContent, presentation: memo };
-    const tmpResult4 = headerVisible(top[22]);
-    const tmp34 = closure_7(tmpResult4, obj3);
-    let tmp32Result = null;
-    if (tmp19Result) {
+  if (applicationId(top[17]).FrameLifecycleState.Launched === state) {
+    let tmp38Result;
+    const obj3 = { frameId: frame.id, level: applicationId(top[24]).FrameStackLevel.WithinAppContent, presentation: memo };
+    const tmpResult4 = headerVisible(top[23]);
+    const tmp35 = closure_7(tmpResult4, obj3);
+    let tmp33Result = null;
+    if (tmp20Result) {
       let framedUpdateBar;
-      const ConjureFrameUpdateBarContent = tmp4(tmp2[24]).ConjureFrameUpdateBarContent;
+      const ConjureFrameUpdateBarContent = tmp4(tmp2[25]).ConjureFrameUpdateBarContent;
       if (channel.type === id.GUILD_APP) {
-        framedUpdateBar = tmp6.framedUpdateBar;
+        framedUpdateBar = tmp7.framedUpdateBar;
       }
       const obj4 = {
         style: framedUpdateBar,
@@ -159,41 +161,41 @@ function OpenAppChannel(applicationId) {
               return obj.reloadConjureAppFrames(applicationId, { refresh: true });
             }
       };
-      tmp32Result = tmp32(ConjureFrameUpdateBarContent, obj4);
+      tmp33Result = tmp33(ConjureFrameUpdateBarContent, obj4);
     }
-    const obj5 = { style: tmp6.container, children: items4 };
+    const obj5 = { style: tmp7.container, children: items4 };
     if (channel.type === id.GUILD_APP) {
-      const obj6 = { style: tmp6.frameStage, children: items2 };
-      items2 = [tmp32Result, ];
-      const obj7 = { children: tmp34 };
+      const obj6 = { style: tmp7.frameStage, children: items2 };
+      items2 = [tmp33Result, ];
+      const obj7 = { children: tmp35 };
       items2[1] = closure_7(applicationId(top[7]).InsetFrameCard, obj7);
-      tmp37Result = tmp37(tmp38, obj6);
+      tmp38Result = tmp38(tmp39, obj6);
     } else {
       const obj8 = { children: items3 };
-      items3 = [tmp34, tmp32Result];
-      tmp37Result = tmp37(closure_9, obj8);
+      items3 = [tmp35, tmp33Result];
+      tmp38Result = tmp38(closure_9, obj8);
     }
-    items4 = [tmp37Result, ];
-    let tmp32Result2 = null;
+    items4 = [tmp38Result, ];
+    let tmp33Result2 = null;
     if (isConjureChannelCandidate) {
       const obj9 = { channelId: id, onOpenChat: callback };
-      tmp32Result2 = tmp32(tmp(tmp2[26]), obj9);
+      tmp33Result2 = tmp33(tmp(tmp2[27]), obj9);
     }
-    items4[1] = tmp32Result2;
+    items4[1] = tmp33Result2;
     return closure_8(right, obj5);
-  } else if (applicationId(top[16]).FrameLifecycleState.RenderingElsewhere === state) {
+  } else if (applicationId(top[17]).FrameLifecycleState.RenderingElsewhere === state) {
     const obj10 = { description: intl3.string(applicationId(top[11]).t["2KIDX+"]) };
     intl3 = tmp4(tmp2[11]).intl;
     return closure_7(AppChannelMessage, obj10);
-  } else if (applicationId(top[16]).FrameLifecycleState.NoApplication === state) {
+  } else if (applicationId(top[17]).FrameLifecycleState.NoApplication === state) {
     const obj11 = { description: intl2.string(applicationId(top[11]).t.izggZO) };
     intl2 = tmp4(tmp2[11]).intl;
     return closure_7(AppChannelMessage, obj11);
-  } else if (applicationId(top[16]).FrameLifecycleState.DoesNotSupportSurface === state) {
+  } else if (applicationId(top[17]).FrameLifecycleState.DoesNotSupportSurface === state) {
     const obj12 = { description: intl.string(applicationId(top[11]).t["iUWcU/"]) };
     intl = tmp4(tmp2[11]).intl;
     return closure_7(AppChannelMessage, obj12);
-  } else if (applicationId(top[16]).FrameLifecycleState.Error === state) {
+  } else if (applicationId(top[17]).FrameLifecycleState.Error === state) {
     return closure_7(AppChannelError, {});
   } else {
     return closure_7(applicationId(top[9]).FrameSurfaceLoading, {});
@@ -245,7 +247,7 @@ function ClosedAppChannel(arg0) {
     name = data.name;
   }
   obj15 = { text: intl.string(intl4.t.PPYvuv), onPress: onLaunch };
-  Button = tmp2(5939).Button;
+  Button = tmp2(5940).Button;
   intl = tmp2(1114).intl;
   return metroImportDefault(FrameSurfaceExplanation, obj14);
 }

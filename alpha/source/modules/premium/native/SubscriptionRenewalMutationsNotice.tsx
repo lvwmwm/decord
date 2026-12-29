@@ -1,7 +1,7 @@
 // Module ID: 10549
 // Function ID: 10550
 // Name: SubscriptionRenewalMutationsNotice
-// Dependencies: [19, 17, 2180, 21, 5398, 575, 6268, 1189, 1114, 2183, 10550, 2]
+// Dependencies: [19, 17, 2180, 21, 5398, 575, 6269, 1189, 1114, 2183, 10550, 2]
 // Exports: default
 
 // Module 10549 (SubscriptionRenewalMutationsNotice)
@@ -11,7 +11,7 @@ import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2180 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
-import LegacyTokens from "LegacyTokens" /* 6268 */;
+import LegacyTokens from "LegacyTokens" /* 6269 */;
 import UndoPendingPlanChangeButtonDefault from "UndoPendingPlanChangeButton" /* 10550 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

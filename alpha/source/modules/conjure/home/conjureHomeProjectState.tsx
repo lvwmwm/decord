@@ -1,19 +1,19 @@
-// Module ID: 15039
-// Function ID: 15040
+// Module ID: 15094
+// Function ID: 15095
 // Name: conjureHomeProjectState
-// Dependencies: [1234, 5577, 7978, 5552, 7999, 6349, 4499, 7992, 7993, 504, 11050, 2]
+// Dependencies: [1234, 5577, 7979, 5552, 8000, 6350, 4499, 7993, 7994, 504, 11050, 2]
 // Exports: conjureHomeProjectShowsDraft, conjureHomeProjectState, conjureProjectActivityTimeLabel, conjureProjectStatus, hasConjureUnpublishedChanges, useConjureHomeProjectState, useConjureProjectItemState
 
-// Module 15039 (conjureHomeProjectState)
+// Module 15094 (conjureHomeProjectState)
 import _modDef4499 from "module_4499" /* 4499 */;
-import getTimestampString from "getTimestampString" /* 6349 */;
-import conjureUnread from "conjureUnread" /* 7992 */;
+import getTimestampString from "getTimestampString" /* 6350 */;
+import conjureUnread from "conjureUnread" /* 7993 */;
 import ConjurePublishTypes from "ConjurePublishTypes" /* 11050 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
-import ConjureChatStore from "ConjureChatStore" /* 7978 */;
+import ConjureChatStore from "ConjureChatStore" /* 7979 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -21,7 +21,7 @@ const getTimestampStringDefault = getTimestampString;
 let _require, dependencyMap;
 
 let tmp3;
-const conjureProjectMute = tmp3(7993);
+const conjureProjectMute = tmp3(7994);
 function getFullFormatterWithWeeks() {
   const obj = { weeks: _modDef4499["ArVv/D"] };
   const obj2 = getTimestampString;

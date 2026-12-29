@@ -1,26 +1,26 @@
-// Module ID: 18360
-// Function ID: 18361
+// Module ID: 18374
+// Function ID: 18375
 // Name: BalanceWidgetMenu
-// Dependencies: [19, 17, 1071, 1073, 5245, 6271, 21, 7022, 5925, 1114, 11907, 5234, 1259, 9929, 6274, 18361, 9753, 17527, 7861, 5834, 8524, 7931, 18362, 10659, 5956, 2]
+// Dependencies: [19, 17, 1071, 1073, 5245, 6272, 21, 7023, 5926, 1114, 11906, 5234, 1259, 9929, 6275, 18375, 9753, 17575, 7862, 5835, 8524, 7932, 18376, 10659, 5957, 2]
 // Exports: default, useIsOrbWalletEntryRowShown, useOpenOrbWalletFromYouScreen
 
-// Module 18360 (BalanceWidgetMenu)
+// Module 18374 (BalanceWidgetMenu)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl3 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import QuestConstants from "QuestConstants" /* 6271 */;
-import QuestTypes from "QuestTypes" /* 6274 */;
-import TableRow2 from "TableRow" /* 7022 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7931 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import QuestConstants from "QuestConstants" /* 6272 */;
+import QuestTypes from "QuestTypes" /* 6275 */;
+import TableRow2 from "TableRow" /* 7023 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7932 */;
 import _mod9753 from "module_9753" /* 9753 */;
 import QuestUtils from "QuestUtils" /* 9929 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11907 */;
-import useOrbBalanceEntrypoint from "useOrbBalanceEntrypoint" /* 17527 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11906 */;
+import useOrbBalanceEntrypoint from "useOrbBalanceEntrypoint" /* 17575 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
@@ -88,7 +88,7 @@ function BalanceWidgetMenu(orbWalletEntryRowRef) {
   orbWalletEntryRowRef = orbWalletEntryRowRef.orbWalletEntryRowRef;
   let obj = str(9753);
   str = obj.useFetchVirtualCurrencyBalance({ disableFetch: true }).balance;
-  let obj2 = str(17527);
+  let obj2 = str(17575);
   const isOrbWalletEntrypointEnabled = obj2.useIsOrbWalletEntrypointEnabled({ location: "MobileBalanceWidgetMenu" });
   let items = [str, isOrbWalletEntrypointEnabled];
   const callback = react.useCallback(() => {
@@ -136,7 +136,7 @@ function BalanceWidgetMenu(orbWalletEntryRowRef) {
     intl2 = intl3.intl;
     let result = openBalanceWidgetActionSheet(isOrbWalletEntrypointEnabled, obj2);
   }, items);
-  str(17527);
+  str(17575);
   if (isOrbWalletEntrypointEnabled) {
     let obj3 = { ref: orbWalletEntryRowRef, collapsable: false, children: null };
     let obj4 = { balance: str, notificationType: tmp6, onPress: callback };
@@ -195,7 +195,7 @@ export function useOpenOrbWalletFromYouScreen() {
   let balance;
   const obj = balance(9753);
   balance = obj.useFetchVirtualCurrencyBalance({ disableFetch: true }).balance;
-  const obj2 = balance(17527);
+  const obj2 = balance(17575);
   const isOrbWalletEntrypointEnabled = obj2.useIsOrbWalletEntrypointEnabled({ location: "MobileBalanceWidgetMenu" });
   const items = [balance, isOrbWalletEntrypointEnabled];
   const obj3 = {

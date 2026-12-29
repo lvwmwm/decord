@@ -1,21 +1,21 @@
-// Module ID: 19091
-// Function ID: 19092
+// Module ID: 19114
+// Function ID: 19115
 // Name: FavoritesGuildSidebarHeader
-// Dependencies: [19, 17, 18952, 21, 5398, 575, 14294, 5925, 1114, 4077, 6970, 6991, 6961, 5924, 2]
+// Dependencies: [19, 17, 18966, 21, 5398, 575, 14358, 5926, 1114, 4077, 6971, 6992, 6962, 5925, 2]
 // Exports: default
 
-// Module 19091 (FavoritesGuildSidebarHeader)
+// Module 19114 (FavoritesGuildSidebarHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4077 from "module_4077" /* 4077 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ChatIcon2 from "ChatIcon" /* 6961 */;
-import TextIcon2 from "TextIcon" /* 6970 */;
-import VoiceNormalIcon2 from "VoiceNormalIcon" /* 6991 */;
-import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 14294 */;
-import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18952 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ChatIcon2 from "ChatIcon" /* 6962 */;
+import TextIcon2 from "TextIcon" /* 6971 */;
+import VoiceNormalIcon2 from "VoiceNormalIcon" /* 6992 */;
+import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 14358 */;
+import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18966 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -112,9 +112,9 @@ export default function FavoritesGuildSidebarHeader() {
   }
   items = [tmp7, , ];
   const obj3 = { spacing: nativeDefault.space.PX_8, style: tmp.copy, children: items1 };
-  const Stack2 = tmp4(5924).Stack;
+  const Stack2 = tmp4(5925).Stack;
   const obj4 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: intl.string(_modDef4077["1n0TGE"]) };
-  const Heading = tmp4(5925).Heading;
+  const Heading = tmp4(5926).Heading;
   intl = tmp4(1114).intl;
   items1 = [metroRequire(Heading, obj4), metroRequire(EmptyBody, {})];
   items[1] = metroImportDefault(Stack2, obj3);

@@ -1,16 +1,16 @@
-// Module ID: 21213
-// Function ID: 21214
+// Module ID: 21235
+// Function ID: 21236
 // Name: ChannelSetupScreen
-// Dependencies: [19, 17, 9449, 5250, 5329, 5340, 1392, 8735, 1071, 21, 5916, 575, 21202, 504, 6022, 1114, 21203, 5834, 9375, 2128, 9448, 21200, 5925, 6121, 5924, 7113, 7022, 2]
+// Dependencies: [19, 17, 9449, 5250, 5329, 5340, 1392, 8735, 1071, 21, 5917, 575, 21224, 504, 6023, 1114, 21225, 5835, 9375, 2128, 9448, 21222, 5926, 6122, 5925, 7114, 7023, 2]
 // Exports: default
 
-// Module 21213 (ChannelSetupScreen)
+// Module 21235 (ChannelSetupScreen)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl13 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import GuildChannelStore2 from "GuildChannelStore" /* 5329 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import PublicGuildsConstants from "PublicGuildsConstants" /* 8735 */;
 import react from "react" /* 19 */;
 import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
@@ -56,9 +56,9 @@ export default function ChannelSetupScreen() {
   let rulesChannel;
   let tmp = react;
   const ref = react.useRef(null);
-  let obj = guild(5916);
+  let obj = guild(5917);
   const token = obj.useToken(callback(575).modules.mobile.TABLE_ROW_PADDING);
-  let obj2 = guild(21202);
+  let obj2 = guild(21224);
   const enableCommunitySharedStyles = obj2.useEnableCommunitySharedStyles();
   let obj3 = guild(504);
   let items = [GuildSettingsStore];
@@ -83,7 +83,7 @@ export default function ChannelSetupScreen() {
     return obj;
   });
   ({ rulesChannel, publicUpdatesChannel } = stateFromStoresObject);
-  let stringResult = callback(6022)(rulesChannel, true);
+  let stringResult = callback(6023)(rulesChannel, true);
   if (stringResult == null) {
     let PoWNfe;
     let intl = tmp3(1114).intl;
@@ -99,7 +99,7 @@ export default function ChannelSetupScreen() {
     }
     stringResult = string(PoWNfe);
   }
-  let tmp12 = tmp5(6022)(publicUpdatesChannel, true);
+  let tmp12 = tmp5(6023)(publicUpdatesChannel, true);
   if (tmp12 == null) {
     let stringResult1;
     let prop;
@@ -116,7 +116,7 @@ export default function ChannelSetupScreen() {
     tmp12 = stringResult1;
   }
   let id;
-  const tmp16 = callback(21203)();
+  const tmp16 = callback(21225)();
   const useCallback = tmp.useCallback;
   if (guild != null) {
     id = guild.id;
@@ -230,34 +230,34 @@ export default function ChannelSetupScreen() {
     }
     openLazy(tmp2, "SelectUpdatesChannel", obj);
   }, items4);
-  const obj5 = { headerRef: ref, disableNextStep: false, currentStep: guild(21200).EnableCommunityModalSteps.STEP_2, children: items6 };
-  const EnableCommunityModalScreen = tmp3(21200).EnableCommunityModalScreen;
+  const obj5 = { headerRef: ref, disableNextStep: false, currentStep: guild(21222).EnableCommunityModalSteps.STEP_2, children: items6 };
+  const EnableCommunityModalScreen = tmp3(21222).EnableCommunityModalScreen;
   const obj6 = { style: enableCommunitySharedStyles.content, children: items5 };
   const obj7 = { ref, accessibilityRole: "header", variant: "body-md/semibold", color: "text-subtle", children: intl4.formatToPlainString(guild(1114).t.tInpJj, { number: 2, total: 3 }) };
-  const Text = tmp3(5925).Text;
+  const Text = tmp3(5926).Text;
   intl4 = tmp3(1114).intl;
   items5 = [closure_13(Text, obj7), , , ];
   const obj8 = { resizeMode: "contain", source: tmp16.channelSetup };
-  items5[1] = closure_13(callback(6121), obj8);
+  items5[1] = closure_13(callback(6122), obj8);
   const obj9 = { style: enableCommunitySharedStyles.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl5.string(guild(1114).t.YtXpEh) };
-  const Heading = tmp3(5925).Heading;
+  const Heading = tmp3(5926).Heading;
   intl5 = tmp3(1114).intl;
   items5[2] = closure_13(Heading, obj9);
   const obj10 = { style: enableCommunitySharedStyles.description, variant: "body-md/medium", color: "text-subtle", children: intl6.string(guild(1114).t["J/fYR8"]) };
-  const Text2 = tmp3(5925).Text;
+  const Text2 = tmp3(5926).Text;
   intl6 = tmp3(1114).intl;
   items5[3] = closure_13(Text2, obj10);
   items6 = [closure_14(View, obj6), ];
   const obj11 = { spacing: 24, style: { paddingHorizontal: token }, children: items7 };
-  const Stack = tmp3(5924).Stack;
+  const Stack = tmp3(5925).Stack;
   const obj12 = { helperText: intl7.string(guild(1114).t["+Af+Vw"]), hasIcons: false, children: closure_13(TableRow, obj13) };
-  const TableRowGroup = tmp3(7113).TableRowGroup;
+  const TableRowGroup = tmp3(7114).TableRowGroup;
   intl7 = tmp3(1114).intl;
-  obj13 = { label: intl8.string(guild(1114).t.dYrhCO), trailing: closure_13(guild(7022).TableRow.TrailingText, { text: stringResult }), arrow: true, onPress: callback2 };
-  TableRow = tmp3(7022).TableRow;
+  obj13 = { label: intl8.string(guild(1114).t.dYrhCO), trailing: closure_13(guild(7023).TableRow.TrailingText, { text: stringResult }), arrow: true, onPress: callback2 };
+  TableRow = tmp3(7023).TableRow;
   intl8 = tmp3(1114).intl;
   items7 = [closure_13(TableRowGroup, obj12), ];
-  const TableRowGroup2 = tmp3(7113).TableRowGroup;
+  const TableRowGroup2 = tmp3(7114).TableRowGroup;
   const intl9 = tmp3(1114).intl;
   const items8 = [intl9.string(guild(1114).t.ZFeonu), ];
   let prop2;
@@ -280,8 +280,8 @@ export default function ChannelSetupScreen() {
   }
   items8[1] = tmp23Result;
   const obj15 = { helperText: closure_14(closure_15, { children: items8 }), hasIcons: false, children: closure_13(TableRow2, obj16) };
-  obj16 = { label: intl11.string(guild(1114).t.vAyDGU), subLabel: intl12.string(guild(1114).t.zdWNET), trailing: closure_13(guild(7022).TableRow.TrailingText, { text: tmp12 }), arrow: true, onPress: callback3 };
-  TableRow2 = tmp3(7022).TableRow;
+  obj16 = { label: intl11.string(guild(1114).t.vAyDGU), subLabel: intl12.string(guild(1114).t.zdWNET), trailing: closure_13(guild(7023).TableRow.TrailingText, { text: tmp12 }), arrow: true, onPress: callback3 };
+  TableRow2 = tmp3(7023).TableRow;
   intl11 = tmp3(1114).intl;
   intl12 = tmp3(1114).intl;
   items7[1] = closure_13(TableRowGroup2, obj15);

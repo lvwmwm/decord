@@ -1,15 +1,15 @@
 // Module ID: 11195
 // Function ID: 11196
 // Name: ConjureGameSettingRow
-// Dependencies: [19, 17, 21, 5398, 575, 11196, 11253, 5925, 1114, 4499, 7113, 7022, 5834, 11254, 7021, 11175, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 11196, 11252, 5926, 1114, 4499, 7114, 7023, 5835, 11253, 7022, 11175, 2]
 // Exports: default
 
 // Module 11195 (ConjureGameSettingRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5834 */;
-import ConjureGamePickerSheetDefault from "ConjureGamePickerSheet" /* 11254 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
+import ConjureGamePickerSheetDefault from "ConjureGamePickerSheet" /* 11253 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -51,7 +51,7 @@ export default function ConjureGameSettingRow(def) {
     items = [];
   }
   const isArray = Array.isArray(value) && 0 === value.length && !pickingEmpty;
-  const tmp5 = def.key === def(11253).CONJURE_OVERLAY_GAMES_SETTING_KEY;
+  const tmp5 = def.key === def(11252).CONJURE_OVERLAY_GAMES_SETTING_KEY;
   const mapped = items.map((item) => {
     let tmp = closure_3(item);
     if (tmp == null) {
@@ -65,12 +65,12 @@ export default function ConjureGameSettingRow(def) {
   const tmp8 = closure_3;
   if (tmp5) {
     const obj3 = { variant: "body-sm/normal", color: "text-default", children: intl.string(_modDef4499.cqWCNY) };
-    const Text = tmp2(5925).Text;
+    const Text = tmp2(5926).Text;
     intl = tmp2(1114).intl;
     tmp9 = items(Text, obj3);
   }
   items1 = [tmp9, , , ];
-  const TableRowGroup = tmp2(7113).TableRowGroup;
+  const TableRowGroup = tmp2(7114).TableRowGroup;
   const obj4 = {
     label: def.label,
     subLabel: joined,
@@ -96,13 +96,13 @@ export default function ConjureGameSettingRow(def) {
       showActionSheet(obj);
     }
   };
-  const TableRow = tmp2(7022).TableRow;
+  const TableRow = tmp2(7023).TableRow;
   if ("" === joined) {
     const intl2 = tmp2(1114).intl;
     joined = intl2.string(_modDef4499["74Afoq"]);
   }
   const items2 = [items(TableRow, obj4), ];
-  const TableCheckboxRow = tmp2(7021).TableCheckboxRow;
+  const TableCheckboxRow = tmp2(7022).TableCheckboxRow;
   const intl3 = tmp2(1114).intl;
   const string = intl3.string;
   const tmp15 = _modDef4499;
@@ -144,7 +144,7 @@ export default function ConjureGameSettingRow(def) {
   let tmp12Result2 = null;
   if (pickingEmpty) {
     const obj9 = { variant: "body-xs/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: intl5.string(tmp17(4499)["/++Pf+"]) };
-    const Text2 = tmp2(5925).Text;
+    const Text2 = tmp2(5926).Text;
     intl5 = tmp2(1114).intl;
     tmp12Result2 = tmp12(Text2, obj9);
   }

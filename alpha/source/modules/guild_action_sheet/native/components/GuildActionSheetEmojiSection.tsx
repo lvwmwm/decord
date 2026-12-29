@@ -1,21 +1,21 @@
-// Module ID: 15928
-// Function ID: 15929
+// Module ID: 15980
+// Function ID: 15981
 // Name: GuildActionSheetEmojiSection
-// Dependencies: [32, 19, 17, 6283, 1194, 1392, 1071, 21, 5398, 575, 504, 1503, 5916, 2183, 7834, 7861, 5834, 10194, 5405, 15929, 1114, 7031, 1189, 15930, 5836, 5837, 6115, 6121, 7799, 7800, 1419, 2]
+// Dependencies: [32, 19, 17, 6284, 1194, 1392, 1071, 21, 5398, 575, 504, 1503, 5917, 2183, 7835, 7862, 5835, 10194, 5405, 15981, 1114, 7032, 1189, 15982, 5837, 5838, 6116, 6122, 7800, 7801, 1419, 2]
 // Exports: default
 
-// Module 15928 (GuildActionSheetEmojiSection)
+// Module 15980 (GuildActionSheetEmojiSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5837 */;
-import ToastUtils from "ToastUtils" /* 6115 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5838 */;
+import ToastUtils from "ToastUtils" /* 6116 */;
 import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10194 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6283 */;
+import EmojiStore from "EmojiStore" /* 6284 */;
 import ThemeStore_mod from "ThemeStore" /* 1194 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;

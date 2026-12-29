@@ -1,7 +1,7 @@
 // Module ID: 9641
 // Function ID: 9642
 // Name: useGameProfileInvite
-// Dependencies: [5, 19, 2149, 5252, 6024, 1071, 9613, 504, 1088, 8165, 9576, 2]
+// Dependencies: [5, 19, 2149, 5252, 6025, 1071, 9613, 504, 1088, 8165, 9576, 2]
 // Exports: default, hasGameProfileDiscordWebsite, preloadGameProfileInvite
 
 // Module 9641 (useGameProfileInvite)
@@ -11,7 +11,7 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GameStore from "GameStore" /* 2149 */;
 import GuildMembershipStore from "GuildMembershipStore" /* 5252 */;
-import InviteStore from "InviteStore" /* 6024 */;
+import InviteStore from "InviteStore" /* 6025 */;
 import Constants from "Constants" /* 1071 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
@@ -21,7 +21,7 @@ let _require, c3, c4, current;
 
 let QueryIds;
 let metroImportDefault;
-const f99369 = (category) => category.category === closure_1_0(closure_1_2[6]).ThirdPartyGameApplicationWebsiteCategory.DISCORD;
+const f99538 = (category) => category.category === closure_1_0(closure_1_2[6]).ThirdPartyGameApplicationWebsiteCategory.DISCORD;
 function isUsableGameProfileInvite(state) {
   let tmp = null != state && state.state !== metroImportDefault.RESOLVING;
   if (tmp) {
@@ -159,7 +159,7 @@ export default function useGameProfileInvite(websites, set) {
   if (websites != null) {
     websites = websites.websites;
     if (websites != null) {
-      found = websites.find(f99369);
+      found = websites.find(f99538);
     }
   }
   let arr;
@@ -247,7 +247,7 @@ export function preloadGameProfileInvite(arg0) {
     if (game != null) {
       const websites = game.websites;
       if (websites != null) {
-        found = websites.find(f99369);
+        found = websites.find(f99538);
       }
     }
     let arr;

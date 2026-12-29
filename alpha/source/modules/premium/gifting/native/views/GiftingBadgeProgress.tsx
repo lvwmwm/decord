@@ -1,10 +1,10 @@
-// Module ID: 14362
-// Function ID: 14363
+// Module ID: 14426
+// Function ID: 14427
 // Name: GiftingBadgeProgress
-// Dependencies: [19, 17, 9098, 21, 5398, 575, 10704, 10705, 5925, 1114, 3031, 2]
+// Dependencies: [19, 17, 9098, 21, 5398, 575, 10704, 10705, 5926, 1114, 3031, 2]
 // Exports: default
 
-// Module 14362 (GiftingBadgeProgress)
+// Module 14426 (GiftingBadgeProgress)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3031 from "module_3031" /* 3031 */;
@@ -87,14 +87,14 @@ export default function GiftingBadgeProgress(currentTier) {
   const obj5 = { style: tmp.content, children: items1 };
   if (tmp14) {
     const obj6 = { variant: "body-md/semibold", children: title };
-    tmp14 = hasOwnProperty(tmp2(5925).Text, obj6);
+    tmp14 = hasOwnProperty(tmp2(5926).Text, obj6);
   }
   items1 = [tmp14, hasOwnProperty(GiftingBadgeProgressBar, { percent: num2 }), ];
   const obj7 = { style: tmp.labels, children: tmp16Result };
   tmp16Result = null != nextTier;
   if (tmp16Result) {
     const obj8 = { variant: "body-xs/normal", color: "text-muted", children: intl.format(_modDef3031.iIpfQe, obj9) };
-    const Text = tmp2(5925).Text;
+    const Text = tmp2(5926).Text;
     intl = tmp2(1114).intl;
     obj9 = { count: progress, threshold: tmp6 };
     tmp16Result = tmp16(Text, obj8);

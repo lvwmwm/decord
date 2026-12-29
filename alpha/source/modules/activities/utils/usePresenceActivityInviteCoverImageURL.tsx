@@ -1,15 +1,15 @@
-// Module ID: 15386
-// Function ID: 15387
+// Module ID: 15440
+// Function ID: 15441
 // Name: usePresenceActivityInviteCoverImageURL
-// Dependencies: [19, 15387, 2031, 7970, 504, 15388, 2]
+// Dependencies: [19, 15441, 2031, 7971, 504, 15442, 2]
 // Exports: getPresenceActivityInviteCoverImageURL, usePresenceActivityInviteCoverImageURL
 
-// Module 15386 (usePresenceActivityInviteCoverImageURL)
+// Module 15440 (usePresenceActivityInviteCoverImageURL)
 import react_nativeDefault from "react-native" /* 2031 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7970 */;
-import MessageActivityInviteCoverImageActionCreatorsAll from "MessageActivityInviteCoverImageActionCreators" /* 15388 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7971 */;
+import MessageActivityInviteCoverImageActionCreatorsAll from "MessageActivityInviteCoverImageActionCreators" /* 15442 */;
 import react from "react" /* 19 */;
-import MessageActivityInviteCoverImageStore from "MessageActivityInviteCoverImageStore" /* 15387 */;
+import MessageActivityInviteCoverImageStore from "MessageActivityInviteCoverImageStore" /* 15441 */;
 import size from "module_2" /* 2 */;
 
 function _getPresenceActivityInviteCoverImageURL(messageId) {

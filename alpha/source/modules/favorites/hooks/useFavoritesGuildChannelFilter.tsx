@@ -1,18 +1,18 @@
-// Module ID: 14296
-// Function ID: 14297
+// Module ID: 14360
+// Function ID: 14361
 // Name: useFavoritesGuildChannelFilter
-// Dependencies: [19, 5250, 5330, 5596, 1071, 504, 9228, 5601, 1258, 2]
+// Dependencies: [19, 5250, 5330, 5597, 1071, 504, 9228, 5602, 1258, 2]
 // Exports: default
 
-// Module 14296 (useFavoritesGuildChannelFilter)
+// Module 14360 (useFavoritesGuildChannelFilter)
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import FavoritesUtils from "FavoritesUtils" /* 5601 */;
+import FavoritesUtils from "FavoritesUtils" /* 5602 */;
 import _mod9228 from "module_9228" /* 9228 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import FavoriteStore from "FavoriteStore" /* 5596 */;
+import FavoriteStore from "FavoriteStore" /* 5597 */;
 import size from "module_2" /* 2 */;
 
 let type;

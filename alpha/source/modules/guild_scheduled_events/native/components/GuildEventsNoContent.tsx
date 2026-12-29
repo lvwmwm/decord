@@ -1,10 +1,10 @@
-// Module ID: 15092
-// Function ID: 15093
+// Module ID: 15147
+// Function ID: 15148
 // Name: GuildEventsNoContent
-// Dependencies: [19, 17, 5330, 1071, 1082, 21, 5398, 575, 6010, 504, 5925, 1114, 9448, 2]
+// Dependencies: [19, 17, 5330, 1071, 1082, 21, 5398, 575, 6011, 504, 5926, 1114, 9448, 2]
 // Exports: default
 
-// Module 15092 (GuildEventsNoContent)
+// Module 15147 (GuildEventsNoContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1071 */;
@@ -14,7 +14,7 @@ import PermissionStore from "PermissionStore" /* 5330 */;
 import Constants from "Constants" /* 1082 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
-import TextStyles from "TextStyles" /* 6010 */;
+import TextStyles from "TextStyles" /* 6011 */;
 import size from "module_2" /* 2 */;
 
 let Fonts;
@@ -52,11 +52,11 @@ export default function GuildEventsNoContent(guild) {
   let stateFromStores = obj.useStateFromStores(items, () => PermissionStore.can(metroRequire.MANAGE_ROLES, guild), items1);
   const obj2 = { style: tmp.container, children: items2 };
   const obj3 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(guild(1114).t["WgZ+3D"]) };
-  const Text = guild(5925).Text;
+  const Text = guild(5926).Text;
   intl = guild(1114).intl;
   items2 = [closure_7(Text, obj3), , ];
   const obj4 = { style: tmp.subtitle, variant: "body-sm/normal", color: "text-default", children: intl2.string(guild(1114).t["v/S/PG"]) };
-  const Text2 = guild(5925).Text;
+  const Text2 = guild(5926).Text;
   intl2 = guild(1114).intl;
   items2[1] = closure_7(Text2, obj4);
   const tmp5 = closure_8;
@@ -64,7 +64,7 @@ export default function GuildEventsNoContent(guild) {
   const tmp7 = closure_7;
   if (stateFromStores) {
     const obj5 = { style: tmp.subtitle, variant: "body-sm/normal", color: "text-default", children: intl3.format(guild(1114).t["K+DH2o"], obj6) };
-    const Text3 = tmp2(5925).Text;
+    const Text3 = tmp2(5926).Text;
     intl3 = tmp2(1114).intl;
     obj6 = {
       onClick() {

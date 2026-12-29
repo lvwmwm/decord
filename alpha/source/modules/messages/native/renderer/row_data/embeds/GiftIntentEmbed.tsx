@@ -1,15 +1,15 @@
 // Module ID: 8826
 // Function ID: 8827
 // Name: GiftIntentEmbed
-// Dependencies: [8827, 1392, 1394, 5398, 575, 1114, 8830, 5598, 8623, 6123, 8836, 8837, 2]
+// Dependencies: [8827, 1392, 1394, 5398, 575, 1114, 8830, 5599, 8623, 6124, 8836, 8837, 2]
 // Exports: createGiftIntentEmbed
 
 // Module 8826 (GiftIntentEmbed)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import AssetRegistryDefault from "AssetRegistry" /* 6123 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import AssetRegistryDefault from "AssetRegistry" /* 6124 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8623 */;
 import PremiumGiftingUtils from "PremiumGiftingUtils" /* 8830 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 8836 */;

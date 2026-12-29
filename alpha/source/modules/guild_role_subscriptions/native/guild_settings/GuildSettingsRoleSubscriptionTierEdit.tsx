@@ -1,10 +1,10 @@
-// Module ID: 21355
-// Function ID: 21356
+// Module ID: 21377
+// Function ID: 21378
 // Name: GuildSettingsRoleSubscriptionTierEdit
-// Dependencies: [32, 19, 17, 5324, 21313, 17835, 1071, 5245, 21, 5398, 575, 1509, 21324, 21320, 7910, 7113, 5925, 5939, 6141, 7790, 21351, 21349, 21327, 17842, 21309, 13682, 21356, 1114, 17856, 6115, 7050, 8096, 9483, 5234, 21357, 2128, 11907, 11908, 9484, 2]
+// Dependencies: [32, 19, 17, 5324, 21335, 17849, 1071, 5245, 21, 5398, 575, 1509, 21346, 21342, 7911, 7114, 5926, 5940, 6142, 7791, 21373, 21371, 21349, 17856, 21331, 13750, 21378, 1114, 17870, 6116, 7051, 8096, 9483, 5234, 21379, 2128, 11906, 11907, 9484, 2]
 // Exports: default
 
-// Module 21355 (GuildSettingsRoleSubscriptionTierEdit)
+// Module 21377 (GuildSettingsRoleSubscriptionTierEdit)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
@@ -12,27 +12,27 @@ import useNavigation from "useNavigation" /* 1509 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
 import GuildRoleSubscriptionsStore2 from "GuildRoleSubscriptionsStore" /* 5324 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import ToastUtils from "ToastUtils" /* 6115 */;
-import TrashIcon2 from "TrashIcon" /* 6141 */;
-import TableRowGroup from "TableRowGroup" /* 7113 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
-import CreatorMonetizationRestrictionsHooks from "CreatorMonetizationRestrictionsHooks" /* 7910 */;
-import ErrorBlockDefault from "ErrorBlock" /* 13682 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17835 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17842 */;
-import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 21309 */;
-import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 21320 */;
-import EditStateContextProvider2 from "EditStateContextProvider" /* 21324 */;
-import GuildRoleSubscriptionTierBenefitsModal from "GuildRoleSubscriptionTierBenefitsModal" /* 21327 */;
-import GuildRoleSubscriptionTierDesignModal from "GuildRoleSubscriptionTierDesignModal" /* 21349 */;
-import GuildRoleSubscriptionTierDetailsModal from "GuildRoleSubscriptionTierDetailsModal" /* 21351 */;
-import ActionableNoticeDefault from "ActionableNotice" /* 21356 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import ToastUtils from "ToastUtils" /* 6116 */;
+import TrashIcon2 from "TrashIcon" /* 6142 */;
+import TableRowGroup from "TableRowGroup" /* 7114 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7791 */;
+import CreatorMonetizationRestrictionsHooks from "CreatorMonetizationRestrictionsHooks" /* 7911 */;
+import ErrorBlockDefault from "ErrorBlock" /* 13750 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17849 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17856 */;
+import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 21331 */;
+import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 21342 */;
+import EditStateContextProvider2 from "EditStateContextProvider" /* 21346 */;
+import GuildRoleSubscriptionTierBenefitsModal from "GuildRoleSubscriptionTierBenefitsModal" /* 21349 */;
+import GuildRoleSubscriptionTierDesignModal from "GuildRoleSubscriptionTierDesignModal" /* 21371 */;
+import GuildRoleSubscriptionTierDetailsModal from "GuildRoleSubscriptionTierDetailsModal" /* 21373 */;
+import ActionableNoticeDefault from "ActionableNotice" /* 21378 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 21313 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 21335 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -49,7 +49,7 @@ let obj3;
 let obj4;
 let obj5;
 let tmp;
-const DismissibleActionSheet = tmp(11908);
+const DismissibleActionSheet = tmp(11907);
 function ArchiveOrDeleteTierSection() {
   let TrashIcon;
   let archiving;
@@ -226,7 +226,7 @@ export default function GuildSettingsRoleSubscriptionTierEdit(guildId) {
   let obj7;
   let obj8;
   let tmp17;
-  const f126196 = (currentScene) => {
+  const f126491 = (currentScene) => {
     let DETAILS = currentScene.currentScene;
     if (DETAILS == null) {
       DETAILS = handleCreateOrUpdateFromEditState.DETAILS;
@@ -306,9 +306,9 @@ export default function GuildSettingsRoleSubscriptionTierEdit(guildId) {
       presentError(anyErrorMessage);
     }
   }, items1);
-  [tmp17, c14] = _slicedToArray(loading.useRoleTierEditStore(f126196), 2);
+  [tmp17, c14] = _slicedToArray(loading.useRoleTierEditStore(f126491), 2);
   const items2 = [navigation, hasChanges, first1, loading, callback];
-  _slicedToArray(loading.useRoleTierEditStore(f126196), 2);
+  _slicedToArray(loading.useRoleTierEditStore(f126491), 2);
   const layoutEffect1 = obj.useLayoutEffect(() => {
     let onPress;
     let title;

@@ -1,18 +1,18 @@
-// Module ID: 19860
-// Function ID: 19861
+// Module ID: 19544
+// Function ID: 19545
 // Name: createConjureProjectFromPrompt
-// Dependencies: [5, 8040, 19861, 7986, 1114, 4499, 7994, 2]
+// Dependencies: [5, 8040, 19545, 7987, 1114, 4499, 7995, 2]
 // Exports: default, describeConjurePromptCreateFailure
 
-// Module 19860 (createConjureProjectFromPrompt)
+// Module 19544 (createConjureProjectFromPrompt)
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureCreateErrors from "ConjureCreateErrors" /* 7994 */;
+import ConjureCreateErrors from "ConjureCreateErrors" /* 7995 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 8040 */;
-import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 19861 */;
+import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 19545 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
-let c4, c5, closure_2, dependencyMap, importDefault;
+let c4, c5, importDefault;
 
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;
 class ConjurePromptUploadError extends Error {
@@ -22,18 +22,18 @@ const result = size.fileFinishedImporting("modules/conjure/create/createConjureP
 export default function createConjureProjectFromPrompt(arg0) {
   let guildId;
   let modelSettings;
-  ({ prompt: require, upload: importDefault } = arg0);
+  ({ prompt: require, upload: importDefault, startedAt: dependencyMap, optimisticNonce: _asyncToGenerator } = arg0);
   ({ guildId, modelSettings } = arg0);
   let obj = {
     guildId,
     modelSettings,
     start() {
-      return closure_2(...arguments);
+      return closure_4(...arguments);
     }
   };
   const tmp = createConjureProjectAndOpenDefault;
-  dependencyMap = _asyncToGenerator(async function(arg0, value) {
-    let v2;
+  let closure_4 = _asyncToGenerator(async function(arg0, value) {
+    let closure_1;
     let closure_0 = arg0;
     if (c5 === 2) {
       c5 = 3;
@@ -50,6 +50,8 @@ export default function createConjureProjectFromPrompt(arg0) {
     } else {
       let c3;
       try {
+        let closure_2;
+        let tmp15Result;
         c5 = 2;
         if (0 === c4) {
           if (arg0 === 1) {
@@ -57,8 +59,8 @@ export default function createConjureProjectFromPrompt(arg0) {
             throw value;
           } else if (arg0 === 2) {
             c5 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
+            const obj3 = { value, done: true };
+            return obj3;
           } else {
             closure_2 = tmp;
             importDefault = [];
@@ -66,17 +68,17 @@ export default function createConjureProjectFromPrompt(arg0) {
               c3 = 1;
               c4 = 3;
               c5 = 1;
-              const obj5 = { value: tmp26(tmp25), done: false };
-              return obj5;
+              const obj4 = { value: tmp35(tmp34), done: false };
+              return obj4;
             }
           }
         } else if (1 === c4) {
           c3 = 2;
-          let obj3 = closure_0(closure_2[3]);
+          tmp15Result = closure_0(closure_2[3]);
           c4 = 4;
           c5 = 1;
-          const obj6 = { value: obj3.deleteProject(closure_0), done: false };
-          return obj6;
+          const obj5 = { value: tmp15Result.deleteProject(closure_0), done: false };
+          return obj5;
         } else {
           if (2 === c4) {
             c3 = 0;
@@ -87,8 +89,8 @@ export default function createConjureProjectFromPrompt(arg0) {
             } else if (arg0 === 2) {
               c3 = 0;
               c5 = 3;
-              const obj7 = { value, done: true };
-              return obj7;
+              const obj6 = { value, done: true };
+              return obj6;
             } else {
               importDefault = value;
               c3 = 0;
@@ -107,14 +109,20 @@ export default function createConjureProjectFromPrompt(arg0) {
           const self = this;
           throw new c5();
         }
-        obj3 = c4(closure_0, closure_130_0, importDefault);
+        tmp15Result = closure_130_2;
+        const tmp15 = c4;
+        if (null != closure_130_2) {
+          const obj7 = { startedAt: closure_130_2, optimisticNonce: closure_130_3 };
+          tmp15Result = obj7;
+        }
+        tmp15Result = tmp15(tmp16, tmp17, tmp18, tmp15Result);
         c5 = 3;
         return { value: "JSON", done: null };
-      } catch (tmp19) {
+      } catch (tmp28) {
         if (0 === c3) {
           c5 = 3;
-          throw tmp19;
-        } else if (1 === tmp20) {
+          throw tmp28;
+        } else if (1 === tmp29) {
           c4 = 1;
         } else {
           c4 = 2;

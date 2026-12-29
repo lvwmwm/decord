@@ -1,10 +1,10 @@
-// Module ID: 5728
-// Function ID: 5729
+// Module ID: 5729
+// Function ID: 5730
 // Name: getMediaPerformanceClass
 // Dependencies: [5355, 2]
 // Exports: default
 
-// Module 5728 (getMediaPerformanceClass)
+// Module 5729 (getMediaPerformanceClass)
 import DeviceUtils from "DeviceUtils" /* 5355 */;
 import size from "module_2" /* 2 */;
 

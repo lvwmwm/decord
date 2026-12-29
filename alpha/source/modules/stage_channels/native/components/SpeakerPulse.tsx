@@ -1,14 +1,14 @@
-// Module ID: 16604
-// Function ID: 16605
+// Module ID: 16655
+// Function ID: 16656
 // Name: SpeakerPulse
-// Dependencies: [19, 17, 5399, 21, 5398, 575, 504, 1662, 5951, 2]
+// Dependencies: [19, 17, 5399, 21, 5398, 575, 504, 1662, 5952, 2]
 // Exports: default
 
-// Module 16604 (SpeakerPulse)
+// Module 16655 (SpeakerPulse)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import timing_timing from "timing/timing" /* 5951 */;
+import timing_timing from "timing/timing" /* 5952 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import Fragment from "Fragment" /* 21 */;

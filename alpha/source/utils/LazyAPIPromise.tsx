@@ -1,7 +1,7 @@
 // Module ID: 9353
 // Function ID: 9354
 // Name: LazyAPIPromise
-// Dependencies: [5, 32, 19, 6078, 2]
+// Dependencies: [5, 32, 19, 6079, 2]
 // Exports: default
 
 // Module 9353 (LazyAPIPromise)

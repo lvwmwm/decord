@@ -1,10 +1,10 @@
-// Module ID: 21406
-// Function ID: 21407
+// Module ID: 21428
+// Function ID: 21429
 // Name: BasicGuildActionCreators
 // Dependencies: [5, 5262, 8642, 1071, 572, 1289, 2]
 // Exports: fetchBasicGuild
 
-// Module 21406 (BasicGuildActionCreators)
+// Module 21428 (BasicGuildActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;

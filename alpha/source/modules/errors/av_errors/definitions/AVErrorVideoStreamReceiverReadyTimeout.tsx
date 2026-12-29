@@ -1,10 +1,10 @@
-// Module ID: 21429
-// Function ID: 21430
+// Module ID: 21451
+// Function ID: 21452
 // Name: AVErrorVideoStreamReceiverReadyTimeout
-// Dependencies: [502, 10133, 5811, 2]
+// Dependencies: [502, 10133, 5812, 2]
 
-// Module 21429 (AVErrorVideoStreamReceiverReadyTimeout)
-import AVError from "AVError" /* 5811 */;
+// Module 21451 (AVErrorVideoStreamReceiverReadyTimeout)
+import AVError from "AVError" /* 5812 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import VideoStreamStore from "VideoStreamStore" /* 10133 */;
 import size from "module_2" /* 2 */;

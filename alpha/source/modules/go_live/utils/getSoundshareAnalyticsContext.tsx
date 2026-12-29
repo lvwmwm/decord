@@ -1,10 +1,10 @@
-// Module ID: 16009
-// Function ID: 16010
+// Module ID: 16061
+// Function ID: 16062
 // Name: getSoundshareAnalyticsContext
 // Dependencies: [2148, 2]
 // Exports: default
 
-// Module 16009 (getSoundshareAnalyticsContext)
+// Module 16061 (getSoundshareAnalyticsContext)
 import RunningGameStore from "RunningGameStore" /* 2148 */;
 import size from "module_2" /* 2 */;
 

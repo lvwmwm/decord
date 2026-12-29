@@ -1,10 +1,10 @@
-// Module ID: 7509
-// Function ID: 7510
+// Module ID: 7510
+// Function ID: 7511
 // Name: PhoneOrEmailUtils
 // Dependencies: [2]
 // Exports: getPhoneOrEmail, shouldShowCountryCodeSelector
 
-// Module 7509 (PhoneOrEmailUtils)
+// Module 7510 (PhoneOrEmailUtils)
 import size from "module_2" /* 2 */;
 
 const PhoneOrEmailSelectorForceMode = { PHONE: "phone", EMAIL: "email" };

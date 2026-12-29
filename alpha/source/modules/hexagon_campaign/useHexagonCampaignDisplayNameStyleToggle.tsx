@@ -1,11 +1,11 @@
-// Module ID: 17169
-// Function ID: 17170
+// Module ID: 17217
+// Function ID: 17218
 // Name: useHexagonCampaignDisplayNameStyleToggle
-// Dependencies: [5, 32, 19, 1392, 5423, 8910, 6712, 5426, 5934, 8905, 17047, 2]
+// Dependencies: [5, 32, 19, 1392, 5423, 8910, 6713, 5426, 5935, 8905, 17095, 2]
 // Exports: useHexagonCampaignDisplayNameStyleToggle
 
-// Module 17169 (useHexagonCampaignDisplayNameStyleToggle)
-import useDisplayNameStylesDefault from "useDisplayNameStyles" /* 6712 */;
+// Module 17217 (useHexagonCampaignDisplayNameStyleToggle)
+import useDisplayNameStylesDefault from "useDisplayNameStyles" /* 6713 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8905 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -42,7 +42,7 @@ export function useHexagonCampaignDisplayNameStyleToggle(user, showEnrollmentErr
   [tmp6, importDefault] = tmp5;
   dependencyMap = react.useRef(false);
   _asyncToGenerator = react.useRef(true);
-  const tmpResult2 = tmp(5934);
+  const tmpResult2 = tmp(5935);
   const unmountEffect = tmpResult2.useUnmountEffect(() => {
     closure_3.current = false;
   });

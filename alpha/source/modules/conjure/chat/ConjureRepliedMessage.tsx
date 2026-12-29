@@ -1,14 +1,14 @@
-// Module ID: 19661
-// Function ID: 19662
+// Module ID: 19693
+// Function ID: 19694
 // Name: ConjureRepliedMessage
-// Dependencies: [7981, 1114, 4499, 7979, 7982, 2]
+// Dependencies: [7982, 1114, 4499, 7980, 7983, 2]
 // Exports: canReplyToConjureMessage, conjureMessageReplyId, repliesByMessage
 
-// Module 19661 (ConjureRepliedMessage)
+// Module 19693 (ConjureRepliedMessage)
 import intl3 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureChatTurns from "conjureChatTurns" /* 7979 */;
-import conjureChatHistory from "conjureChatHistory" /* 7981 */;
+import conjureChatTurns from "conjureChatTurns" /* 7980 */;
+import conjureChatHistory from "conjureChatHistory" /* 7982 */;
 import size from "module_2" /* 2 */;
 
 let map, map1, set;
@@ -101,7 +101,7 @@ function repliedMessageFromChatMessage(content, arg1) {
         const tmp3 = require;
         if (!id.startsWith(conjureChatHistory.TURN_ENTRY_PREFIX)) {
           const _HermesInternal = HermesInternal;
-          id2 = "" + tmp3(7981).TURN_ENTRY_PREFIX + content.turn_id;
+          id2 = "" + tmp3(7982).TURN_ENTRY_PREFIX + content.turn_id;
         }
         const obj = { id: id2, role: content.role, content: str };
         if ("user" === content.role) {
@@ -165,7 +165,7 @@ export function conjureMessageReplyId(role) {
         const tmp2 = require;
         if (!id.startsWith(conjureChatHistory.TURN_ENTRY_PREFIX)) {
           const _HermesInternal = HermesInternal;
-          id2 = "" + tmp2(7981).TURN_ENTRY_PREFIX + role.turn_id;
+          id2 = "" + tmp2(7982).TURN_ENTRY_PREFIX + role.turn_id;
         }
         return id2;
       }
@@ -208,7 +208,7 @@ export function canReplyToConjureMessage(message, arg1) {
           const tmp8 = require;
           if (!id2.startsWith(conjureChatHistory.TURN_ENTRY_PREFIX)) {
             const _HermesInternal = HermesInternal;
-            id3 = "" + tmp8(7981).TURN_ENTRY_PREFIX + message.turn_id;
+            id3 = "" + tmp8(7982).TURN_ENTRY_PREFIX + message.turn_id;
           }
           const isMatch = re3.test(id3);
           const tmp13 = !isMatch && !id3.startsWith("optimistic:");
@@ -288,7 +288,7 @@ export function repliesByMessage(memo) {
       }
       if ("user" !== tmp2.role) {
         let tmp20;
-        let tmp3Result = tmp3(7982);
+        let tmp3Result = tmp3(7983);
         let streamedContentResult = tmp3Result.streamedContent(tmp2.steps);
         for (const item10079 of streamedContentResult) {
           let tmp25 = item10079;
@@ -324,13 +324,13 @@ export function repliesByMessage(memo) {
           turnSettledResult = true !== tmp2.continued;
         }
         if (turnSettledResult) {
-          let tmp39Result = tmp39(7979);
+          let tmp39Result = tmp39(7980);
           turnSettledResult = tmp39Result.turnSettled(tmp2);
         }
         let isOutsideTurnResult1 = "" !== tmp2.content;
         let tmp46 = turnSettledResult;
         if (!isOutsideTurnResult1) {
-          let tmp39Result3 = tmp39(7979);
+          let tmp39Result3 = tmp39(7980);
           isOutsideTurnResult1 = tmp39Result3.isOutsideTurn(tmp2);
         }
         if (!isOutsideTurnResult1) {
@@ -338,10 +338,10 @@ export function repliesByMessage(memo) {
         }
         if (!isOutsideTurnResult1) {
           let steps = tmp2.steps;
-          isOutsideTurnResult1 = steps.some(tmp39(7982).isTurnWorkFrame);
+          isOutsideTurnResult1 = steps.some(tmp39(7983).isTurnWorkFrame);
         }
         if (!isOutsideTurnResult1) {
-          let tmp39Result4 = tmp39(7982);
+          let tmp39Result4 = tmp39(7983);
           isOutsideTurnResult1 = null != tmp39Result4.latestTodos(tmp2.steps);
         }
         if (isOutsideTurnResult1) {

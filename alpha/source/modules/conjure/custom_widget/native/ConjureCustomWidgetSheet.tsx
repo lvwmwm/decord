@@ -1,10 +1,10 @@
-// Module ID: 16388
-// Function ID: 16389
+// Module ID: 16439
+// Function ID: 16440
 // Name: ConjureCustomWidgetSheet
-// Dependencies: [5, 32, 19, 17, 8040, 21, 5398, 575, 7905, 1114, 4499, 7986, 16386, 11270, 7994, 7876, 7817, 7620, 5939, 2]
+// Dependencies: [5, 32, 19, 17, 8040, 21, 5398, 575, 7906, 1114, 4499, 7987, 16437, 11269, 7995, 7877, 7818, 7621, 5940, 2]
 // Exports: default
 
-// Module 16388 (ConjureCustomWidgetSheet)
+// Module 16439 (ConjureCustomWidgetSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -178,13 +178,13 @@ export default function ConjureCustomWidgetSheet() {
     }
   }), items);
   let obj = { startExpanded: true, keyboardShouldPersistTaps: "handled", header: closure_9(BottomSheetTitleHeader, obj2), children: tmp15(tmp16, obj3) };
-  const ActionSheet = value(7876).ActionSheet;
+  const ActionSheet = value(7877).ActionSheet;
   obj2 = { title: intl.string(_modDef4499.yI85oV) };
-  BottomSheetTitleHeader = value(7817).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = value(7818).BottomSheetTitleHeader;
   intl = value(1114).intl;
   obj3 = { style: tmp.body, children: items1 };
-  let obj4 = { label: intl2.string(_modDef4499["09BSx3"]), placeholder: intl3.string(_modDef4499.K7zdCZ), description: intl4.string(_modDef4499.SKwzvJ), errorMessage: tmp5, value, onChange: callback, maxLength: tmp12(16386).CONJURE_CUSTOM_WIDGET_PROMPT_MAX_LENGTH, disabled: tmp7 };
-  const TextArea = value(7620).TextArea;
+  let obj4 = { label: intl2.string(_modDef4499["09BSx3"]), placeholder: intl3.string(_modDef4499.K7zdCZ), description: intl4.string(_modDef4499.SKwzvJ), errorMessage: tmp5, value, onChange: callback, maxLength: tmp12(16437).CONJURE_CUSTOM_WIDGET_PROMPT_MAX_LENGTH, disabled: tmp7 };
+  const TextArea = value(7621).TextArea;
   intl2 = value(1114).intl;
   intl3 = value(1114).intl;
   intl4 = value(1114).intl;
@@ -192,7 +192,7 @@ export default function ConjureCustomWidgetSheet() {
   tmp16 = View;
   items1 = [tmp11(TextArea, obj4), ];
   let obj5 = { variant: "primary", text: intl5.string(_modDef4499.MDZXiK), onPress: callback1, loading: tmp7, disabled: null == memo };
-  const Button = tmp12(5939).Button;
+  const Button = tmp12(5940).Button;
   intl5 = tmp12(1114).intl;
   items1[1] = closure_9(Button, obj5);
   return closure_9(ActionSheet, obj);

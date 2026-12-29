@@ -1,10 +1,10 @@
-// Module ID: 13805
-// Function ID: 13806
+// Module ID: 13873
+// Function ID: 13874
 // Name: DoubleTapToReactActionSheet
-// Dependencies: [5, 32, 19, 17, 5399, 6283, 1071, 1395, 21, 5398, 1383, 575, 1662, 5951, 5934, 504, 5936, 5226, 5344, 8655, 1419, 7798, 1259, 7861, 11982, 1715, 5834, 7876, 5925, 1114, 13746, 13806, 5939, 2]
+// Dependencies: [5, 32, 19, 17, 5399, 6284, 1071, 1395, 21, 5398, 1383, 575, 1662, 5952, 5935, 504, 5937, 5226, 5344, 8655, 1419, 7799, 1259, 7862, 11981, 1715, 5835, 7877, 5926, 1114, 13814, 13874, 5940, 2]
 // Exports: default
 
-// Module 13805 (DoubleTapToReactActionSheet)
+// Module 13873 (DoubleTapToReactActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,12 +14,12 @@ import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5344 */;
-import timing_timing from "timing/timing" /* 5951 */;
+import timing_timing from "timing/timing" /* 5952 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import EmojiStore from "EmojiStore" /* 6283 */;
+import EmojiStore from "EmojiStore" /* 6284 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1383 */;
@@ -483,7 +483,7 @@ export default function DoubleTapToReactActionSheet(emoji) {
       DoubleTapToReactActionSheetTsx4.__workletHash = 601184467601;
       DoubleTapToReactActionSheetTsx4.__initData = tmp14;
       const withTiming2Result = withTiming2(1, { duration: 100 }, undefined, DoubleTapToReactActionSheetTsx4);
-      const tmp4Result = tmp4(5936);
+      const tmp4Result = tmp4(5937);
       const result1 = set(withSequence(withTimingResult, withTimingResult1, withTiming2Result, tmp4Result.withSpring(0, { stiffness: 2000, damping: 70, mass: 3 })));
     }
     if (null != ref.current) {

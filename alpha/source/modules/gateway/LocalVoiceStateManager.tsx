@@ -1,25 +1,25 @@
-// Module ID: 16070
-// Function ID: 16071
+// Module ID: 16122
+// Function ID: 16123
 // Name: LocalVoiceStateManager
-// Dependencies: [5981, 5804, 502, 5250, 5262, 2140, 5696, 1071, 5983, 16068, 5226, 1410, 16013, 5987, 16071, 16073, 2]
+// Dependencies: [5982, 5805, 502, 5250, 5262, 2140, 5697, 1071, 5984, 16120, 5226, 1410, 16065, 5988, 16123, 16125, 2]
 
-// Module 16070 (LocalVoiceStateManager)
+// Module 16122 (LocalVoiceStateManager)
 import FlagUtils from "FlagUtils" /* 1410 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import Constants2 from "Constants" /* 5983 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;
-import isClipsEnabled from "isClipsEnabled" /* 16013 */;
-import StreamDrawingChannel from "StreamDrawingChannel" /* 16071 */;
-import StreamDrawingExperiment from "StreamDrawingExperiment" /* 16073 */;
-import PassTheControllerStore from "PassTheControllerStore" /* 5981 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5804 */;
+import Constants2 from "Constants" /* 5984 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5988 */;
+import isClipsEnabled from "isClipsEnabled" /* 16065 */;
+import StreamDrawingChannel from "StreamDrawingChannel" /* 16123 */;
+import StreamDrawingExperiment from "StreamDrawingExperiment" /* 16125 */;
+import PassTheControllerStore from "PassTheControllerStore" /* 5982 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5805 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import RTCRegionStore from "RTCRegionStore" /* 5696 */;
+import RTCRegionStore from "RTCRegionStore" /* 5697 */;
 import Constants from "Constants" /* 1071 */;
-import StateManager from "StateManager" /* 16068 */;
+import StateManager from "StateManager" /* 16120 */;
 import size from "module_2" /* 2 */;
 
 let c10;

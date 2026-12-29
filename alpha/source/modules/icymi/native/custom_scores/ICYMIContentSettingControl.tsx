@@ -1,10 +1,10 @@
-// Module ID: 19375
-// Function ID: 19376
+// Module ID: 19398
+// Function ID: 19399
 // Name: ICYMIContentSettingControl
-// Dependencies: [32, 19, 17, 6265, 9178, 21, 5398, 575, 9189, 1114, 1189, 19376, 19377, 19378, 9483, 9484, 504, 19379, 5925, 7879, 6022, 2]
+// Dependencies: [32, 19, 17, 6266, 9178, 21, 5398, 575, 9189, 1114, 1189, 19399, 19400, 19401, 9483, 9484, 504, 19402, 5926, 7880, 6023, 2]
 // Exports: ChannelScoreSettings, GuildScoreSettings
 
-// Module 19375 (ICYMIContentSettingControl)
+// Module 19398 (ICYMIContentSettingControl)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
@@ -12,13 +12,13 @@ import native from "native" /* 1189 */;
 import ICYMIUtils from "ICYMIUtils" /* 9189 */;
 import SegmentedControlState from "SegmentedControlState" /* 9483 */;
 import SegmentedControl from "SegmentedControl" /* 9484 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19376 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 19377 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 19378 */;
-import NativeICYMIActionCreatorsDefault from "NativeICYMIActionCreators" /* 19379 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19399 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 19400 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 19401 */;
+import NativeICYMIActionCreatorsDefault from "NativeICYMIActionCreators" /* 19402 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import ICYMIStore from "ICYMIStore" /* 9178 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -192,11 +192,11 @@ export function GuildScoreSettings(guild) {
   }, items2);
   const tmp8 = closure_10();
   const obj3 = { variant: "body-sm/semibold", color: "text-default", children: intl.string(id(1114).t.Clq6km) };
-  const Text = id(5925).Text;
+  const Text = id(5926).Text;
   intl = id(1114).intl;
   const items3 = [closure_8(Text, obj3), , , , ];
   const obj4 = { variant: "body-xs/normal", color: "text-default", children: intl2.format(id(1114).t["0DhU2P"], obj5) };
-  const Text2 = id(5925).Text;
+  const Text2 = id(5926).Text;
   intl2 = id(1114).intl;
   obj5 = { guildName: guild.name };
   items3[1] = closure_8(Text2, obj4);
@@ -211,11 +211,11 @@ export function GuildScoreSettings(guild) {
   const obj8 = { children: items3 };
   const obj9 = { style: tmp5 && tmp8.muted, children: closure_8(TableSwitchRow, obj10) };
   obj10 = { value: !tmp5, onValueChange: callback, label: intl3.string(tmp(1114).t.oujX73), start: true, end: true };
-  TableSwitchRow = tmp(7879).TableSwitchRow;
+  TableSwitchRow = tmp(7880).TableSwitchRow;
   intl3 = tmp(1114).intl;
   items3[3] = closure_8(View, obj9);
   const obj11 = { variant: "body-xs/normal", color: "text-muted", style: tmp8.warningText, children: intl4.string(tmp(1114).t.vRVs07) };
-  const Text3 = tmp(5925).Text;
+  const Text3 = tmp(5926).Text;
   intl4 = tmp(1114).intl;
   items3[4] = closure_8(Text3, obj11);
   return tmp9(View, obj8);

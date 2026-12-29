@@ -1,7 +1,7 @@
 // Module ID: 9490
 // Function ID: 9491
 // Name: GuildEventRecurrence
-// Dependencies: [19, 17, 5250, 5262, 6036, 21, 5398, 575, 504, 9347, 9348, 9346, 9343, 1114, 7031, 9461, 5925, 9350, 1189, 9491, 2]
+// Dependencies: [19, 17, 5250, 5262, 6037, 21, 5398, 575, 504, 9347, 9348, 9346, 9343, 1114, 7032, 9461, 5926, 9350, 1189, 9491, 2]
 // Exports: default
 
 // Module 9490 (GuildEventRecurrence)
@@ -12,7 +12,7 @@ import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActi
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6036 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6037 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -150,13 +150,13 @@ export default function GuildEventRecurrence(recurrenceId) {
       style: tmp.eventHeader,
       children: closure_8(tmp2(9461).GuildEventCardHeader, obj5)
     };
-    const PressableOpacity = tmp2(7031).PressableOpacity;
+    const PressableOpacity = tmp2(7032).PressableOpacity;
     obj5 = { isActive, event: stateFromStores, showUserCount: false, showCreator: false, recurrenceId };
     items5 = [closure_8(PressableOpacity, obj4), ];
     const obj6 = { style: tmp.actions, children: items6 };
     if (tmp22Result) {
       const obj7 = { variant: "body-sm/semibold", color: "text-feedback-critical", children: intl2.string(tmp2(1114).t.fyBVRm) };
-      const Text = tmp2(5925).Text;
+      const Text = tmp2(5926).Text;
       intl2 = tmp2(1114).intl;
       tmp22Result = tmp22(Text, obj7);
     }
@@ -177,7 +177,7 @@ export default function GuildEventRecurrence(recurrenceId) {
       style: tmp.secondarySmallButton,
       children: closure_8(Icon, obj9)
     };
-    const PressableOpacity2 = tmp2(7031).PressableOpacity;
+    const PressableOpacity2 = tmp2(7032).PressableOpacity;
     intl3 = tmp2(1114).intl;
     const _HermesInternal3 = HermesInternal;
     obj9 = { source: tmp5(9491), size: tmp2(1189).Icon.Sizes.REFRESH_SMALL_16, style: tmp.secondarySmallIcon };

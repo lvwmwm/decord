@@ -1,9 +1,9 @@
-// Module ID: 7784
-// Function ID: 7785
+// Module ID: 7785
+// Function ID: 7786
 // Name: CategoryCollapseStore
-// Dependencies: [1234, 5250, 6264, 5329, 1071, 1198, 1258, 5270, 504, 572, 2]
+// Dependencies: [1234, 5250, 6265, 5329, 1071, 1198, 1258, 5270, 504, 572, 2]
 
-// Module 7784 (CategoryCollapseStore)
+// Module 7785 (CategoryCollapseStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,7 +12,7 @@ import GlobalUtils from "GlobalUtils" /* 1258 */;
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5270 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6264 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6265 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import size from "module_2" /* 2 */;
 

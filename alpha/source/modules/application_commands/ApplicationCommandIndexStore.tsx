@@ -1,7 +1,7 @@
 // Module ID: 10168
 // Function ID: 10169
 // Name: ApplicationCommandIndexStore
-// Dependencies: [32, 5, 19, 10169, 2199, 502, 5250, 5311, 5262, 1392, 10170, 6895, 1071, 3, 10171, 10172, 8486, 8487, 6800, 38, 504, 10173, 1259, 2126, 10174, 572, 10175, 10176, 5231, 11216, 8488, 6797, 2]
+// Dependencies: [32, 5, 19, 10169, 2199, 502, 5250, 5311, 5262, 1392, 10170, 6896, 1071, 3, 10171, 10172, 8486, 8487, 6801, 38, 504, 10173, 1259, 2126, 10174, 572, 10175, 10176, 5231, 11216, 8488, 6798, 2]
 // Exports: appLauncherOnlyCompareNames, getOrFetchApplicationCommandIndexForTarget, getSection, isStale, useContextIndexState, useDiscoveryState, useGuildIndexState, useUserIndexState
 
 // Module 10168 (ApplicationCommandIndexStore)
@@ -11,8 +11,8 @@ import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import Server from "Server" /* 2126 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6797 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6798 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8486 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8488 */;
 import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexActionCreators" /* 10172 */;
@@ -31,7 +31,7 @@ import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
 import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10170 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6895 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6896 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -42,7 +42,7 @@ let closure_15;
 let closure_16;
 let closure_17;
 let closure_18;
-const f100832 = () => {
+const f101001 = () => {
   let contextState;
   if ("channel" === closure_0.type) {
     contextState = authStore.getContextState(tmp);
@@ -51,7 +51,7 @@ const f100832 = () => {
   }
   return contextState;
 };
-const f100834 = () => authStore.getUserState();
+const f101003 = () => authStore.getUserState();
 function getIndexKey(type) {
   type = type.type;
   if ("guild" === type) {
@@ -507,7 +507,7 @@ function useQueryState(type, commandTypes, allowFetch) {
   [first, _slicedToArray] = stateFromStoresObject1.useState(true);
   let obj2 = require("get initialized");
   const items = [applicationCommandIndexStore];
-  const stateFromStoresObject = obj2.useStateFromStoresObject(items, f100832);
+  const stateFromStoresObject = obj2.useStateFromStoresObject(items, f101001);
   const items1 = [stateFromStoresObject, allowFetch, type, tmp3, first];
   const effect = stateFromStoresObject1.useEffect(() => {
     const tmp = first;
@@ -617,7 +617,7 @@ function useQueryState(type, commandTypes, allowFetch) {
   [first1, closure_3] = stateFromStoresObject1.useState(true);
   let obj3 = require("get initialized");
   const items2 = [applicationCommandIndexStore];
-  stateFromStoresObject1 = obj3.useStateFromStoresObject(items2, f100834);
+  stateFromStoresObject1 = obj3.useStateFromStoresObject(items2, f101003);
   const items3 = [stateFromStoresObject1, allowFetch2, tmp3, first1];
   const effect1 = stateFromStoresObject1.useEffect(() => {
     const tmp = first1;
@@ -1418,7 +1418,7 @@ function scoreCommand(untranslatedName, arg1, arg2, arg3) {
               if (!toLocaleLowerCaseResult1.includes(arg1)) {
                 const tmp25 = importDefault;
                 if (!fuzzysearchDefault(arg1, str)) {
-                  if (!tmp25(6797)(arg1, str2)) {
+                  if (!tmp25(6798)(arg1, str2)) {
                     let COMMAND_DESCRIPTION_FUZZY_MATCHES;
                     let options1 = untranslatedName.options;
                     if (options1 == null) {
@@ -2019,7 +2019,7 @@ export function useContextIndexState(arg0, arg1, arg2) {
   [first, _slicedToArray] = react.useState(true);
   const items = [applicationCommandIndexStore];
   obj = require("get initialized");
-  const stateFromStoresObject = obj.useStateFromStoresObject(items, f100832);
+  const stateFromStoresObject = obj.useStateFromStoresObject(items, f101001);
   const items1 = [stateFromStoresObject, arg2, arg0, arg1, first];
   const effect = react.useEffect(() => {
     const tmp = first;
@@ -2193,7 +2193,7 @@ export function useUserIndexState(arg0, arg1) {
   dependencyMap = tmp[1];
   const items = [applicationCommandIndexStore];
   obj = require("get initialized");
-  stateFromStoresObject = obj.useStateFromStoresObject(items, f100834);
+  stateFromStoresObject = obj.useStateFromStoresObject(items, f101003);
   const items1 = [stateFromStoresObject, arg1, arg0, first];
   const effect = react.useEffect(() => {
     const tmp = first1;

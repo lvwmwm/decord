@@ -1,13 +1,13 @@
 // Module ID: 10649
 // Function ID: 10650
 // Name: virtual_currency/BalanceWidgetPill
-// Dependencies: [19, 17, 21, 5398, 5944, 575, 1383, 10650, 1114, 10651, 10657, 10658, 2]
+// Dependencies: [19, 17, 21, 5398, 5945, 575, 1383, 10650, 1114, 10651, 10657, 10658, 2]
 
 // Module 10649 (virtual_currency/BalanceWidgetPill)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import ButtonConstants from "ButtonConstants" /* 5944 */;
+import ButtonConstants from "ButtonConstants" /* 5945 */;
 import useVirtualCurrencyBalanceAnimationData from "useVirtualCurrencyBalanceAnimationData" /* 10650 */;
 import OrbLottieAnimation from "OrbLottieAnimation" /* 10651 */;
 import AnimationUtils from "AnimationUtils" /* 10658 */;

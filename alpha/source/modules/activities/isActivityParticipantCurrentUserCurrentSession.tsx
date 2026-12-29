@@ -1,10 +1,10 @@
-// Module ID: 16476
-// Function ID: 16477
+// Module ID: 16527
+// Function ID: 16528
 // Name: isActivityParticipantCurrentUserCurrentSession
 // Dependencies: [502, 2]
 // Exports: isActivityParticipantCurrentUserCurrentSession
 
-// Module 16476 (isActivityParticipantCurrentUserCurrentSession)
+// Module 16527 (isActivityParticipantCurrentUserCurrentSession)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 

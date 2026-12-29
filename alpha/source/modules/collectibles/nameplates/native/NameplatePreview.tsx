@@ -1,7 +1,7 @@
 // Module ID: 10668
 // Function ID: 10669
 // Name: NameplatePreview
-// Dependencies: [19, 17, 5399, 5311, 21, 5398, 575, 2118, 10136, 10669, 504, 5598, 6712, 1189, 9085, 9039, 10670, 10671, 5925, 2]
+// Dependencies: [19, 17, 5399, 5311, 21, 5398, 575, 2118, 10136, 10669, 504, 5599, 6713, 1189, 9085, 9039, 10670, 10671, 5926, 2]
 // Exports: NameplatePreview
 
 // Module 10668 (NameplatePreview)

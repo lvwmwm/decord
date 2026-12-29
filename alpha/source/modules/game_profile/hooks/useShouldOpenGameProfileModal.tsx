@@ -1,7 +1,7 @@
 // Module ID: 9602
 // Function ID: 9603
 // Name: useShouldOpenGameProfileModal
-// Dependencies: [19, 2149, 1071, 1259, 1410, 9603, 7002, 9604, 38, 2]
+// Dependencies: [19, 2149, 1071, 1259, 1410, 9603, 7003, 9604, 38, 2]
 // Exports: default, gameIdIsAcceptable, gameIsAcceptable, isGameDisabled, trackEntryPoint
 
 // Module 9602 (useShouldOpenGameProfileModal)
@@ -81,7 +81,7 @@ export default function useShouldOpenGameProfileModal(applicationId) {
           items1.push(obj.Disabled);
         }
         tmp14 = items1;
-        const tmp21Result = tmp21(7002);
+        const tmp21Result = tmp21(7003);
         if (tmp21Result.isAgeRestrictedContentClassification(gameRecord.contentClassification)) {
           items1.push(obj.NSFW);
           tmp14 = items1;
@@ -121,7 +121,7 @@ export function gameIsAcceptable(gameFlags) {
       items1.push(obj.Disabled);
     }
     arr = items1;
-    const tmp8Result = tmp8(7002);
+    const tmp8Result = tmp8(7003);
     if (tmp8Result.isAgeRestrictedContentClassification(gameFlags.contentClassification)) {
       items1.push(obj.NSFW);
       arr = items1;
@@ -143,7 +143,7 @@ export function gameIdIsAcceptable(arg0) {
       items1.push(obj.Disabled);
     }
     arr = items1;
-    const tmp9Result = tmp9(7002);
+    const tmp9Result = tmp9(7003);
     if (tmp9Result.isAgeRestrictedContentClassification(game.contentClassification)) {
       items1.push(obj.NSFW);
       arr = items1;

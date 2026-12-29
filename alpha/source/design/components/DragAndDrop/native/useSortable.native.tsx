@@ -1,10 +1,10 @@
-// Module ID: 15437
-// Function ID: 15438
+// Module ID: 15491
+// Function ID: 15492
 // Name: useSortable
-// Dependencies: [19, 15438, 1662, 5936, 1114, 2340, 2]
+// Dependencies: [19, 15492, 1662, 5937, 1114, 2340, 2]
 // Exports: useSortable
 
-// Module 15437 (useSortable)
+// Module 15491 (useSortable)
 import intl4 from "intl" /* 1114 */;
 import _modDef2340 from "module_2340" /* 2340 */;
 import react from "react" /* 19 */;
@@ -357,7 +357,7 @@ export function useSortable(id, accessibilityLabel) {
       }
       return obj;
     }
-    obj = { accessibilityHint: "tag", accessibilityActions: "code", onAccessibilityAction: "default" };
+    obj = { accessibilityHint: "t", accessibilityActions: "code", onAccessibilityAction: "constructor" };
   }, items11);
   const accessibilityHint = memo1.accessibilityHint;
   const accessibilityActions = memo1.accessibilityActions;

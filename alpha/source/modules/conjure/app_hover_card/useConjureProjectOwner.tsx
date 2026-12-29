@@ -1,46 +1,32 @@
-// Module ID: 14324
-// Function ID: 14325
+// Module ID: 14388
+// Function ID: 14389
 // Name: useConjureProjectOwner
-// Dependencies: [5, 32, 19, 1392, 12368, 504, 2]
+// Dependencies: [5, 32, 19, 1392, 12444, 504, 5553, 2]
 // Exports: default
 
-// Module 14324 (useConjureProjectOwner)
+// Module 14388 (useConjureProjectOwner)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
-const require = globalThis.__r;
-let _require, c3, c4, closure_0;
+let c3, c4, closure_1, dependencyMap, user;
 
 const result = size.fileFinishedImporting("modules/conjure/app_hover_card/useConjureProjectOwner.tsx");
 
 export default function useConjureProjectOwner(owner_user_id, arg1) {
-  let closure_3;
+  let closure_2;
   let first;
-  let stateFromStores;
-  _require = arg1;
-  owner_user_id = undefined;
-  if (owner_user_id != null) {
-    owner_user_id = owner_user_id.owner_user_id;
-  }
-  if (owner_user_id == null) {
-    owner_user_id = null;
-  }
-  [first, _slicedToArray] = stateFromStores.useState(null);
-  const items = [arg1, owner_user_id];
-  const effect = stateFromStores.useEffect(() => {
+  const f110177 = () => {
     let _false;
-    function requestOwner(arg0) {
+    function requestUser(arg0) {
       return obj(...arguments);
     }
-    let obj = function _requestOwner() {
-      let user;
-      obj = _asyncToGenerator(async (arg0, value) => {
+    let obj = function _requestUser() {
+      obj = closure_2(function*(arg0, value) {
         let obj2;
-        let v1;
-        closure_0 = arg0;
+        let closure_0 = arg0;
         if (c4 === 2) {
           c4 = 3;
           throw new TypeError("Generator functions may not be called on executing generators");
@@ -65,8 +51,7 @@ export default function useConjureProjectOwner(owner_user_id, arg1) {
                 const obj4 = { value, done: true };
                 return obj4;
               } else {
-                let closure_2 = tmp4;
-                let closure_1 = tmp;
+                closure_1 = tmp;
                 c3 = 1;
                 c4 = 1;
                 const obj5 = { value: obj2.requestMessageAuthor(closure_0), done: false };
@@ -83,7 +68,7 @@ export default function useConjureProjectOwner(owner_user_id, arg1) {
             } else {
               const tmp6 = closure_130_0 && null == user.getUser(closure_0);
               if (tmp6) {
-                c3(closure_0);
+                tmp4(closure_0);
               }
               c4 = 3;
               return { value: "JSON", done: null };
@@ -96,44 +81,59 @@ export default function useConjureProjectOwner(owner_user_id, arg1) {
       });
       return obj(...arguments);
     };
-    const tmp = c0;
+    const tmp = obj;
     if (tmp) {
       const tmp3 = null;
-      if (null != obj) {
+      if (null != c0) {
         c0 = true;
-        const tmp4 = requestOwner(tmp2);
+        const tmp4 = requestUser(tmp2);
         return () => {
           let c0 = false;
         };
       }
     }
-  }, items);
-  let obj = require("get initialized");
-  const items1 = [UserStore];
-  const items2 = [owner_user_id];
-  stateFromStores = obj.useStateFromStores(items1, () => {
+  };
+  const f110178 = () => {
     let tmp2 = null;
-    if (null != owner_user_id) {
-      let user = UserStore.getUser(tmp);
+    if (null != conjureOriginalOwnerId) {
+      user = user.getUser(tmp);
       if (user == null) {
         user = null;
       }
       tmp2 = user;
     }
     return tmp2;
-  }, items2);
-  const items3 = [stateFromStores, owner_user_id, first];
-  return stateFromStores.useMemo(() => {
-    let tmp2;
-    const obj = { owner: stateFromStores, isSettled: tmp2 };
-    tmp2 = null == owner_user_id;
-    const tmp = owner_user_id;
-    if (!tmp2) {
-      tmp2 = null != stateFromStores;
-    }
-    if (!tmp2) {
-      tmp2 = first === tmp;
-    }
-    return obj;
-  }, items3);
+  };
+  owner_user_id = undefined;
+  if (owner_user_id != null) {
+    owner_user_id = owner_user_id.owner_user_id;
+  }
+  if (owner_user_id == null) {
+    owner_user_id = null;
+  }
+  let tmp2 = owner_user_id;
+  let tmp3 = dependencyMap;
+  let obj = owner_user_id(5553);
+  const conjureOriginalOwnerId = obj.getConjureOriginalOwnerId(owner_user_id);
+  let obj2 = react;
+  [first, closure_2] = react.useState(null);
+  const items = [arg1, owner_user_id];
+  const effect = react.useEffect(f110177, items);
+  let obj3 = owner_user_id(504);
+  const items1 = [UserStore];
+  const items2 = [owner_user_id];
+  const stateFromStores = obj3.useStateFromStores(items1, f110178, items2);
+  dependencyMap = arg1;
+  const tmp5Result = _slicedToArray(obj2.useState(null), 2);
+  closure_2 = tmp5Result[1];
+  const items3 = [arg1, conjureOriginalOwnerId];
+  const first1 = tmp5Result[0];
+  const effect1 = obj2.useEffect(f110177, items3);
+  const items4 = [UserStore];
+  const items5 = [conjureOriginalOwnerId];
+  const tmp2Result = tmp2(504);
+  const stateFromStores1 = tmp2Result.useStateFromStores(items4, f110178, items5);
+  let closure_3 = tmp16;
+  const items6 = [stateFromStores, stateFromStores1, tmp11, tmp16];
+  return obj2.useMemo(() => ({ owner: stateFromStores, originalOwner: stateFromStores1, isSettled: closure_1 && closure_3 }), items6);
 };

@@ -1,7 +1,7 @@
 // Module ID: 9305
 // Function ID: 9306
 // Name: ChannelActions
-// Dependencies: [19, 17, 6330, 5253, 5250, 5590, 9306, 1071, 9307, 21, 5398, 9310, 6961, 9311, 1114, 9312, 575, 9314, 6991, 1510, 9316, 9317, 9324, 504, 7946, 9325, 15125, 12966, 15128, 15130, 9326, 15143, 7587, 13754, 9320, 1383, 5991, 12392, 12415, 12313, 1109, 5544, 12722, 6963, 11357, 15144, 15131, 7106, 14284, 6068, 15145, 15146, 2]
+// Dependencies: [19, 17, 6331, 5253, 5250, 5591, 9306, 1071, 9307, 21, 5398, 9310, 6962, 9311, 1114, 9312, 575, 9314, 6992, 1510, 9316, 9317, 9324, 504, 7947, 9325, 15180, 13038, 15183, 15184, 9326, 15197, 7588, 13822, 9320, 1383, 5992, 12468, 12491, 12391, 1109, 5544, 12798, 6964, 11356, 15198, 15185, 7107, 14351, 6069, 15199, 15200, 2]
 // Exports: default
 
 // Module 9305 (ChannelActions)
@@ -10,27 +10,27 @@ import react2 from "react" /* 19 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import ChatInputUtils from "ChatInputUtils" /* 5991 */;
-import VoiceNormalIcon2 from "VoiceNormalIcon" /* 6991 */;
+import ChatInputUtils from "ChatInputUtils" /* 5992 */;
+import VoiceNormalIcon2 from "VoiceNormalIcon" /* 6992 */;
 import ChannelDetailsStore from "ChannelDetailsStore" /* 9306 */;
 import TrackingConstants from "TrackingConstants" /* 9307 */;
 import PhoneCallIcon2 from "PhoneCallIcon" /* 9312 */;
 import PhoneHangUpIcon2 from "PhoneHangUpIcon" /* 9314 */;
 import ForumActionCreatorsDefault from "ForumActionCreators" /* 9320 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9326 */;
-import showThreadBrowserModalDefault from "showThreadBrowserModal" /* 11357 */;
-import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 12313 */;
-import useSearchContext from "useSearchContext" /* 12392 */;
-import TrackingDefault from "Tracking" /* 12415 */;
-import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13754 */;
-import closeAndExitAppChannelDefault from "closeAndExitAppChannel" /* 14284 */;
-import IconActionButtonDefault from "IconActionButton" /* 15131 */;
-import ConversationCoachmark from "ConversationCoachmark" /* 15144 */;
-import PrivateChannelButtonsDefault from "PrivateChannelButtons" /* 15146 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6330 */;
+import showThreadBrowserModalDefault from "showThreadBrowserModal" /* 11356 */;
+import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 12391 */;
+import useSearchContext from "useSearchContext" /* 12468 */;
+import TrackingDefault from "Tracking" /* 12491 */;
+import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13822 */;
+import closeAndExitAppChannelDefault from "closeAndExitAppChannel" /* 14351 */;
+import IconActionButtonDefault from "IconActionButton" /* 15185 */;
+import ConversationCoachmark from "ConversationCoachmark" /* 15198 */;
+import PrivateChannelButtonsDefault from "PrivateChannelButtons" /* 15200 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6331 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -404,7 +404,7 @@ function WrappedChannelNavButtons(channelId) {
   const items = [ChannelStore];
   const obj = channelId(504);
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channelId));
-  channelId(6068);
+  channelId(6069);
   let tmp4 = null;
   if (null != stateFromStores) {
     tmp4 = null;
@@ -470,7 +470,7 @@ export default function ChannelActions(channelId) {
   const tmp5 = View;
   if (obj2.useHasForumSearchQuery(channelId)) {
     const obj4 = { channelId };
-    tmp4Result = tmp4(tmp(15145).ForumChannelCloseSearchButton, obj4);
+    tmp4Result = tmp4(tmp(15199).ForumChannelCloseSearchButton, obj4);
   } else {
     if (!isDM) {
       if (!isMultiUserDM) {

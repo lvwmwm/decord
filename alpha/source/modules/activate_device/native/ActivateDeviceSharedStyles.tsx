@@ -1,9 +1,9 @@
-// Module ID: 15809
-// Function ID: 15810
+// Module ID: 15861
+// Function ID: 15862
 // Name: ActivateDeviceSharedStyles
 // Dependencies: [2]
 
-// Module 15809 (ActivateDeviceSharedStyles)
+// Module 15861 (ActivateDeviceSharedStyles)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activate_device/native/ActivateDeviceSharedStyles.tsx");

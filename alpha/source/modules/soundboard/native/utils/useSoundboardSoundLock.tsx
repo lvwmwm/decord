@@ -1,14 +1,14 @@
-// Module ID: 19304
-// Function ID: 19305
+// Module ID: 19327
+// Function ID: 19328
 // Name: useSoundboardSoundLock
-// Dependencies: [19, 1392, 6910, 504, 14885, 2183, 10230, 10233, 6116, 1114, 10344, 2]
+// Dependencies: [19, 1392, 6911, 504, 14944, 2183, 10230, 10233, 6117, 1114, 10344, 2]
 // Exports: useSoundboardSoundLock
 
-// Module 19304 (useSoundboardSoundLock)
+// Module 19327 (useSoundboardSoundLock)
 import intl3 from "intl" /* 1114 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import SoundboardConstants from "SoundboardConstants" /* 6910 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
+import SoundboardConstants from "SoundboardConstants" /* 6911 */;
 import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 10230 */;
 import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10233 */;
 import BoostGemIcon from "BoostGemIcon" /* 10344 */;

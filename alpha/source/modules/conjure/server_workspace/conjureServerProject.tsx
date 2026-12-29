@@ -24,9 +24,9 @@ export function conjureServerProjectGuildId(project) {
   }
   return result;
 }
-export function getConjureServerProjects(id) {
-  let closure_0 = id;
-  const items = [...ConjureProjectStore.getOwnedProjects(), ...ConjureProjectStore.getSharedProjects(id)];
+export function getConjureServerProjects(item) {
+  let closure_0 = item;
+  const items = [...ConjureProjectStore.getOwnedProjects(), ...ConjureProjectStore.getSharedProjects(item)];
   return items.filter((install_scope) => {
     install_scope = undefined;
     if (install_scope != null) {
@@ -37,7 +37,7 @@ export function getConjureServerProjects(id) {
       const obj = ConjureActivity;
       result = obj.conjureProjectGuildId(install_scope);
     }
-    return result === id;
+    return result === item;
   });
 }
 export function conjureProjectRoute(arg0) {

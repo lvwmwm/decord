@@ -1,9 +1,9 @@
-// Module ID: 20009
-// Function ID: 20010
+// Module ID: 20034
+// Function ID: 20035
 // Name: SmartSearchTip
-// Dependencies: [19, 17, 21, 5398, 575, 5925, 1114, 4723, 16004, 1189, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5926, 1114, 4723, 16056, 1189, 2]
 
-// Module 20009 (SmartSearchTip)
+// Module 20034 (SmartSearchTip)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
@@ -63,11 +63,11 @@ const memoResult = react.memo(function SmartSearchTip(citations) {
   const obj2 = { style: tmp.header, children: items2 };
   const obj3 = { style: tmp.titleContainer, children: items1 };
   const obj4 = { variant: "body-sm/semibold", color: "text-subtle", lineClamp: 1, style: tmp.title, accessibilityRole: "header", children: intl.string(guildId(4723).ydAwWi) };
-  const Text = citations(5925).Text;
+  const Text = citations(5926).Text;
   intl = citations(1114).intl;
   items1 = [closure_5(Text, obj4), ];
   const obj5 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, children: intl2.string(guildId(4723).QIdSmb) };
-  const Text2 = citations(5925).Text;
+  const Text2 = citations(5926).Text;
   intl2 = citations(1114).intl;
   items1[1] = closure_5(Text2, obj5);
   items2 = [closure_6(View, obj3), ];
@@ -83,12 +83,12 @@ const memoResult = react.memo(function SmartSearchTip(citations) {
           return hasOwnProperty(Avatar, obj, user.id);
         })
     };
-    const AvatarPile = tmp5(16004).AvatarPile;
+    const AvatarPile = tmp5(16056).AvatarPile;
     substr = memo.slice(0, 3);
     tmp4Result = tmp4(AvatarPile, obj6);
   }
   items2[1] = tmp4Result;
-  items3 = [tmp2(View, obj2), closure_5(citations(5925).Text, { variant: "body-md/normal", color: "text-default", children: answerText })];
+  items3 = [tmp2(View, obj2), closure_5(citations(5926).Text, { variant: "body-md/normal", color: "text-default", children: answerText })];
   return tmp2(View, obj);
 });
 const result = size.fileFinishedImporting("modules/intelligence_layer/search/native/components/SmartSearchTip.tsx");

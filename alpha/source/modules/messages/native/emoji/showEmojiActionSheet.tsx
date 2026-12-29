@@ -1,12 +1,12 @@
-// Module ID: 11598
-// Function ID: 11599
+// Module ID: 11597
+// Function ID: 11598
 // Name: showEmojiActionSheet
-// Dependencies: [5834, 11599, 2128, 2]
+// Dependencies: [5835, 11598, 2128, 2]
 // Exports: default
 
-// Module 11598 (showEmojiActionSheet)
+// Module 11597 (showEmojiActionSheet)
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/emoji/showEmojiActionSheet.tsx");
@@ -14,5 +14,5 @@ const result = size.fileFinishedImporting("modules/messages/native/emoji/showEmo
 export default function showEmojiActionSheet(emojiNode) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { emojiNode };
-  obj.openLazy(asyncRequire(11599, dependencyMap.paths), "MessageEmojiActionSheet", obj2, "stack");
+  obj.openLazy(asyncRequire(11598, dependencyMap.paths), "MessageEmojiActionSheet", obj2, "stack");
 };

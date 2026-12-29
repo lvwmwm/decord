@@ -1,15 +1,15 @@
-// Module ID: 11493
-// Function ID: 11494
+// Module ID: 11492
+// Function ID: 11493
 // Name: AlertNotification
-// Dependencies: [19, 17, 21, 6873, 9034, 575, 5398, 11386, 1114, 5965, 11437, 8274, 11401, 2]
+// Dependencies: [19, 17, 21, 6874, 9034, 575, 5398, 11385, 1114, 5966, 11436, 8274, 11400, 2]
 // Exports: default
 
-// Module 11493 (AlertNotification)
+// Module 11492 (AlertNotification)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import transitionToChannel from "transitionToChannel" /* 5965 */;
-import GuildIcon from "GuildIcon" /* 6873 */;
+import transitionToChannel from "transitionToChannel" /* 5966 */;
+import GuildIcon from "GuildIcon" /* 6874 */;
 import ClipView from "ClipView" /* 9034 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -40,7 +40,7 @@ export default function AlertNotification(notification) {
   const guild = notification.guild;
   const key = notification.key;
   const tmp = closure_9();
-  let obj = channel(11386);
+  let obj = channel(11385);
   const incidentData = obj.useGuildIncidentsState(key).incidentData;
   let raidDetectedAt;
   if (incidentData != null) {
@@ -70,10 +70,10 @@ export default function AlertNotification(notification) {
     const obj = transitionToChannel;
     obj.transitionToChannel(channel.id, { navigationReplace: true });
   }, items1);
-  const obj2 = { icon: closure_7(closure_6, obj3), header: memo, children: closure_5(channel(11401).SystemMessageText, { text: stringResult }), onPress: callback, notification };
+  const obj2 = { icon: closure_7(closure_6, obj3), header: memo, children: closure_5(channel(11400).SystemMessageText, { text: stringResult }), onPress: callback, notification };
   obj3 = { children: items3 };
-  const NotificationPressable = tmp2(11437).NotificationPressable;
-  const obj4 = { cutouts: items2, children: closure_5(guild(6873), { guild, selected: false }) };
+  const NotificationPressable = tmp2(11436).NotificationPressable;
+  const obj4 = { cutouts: items2, children: closure_5(guild(6874), { guild, selected: false }) };
   items2 = [size];
   const tmp8 = guild(9034);
   items3 = [closure_5(tmp8, obj4), ];

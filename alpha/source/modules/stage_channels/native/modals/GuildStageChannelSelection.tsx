@@ -1,16 +1,16 @@
-// Module ID: 15101
-// Function ID: 15102
+// Module ID: 15156
+// Function ID: 15157
 // Name: GuildStageChannelSelection
-// Dependencies: [19, 5340, 1392, 21, 5398, 9377, 6022, 2027, 5834, 9375, 2128, 1114, 5925, 2]
+// Dependencies: [19, 5340, 1392, 21, 5398, 9377, 6023, 2027, 5835, 9375, 2128, 1114, 5926, 2]
 // Exports: default
 
-// Module 15101 (GuildStageChannelSelection)
+// Module 15156 (GuildStageChannelSelection)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2027 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;

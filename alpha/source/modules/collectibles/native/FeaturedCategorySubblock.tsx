@@ -1,16 +1,16 @@
-// Module ID: 18546
-// Function ID: 18547
+// Module ID: 18560
+// Function ID: 18561
 // Name: FeaturedCategorySubblock
-// Dependencies: [19, 8525, 1073, 1071, 21, 5398, 1509, 8943, 9765, 504, 18537, 18541, 7031, 1114, 575, 1259, 8524, 7861, 6121, 8537, 8956, 2]
+// Dependencies: [19, 8525, 1073, 1071, 21, 5398, 1509, 8943, 9765, 504, 18551, 18555, 7032, 1114, 575, 1259, 8524, 7862, 6122, 8537, 8956, 2]
 // Exports: default
 
-// Module 18546 (FeaturedCategorySubblock)
+// Module 18560 (FeaturedCategorySubblock)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8524 */;
-import VisibilitySensorDefault from "VisibilitySensor" /* 18541 */;
+import VisibilitySensorDefault from "VisibilitySensor" /* 18555 */;
 import react from "react" /* 19 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8525 */;
 import Constants from "Constants" /* 1071 */;
@@ -25,7 +25,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp10;
-const FastImageDefault = tmp10(6121);
+const FastImageDefault = tmp10(6122);
 let closure_4 = CollectiblesShopConstants.CollectiblesMobileShopScreen;
 ({ AnalyticEvents: hasOwnProperty, UserSettingsSections: metroRequire } = Constants);
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
@@ -56,7 +56,7 @@ export default function _default(subblock) {
   let items = [closure_3];
   const stateFromStores = obj4.useStateFromStores(items, () => CollectiblesCategoryStore.getCategoryByStoreListingId(subblock.categoryStoreListingId));
   let unpublishedAt = subblock.unpublishedAt;
-  const obj5 = subblock(18537);
+  const obj5 = subblock(18551);
   const handleCardVisibilityChange = obj5.useTrackProductCardImpression(subblock.categoryStoreListingId, "mobile_home", "featured_block").handleCardVisibilityChange;
   if (unpublishedAt == null) {
     let unpublishedAt1;
@@ -134,7 +134,7 @@ export default function _default(subblock) {
     style: tmp.container,
     children: items1
   };
-  PressableOpacity = tmp2(7031).PressableOpacity;
+  PressableOpacity = tmp2(7032).PressableOpacity;
   intl = tmp2(1114).intl;
   obj8 = { category: subblock.name };
   intl2 = tmp2(1114).intl;

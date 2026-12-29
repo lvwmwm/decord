@@ -1,28 +1,28 @@
-// Module ID: 13823
-// Function ID: 13824
+// Module ID: 13891
+// Function ID: 13892
 // Name: ApplicationCommandDiscovery
-// Dependencies: [32, 19, 17, 6895, 13824, 11530, 1071, 21, 13825, 5398, 575, 5946, 13826, 11215, 2126, 10174, 5407, 1114, 5785, 12, 13827, 8488, 13828, 13829, 1189, 11696, 2]
+// Dependencies: [32, 19, 17, 6896, 13892, 11529, 1071, 21, 13893, 5398, 575, 5947, 13894, 11215, 2126, 10174, 5407, 1114, 5786, 12, 13895, 8488, 13896, 13897, 1189, 11695, 2]
 // Exports: default
 
-// Module 13823 (ApplicationCommandDiscovery)
+// Module 13891 (ApplicationCommandDiscovery)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import Server from "Server" /* 2126 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
-import useFontScale from "useFontScale" /* 5946 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
+import useFontScale from "useFontScale" /* 5947 */;
 import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10174 */;
-import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 11530 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11696 */;
-import ApplicationCommandsCategoriesConstants from "ApplicationCommandsCategoriesConstants" /* 13824 */;
-import ApplicationSectionHeader from "ApplicationSectionHeader" /* 13825 */;
-import ApplicationCommandDiscoveryManager from "ApplicationCommandDiscoveryManager" /* 13826 */;
-import ApplicationCommandsCategoriesDefault from "ApplicationCommandsCategories" /* 13827 */;
+import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 11529 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11695 */;
+import ApplicationCommandsCategoriesConstants from "ApplicationCommandsCategoriesConstants" /* 13892 */;
+import ApplicationSectionHeader from "ApplicationSectionHeader" /* 13893 */;
+import ApplicationCommandDiscoveryManager from "ApplicationCommandDiscoveryManager" /* 13894 */;
+import ApplicationCommandsCategoriesDefault from "ApplicationCommandsCategories" /* 13895 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6895 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6896 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

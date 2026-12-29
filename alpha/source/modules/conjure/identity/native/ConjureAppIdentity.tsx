@@ -1,7 +1,7 @@
 // Module ID: 11145
 // Function ID: 11146
 // Name: ConjureAppIdentity
-// Dependencies: [32, 5, 19, 17, 21, 5398, 575, 6736, 6748, 11146, 1114, 4499, 1500, 11069, 10340, 11147, 6141, 10251, 11149, 7024, 11150, 6121, 5925, 7135, 5553, 7620, 2]
+// Dependencies: [32, 5, 19, 17, 21, 5398, 575, 6737, 6749, 11146, 1114, 4499, 1500, 11069, 10340, 11147, 6142, 10251, 11149, 7025, 11150, 6122, 5926, 7136, 5553, 7621, 2]
 // Exports: ConjureAppIdentitySection, useConjureAppImagePicker
 
 // Module 11145 (ConjureAppIdentity)
@@ -10,11 +10,11 @@ import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import TrashIcon from "TrashIcon" /* 6141 */;
-import ImagePickerDefault from "ImagePicker" /* 6748 */;
-import Card_Card from "Card/Card" /* 7024 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import TrashIcon from "TrashIcon" /* 6142 */;
+import ImagePickerDefault from "ImagePicker" /* 6749 */;
+import Card_Card from "Card/Card" /* 7025 */;
 import UploadIcon from "UploadIcon" /* 10340 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
@@ -767,12 +767,12 @@ export function ConjureAppIdentitySection(arg0) {
   items[2] = tmp8Result;
   const items3 = [metroImportAll(View, obj), , ];
   const obj9 = { label: intl3.string(_modDef4499.GWBCF9), value: name, onChange: onNameChange, maxLength: ConjureProjectTypes.MAX_PROJECT_NAME_LENGTH, disabled, errorMessage: nameError };
-  const TextInput = tmp9(7135).TextInput;
+  const TextInput = tmp9(7136).TextInput;
   intl3 = tmp9(1114).intl;
   const obj10 = { children: items3 };
   items3[1] = metroImportDefault(TextInput, obj9);
   const obj11 = { label: intl4.string(_modDef4499.ynaGa1), placeholder: intl5.string(_modDef4499["I+3UTL"]), value: description, onChange: onDescriptionChange, maxLength: ConjureProjectTypes.MAX_APP_DESCRIPTION_LENGTH, disabled };
-  const TextArea = tmp9(7620).TextArea;
+  const TextArea = tmp9(7621).TextArea;
   intl4 = tmp9(1114).intl;
   intl5 = tmp9(1114).intl;
   items3[2] = metroImportDefault(TextArea, obj11);

@@ -1,26 +1,26 @@
-// Module ID: 19958
-// Function ID: 19959
+// Module ID: 19983
+// Function ID: 19984
 // Name: useOnPressSearchItem
-// Dependencies: [5, 19, 8615, 5250, 12408, 9308, 19959, 9307, 1071, 5256, 12393, 12424, 1384, 6115, 1114, 8157, 6113, 1509, 13868, 19960, 12396, 12486, 12494, 1109, 6096, 9106, 8194, 5965, 9326, 2128, 6068, 15520, 6903, 6949, 6850, 1100, 12415, 2]
+// Dependencies: [5, 19, 8615, 5250, 12484, 9308, 19984, 9307, 1071, 5256, 12469, 12500, 1384, 6116, 1114, 8157, 6114, 1509, 13936, 19985, 12472, 12562, 12570, 1109, 6097, 9106, 8194, 5966, 9326, 2128, 6069, 15572, 6904, 6950, 6851, 1100, 12491, 2]
 // Exports: useOnPressConversationCitation, useOnPressDMItem, useOnPressGroupDMItem, useOnPressGuildTextChannel, useOnPressGuildVoiceChannel, useOnPressMediaItem, useOnPressMessageItem, useOnPressSearchHistoryText, useOnPressSearchLink
 
-// Module 19958 (useOnPressSearchItem)
+// Module 19983 (useOnPressSearchItem)
 import intl2 from "intl" /* 1114 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
-import ToastUtils from "ToastUtils" /* 6115 */;
+import ToastUtils from "ToastUtils" /* 6116 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 8157 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
 import TrackingConstants from "TrackingConstants" /* 9307 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 12393 */;
-import TrackingDefault from "Tracking" /* 12415 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12424 */;
-import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19959 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 12469 */;
+import TrackingDefault from "Tracking" /* 12491 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12500 */;
+import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19984 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ConversationStore from "ConversationStore" /* 8615 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import SearchQueryStore from "SearchQueryStore" /* 12408 */;
+import SearchQueryStore from "SearchQueryStore" /* 12484 */;
 import SearchConstants from "SearchConstants" /* 9308 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

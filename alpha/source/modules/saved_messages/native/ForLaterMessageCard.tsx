@@ -1,12 +1,12 @@
-// Module ID: 12045
-// Function ID: 12046
+// Module ID: 12044
+// Function ID: 12045
 // Name: ForLaterMessageCard
-// Dependencies: [5, 19, 17, 5330, 1071, 21, 5398, 575, 7024, 7139, 5925, 1114, 8276, 6142, 12046, 12050, 5973, 1259, 12036, 2178, 12051, 12052, 504, 12060, 10256, 10258, 2]
+// Dependencies: [5, 19, 17, 5330, 1071, 21, 5398, 575, 7025, 7140, 5926, 1114, 8276, 6143, 12045, 12049, 5974, 1259, 12035, 2178, 12050, 12051, 504, 12059, 10256, 10258, 2]
 
-// Module 12045 (ForLaterMessageCard)
+// Module 12044 (ForLaterMessageCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import SavedMessageHelpers from "SavedMessageHelpers" /* 12046 */;
+import SavedMessageHelpers from "SavedMessageHelpers" /* 12045 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
@@ -24,7 +24,7 @@ let metroImportDefault;
 let obj2;
 let tmp6;
 let unpackModuleId;
-const AssetRegistryDefault = tmp6(6142);
+const AssetRegistryDefault = tmp6(6143);
 class ForLaterDeletedMessageCard {
   constructor(savedMessage) {
     let IconButton;
@@ -38,12 +38,12 @@ class ForLaterDeletedMessageCard {
     let obj = { variant: "primary", border: "subtle", shadow: "none", style: items, children: items1 };
     items = [, ];
     ({ card: arr[0], deletedCard: arr[1] } = tmp);
-    const Card = savedMessage(7024).Card;
+    const Card = savedMessage(7025).Card;
     const obj2 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
-    const CircleErrorIcon = savedMessage(7139).CircleErrorIcon;
+    const CircleErrorIcon = savedMessage(7140).CircleErrorIcon;
     items1 = [closure_10(CircleErrorIcon, obj2), , ];
     const obj3 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", style: tmp.deletedText, children: stringResult };
-    const Text = savedMessage(5925).Text;
+    const Text = savedMessage(5926).Text;
     const tmp2 = closure_11;
     if (null != savedMessage.saveData.dueAt) {
       const intl2 = tmp3(1114).intl;

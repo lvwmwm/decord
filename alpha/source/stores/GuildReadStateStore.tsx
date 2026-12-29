@@ -1,7 +1,7 @@
 // Module ID: 9289
 // Function ID: 9290
 // Name: GuildReadStateStore
-// Dependencies: [9290, 9292, 6329, 5332, 5253, 5268, 502, 5250, 5262, 1070, 5330, 5577, 5302, 6265, 1392, 1071, 5256, 6266, 9295, 11, 6095, 5270, 12, 5338, 2]
+// Dependencies: [9290, 9292, 6330, 5332, 5253, 5268, 502, 5250, 5262, 1070, 5330, 5577, 5302, 6266, 1392, 1071, 5256, 6267, 9295, 11, 6096, 5270, 12, 5338, 2]
 
 // Module 9289 (GuildReadStateStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
@@ -11,11 +11,11 @@ import ChannelConstants from "ChannelConstants" /* 5256 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5270 */;
 import ThreadActionUtils from "ThreadActionUtils" /* 5338 */;
-import NSFWContentGate from "NSFWContentGate" /* 6095 */;
+import NSFWContentGate from "NSFWContentGate" /* 6096 */;
 import isOptInEnabled from "isOptInEnabled" /* 9295 */;
 import RecentMentionsStore from "RecentMentionsStore" /* 9290 */;
 import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9292 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6329 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6330 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -25,9 +25,9 @@ import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import UserStore from "UserStore" /* 1392 */;
-import ReadStateConstants from "ReadStateConstants" /* 6266 */;
+import ReadStateConstants from "ReadStateConstants" /* 6267 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -38,7 +38,7 @@ let c9;
 let closure_21;
 let closure_22;
 let metroImportAll;
-const f98589 = (item) => {
+const f98758 = (item) => {
   let tmp;
   let tmp2;
   [tmp, tmp2] = item;
@@ -133,7 +133,7 @@ function isCountableChannel(channel, mentionCount) {
 }
 function updateNotificationCenterMentions(mentionCounts, mentionCounts2) {
   let c1;
-  const f98590 = (item) => {
+  const f98759 = (item) => {
     const _ackMessageId = notifCenterReadState1._ackMessageId;
     const lastMessageIdResult = ReadStateStore.lastMessageId(item);
     const obj = c1(notifCenterReadState[19]);
@@ -153,7 +153,7 @@ function updateNotificationCenterMentions(mentionCounts, mentionCounts2) {
     if (null != notifCenterReadState) {
       const obj2 = require("SnowflakeUtils");
       const keys = obj2.keys(mentionCounts.mentionCounts);
-      const item = keys.forEach(f98590);
+      const item = keys.forEach(f98759);
     }
     closure_0 = mentionCounts2;
     let closure_1 = 0;
@@ -167,7 +167,7 @@ function updateNotificationCenterMentions(mentionCounts, mentionCounts2) {
     if (!tmp14) {
       const obj3 = require("SnowflakeUtils");
       const keys1 = obj3.keys(mentionCounts2.mentionCounts);
-      const item1 = keys1.forEach(f98590);
+      const item1 = keys1.forEach(f98759);
     }
     let num2;
     const _Math = Math;
@@ -184,7 +184,7 @@ function updateNotificationCenterMentions(mentionCounts, mentionCounts2) {
 function aggregateGuildState(guild_id, unreadByType, unread) {
   let closure_0 = unreadByType;
   const entries = Object.entries(unreadByType.unreadByType);
-  unreadByType.unread = entries.some(f98589);
+  unreadByType.unread = entries.some(f98758);
   unreadByType.lowImportanceMentionCount = 0;
   unreadByType.highImportanceMentionCount = 0;
   const arr = SnowflakeUtilsDefault;
@@ -410,7 +410,7 @@ function recountGuild(guildId, arg1) {
     if (tmp2 == null) {
       tmp7 = tmp3;
     }
-    const obj = { unread: entries.some(f98589), unreadByType: {}, unreadChannelId: null, lowImportanceMentionCount: 0, highImportanceMentionCount: 0, mentionCounts: {}, ncMentionCount: 0, sentinel: num };
+    const obj = { unread: entries.some(f98758), unreadByType: {}, unreadChannelId: null, lowImportanceMentionCount: 0, highImportanceMentionCount: 0, mentionCounts: {}, ncMentionCount: 0, sentinel: num };
     num = undefined;
     if (tmp5[tmp7] != null) {
       num = tmp8.sentinel;

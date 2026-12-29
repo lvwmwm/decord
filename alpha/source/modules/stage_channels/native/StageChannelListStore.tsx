@@ -1,10 +1,10 @@
-// Module ID: 14963
-// Function ID: 14964
+// Module ID: 15022
+// Function ID: 15023
 // Name: StageChannelListStore
 // Dependencies: [32, 19, 1261, 1266, 5314, 2]
 // Exports: useActiveSpeakerPillScrollHandler, useActiveSpeakerPillState
 
-// Module 14963 (StageChannelListStore)
+// Module 15022 (StageChannelListStore)
 import _slicedToArray2 from "_slicedToArray" /* 5314 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

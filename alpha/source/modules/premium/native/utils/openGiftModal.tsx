@@ -1,12 +1,12 @@
 // Module ID: 10678
 // Function ID: 10679
 // Name: utils/openGiftModal
-// Dependencies: [5973, 10679, 2128, 2]
+// Dependencies: [5974, 10679, 2128, 2]
 // Exports: openGiftModal
 
 // Module 10678 (utils/openGiftModal)
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/native/utils/openGiftModal.tsx");

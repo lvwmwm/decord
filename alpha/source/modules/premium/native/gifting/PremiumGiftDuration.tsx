@@ -1,15 +1,15 @@
-// Module ID: 14376
-// Function ID: 14377
+// Module ID: 14440
+// Function ID: 14441
 // Name: PremiumGiftDuration
-// Dependencies: [19, 17, 1394, 21, 5398, 575, 10681, 7022, 8425, 10707, 5432, 5925, 1114, 2]
+// Dependencies: [19, 17, 1394, 21, 5398, 575, 10681, 7023, 8425, 10707, 5432, 5926, 1114, 2]
 // Exports: default
 
-// Module 14376 (PremiumGiftDuration)
+// Module 14440 (PremiumGiftDuration)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import react_native2 from "react-native" /* 5432 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import NativeGiftContext from "NativeGiftContext" /* 10681 */;
 import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 10707 */;
 import react from "react" /* 19 */;
@@ -46,7 +46,7 @@ function PremiumGiftDurationButton(arg0) {
   const premiumType = nativeGiftContext.premiumType;
   const tmp4 = closure_9();
   if (selected) {
-    RowButton = tmp(7022).TableRow;
+    RowButton = tmp(7023).TableRow;
   } else {
     RowButton = tmp(8425).RowButton;
   }
@@ -67,7 +67,7 @@ function PremiumGiftDurationButton(arg0) {
   items[1] = selected;
   const obj2 = { style: items, children: metroRequire(RowButton, obj7) };
   const obj3 = { style: tmp4.labelContainer, children: items1 };
-  const Text = tmp(5925).Text;
+  const Text = tmp(5926).Text;
   const tmp13 = metroImportDefault;
   if (planInterval === tmp5.MONTH) {
     const intl2 = tmp(1114).intl;
@@ -81,7 +81,7 @@ function PremiumGiftDurationButton(arg0) {
   if (tmp11Result) {
     const obj4 = { style: tmp4.labelPromo, children: metroRequire(Text2, obj5) };
     obj5 = { variant: "body-md/semibold", color: "text-overlay-light", children: str3.toUpperCase() };
-    Text2 = tmp(5925).Text;
+    Text2 = tmp(5926).Text;
     const intl3 = tmp(1114).intl;
     const obj6 = { discount: combined };
     str3 = intl3.formatToPlainString(intl4.t.IAybsG, obj6);
@@ -130,7 +130,7 @@ export default function PremiumGiftDuration() {
   planInterval = obj.useNativeGiftContext().planInterval;
   const obj2 = { style: tmp.durationContainer, children: items };
   const obj3 = { style: tmp.durationTitle, variant: "body-sm/semibold", children: intl.string(planInterval(1114).t["8XT6Nf"]) };
-  const Text = planInterval(5925).Text;
+  const Text = planInterval(5926).Text;
   intl = planInterval(1114).intl;
   items = [closure_6(Text, obj3), ];
   items[1] = items.map((planInterval, index) => {

@@ -1,7 +1,7 @@
 // Module ID: 9286
 // Function ID: 9287
 // Name: HeaderShared
-// Dependencies: [19, 17, 9287, 21, 5398, 575, 5916, 7051, 5925, 7031, 1383, 9288, 9300, 1637, 1510, 9302, 558, 9305, 15151, 1189, 2]
+// Dependencies: [19, 17, 9287, 21, 5398, 575, 5917, 7052, 5926, 7032, 1383, 9288, 9300, 1637, 1510, 9302, 558, 9305, 15205, 1189, 2]
 // Exports: HeaderIconButton, getDefaultChannelStackHeaderProps, getDefaultStackHeaderProps, getRenderBackImage, getRenderHeaderTextButton, getRenderModalBackImage, getRenderModalCloseImage, renderHeader
 
 // Module 9286 (HeaderShared)
@@ -9,12 +9,12 @@ import shallowEqualDefault from "shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import useToken2 from "useToken" /* 5916 */;
-import Pressables from "Pressables" /* 7031 */;
+import useToken2 from "useToken" /* 5917 */;
+import Pressables from "Pressables" /* 7032 */;
 import react_native from "react-native" /* 9287 */;
 import PressableNavigatorModalIconDefault from "PressableNavigatorModalIcon" /* 9300 */;
 import ChannelActionsDefault from "ChannelActions" /* 9305 */;
-import ChannelHeaderDefault from "ChannelHeader" /* 15151 */;
+import ChannelHeaderDefault from "ChannelHeader" /* 15205 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -33,7 +33,7 @@ let obj3;
 let obj4;
 let obj5;
 let tmp2;
-const Text_Text = tmp2(5925);
+const Text_Text = tmp2(5926);
 class GenericHeaderTitle {
   constructor(subtitleColor) {
     let children;
@@ -80,7 +80,7 @@ class GenericHeaderTitle {
     }
     const tmp6 = closure_8();
     closure_5 = tmp6;
-    const tmp7 = tmp5(7051)("os-drawn");
+    const tmp7 = tmp5(7052)("os-drawn");
     if (null == subtitle) {
       if (null == tmp7) {
         let renderTitleContainerResult;

@@ -1,15 +1,17 @@
-// Module ID: 19692
-// Function ID: 19693
+// Module ID: 19725
+// Function ID: 19726
 // Name: ConjureAttachmentPills
-// Dependencies: [32, 19, 17, 21, 5398, 575, 11191, 1114, 4499, 6121, 11146, 11192, 11187, 6113, 7024, 5925, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 11191, 1114, 4499, 6122, 11146, 11192, 19726, 19728, 7025, 5926, 2]
 // Exports: default
 
-// Module 19692 (ConjureAttachmentPills)
+// Module 19725 (ConjureAttachmentPills)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11187 */;
+import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 11146 */;
 import useConjureAttachmentImage from "useConjureAttachmentImage" /* 11191 */;
 import openConjureNativeImages from "openConjureNativeImages" /* 11192 */;
+import ConjureNativeVideoAttachmentDefault from "ConjureNativeVideoAttachment" /* 19726 */;
+import ConjureNativeAudioAttachmentDefault from "ConjureNativeAudioAttachment" /* 19728 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -70,7 +72,7 @@ function InlineNativeImage(image) {
     } else {
       const obj5 = { source: obj6, style: tmp.image, resizeMode: "cover", onError: handleError };
       obj6 = { uri: src };
-      tmp7Result = tmp7(tmp9(6121), obj5);
+      tmp7Result = tmp7(tmp9(6122), obj5);
     }
     tmp7Result2 = tmp7(tmp8, obj2);
   }
@@ -93,20 +95,29 @@ let result = size.fileFinishedImporting("modules/conjure/chat/native/ConjureAtta
 
 export default function ConjureAttachmentPills(projectId) {
   let closure_4;
-  let items5;
+  let inlineAudios;
+  let inlineVideos;
+  let items3;
+  let otherAttachments;
   projectId = projectId.projectId;
   const attachments = projectId.attachments;
   let first;
   react = undefined;
-  let single;
-  let tmp = single();
+  closure_10 = undefined;
+  let tmp = closure_10();
   let closure_2 = tmp;
-  const tmp2 = first(react.useState(() => {
+  let tmp2 = first(react.useState(() => {
     set = new Set();
     return set;
   }), 2);
   first = tmp2[0];
   react = tmp2[1];
+  const tmp4 = first(react.useState(() => {
+    set = new Set();
+    return set;
+  }), 2);
+  const first1 = tmp4[0];
+  let closure_6 = tmp4[1];
   const onGone = react.useCallback((arg0) => {
     let closure_0 = arg0;
     let tmp = closure_4(function(has) {
@@ -122,69 +133,83 @@ export default function ConjureAttachmentPills(projectId) {
       return addResult;
     });
   }, []);
-  const items = [attachments];
-  const memo = react.useMemo(() => attachments.filter((item) => {
-    const obj = projectId(closure_1_2[10]);
-    return obj.isViewableConjureImage(item);
-  }), items);
-  const items1 = [memo, first];
-  const memo1 = react.useMemo(() => memo.filter((id) => !set.has(id.id)), items1);
-  const items2 = [attachments, first];
-  const memo2 = react.useMemo(() => attachments.filter((id) => {
-    const obj = projectId(closure_2[10]);
-    const result = obj.isViewableConjureImage(id);
-    let hasItem = !result;
-    if (result) {
-      hasItem = set.has(id.id);
-    }
-    return hasItem;
-  }), items2);
-  const items3 = [projectId, memo1];
-  let closure_8 = react.useCallback((index) => {
+  const onFallback = react.useCallback((arg0) => {
+    let closure_0 = arg0;
+    let tmp = closure_6(function(has) {
+      let addResult = has;
+      const tmp = closure_0;
+      if (!has.has(closure_0)) {
+        const _Set = Set;
+        const self = this;
+        const self2 = this;
+        set = new Set(has);
+        addResult = set.add(tmp);
+      }
+      return addResult;
+    });
+  }, []);
+  const items = [attachments, first, first1];
+  const memo = react.useMemo(() => {
+    const obj = ConjureAttachmentTypes;
+    return obj.partitionConjureAttachments(attachments, (arg0) => {
+      const hasItem = set.has(arg0);
+      const tmp2 = !hasItem && !set2.has(arg0);
+      return tmp2;
+    });
+  }, items);
+  const inlineImages = memo.inlineImages;
+  ({ inlineVideos, inlineAudios, otherAttachments } = memo);
+  const items1 = [projectId, inlineImages];
+  closure_10 = react.useCallback((index) => {
     const obj = openConjureNativeImages;
-    const result = obj.openConjureNativeImages(projectId, memo1.map((id) => ({ id: id.id, alt: id.name })), index);
-  }, items3);
-  const items4 = [projectId];
-  let closure_9 = react.useCallback((arg0) => {
-    let obj = conjureAttachmentRequests;
-    const attachmentUrl = obj.getAttachmentUrl(projectId, arg0);
-    const nextPromise = attachmentUrl.then((result) => {
-      const obj = attachments(closure_1_2[13]);
-      return obj.openURL(result);
-    });
-    nextPromise.catch(() => {
-
-    });
-  }, items4);
-  single = 1 === memo1.length;
-  let obj = { style: tmp.container, children: items5 };
-  let tmp7 = null;
-  const tmp5 = closure_9;
-  if (memo1.length > 0) {
+    const result = obj.openConjureNativeImages(projectId, inlineImages.map((id) => ({ id: id.id, alt: id.name })), index);
+  }, items1);
+  const items2 = [projectId];
+  let closure_11 = react.useCallback((id) => {
+    const obj = openConjureNativeImages;
+    const result = obj.openConjureNativeAttachment(projectId, id);
+  }, items2);
+  const single = 1 === inlineImages.length;
+  let obj = { style: tmp.container, children: items3 };
+  let tmp9 = null;
+  const tmp7 = inlineImages;
+  if (inlineImages.length > 0) {
     let obj2 = {
       style: tmp.imageGrid,
-      children: memo1.map((image, index) => {
+      children: inlineImages.map((image, index) => {
           projectId = index;
           const obj = {
             projectId,
             image,
             single,
             onOpen() {
-              return closure_8(index);
+              return closure_10(index);
             },
             onGone
           };
-          return closure_8(InlineNativeImage, obj, image.id);
+          return onFallback(closure_11, obj, image.id);
         })
     };
-    tmp7 = closure_8(tmp6, obj2);
+    tmp9 = onFallback(tmp8, obj2);
   }
-  items5 = [tmp7, ];
-  let tmp9 = null;
-  if (memo2.length > 0) {
+  items3 = [
+    tmp9,
+    inlineVideos.map((attachment) => {
+      const obj = { projectId, attachment, onGone, onFallback };
+      return metroImportAll(ConjureNativeVideoAttachmentDefault, obj, attachment.id);
+    }),
+    inlineAudios.map((attachment) => {
+      const obj = { projectId, attachment, onGone, onFallback };
+      return metroImportAll(ConjureNativeAudioAttachmentDefault, obj, attachment.id);
+    }),
+
+  ];
+  let tmp11 = null;
+  if (otherAttachments.length > 0) {
+    let tmp12 = onFallback;
     let obj3 = {
       style: tmp.attachmentPills,
-      children: memo2.map((id, index) => {
+      children: otherAttachments.map((id, index) => {
           let Text;
           let intl;
           let intl2;
@@ -198,29 +223,29 @@ export default function ConjureAttachmentPills(projectId) {
               const obj = {
                 style: closure_2.attachmentPill,
                 onPress() {
-                      return closure_9(id.id);
+                      return closure_11(id.id);
                     },
                 accessibilityLabel: intl.formatToPlainString(attachments(closure_2[8]).GtNukg, obj2),
-                children: closure_8(projectId(closure_2[15]).Text, obj3)
+                children: onFallback(projectId(closure_2[15]).Text, obj3)
               };
               const Card = projectId(closure_2[14]).Card;
               intl = projectId(closure_2[7]).intl;
               obj2 = { name: id.name };
               obj3 = { variant: "body-xs/medium", color: "text-default", children: id.name };
-              tmp12 = closure_8(Card, obj, id.id);
+              tmp12 = onFallback(Card, obj, id.id);
             }
             return tmp12;
           }
-          const obj4 = { style: closure_2.attachmentPill, children: closure_8(Text, obj5) };
+          const obj4 = { style: closure_2.attachmentPill, children: onFallback(Text, obj5) };
           obj5 = { variant: "body-xs/medium", color: "text-muted", children: intl2.formatToPlainString(attachments(closure_2[8]).nd81jR, obj6) };
           Text = projectId(closure_2[15]).Text;
           intl2 = projectId(closure_2[7]).intl;
           obj6 = { name: id.name };
-          tmp12 = closure_8(memo1, obj4, "" + id.name + "-" + index);
+          tmp12 = onFallback(onGone, obj4, "" + id.name + "-" + index);
         })
     };
-    tmp9 = closure_8(tmp6, obj3);
+    tmp11 = onFallback(tmp8, obj3);
   }
-  items5[1] = tmp9;
-  return tmp5(memo1, obj);
+  items3[3] = tmp11;
+  return tmp7(onGone, obj);
 };

@@ -1,13 +1,13 @@
-// Module ID: 15226
-// Function ID: 15227
+// Module ID: 15280
+// Function ID: 15281
 // Name: useMediaViewerPanGesture
-// Dependencies: [19, 1662, 9109, 9108, 5936, 1715, 7510, 7189, 2]
+// Dependencies: [19, 1662, 9109, 9108, 5937, 1715, 7511, 7190, 2]
 // Exports: useMediaViewerPanGesture, useMediaViewerPanGestureConfig
 
-// Module 15226 (useMediaViewerPanGesture)
+// Module 15280 (useMediaViewerPanGesture)
 import _mod1715 from "module_1715" /* 1715 */;
-import spring_spring from "spring/spring" /* 5936 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
+import spring_spring from "spring/spring" /* 5937 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
 import useVideoControls from "useVideoControls" /* 9109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

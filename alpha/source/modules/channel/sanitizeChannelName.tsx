@@ -1,12 +1,12 @@
 // Module ID: 9408
 // Function ID: 9409
 // Name: sanitizeChannelName
-// Dependencies: [1092, 9409, 6050, 2]
+// Dependencies: [1092, 9409, 6051, 2]
 // Exports: default
 
 // Module 9408 (sanitizeChannelName)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 6050 */;
+import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 6051 */;
 import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9409 */;
 import size from "module_2" /* 2 */;
 

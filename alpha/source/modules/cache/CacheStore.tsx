@@ -1,7 +1,7 @@
 // Module ID: 9957
 // Function ID: 9958
 // Name: CacheStore
-// Dependencies: [32, 5, 5980, 502, 5302, 5767, 1071, 3, 510, 5299, 9958, 9969, 9970, 9, 10, 5298, 9971, 9972, 9973, 9974, 9975, 10005, 10024, 504, 572, 5297, 10011, 10017, 10015, 10009, 10025, 1383, 10027, 5294, 2]
+// Dependencies: [32, 5, 5981, 502, 5302, 5768, 1071, 3, 510, 5299, 9958, 9969, 9970, 9, 10, 5298, 9971, 9972, 9973, 9974, 9975, 10005, 10024, 504, 572, 5297, 10011, 10017, 10015, 10009, 10025, 1383, 10027, 5294, 2]
 
 // Module 9957 (CacheStore)
 import LoggerDefault from "Logger" /* 3 */;
@@ -16,10 +16,10 @@ import timeRequireDefault from "timeRequire" /* 9974 */;
 import NonGuildVersionsDefault from "NonGuildVersions" /* 10017 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -914,7 +914,7 @@ function resumeFluxAndSocket(arg0) {
     let dispatcher;
     let obj3;
     try {
-      f148667();
+      f149013();
       dispatcher = dispatcher.dispatcher;
       if (dispatcher.hasStuffToDispatchNow()) {
         let c2 = true;
@@ -1007,7 +1007,7 @@ class CacheStoreClass extends Store {
       }
       function dontLoadLateLazyCache() {
         let _true;
-        const f148667 = () => {
+        const f149013 = () => {
           obj = closure_1(c2[24]);
           return obj.dispatch({ type: "CACHE_LOADED_LAZY_NO_CACHE" });
         };
@@ -1018,7 +1018,7 @@ class CacheStoreClass extends Store {
           let dispatcher;
           let obj3;
           try {
-            f148667();
+            f149013();
             dispatcher = dispatcher.dispatcher;
             if (dispatcher.hasStuffToDispatchNow()) {
               let c2 = true;

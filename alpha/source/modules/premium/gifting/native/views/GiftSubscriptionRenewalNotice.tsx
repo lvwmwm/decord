@@ -1,10 +1,10 @@
-// Module ID: 12296
-// Function ID: 12297
+// Module ID: 12374
+// Function ID: 12375
 // Name: GiftSubscriptionRenewalNotice
-// Dependencies: [19, 1394, 21, 1114, 2999, 5925, 2]
+// Dependencies: [19, 1394, 21, 1114, 2999, 5926, 2]
 // Exports: GiftSubscriptionRenewalNotice
 
-// Module 12296 (GiftSubscriptionRenewalNotice)
+// Module 12374 (GiftSubscriptionRenewalNotice)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
@@ -30,6 +30,6 @@ export function GiftSubscriptionRenewalNotice(renews) {
       RdrnRc = _modDef2999.RdrnRc;
     }
     string(RdrnRc);
-    return jsx(tmp8(5925).Text, { variant: "body-md/medium", style: tmp2, children: string(RdrnRc) });
+    return jsx(tmp8(5926).Text, { variant: "body-md/medium", style: tmp2, children: string(RdrnRc) });
   }
 }

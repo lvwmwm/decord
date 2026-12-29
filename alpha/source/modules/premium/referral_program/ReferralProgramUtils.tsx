@@ -1,7 +1,7 @@
 // Module ID: 8798
 // Function ID: 8799
 // Name: ReferralProgramUtils
-// Dependencies: [1234, 6223, 5245, 1088, 1114, 7931, 5234, 11, 5235, 8799, 504, 2]
+// Dependencies: [1234, 6224, 5245, 1088, 1114, 7932, 5234, 11, 5235, 8799, 504, 2]
 // Exports: getReferralTrialOfferExpirationCopy, isReferralProgramBadgeAcknowledged, markReferralProgramBadgeAcknowledged, markReferralProgramEntrypointBadgeAcknowledged, markReferralProgramPopoverSeen, useIsReferralProgramBadgeShowable, useIsReferralProgramEntrypointBadgeAcknowledged, useIsReferralProgramPopoverShowable
 
 // Module 8798 (ReferralProgramUtils)
@@ -11,9 +11,9 @@ import intl4 from "intl" /* 1114 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentUtils from "DismissibleContentUtils" /* 5235 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7931 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7932 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6223 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6224 */;
 import size from "module_2" /* 2 */;
 
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;

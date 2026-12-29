@@ -1,7 +1,7 @@
 // Module ID: 8794
 // Function ID: 8795
 // Name: ReferralSystemMessage
-// Dependencies: [6223, 502, 5398, 575, 8795, 8651, 8623, 8793, 8814, 2]
+// Dependencies: [6224, 502, 5398, 575, 8795, 8651, 8623, 8793, 8814, 2]
 // Exports: createReferralSystemMessage
 
 // Module 8794 (ReferralSystemMessage)
@@ -10,7 +10,7 @@ import createCommonMessageDefault from "createCommonMessage" /* 8651 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8793 */;
 import ReferralTrialEmbedRedesign from "ReferralTrialEmbedRedesign" /* 8795 */;
 import ReferralTrialEmbed from "ReferralTrialEmbed" /* 8814 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6223 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6224 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

@@ -1,12 +1,12 @@
-// Module ID: 13723
-// Function ID: 13724
+// Module ID: 13791
+// Function ID: 13792
 // Name: useVoiceMessageBottomInset
-// Dependencies: [19, 7518, 6870, 12142, 1662, 5936, 12157, 2]
+// Dependencies: [19, 7519, 6871, 1637, 12151, 12141, 1662, 5937, 12235, 2]
 // Exports: default
 
-// Module 13723 (useVoiceMessageBottomInset)
-import spring_spring from "spring/spring" /* 5936 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 12157 */;
+// Module 13791 (useVoiceMessageBottomInset)
+import spring_spring from "spring/spring" /* 5937 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 12235 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -16,36 +16,39 @@ let closure_4 = { code: "(function useVoiceMessageBottomInsetTsx1(){let[animated
 let result = size.fileFinishedImporting("modules/voice_messages/native/useVoiceMessageBottomInset.tsx");
 
 export default function useVoiceMessageBottomInset() {
-  let channelDockHeight;
+  let connectedConjureAppsDockHeight;
   let sharedValue;
-  let tmp5;
   let tmp6;
   let tmp7;
-  const insets = sharedValue(7518)({ includeCustomKeyboardHeight: true, includeKeyboardHeight: true }).insets;
-  const tmp = sharedValue(6870)(insets.bottom);
-  let obj = channelDockHeight(12142);
-  channelDockHeight = obj.useChannelDockHeight();
-  const obj2 = channelDockHeight(1662);
-  sharedValue = obj2.useSharedValue(channelDockHeight);
-  const items = [sharedValue, channelDockHeight];
+  let tmp8;
+  const insets = sharedValue(7519)({ includeCustomKeyboardHeight: true, includeKeyboardHeight: true }).insets;
+  const tmp = sharedValue(6871)(insets.bottom);
+  const bottom = sharedValue(1637)().bottom;
+  const useConnectedConjureAppsDockHeight = connectedConjureAppsDockHeight(12151).useConnectedConjureAppsDockHeight;
+  connectedConjureAppsDockHeight(12151);
+  let obj = connectedConjureAppsDockHeight(12141);
+  connectedConjureAppsDockHeight = useConnectedConjureAppsDockHeight(obj.useChannelDockHeight(), bottom);
+  const obj2 = connectedConjureAppsDockHeight(1662);
+  sharedValue = obj2.useSharedValue(connectedConjureAppsDockHeight);
+  const items = [sharedValue, connectedConjureAppsDockHeight];
   const effect = react.useEffect(() => {
     set = sharedValue.set;
     const obj = spring_spring;
-    const result = set(obj.withSpring(channelDockHeight, VoicePanelSheetMorph.DOCK_SPACE_SPRING_CONFIG));
+    const result = set(obj.withSpring(connectedConjureAppsDockHeight, VoicePanelSheetMorph.DOCK_SPACE_SPRING_CONFIG));
   }, items);
   const items1 = [closure_4, tmp, sharedValue];
   let c0;
   let c1;
-  [tmp5, tmp6, tmp7] = items1;
+  [tmp6, tmp7, tmp8] = items1;
   function useVoiceMessageBottomInsetTsx1() {
     const value = _undefined.get();
     return max(value, _undefined2.get());
   }
-  const items2 = [tmp6, tmp7];
+  const items2 = [tmp7, tmp8];
   useVoiceMessageBottomInsetTsx1.__closure = items2;
   useVoiceMessageBottomInsetTsx1.__workletHash = 9835465598919;
-  useVoiceMessageBottomInsetTsx1.__initData = tmp5;
-  const obj3 = channelDockHeight(1662);
-  const obj4 = { bottomInset: obj3.useDerivedValue(useVoiceMessageBottomInsetTsx1), targetBottomInset: Math.max(insets.bottom, channelDockHeight) };
+  useVoiceMessageBottomInsetTsx1.__initData = tmp6;
+  const obj3 = connectedConjureAppsDockHeight(1662);
+  const obj4 = { bottomInset: obj3.useDerivedValue(useVoiceMessageBottomInsetTsx1), targetBottomInset: Math.max(insets.bottom, connectedConjureAppsDockHeight) };
   return obj4;
 };

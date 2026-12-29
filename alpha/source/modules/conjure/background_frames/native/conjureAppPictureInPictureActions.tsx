@@ -1,16 +1,16 @@
-// Module ID: 20427
-// Function ID: 20428
+// Module ID: 20452
+// Function ID: 20453
 // Name: conjureAppPictureInPictureActions
-// Dependencies: [5579, 5580, 1114, 4499, 15172, 19924, 14283, 7106, 14287, 7874, 14319, 2]
+// Dependencies: [5579, 5580, 1114, 4499, 15226, 12178, 12183, 7107, 12172, 7875, 14383, 2]
 // Exports: showConjureAppPictureInPictureActions
 
-// Module 20427 (conjureAppPictureInPictureActions)
+// Module 20452 (conjureAppPictureInPictureActions)
 import _modDef4499 from "module_4499" /* 4499 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
-import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7874 */;
-import closeFrameDefault from "closeFrame" /* 14287 */;
-import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 14319 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 19924 */;
+import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7875 */;
+import closeFrameDefault from "closeFrame" /* 12172 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 12178 */;
+import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 14383 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import size from "module_2" /* 2 */;
 
@@ -18,7 +18,7 @@ const require = globalThis.__r;
 let _require;
 
 let tmp3;
-const getConjureAppSoundButtonDefault = tmp3(14283);
+const getConjureAppSoundButtonDefault = tmp3(12183);
 function getConjureAppPictureInPictureActions(id, appName, arg2) {
   let intl;
   let intl2;

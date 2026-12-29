@@ -1,15 +1,15 @@
-// Module ID: 14935
-// Function ID: 14936
+// Module ID: 14994
+// Function ID: 14995
 // Name: StageChannelExpandedControls
-// Dependencies: [19, 17, 5986, 502, 5262, 21, 5398, 5395, 575, 10162, 10126, 504, 6244, 9505, 14936, 2]
+// Dependencies: [19, 17, 5987, 502, 5262, 21, 5398, 5395, 575, 10162, 10126, 504, 6245, 9505, 14995, 2]
 
-// Module 14935 (StageChannelExpandedControls)
+// Module 14994 (StageChannelExpandedControls)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 10162 */;
 import react from "react" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -57,16 +57,16 @@ const memoResult = react.memo(function StageChannelExpandedControls(channel) {
   if (num == null) {
     num = 0;
   }
-  const tmp5Result = channel(6244);
+  const tmp5Result = channel(6245);
   const stageHasMedia = tmp5Result.useStageHasMedia(channel.id);
   const items5 = [];
   const reachedLimit = useChannelVideoLimitDefault(channel).reachedLimit;
-  items5.push(jsx(channel(14936).StreamVolumeItem, {}));
+  items5.push(jsx(channel(14995).StreamVolumeItem, {}));
   const tmp11 = num > 0 && tmp4;
   if (tmp11) {
     const push = items5.push;
     let tmp12 = stateFromStoresArray.length > 0;
-    const ScreenshareButton = tmp5(14936).ScreenshareButton;
+    const ScreenshareButton = tmp5(14995).ScreenshareButton;
     if (tmp12) {
       tmp12 = null == stateFromStoresArray.find((ownerId) => ownerId.ownerId === closure_1);
     }
@@ -75,8 +75,8 @@ const memoResult = react.memo(function StageChannelExpandedControls(channel) {
     }
     push(<ScreenshareButton channel={channel} disabled={tmp12} />);
   }
-  items5.push(jsx(channel(14936).AudioRouteButton, { channelId: channel.id, isConnectedToVoiceChannel }));
-  items5.push(jsx(channel(14936).DeafenButton, { channel }));
+  items5.push(jsx(channel(14995).AudioRouteButton, { channelId: channel.id, isConnectedToVoiceChannel }));
+  items5.push(jsx(channel(14995).DeafenButton, { channel }));
   return <View style={tmp.container}>{items5.map((children, index) => <View key={arg1}>{arg0}</View>)}</View>;
 });
 const result = size.fileFinishedImporting("modules/stage_channels/native/components/StageChannelExpandedControls.tsx");

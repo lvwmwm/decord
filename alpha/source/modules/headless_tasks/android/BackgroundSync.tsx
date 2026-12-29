@@ -1,13 +1,13 @@
-// Module ID: 21519
-// Function ID: 21520
+// Module ID: 21541
+// Function ID: 21542
 // Name: BackgroundSync
-// Dependencies: [5980, 502, 2127, 3, 5294, 20701, 2]
+// Dependencies: [5981, 502, 2127, 3, 5294, 20724, 2]
 
-// Module 21519 (BackgroundSync)
+// Module 21541 (BackgroundSync)
 import LoggerDefault from "Logger" /* 3 */;
 import DatabaseManagerDefault from "DatabaseManager" /* 5294 */;
-import background_sync_BackgroundSync from "background_sync/BackgroundSync" /* 20701 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
+import background_sync_BackgroundSync from "background_sync/BackgroundSync" /* 20724 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
 import size from "module_2" /* 2 */;

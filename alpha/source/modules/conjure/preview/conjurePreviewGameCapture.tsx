@@ -1,15 +1,15 @@
-// Module ID: 15559
-// Function ID: 15560
+// Module ID: 15611
+// Function ID: 15612
 // Name: conjurePreviewGameCapture
-// Dependencies: [5, 5552, 15560, 15561, 11172, 1500, 2]
+// Dependencies: [5, 5552, 12157, 15612, 11172, 1500, 2]
 // Exports: hasConjurePreviewGameCapture, readConjurePreviewGameCapture
 
-// Module 15559 (conjurePreviewGameCapture)
+// Module 15611 (conjurePreviewGameCapture)
 import conjureMediaTickets from "conjureMediaTickets" /* 11172 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15560 */;
-import ConjureGameCapturesStore from "ConjureGameCapturesStore" /* 15561 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12157 */;
+import ConjureGameCapturesStore from "ConjureGameCapturesStore" /* 15612 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2, c4, c6;
@@ -209,13 +209,13 @@ obj = function _loadGameCapture() {
   });
   return obj(...arguments);
 };
-function selectedGameCapture(applicationId) {
-  if (ConjureBuilderPreviewStore.getBuilderPreviewApplicationId() !== applicationId) {
+function selectedGameCapture(prop) {
+  if (ConjureBuilderPreviewStore.getBuilderPreviewApplicationId() !== prop) {
     return null;
   } else {
-    const result = ConjureProjectStore.findProjectByApplicationId(applicationId);
+    const result = ConjureProjectStore.findProjectByApplicationId(prop);
     if (null != result) {
-      if (result.preview_application_id === applicationId) {
+      if (result.preview_application_id === prop) {
         const selectedCapture = ConjureGameCapturesStore.getSelectedCapture(result.id);
         let tmp6 = null;
         if (null != selectedCapture) {

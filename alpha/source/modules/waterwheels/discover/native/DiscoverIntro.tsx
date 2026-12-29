@@ -1,15 +1,15 @@
-// Module ID: 19074
-// Function ID: 19075
+// Module ID: 19097
+// Function ID: 19098
 // Name: DiscoverIntro
-// Dependencies: [19, 17, 21, 5398, 575, 5925, 1114, 2773, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5926, 1114, 2773, 2]
 // Exports: default
 
-// Module 19074 (DiscoverIntro)
+// Module 19097 (DiscoverIntro)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef2773 from "module_2773" /* 2773 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

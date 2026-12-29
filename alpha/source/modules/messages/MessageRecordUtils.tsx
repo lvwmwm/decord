@@ -1,20 +1,20 @@
-// Module ID: 6335
-// Function ID: 6336
+// Module ID: 6336
+// Function ID: 6337
 // Name: MessageRecordUtils
-// Dependencies: [6336, 5341, 1411, 502, 5340, 1392, 1071, 6337, 6023, 6711, 11, 6716, 6153, 6717, 2178, 6718, 6720, 2]
+// Dependencies: [6337, 5341, 1411, 502, 5340, 1392, 1071, 6338, 6024, 6712, 11, 6717, 6154, 6718, 2178, 6719, 6721, 2]
 // Exports: canEditMessageWithStickers, hasEphemeralAppearance, updateMessageRecord, updateServerMessage
 
-// Module 6335 (MessageRecordUtils)
+// Module 6336 (MessageRecordUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef2178 from "module_2178" /* 2178 */;
-import findCodedLinksDefault from "findCodedLinks" /* 6023 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 6153 */;
-import useMessageAuthor from "useMessageAuthor" /* 6711 */;
-import isMessageMentioned from "isMessageMentioned" /* 6716 */;
-import transformMessagPollDefault from "transformMessagPoll" /* 6717 */;
-import EmbedUtils from "EmbedUtils" /* 6718 */;
-import StickersUtils from "StickersUtils" /* 6720 */;
-import InteractionRecord from "InteractionRecord" /* 6336 */;
+import findCodedLinksDefault from "findCodedLinks" /* 6024 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 6154 */;
+import useMessageAuthor from "useMessageAuthor" /* 6712 */;
+import isMessageMentioned from "isMessageMentioned" /* 6717 */;
+import transformMessagPollDefault from "transformMessagPoll" /* 6718 */;
+import EmbedUtils from "EmbedUtils" /* 6719 */;
+import StickersUtils from "StickersUtils" /* 6721 */;
+import InteractionRecord from "InteractionRecord" /* 6337 */;
 import MessageRecord_mod from "MessageRecord" /* 5341 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -32,11 +32,11 @@ let closure_4;
 let hasOwnProperty;
 let map1;
 let unpackModuleId;
-const f93578 = (item) => {
+const f93733 = (item) => {
   const obj = EmbedUtils;
   return obj.sanitizeEmbed(message2.channel_id, message2.id, item);
 };
-const f93580 = (item) => {
+const f93735 = (item) => {
   const obj = {};
   const merged = Object.assign(item);
   if (null != obj.count_details) {
@@ -59,7 +59,7 @@ const f93580 = (item) => {
   }
   return obj;
 };
-const f93581 = (message) => {
+const f93736 = (message) => {
   const obj = { message: createMinimalMessageRecord(message.message), moderator_report: message.moderator_report };
   const tmp = new closure_1_4(obj);
   return tmp;
@@ -91,7 +91,7 @@ function createMinimalMessageRecord(timestamp) {
     items = [];
   } else {
     const embeds = timestamp.embeds;
-    const mapped = embeds.map(f93578);
+    const mapped = embeds.map(f93733);
     const obj2 = require("EmbedUtils");
     items = obj2.mergeEmbedsOnURL(mapped);
   }
@@ -274,7 +274,7 @@ function createMessageRecord(message, arg1) {
     items = [];
   } else {
     const message_snapshots = message.message_snapshots;
-    items = message_snapshots.map(f93581);
+    items = message_snapshots.map(f93736);
   }
   if (reactions == null) {
     reactions = message.reactions;
@@ -335,7 +335,7 @@ function createMessageRecord(message, arg1) {
     mapped1 = [];
   }
   HermesBuiltin.arraySpread(items2, mapped1, tmp49);
-  items1 = items2.map(f93580);
+  items1 = items2.map(f93735);
 }
 function isCurrentReactionType(count_details) {
   count_details = count_details.count_details;
@@ -436,7 +436,7 @@ export function updateMessageRecord(message, message2) {
         items = [];
       } else {
         const embeds = message2.embeds;
-        const mapped = embeds.map(f93578);
+        const mapped = embeds.map(f93733);
         const obj7 = require("EmbedUtils");
         items = obj7.mergeEmbedsOnURL(mapped);
       }
@@ -450,7 +450,7 @@ export function updateMessageRecord(message, message2) {
         items1 = [];
       } else {
         const message_snapshots = message2.message_snapshots;
-        items1 = message_snapshots.map(f93581);
+        items1 = message_snapshots.map(f93736);
       }
       set2Result = set2("messageSnapshots", items1);
     }
@@ -500,7 +500,7 @@ export function updateMessageRecord(message, message2) {
         let num = 0;
         const arraySpreadResult = HermesBuiltin.arraySpread(items3, reactions.filter(isCurrentReactionType), 0);
         HermesBuiltin.arraySpread(items3, [], arraySpreadResult);
-        items2 = items3.map(f93580);
+        items2 = items3.map(f93735);
       }
       set5Result = set5("reactions", items2);
     }

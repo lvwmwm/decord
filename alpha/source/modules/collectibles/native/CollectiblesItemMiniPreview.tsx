@@ -1,14 +1,14 @@
 // Module ID: 9071
 // Function ID: 9072
 // Name: CollectiblesItemMiniPreview
-// Dependencies: [19, 17, 8530, 2119, 8531, 8532, 9055, 9020, 21, 575, 5398, 9031, 9043, 6121, 9058, 9023, 2118, 9039, 2]
+// Dependencies: [19, 17, 8530, 2119, 8531, 8532, 9055, 9020, 21, 575, 5398, 9031, 9043, 6122, 9058, 9023, 2118, 9039, 2]
 
 // Module 9071 (CollectiblesItemMiniPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import utils from "utils" /* 2118 */;
 import NameplateRecord from "NameplateRecord" /* 2119 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8530 */;
 import ProfileEffectRecord from "ProfileEffectRecord" /* 8531 */;
 import ProfileFrameRecord from "ProfileFrameRecord" /* 8532 */;

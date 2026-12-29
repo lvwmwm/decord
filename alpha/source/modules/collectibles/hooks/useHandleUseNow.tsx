@@ -1,7 +1,7 @@
 // Module ID: 10638
 // Function ID: 10639
 // Name: hooks/useHandleUseNow
-// Dependencies: [5, 32, 19, 1073, 2121, 1114, 8909, 10639, 10641, 7521, 2]
+// Dependencies: [5, 32, 19, 1073, 2121, 1114, 8909, 10639, 10641, 7522, 2]
 // Exports: useHandleUseNow
 
 // Module 10638 (hooks/useHandleUseNow)

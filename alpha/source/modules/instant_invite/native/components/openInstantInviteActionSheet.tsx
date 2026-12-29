@@ -1,12 +1,12 @@
 // Module ID: 10934
 // Function ID: 10935
 // Name: openInstantInviteActionSheet
-// Dependencies: [5834, 10935, 2128, 1267, 2]
+// Dependencies: [5835, 10935, 2128, 1267, 2]
 // Exports: default
 
 // Module 10934 (openInstantInviteActionSheet)
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import size from "module_2" /* 2 */;
 
 let tmp3;

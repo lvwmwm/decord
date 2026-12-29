@@ -1,13 +1,13 @@
 // Module ID: 9707
 // Function ID: 9708
 // Name: GameProfileLinkAccount
-// Dependencies: [19, 17, 2174, 1392, 21, 5398, 575, 7491, 9708, 9709, 7837, 504, 9610, 1114, 6121, 1189, 5925, 5939, 9711, 2]
+// Dependencies: [19, 17, 2174, 1392, 21, 5398, 575, 7492, 9708, 9709, 7838, 504, 9610, 1114, 6122, 1189, 5926, 5940, 9711, 2]
 // Exports: default
 
 // Module 9707 (GameProfileLinkAccount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7491 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7492 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
 import GameProfileSection from "GameProfileSection" /* 9708 */;
 import GameProfileSkeleton from "GameProfileSkeleton" /* 9709 */;

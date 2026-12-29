@@ -1,10 +1,10 @@
-// Module ID: 17346
-// Function ID: 17347
+// Module ID: 17394
+// Function ID: 17395
 // Name: SpendingLimitUtils
 // Dependencies: [2]
 // Exports: getCurrencySymbol, getNextRenewalDateLabel, getPendingCapAmount, sanitizeAmountInput, spendingLimitEqual
 
-// Module 17346 (SpendingLimitUtils)
+// Module 17394 (SpendingLimitUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/SpendingLimitUtils.tsx");

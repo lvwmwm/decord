@@ -1,10 +1,10 @@
-// Module ID: 17411
-// Function ID: 17412
+// Module ID: 17459
+// Function ID: 17460
 // Name: FamilyCenterBannerButton
-// Dependencies: [19, 17, 1392, 8519, 8520, 1071, 6747, 21, 5398, 575, 8518, 6115, 1114, 13085, 563, 15796, 1259, 15797, 5834, 17412, 2128, 5924, 5939, 12878, 2935, 17414, 5973, 1384, 13082, 1634, 6754, 15705, 2]
+// Dependencies: [19, 17, 1392, 8519, 8520, 1071, 6748, 21, 5398, 575, 8518, 6116, 1114, 13157, 563, 15848, 1259, 15849, 5835, 17460, 2128, 5925, 5940, 12952, 2935, 17462, 5974, 1384, 13154, 1634, 6755, 15757, 2]
 // Exports: FamilyCenterParentQRCodeButton, FamilyCenterTeenQRCodeButton
 
-// Module 17411 (FamilyCenterBannerButton)
+// Module 17459 (FamilyCenterBannerButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,12 +12,12 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import _modDef2935 from "module_2935" /* 2935 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6747 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6748 */;
 import useUserLinks from "useUserLinks" /* 8518 */;
-import shareGuardianConnectLink from "shareGuardianConnectLink" /* 15797 */;
-import QrCodeIcon from "QrCodeIcon" /* 17414 */;
+import shareGuardianConnectLink from "shareGuardianConnectLink" /* 15849 */;
+import QrCodeIcon from "QrCodeIcon" /* 17462 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8519 */;
@@ -35,7 +35,7 @@ let metroImportAll;
 let metroImportDefault;
 let obj2;
 let tmp;
-const NativePermissionUtilsDefault = tmp(6754);
+const NativePermissionUtilsDefault = tmp(6755);
 function FamilyCenterTeenQRCodeButtonInner() {
   let currentUser;
   let getLinkCode;
@@ -99,7 +99,7 @@ function FamilyCenterTeenQRCodeButtonInner() {
       obj.track(AnalyticEvents.FAMILY_CENTER_ACTION, obj2);
       const obj4 = { linkCode: tmp, expiresAt: stateFromStores2, onRefresh: getLinkCode2 };
       const obj3 = ActionSheetActionCreatorsDefault;
-      obj3.openLazy(asyncRequire(17412, dependencyMap.paths), metroImportDefault, obj4);
+      obj3.openLazy(asyncRequire(17460, dependencyMap.paths), metroImportDefault, obj4);
     }
   }, items4);
   const obj8 = { direction: "horizontal", spacing: getLinkCode2(stateFromStores[9]).space.PX_8, style: tmp.container, children: items5 };

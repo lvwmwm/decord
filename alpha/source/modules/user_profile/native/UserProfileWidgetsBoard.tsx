@@ -1,21 +1,21 @@
-// Module ID: 15403
-// Function ID: 15404
+// Module ID: 15457
+// Function ID: 15458
 // Name: UserProfileWidgetsBoard
-// Dependencies: [19, 17, 8982, 8032, 21, 5398, 575, 15404, 9096, 8276, 9768, 1114, 15408, 15416, 11033, 15417, 5918, 15419, 15453, 15454, 8030, 15455, 15423, 15457, 15425, 15458, 15461, 8033, 15462, 15486, 2]
+// Dependencies: [19, 17, 8982, 8032, 21, 5398, 575, 15458, 9096, 8276, 9768, 1114, 15462, 15470, 11033, 15471, 5919, 15473, 15507, 15508, 8030, 15509, 15477, 15511, 15479, 15512, 15515, 8033, 15516, 15540, 2]
 // Exports: default
 
-// Module 15403 (UserProfileWidgetsBoard)
+// Module 15457 (UserProfileWidgetsBoard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import react_native2 from "react-native" /* 5918 */;
+import react_native2 from "react-native" /* 5919 */;
 import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8033 */;
 import Constants from "Constants" /* 8982 */;
 import WidgetUtils from "WidgetUtils" /* 11033 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15404 */;
-import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 15408 */;
-import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 15423 */;
-import UserProfileWidgetGameCoverDefault from "UserProfileWidgetGameCover" /* 15425 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15462 */;
+import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15458 */;
+import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 15462 */;
+import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 15477 */;
+import UserProfileWidgetGameCoverDefault from "UserProfileWidgetGameCover" /* 15479 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15516 */;
 import react from "react" /* 19 */;
 import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 8032 */;
 import Fragment from "Fragment" /* 21 */;

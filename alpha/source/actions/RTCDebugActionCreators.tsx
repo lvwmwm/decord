@@ -1,10 +1,10 @@
-// Module ID: 5622
-// Function ID: 5623
+// Module ID: 5623
+// Function ID: 5624
 // Name: RTCDebugActionCreators
 // Dependencies: [572, 5212, 2]
 // Exports: chooseReplayPath, close, open, openReplay, setSection, setSimulcastDebugOverride
 
-// Module 5622 (RTCDebugActionCreators)
+// Module 5623 (RTCDebugActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DiscordNativeDefault from "DiscordNative" /* 5212 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 17079
-// Function ID: 17080
+// Module ID: 17127
+// Function ID: 17128
 // Name: useProfileEditorBannerColor
 // Dependencies: [8902, 504, 9082, 9085, 2]
 // Exports: default
 
-// Module 17079 (useProfileEditorBannerColor)
+// Module 17127 (useProfileEditorBannerColor)
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8902 */;
 import size from "module_2" /* 2 */;
 

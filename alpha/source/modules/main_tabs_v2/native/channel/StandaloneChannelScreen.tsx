@@ -1,13 +1,13 @@
-// Module ID: 19451
-// Function ID: 19452
+// Module ID: 19474
+// Function ID: 19475
 // Name: StandaloneChannelScreen
-// Dependencies: [19, 17, 5250, 9287, 1071, 5256, 21, 5398, 575, 1637, 504, 5601, 10999, 1114, 5543, 10251, 9288, 7826, 12230, 15151, 9305, 19452, 1510, 12313, 6903, 7935, 6214, 5547, 9302, 12256, 11378, 9311, 1189, 10820, 19457, 14257, 19474, 19493, 19511, 19914, 19593, 19918, 12107, 19936, 19937, 13453, 2]
+// Dependencies: [19, 17, 5250, 9287, 1071, 5256, 21, 5398, 575, 1637, 504, 5602, 10999, 1114, 5543, 10251, 9288, 7827, 12308, 15205, 9305, 19475, 1510, 12391, 6904, 7936, 6215, 5547, 9302, 12334, 11377, 9311, 1189, 10820, 19480, 14325, 19497, 19516, 19534, 19946, 19625, 19950, 12106, 19961, 19962, 13523, 2]
 
-// Module 19451 (StandaloneChannelScreen)
+// Module 19474 (StandaloneChannelScreen)
 import nativeDefault from "native" /* 575 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
-import FavoritesUtils from "FavoritesUtils" /* 5601 */;
+import FavoritesUtils from "FavoritesUtils" /* 5602 */;
 import PressableNavigatorBackIcon2 from "PressableNavigatorBackIcon" /* 9288 */;
 import react from "react" /* 19 */;
 import react_native_mod from "react-native" /* 17 */;

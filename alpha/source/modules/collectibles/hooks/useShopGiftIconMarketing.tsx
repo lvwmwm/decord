@@ -1,10 +1,10 @@
-// Module ID: 15282
-// Function ID: 15283
+// Module ID: 15336
+// Function ID: 15337
 // Name: useShopGiftIconMarketing
 // Dependencies: [10620, 9835, 2162, 2]
 // Exports: useShopGiftIconMarketing
 
-// Module 15282 (useShopGiftIconMarketing)
+// Module 15336 (useShopGiftIconMarketing)
 import StringUtils from "StringUtils" /* 2162 */;
 import MarketingSurfaceType from "MarketingSurfaceType" /* 9835 */;
 import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10620 */;

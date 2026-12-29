@@ -1,7 +1,7 @@
 // Module ID: 9227
 // Function ID: 9228
 // Name: QuickSwitcherStore
-// Dependencies: [6998, 6329, 1194, 502, 8481, 5250, 8452, 5329, 5311, 5262, 5330, 5577, 5302, 5767, 6265, 1071, 9228, 12, 9240, 6269, 1114, 9241, 1258, 8483, 510, 504, 572, 2]
+// Dependencies: [6999, 6330, 1194, 502, 8481, 5250, 8452, 5329, 5311, 5262, 5330, 5577, 5302, 5768, 6266, 1071, 9228, 12, 9240, 6270, 1114, 9241, 1258, 8483, 510, 504, 572, 2]
 
 // Module 9227 (QuickSwitcherStore)
 import _modDef12 from "module_12" /* 12 */;
@@ -15,8 +15,8 @@ import SidebarActionTypes from "SidebarActionTypes" /* 8483 */;
 import _mod9228 from "module_9228" /* 9228 */;
 import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 9240 */;
 import ReadStateUtils from "ReadStateUtils" /* 9241 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 6998 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6329 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6999 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6330 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelSectionStore from "ChannelSectionStore" /* 8481 */;
@@ -26,8 +26,8 @@ import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

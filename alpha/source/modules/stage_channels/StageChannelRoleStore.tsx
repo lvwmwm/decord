@@ -1,21 +1,21 @@
-// Module ID: 6247
-// Function ID: 6248
+// Module ID: 6248
+// Function ID: 6249
 // Name: StageChannelRoleStore
-// Dependencies: [5250, 5311, 5305, 5262, 1392, 5590, 6015, 5335, 5257, 12, 504, 6248, 572, 2]
+// Dependencies: [5250, 5311, 5305, 5262, 1392, 5591, 6016, 5335, 5257, 12, 504, 6249, 572, 2]
 
-// Module 6247 (StageChannelRoleStore)
+// Module 6248 (StageChannelRoleStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6015 */;
-import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6248 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6016 */;
+import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6249 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import size from "module_2" /* 2 */;
 
 let closure_11;

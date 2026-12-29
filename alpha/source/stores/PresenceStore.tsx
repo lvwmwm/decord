@@ -1,17 +1,17 @@
-// Module ID: 5786
-// Function ID: 5787
+// Module ID: 5787
+// Function ID: 5788
 // Name: PresenceStore
-// Dependencies: [502, 1392, 1071, 5787, 5788, 5789, 5790, 12, 1348, 11, 504, 572, 2]
+// Dependencies: [502, 1392, 1071, 5788, 5789, 5790, 5791, 12, 1348, 11, 504, 572, 2]
 
-// Module 5786 (PresenceStore)
+// Module 5787 (PresenceStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1348 from "module_1348" /* 1348 */;
-import ActivityTypes from "ActivityTypes" /* 5787 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 5788 */;
-import hasRichActivityDefault from "hasRichActivity" /* 5789 */;
+import ActivityTypes from "ActivityTypes" /* 5788 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 5789 */;
+import hasRichActivityDefault from "hasRichActivity" /* 5790 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
@@ -23,7 +23,7 @@ let hasOwnProperty;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-const f92257 = (party) => {
+const f92412 = (party) => {
   party = party.party;
   let id;
   const application_id = party.application_id;
@@ -80,7 +80,7 @@ function sortActivity(type, type2) {
       num5 = 1;
     }
     let num6 = 0;
-    if (tmp4(5789)(type)) {
+    if (tmp4(5790)(type)) {
       num6 = 1;
     }
     diff = num5 - num6;
@@ -110,7 +110,7 @@ function filterPlayingActivities(arg0) {
       let tmp5 = nextResult;
       let tmp6 = require;
       if (nextResult.type === ActivityTypes.ActivityTypes.PLAYING) {
-        let tmp6Result = tmp6(5788);
+        let tmp6Result = tmp6(5789);
         if (!tmp6Result.isConjurePresenceActivity(tmp5)) {
           let arr = items1.push(tmp5);
         }
@@ -188,7 +188,7 @@ function flattenPresence(id) {
           const self = this;
           const self2 = this;
           const items1 = [];
-          map = new Map(reversed.map(f92257));
+          map = new Map(reversed.map(f92412));
           HermesBuiltin.arraySpread(items1, map.values(), 0);
           tmp7 = items1;
         }
@@ -217,7 +217,7 @@ function flattenPresence(id) {
       const self3 = this;
       const self4 = this;
       const items3 = [];
-      map1 = new Map(reversed1.map(f92257));
+      map1 = new Map(reversed1.map(f92412));
       HermesBuiltin.arraySpread(items3, map1.values(), 0);
       tmp19 = items3;
     }
@@ -299,7 +299,7 @@ function updatePresence(arg0) {
         const self = this;
         const self2 = this;
         const items2 = [];
-        map = new Map(reversed.map(f92257));
+        map = new Map(reversed.map(f92412));
         HermesBuiltin.arraySpread(items2, map.values(), 0);
         tmp14 = items2;
       }
@@ -360,7 +360,7 @@ function updatePresenceInConnectionOpen(arg0) {
         const self = this;
         const self2 = this;
         const items2 = [];
-        map = new Map(reversed.map(f92257));
+        map = new Map(reversed.map(f92412));
         HermesBuiltin.arraySpread(items2, map.values(), 0);
         tmp14 = items2;
       }
@@ -455,7 +455,7 @@ class PresenceStore extends Store {
     }
   }
   getActivities(arg0) {
-    const f92251 = (item) => {
+    const f92406 = (item) => {
       const obj = conjurePresenceActivity;
       return !obj.isConjurePresenceActivity(item);
     };
@@ -472,12 +472,12 @@ class PresenceStore extends Store {
       const tmp8 = require;
       if (arr.some(conjurePresenceActivity.isConjurePresenceActivity)) {
         tmp11 = arr;
-        const tmp8Result = tmp8(5790);
+        const tmp8Result = tmp8(5791);
         if (!tmp8Result.hasConjureGuildWithoutExposure("PresenceStore")) {
           let value = weakMap.get(arr);
           const obj4 = weakMap;
           if (null == value) {
-            const found = arr.filter(f92251);
+            const found = arr.filter(f92406);
             const result = obj4.set(arr, found);
             value = found;
           }
@@ -498,12 +498,12 @@ class PresenceStore extends Store {
           const tmp18 = require;
           if (arr2.some(conjurePresenceActivity.isConjurePresenceActivity)) {
             tmp3 = arr2;
-            const tmp18Result = tmp18(5790);
+            const tmp18Result = tmp18(5791);
             if (!tmp18Result.hasConjureGuildWithoutExposure("PresenceStore")) {
               let value2 = weakMap.get(arr2);
               const obj2 = weakMap;
               if (null == value2) {
-                const found1 = arr2.filter(f92251);
+                const found1 = arr2.filter(f92406);
                 const result1 = obj2.set(arr2, found1);
                 value2 = found1;
               }

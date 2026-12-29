@@ -1,7 +1,7 @@
 // Module ID: 9082
 // Function ID: 9083
 // Name: RecentAvatarUtils
-// Dependencies: [1071, 1419, 1453, 1496, 1114, 7525, 1258, 2]
+// Dependencies: [1071, 1419, 1453, 1496, 1114, 7526, 1258, 2]
 // Exports: generateAvatarDescription, generateRecentAvatarFileDetails, getImageFormat, getPendingAvatarSrc
 
 // Module 9082 (RecentAvatarUtils)
@@ -11,7 +11,7 @@ import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1453 */;
 import _modDef1496 from "module_1496" /* 1496 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7525 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7526 */;
 import size_mod from "module_2" /* 2 */;
 
 function getArchivedAvatarURL(allowWebp) {

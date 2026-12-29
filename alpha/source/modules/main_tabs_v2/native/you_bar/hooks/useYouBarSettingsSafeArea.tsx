@@ -1,13 +1,13 @@
-// Module ID: 14512
-// Function ID: 14513
+// Module ID: 14576
+// Function ID: 14577
 // Name: useYouBarSettingsSafeArea
-// Dependencies: [1637, 7491, 1363, 2]
+// Dependencies: [1637, 7492, 1363, 2]
 // Exports: useYouBarSettingsCustomHeaderPaddingTop, useYouBarSettingsOutsideSafeAreaTop
 
-// Module 14512 (useYouBarSettingsSafeArea)
+// Module 14576 (useYouBarSettingsSafeArea)
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7491 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7492 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/you_bar/hooks/useYouBarSettingsSafeArea.tsx");

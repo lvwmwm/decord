@@ -1,12 +1,12 @@
 // Module ID: 9405
 // Function ID: 9406
 // Name: CreateChannelModalActionCreators
-// Dependencies: [5253, 5250, 5965, 5973, 9397, 2128, 2]
+// Dependencies: [5253, 5250, 5966, 5974, 9397, 2128, 2]
 
 // Module 9405 (CreateChannelModalActionCreators)
 import ChannelRecord from "ChannelRecord" /* 5253 */;
-import transitionToChannel from "transitionToChannel" /* 5965 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import transitionToChannel from "transitionToChannel" /* 5966 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
 

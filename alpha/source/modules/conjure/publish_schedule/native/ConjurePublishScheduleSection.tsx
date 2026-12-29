@@ -1,13 +1,13 @@
-// Module ID: 11297
-// Function ID: 11298
+// Module ID: 11296
+// Function ID: 11297
 // Name: ConjurePublishScheduleSection
-// Dependencies: [19, 21, 11298, 5924, 575, 5925, 1114, 4499, 11301, 5939, 5851, 2]
+// Dependencies: [19, 21, 11297, 5925, 575, 5926, 1114, 4499, 11300, 5940, 5852, 2]
 // Exports: default
 
-// Module 11297 (ConjurePublishScheduleSection)
+// Module 11296 (ConjurePublishScheduleSection)
 import intl6 from "intl" /* 1114 */;
-import AlertModal from "AlertModal" /* 5851 */;
-import useConjurePublishScheduleDefault from "useConjurePublishSchedule" /* 11298 */;
+import AlertModal from "AlertModal" /* 5852 */;
+import useConjurePublishScheduleDefault from "useConjurePublishSchedule" /* 11297 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -51,15 +51,15 @@ export default function ConjurePublishScheduleSection(projectId) {
       }
     }
     let obj = { spacing: nativeDefault.space.PX_16, children: items };
-    const Stack = projectId(5924).Stack;
+    const Stack = projectId(5925).Stack;
     const obj2 = { variant: "heading-sm/semibold", children: intl.string(_modDef4499.ptzKKH) };
-    const Heading = projectId(5925).Heading;
+    const Heading = projectId(5926).Heading;
     intl = projectId(1114).intl;
     items = [closure_3(Heading, obj2), , , , , ];
     let tmp8Result = null;
     if (tmp3.loading) {
       const obj3 = { variant: "body-sm/normal", accessibilityLiveRegion: "polite", children: intl2.string(_modDef4499["71yzD9"]) };
-      const Text = tmp7(5925).Text;
+      const Text = tmp7(5926).Text;
       intl2 = tmp7(1114).intl;
       tmp8Result = tmp8(Text, obj3);
     }
@@ -70,12 +70,12 @@ export default function ConjurePublishScheduleSection(projectId) {
       if (null != tmp3.saved) {
         const obj4 = { children: items1 };
         const obj5 = { variant: "body-sm/normal", color: "text-subtle", children: intl3.string(_modDef4499.ubcNP7) };
-        const Text2 = tmp7(5925).Text;
+        const Text2 = tmp7(5926).Text;
         intl3 = tmp7(1114).intl;
         items1 = [closure_3(Text2, obj5), ];
         const obj6 = { spacing: nativeDefault.space.PX_8, children: items2 };
-        const Stack2 = tmp7(5924).Stack;
-        const tmp7Result = projectId(11301);
+        const Stack2 = tmp7(5925).Stack;
+        const tmp7Result = projectId(11300);
         const result = tmp7Result.publishScheduleDetails(tmp3.saved);
         items2 = [
           result.map((children, index) => {
@@ -101,7 +101,7 @@ export default function ConjurePublishScheduleSection(projectId) {
                   showConfirmModal(obj);
                 }
         };
-        const Button = tmp7(5939).Button;
+        const Button = tmp7(5940).Button;
         intl4 = tmp7(1114).intl;
         items2[1] = closure_3(Button, obj7);
         items1[1] = closure_4(Stack2, obj6);
@@ -112,13 +112,13 @@ export default function ConjurePublishScheduleSection(projectId) {
     let tmp8Result4 = null;
     if (null != tmp3.error) {
       const obj8 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", accessibilityLiveRegion: "assertive", children: tmp3.error };
-      tmp8Result4 = tmp8(tmp7(5925).Text, obj8);
+      tmp8Result4 = tmp8(tmp7(5926).Text, obj8);
     }
     items[3] = tmp8Result4;
     let tmp8Result5 = null;
     if (null != tmp3.status) {
       const obj9 = { variant: "body-sm/normal", accessibilityLiveRegion: "polite", children: tmp3.status };
-      tmp8Result5 = tmp8(tmp7(5925).Text, obj9);
+      tmp8Result5 = tmp8(tmp7(5926).Text, obj9);
     }
     items[4] = tmp8Result5;
     let tmp8Result6 = null;
@@ -126,7 +126,7 @@ export default function ConjurePublishScheduleSection(projectId) {
       tmp8Result6 = null;
       if (null != tmp3.error) {
         const obj10 = { variant: "secondary", text: intl5.string(_modDef4499.iLTcFU), onPress: tmp3.retry };
-        const Button2 = tmp7(5939).Button;
+        const Button2 = tmp7(5940).Button;
         intl5 = tmp7(1114).intl;
         tmp8Result6 = tmp8(Button2, obj10);
       }

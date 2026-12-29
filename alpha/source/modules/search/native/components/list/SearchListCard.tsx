@@ -1,20 +1,20 @@
-// Module ID: 19990
-// Function ID: 19991
+// Module ID: 20015
+// Function ID: 20016
 // Name: SearchListCard
-// Dependencies: [19, 17, 21, 5398, 575, 1189, 5925, 5598, 6022, 10257, 6978, 1114, 6920, 7024, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 1189, 5926, 5599, 6023, 10257, 6979, 1114, 6921, 7025, 2]
 // Exports: SearchListCardContainer, SearchListCardContent, SearchListCardFooter, SearchListCardThumbnail
 
-// Module 19990 (SearchListCard)
+// Module 20015 (SearchListCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useChannelNameDefault from "useChannelName" /* 6022 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
-import ForumIcon from "ForumIcon" /* 6978 */;
-import Card_Card from "Card/Card" /* 7024 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useChannelNameDefault from "useChannelName" /* 6023 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6921 */;
+import ForumIcon from "ForumIcon" /* 6979 */;
+import Card_Card from "Card/Card" /* 7025 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

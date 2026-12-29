@@ -1,7 +1,7 @@
 // Module ID: 8712
 // Function ID: 8713
 // Name: AutoModerationActionSystemMessage
-// Dependencies: [17, 5250, 5311, 5330, 5340, 1392, 1071, 12, 5405, 575, 8595, 8599, 6711, 1114, 8675, 2178, 8713, 8714, 1419, 8717, 7141, 1421, 8718, 8719, 8651, 6022, 5318, 5223, 8720, 8721, 2]
+// Dependencies: [17, 5250, 5311, 5330, 5340, 1392, 1071, 12, 5405, 575, 8595, 8599, 6712, 1114, 8675, 2178, 8713, 8714, 1419, 8717, 7142, 1421, 8718, 8719, 8651, 6023, 5318, 5223, 8720, 8721, 2]
 // Exports: createAutoModerationActionSystemMessage
 
 // Module 8712 (AutoModerationActionSystemMessage)
@@ -9,7 +9,7 @@ import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import shared from "shared" /* 5405 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7141 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7142 */;
 import react_native from "react-native" /* 8595 */;
 import AutomodMessageUtils from "AutomodMessageUtils" /* 8599 */;
 import createCommonMessageDefault from "createCommonMessage" /* 8651 */;
@@ -31,8 +31,8 @@ const AvatarUtils = tmp(1419);
 const utils_AvatarUtils = tmp(1421);
 const DateUtils = tmp(5223);
 const CommunicationDisabledUtils = tmp(5318);
-const useChannelName = tmp(6022);
-const useMessageAuthor = tmp(6711);
+const useChannelName = tmp(6023);
+const useMessageAuthor = tmp(6712);
 const AutomodNotificationEmbedTypeKeys = tmp(8675);
 const AutomodRaidAlertTypes = tmp(8713);
 const GuildAntiRaidUtils = tmp(8714);
@@ -316,7 +316,7 @@ export function createAutoModerationActionSystemMessage(message) {
         const obj8 = { joinCount: result2.joinAttempts };
         formatToPlainStringResult = formatToPlainString(t["4ylIiu"], obj8);
       }
-      const obj9 = { subtitleLeft: formatToPlainStringResult, severity: formatToPlainStringResult, subtitleRight: fromNowResult1, startTime: fromNowResult1, header: stringResult1, headerColor: processColorOrThrow7(internal7.resolveSemanticColor(theme, nativeDefault.colors.TEXT_FEEDBACK_CRITICAL)), headerIconURL: resolveAssetSource4(tmpResult55.makeSource(importDefault(raidType === DM_RAID ? 8717 : 7141))).uri, headerIconColor: processColorOrThrow8(internal8.resolveSemanticColor(theme, nativeDefault.colors.TEXT_FEEDBACK_CRITICAL)), body: intl11.formatToPlainString(intl21.t["4QIIZl"], obj10), shouldShowActions: true };
+      const obj9 = { subtitleLeft: formatToPlainStringResult, severity: formatToPlainStringResult, subtitleRight: fromNowResult1, startTime: fromNowResult1, header: stringResult1, headerColor: processColorOrThrow7(internal7.resolveSemanticColor(theme, nativeDefault.colors.TEXT_FEEDBACK_CRITICAL)), headerIconURL: resolveAssetSource4(tmpResult55.makeSource(importDefault(raidType === DM_RAID ? 8717 : 7142))).uri, headerIconColor: processColorOrThrow8(internal8.resolveSemanticColor(theme, nativeDefault.colors.TEXT_FEEDBACK_CRITICAL)), body: intl11.formatToPlainString(intl21.t["4QIIZl"], obj10), shouldShowActions: true };
       const intl10 = intl21.intl;
       const string = intl10.string;
       const t2 = intl21.t;

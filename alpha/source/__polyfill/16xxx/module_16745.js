@@ -1,44 +1,5 @@
 // Module ID: 16745
 // Function ID: 16746
-// Dependencies: [16746, 16757, 16759, 16762, 16765, 16766]
+// Dependencies: []
 
 // Module 16745
-import _mod16746 from "module_16746" /* 16746 */;
-import _mod16757 from "module_16757" /* 16757 */;
-import _mod16759 from "module_16759" /* 16759 */;
-import _mod16762 from "module_16762" /* 16762 */;
-import _mod16765 from "module_16765" /* 16765 */;
-import _mod16766 from "module_16766" /* 16766 */;
-
-let closure_3 = _mod16746("toPrimitive");
-
-export default function(arg0, arg1) {
-  if (_mod16757(arg0)) {
-    if (!_mod16759(arg0)) {
-      let str = arg1;
-      const tmp4 = _mod16762(arg0, closure_3);
-      if (tmp4) {
-        if (undefined === str) {
-          str = "default";
-        }
-        const tmp5 = _mod16765(tmp4, arg0, str);
-        if (_mod16757(tmp5)) {
-          if (!_mod16759(tmp5)) {
-            const self = this;
-            const self2 = this;
-            const tmp7 = new TypeError("Can't convert object to primitive value");
-            throw tmp7;
-          }
-        }
-        return tmp5;
-      } else {
-        let str2 = str;
-        if (undefined === str) {
-          str2 = "number";
-        }
-        return _mod16766(arg0, str2);
-      }
-    }
-  }
-  return arg0;
-};

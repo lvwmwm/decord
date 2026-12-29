@@ -1,20 +1,20 @@
-// Module ID: 17884
-// Function ID: 17885
+// Module ID: 17898
+// Function ID: 17899
 // Name: StreamOutputVolumeSetting
-// Dependencies: [5986, 502, 2140, 8661, 504, 5623, 38, 5752, 14874, 12315, 1114, 2]
+// Dependencies: [5987, 502, 2140, 8661, 504, 5624, 38, 5753, 14933, 12393, 1114, 2]
 
-// Module 17884 (StreamOutputVolumeSetting)
+// Module 17898 (StreamOutputVolumeSetting)
 import _modDef38 from "module_38" /* 38 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl3 from "intl" /* 1114 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5623 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5752 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5624 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5753 */;
 import SettingsConstants from "SettingsConstants" /* 8661 */;
-import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14874 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
+import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14933 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import SettingBuilders from "SettingBuilders" /* 12315 */;
+import SettingBuilders from "SettingBuilders" /* 12393 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

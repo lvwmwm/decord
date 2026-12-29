@@ -148,11 +148,11 @@ function getMobileOptimizedSrc(animatedMediaUrl, width, height, png, arg4) {
   }
   return tmp8(obj3);
 }
-function getPaletteForAvatarMobile(automodAvatarURL) {
+function getPaletteForAvatarMobile(src) {
   const ensureAvatarSource = utils_AvatarUtils.ensureAvatarSource;
   utils_AvatarUtils;
   const obj = AvatarUtils;
-  const ensureAvatarSourceResult = ensureAvatarSource(obj.makeSource(automodAvatarURL));
+  const ensureAvatarSourceResult = ensureAvatarSource(obj.makeSource(src));
   const obj2 = react_nativeDefault2;
   return obj2.getDominantColors(ensureAvatarSourceResult);
 }

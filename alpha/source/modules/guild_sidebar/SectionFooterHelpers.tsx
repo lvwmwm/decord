@@ -1,15 +1,15 @@
-// Module ID: 19000
-// Function ID: 19001
+// Module ID: 19023
+// Function ID: 19024
 // Name: SectionFooterHelpers
-// Dependencies: [7784, 5330, 10000, 1071, 9994, 5270, 2]
+// Dependencies: [7785, 5330, 10000, 1071, 9994, 5270, 2]
 // Exports: getSectionFooterActiveVoiceChannels, getSectionFooterConfig, isSectionFooterWithActiveVoiceChannels
 
-// Module 19000 (SectionFooterHelpers)
+// Module 19023 (SectionFooterHelpers)
 import Constants from "Constants" /* 1071 */;
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5270 */;
 import ChannelListState from "ChannelListState" /* 9994 */;
 import GuildSidebarConstants from "GuildSidebarConstants" /* 10000 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7784 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7785 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import size from "module_2" /* 2 */;
 

@@ -1,15 +1,15 @@
-// Module ID: 20775
-// Function ID: 20776
+// Module ID: 20798
+// Function ID: 20799
 // Name: GuildVerificationManager
-// Dependencies: [1071, 15523, 1410, 8179, 15524, 7785, 2]
+// Dependencies: [1071, 15575, 1410, 8179, 15576, 7786, 2]
 
-// Module 20775 (GuildVerificationManager)
+// Module 20798 (GuildVerificationManager)
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
 import GuildInviteFlags from "GuildInviteFlags" /* 8179 */;
-import HubUtilsDefault from "HubUtils" /* 15523 */;
-import GuildVerificationUtils from "GuildVerificationUtils" /* 15524 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import HubUtilsDefault from "HubUtils" /* 15575 */;
+import GuildVerificationUtils from "GuildVerificationUtils" /* 15576 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 
 function handleInviteData(invite) {

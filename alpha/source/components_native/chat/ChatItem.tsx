@@ -1,7 +1,7 @@
 // Module ID: 10259
 // Function ID: 10260
 // Name: ChatItem
-// Dependencies: [32, 19, 17, 5399, 1071, 8592, 21, 575, 10260, 1087, 10261, 6792, 10262, 5398, 1383, 8879, 5916, 671, 5952, 2]
+// Dependencies: [32, 19, 17, 5399, 1071, 8592, 21, 575, 10260, 1087, 10261, 6793, 10262, 5398, 1383, 8879, 5917, 671, 5953, 2]
 // Exports: default
 
 // Module 10259 (ChatItem)
@@ -11,7 +11,7 @@ import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
 import MessageTypes2 from "MessageTypes" /* 1087 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6792 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6793 */;
 import AutoModerationSystemMessageViewNativeComponent from "AutoModerationSystemMessageViewNativeComponent" /* 10260 */;
 import MessageViewNativeComponent from "MessageViewNativeComponent" /* 10261 */;
 import SystemMessageViewNativeComponent from "SystemMessageViewNativeComponent" /* 10262 */;

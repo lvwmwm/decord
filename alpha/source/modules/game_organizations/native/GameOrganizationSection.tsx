@@ -1,14 +1,14 @@
-// Module ID: 21165
-// Function ID: 21166
+// Module ID: 21187
+// Function ID: 21188
 // Name: GameOrganizationSection
-// Dependencies: [19, 17, 21, 5398, 575, 5924, 5925, 12432, 7031, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5925, 5926, 12508, 7032, 2]
 // Exports: default
 
-// Module 21165 (GameOrganizationSection)
+// Module 21187 (GameOrganizationSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -52,18 +52,18 @@ export default function GameOrganizationSection(children) {
   if (null != onPress) {
     const obj3 = { style: tmp.chevron, accessible: false, importantForAccessibility: "no-hide-descendants", children: React3(ChevronLargeRightIcon, obj4) };
     obj4 = { size: "sm", color: nativeDefault.colors.ICON_DEFAULT, accessible: false };
-    ChevronLargeRightIcon = tmp3(12432).ChevronLargeRightIcon;
+    ChevronLargeRightIcon = tmp3(12508).ChevronLargeRightIcon;
     tmp6Result = tmp6(View, obj3);
   }
   items1[1] = tmp6Result;
   const tmp2Result = hasOwnProperty(Stack, obj);
   const obj5 = { spacing: nativeDefault.space.PX_24, children: items2 };
-  const Stack3 = tmp3(5924).Stack;
+  const Stack3 = tmp3(5925).Stack;
   let tmp6Result2 = tmp2Result;
   if (null != onPress) {
     const _HermesInternal = HermesInternal;
     const obj6 = { onPress, accessibilityRole: "button", accessibilityLabel: "" + title + ", " + description, children: tmp2Result };
-    const PressableOpacity = tmp3(7031).PressableOpacity;
+    const PressableOpacity = tmp3(7032).PressableOpacity;
     tmp6Result2 = tmp6(PressableOpacity, obj6);
   }
   items2 = [tmp6Result2, children];

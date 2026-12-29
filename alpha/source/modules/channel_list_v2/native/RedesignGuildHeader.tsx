@@ -1,33 +1,33 @@
-// Module ID: 18885
-// Function ID: 18886
+// Module ID: 18899
+// Function ID: 18900
 // Name: RedesignGuildHeader
-// Dependencies: [19, 17, 5399, 5835, 5962, 1071, 21, 9303, 6214, 5405, 5946, 18886, 5601, 18859, 5963, 5916, 575, 5944, 13549, 5398, 1662, 10820, 18887, 1503, 504, 1510, 5936, 5942, 15840, 1419, 1114, 6121, 18927, 2]
+// Dependencies: [19, 17, 5399, 5836, 5963, 1071, 21, 9303, 6215, 5405, 5947, 18900, 5602, 18873, 5964, 5917, 575, 5945, 13618, 5398, 1662, 10820, 18901, 1503, 504, 1510, 5937, 5943, 15892, 1419, 1114, 6122, 18941, 2]
 // Exports: useRedesignGuildHeaderHeight
 
-// Module 18885 (RedesignGuildHeader)
+// Module 18899 (RedesignGuildHeader)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import shared from "shared" /* 5405 */;
-import FavoritesUtils from "FavoritesUtils" /* 5601 */;
-import useToken from "useToken" /* 5916 */;
-import spring_spring from "spring/spring" /* 5936 */;
-import springPresets from "springPresets" /* 5942 */;
-import useFontScale from "useFontScale" /* 5946 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5963 */;
+import FavoritesUtils from "FavoritesUtils" /* 5602 */;
+import useToken from "useToken" /* 5917 */;
+import spring_spring from "spring/spring" /* 5937 */;
+import springPresets from "springPresets" /* 5943 */;
+import useFontScale from "useFontScale" /* 5947 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5964 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9303 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10820 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13549 */;
-import openGuildActionSheetDefault from "openGuildActionSheet" /* 15840 */;
-import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18859 */;
-import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18886 */;
-import ChannelListStickyHeaderDefault from "ChannelListStickyHeader" /* 18887 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13618 */;
+import openGuildActionSheetDefault from "openGuildActionSheet" /* 15892 */;
+import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18873 */;
+import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18900 */;
+import ChannelListStickyHeaderDefault from "ChannelListStickyHeader" /* 18901 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import ActionSheetStore from "ActionSheetStore" /* 5835 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5962 */;
+import ActionSheetStore from "ActionSheetStore" /* 5836 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5963 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -343,11 +343,11 @@ export function useRedesignGuildHeaderHeight(id) {
   const tmp7Result = useToken;
   const token = tmp7Result.useToken(tmp(575).modules.mobile.CHANNEL_LIST_SUBTITLE_TEXT_STYLE);
   if (!isFavoritesGuildIdResult) {
-    num2 = tmp7(5944).SMALL_BUTTON_HEIGHT + unpackModuleId;
+    num2 = tmp7(5945).SMALL_BUTTON_HEIGHT + unpackModuleId;
   }
   let num3 = 0;
   if (tmp11) {
-    num3 = 8 + tmp7(5944).MEDIUM_BUTTON_HEIGHT + 8;
+    num3 = 8 + tmp7(5945).MEDIUM_BUTTON_HEIGHT + 8;
   }
   let num5 = 16;
   if (isFavoritesGuildIdResult) {
@@ -361,7 +361,7 @@ export function useRedesignGuildHeaderHeight(id) {
   let bound = scaleTextLineHeightResult;
   if (isFavoritesGuildIdResult) {
     const _Math = Math;
-    bound = Math.max(scaleTextLineHeightResult, tmp7(5944).SMALL_BUTTON_HEIGHT);
+    bound = Math.max(scaleTextLineHeightResult, tmp7(5945).SMALL_BUTTON_HEIGHT);
   }
   return roundToNearestPixelDefault(16 + bound + num6 + num2 + num3 + num5 + num);
 }

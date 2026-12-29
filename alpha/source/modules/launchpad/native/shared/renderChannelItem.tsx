@@ -1,21 +1,21 @@
-// Module ID: 19980
-// Function ID: 19981
+// Module ID: 20005
+// Function ID: 20006
 // Name: renderChannelItem
-// Dependencies: [19, 17, 5262, 5340, 1392, 6266, 21, 9459, 1114, 5398, 575, 19981, 504, 6873, 13666, 9294, 19982, 10257, 19984, 6022, 2]
+// Dependencies: [19, 17, 5262, 5340, 1392, 6267, 21, 9459, 1114, 5398, 575, 20006, 504, 6874, 13734, 9294, 20007, 10257, 20009, 6023, 2]
 // Exports: default, getChannelAccessibilityProps
 
-// Module 19980 (renderChannelItem)
+// Module 20005 (renderChannelItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import useChannelName from "useChannelName" /* 6022 */;
-import ReadStateConstants from "ReadStateConstants" /* 6266 */;
-import GuildIconDefault from "GuildIcon" /* 6873 */;
+import useChannelName from "useChannelName" /* 6023 */;
+import ReadStateConstants from "ReadStateConstants" /* 6267 */;
+import GuildIconDefault from "GuildIcon" /* 6874 */;
 import NotificationCenterUtils from "NotificationCenterUtils" /* 9294 */;
 import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9459 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19981 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19982 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19984 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 20006 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 20007 */;
+import renderChannelContentDefault from "renderChannelContent" /* 20009 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -39,7 +39,7 @@ function LaunchpadChannelIcon(channel) {
   const obj = channel(504);
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(channel.guild_id));
   obj4 = { guild: stateFromStores, size: tmp2.icon.guildBadgeIconSize };
-  items1 = [closure_8(View, obj3), closure_8(channel(13666).ChannelIcon, { channel, size: "sm", wrapperSize: 32 })];
+  items1 = [closure_8(View, obj3), closure_8(channel(13734).ChannelIcon, { channel, size: "sm", wrapperSize: 32 })];
   return closure_10(closure_9, obj2);
 }
 const View = react_native.View;

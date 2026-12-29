@@ -1,14 +1,14 @@
 // Module ID: 9448
 // Function ID: 9449
 // Name: GuildSettingsActionCreators
-// Dependencies: [5, 5304, 5331, 502, 5311, 5262, 9449, 1071, 3, 572, 1289, 8206, 9455, 6779, 7522, 5772, 1267, 5406, 1114, 1100, 6830, 2]
+// Dependencies: [5, 5304, 5331, 502, 5311, 5262, 9449, 1071, 3, 572, 1289, 8206, 9455, 6780, 7523, 5773, 1267, 5406, 1114, 1100, 6831, 2]
 
 // Module 9448 (GuildSettingsActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5772 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5773 */;
 import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8206 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import ImpersonateStore from "ImpersonateStore" /* 5304 */;
@@ -295,7 +295,7 @@ let obj = {
     const obj5 = obj(572);
     obj5.dispatch({ type: "GUILD_SETTINGS_SUBMIT" });
     const pendingOriginalMd5s = GuildSettingsStore.getPendingOriginalMd5s();
-    const obj6 = obj(6779);
+    const obj6 = obj(6780);
     const obj7 = { [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_ICON]: pendingOriginalMd5s.icon, [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_BANNER]: pendingOriginalMd5s.banner, [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_INVITE_SPLASH]: pendingOriginalMd5s.splash, [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_DISCOVERY_SPLASH]: pendingOriginalMd5s.discoverySplash };
     const headersForMd5 = obj6.buildHeadersForMd5(obj7);
     const HTTP = require("HTTPUtils").HTTP;

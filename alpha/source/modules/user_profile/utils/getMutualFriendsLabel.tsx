@@ -1,10 +1,10 @@
-// Module ID: 12329
-// Function ID: 12330
+// Module ID: 12407
+// Function ID: 12408
 // Name: getMutualFriendsLabel
 // Dependencies: [1114, 2]
 // Exports: default
 
-// Module 12329 (getMutualFriendsLabel)
+// Module 12407 (getMutualFriendsLabel)
 import intl4 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

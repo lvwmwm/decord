@@ -1,14 +1,14 @@
-// Module ID: 17221
-// Function ID: 17222
+// Module ID: 17269
+// Function ID: 17270
 // Name: UserSettingsChangeUsername
-// Dependencies: [5, 32, 19, 17, 1392, 1071, 21, 5398, 575, 6178, 17222, 5925, 1114, 1509, 504, 2183, 17223, 7526, 7521, 1289, 1510, 9286, 7135, 7532, 7484, 2]
+// Dependencies: [5, 32, 19, 17, 1392, 1071, 21, 5398, 575, 6179, 17270, 5926, 1114, 1509, 504, 2183, 17271, 7527, 7522, 1289, 1510, 9286, 7136, 7533, 7485, 2]
 // Exports: default
 
-// Module 17221 (UserSettingsChangeUsername)
+// Module 17269 (UserSettingsChangeUsername)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -32,18 +32,18 @@ function UsernameStatusMessage(showHint) {
   let P2;
   showHint = showHint.showHint;
   const usernameStatus = showHint.usernameStatus;
-  const str = showHint(6178);
+  const str = showHint(6179);
   const match = str.match(usernameStatus);
-  let obj = { type: showHint(17222).NameValidationState.ERROR, message: P.select() };
+  let obj = { type: showHint(17270).NameValidationState.ERROR, message: P.select() };
   const _with = match.with;
-  P = showHint(6178).P;
+  P = showHint(6179).P;
   const _withResult = _with(obj, (children) => {
     const obj = { variant: "body-xs/medium", color: "text-feedback-critical", children };
     return closure_1_11(showHint(dependencyMap[11]).Text, obj);
   });
   const _with2 = _withResult.with;
-  const obj2 = { type: showHint(17222).NameValidationState.AVAILABLE, message: P2.select() };
-  P2 = showHint(6178).P;
+  const obj2 = { type: showHint(17270).NameValidationState.AVAILABLE, message: P2.select() };
+  P2 = showHint(6179).P;
   const _with2Result = _with2(obj2, (children) => {
     const obj = { variant: "body-xs/medium", color: "text-feedback-positive", children };
     return closure_1_11(showHint(dependencyMap[11]).Text, obj);

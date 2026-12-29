@@ -1,12 +1,12 @@
 // Module ID: 9704
 // Function ID: 9705
 // Name: html_parser/HTMLText
-// Dependencies: [19, 21, 5398, 5925, 8157, 9705, 9706, 2]
+// Dependencies: [19, 21, 5398, 5926, 8157, 9705, 9706, 2]
 // Exports: HTMLText
 
 // Module 9704 (html_parser/HTMLText)
 import Fragment from "Fragment" /* 21 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 8157 */;
 import groupHTMLTextRuns from "groupHTMLTextRuns" /* 9706 */;
 import react_mod from "react" /* 19 */;

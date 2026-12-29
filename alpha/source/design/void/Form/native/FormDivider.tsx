@@ -1,7 +1,7 @@
 // Module ID: 8429
 // Function ID: 8430
 // Name: FormDivider
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 5431, 7863, 5395, 7112, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 5431, 7864, 5395, 7113, 2]
 // Exports: default
 
 // Module 8429 (FormDivider)
@@ -10,8 +10,8 @@ import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
 import native from "native" /* 5431 */;
-import RedesignCompat from "RedesignCompat" /* 7112 */;
-import useProfileThemeValues from "useProfileThemeValues" /* 7863 */;
+import RedesignCompat from "RedesignCompat" /* 7113 */;
+import useProfileThemeValues from "useProfileThemeValues" /* 7864 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import createStyles from "createStyles" /* 5398 */;

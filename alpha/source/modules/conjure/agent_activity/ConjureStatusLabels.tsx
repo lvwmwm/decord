@@ -1,10 +1,10 @@
-// Module ID: 19622
-// Function ID: 19623
+// Module ID: 19656
+// Function ID: 19657
 // Name: ConjureStatusLabels
 // Dependencies: [4499, 1114, 8043, 2]
 // Exports: connectionLabel, isPublishLineSwitch, isRecallingLine, recallingLine, retrySecondsLeft, retrySpokenLine, runesUsedLabels, thinkingLine
 
-// Module 19622 (ConjureStatusLabels)
+// Module 19656 (ConjureStatusLabels)
 import intl9 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureUsageTypes from "ConjureUsageTypes" /* 8043 */;
@@ -172,14 +172,14 @@ export function isRecallingLine(current) {
     return intl.string(item) === current;
   });
 }
-export function connectionLabel(stateFromStores10) {
-  if ("connecting" === stateFromStores10) {
+export function connectionLabel(tmp2Result42) {
+  if ("connecting" === tmp2Result42) {
     const intl3 = intl9.intl;
     return intl3.string(_modDef4499["ECl+Dx"]);
-  } else if ("closed" === stateFromStores10) {
+  } else if ("closed" === tmp2Result42) {
     const intl2 = intl9.intl;
     return intl2.string(_modDef4499.mQZSp1);
-  } else if ("failed" === stateFromStores10) {
+  } else if ("failed" === tmp2Result42) {
     const intl = intl9.intl;
     return intl.string(_modDef4499.xzJSZ6);
   }

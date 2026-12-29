@@ -1,7 +1,7 @@
 // Module ID: 8917
 // Function ID: 8918
 // Name: CollectiblesNoneOptionTile
-// Dependencies: [19, 21, 5398, 575, 1114, 8918, 1189, 8920, 5925, 2]
+// Dependencies: [19, 21, 5398, 575, 1114, 8918, 1189, 8920, 5926, 2]
 // Exports: CollectiblesNoneOptionTile
 
 // Module 8917 (CollectiblesNoneOptionTile)
@@ -50,6 +50,6 @@ export function CollectiblesNoneOptionTile(isGuildProfile) {
   const Icon = tmp6(1189).Icon;
   items = [_false(Icon, obj2), ];
   const obj3 = { variant: "body-sm/medium", color: "mobile-text-heading-primary", style: tmp.label, maxFontSizeMultiplier: 2, children: stringResult };
-  items[1] = _false(tmp6(5925).Text, obj3);
+  items[1] = _false(tmp6(5926).Text, obj3);
   return React3(CollectiblesOptionTile, obj);
 }

@@ -11,9 +11,9 @@ let obj = module_560.create((arg0) => {
   const state = arg0;
   obj = {
     utmSourceCurrent: "isArray",
-    utmMediumCurrent: "code",
-    utmCampaignCurrent: "position",
-    utmContentCurrent: "flex",
+    utmMediumCurrent: "backgroundColor",
+    utmCampaignCurrent: "round",
+    utmContentCurrent: "paddingBottom",
     setUtmCurrentContext(utmSourceCurrent) {
       obj = { utmSourceCurrent: utmSourceCurrent.utmSourceCurrent, utmMediumCurrent: utmSourceCurrent.utmMediumCurrent, utmCampaignCurrent: utmSourceCurrent.utmCampaignCurrent, utmContentCurrent: utmSourceCurrent.utmContentCurrent };
       return state(obj);

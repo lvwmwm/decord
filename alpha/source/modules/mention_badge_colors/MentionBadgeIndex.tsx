@@ -1,10 +1,10 @@
-// Module ID: 16160
-// Function ID: 16161
+// Module ID: 16210
+// Function ID: 16211
 // Name: MentionBadgeIndex
-// Dependencies: [16161, 2]
+// Dependencies: [16211, 2]
 
-// Module 16160 (MentionBadgeIndex)
-import MentionBadgeKind from "MentionBadgeKind" /* 16161 */;
+// Module 16210 (MentionBadgeIndex)
+import MentionBadgeKind from "MentionBadgeKind" /* 16211 */;
 import size_mod from "module_2" /* 2 */;
 
 let size = size_mod;

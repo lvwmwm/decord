@@ -1,10 +1,10 @@
-// Module ID: 7860
-// Function ID: 7861
+// Module ID: 7861
+// Function ID: 7862
 // Name: getConnectionsRoles
 // Dependencies: [5305, 5262, 1071, 1083, 2]
 // Exports: default
 
-// Module 7860 (getConnectionsRoles)
+// Module 7861 (getConnectionsRoles)
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import Constants from "Constants" /* 1071 */;

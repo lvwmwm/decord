@@ -1,15 +1,15 @@
-// Module ID: 21517
-// Function ID: 21518
+// Module ID: 21539
+// Function ID: 21540
 // Name: ShareUnavailableScreen
-// Dependencies: [19, 17, 21, 5398, 575, 5924, 5925, 1114, 5939, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5925, 5926, 1114, 5940, 2]
 // Exports: default
 
-// Module 21517 (ShareUnavailableScreen)
+// Module 21539 (ShareUnavailableScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -56,7 +56,7 @@ export default function ShareUnavailableScreen(arg0) {
   const obj4 = { variant: "body-md/normal", color: "text-default", children: string(IXl42j) };
   items[1] = React3(Text, obj4);
   const obj5 = { variant: "primary", size: "md", text: intl3.string(intl4.t.cpT0Cq), onPress: onClose };
-  const Button = tmp4(5939).Button;
+  const Button = tmp4(5940).Button;
   intl3 = tmp4(1114).intl;
   items[2] = React3(Button, obj5);
   return React3(tmp2, obj);

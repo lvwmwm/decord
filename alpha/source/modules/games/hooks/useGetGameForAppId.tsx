@@ -1,12 +1,12 @@
 // Module ID: 9575
 // Function ID: 9576
 // Name: useGetGameForAppId
-// Dependencies: [19, 2174, 2149, 7840, 9576, 504, 1258, 2]
+// Dependencies: [19, 2174, 2149, 7841, 9576, 504, 1258, 2]
 // Exports: default, useGetGameResultsForAppIds, useGetGamesForAppIds
 
 // Module 9575 (useGetGameForAppId)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7840 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7841 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import GameStore from "GameStore" /* 2149 */;
@@ -102,7 +102,7 @@ export function useGetGameResultsForAppIds(arg0) {
 export function useGetGamesForAppIds(stateFromStoresArray) {
   let closure_0;
   let memo;
-  const tmp = memo(7840)(stateFromStoresArray);
+  const tmp = memo(7841)(stateFromStoresArray);
   _require = tmp;
   const items = [tmp];
   memo = react.useMemo(() => {

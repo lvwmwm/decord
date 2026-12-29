@@ -1,9 +1,9 @@
-// Module ID: 5585
-// Function ID: 5586
+// Module ID: 5586
+// Function ID: 5587
 // Name: DeveloperActivityShelfStore
 // Dependencies: [5581, 504, 5226, 572, 2]
 
-// Module 5585 (DeveloperActivityShelfStore)
+// Module 5586 (DeveloperActivityShelfStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettings from "UserSettings" /* 5226 */;

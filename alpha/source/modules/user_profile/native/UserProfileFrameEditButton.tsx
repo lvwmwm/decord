@@ -1,18 +1,18 @@
-// Module ID: 17176
-// Function ID: 17177
+// Module ID: 17224
+// Function ID: 17225
 // Name: UserProfileFrameEditButton
-// Dependencies: [32, 19, 17, 7887, 5245, 1082, 21, 575, 5398, 9917, 5234, 8910, 12292, 2121, 5834, 17177, 2128, 1114, 17095, 6867, 9043, 1189, 8920, 2]
+// Dependencies: [32, 19, 17, 7888, 5245, 1082, 21, 575, 5398, 9917, 5234, 8910, 12370, 2121, 5835, 17225, 2128, 1114, 17143, 6868, 9043, 1189, 8920, 2]
 // Exports: default
 
-// Module 17176 (UserProfileFrameEditButton)
+// Module 17224 (UserProfileFrameEditButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Constants2 from "Constants" /* 7887 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Constants2 from "Constants" /* 7888 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -82,8 +82,8 @@ export default function UserProfileFrameEditButton(arg0) {
   }
   const profilePreviewValue = getProfilePreviewValue(obj);
   let skuId;
-  const useFetchCollectiblesProduct = tmp2(12292).useFetchCollectiblesProduct;
-  user(12292);
+  const useFetchCollectiblesProduct = tmp2(12370).useFetchCollectiblesProduct;
+  user(12370);
   if (profilePreviewValue != null) {
     skuId = profilePreviewValue.skuId;
   }
@@ -110,7 +110,7 @@ export default function UserProfileFrameEditButton(arg0) {
   const callback = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { user, currentProfileFrame: userProfileFrame, guildId };
-    obj.openLazy(asyncRequire(17177, dependencyMap.paths), "Profile Frame", obj2);
+    obj.openLazy(asyncRequire(17225, dependencyMap.paths), "Profile Frame", obj2);
     closure_2(ContentDismissActionType.TAKE_ACTION);
   }, items1);
   if (product != null) {
@@ -129,7 +129,7 @@ export default function UserProfileFrameEditButton(arg0) {
       formatToPlainStringResult = intl2.formatToPlainString(tmp2(1114).t.ep5D4i, obj2);
     }
   }
-  const UserProfileEditFormButton = tmp2(17095).UserProfileEditFormButton;
+  const UserProfileEditFormButton = tmp2(17143).UserProfileEditFormButton;
   if (isFetching) {
     const obj3 = { label: intl4.string(user(1114).t.GWrZOd), buttonText: intl5.string(user(1114).t.MKDeyL), onPress: NOOP, leading: null, loading: true, disabled: true, hideArrow: true };
     intl4 = tmp2(1114).intl;
@@ -139,7 +139,7 @@ export default function UserProfileFrameEditButton(arg0) {
     obj4 = { label: intl3.string(tmp2(1114).t.GWrZOd), labelTrailing: null, buttonText: formatToPlainStringResult, accessibilityValue: obj6, onPress: callback, leading: tmp22Result };
     intl3 = tmp2(1114).intl;
     ({ showNewBadge: first === user(5234).DismissibleContent.PROFILE_FRAME_USER_PROFILE_NEW_BADGE });
-    const UserProfileEditFormLabelBadges = tmp2(17095).UserProfileEditFormLabelBadges;
+    const UserProfileEditFormLabelBadges = tmp2(17143).UserProfileEditFormLabelBadges;
     obj6 = { text: formatToPlainStringResult };
     if (null != first2) {
       const obj7 = { style: tmp.previewContainer, children: null };

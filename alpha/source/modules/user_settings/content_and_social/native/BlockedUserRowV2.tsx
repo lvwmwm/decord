@@ -1,12 +1,12 @@
-// Module ID: 17327
-// Function ID: 17328
+// Module ID: 17375
+// Function ID: 17376
 // Name: BlockedUserRowV2
-// Dependencies: [19, 1392, 21, 8197, 7834, 1114, 5977, 7022, 1189, 17328, 5939, 504, 2]
+// Dependencies: [19, 1392, 21, 8197, 7835, 1114, 5978, 7023, 1189, 17376, 5940, 504, 2]
 // Exports: default
 
-// Module 17327 (BlockedUserRowV2)
+// Module 17375 (BlockedUserRowV2)
 import Fragment from "Fragment" /* 21 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8197 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -16,7 +16,7 @@ function BlockedUserRow(userRecord) {
   let intl2;
   userRecord = userRecord.userRecord;
   let analyticsLocations;
-  analyticsLocations = analyticsLocations(7834)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7835)().analyticsLocations;
   const intl = userRecord(1114).intl;
   const formatToPlainString = intl.formatToPlainString;
   let username = userRecord.globalName;
@@ -29,7 +29,7 @@ function BlockedUserRow(userRecord) {
     showUserProfileActionSheetDefault(obj);
   }
   const formatToPlainStringResult = formatToPlainString(izBDZN, { name: username });
-  const TableRow = tmp2(7022).TableRow;
+  const TableRow = tmp2(7023).TableRow;
   let obj2 = { user: userRecord, guildId: "t", size: tmp2(1189).AvatarSizes.REFRESH_MEDIUM_32 };
   const Avatar = tmp2(1189).Avatar;
   const items = [{ name: "activate" }, { name: "unblock", label: formatToPlainStringResult }];
@@ -44,7 +44,7 @@ function BlockedUserRow(userRecord) {
       obj.unblockUser(id, { location: "blocked-users-list-mobile-v2" });
     }
   });
-  const Button = tmp2(5939).Button;
+  const Button = tmp2(5940).Button;
   intl2 = tmp2(1114).intl;
   return <TableRow accessible={false} icon={null} label={null} onPress={handleOpenProfile} trailing={null} />;
 }

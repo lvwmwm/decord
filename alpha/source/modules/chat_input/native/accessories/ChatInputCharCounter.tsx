@@ -1,14 +1,14 @@
-// Module ID: 13869
-// Function ID: 13870
+// Module ID: 13937
+// Function ID: 13938
 // Name: ChatInputCharCounter
-// Dependencies: [32, 19, 1392, 1071, 1394, 21, 5398, 575, 504, 2183, 10181, 12936, 5836, 10194, 6116, 1114, 7031, 5925, 8919, 2]
+// Dependencies: [32, 19, 1392, 1071, 1394, 21, 5398, 575, 504, 2183, 10181, 13008, 5837, 10194, 6117, 1114, 7032, 5926, 8919, 2]
 
-// Module 13869 (ChatInputCharCounter)
+// Module 13937 (ChatInputCharCounter)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10194 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

@@ -1,12 +1,12 @@
-// Module ID: 15860
-// Function ID: 15861
+// Module ID: 15912
+// Function ID: 15913
 // Name: GuildBadgeLightning
-// Dependencies: [19, 21, 15854, 8279, 2]
+// Dependencies: [19, 21, 15906, 8279, 2]
 // Exports: GuildBadgeLightning
 
-// Module 15860 (GuildBadgeLightning)
+// Module 15912 (GuildBadgeLightning)
 import inlineStyles from "inlineStyles" /* 8279 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15854 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15906 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

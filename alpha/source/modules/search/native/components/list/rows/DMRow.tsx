@@ -1,23 +1,23 @@
-// Module ID: 19969
-// Function ID: 19970
+// Module ID: 19994
+// Function ID: 19995
 // Name: DMRow
-// Dependencies: [5, 32, 19, 17, 5399, 5786, 5340, 1071, 21, 5398, 575, 5925, 5598, 10830, 504, 9498, 1189, 9433, 14575, 19970, 2]
+// Dependencies: [5, 32, 19, 17, 5399, 5787, 5340, 1071, 21, 5398, 575, 5926, 5599, 10830, 504, 9498, 1189, 9433, 14639, 19995, 2]
 
-// Module 19969 (DMRow)
+// Module 19994 (DMRow)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import UserUtils from "UserUtils" /* 5598 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import UserUtils from "UserUtils" /* 5599 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9433 */;
 import BotTagDefault from "BotTag" /* 9498 */;
 import ActivityStatusDefault from "ActivityStatus" /* 10830 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14575 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14639 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;

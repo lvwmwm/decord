@@ -1,12 +1,12 @@
 // Module ID: 11063
 // Function ID: 11064
 // Name: useIsConjureProjectLive
-// Dependencies: [7999, 11050, 504, 2]
+// Dependencies: [8000, 11050, 504, 2]
 // Exports: default, isConjureProjectLive
 
 // Module 11063 (useIsConjureProjectLive)
 import ConjurePublishTypes from "ConjurePublishTypes" /* 11050 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/publish/useIsConjureProjectLive.tsx");

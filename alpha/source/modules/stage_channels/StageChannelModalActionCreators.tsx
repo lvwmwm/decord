@@ -1,14 +1,14 @@
 // Module ID: 8180
 // Function ID: 8181
 // Name: StageChannelModalActionCreators
-// Dependencies: [5, 5986, 5250, 5262, 5330, 5302, 5257, 8181, 15514, 6800, 15515, 6239, 5987, 12519, 15516, 2]
+// Dependencies: [5, 5987, 5250, 5262, 5330, 5302, 5257, 8181, 15566, 6801, 15567, 6240, 5988, 12595, 15568, 2]
 // Exports: connectOrLurkStage, navigateToStage, showUserProfile
 
 // Module 8180 (StageChannelModalActionCreators)
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6239 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6240 */;
 import StageChannelActionCreatorExtrasAll from "StageChannelActionCreatorExtras" /* 8181 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
@@ -77,7 +77,7 @@ let obj = function _connectOrLurkStage() {
             value2 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c5) {
           if (arg0 === 1) {

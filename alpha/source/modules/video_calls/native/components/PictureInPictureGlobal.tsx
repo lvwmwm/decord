@@ -1,24 +1,24 @@
-// Module ID: 20284
-// Function ID: 20285
+// Module ID: 20309
+// Function ID: 20310
 // Name: PictureInPictureGlobal
-// Dependencies: [32, 19, 17, 5249, 5578, 10141, 502, 2140, 1071, 5592, 21, 5398, 1189, 575, 10146, 504, 10132, 10131, 9326, 10145, 10163, 10148, 9175, 14679, 14683, 14691, 14704, 14736, 10121, 14680, 10144, 11374, 1662, 5951, 7108, 20285, 1637, 2]
+// Dependencies: [32, 19, 17, 5249, 5578, 10141, 502, 2140, 1071, 5593, 21, 5398, 1189, 575, 10146, 504, 10132, 10131, 9326, 10145, 10163, 10148, 9175, 14743, 14747, 14755, 14768, 14800, 10121, 14744, 10144, 11373, 1662, 5952, 7109, 20310, 1637, 2]
 // Exports: default
 
-// Module 20284 (PictureInPictureGlobal)
+// Module 20309 (PictureInPictureGlobal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import CallConstants from "CallConstants" /* 5592 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import NavigatorConstants from "NavigatorConstants" /* 7108 */;
+import CallConstants from "CallConstants" /* 5593 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import NavigatorConstants from "NavigatorConstants" /* 7109 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9326 */;
 import transitionToActivityDefault from "transitionToActivity" /* 10121 */;
 import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10132 */;
 import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10141 */;
 import PictureInPictureDefault from "PictureInPicture" /* 10144 */;
-import isChannelFocused from "isChannelFocused" /* 11374 */;
-import getPIPBottomOffsetForPIPMode from "getPIPBottomOffsetForPIPMode" /* 20285 */;
+import isChannelFocused from "isChannelFocused" /* 11373 */;
+import getPIPBottomOffsetForPIPMode from "getPIPBottomOffsetForPIPMode" /* 20310 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -234,11 +234,11 @@ let closure_19 = react.memo(function PIPContentContainer(channel) {
   let constants;
   let tmp2;
   let tmp3;
-  const f123432 = () => constants.TOP_RIGHT;
+  const f123731 = () => constants.TOP_RIGHT;
   channel = channel.channel;
-  [tmp2, tmp3] = react.useState(f123432);
+  [tmp2, tmp3] = react.useState(f123731);
   const obj = { channel, preferredPosition: tmp2, onMove: tmp3, children: closure_15(closure_18, { channel }) };
-  _slicedToArray(react.useState(f123432), 2);
+  _slicedToArray(react.useState(f123731), 2);
   const tmp4 = PictureInPictureDefault;
   return closure_15(tmp4, obj);
 });

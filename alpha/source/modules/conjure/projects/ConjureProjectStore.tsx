@@ -145,7 +145,7 @@ class ConjureProjectStore extends Store {
     }
     return value;
   }
-  findProjectByApplicationId(applicationId) {
+  findProjectByApplicationId(prop) {
     const values = map.values();
     for (const item10009 of values) {
       obj.return();
@@ -222,8 +222,8 @@ class ConjureProjectStore extends Store {
   getGlobalSelectedProjectId() {
     return c9;
   }
-  getProjectLoadStatus(projectId) {
-    let value = map3.get(projectId);
+  getProjectLoadStatus(projectId1) {
+    let value = map3.get(projectId1);
     if (value == null) {
       value = null;
     }

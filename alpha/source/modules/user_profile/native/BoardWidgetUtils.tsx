@@ -1,10 +1,10 @@
-// Module ID: 15488
-// Function ID: 15489
+// Module ID: 15542
+// Function ID: 15543
 // Name: BoardWidgetUtils
 // Dependencies: [8033, 8031, 11033, 8034, 2]
 // Exports: hasClipsGalleryWidget, reorderBoardWidgets
 
-// Module 15488 (BoardWidgetUtils)
+// Module 15542 (BoardWidgetUtils)
 import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8033 */;
 import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 8034 */;
 import WidgetUtils from "WidgetUtils" /* 11033 */;

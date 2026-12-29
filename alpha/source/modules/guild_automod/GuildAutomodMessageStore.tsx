@@ -1,18 +1,18 @@
 // Module ID: 8597
 // Function ID: 8598
 // Name: GuildAutomodMessageStore
-// Dependencies: [5250, 6333, 1071, 6730, 8598, 6335, 8599, 11, 504, 572, 2]
+// Dependencies: [5250, 6334, 1071, 6731, 8598, 6336, 8599, 11, 504, 572, 2]
 
 // Module 8597 (GuildAutomodMessageStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6335 */;
-import MessageQueue from "MessageQueue" /* 6730 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6336 */;
+import MessageQueue from "MessageQueue" /* 6731 */;
 import AutomodErrorUtils from "AutomodErrorUtils" /* 8598 */;
 import AutomodMessageUtils from "AutomodMessageUtils" /* 8599 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import MessageStore from "MessageStore" /* 6333 */;
+import MessageStore from "MessageStore" /* 6334 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

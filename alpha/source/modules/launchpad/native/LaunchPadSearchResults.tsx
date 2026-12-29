@@ -1,29 +1,29 @@
-// Module ID: 20383
-// Function ID: 20384
+// Module ID: 20408
+// Function ID: 20409
 // Name: LaunchPadSearchResults
-// Dependencies: [19, 17, 2199, 9289, 5262, 6266, 21, 5398, 575, 19981, 9207, 504, 5946, 20384, 7031, 19982, 20385, 6873, 19984, 20386, 9228, 20387, 20392, 20393, 20395, 18861, 5925, 1114, 1503, 19983, 7608, 2]
+// Dependencies: [19, 17, 2199, 9289, 5262, 6267, 21, 5398, 575, 20006, 9207, 504, 5947, 20409, 7032, 20007, 20410, 6874, 20009, 20411, 9228, 20412, 20417, 20418, 20420, 18875, 5926, 1114, 1503, 20008, 7609, 2]
 
-// Module 20383 (LaunchPadSearchResults)
+// Module 20408 (LaunchPadSearchResults)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ReadStateConstants from "ReadStateConstants" /* 6266 */;
-import GuildIconDefault from "GuildIcon" /* 6873 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ReadStateConstants from "ReadStateConstants" /* 6267 */;
+import GuildIconDefault from "GuildIcon" /* 6874 */;
 import transitionToGuild from "transitionToGuild" /* 9207 */;
 import _mod9228 from "module_9228" /* 9228 */;
-import RedesignCategory from "RedesignCategory" /* 18861 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19981 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19982 */;
-import getScaledChannelRowHeightDefault from "getScaledChannelRowHeight" /* 19983 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19984 */;
-import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 20384 */;
-import UnreadBadgeDefault from "UnreadBadge" /* 20385 */;
-import renderChannelBadgeDefault from "renderChannelBadge" /* 20386 */;
-import shared_TextChannelDefault from "shared/TextChannel" /* 20387 */;
-import shared_DMChannelDefault from "shared/DMChannel" /* 20392 */;
-import VoiceOrStageChannelDefault from "VoiceOrStageChannel" /* 20393 */;
-import LaunchPadSearchResultUserDefault from "LaunchPadSearchResultUser" /* 20395 */;
+import RedesignCategory from "RedesignCategory" /* 18875 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 20006 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 20007 */;
+import getScaledChannelRowHeightDefault from "getScaledChannelRowHeight" /* 20008 */;
+import renderChannelContentDefault from "renderChannelContent" /* 20009 */;
+import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 20409 */;
+import UnreadBadgeDefault from "UnreadBadge" /* 20410 */;
+import renderChannelBadgeDefault from "renderChannelBadge" /* 20411 */;
+import shared_TextChannelDefault from "shared/TextChannel" /* 20412 */;
+import shared_DMChannelDefault from "shared/DMChannel" /* 20417 */;
+import VoiceOrStageChannelDefault from "VoiceOrStageChannel" /* 20418 */;
+import LaunchPadSearchResultUserDefault from "LaunchPadSearchResultUser" /* 20420 */;
 import react_mod from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9289 */;
@@ -113,7 +113,7 @@ let closure_14 = react.memo(function Guild(guild) {
     return obj;
   });
   ({ unread, mentionCount, isMentionLowImportance } = stateFromStoresObject);
-  const obj2 = guild(5946);
+  const obj2 = guild(5947);
   const fontScale = obj2.useFontScale();
   const items2 = [LocaleStore];
   const obj3 = guild(504);
@@ -121,7 +121,7 @@ let closure_14 = react.memo(function Guild(guild) {
   const obj4 = { onPress: callback, underlayColor: tmp.pressableUnderlayColor.backgroundColor, style: items3, children: tmp8(closure_11(closure_10, obj5), { fontScale }) };
   items3 = [tmp.pressable, { borderRadius: tmp2.container.borderRadius }];
   const tmp7 = renderChannelPressableWrapperDefault;
-  const PressableHighlight = guild(7031).PressableHighlight;
+  const PressableHighlight = guild(7032).PressableHighlight;
   obj5 = { children: items4 };
   items4 = [, , ];
   const obj6 = { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES };

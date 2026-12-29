@@ -1,26 +1,26 @@
-// Module ID: 19373
-// Function ID: 19374
+// Module ID: 19396
+// Function ID: 19397
 // Name: ICYMICustomScoresGuildScreen
-// Dependencies: [32, 19, 17, 9992, 5250, 5262, 6265, 9178, 21, 5398, 575, 504, 6022, 9189, 1114, 5834, 19374, 2128, 6920, 7022, 1189, 11434, 5925, 9994, 1637, 19375, 13430, 7792, 2]
+// Dependencies: [32, 19, 17, 9992, 5250, 5262, 6266, 9178, 21, 5398, 575, 504, 6023, 9189, 1114, 5835, 19397, 2128, 6921, 7023, 1189, 11433, 5926, 9994, 1637, 19398, 13500, 7793, 2]
 // Exports: default
 
-// Module 19373 (ICYMICustomScoresGuildScreen)
+// Module 19396 (ICYMICustomScoresGuildScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import ICYMIUtils from "ICYMIUtils" /* 9189 */;
 import ChannelListState from "ChannelListState" /* 9994 */;
-import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 13430 */;
-import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 19375 */;
+import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 13500 */;
+import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 19398 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import ChannelListStore from "ChannelListStore" /* 9992 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import ICYMIStore from "ICYMIStore" /* 9178 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -310,6 +310,6 @@ export default function ICYMICustomScoresGuildScreen(navigation) {
   }, items5);
   obj4 = { contentInset: rect, showsVerticalScrollIndicator: false, renderItem: callback, data: memo, keyExtractor };
   rect = { bottom, top: guildId(575).space.PX_12 };
-  AnimatedFlashList = tmp2(7792).AnimatedFlashList;
+  AnimatedFlashList = tmp2(7793).AnimatedFlashList;
   return closure_11(guildChannels, obj3);
 };

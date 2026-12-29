@@ -1,13 +1,13 @@
-// Module ID: 13753
-// Function ID: 13754
+// Module ID: 13821
+// Function ID: 13822
 // Name: InvitesDisabledAlertModal
-// Dependencies: [19, 21, 5851, 1114, 5851, 2]
+// Dependencies: [19, 21, 5852, 1114, 5852, 2]
 // Exports: default
 
-// Module 13753 (InvitesDisabledAlertModal)
+// Module 13821 (InvitesDisabledAlertModal)
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1114 */;
-import AlertModal2 from "AlertModal" /* 5851 */;
+import AlertModal2 from "AlertModal" /* 5852 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

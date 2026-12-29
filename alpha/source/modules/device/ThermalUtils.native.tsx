@@ -1,11 +1,11 @@
-// Module ID: 5818
-// Function ID: 5819
+// Module ID: 5819
+// Function ID: 5820
 // Name: ThermalUtils
-// Dependencies: [17, 5819, 1383, 5355, 560, 1266, 2]
+// Dependencies: [17, 5820, 1383, 5355, 560, 1266, 2]
 
-// Module 5818 (ThermalUtils)
+// Module 5819 (ThermalUtils)
 import react_native from "react-native" /* 17 */;
-import react_nativeDefault from "react-native" /* 5819 */;
+import react_nativeDefault from "react-native" /* 5820 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

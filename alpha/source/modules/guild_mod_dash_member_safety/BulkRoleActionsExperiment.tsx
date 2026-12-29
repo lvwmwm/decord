@@ -1,9 +1,9 @@
-// Module ID: 7941
-// Function ID: 7942
+// Module ID: 7942
+// Function ID: 7943
 // Name: BulkRoleActionsExperiment
 // Dependencies: [1456, 2]
 
-// Module 7941 (BulkRoleActionsExperiment)
+// Module 7942 (BulkRoleActionsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

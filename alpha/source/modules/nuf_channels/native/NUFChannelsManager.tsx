@@ -1,7 +1,7 @@
 // Module ID: 9329
 // Function ID: 9330
 // Name: NUFChannelsManager
-// Dependencies: [5311, 5262, 5767, 1392, 1071, 5317, 1072, 510, 5598, 7785, 5544, 5543, 1410, 5834, 9330, 2128, 2]
+// Dependencies: [5311, 5262, 5768, 1392, 1071, 5317, 1072, 510, 5599, 7786, 5544, 5543, 1410, 5835, 9330, 2128, 2]
 
 // Module 9329 (NUFChannelsManager)
 import Storage3 from "Storage" /* 510 */;
@@ -12,13 +12,13 @@ import asyncRequire from "asyncRequire" /* 2128 */;
 import GuildMemberConstants from "GuildMemberConstants" /* 5317 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import UserUtils from "UserUtils" /* 5598 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import UserUtils from "UserUtils" /* 5599 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import UserStore from "UserStore" /* 1392 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 
 const GuildFeatures = Constants.GuildFeatures;

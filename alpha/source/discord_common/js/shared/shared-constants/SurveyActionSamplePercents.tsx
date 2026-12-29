@@ -1,9 +1,9 @@
-// Module ID: 5776
-// Function ID: 5777
+// Module ID: 5777
+// Function ID: 5778
 // Name: SurveyActionSamplePercents
 // Dependencies: [2]
 
-// Module 5776 (SurveyActionSamplePercents)
+// Module 5777 (SurveyActionSamplePercents)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/SurveyActionSamplePercents.tsx");

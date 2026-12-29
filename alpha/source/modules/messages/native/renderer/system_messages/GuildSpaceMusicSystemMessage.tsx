@@ -1,12 +1,12 @@
 // Module ID: 8844
 // Function ID: 8845
 // Name: GuildSpaceMusicSystemMessage
-// Dependencies: [5250, 6250, 1392, 5398, 575, 8637, 8638, 6021, 8647, 1114, 8649, 8623, 8845, 8651, 2]
+// Dependencies: [5250, 6251, 1392, 5398, 575, 8637, 8638, 6022, 8647, 1114, 8649, 8623, 8845, 8651, 2]
 // Exports: createGuildSpaceMusicSystemMessage
 
 // Module 8844 (GuildSpaceMusicSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8623 */;
 import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8637 */;
 import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 8638 */;
@@ -15,7 +15,7 @@ import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8649 */;
 import createCommonMessageDefault from "createCommonMessage" /* 8651 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8845 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6250 */;
+import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6251 */;
 import UserStore from "UserStore" /* 1392 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

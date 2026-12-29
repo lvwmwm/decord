@@ -1,18 +1,18 @@
-// Module ID: 14145
-// Function ID: 14146
+// Module ID: 14213
+// Function ID: 14214
 // Name: ContactSyncLandingOnboardingRedesign
-// Dependencies: [5, 19, 17, 6747, 21, 5398, 575, 7108, 6754, 6121, 14146, 5925, 1114, 5939, 14147, 14138, 2]
+// Dependencies: [5, 19, 17, 6748, 21, 5398, 575, 7109, 6755, 6122, 14214, 5926, 1114, 5940, 14215, 14206, 2]
 // Exports: default
 
-// Module 14145 (ContactSyncLandingOnboardingRedesign)
+// Module 14213 (ContactSyncLandingOnboardingRedesign)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6747 */;
-import NavigatorConstants from "NavigatorConstants" /* 7108 */;
-import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 14138 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14146 */;
-import ContactSyncErrorDefault from "ContactSyncError" /* 14147 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6748 */;
+import NavigatorConstants from "NavigatorConstants" /* 7109 */;
+import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 14206 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14214 */;
+import ContactSyncErrorDefault from "ContactSyncError" /* 14215 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -123,16 +123,16 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
   const tmp3 = FastImageDefault;
   items1 = [closure_7(tmp3, obj3), , , , ];
   let obj4 = { style: tmp.title, variant: "heading-xl/semibold", accessibilityRole: "header", children: intl.string(onNext(1114).t["/G+nci"]) };
-  const Text = onNext(5925).Text;
+  const Text = onNext(5926).Text;
   intl = onNext(1114).intl;
   items1[1] = closure_7(Text, obj4);
   let obj5 = { style: tmp.subtitle, variant: "body-sm/medium", children: intl2.string(onNext(1114).t.G8zcHt) };
-  const Text2 = onNext(5925).Text;
+  const Text2 = onNext(5926).Text;
   intl2 = onNext(1114).intl;
   items1[2] = closure_7(Text2, obj5);
   const obj6 = { style: tmp.buttonContainer, children: closure_7(Button, obj7) };
   obj7 = { variant: "primary", size: "lg", text: intl3.string(onNext(1114).t.LhlgY9), onPress: callback, loading };
-  Button = onNext(5939).Button;
+  Button = onNext(5940).Button;
   intl3 = onNext(1114).intl;
   items1[3] = closure_7(View, obj6);
   items1[4] = closure_7(ContactSyncErrorDefault, { error });

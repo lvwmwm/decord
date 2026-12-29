@@ -1,31 +1,31 @@
-// Module ID: 15019
-// Function ID: 15020
+// Module ID: 15074
+// Function ID: 15075
 // Name: QuestCopyHooks
-// Dependencies: [5, 32, 19, 2199, 1392, 6271, 1071, 1394, 1114, 10053, 9946, 9944, 2198, 15020, 2117, 504, 9932, 15021, 9601, 9610, 6274, 10058, 2034, 14738, 10104, 10075, 9949, 9948, 2]
+// Dependencies: [5, 32, 19, 2199, 1392, 6272, 1071, 1394, 1114, 10053, 9946, 9944, 2198, 15075, 2117, 504, 9932, 15076, 9601, 9610, 6275, 10058, 2034, 12231, 10104, 10075, 9949, 9948, 2]
 // Exports: getQuestsInstructionsToWinReward, getRewardCodeRedemptionInstructions, useModalCtaConfig, usePrimaryCtaCopy, useQuestBarSubtitle, useQuestBarTitle, useQuestDescription
 
-// Module 15019 (QuestCopyHooks)
+// Module 15074 (QuestCopyHooks)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import NumberUtils from "NumberUtils" /* 2034 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2117 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
-import QuestTypes from "QuestTypes" /* 6274 */;
+import QuestTypes from "QuestTypes" /* 6275 */;
 import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9601 */;
 import hooks_QuestHooks from "hooks/QuestHooks" /* 9932 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 9946 */;
 import QuestType from "QuestType" /* 9948 */;
 import QuestRewardUtils from "QuestRewardUtils" /* 10053 */;
 import QuestCopyUtils from "QuestCopyUtils" /* 10058 */;
-import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 14738 */;
-import useInGameQuestConnectState from "useInGameQuestConnectState" /* 15021 */;
+import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 12231 */;
+import useInGameQuestConnectState from "useInGameQuestConnectState" /* 15076 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import UserStore from "UserStore" /* 1392 */;
-import QuestConstants from "QuestConstants" /* 6271 */;
+import QuestConstants from "QuestConstants" /* 6272 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
@@ -38,7 +38,7 @@ let tmp2;
 const intl14 = tmp(1114);
 const GameProfileAnalyticUtils = tmp2(9610);
 const utils_QuestUtils = tmp(9944);
-const SponsoredQuestUtils = tmp(15020);
+const SponsoredQuestUtils = tmp(15075);
 function _getQuestsInstructionsToWinReward(arg0) {
   let applications;
   let currentUser;
@@ -920,7 +920,7 @@ export function getRewardCodeRedemptionInstructions(arg0) {
     platform = rewardCode.platform;
   }
   if (platform == null) {
-    platform = tmp(6274).QuestRewardCodePlatforms.CROSS_PLATFORM;
+    platform = tmp(6275).QuestRewardCodePlatforms.CROSS_PLATFORM;
   }
   let rewardCodeQuestReward = null;
   if (result) {

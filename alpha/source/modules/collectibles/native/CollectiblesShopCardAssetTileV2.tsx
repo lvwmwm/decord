@@ -1,16 +1,16 @@
 // Module ID: 9737
 // Function ID: 9738
 // Name: CollectiblesShopCardAssetTileV2
-// Dependencies: [32, 19, 17, 1073, 21, 9732, 575, 5398, 9015, 6985, 8536, 2121, 8909, 9019, 6121, 9738, 1074, 9739, 9031, 9021, 9043, 9059, 5395, 5916, 9733, 2]
+// Dependencies: [32, 19, 17, 1073, 21, 9732, 575, 5398, 9015, 6986, 8536, 2121, 8909, 9019, 6122, 9738, 1074, 9739, 9031, 9021, 9043, 9059, 5395, 5917, 9733, 2]
 
 // Module 9737 (CollectiblesShopCardAssetTileV2)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
-import useToken from "useToken" /* 5916 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import LockIcon from "LockIcon" /* 6985 */;
+import useToken from "useToken" /* 5917 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import LockIcon from "LockIcon" /* 6986 */;
 import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8536 */;
 import CheckmarkLargeBoldIcon from "CheckmarkLargeBoldIcon" /* 9015 */;
 import BundleSampleV2Default from "BundleSampleV2" /* 9019 */;

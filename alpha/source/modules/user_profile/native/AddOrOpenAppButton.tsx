@@ -1,20 +1,20 @@
-// Module ID: 16270
-// Function ID: 16271
+// Module ID: 16320
+// Function ID: 16321
 // Name: AddOrOpenAppButton
-// Dependencies: [5, 32, 19, 10168, 1071, 1508, 21, 13614, 12892, 5834, 7868, 13599, 6115, 1384, 12980, 9768, 1114, 5939, 575, 7835, 8194, 5991, 1635, 1259, 2]
+// Dependencies: [5, 32, 19, 10168, 1071, 1508, 21, 13682, 12964, 5835, 7869, 13668, 6116, 1384, 13052, 9768, 1114, 5940, 575, 7836, 8194, 5992, 1635, 1259, 2]
 // Exports: default
 
-// Module 16270 (AddOrOpenAppButton)
+// Module 16320 (AddOrOpenAppButton)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1508 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import ToastUtils from "ToastUtils" /* 6115 */;
-import ClipboardUtils from "ClipboardUtils" /* 7868 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import ToastUtils from "ToastUtils" /* 6116 */;
+import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10168 */;
-import ApplicationUtils from "ApplicationUtils" /* 12892 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13599 */;
-import useIsAppDMDefault from "useIsAppDM" /* 13614 */;
+import ApplicationUtils from "ApplicationUtils" /* 12964 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13668 */;
+import useIsAppDMDefault from "useIsAppDM" /* 13682 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -42,7 +42,7 @@ function AddAppButton(application) {
     let tmp6;
     let obj2 = guildId(1384);
     if (!obj2.isDiscordUrl(customInstallUrl)) {
-      let PlusSmallIcon = application(12980).LinkExternalSmallIcon;
+      let PlusSmallIcon = application(13052).LinkExternalSmallIcon;
       tmp6 = application;
     }
     const items1 = [application];
@@ -63,7 +63,7 @@ function AddAppButton(application) {
         obj2.presentLinkCopied();
       }
     }, items1);
-    const Button = tmp6(5939).Button;
+    const Button = tmp6(5940).Button;
     let intl = tmp6(1114).intl;
     ({ size: "sm", color: guildId(575).colors.WHITE });
     return <Button text={intl.string(tmp6(1114).t.NgXl3C)} onPress={callback} onLongPress={tmp2} accessibilityActions={memo} onAccessibilityAction={callback1} icon={null} />;

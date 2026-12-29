@@ -1,9 +1,9 @@
-// Module ID: 19869
-// Function ID: 19870
+// Module ID: 19901
+// Function ID: 19902
 // Name: ConjureServerProjectRow
-// Dependencies: [19, 17, 21, 575, 5398, 15039, 7992, 19620, 12368, 5598, 1114, 4499, 5925, 1189, 9365, 11304, 6867, 18971, 2]
+// Dependencies: [19, 17, 21, 575, 5398, 15094, 7993, 19654, 12444, 5599, 18983, 1114, 4499, 5926, 1189, 9365, 11303, 6868, 18987, 18994, 2]
 
-// Module 19869 (ConjureServerProjectRow)
+// Module 19901 (ConjureServerProjectRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
@@ -21,6 +21,7 @@ let obj3;
 let obj4;
 let obj5;
 let obj6;
+let obj7;
 let size;
 let size1;
 let size2;
@@ -29,7 +30,7 @@ const View = react_native.View;
 const PX_20 = nativeDefault.space.PX_20;
 const more = "more";
 let createStyles = createStyles_mod;
-let obj = { row: obj2, deleting: { opacity: 0.5 }, icon: { flexShrink: 0 }, statusBadge: size, statusSpinner: obj3, body: obj4, caption: obj5, captionTime: { flexShrink: 0 }, captionDot: size1, owner: obj6, ownerName: { flexShrink: 1 }, unreadPill: size2 };
+let obj = { row: obj2, deleting: { opacity: 0.5 }, icon: { flexShrink: 0 }, statusBadge: size, statusSpinner: obj3, body: obj4, caption: obj5, captionTime: { flexShrink: 0 }, captionDot: size1, owner: obj6, ownerName: { flexShrink: 1 }, trailing: obj7, unreadPill: size2 };
 obj2 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_6, borderRadius: nativeDefault.radii.md };
 createStyles = createStyles.createStyles;
 size = { position: "absolute", right: -nativeDefault.space.PX_8, bottom: -nativeDefault.space.PX_6, width: PX_20, height: PX_20, borderRadius: nativeDefault.radii.round, alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
@@ -39,13 +40,16 @@ obj4 = { flex: 1, gap: nativeDefault.space.PX_4 };
 obj5 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
 size1 = { width: nativeDefault.space.PX_4, height: nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };
 obj6 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4, flexShrink: 1 };
+obj7 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
 size2 = { position: "absolute", left: -nativeDefault.space.PX_16, top: "50%", width: nativeDefault.space.PX_4, height: nativeDefault.space.PX_8, marginTop: -nativeDefault.space.PX_4, borderTopRightRadius: nativeDefault.radii.xs, borderBottomRightRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE };
 let closure_8 = createStyles(obj);
 const memoResult = react.memo(function ConjureServerProjectRow(project) {
   let deleting;
   let guild_id;
+  let guild_id2;
   let intl6;
   let items1;
+  let items10;
   let items2;
   let items7;
   let items8;
@@ -70,6 +74,12 @@ const memoResult = react.memo(function ConjureServerProjectRow(project) {
   const messageAuthorUser = obj3.useMessageAuthorUser(project.owner_user_id);
   const obj4 = project(onMore[9]);
   const name = obj4.useName(messageAuthorUser);
+  const arr = require("useConjureOtherActiveUsers")(project.id, project.guild_id, { subscribePresence: true });
+  let result = null;
+  if (!deleting) {
+    const tmp2Result = project(onMore[10]);
+    result = tmp2Result.formatConjureActiveUsersAriaLabel(arr);
+  }
   let tmp13 = null;
   if (!deleting) {
     tmp13 = null;
@@ -80,14 +90,14 @@ const memoResult = react.memo(function ConjureServerProjectRow(project) {
       }
     }
   }
-  const tmp2Result = project(onMore[5]);
-  const result = tmp2Result.conjureProjectActivityTimeLabel(project, "full");
+  const tmp2Result2 = project(onMore[5]);
+  const result1 = tmp2Result2.conjureProjectActivityTimeLabel(project, "full");
   if (!deleting) {
     let joined;
     let tmp18Result2;
-    let tmp39Result3;
+    let tmp39Result4;
     if (!(!deleting && "in_progress" === status)) {
-      const items = [result, ];
+      const items = [result1, ];
       let tmp15 = null;
       if (null != messageAuthorUser) {
         tmp15 = name;
@@ -98,13 +108,13 @@ const memoResult = react.memo(function ConjureServerProjectRow(project) {
       joined = found.join(", ");
       let tmp20 = null;
       const obj5 = { style: tmp.caption, children: items1 };
-      if (null != result) {
-        const obj6 = { variant: "body-xs/normal", color: "text-subtle", style: tmp.captionTime, children: result };
-        tmp20 = closure_5(tmp2(tmp3[12]).Text, obj6);
+      if (null != result1) {
+        const obj6 = { variant: "body-xs/normal", color: "text-subtle", style: tmp.captionTime, children: result1 };
+        tmp20 = closure_5(tmp2(tmp3[13]).Text, obj6);
       }
       items1 = [tmp20, , ];
       let tmp22 = null;
-      if (null != result) {
+      if (null != result1) {
         tmp22 = null;
         if (null != messageAuthorUser) {
           const obj7 = { style: tmp.captionDot };
@@ -115,34 +125,35 @@ const memoResult = react.memo(function ConjureServerProjectRow(project) {
       let tmp18Result = null;
       if (null != messageAuthorUser) {
         const obj8 = { style: tmp.owner, children: items2 };
-        const obj9 = { user: messageAuthorUser, guildId: guild_id, size: project(onMore[13]).AvatarSizes.SIZE_16, accessible: false };
+        const obj9 = { user: messageAuthorUser, guildId: guild_id, size: project(onMore[14]).AvatarSizes.SIZE_16, accessible: false };
         guild_id = project.guild_id;
-        const Avatar = tmp2(tmp3[13]).Avatar;
+        const Avatar = tmp2(tmp3[14]).Avatar;
         items2 = [closure_5(Avatar, obj9), ];
         const obj10 = { variant: "body-xs/normal", color: "text-subtle", lineClamp: 1, style: tmp.ownerName, children: name };
-        items2[1] = closure_5(project(onMore[12]).Text, obj10);
+        items2[1] = closure_5(project(onMore[13]).Text, obj10);
         tmp18Result = tmp18(tmp19, obj8);
       }
       items1[2] = tmp18Result;
       tmp18Result2 = tmp18(tmp19, obj5);
     }
-    const items3 = [project.name, , , ];
+    const items3 = [project.name, , , , ];
     let stringResult = null;
     if (!deleting && "in_progress" === status) {
       stringResult = null;
       if (null != tmp7) {
-        const intl3 = tmp2(tmp3[10]).intl;
-        stringResult = intl3.string(tmp6(tmp3[11])["Y8pS+n"]);
+        const intl3 = tmp2(tmp3[11]).intl;
+        stringResult = intl3.string(tmp6(tmp3[12])["Y8pS+n"]);
       }
     }
     items3[1] = stringResult;
     items3[2] = joined;
+    items3[3] = result;
     let stringResult1 = null;
     if (!deleting && null != conjureProjectBadge) {
-      const intl4 = tmp2(tmp3[10]).intl;
-      stringResult1 = intl4.string(tmp6(tmp3[11])["N+3Pzk"]);
+      const intl4 = tmp2(tmp3[11]).intl;
+      stringResult1 = intl4.string(tmp6(tmp3[12])["N+3Pzk"]);
     }
-    items3[3] = stringResult1;
+    items3[4] = stringResult1;
     const _Boolean2 = Boolean;
     const found1 = items3.filter(Boolean);
     const items4 = [onMore, project];
@@ -154,7 +165,7 @@ const memoResult = react.memo(function ConjureServerProjectRow(project) {
     }, items4);
     const items5 = [tmp.row, ];
     let deleting2 = deleting;
-    const AnimatedPressableHighlight = tmp2(tmp3[14]).AnimatedPressableHighlight;
+    const AnimatedPressableHighlight = tmp2(tmp3[15]).AnimatedPressableHighlight;
     if (deleting) {
       deleting2 = tmp.deleting;
     }
@@ -177,14 +188,14 @@ const memoResult = react.memo(function ConjureServerProjectRow(project) {
     items5[1] = deleting2;
     stringResult2 = undefined;
     if (null != tmp13) {
-      const intl5 = tmp2(tmp3[10]).intl;
-      stringResult2 = intl5.string(tmp6(tmp3[11]).hfIuc7);
+      const intl5 = tmp2(tmp3[11]).intl;
+      stringResult2 = intl5.string(tmp6(tmp3[12]).hfIuc7);
     }
     tmp37 = undefined;
     obj12 = { disabled: deleting };
     if (!deleting) {
-      const obj13 = { name: more, label: intl6.string(project(onMore[10]).t["UKOtz+"]) };
-      intl6 = tmp2(tmp3[10]).intl;
+      const obj13 = { name: more, label: intl6.string(project(onMore[11]).t["UKOtz+"]) };
+      intl6 = tmp2(tmp3[11]).intl;
       const items6 = [obj13];
       tmp37 = items6;
     }
@@ -193,7 +204,7 @@ const memoResult = react.memo(function ConjureServerProjectRow(project) {
     items7 = [closure_5(require("ConjureProjectIcon"), obj15), ];
     let tmp39Result = null;
     if (!deleting && "in_progress" === status) {
-      const obj16 = { style: tmp.statusBadge, children: closure_5(project(onMore[16]).ActivityIndicator, obj17) };
+      const obj16 = { style: tmp.statusBadge, children: closure_5(project(onMore[17]).ActivityIndicator, obj17) };
       obj17 = { size: "small", style: tmp.statusSpinner };
       tmp39Result = tmp39(tmp35, obj16);
     }
@@ -201,7 +212,7 @@ const memoResult = react.memo(function ConjureServerProjectRow(project) {
     items8 = [closure_6(View, obj14), , ];
     let str4 = "text-subtle";
     const obj18 = { style: tmp.body, children: items9 };
-    const Text = tmp2(tmp3[12]).Text;
+    const Text = tmp2(tmp3[13]).Text;
     if (!deleting && null != conjureProjectBadge) {
       str4 = "text-strong";
     }
@@ -209,36 +220,45 @@ const memoResult = react.memo(function ConjureServerProjectRow(project) {
     items9 = [closure_5(Text, obj19), tmp18Result2];
     items8[1] = closure_6(View, obj18);
     if (deleting) {
-      tmp39Result3 = tmp39(tmp2(tmp3[16]).ActivityIndicator, { size: "small" });
-    } else {
-      tmp39Result3 = null;
+      tmp39Result4 = tmp39(tmp2(tmp3[17]).ActivityIndicator, { size: "small" });
+    } else if (arr.length > 0) {
+      const obj21 = { users: arr, guildId: guild_id2, size: "sm", maxAvatars: 3, accessible: false };
+      guild_id2 = project.guild_id;
+      const obj20 = { style: tmp.trailing, children: items10 };
+      const ConjureBouncingAvatarPile = tmp2(tmp3[18]).ConjureBouncingAvatarPile;
+      items10 = [closure_5(ConjureBouncingAvatarPile, obj21), ];
+      let tmp39Result5 = null;
       if (null != tmp13) {
-        const obj20 = { value: tmp13 };
-        tmp39Result3 = tmp39(tmp6(tmp3[17]), obj20);
+        const obj22 = { value: tmp13 };
+        tmp39Result5 = tmp39(tmp6(tmp3[19]), obj22);
       }
+      items10[1] = tmp39Result5;
+      tmp39Result4 = tmp34(tmp35, obj20);
+    } else {
+      tmp39Result4 = null;
     }
-    items8[2] = tmp39Result3;
-    const items10 = [closure_6(AnimatedPressableHighlight, obj11), ];
-    let tmp39Result4 = null;
+    items8[2] = tmp39Result4;
+    const items11 = [closure_6(AnimatedPressableHighlight, obj11), ];
+    let tmp39Result6 = null;
     if (!deleting && null != conjureProjectBadge) {
-      const obj21 = { style: tmp.unreadPill, pointerEvents: "none", accessibilityElementsHidden: true, importantForAccessibility: "no" };
-      tmp39Result4 = tmp39(tmp35, obj21);
+      const obj23 = { style: tmp.unreadPill, pointerEvents: "none", accessibilityElementsHidden: true, importantForAccessibility: "no" };
+      tmp39Result6 = tmp39(tmp35, obj23);
     }
-    const obj22 = { children: items10 };
-    items10[1] = tmp39Result4;
-    return closure_6(View, obj22);
+    const obj24 = { children: items11 };
+    items11[1] = tmp39Result6;
+    return closure_6(View, obj24);
   }
   if (deleting) {
-    const intl2 = tmp2(tmp3[10]).intl;
-    stringResult3 = intl2.string(tmp6(tmp3[11]).Yh5pAc);
+    const intl2 = tmp2(tmp3[11]).intl;
+    stringResult3 = intl2.string(tmp6(tmp3[12]).Yh5pAc);
   } else {
     stringResult3 = tmp7;
     if (tmp7 == null) {
-      const intl = tmp2(tmp3[10]).intl;
-      stringResult3 = intl.string(tmp6(tmp3[11])["Y8pS+n"]);
+      const intl = tmp2(tmp3[11]).intl;
+      stringResult3 = intl.string(tmp6(tmp3[12])["Y8pS+n"]);
     }
   }
-  tmp18Result2 = closure_5(tmp2(tmp3[12]).Text, { variant: "body-xs/normal", color: "text-subtle", lineClamp: 1, children: stringResult3 });
+  tmp18Result2 = closure_5(tmp2(tmp3[13]).Text, { variant: "body-xs/normal", color: "text-subtle", lineClamp: 1, children: stringResult3 });
   joined = stringResult3;
 });
 size = size_mod;

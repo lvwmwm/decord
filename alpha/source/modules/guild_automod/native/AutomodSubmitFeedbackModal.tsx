@@ -1,18 +1,18 @@
-// Module ID: 13036
-// Function ID: 13037
+// Module ID: 13108
+// Function ID: 13109
 // Name: AutomodSubmitFeedbackModal
-// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 7790, 8096, 1114, 8097, 8609, 1637, 5925, 8423, 1189, 5939, 5785, 13037, 8608, 6115, 7534, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 7791, 8096, 1114, 8097, 8609, 1637, 5926, 8423, 1189, 5940, 5786, 13109, 8608, 6116, 7535, 2]
 // Exports: default
 
-// Module 13036 (AutomodSubmitFeedbackModal)
+// Module 13108 (AutomodSubmitFeedbackModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7791 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 8096 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8097 */;
 import AutomodFeedback from "AutomodFeedback" /* 8609 */;

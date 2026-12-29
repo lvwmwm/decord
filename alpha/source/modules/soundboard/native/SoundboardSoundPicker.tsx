@@ -1,22 +1,22 @@
-// Module ID: 19292
-// Function ID: 19293
+// Module ID: 19315
+// Function ID: 19316
 // Name: SoundboardSoundPicker
-// Dependencies: [32, 19, 17, 19293, 5594, 1392, 6910, 19294, 1071, 21, 5398, 575, 1662, 563, 19295, 19285, 6912, 19284, 15586, 7518, 7834, 7861, 5932, 1267, 19299, 5836, 5837, 1383, 11542, 7818, 5998, 5925, 1114, 7586, 19309, 19310, 2]
+// Dependencies: [32, 19, 17, 19316, 5595, 1392, 6911, 19317, 1071, 21, 5398, 575, 1662, 563, 19318, 19308, 6913, 19307, 15638, 7519, 7835, 7862, 5933, 1267, 19322, 5837, 5838, 1383, 11541, 7819, 5999, 5926, 1114, 7587, 19332, 19333, 2]
 
-// Module 19292 (SoundboardSoundPicker)
+// Module 19315 (SoundboardSoundPicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5837 */;
-import SoundboardConstants from "SoundboardConstants" /* 6910 */;
-import SoundboardTypes from "SoundboardTypes" /* 6912 */;
-import searchSounds from "searchSounds" /* 15586 */;
-import SoundboardStyleConstants from "SoundboardStyleConstants" /* 19294 */;
-import SoundboardSoundPickerList from "SoundboardSoundPickerList" /* 19299 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5838 */;
+import SoundboardConstants from "SoundboardConstants" /* 6911 */;
+import SoundboardTypes from "SoundboardTypes" /* 6913 */;
+import searchSounds from "searchSounds" /* 15638 */;
+import SoundboardStyleConstants from "SoundboardStyleConstants" /* 19317 */;
+import SoundboardSoundPickerList from "SoundboardSoundPickerList" /* 19322 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ExpressionPickerStore from "ExpressionPickerStore" /* 19293 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
+import ExpressionPickerStore from "ExpressionPickerStore" /* 19316 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -180,7 +180,7 @@ const memoResult = react.memo(function SoundboardSoundPicker(channel) {
           tmp10 = isNewSound;
         }
         const result = scrollToSoundboardCategory(current, tmp2, tmp, tmp8, tmp10);
-        const tmp5Result = tmp5(5836);
+        const tmp5Result = tmp5(5837);
         const result1 = tmp5Result.triggerHapticFeedback(haptics_HapticFeedbackTypesDefault.IMPACT_LIGHT);
       }
     });

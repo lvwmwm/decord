@@ -1,7 +1,7 @@
 // Module ID: 11001
 // Function ID: 11002
 // Name: openFavoritesGuildMoveToCategoryActionSheet
-// Dependencies: [1071, 7874, 6964, 11002, 2]
+// Dependencies: [1071, 7875, 6965, 11002, 2]
 // Exports: default
 
 // Module 11001 (openFavoritesGuildMoveToCategoryActionSheet)

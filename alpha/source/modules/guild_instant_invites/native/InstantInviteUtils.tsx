@@ -1,13 +1,13 @@
 // Module ID: 10923
 // Function ID: 10924
 // Name: guild_instant_invites/InstantInviteUtils
-// Dependencies: [5, 5250, 1392, 1071, 1114, 10915, 10924, 9212, 10926, 7868, 6115, 10927, 8165, 6116, 2]
+// Dependencies: [5, 5250, 1392, 1071, 1114, 10915, 10924, 9212, 10926, 7869, 6116, 10927, 8165, 6117, 2]
 // Exports: useInviteActions
 
 // Module 10923 (guild_instant_invites/InstantInviteUtils)
 import Constants from "Constants" /* 1071 */;
-import ToastUtils from "ToastUtils" /* 6115 */;
-import ClipboardUtils from "ClipboardUtils" /* 7868 */;
+import ToastUtils from "ToastUtils" /* 6116 */;
+import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import baseRestDefault from "baseRest" /* 10924 */;
 import getInviteURLDefault from "getInviteURL" /* 10926 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10927 */;

@@ -1,12 +1,12 @@
 // Module ID: 8925
 // Function ID: 8926
 // Name: openProductDetailsActionSheet
-// Dependencies: [8536, 8524, 5834, 8926, 2128, 2]
+// Dependencies: [8536, 8524, 5835, 8926, 2128, 2]
 // Exports: openProductDetailsActionSheet, openProductDetailsActionSheetForSku
 
 // Module 8925 (openProductDetailsActionSheet)
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8524 */;
 import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8536 */;
 import size from "module_2" /* 2 */;

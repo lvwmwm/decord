@@ -1,13 +1,13 @@
 // Module ID: 10851
 // Function ID: 10852
 // Name: ActionButton
-// Dependencies: [19, 17, 21, 5945, 8276, 2]
+// Dependencies: [19, 17, 21, 5946, 8276, 2]
 // Exports: default
 
 // Module 10851 (ActionButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import ButtonHooks from "ButtonHooks" /* 5945 */;
+import ButtonHooks from "ButtonHooks" /* 5946 */;
 import IconButton2 from "IconButton" /* 8276 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

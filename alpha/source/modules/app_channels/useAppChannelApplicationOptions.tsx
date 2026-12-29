@@ -1,7 +1,7 @@
 // Module ID: 9411
 // Function ID: 9412
 // Name: useAppChannelApplicationOptions
-// Dependencies: [19, 9412, 7835, 2]
+// Dependencies: [19, 9412, 7836, 2]
 // Exports: useAppChannelApplicationOptions
 
 // Module 9411 (useAppChannelApplicationOptions)

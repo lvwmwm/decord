@@ -1,15 +1,15 @@
 // Module ID: 11165
 // Function ID: 11166
 // Name: useConjureSettingPickerOptions
-// Dependencies: [19, 2174, 5250, 5329, 5311, 5305, 5262, 5330, 5340, 5599, 1392, 5552, 1071, 1083, 504, 7905, 5335, 1114, 4499, 6800, 11141, 6022, 6021, 2]
+// Dependencies: [19, 2174, 5250, 5329, 5311, 5305, 5262, 5330, 5340, 5600, 1392, 5552, 1071, 1083, 504, 7906, 5335, 1114, 4499, 6801, 11141, 6023, 6022, 2]
 // Exports: conjureChannelBotAccessWarningText, conjureSettingPickedIds, default, useConjureChannelBotAccessWarning, useConjureSettingsGuildId, withPickCap, withSavedPicks
 
 // Module 11165 (useConjureSettingPickerOptions)
 import intl3 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
-import ConjureUtils from "ConjureUtils" /* 7905 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
+import ConjureUtils from "ConjureUtils" /* 7906 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -19,7 +19,7 @@ import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
-import StreamerModeStore from "StreamerModeStore" /* 5599 */;
+import StreamerModeStore from "StreamerModeStore" /* 5600 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import Constants from "Constants" /* 1071 */;

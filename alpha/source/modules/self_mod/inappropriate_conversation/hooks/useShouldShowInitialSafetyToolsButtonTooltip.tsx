@@ -1,10 +1,10 @@
-// Module ID: 12211
-// Function ID: 12212
+// Module ID: 12289
+// Function ID: 12290
 // Name: useShouldShowInitialSafetyToolsButtonTooltip
-// Dependencies: [10883, 12210, 504, 2]
+// Dependencies: [10883, 12288, 504, 2]
 // Exports: useShouldShowInitialSafetyToolsButtonTooltip
 
-// Module 12211 (useShouldShowInitialSafetyToolsButtonTooltip)
+// Module 12289 (useShouldShowInitialSafetyToolsButtonTooltip)
 import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10883 */;
 import size from "module_2" /* 2 */;
 

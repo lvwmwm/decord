@@ -1,13 +1,13 @@
 // Module ID: 9827
 // Function ID: 9828
 // Name: GameProfileNavigationHeader
-// Dependencies: [19, 17, 21, 5398, 575, 5916, 1662, 5951, 1419, 9365, 6121, 5925, 9647, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5917, 1662, 5952, 1419, 9365, 6122, 5926, 9647, 2]
 // Exports: default
 
 // Module 9827 (GameProfileNavigationHeader)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
-import timing_timing from "timing/timing" /* 5951 */;
+import timing_timing from "timing/timing" /* 5952 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -62,7 +62,7 @@ export default function GameProfileNavigationHeader(game) {
   let sharedValue;
   let tmp = closure_8();
   const tmp2 = game;
-  let obj = game(5916);
+  let obj = game(5917);
   dependencyMap = tmp6;
   const token = obj.useToken(application(575).colors.LEGACY_BLUR_FALLBACK_ULTRA_THIN);
   let num = 0;
@@ -165,12 +165,12 @@ export default function GameProfileNavigationHeader(game) {
     if (tmp22Result) {
       const obj6 = { source: obj7, style: tmp.icon };
       obj7 = { uri: memo };
-      tmp22Result = tmp22(tmp4(6121), obj6);
+      tmp22Result = tmp22(tmp4(6122), obj6);
     }
     items7 = [tmp22Result, , ];
     const obj8 = { style: tmp.titleContainer, children: items8 };
     const obj9 = { variant: "heading-md/semibold", color: "mobile-text-heading-primary", lineClamp: 1, children: name };
-    items8 = [closure_6(tmp2(5925).Heading, obj9), ];
+    items8 = [closure_6(tmp2(5926).Heading, obj9), ];
     let l30Rank;
     if (game != null) {
       l30Rank = game.l30Rank;

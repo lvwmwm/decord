@@ -1,13 +1,13 @@
-// Module ID: 14266
-// Function ID: 14267
+// Module ID: 14334
+// Function ID: 14335
 // Name: ForumChannelEmptyState
-// Dependencies: [19, 17, 21, 5398, 5405, 1637, 6121, 14267, 14268, 5925, 1114, 2]
+// Dependencies: [19, 17, 21, 5398, 5405, 1637, 6122, 14335, 14336, 5926, 1114, 2]
 
-// Module 14266 (ForumChannelEmptyState)
+// Module 14334 (ForumChannelEmptyState)
 import react_native from "react-native" /* 17 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import shared from "shared" /* 5405 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -41,15 +41,15 @@ const memoResult = react.memo(function ForumChannelEmptyState(topViewHeight) {
   const tmp6 = hasOwnProperty;
   const tmp7 = View;
   if (obj3.isThemeLight(theme)) {
-    tmp4Result = tmp4(14267);
+    tmp4Result = tmp4(14335);
   } else {
-    tmp4Result = tmp4(14268);
+    tmp4Result = tmp4(14336);
   }
   items1 = [, , ];
   const obj4 = { source: tmp4Result, style: tmp.image };
   items1[0] = React3(tmp9, obj4);
   const obj5 = { style: tmp.title, accessibilityRole: "header", variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: formatToPlainStringResult };
-  const Text = tmp2(5925).Text;
+  const Text = tmp2(5926).Text;
   const intl = tmp2(1114).intl;
   if (tagFilter.size > 0) {
     const obj6 = { numTags: tagFilter.size };
@@ -59,7 +59,7 @@ const memoResult = react.memo(function ForumChannelEmptyState(topViewHeight) {
   }
   items1[1] = React3(Text, obj5);
   const obj7 = { style: tmp.subtext, variant: "body-sm/medium", color: "text-default", children: formatToPlainStringResult1 };
-  const Text2 = tmp2(5925).Text;
+  const Text2 = tmp2(5926).Text;
   const intl2 = tmp2(1114).intl;
   const formatToPlainString = intl2.formatToPlainString;
   const t = tmp2(1114).t;

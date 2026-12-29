@@ -1,11 +1,11 @@
 // Module ID: 8972
 // Function ID: 8973
 // Name: CollectiblesTargetedOfferPromotionUtils
-// Dependencies: [8934, 8935, 7926, 8537, 8536, 2]
+// Dependencies: [8934, 8935, 7927, 8537, 8536, 2]
 // Exports: getTargetedOfferPromotionFlavorModalGradient, getTargetedOfferPromotionFlavorStyleOTPCheckout, getTargetedOfferPromotionForCollectiblesProduct, hasFiatExclusiveTargetedOfferPromotion, isCollectiblesTargetedOfferPromotion
 
 // Module 8972 (CollectiblesTargetedOfferPromotionUtils)
-import StorefrontTypes from "StorefrontTypes" /* 7926 */;
+import StorefrontTypes from "StorefrontTypes" /* 7927 */;
 import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8536 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 8537 */;
 import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8934 */;

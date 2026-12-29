@@ -1,19 +1,19 @@
-// Module ID: 17038
-// Function ID: 17039
+// Module ID: 17086
+// Function ID: 17087
 // Name: ChangeAvatarActionSheet
-// Dependencies: [19, 17, 1392, 1071, 21, 5398, 575, 504, 2183, 17024, 1114, 7876, 7817, 8919, 7113, 7022, 8423, 17025, 7834, 17027, 17026, 2]
+// Dependencies: [19, 17, 1392, 1071, 21, 5398, 575, 504, 2183, 17072, 1114, 7877, 7818, 8919, 7114, 7023, 8423, 17073, 7835, 17075, 17074, 2]
 // Exports: default
 
-// Module 17038 (ChangeAvatarActionSheet)
+// Module 17086 (ChangeAvatarActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
-import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 17024 */;
-import UserProfileUpsellButtonDefault from "UserProfileUpsellButton" /* 17025 */;
-import ProfileEditNitroSubLabelDefault from "ProfileEditNitroSubLabel" /* 17026 */;
-import ProfileEditNitroUpsellRowDefault from "ProfileEditNitroUpsellRow" /* 17027 */;
+import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 17072 */;
+import UserProfileUpsellButtonDefault from "UserProfileUpsellButton" /* 17073 */;
+import ProfileEditNitroSubLabelDefault from "ProfileEditNitroSubLabel" /* 17074 */;
+import ProfileEditNitroUpsellRowDefault from "ProfileEditNitroUpsellRow" /* 17075 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
@@ -30,11 +30,11 @@ let obj5;
 let obj6;
 let tmp2;
 const intl18 = tmp2(1114);
-const TableRow9 = tmp2(7022);
-const TableRowGroup3 = tmp2(7113);
-const BottomSheetTitleHeader3 = tmp2(7817);
-const useAnalyticsLocations = tmp2(7834);
-const ActionSheet3 = tmp2(7876);
+const TableRow9 = tmp2(7023);
+const TableRowGroup3 = tmp2(7114);
+const BottomSheetTitleHeader3 = tmp2(7818);
+const useAnalyticsLocations = tmp2(7835);
+const ActionSheet3 = tmp2(7877);
 const _mod8423 = tmp2(8423);
 const NitroWheelIcon = tmp2(8919);
 const View = react_native.View;

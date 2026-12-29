@@ -1,7 +1,7 @@
 // Module ID: 10095
 // Function ID: 10096
 // Name: AppStoreOverlayAboutSection
-// Dependencies: [32, 19, 17, 21, 575, 5398, 9674, 1114, 5925, 9703, 2]
+// Dependencies: [32, 19, 17, 21, 575, 5398, 9674, 1114, 5926, 9703, 2]
 // Exports: default
 
 // Module 10095 (AppStoreOverlayAboutSection)

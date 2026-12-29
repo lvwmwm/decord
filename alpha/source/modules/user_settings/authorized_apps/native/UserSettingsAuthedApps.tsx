@@ -1,22 +1,22 @@
-// Module ID: 17485
-// Function ID: 17486
+// Module ID: 17533
+// Function ID: 17534
 // Name: UserSettingsAuthedApps
-// Dependencies: [19, 17, 7774, 1071, 21, 5398, 575, 8080, 9422, 15551, 6138, 504, 1510, 7842, 5925, 1114, 1509, 7022, 9413, 7526, 7530, 2]
+// Dependencies: [19, 17, 7775, 1071, 21, 5398, 575, 8080, 9422, 15603, 6139, 504, 1510, 7843, 5926, 1114, 1509, 7023, 9413, 7527, 7531, 2]
 // Exports: AuthorizedAppRow, AuthorizedAppsEmpty, AuthorizedAppsHeader, DisclosureIcon, useAuthorizedApps
 
-// Module 17485 (UserSettingsAuthedApps)
+// Module 17533 (UserSettingsAuthedApps)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7526 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7530 */;
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7774 */;
-import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7842 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6139 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7527 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7531 */;
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7775 */;
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7843 */;
 import applications from "applications" /* 8080 */;
 import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9413 */;
 import GlobeEarthIcon from "GlobeEarthIcon" /* 9422 */;
-import EmbedIcon from "EmbedIcon" /* 15551 */;
+import EmbedIcon from "EmbedIcon" /* 15603 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
@@ -162,7 +162,7 @@ export function AuthorizedAppRow(app) {
     start,
     end
   };
-  const TableRow = app(7022).TableRow;
+  const TableRow = app(7023).TableRow;
   obj3 = { application: app.application };
   return closure_10(TableRow, obj2);
 }

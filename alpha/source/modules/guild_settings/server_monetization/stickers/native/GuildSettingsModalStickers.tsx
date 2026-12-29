@@ -1,17 +1,17 @@
-// Module ID: 21008
-// Function ID: 21009
+// Module ID: 21031
+// Function ID: 21032
 // Name: GuildSettingsModalStickers
-// Dependencies: [19, 17, 5262, 5330, 1392, 1071, 5229, 21, 1114, 8690, 21009, 10344, 14601, 5398, 575, 1637, 504, 9348, 21011, 7574, 5925, 6084, 5939, 21012, 8423, 21018, 7022, 11443, 1189, 6021, 7035, 21019, 2]
+// Dependencies: [19, 17, 5262, 5330, 1392, 1071, 5229, 21, 1114, 8690, 21032, 10344, 14665, 5398, 575, 1637, 504, 9348, 21034, 7575, 5926, 6085, 5940, 21035, 8423, 21041, 7023, 11442, 1189, 6022, 7036, 21042, 2]
 
-// Module 21008 (GuildSettingsModalStickers)
+// Module 21031 (GuildSettingsModalStickers)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import StickersConstants from "StickersConstants" /* 5229 */;
 import BoostGemIcon from "BoostGemIcon" /* 10344 */;
-import BoostTier3Icon from "BoostTier3Icon" /* 14601 */;
-import BoostGemOutlineIcon from "BoostGemOutlineIcon" /* 21009 */;
-import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsStickerCreateModal" /* 21012 */;
-import showGuildSettingsModalStickerInfoActionSheet from "showGuildSettingsModalStickerInfoActionSheet" /* 21019 */;
+import BoostTier3Icon from "BoostTier3Icon" /* 14665 */;
+import BoostGemOutlineIcon from "BoostGemOutlineIcon" /* 21032 */;
+import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsStickerCreateModal" /* 21035 */;
+import showGuildSettingsModalStickerInfoActionSheet from "showGuildSettingsModalStickerInfoActionSheet" /* 21042 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GuildStore from "GuildStore" /* 5262 */;

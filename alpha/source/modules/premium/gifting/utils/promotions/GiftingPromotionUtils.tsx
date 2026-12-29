@@ -1,11 +1,11 @@
 // Module ID: 10697
 // Function ID: 10698
 // Name: GiftingPromotionUtils
-// Dependencies: [32, 19, 9831, 504, 8913, 10698, 10699, 9835, 7931, 5234, 2]
+// Dependencies: [32, 19, 9831, 504, 8913, 10698, 10699, 9835, 7932, 5234, 2]
 // Exports: combinePromotionStyles, createBackgroundStyle, createGradientStyle, getRewardAssetIdMap, shouldShowGiftPromotionReminderNotice, useFetchClaimableGiftingPromotionRewardSkuIds, useIsPlanEligibleForGiftingPromotion, useShouldAutoSelectGiftingPromotionReward
 
 // Module 10697 (GiftingPromotionUtils)
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7931 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7932 */;
 import MarketingSurfaceType from "MarketingSurfaceType" /* 9835 */;
 import GiftingPromotionPlanEligibility from "GiftingPromotionPlanEligibility" /* 10698 */;
 import GiftPromotionReminderExperiment2 from "GiftPromotionReminderExperiment" /* 10699 */;

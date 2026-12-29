@@ -1,13 +1,13 @@
-// Module ID: 7996
-// Function ID: 7997
+// Module ID: 7997
+// Function ID: 7998
 // Name: ConjureWorkerTickets
-// Dependencies: [5, 1071, 1289, 7997, 2]
+// Dependencies: [5, 1071, 1289, 7998, 2]
 // Exports: forgetEarlyTicket, forgetEarlyTickets, mintRemixTicket, mintWorkerTicket, prefetchWorkerTicket, rememberCreatedProjectTicket
 
-// Module 7996 (ConjureWorkerTickets)
+// Module 7997 (ConjureWorkerTickets)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import conjureLocalDev from "conjureLocalDev" /* 7997 */;
+import conjureLocalDev from "conjureLocalDev" /* 7998 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

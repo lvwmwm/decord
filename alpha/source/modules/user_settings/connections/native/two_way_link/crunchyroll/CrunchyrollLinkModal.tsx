@@ -1,7 +1,7 @@
 // Module ID: 8140
 // Function ID: 8141
 // Name: CrunchyrollLinkModal
-// Dependencies: [19, 8141, 1071, 21, 8096, 8097, 8139, 1114, 8142, 8106, 8146, 8149, 8150, 8152, 8105, 8127, 7534, 2]
+// Dependencies: [19, 8141, 1071, 21, 8096, 8097, 8139, 1114, 8142, 8106, 8146, 8149, 8150, 8152, 8105, 8127, 7535, 2]
 // Exports: default
 
 // Module 8140 (CrunchyrollLinkModal)
@@ -102,7 +102,7 @@ export default function CrunchyrollLinkModal(locationStack) {
   }, items);
   const obj2 = twoWayLinkStyles(8127);
   const accountLinkStepTracking = obj2.useAccountLinkStepTracking(PlatformTypes.CRUNCHYROLL, locationStack);
-  const Navigator = twoWayLinkStyles(7534).Navigator;
+  const Navigator = twoWayLinkStyles(7535).Navigator;
   const intl = twoWayLinkStyles(1114).intl;
   return <Navigator onStateChange={accountLinkStepTracking} screens={memo} initialRouteName={constants.LANDING} headerBackTitle={intl.string(twoWayLinkStyles(1114).t["13/7kX"])} />;
 };

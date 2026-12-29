@@ -1,9 +1,9 @@
-// Module ID: 20128
-// Function ID: 20129
+// Module ID: 20153
+// Function ID: 20154
 // Name: ConsoleConnectionCoachmarkConstants
 // Dependencies: [2]
 
-// Module 20128 (ConsoleConnectionCoachmarkConstants)
+// Module 20153 (ConsoleConnectionCoachmarkConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/connections/console_coachmark/ConsoleConnectionCoachmarkConstants.tsx");

@@ -1,18 +1,18 @@
-// Module ID: 19647
-// Function ID: 19648
+// Module ID: 19681
+// Function ID: 19682
 // Name: conjureCardOverrides
 // Dependencies: [2]
 // Exports: conjureCardExpanded, toggleConjureCard
 
-// Module 19647 (conjureCardOverrides)
+// Module 19681 (conjureCardOverrides)
 import size from "module_2" /* 2 */;
 
 let map, set;
 
 let result = size.fileFinishedImporting("modules/conjure/chat/conjureCardOverrides.tsx");
 
-export function conjureCardExpanded(c14, render_id, arg2) {
-  let value = c14.get(render_id);
+export function conjureCardExpanded(c15, render_id, arg2) {
+  let value = c15.get(render_id);
   if (value == null) {
     value = !arg2;
   }

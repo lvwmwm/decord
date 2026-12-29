@@ -1,20 +1,20 @@
-// Module ID: 17638
-// Function ID: 17639
+// Module ID: 17686
+// Function ID: 17687
 // Name: OrbsArcadeQuestHomeSection
-// Dependencies: [19, 17639, 17643, 21, 5398, 575, 17644, 504, 5924, 8101, 5925, 1114, 17646, 17648, 9773, 2]
+// Dependencies: [19, 17687, 17691, 21, 5398, 575, 17692, 504, 5925, 8101, 5926, 1114, 17694, 17696, 9773, 2]
 // Exports: default
 
-// Module 17638 (OrbsArcadeQuestHomeSection)
+// Module 17686 (OrbsArcadeQuestHomeSection)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import GameControllerIcon from "GameControllerIcon" /* 8101 */;
-import useFetchOrbsArcadeGamesDefault from "useFetchOrbsArcadeGames" /* 17644 */;
-import OrbsArcadeGameTileDefault from "OrbsArcadeGameTile" /* 17646 */;
-import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17648 */;
+import useFetchOrbsArcadeGamesDefault from "useFetchOrbsArcadeGames" /* 17692 */;
+import OrbsArcadeGameTileDefault from "OrbsArcadeGameTile" /* 17694 */;
+import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17696 */;
 import react from "react" /* 19 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17639 */;
-import OrbsArcadeNativeConstants from "OrbsArcadeNativeConstants" /* 17643 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17687 */;
+import OrbsArcadeNativeConstants from "OrbsArcadeNativeConstants" /* 17691 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -59,20 +59,20 @@ export default function OrbsArcadeQuestHomeSection(arg0) {
   if (!stateFromStores1) {
     let mapped;
     const obj3 = { spacing: nativeDefault.space.PX_8, style: tmp.section, onLayout, children: items4 };
-    const Stack = tmp5(5924).Stack;
+    const Stack = tmp5(5925).Stack;
     const obj4 = { style: tmp.sectionHeader, children: items3 };
-    const Stack2 = tmp5(5924).Stack;
+    const Stack2 = tmp5(5925).Stack;
     const obj5 = { direction: "horizontal", spacing: nativeDefault.space.PX_8, align: "center", children: items2 };
-    const Stack3 = tmp5(5924).Stack;
+    const Stack3 = tmp5(5925).Stack;
     const obj6 = { size: "custom", style: tmp.sectionIcon };
     items2 = [React3(GameControllerIcon.GameControllerIcon, obj6), ];
     const obj7 = { variant: "body-lg/semibold", color: "text-strong", children: intl.string(intl3.t["2L068F"]) };
-    const Heading = tmp5(5925).Heading;
+    const Heading = tmp5(5926).Heading;
     intl = tmp5(1114).intl;
     items2[1] = React3(Heading, obj7);
     items3 = [hasOwnProperty(Stack3, obj5), ];
     const obj8 = { variant: "heading-xs/medium", color: "text-subtle", children: intl2.string(intl3.t.kMY21I) };
-    const Text = tmp5(5925).Text;
+    const Text = tmp5(5926).Text;
     intl2 = tmp5(1114).intl;
     items3[1] = React3(Text, obj8);
     items4 = [hasOwnProperty(Stack2, obj4), ];

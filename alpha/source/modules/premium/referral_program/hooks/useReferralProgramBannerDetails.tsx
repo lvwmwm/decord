@@ -1,14 +1,14 @@
-// Module ID: 14478
-// Function ID: 14479
+// Module ID: 14542
+// Function ID: 14543
 // Name: useReferralProgramBannerDetails
-// Dependencies: [5, 19, 1392, 6223, 504, 8039, 2]
+// Dependencies: [5, 19, 1392, 6224, 504, 8039, 2]
 // Exports: useReferralProgramBannerDetails
 
-// Module 14478 (useReferralProgramBannerDetails)
+// Module 14542 (useReferralProgramBannerDetails)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6223 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6224 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;

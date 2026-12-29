@@ -1,19 +1,19 @@
-// Module ID: 12828
-// Function ID: 12829
+// Module ID: 12904
+// Function ID: 12905
 // Name: GameOrganizationLinkAccountActionSheet
-// Dependencies: [1392, 21, 504, 11008, 7817, 12829, 7844, 2161, 1189, 1114, 2769, 5939, 9711, 575, 2]
+// Dependencies: [1392, 21, 504, 11008, 7818, 12905, 7845, 2161, 1189, 1114, 2769, 5940, 9711, 575, 2]
 // Exports: default
 
-// Module 12828 (GameOrganizationLinkAccountActionSheet)
+// Module 12904 (GameOrganizationLinkAccountActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import getGameMediaRefURL from "getGameMediaRefURL" /* 2161 */;
 import _modDef2769 from "module_2769" /* 2769 */;
-import GameIcon from "GameIcon" /* 7844 */;
+import GameIcon from "GameIcon" /* 7845 */;
 import PromoSheet2 from "PromoSheet" /* 11008 */;
-import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12829 */;
+import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12905 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
@@ -59,7 +59,7 @@ export default function GameOrganizationLinkAccountActionSheet(arg0) {
   const intl = tmp(1114).intl;
   const intl2 = tmp(1114).intl;
   ({ text: intl3.string(_modDef2769.qD9GKX), icon: null, iconPosition: "start", size: "lg", onPress: onLinkAccount });
-  const Button = tmp(5939).Button;
+  const Button = tmp(5940).Button;
   intl3 = tmp(1114).intl;
   ({ size: "sm", color: nativeDefault.colors.WHITE });
   const ExperimentalGameControllerLinkIcon = tmp(9711).ExperimentalGameControllerLinkIcon;

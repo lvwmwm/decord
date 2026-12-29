@@ -1,23 +1,23 @@
-// Module ID: 20127
-// Function ID: 20128
+// Module ID: 20152
+// Function ID: 20153
 // Name: ConsoleConnectionActionSheet
-// Dependencies: [19, 20128, 1071, 21, 5834, 8128, 8093, 1114, 7876, 7817, 7113, 7022, 7643, 9789, 9632, 2]
+// Dependencies: [19, 20153, 1071, 21, 5835, 8128, 8093, 1114, 7877, 7818, 7114, 7023, 7644, 9789, 9632, 2]
 // Exports: default
 
-// Module 20127 (ConsoleConnectionActionSheet)
+// Module 20152 (ConsoleConnectionActionSheet)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import TableRow3 from "TableRow" /* 7022 */;
-import TableRowGroup2 from "TableRowGroup" /* 7113 */;
-import PlatformsDefault from "Platforms" /* 7643 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7817 */;
-import ActionSheet2 from "ActionSheet" /* 7876 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import TableRow3 from "TableRow" /* 7023 */;
+import TableRowGroup2 from "TableRowGroup" /* 7114 */;
+import PlatformsDefault from "Platforms" /* 7644 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7818 */;
+import ActionSheet2 from "ActionSheet" /* 7877 */;
 import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators" /* 8093 */;
 import PlayStationLinkModalActionCreatorsDefault from "PlayStationLinkModalActionCreators" /* 8128 */;
 import XboxNeutralIcon from "XboxNeutralIcon" /* 9632 */;
 import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9789 */;
-import ConsoleConnectionCoachmarkConstants from "ConsoleConnectionCoachmarkConstants" /* 20128 */;
+import ConsoleConnectionCoachmarkConstants from "ConsoleConnectionCoachmarkConstants" /* 20153 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

@@ -1,15 +1,15 @@
-// Module ID: 20637
-// Function ID: 20638
+// Module ID: 20660
+// Function ID: 20661
 // Name: MediaPlaybackPanelController
-// Dependencies: [32, 19, 5399, 5249, 8182, 16974, 5582, 12120, 21, 1662, 1637, 20421, 16973, 504, 20638, 2]
+// Dependencies: [32, 19, 5399, 5249, 8182, 17022, 5582, 12119, 21, 1662, 1637, 20446, 17021, 504, 20661, 2]
 // Exports: default
 
-// Module 20637 (MediaPlaybackPanelController)
+// Module 20660 (MediaPlaybackPanelController)
 import Fragment from "Fragment" /* 21 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 12120 */;
-import MediaPlayerManagerDefault from "MediaPlayerManager" /* 16973 */;
-import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16974 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 12119 */;
+import MediaPlayerManagerDefault from "MediaPlayerManager" /* 17021 */;
+import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 17022 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore_mod from "AccessibilityStore" /* 5399 */;

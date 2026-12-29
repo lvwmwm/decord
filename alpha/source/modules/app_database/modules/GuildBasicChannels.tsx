@@ -1,7 +1,7 @@
 // Module ID: 10009
 // Function ID: 10010
 // Name: GuildBasicChannels
-// Dependencies: [32, 5, 5980, 5253, 502, 5250, 5311, 5305, 5262, 5330, 5251, 3, 5277, 10010, 11, 5318, 5335, 1083, 5339, 2]
+// Dependencies: [32, 5, 5981, 5253, 502, 5250, 5311, 5305, 5262, 5330, 5251, 3, 5277, 10010, 11, 5318, 5335, 1083, 5339, 2]
 
 // Module 10009 (GuildBasicChannels)
 import LoggerDefault from "Logger" /* 3 */;
@@ -15,7 +15,7 @@ import PermissionUtils from "PermissionUtils" /* 5335 */;
 import BasicPermissionUtilsDefault from "BasicPermissionUtils" /* 5339 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;

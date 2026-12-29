@@ -1,8 +1,8 @@
-// Module ID: 13212
-// Function ID: 13213
+// Module ID: 13284
+// Function ID: 13285
 // Dependencies: [2]
 
-// Module 13212
+// Module 13284
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_face_06_confused_textureAtlas.webp.js");

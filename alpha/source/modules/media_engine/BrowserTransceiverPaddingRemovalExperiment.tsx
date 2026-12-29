@@ -1,9 +1,9 @@
-// Module ID: 5722
-// Function ID: 5723
+// Module ID: 5723
+// Function ID: 5724
 // Name: BrowserTransceiverPaddingRemovalExperiment
 // Dependencies: [1456, 2]
 
-// Module 5722 (BrowserTransceiverPaddingRemovalExperiment)
+// Module 5723 (BrowserTransceiverPaddingRemovalExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

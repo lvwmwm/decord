@@ -1,17 +1,17 @@
-// Module ID: 15475
-// Function ID: 15476
+// Module ID: 15529
+// Function ID: 15530
 // Name: useApplicationWidgetLayoutRendererProps
-// Dependencies: [32, 19, 15476, 8021, 2199, 8020, 504, 15477, 11090, 1258, 15478, 2]
+// Dependencies: [32, 19, 15530, 8022, 2199, 8021, 504, 15531, 11090, 1258, 15532, 2]
 // Exports: default
 
-// Module 15475 (useApplicationWidgetLayoutRendererProps)
+// Module 15529 (useApplicationWidgetLayoutRendererProps)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import UserApplicationIdentityStore2 from "UserApplicationIdentityStore" /* 8021 */;
+import UserApplicationIdentityStore2 from "UserApplicationIdentityStore" /* 8022 */;
 import _mod11090 from "module_11090" /* 11090 */;
-import ApplicationAssetV2Utils from "ApplicationAssetV2Utils" /* 15478 */;
+import ApplicationAssetV2Utils from "ApplicationAssetV2Utils" /* 15532 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ApplicationAssetsV2Store from "ApplicationAssetsV2Store" /* 15476 */;
+import ApplicationAssetsV2Store from "ApplicationAssetsV2Store" /* 15530 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import size from "module_2" /* 2 */;
 

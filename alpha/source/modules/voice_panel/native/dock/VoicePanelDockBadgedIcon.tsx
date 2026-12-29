@@ -1,17 +1,17 @@
-// Module ID: 19257
-// Function ID: 19258
+// Module ID: 19280
+// Function ID: 19281
 // Name: VoicePanelDockBadgedIcon
-// Dependencies: [19, 17, 12143, 21, 1189, 19141, 5398, 5431, 5951, 1715, 1662, 9034, 2]
+// Dependencies: [19, 17, 12142, 21, 1189, 19164, 5398, 5431, 5952, 1715, 1662, 9034, 2]
 // Exports: default
 
-// Module 19257 (VoicePanelDockBadgedIcon)
+// Module 19280 (VoicePanelDockBadgedIcon)
 import react_native from "react-native" /* 17 */;
 import native from "native" /* 1189 */;
 import native2 from "native" /* 5431 */;
 import react from "react" /* 19 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12143 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12142 */;
 import Fragment from "Fragment" /* 21 */;
-import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 19141 */;
+import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 19164 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ let obj2;
 let size;
 let tmp;
 const _mod1715 = tmp(1715);
-const timing_timing = tmp(5951);
+const timing_timing = tmp(5952);
 function StreamBadge(progress) {
   let items1;
   let tmp3Result;

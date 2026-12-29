@@ -1,7 +1,7 @@
 // Module ID: 11213
 // Function ID: 11214
 // Name: PlaintextResolvers
-// Dependencies: [32, 6283, 6329, 5250, 5329, 5311, 5305, 5262, 5330, 5340, 1392, 1071, 1395, 11214, 6022, 11, 6269, 5344, 8834, 5348, 2]
+// Dependencies: [32, 6284, 6330, 5250, 5329, 5311, 5305, 5262, 5330, 5340, 1392, 1071, 1395, 11214, 6023, 11, 6270, 5344, 8834, 5348, 2]
 // Exports: resolveApplicationCommandOption
 
 // Module 11213 (PlaintextResolvers)
@@ -10,12 +10,12 @@ import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1395 */;
 import GuildChannelStore2 from "GuildChannelStore" /* 5329 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5344 */;
-import useChannelName from "useChannelName" /* 6022 */;
-import AutocompleteUtils from "AutocompleteUtils" /* 6269 */;
+import useChannelName from "useChannelName" /* 6023 */;
+import AutocompleteUtils from "AutocompleteUtils" /* 6270 */;
 import SlateUtils from "SlateUtils" /* 11214 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import EmojiStore from "EmojiStore" /* 6283 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6329 */;
+import EmojiStore from "EmojiStore" /* 6284 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6330 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;

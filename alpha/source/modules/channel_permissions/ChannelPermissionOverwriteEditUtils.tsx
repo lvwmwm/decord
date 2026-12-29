@@ -1,10 +1,10 @@
-// Module ID: 20183
-// Function ID: 20184
+// Module ID: 20208
+// Function ID: 20209
 // Name: ChannelPermissionOverwriteEditUtils
 // Dependencies: [5335, 1083, 2]
 // Exports: applyChannelPermissionOverwriteEdit, getChannelPermissionOverwrite, getChannelPermissionOverwriteValue
 
-// Module 20183 (ChannelPermissionOverwriteEditUtils)
+// Module 20208 (ChannelPermissionOverwriteEditUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import PermissionUtils from "PermissionUtils" /* 5335 */;
 import size from "module_2" /* 2 */;

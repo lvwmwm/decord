@@ -1,20 +1,20 @@
-// Module ID: 15025
-// Function ID: 15026
+// Module ID: 15080
+// Function ID: 15081
 // Name: QuestOrbsRewardModal
-// Dependencies: [32, 5, 19, 17, 5399, 1392, 2127, 6271, 21, 5973, 15025, 2128, 5398, 575, 1503, 1637, 8960, 7057, 7106, 1114, 2032, 6121, 15026, 15027, 15028, 504, 9753, 1091, 10053, 15029, 9929, 6274, 15030, 7790, 5925, 5939, 2]
+// Dependencies: [32, 5, 19, 17, 5399, 1392, 2127, 6272, 21, 5974, 15080, 2128, 5398, 575, 1503, 1637, 8960, 7058, 7107, 1114, 2032, 6122, 15081, 15082, 15083, 504, 9753, 1091, 10053, 15084, 9929, 6275, 15085, 7791, 5926, 5940, 2]
 // Exports: default, openQuestOrbsRewardModal
 
-// Module 15025 (QuestOrbsRewardModal)
+// Module 15080 (QuestOrbsRewardModal)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import react_nativeDefault from "react-native" /* 2032 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import XSmallIcon from "XSmallIcon" /* 7106 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import XSmallIcon from "XSmallIcon" /* 7107 */;
 import OrbsIcon2 from "OrbsIcon" /* 8960 */;
-import _modDef15026 from "module_15026" /* 15026 */;
-import _modDef15027 from "module_15027" /* 15027 */;
+import _modDef15081 from "module_15081" /* 15081 */;
+import _modDef15082 from "module_15082" /* 15082 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -22,7 +22,7 @@ import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import UserStore from "UserStore" /* 1392 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
-import QuestConstants from "QuestConstants" /* 6271 */;
+import QuestConstants from "QuestConstants" /* 6272 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -44,7 +44,7 @@ let obj3;
 let obj4;
 let obj6;
 let tmp17;
-const _modDef15028 = tmp17(15028);
+const _modDef15083 = tmp17(15083);
 function OrbsBalance(balance) {
   let items;
   balance = balance.balance;
@@ -80,7 +80,7 @@ function CancelButton(alignEnd) {
     displayMode: "minimal",
     style: flag ? tmp.closeButtonWide : tmp.closeButton
   };
-  const HeaderBackButton = require("module_7057").HeaderBackButton;
+  const HeaderBackButton = require("module_7058").HeaderBackButton;
   intl = require("intl").intl;
   return closure_14(HeaderBackButton, obj);
 }
@@ -91,7 +91,7 @@ function StaticOrb() {
   let tmp2;
   const obj = { style: { width: "100%", height: "100%" }, children: gesture(tmp2, obj2) };
   obj2 = { source: obj3, style: tmp.animatedOrb, fadeDuration: 0 };
-  obj3 = { uri: _modDef15026 };
+  obj3 = { uri: _modDef15081 };
   tmp = closure_25();
   tmp2 = FastImageDefault;
   return gesture(metroImportAll, obj);
@@ -150,11 +150,11 @@ function AnimatedOrbContainer(isAppActive) {
     tmp13 = gesture(tmp12, obj2);
   }
   items1 = [tmp13, , ];
-  const obj3 = { uri: _modDef15027, style: items2, onLoad: callback1, animate: !tmp15Result && isAppActive };
+  const obj3 = { uri: _modDef15082, style: items2, onLoad: callback1, animate: !tmp15Result && isAppActive };
   items2 = [tmp.animatedOrb, (tmp15Result || !first1) && { opacity: 0 }];
   items1[1] = gesture(closure_24, obj3);
   if (tmp15Result) {
-    const obj4 = { uri: _modDef15028, style: tmp.animatedOrb, onLoad: callback, animate: isAppActive };
+    const obj4 = { uri: _modDef15083, style: tmp.animatedOrb, onLoad: callback, animate: isAppActive };
     tmp15Result = gesture(closure_24, obj4);
   }
   items1[2] = tmp15Result;
@@ -302,7 +302,7 @@ export default function QuestOrbsRewardModal(quest) {
     _undefined(true);
   }, []);
   const obj6 = { style: tmp.root, children: items4 };
-  const obj7 = { style: absoluteFill.absoluteFill, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_14(num(15030).OrbsRewardBackground, obj8) };
+  const obj7 = { style: absoluteFill.absoluteFill, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_14(num(15085).OrbsRewardBackground, obj8) };
   const callback1 = obj.useCallback(() => {
     const obj = _undefined(dependencyMap[9]);
     obj.popWithKey(QuestOrbsRewardModal_str);
@@ -321,7 +321,7 @@ export default function QuestOrbsRewardModal(quest) {
   if (tmp14Result) {
     const rect = { style: tmp.main, top: true, bottom: true, left: true, right: true, children: items5 };
     let tmp16Result4 = isWidthConstrained;
-    const SafeAreaPaddingView = tmp5(7790).SafeAreaPaddingView;
+    const SafeAreaPaddingView = tmp5(7791).SafeAreaPaddingView;
     if (isWidthConstrained) {
       const obj10 = { style: tmp.header, children: closure_14(CancelButton, { alignEnd: true }) };
       tmp16Result4 = tmp16(tmp15, obj10);
@@ -346,7 +346,7 @@ export default function QuestOrbsRewardModal(quest) {
     items8 = [closure_14(closure_8, obj14), ];
     const obj16 = { style: isWidthConstrained ? tmp.bodyInLockup : tmp.body, children: items9 };
     const obj17 = { variant: "heading-xl/semibold", color: "text-overlay-light", style: tmp.title, children: format(FIilK5, obj18) };
-    const Heading = tmp5(5925).Heading;
+    const Heading = tmp5(5926).Heading;
     let intl = tmp5(1114).intl;
     format = intl.format;
     FIilK5 = tmp5(1114).t.FIilK5;
@@ -356,7 +356,7 @@ export default function QuestOrbsRewardModal(quest) {
     obj18 = { count: num2 };
     items9 = [closure_14(Heading, obj17), ];
     const obj19 = { variant: "body-md/normal", color: "text-overlay-light", style: tmp.title, children: formatResult };
-    let Text = tmp5(5925).Text;
+    let Text = tmp5(5926).Text;
     if (num == null) {
       num = 0;
     }
@@ -391,7 +391,7 @@ export default function QuestOrbsRewardModal(quest) {
     items7[1] = closure_16(closure_8, obj13);
     const obj22 = { style: tmp.buttonsContainer, children: closure_14(Button, obj23) };
     obj23 = { onPress: callback1, variant: "primary-overlay", size: "lg", text: intl4.string(num(1114).t.uJAMFX) };
-    Button = tmp5(5939).Button;
+    Button = tmp5(5940).Button;
     intl4 = tmp5(1114).intl;
     items7[2] = closure_14(closure_8, obj22);
     items5[1] = closure_16(closure_8, obj11);

@@ -1,10 +1,10 @@
-// Module ID: 21467
-// Function ID: 21468
+// Module ID: 21489
+// Function ID: 21490
 // Name: ErrorScreen
-// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 1509, 21446, 21450, 5925, 1114, 5924, 5939, 6074, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 1509, 21468, 21472, 5926, 1114, 5925, 5940, 6075, 2]
 // Exports: default
 
-// Module 21467 (ErrorScreen)
+// Module 21489 (ErrorScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

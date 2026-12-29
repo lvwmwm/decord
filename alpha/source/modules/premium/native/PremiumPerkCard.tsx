@@ -1,18 +1,18 @@
 // Module ID: 10563
 // Function ID: 10564
 // Name: PremiumPerkCard
-// Dependencies: [19, 17, 1394, 1071, 21, 5946, 10564, 2183, 10565, 10566, 8444, 7861, 1114, 10568, 10617, 5925, 2198, 5398, 575, 10357, 6121, 10618, 5939, 2]
+// Dependencies: [19, 17, 1394, 1071, 21, 5947, 10564, 2183, 10565, 10566, 8444, 7862, 1114, 10568, 10617, 5926, 2198, 5398, 575, 10357, 6122, 10618, 5940, 2]
 // Exports: default, usePerkCardHeight, usePremiumPerkCard
 
 // Module 10563 (PremiumPerkCard)
 import nativeDefault from "native" /* 575 */;
 import intl38 from "intl" /* 1114 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import useFontScale from "useFontScale" /* 5946 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import useFontScale from "useFontScale" /* 5947 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import openUserSettings from "openUserSettings" /* 8444 */;
 import _modDef10617 from "module_10617" /* 10617 */;
 import PillTextDefault from "PillText" /* 10618 */;
@@ -115,7 +115,7 @@ export default function PremiumPerkCard(variant) {
         items1 = [tmp15, ];
         const obj4 = { style: tmp4.imageOverlayTextContainer, children: tmp16(Text, obj5) };
         obj5 = { style: tmp4.imageOverlayText, variant: "body-md/semibold", children: imageOverlayText.toUpperCase() };
-        Text = tmp6(5925).Text;
+        Text = tmp6(5926).Text;
         items1[1] = tmp16(React3, obj4);
         tmp18 = authStore(React3, obj3);
       }
@@ -134,7 +134,7 @@ export default function PremiumPerkCard(variant) {
   }
   if (null != description) {
     const obj8 = { variant: "body-sm/normal", children: description };
-    tmp19 = React4(tmp6(5925).Text, obj8);
+    tmp19 = React4(tmp6(5926).Text, obj8);
   } else {
     tmp19 = null;
     if (null != bodyComponent) {
@@ -340,7 +340,7 @@ export function usePremiumPerkCard() {
     stringResult = intl36.string(tmp(1114).t["/VzCKE"]);
   }
   obj23 = { variant: "body-sm/normal", children: format(prop, obj24) };
-  Text = tmp(5925).Text;
+  Text = tmp(5926).Text;
   const intl37 = tmp(1114).intl;
   format = intl37.format;
   obj24 = { termsLink: tmp12Result.getArticleURL(NITRO_2_POINT_0.NITRO_2_POINT_0) };

@@ -1,11 +1,11 @@
-// Module ID: 19024
-// Function ID: 19025
+// Module ID: 19047
+// Function ID: 19048
 // Name: useShowConjureChannel
-// Dependencies: [5330, 5552, 504, 5554, 5553, 1456, 7905, 2]
+// Dependencies: [5330, 5552, 504, 5554, 5553, 1456, 7906, 2]
 // Exports: default
 
-// Module 19024 (useShowConjureChannel)
-import ConjureUtils from "ConjureUtils" /* 7905 */;
+// Module 19047 (useShowConjureChannel)
+import ConjureUtils from "ConjureUtils" /* 7906 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import size from "module_2" /* 2 */;

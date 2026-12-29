@@ -1,10 +1,10 @@
-// Module ID: 17511
-// Function ID: 17512
+// Module ID: 17559
+// Function ID: 17560
 // Name: PremiumTabBadge
-// Dependencies: [32, 19, 17, 2188, 1394, 6207, 21, 5398, 575, 5405, 6214, 5925, 5932, 1267, 1189, 17512, 6218, 8803, 2183, 7931, 5234, 504, 9917, 8799, 8798, 10620, 9835, 17513, 1114, 5952, 1091, 1383, 2]
+// Dependencies: [32, 19, 17, 2188, 1394, 6208, 21, 5398, 575, 5405, 6215, 5926, 5933, 1267, 1189, 17560, 6219, 8803, 2183, 7932, 5234, 504, 9917, 8799, 8798, 10620, 9835, 17561, 1114, 5953, 1091, 1383, 2]
 // Exports: default
 
-// Module 17511 (PremiumTabBadge)
+// Module 17559 (PremiumTabBadge)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,19 +17,19 @@ import PremiumConstants from "PremiumConstants" /* 1394 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import shared from "shared" /* 5405 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5932 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import ColorConstants from "ColorConstants" /* 6207 */;
-import useThemeDefault from "useTheme" /* 6214 */;
-import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6218 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7931 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5933 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import ColorConstants from "ColorConstants" /* 6208 */;
+import useThemeDefault from "useTheme" /* 6215 */;
+import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6219 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7932 */;
 import ReferralProgramUtils from "ReferralProgramUtils" /* 8798 */;
 import useIsEligibleSenderForReferralProgram from "useIsEligibleSenderForReferralProgram" /* 8799 */;
 import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8803 */;
 import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9917 */;
 import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10620 */;
-import PremiumTabBadgeCopy from "PremiumTabBadgeCopy" /* 17513 */;
+import PremiumTabBadgeCopy from "PremiumTabBadgeCopy" /* 17561 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
@@ -48,7 +48,7 @@ let obj7;
 let obj8;
 let obj9;
 let tmp2;
-const AssetRegistryDefault = tmp2(17512);
+const AssetRegistryDefault = tmp2(17560);
 function ThemedTabBadge(label) {
   let Text;
   let items1;
@@ -241,7 +241,7 @@ export default function PremiumTabBadge() {
         const obj7 = { style: tmp.tag, colors: Gradients.PREMIUM_TIER_2, start: ConstantsIOS.HorizontalGradient.START, end: ConstantsIOS.HorizontalGradient.END, children: metroImportAll(Text4, obj8) };
         const items3 = [tmp.uppercase, ];
         const tmp54 = LinearGradientDefault;
-        Text4 = tmp2(5925).Text;
+        Text4 = tmp2(5926).Text;
         let text;
         const tmp2Result19 = PlatformUtils;
         if (tmp2Result19.isAndroid()) {
@@ -274,7 +274,7 @@ export default function PremiumTabBadge() {
           const obj12 = { variant: "body-xs/semibold", color: "interactive-text-default", style: items6, children: intl5.string(intl9.t["/DTtr6"]) };
           items6 = [, ];
           ({ uppercase: arr8[0], text: arr8[1] } = tmp);
-          const Text3 = tmp2(5925).Text;
+          const Text3 = tmp2(5926).Text;
           intl5 = tmp2(1114).intl;
           items5[1] = metroImportAll(Text3, obj12);
           tmp44 = React4(View, obj10);
@@ -284,7 +284,7 @@ export default function PremiumTabBadge() {
           obj14 = { variant: "body-xs/semibold", color: "text-overlay-light", style: items7, children: intl4.string(intl9.t["/DTtr6"]) };
           items7 = [, ];
           ({ uppercase: arr5[0], text: arr5[1] } = tmp);
-          Text2 = tmp2(5925).Text;
+          Text2 = tmp2(5926).Text;
           intl4 = tmp2(1114).intl;
           tmp44 = metroImportAll(tmp43, obj13);
         }
@@ -295,7 +295,7 @@ export default function PremiumTabBadge() {
           const obj15 = { style: tmp.tag, colors: Gradients.PREMIUM_TIER_2, start: ConstantsIOS.HorizontalGradient.START, end: ConstantsIOS.HorizontalGradient.END, children: metroImportAll(Text, obj16) };
           const items8 = [tmp.uppercase, ];
           const tmp37 = LinearGradientDefault;
-          Text = tmp2(5925).Text;
+          Text = tmp2(5926).Text;
           let text1;
           const tmp2Result20 = PlatformUtils;
           if (tmp2Result20.isAndroid()) {

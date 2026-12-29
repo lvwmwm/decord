@@ -1,16 +1,16 @@
-// Module ID: 19812
-// Function ID: 19813
+// Module ID: 19849
+// Function ID: 19850
 // Name: ConjurePublishScheduleProposalCard
-// Dependencies: [19, 21, 19813, 11162, 5924, 5925, 1114, 4499, 5939, 2]
+// Dependencies: [19, 21, 19850, 11162, 5925, 5926, 1114, 4499, 5940, 2]
 // Exports: default
 
-// Module 19812 (ConjurePublishScheduleProposalCard)
+// Module 19849 (ConjurePublishScheduleProposalCard)
 import intl5 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11162 */;
-import useConjurePublishScheduleProposalDefault from "useConjurePublishScheduleProposal" /* 19813 */;
+import useConjurePublishScheduleProposalDefault from "useConjurePublishScheduleProposal" /* 19850 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -43,17 +43,17 @@ export default function ConjurePublishScheduleProposalCard(arg0) {
   let tmp4Result = null;
   if (null != tmp3.firstPublish) {
     const obj3 = { variant: "body-sm/normal", color: "text-muted", children: tmp3.firstPublish };
-    tmp4Result = tmp4(tmp7(5925).Text, obj3);
+    tmp4Result = tmp4(tmp7(5926).Text, obj3);
   }
   items1[1] = tmp4Result;
   const obj4 = { variant: "body-sm/normal", color: "text-muted", children: intl2.string(_modDef4499.cxNHma) };
-  const Text2 = tmp7(5925).Text;
+  const Text2 = tmp7(5926).Text;
   intl2 = tmp7(1114).intl;
   items1[2] = _false(Text2, obj4);
   let tmp4Result4 = null;
   if ("on" === tmp3.status) {
     const obj5 = { variant: "body-sm/normal", color: "text-default", accessibilityRole: "alert", children: intl3.string(_modDef4499.k4IRsm) };
-    const Text3 = tmp7(5925).Text;
+    const Text3 = tmp7(5926).Text;
     intl3 = tmp7(1114).intl;
     tmp4Result4 = tmp4(Text3, obj5);
   }
@@ -61,14 +61,14 @@ export default function ConjurePublishScheduleProposalCard(arg0) {
   let tmp4Result5 = null;
   if ("error" === tmp3.status) {
     const obj6 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: tmp3.error };
-    tmp4Result5 = tmp4(tmp7(5925).Text, obj6);
+    tmp4Result5 = tmp4(tmp7(5926).Text, obj6);
   }
   items1[4] = tmp4Result5;
   items[1] = React3(Stack2, { direction: "vertical", spacing: 4, children: items1 });
   let tmp4Result6 = null;
   if (null != tmp3.onTurnOn) {
     const obj7 = { text: intl4.string(_modDef4499.EuhBSG), variant: "secondary", loading: "sending" === tmp3.status, disabled: "sending" === tmp3.status, onPress: tmp3.onTurnOn };
-    const Button = tmp7(5939).Button;
+    const Button = tmp7(5940).Button;
     intl4 = tmp7(1114).intl;
     tmp4Result6 = tmp4(Button, obj7);
   }

@@ -1,10 +1,10 @@
-// Module ID: 15310
-// Function ID: 15311
+// Module ID: 15364
+// Function ID: 15365
 // Name: CollectiblesEditUserProfileListItems
-// Dependencies: [19, 17, 1392, 1073, 21, 5398, 575, 7031, 5836, 5837, 1189, 8920, 5925, 1114, 7834, 8524, 5834, 15311, 8956, 504, 2183, 8922, 8537, 2]
+// Dependencies: [19, 17, 1392, 1073, 21, 5398, 575, 7032, 5837, 5838, 1189, 8920, 5926, 1114, 7835, 8524, 5835, 15365, 8956, 504, 2183, 8922, 8537, 2]
 // Exports: EditCollectiblesListItemNone, EditCollectiblesListItemProduct, EditCollectiblesListItemShop
 
-// Module 15310 (CollectiblesEditUserProfileListItems)
+// Module 15364 (CollectiblesEditUserProfileListItems)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,11 +12,11 @@ import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5837 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import Pressables from "Pressables" /* 7031 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5838 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import Pressables from "Pressables" /* 7032 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8524 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 8537 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8920 */;
@@ -124,7 +124,7 @@ export function EditCollectiblesListItemShop(analyticsSource) {
   const merged = Object.assign(analyticsSource, Object.assign({ analyticsSource: 0 }));
   let analyticsLocations;
   const tmp2 = closure_9();
-  analyticsLocations = analyticsLocations(7834)(analyticsSource).analyticsLocations;
+  analyticsLocations = analyticsLocations(7835)(analyticsSource).analyticsLocations;
   const items = [analyticsLocations, analyticsSource];
   let obj = {
     style: tmp2.optionCell,
@@ -139,11 +139,11 @@ export function EditCollectiblesListItemShop(analyticsSource) {
     children: items1
   };
   const merged1 = Object.assign(merged);
-  let obj2 = { source: analyticsLocations(15311), size: analyticsSource(1189).IconSizes.LARGE };
+  let obj2 = { source: analyticsLocations(15365), size: analyticsSource(1189).IconSizes.LARGE };
   const Icon = analyticsSource(1189).Icon;
   items1 = [closure_7(Icon, obj2), , ];
   let obj3 = { variant: "body-sm/medium", color: "mobile-text-heading-primary", style: tmp2.optionCellText, children: intl.string(analyticsSource(1114).t.pWG4ze) };
-  const Text = analyticsSource(5925).Text;
+  const Text = analyticsSource(5926).Text;
   intl = analyticsSource(1114).intl;
   items1[1] = closure_7(Text, obj3);
   const obj4 = { style: tmp2.newIcon };

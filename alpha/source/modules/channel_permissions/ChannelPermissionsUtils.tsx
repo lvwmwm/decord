@@ -1,7 +1,7 @@
 // Module ID: 9402
 // Function ID: 9403
 // Name: ChannelPermissionsUtils
-// Dependencies: [5253, 5268, 5306, 5311, 1392, 8189, 1071, 5309, 1114, 1083, 11, 5598, 1258, 5335, 9403, 2126, 6013, 2]
+// Dependencies: [5253, 5268, 5306, 5311, 1392, 8189, 1071, 5309, 1114, 1083, 11, 5599, 1258, 5335, 9403, 2126, 6014, 2]
 // Exports: canCreatePrivateChannel, extractPermissionOverwrites, flipEveryonePermission, getAllExistingRolesWithPermission, getExistingMembers, getExistingMembersRows, getExistingRoles, getExistingRolesRowWithPermissionDisabled, getExistingRolesRows, getMembersRows, getNoRolesRow, getPrivateChannelHintText, getRemoveTooltipHint, getRolesRows, getRolesRowsWithPermissionDisabled, getRowTypeLabel, grantUserChannelAccess, isEveryoneRoleId, isPrivateGuildChannel, isPrivateTextChannel, toggleChannelEveryonePermission
 
 // Module 9402 (ChannelPermissionsUtils)
@@ -13,8 +13,8 @@ import ChannelRecord from "ChannelRecord" /* 5253 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
 import GuildRoleUtils from "GuildRoleUtils" /* 5309 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import ChannelUtils from "ChannelUtils" /* 6013 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import ChannelUtils from "ChannelUtils" /* 6014 */;
 import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8189 */;
 import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 9403 */;
 import GuildRoleRecord from "GuildRoleRecord" /* 5306 */;

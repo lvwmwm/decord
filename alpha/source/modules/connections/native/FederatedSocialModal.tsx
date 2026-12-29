@@ -1,11 +1,11 @@
 // Module ID: 8155
 // Function ID: 8156
 // Name: FederatedSocialModal
-// Dependencies: [5, 32, 19, 21, 5398, 7643, 1114, 7857, 6113, 8156, 7790, 5925, 7134, 1189, 5939, 7050, 7534, 2]
+// Dependencies: [5, 32, 19, 21, 5398, 7644, 1114, 7858, 6114, 8156, 7791, 5926, 7135, 1189, 5940, 7051, 7535, 2]
 // Exports: default
 
 // Module 8155 (FederatedSocialModal)
-import PlatformsDefault from "Platforms" /* 7643 */;
+import PlatformsDefault from "Platforms" /* 7644 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

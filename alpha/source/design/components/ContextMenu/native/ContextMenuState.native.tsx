@@ -1,14 +1,14 @@
 // Module ID: 10253
 // Function ID: 10254
 // Name: ContextMenuState
-// Dependencies: [19, 5836, 560, 1266, 1715, 1662, 2]
+// Dependencies: [19, 5837, 560, 1266, 1715, 1662, 2]
 // Exports: hideContextMenu, resetContextMenuState, showContextMenu, updateContextMenuState, useActiveContextMenu, useContextMenuState, useIsContextMenuActive
 
 // Module 10253 (ContextMenuState)
 import react_native from "react-native" /* 1266 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
 import react from "react" /* 19 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;

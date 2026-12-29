@@ -1,10 +1,10 @@
-// Module ID: 14405
-// Function ID: 14406
+// Module ID: 14469
+// Function ID: 14470
 // Name: BadgeUtils
 // Dependencies: [8982, 8983, 1114, 9099, 2162, 2]
 // Exports: findTier, getAlwaysVisibleCopy, getBadgeUnlockLabel, getDirectoryBadges, getDisplayTier, getLegacyDescriptionByBadgeId, getLegacyIconUrlByBadgeId, getProfileBadgeLabel, getTierRowSubtitle, groupCustomizableBadges, isPersonalizationGatedBadge
 
-// Module 14405 (BadgeUtils)
+// Module 14469 (BadgeUtils)
 import intl2 from "intl" /* 1114 */;
 import Constants from "Constants" /* 8982 */;
 import BadgeId from "BadgeId" /* 8983 */;

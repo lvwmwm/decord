@@ -1,15 +1,15 @@
-// Module ID: 14384
-// Function ID: 14385
+// Module ID: 14448
+// Function ID: 14449
 // Name: GiftingPostPurchaseSection
-// Dependencies: [19, 17, 21, 5398, 575, 14043, 10705, 6143, 5925, 14210, 14385, 13430, 1662, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 14111, 10705, 6144, 5926, 14278, 14449, 13500, 1662, 2]
 // Exports: default
 
-// Module 14384 (GiftingPostPurchaseSection)
+// Module 14448 (GiftingPostPurchaseSection)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ClockIcon2 from "ClockIcon" /* 6143 */;
-import ProgressCircleDefault from "ProgressCircle" /* 14043 */;
-import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 14210 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ClockIcon2 from "ClockIcon" /* 6144 */;
+import ProgressCircleDefault from "ProgressCircle" /* 14111 */;
+import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 14278 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -121,7 +121,7 @@ export default function GiftingPostPurchaseSection(id) {
   let tmp14Result = null != subtitle;
   if (tmp14Result) {
     const obj3 = { variant: "body-sm/medium", color: "text-muted", children: subtitle };
-    tmp14Result = tmp14(tmp15(5925).Text, obj3);
+    tmp14Result = tmp14(tmp15(5926).Text, obj3);
   }
   items2[1] = tmp14Result;
   let tmp14Result5 = null != timeRemaining;
@@ -135,9 +135,9 @@ export default function GiftingPostPurchaseSection(id) {
   if (tmp14Result6) {
     let ChevronSmallDownIcon;
     if (isExpanded) {
-      ChevronSmallDownIcon = tmp15(14385).ChevronSmallUpIcon;
+      ChevronSmallDownIcon = tmp15(14449).ChevronSmallUpIcon;
     } else {
-      ChevronSmallDownIcon = tmp15(13430).ChevronSmallDownIcon;
+      ChevronSmallDownIcon = tmp15(13500).ChevronSmallDownIcon;
     }
     const obj5 = { color: nativeDefault.colors.ICON_SUBTLE };
     tmp14Result6 = tmp14(ChevronSmallDownIcon, obj5);

@@ -1,10 +1,10 @@
-// Module ID: 6836
-// Function ID: 6837
+// Module ID: 6837
+// Function ID: 6838
 // Name: SpellcheckExperiment
 // Dependencies: [1456, 2]
 // Exports: isElectronMultilangSpellcheckEnabled
 
-// Module 6836 (SpellcheckExperiment)
+// Module 6837 (SpellcheckExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

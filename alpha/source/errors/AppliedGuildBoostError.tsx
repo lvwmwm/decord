@@ -1,9 +1,9 @@
-// Module ID: 6085
-// Function ID: 6086
+// Module ID: 6086
+// Function ID: 6087
 // Name: AppliedGuildBoostError
 // Dependencies: [5222, 5223, 1088, 1114, 2]
 
-// Module 6085 (AppliedGuildBoostError)
+// Module 6086 (AppliedGuildBoostError)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl from "intl" /* 1114 */;
 import DateUtils from "DateUtils" /* 5223 */;

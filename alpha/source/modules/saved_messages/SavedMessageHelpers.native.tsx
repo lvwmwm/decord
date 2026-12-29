@@ -1,14 +1,14 @@
-// Module ID: 12046
-// Function ID: 12047
+// Module ID: 12045
+// Function ID: 12046
 // Name: SavedMessageHelpers
-// Dependencies: [5, 12040, 1071, 12047, 12043, 5832, 1114, 12035, 12036, 6116, 6143, 12048, 5407, 1383, 2]
+// Dependencies: [5, 12039, 1071, 12046, 12042, 5833, 1114, 12034, 12035, 6117, 6144, 12047, 5407, 1383, 2]
 // Exports: addOrUpdateSavedMessage, removeSavedMessage
 
-// Module 12046 (SavedMessageHelpers)
+// Module 12045 (SavedMessageHelpers)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 12040 */;
-import SavedMessagesConstants from "SavedMessagesConstants" /* 12047 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 12039 */;
+import SavedMessagesConstants from "SavedMessagesConstants" /* 12046 */;
 import size from "module_2" /* 2 */;
 
 let text;
@@ -57,7 +57,7 @@ let obj = function _addOrUpdateSavedMessage() {
               BookmarkIcon = undefined;
               text = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === text) {
             if (arg0 === 1) {
@@ -235,7 +235,7 @@ obj = function _removeSavedMessage() {
             ClockIcon = undefined;
             text = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp4) {
           if (arg0 === 1) {

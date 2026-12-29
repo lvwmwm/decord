@@ -1,12 +1,12 @@
 // Module ID: 8068
 // Function ID: 8069
 // Name: conjureModelSettingsConnection
-// Dependencies: [572, 7995, 2]
+// Dependencies: [572, 7996, 2]
 // Exports: sendModelSettings
 
 // Module 8068 (conjureModelSettingsConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7995 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7996 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

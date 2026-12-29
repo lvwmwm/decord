@@ -1,20 +1,20 @@
-// Module ID: 19579
-// Function ID: 19580
+// Module ID: 19611
+// Function ID: 19612
 // Name: ConjurePublishSheet
-// Dependencies: [19, 17, 2174, 8029, 5552, 21, 5398, 575, 5834, 19578, 11075, 504, 9069, 8028, 7821, 19580, 12858, 5919, 1114, 4499, 7876, 5925, 7790, 5939, 19586, 6873, 1189, 2]
+// Dependencies: [19, 17, 2174, 8029, 5552, 21, 5398, 575, 5835, 19610, 11075, 504, 9069, 8028, 7822, 19612, 12931, 5920, 1114, 4499, 7877, 5926, 7791, 5940, 19618, 6874, 1189, 2]
 // Exports: default
 
-// Module 19579 (ConjurePublishSheet)
+// Module 19611 (ConjurePublishSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import GuildIcon from "GuildIcon" /* 6873 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import GuildIcon from "GuildIcon" /* 6874 */;
 import conjureAppInServer from "conjureAppInServer" /* 8028 */;
 import useConjurePublishActionDefault from "useConjurePublishAction" /* 11075 */;
-import showConjurePublishSheet from "showConjurePublishSheet" /* 19578 */;
+import showConjurePublishSheet from "showConjurePublishSheet" /* 19610 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import UserProfileStore from "UserProfileStore" /* 8029 */;
@@ -67,24 +67,24 @@ function PublishSheetBody(project) {
     const obj = conjureAppInServer;
     return obj.readConjureBotInGuild(project, publish.guildId);
   }, items1);
-  const context = react.useContext(tmp(7821));
+  const context = react.useContext(tmp(7822));
   let transitionState;
   if (context != null) {
     transitionState = context.transitionState;
   }
   let tmp11 = null == transitionState;
-  const tmpResult = publish(19580);
+  const tmpResult = publish(19612);
   if (!tmp11) {
     tmp11 = "visible" === transitionState;
   }
   const obj2 = { open: tmp11, close: hidePublishSheet, placesViewsAsFirstPublish: tmp6Result.conjurePlacesViewsAsFirstPublish(project.install_scope, publish.status, stateFromStores) };
-  tmp6Result = project(12858);
+  tmp6Result = project(12931);
   ({ review, saveError, disabled, handlePublish, onConjureIcon } = tmpResult(project, publish, entryPoint, obj2));
   tmpResult(project, publish, entryPoint, obj2);
   if (saveError == null) {
     saveError = publish.failure;
   }
-  publish(5919)(() => true, review.saving);
+  publish(5920)(() => true, review.saving);
   const reason = review.reason;
   const intl = tmp6(1114).intl;
   const string = intl.string;
@@ -96,24 +96,24 @@ function PublishSheetBody(project) {
   const obj3 = { startExpanded: review.editable, keyboardShouldPersistTaps: "handled", dismissAccessibilityLabel: string(NEPcoi), footer: closure_9(View, obj4), children: closure_8(View, obj9) };
   let tmp15Result = null;
   obj4 = { style: tmp4Result.footer, ref, onLayout, children: items2 };
-  const ActionSheet = tmp6(7876).ActionSheet;
+  const ActionSheet = tmp6(7877).ActionSheet;
   if (null != saveError) {
     const obj5 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", style: tmp4Result.footerError, children: saveError };
-    tmp15Result = tmp15(tmp6(5925).Text, obj5);
+    tmp15Result = tmp15(tmp6(5926).Text, obj5);
   }
   items2 = [tmp15Result, ];
   let tmp15Result2 = null;
   const obj6 = { bottom: true, style: tmp4Result.footerBody, children: items3 };
-  const SafeAreaPaddingView = tmp6(7790).SafeAreaPaddingView;
+  const SafeAreaPaddingView = tmp6(7791).SafeAreaPaddingView;
   if (null != review.destination) {
     const obj7 = { destination: review.destination };
     tmp15Result2 = tmp15(PublishDestination, obj7);
   }
   items3 = [tmp15Result2, ];
   const obj8 = { variant: "primary", size: "md", text: publish.label, disabled, loading: review.saving, onPress: handlePublish };
-  items3[1] = closure_8(project(5939).Button, obj8);
+  items3[1] = closure_8(project(5940).Button, obj8);
   items2[1] = closure_9(SafeAreaPaddingView, obj6);
-  obj9 = { style: tmp4Result.content, children: closure_8(publish(19586), { review, onConjureIcon }) };
+  obj9 = { style: tmp4Result.content, children: closure_8(publish(19618), { review, onConjureIcon }) };
   return closure_8(ActionSheet, obj3);
 }
 function PublishDestination(destination) {
@@ -149,9 +149,9 @@ function PublishDestination(destination) {
   items = [tmp11, ];
   const obj4 = { style: tmp.destinationText, children: items1 };
   const obj5 = { variant: "body-xs/normal", color: "text-subtle", children: intl2.string(_modDef4499.XHjO6t) };
-  const Text = tmp8(5925).Text;
+  const Text = tmp8(5926).Text;
   intl2 = tmp8(1114).intl;
-  items1 = [tmp10(Text, obj5), tmp10(tmp8(5925).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name })];
+  items1 = [tmp10(Text, obj5), tmp10(tmp8(5926).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name })];
   items[1] = React4(View, obj4);
   return React4(View, obj);
 }

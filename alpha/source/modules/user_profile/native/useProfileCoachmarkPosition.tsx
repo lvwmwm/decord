@@ -1,10 +1,10 @@
-// Module ID: 20143
-// Function ID: 20144
+// Module ID: 20168
+// Function ID: 20169
 // Name: useProfileCoachmarkPosition
 // Dependencies: [32, 19, 575, 1503, 1637, 9829, 2]
 // Exports: default
 
-// Module 20143 (useProfileCoachmarkPosition)
+// Module 20168 (useProfileCoachmarkPosition)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;

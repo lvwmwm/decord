@@ -1,12 +1,12 @@
-// Module ID: 16253
-// Function ID: 16254
+// Module ID: 16303
+// Function ID: 16304
 // Name: useCardGridLayout
-// Dependencies: [7887, 1503, 2]
+// Dependencies: [7888, 1503, 2]
 // Exports: default
 
-// Module 16253 (useCardGridLayout)
+// Module 16303 (useCardGridLayout)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
-import Constants from "Constants" /* 7887 */;
+import Constants from "Constants" /* 7888 */;
 import size from "module_2" /* 2 */;
 
 const PROFILE_SIDE_PADDING = Constants.PROFILE_SIDE_PADDING;

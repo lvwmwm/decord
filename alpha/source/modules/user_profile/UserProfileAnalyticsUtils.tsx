@@ -1,7 +1,7 @@
 // Module ID: 9097
 // Function ID: 9098
 // Name: UserProfileAnalyticsUtils
-// Dependencies: [9098, 7774, 8819, 5986, 5311, 5786, 5340, 1392, 8029, 8982, 1071, 1082, 1419, 5787, 9001, 1259, 5785, 9104, 2]
+// Dependencies: [9098, 7775, 8819, 5987, 5311, 5787, 5340, 1392, 8029, 8982, 1071, 1082, 1419, 5788, 9001, 1259, 5786, 9104, 2]
 // Exports: getActivityType, getTrackUserRelationshipProperties, getUserStatus, maybeTrackUserProfileUiViewed, trackDmProfileToggled, trackUserProfileActivityAction, trackUserProfileActivityJoined, trackUserProfileBadgeAction, trackUserProfileEditAction, trackUserProfileEditSaved, trackUserProfileWishlistAction
 
 // Module 9097 (UserProfileAnalyticsUtils)
@@ -9,17 +9,17 @@ import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
-import ActivityTypes from "ActivityTypes" /* 5787 */;
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7774 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
+import ActivityTypes from "ActivityTypes" /* 5788 */;
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7775 */;
 import Constants3 from "Constants" /* 8982 */;
 import useDisplayProfile from "useDisplayProfile" /* 9001 */;
 import UserProfilePerformanceAnalyticsExperiment from "UserProfilePerformanceAnalyticsExperiment" /* 9104 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9098 */;
 import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8819 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import UserProfileStore from "UserProfileStore" /* 8029 */;
@@ -492,8 +492,8 @@ export function trackUserProfileActivityJoined(userId) {
       if ("VOICE" !== activityType) {
         const _Object = Object;
         const _Object2 = Object;
-        const keys = Object.keys(tmp3(5787).ActivityTypes);
-        const values = Object.values(tmp3(5787).ActivityTypes);
+        const keys = Object.keys(tmp3(5788).ActivityTypes);
+        const values = Object.values(tmp3(5788).ActivityTypes);
         str2 = keys[values.indexOf(values, activityType)];
       }
       tmp11 = str2;
@@ -560,7 +560,7 @@ export function trackUserProfileActivityAction(userId) {
   }
   const merged3 = Object.assign(obj4);
   if (null != stream) {
-    type = tmp3(5787).ActivityTypes.STREAMING;
+    type = tmp3(5788).ActivityTypes.STREAMING;
   } else if (activity != null) {
     type = activity.type;
   }
@@ -570,8 +570,8 @@ export function trackUserProfileActivityAction(userId) {
     if ("VOICE" !== type) {
       const _Object = Object;
       const _Object2 = Object;
-      const keys = Object.keys(tmp3(5787).ActivityTypes);
-      const values = Object.values(tmp3(5787).ActivityTypes);
+      const keys = Object.keys(tmp3(5788).ActivityTypes);
+      const values = Object.values(tmp3(5788).ActivityTypes);
       str = keys[values.indexOf(values, type)];
     }
     tmp11 = str;

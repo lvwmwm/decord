@@ -1,10 +1,10 @@
-// Module ID: 12156
-// Function ID: 12157
+// Module ID: 12234
+// Function ID: 12235
 // Name: useIsChannelFullyOpen
-// Dependencies: [32, 19, 12151, 1662, 1715, 2]
+// Dependencies: [32, 19, 12150, 1662, 1715, 2]
 // Exports: default
 
-// Module 12156 (useIsChannelFullyOpen)
+// Module 12234 (useIsChannelFullyOpen)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -12,13 +12,13 @@ import size from "module_2" /* 2 */;
 let tmp2;
 let items = [{ code: "(function getIsChannelFullyOpen_useIsChannelFullyOpenTsx1({isInMainTabs:isInMainTabs,isNavigatorPanelsBesideChannelList:isNavigatorPanelsBesideChannelList,translateX:translateX}){return!isInMainTabs||isNavigatorPanelsBesideChannelList||translateX.get()===0;})" }];
 [tmp2] = items;
-function getIsChannelFullyOpen(react) {
+function getIsChannelFullyOpen(sharedValue2) {
   let isInMainTabs;
   let translateX;
-  ({ isInMainTabs, translateX } = react);
+  ({ isInMainTabs, translateX } = sharedValue2);
   let isNavigatorPanelsBesideChannelList = !isInMainTabs;
   if (isInMainTabs) {
-    isNavigatorPanelsBesideChannelList = react.isNavigatorPanelsBesideChannelList;
+    isNavigatorPanelsBesideChannelList = sharedValue2.isNavigatorPanelsBesideChannelList;
   }
   if (!isNavigatorPanelsBesideChannelList) {
     isNavigatorPanelsBesideChannelList = 0 === translateX.get();

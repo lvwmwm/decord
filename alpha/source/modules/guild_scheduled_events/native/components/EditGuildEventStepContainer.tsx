@@ -1,7 +1,7 @@
 // Module ID: 9362
 // Function ID: 9363
 // Name: EditGuildEventStepContainer
-// Dependencies: [19, 17, 21, 5398, 575, 9069, 7518, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 9069, 7519, 2]
 // Exports: default
 
 // Module 9362 (EditGuildEventStepContainer)
@@ -20,7 +20,7 @@ let hasOwnProperty;
 let obj2;
 let rect;
 let tmp2;
-const useSafeAreaInsetsKeyboardAwareDefault = tmp2(7518);
+const useSafeAreaInsetsKeyboardAwareDefault = tmp2(7519);
 ({ View: c2, ScrollView: c3 } = react_native);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let createStyles = createStyles_mod;

@@ -1,18 +1,18 @@
-// Module ID: 19988
-// Function ID: 19989
+// Module ID: 20013
+// Function ID: 20014
 // Name: SearchMediaImage
-// Dependencies: [32, 19, 17, 5250, 8482, 1071, 21, 5398, 6214, 5405, 8852, 11950, 6971, 5911, 504, 9118, 1502, 12952, 1383, 6121, 1114, 9722, 11442, 1410, 6096, 9112, 9652, 11475, 2]
+// Dependencies: [32, 19, 17, 5250, 8482, 1071, 21, 5398, 6215, 5405, 8852, 11949, 6972, 5912, 504, 9118, 1502, 13024, 1383, 6122, 1114, 9722, 11441, 1410, 6097, 9112, 9652, 11474, 2]
 // Exports: SearchAttachmentMediaImage, SearchComponentMediaImage, SearchEmbedMediaImage, SearchFileMediaImage, SearchSoundMediaImage
 
-// Module 19988 (SearchMediaImage)
+// Module 20013 (SearchMediaImage)
 import Constants from "Constants" /* 1071 */;
-import ImageWarningIcon from "ImageWarningIcon" /* 6971 */;
+import ImageWarningIcon from "ImageWarningIcon" /* 6972 */;
 import ObscureMediaModels from "ObscureMediaModels" /* 8852 */;
 import MediaSourceUtil from "MediaSourceUtil" /* 9112 */;
 import CirclePlayIcon from "CirclePlayIcon" /* 9652 */;
-import AttachmentPreview from "AttachmentPreview" /* 11475 */;
-import generated_SpoilerIcon from "generated/SpoilerIcon" /* 11950 */;
-import MessageAttachmentUtils from "MessageAttachmentUtils" /* 12952 */;
+import AttachmentPreview from "AttachmentPreview" /* 11474 */;
+import generated_SpoilerIcon from "generated/SpoilerIcon" /* 11949 */;
+import MessageAttachmentUtils from "MessageAttachmentUtils" /* 13024 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -194,7 +194,7 @@ export function SearchAttachmentMediaImage(attachment) {
   const authorId = attachment.authorId;
   const merged = Object.assign(attachment, Object.assign({ attachment: 0, channelId: 0, authorId: 0 }));
   dependencyMap = undefined;
-  let obj = attachment(11442);
+  let obj = attachment(11441);
   const enabledHarmTypesBitmaskForChannelAndAuthorId = obj.useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, authorId);
   let num = attachment.flags;
   const hasFlag = attachment(1410).hasFlag;
@@ -204,7 +204,7 @@ export function SearchAttachmentMediaImage(attachment) {
   }
   let hasFlagResult = hasFlag(num, MessageAttachmentFlags.IS_SPOILER);
   if (!hasFlagResult) {
-    const tmp2Result = attachment(6096);
+    const tmp2Result = attachment(6097);
     hasFlagResult = tmp2Result.isChannelSpoilerGated(ChannelStore.getChannel(channelId));
   }
   dependencyMap = hasFlagResult;
@@ -227,9 +227,9 @@ export function SearchEmbedMediaImage(embed) {
   const authorId = embed.authorId;
   const merged = Object.assign(embed, Object.assign({ embed: 0, sources: 0, messageId: 0, channelId: 0, authorId: 0 }));
   let tmp2 = embed;
-  let obj = embed(11442);
+  let obj = embed(11441);
   let closure_3 = obj.useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, authorId);
-  const obj2 = embed(6096);
+  const obj2 = embed(6097);
   let closure_4 = obj2.useIsChannelSpoilerGated(ChannelStore.getChannel(channelId));
   const items = [SearchMessageStore];
   let video = embed.thumbnail;
@@ -249,8 +249,8 @@ export function SearchEmbedMediaImage(embed) {
       if (flag2 == null) {
         flag2 = false;
       }
-      const getObscureReasonForEmbed = tmp2(12952).getObscureReasonForEmbed;
-      const tmp2Result = tmp2(12952);
+      const getObscureReasonForEmbed = tmp2(13024).getObscureReasonForEmbed;
+      const tmp2Result = tmp2(13024);
       if (!flag2) {
         flag2 = closure_4;
       }

@@ -1,26 +1,26 @@
-// Module ID: 20722
-// Function ID: 20723
+// Module ID: 20745
+// Function ID: 20746
 // Name: ConjureTurnNotificationManager
-// Dependencies: [8519, 1234, 11366, 5302, 5767, 7973, 7985, 5552, 1071, 5256, 7785, 8072, 5226, 7993, 11391, 7905, 19617, 2]
+// Dependencies: [8519, 1234, 11365, 5302, 5768, 7974, 7986, 5552, 1071, 5256, 7786, 8072, 5226, 7994, 11390, 7906, 19651, 2]
 
-// Module 20722 (ConjureTurnNotificationManager)
+// Module 20745 (ConjureTurnNotificationManager)
 import UserSettings from "UserSettings" /* 5226 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
-import ConjureUtils from "ConjureUtils" /* 7905 */;
-import conjureProjectMute from "conjureProjectMute" /* 7993 */;
+import ConjureUtils from "ConjureUtils" /* 7906 */;
+import conjureProjectMute from "conjureProjectMute" /* 7994 */;
 import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8072 */;
-import SoundUtils from "SoundUtils" /* 11391 */;
-import conjureMentions from "conjureMentions" /* 19617 */;
+import SoundUtils from "SoundUtils" /* 11390 */;
+import conjureMentions from "conjureMentions" /* 19651 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8519 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 11366 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 11365 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7973 */;
-import ConjurePagesStore from "ConjurePagesStore" /* 7985 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7974 */;
+import ConjurePagesStore from "ConjurePagesStore" /* 7986 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 
 let closure_12;

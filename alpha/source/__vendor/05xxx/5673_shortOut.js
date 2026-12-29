@@ -1,26 +1,11 @@
 // Module ID: 5673
 // Function ID: 5674
 // Name: shortOut
-// Dependencies: []
+// Dependencies: [5674, 5675]
 
 // Module 5673 (shortOut)
+import _mod5675 from "module_5675" /* 5675 */;
+import shortOut from "shortOut" /* 5674 */;
 
-export default function shortOut(arg0) {
-  let closure_0 = arg0;
-  let c1 = 0;
-  let closure_2 = 0;
-  return function() {
-    const tmp = now();
-    closure_2 = tmp;
-    if (0 < 16 - (tmp - closure_2)) {
-      const sum = c1 + 1;
-      c1 = sum;
-      if (800 <= sum) {
-        return arguments[0];
-      }
-    } else {
-      c1 = 0;
-    }
-    return closure_0(...arguments);
-  };
-};
+
+export default shortOut(_mod5675);

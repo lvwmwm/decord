@@ -1,11 +1,11 @@
-// Module ID: 7865
-// Function ID: 7866
+// Module ID: 7866
+// Function ID: 7867
 // Name: useRoleGradient
-// Dependencies: [6899, 2]
+// Dependencies: [6900, 2]
 // Exports: getFeatureCheckedRoleColorStrings, useFeatureCheckedRoleColorStrings, useFeatureCheckedRoleColorStringsForRole
 
-// Module 7865 (useRoleGradient)
-import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6899 */;
+// Module 7866 (useRoleGradient)
+import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6900 */;
 import size from "module_2" /* 2 */;
 
 const useHasEnhancedRoleColorsDefault = useHasEnhancedRoleColors;

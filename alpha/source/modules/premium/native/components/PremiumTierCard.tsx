@@ -1,19 +1,19 @@
-// Module ID: 14663
-// Function ID: 14664
+// Module ID: 14727
+// Function ID: 14728
 // Name: PremiumTierCard
-// Dependencies: [19, 17, 1394, 6207, 21, 5398, 575, 5952, 1091, 6121, 2183, 14664, 14665, 8815, 10357, 10356, 7024, 2]
+// Dependencies: [19, 17, 1394, 6208, 21, 5398, 575, 5953, 1091, 6122, 2183, 14728, 14729, 8815, 10357, 10356, 7025, 2]
 // Exports: default
 
-// Module 14663 (PremiumTierCard)
+// Module 14727 (PremiumTierCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import ColorConstants from "ColorConstants" /* 6207 */;
-import Card_Card from "Card/Card" /* 7024 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import ColorConstants from "ColorConstants" /* 6208 */;
+import Card_Card from "Card/Card" /* 7025 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -60,9 +60,9 @@ export default function _default(premiumType) {
     textLogoTier2 = tmp.textLogoTier2;
   }
   if (PremiumTypes.TIER_0 === premiumType) {
-    tmp5Result = tmp5(14664);
+    tmp5Result = tmp5(14728);
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tmp5Result = tmp5(14665);
+    tmp5Result = tmp5(14729);
   } else if (PremiumTypes.TIER_2 === premiumType) {
     tmp5Result = tmp5(8815);
   }

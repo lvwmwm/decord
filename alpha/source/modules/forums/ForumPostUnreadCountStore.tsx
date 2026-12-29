@@ -1,13 +1,13 @@
 // Module ID: 9319
 // Function ID: 9320
 // Name: ForumPostUnreadCountStore
-// Dependencies: [6330, 5250, 5577, 504, 38, 572, 2]
+// Dependencies: [6331, 5250, 5577, 504, 38, 572, 2]
 
 // Module 9319 (ForumPostUnreadCountStore)
 import _modDef38 from "module_38" /* 38 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6330 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6331 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import size from "module_2" /* 2 */;

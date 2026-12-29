@@ -1,18 +1,18 @@
-// Module ID: 13802
-// Function ID: 13803
+// Module ID: 13870
+// Function ID: 13871
 // Name: BaseChannelItem
-// Dependencies: [19, 17, 5962, 6266, 21, 5398, 575, 5925, 1363, 1189, 13803, 9365, 13804, 2]
+// Dependencies: [19, 17, 5963, 6267, 21, 5398, 575, 5926, 1363, 1189, 13871, 9365, 13872, 2]
 // Exports: BaseChannelIcon, BaseChannelName, default, getChannelSubtitleTextProps, useChannelNameTextProps
 
-// Module 13802 (BaseChannelItem)
+// Module 13870 (BaseChannelItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ReadStateConstants from "ReadStateConstants" /* 6266 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ReadStateConstants from "ReadStateConstants" /* 6267 */;
 import react from "react" /* 19 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5962 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5963 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -120,7 +120,7 @@ export default function BaseChannelItem(mode) {
   if (!hideIcon) {
     const obj2 = { style: tmp2.unreadIndicator, unread, resolvedUnreadSetting: ALL_MESSAGES };
     const tmp6 = closure_8;
-    const tmp9 = hideIcon(13803);
+    const tmp9 = hideIcon(13871);
     if (mode === obj.UNREAD_LESS_IMPORTANT) {
       ALL_MESSAGES = UnreadSetting.ONLY_MENTIONS;
     } else {
@@ -131,7 +131,7 @@ export default function BaseChannelItem(mode) {
   items1 = [tmp6Result, !hideIcon && icon, name, channelInfo];
   const tmp3Result = closure_9(tmp4, obj);
   if (flag) {
-    AnimatedPressableHighlight = hideIcon(13804);
+    AnimatedPressableHighlight = hideIcon(13872);
   } else {
     AnimatedPressableHighlight = mode(9365).AnimatedPressableHighlight;
   }

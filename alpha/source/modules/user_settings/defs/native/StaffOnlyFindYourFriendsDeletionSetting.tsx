@@ -1,23 +1,23 @@
-// Module ID: 17368
-// Function ID: 17369
+// Module ID: 17416
+// Function ID: 17417
 // Name: StaffOnlyFindYourFriendsDeletionSetting
-// Dependencies: [5, 17, 8661, 21, 1261, 1266, 5314, 14132, 1342, 6116, 12315, 14437, 2]
+// Dependencies: [5, 17, 8661, 21, 1261, 1266, 5314, 14200, 1342, 6117, 12393, 14501, 2]
 
-// Module 17368 (StaffOnlyFindYourFriendsDeletionSetting)
+// Module 17416 (StaffOnlyFindYourFriendsDeletionSetting)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _slicedToArray from "_slicedToArray" /* 5314 */;
 import SettingsConstants from "SettingsConstants" /* 8661 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14437 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14501 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_1261 from "module_1261" /* 1261 */;
-import SettingBuilders from "SettingBuilders" /* 12315 */;
+import SettingBuilders from "SettingBuilders" /* 12393 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, c4, c5, closure_2;
 
-const f115681 = (isLoading) => isLoading.isLoading;
+const f115949 = (isLoading) => isLoading.isLoading;
 function setFindYourFriendsDeletionIsLoading(isLoading) {
   let state;
   _require = isLoading;
@@ -131,7 +131,7 @@ obj = {
   },
   parent: MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useIsDisabled: function useIsFindYourFriendsDeletionDisabled() {
-    return closure_6(f115681, _slicedToArray.shallow);
+    return closure_6(f115949, _slicedToArray.shallow);
   },
   onPress: function onFindYourFriendsDeletionPress() {
     return obj(...arguments);
@@ -139,7 +139,7 @@ obj = {
   usePredicate: useIsStaffOrDeveloperSettingPredicate.useStaffOrDeveloperSettingPredicate,
   useTrailing: function useIsFindYourFriendsDeletionTrailing() {
     let tmp = null;
-    if (closure_6(f115681, _slicedToArray.shallow)) {
+    if (closure_6(f115949, _slicedToArray.shallow)) {
       tmp = <ActivityIndicator />;
     }
     return tmp;

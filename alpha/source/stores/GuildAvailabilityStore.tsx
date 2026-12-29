@@ -1,9 +1,9 @@
-// Module ID: 6264
-// Function ID: 6265
+// Module ID: 6265
+// Function ID: 6266
 // Name: GuildAvailabilityStore
 // Dependencies: [5262, 3, 504, 572, 2]
 
-// Module 6264 (GuildAvailabilityStore)
+// Module 6265 (GuildAvailabilityStore)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

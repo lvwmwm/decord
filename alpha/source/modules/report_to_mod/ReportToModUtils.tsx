@@ -1,24 +1,24 @@
-// Module ID: 11508
-// Function ID: 11509
+// Module ID: 11507
+// Function ID: 11508
 // Name: ReportToModUtils
-// Dependencies: [8454, 5250, 5262, 6333, 1392, 11509, 11510, 7942, 10001, 7940, 1083, 5335, 8855, 8848, 8851, 11511, 2]
+// Dependencies: [8454, 5250, 5262, 6334, 1392, 11508, 11509, 7943, 10001, 7941, 1083, 5335, 8855, 8848, 8851, 11510, 2]
 // Exports: canAccessReportsChannel, canReportMessageToMods, getReportToModChannelId, isModeratorReportChannel, isModeratorReportChannelId, isModeratorReportMessage, isModeratorReportOrPostChannel, isModeratorReportOrPostChannelId, isModeratorReportPostChannel, isModeratorReportPostChannelId, isModeratorReportThreadStarterMessage, isSafeToTransitionToReportForCurrentUser, isUserAuthorOfReportedMessage, sortedModeratorReportTags
 
-// Module 11508 (ReportToModUtils)
+// Module 11507 (ReportToModUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
-import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7940 */;
-import getGuildModeratorReportingEnabledDefault from "getGuildModeratorReportingEnabled" /* 7942 */;
+import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7941 */;
+import getGuildModeratorReportingEnabledDefault from "getGuildModeratorReportingEnabled" /* 7943 */;
 import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8848 */;
 import SelfModUtils from "SelfModUtils" /* 8855 */;
 import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 10001 */;
-import ReportToModConstants from "ReportToModConstants" /* 11509 */;
-import ReportUtils from "ReportUtils" /* 11510 */;
-import ForumChannelTypes from "ForumChannelTypes" /* 11511 */;
+import ReportToModConstants from "ReportToModConstants" /* 11508 */;
+import ReportUtils from "ReportUtils" /* 11509 */;
+import ForumChannelTypes from "ForumChannelTypes" /* 11510 */;
 import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8454 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import MessageStore from "MessageStore" /* 6333 */;
+import MessageStore from "MessageStore" /* 6334 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 

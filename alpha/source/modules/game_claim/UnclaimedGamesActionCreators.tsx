@@ -1,16 +1,16 @@
-// Module ID: 18942
-// Function ID: 18943
+// Module ID: 18956
+// Function ID: 18957
 // Name: UnclaimedGamesActionCreators
-// Dependencies: [5, 18943, 1071, 1289, 572, 504, 1088, 559, 2]
+// Dependencies: [5, 18957, 1071, 1289, 572, 504, 1088, 559, 2]
 // Exports: useHasUnclaimedGames, useUnclaimedGameIdsForGuild
 
-// Module 18942 (UnclaimedGamesActionCreators)
+// Module 18956 (UnclaimedGamesActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UnclaimedGamesStore from "UnclaimedGamesStore" /* 18943 */;
+import UnclaimedGamesStore from "UnclaimedGamesStore" /* 18957 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 

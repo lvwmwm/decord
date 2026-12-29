@@ -1,13 +1,13 @@
-// Module ID: 17700
-// Function ID: 17701
+// Module ID: 12211
+// Function ID: 12212
 // Name: QuestDockDismissalToast
-// Dependencies: [6116, 1114, 6138, 2]
+// Dependencies: [6117, 1114, 6139, 2]
 // Exports: displayQuestDismissalToast
 
-// Module 17700 (QuestDockDismissalToast)
+// Module 12211 (QuestDockDismissalToast)
 import intl2 from "intl" /* 1114 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6139 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/native/QuestDockDismissalToast.tsx");

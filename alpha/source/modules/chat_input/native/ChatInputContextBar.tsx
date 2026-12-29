@@ -1,15 +1,15 @@
-// Module ID: 13854
-// Function ID: 13855
+// Module ID: 13922
+// Function ID: 13923
 // Name: ChatInputContextBar
-// Dependencies: [19, 17, 5399, 8452, 1392, 1071, 21, 1189, 5398, 575, 5916, 5925, 1114, 7031, 7486, 504, 5432, 6712, 9568, 8648, 13855, 5537, 1662, 5951, 1715, 12567, 1259, 12566, 1100, 6711, 13856, 8477, 10242, 10244, 2]
+// Dependencies: [19, 17, 5399, 8452, 1392, 1071, 21, 1189, 5398, 575, 5917, 5926, 1114, 7032, 7487, 504, 5432, 6713, 9568, 8648, 13923, 5537, 1662, 5952, 1715, 12643, 1259, 12642, 1100, 6712, 13924, 8477, 10242, 10244, 2]
 
-// Module 13854 (ChatInputContextBar)
+// Module 13922 (ChatInputContextBar)
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import useToken from "useToken" /* 5916 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import Pressables from "Pressables" /* 7031 */;
+import useToken from "useToken" /* 5917 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import Pressables from "Pressables" /* 7032 */;
 import DraftStore2 from "DraftStore" /* 8452 */;
 import DraftActionCreatorsDefault from "DraftActionCreators" /* 8477 */;
 import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 10242 */;
@@ -34,7 +34,7 @@ let hasOwnProperty;
 let map1;
 let tmp4;
 let unpackModuleId;
-const AssetRegistryDefault = tmp4(7486);
+const AssetRegistryDefault = tmp4(7487);
 function ChatInputReplyBarNoAuthor(onCancelReplying) {
   let Icon;
   let PressableOpacity;

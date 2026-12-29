@@ -1,12 +1,12 @@
-// Module ID: 12522
-// Function ID: 12523
+// Module ID: 12598
+// Function ID: 12599
 // Name: transitionToStream
-// Dependencies: [5250, 5834, 5973, 9326, 2]
+// Dependencies: [5250, 5835, 5974, 9326, 2]
 // Exports: default
 
-// Module 12522 (transitionToStream)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+// Module 12598 (transitionToStream)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9326 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;

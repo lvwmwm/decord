@@ -1,22 +1,22 @@
-// Module ID: 14756
-// Function ID: 14757
+// Module ID: 14819
+// Function ID: 14820
 // Name: PostMessageTransport
-// Dependencies: [32, 5, 5249, 5579, 6083, 1071, 5580, 1088, 14757, 568, 1109, 1259, 5320, 7962, 5581, 572, 8006, 8017, 5586, 14758, 8018, 5587, 7958, 2128, 14760, 14761, 2]
+// Dependencies: [32, 5, 5249, 5579, 6084, 1071, 5580, 1088, 14820, 568, 1109, 1259, 5320, 7963, 5581, 572, 8007, 8018, 5587, 14821, 8019, 5588, 7959, 2128, 14823, 14824, 2]
 
-// Module 14756 (PostMessageTransport)
+// Module 14819 (PostMessageTransport)
 import _mod568 from "module_568" /* 568 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import RPCErrorDefault from "RPCError" /* 7962 */;
-import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 8006 */;
-import RPCOpcodesDefault from "RPCOpcodes" /* 14757 */;
+import RPCErrorDefault from "RPCError" /* 7963 */;
+import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 8007 */;
+import RPCOpcodesDefault from "RPCOpcodes" /* 14820 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import FramesStore from "FramesStore" /* 5579 */;
-import Constants_mod from "Constants" /* 6083 */;
+import Constants_mod from "Constants" /* 6084 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -737,7 +737,7 @@ class PostMessageTransport extends EventEmitter {
         const tmp41 = require;
         if (frameLaunchTimingForIframe != null) {
           const event = frameLaunchTimingForIframe.event;
-          const obj3 = { step: tmp41(8017).LaunchStep.HANDSHAKE, sdkVersion: sdk_version };
+          const obj3 = { step: tmp41(8018).LaunchStep.HANDSHAKE, sdkVersion: sdk_version };
           event(obj3);
         }
         return self.handleHandshake(iframeId, arr, postMessageToWebView);

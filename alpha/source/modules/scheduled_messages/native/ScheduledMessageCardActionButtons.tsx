@@ -1,7 +1,7 @@
 // Module ID: 10249
 // Function ID: 10250
 // Name: ScheduledMessageCardActionButtons
-// Dependencies: [17, 21, 1114, 6132, 10242, 10250, 6143, 7145, 10251, 8276, 8091, 2]
+// Dependencies: [17, 21, 1114, 6133, 10242, 10250, 6144, 7146, 10251, 8276, 8091, 2]
 // Exports: default, useScheduledMessageCardMenuItems
 
 // Module 10249 (ScheduledMessageCardActionButtons)

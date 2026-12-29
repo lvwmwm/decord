@@ -1,14 +1,14 @@
-// Module ID: 19223
-// Function ID: 19224
+// Module ID: 19246
+// Function ID: 19247
 // Name: NumericRatingSelector
-// Dependencies: [19, 17, 21, 5398, 575, 5432, 5925, 5924, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5432, 5926, 5925, 2]
 // Exports: default
 
-// Module 19223 (NumericRatingSelector)
+// Module 19246 (NumericRatingSelector)
 import nativeDefault from "native" /* 575 */;
 import react_native from "react-native" /* 5432 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -98,7 +98,7 @@ export default function NumericRatingSelector(arg0) {
   const obj2 = { style: tmp.scale, accessibilityRole: "radiogroup", accessibilityLabel: label, accessibilityHint: scaleDescription, children: items1 };
   if (null != scaleDescription) {
     const obj3 = { variant: "body-xs/normal", color: "text-subtle", importantForAccessibility: "no", accessibilityElementsHidden: true, children: scaleDescription };
-    tmp5Result = tmp5(tmp3(5925).Text, obj3);
+    tmp5Result = tmp5(tmp3(5926).Text, obj3);
   }
   items1 = [tmp5Result, ];
   const obj4 = { style: tmp.scores, children: items2 };

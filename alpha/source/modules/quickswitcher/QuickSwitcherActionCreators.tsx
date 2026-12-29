@@ -1,23 +1,23 @@
-// Module ID: 14300
-// Function ID: 14301
+// Module ID: 14364
+// Function ID: 14365
 // Name: QuickSwitcherActionCreators
-// Dependencies: [5, 32, 6270, 14301, 5253, 5250, 2172, 5302, 5767, 9227, 1071, 5256, 1073, 9228, 1259, 8163, 572, 14304, 5965, 9207, 5969, 6239, 5966, 1100, 8194, 12349, 9605, 9610, 7902, 14305, 8524, 7861, 14306, 14303, 14302, 5550, 8165, 2]
+// Dependencies: [5, 32, 6271, 14365, 5253, 5250, 2172, 5302, 5768, 9227, 1071, 5256, 1073, 9228, 1259, 8163, 572, 14368, 5966, 9207, 5970, 6240, 5967, 1100, 8194, 12427, 9605, 9610, 7903, 14369, 8524, 7862, 14370, 14367, 14366, 5550, 8165, 2]
 // Exports: hide, search, selectResult, switchToResultInNewTab, toggle, trackOpen
 
-// Module 14300 (QuickSwitcherActionCreators)
+// Module 14364 (QuickSwitcherActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import router_utils from "router_utils" /* 1100 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
-import transitionToChannel from "transitionToChannel" /* 5965 */;
-import useGuildIdForChannelRoute from "useGuildIdForChannelRoute" /* 5966 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5969 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6239 */;
-import InAppNavigationRecord from "InAppNavigationRecord" /* 6270 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import safeTransitionTo from "safeTransitionTo" /* 7902 */;
+import transitionToChannel from "transitionToChannel" /* 5966 */;
+import useGuildIdForChannelRoute from "useGuildIdForChannelRoute" /* 5967 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5970 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6240 */;
+import InAppNavigationRecord from "InAppNavigationRecord" /* 6271 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
+import safeTransitionTo from "safeTransitionTo" /* 7903 */;
 import ValidationUtilsDefault from "ValidationUtils" /* 8163 */;
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8165 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
@@ -26,19 +26,19 @@ import transitionToGuild from "transitionToGuild" /* 9207 */;
 import _mod9228 from "module_9228" /* 9228 */;
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9605 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
-import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 12349 */;
-import ChannelTabRoutes from "ChannelTabRoutes" /* 14302 */;
-import TabsExperiment from "TabsExperiment" /* 14303 */;
-import ChannelTabsActionCreators from "ChannelTabsActionCreators" /* 14304 */;
-import PlaygroundAccessExperiment from "PlaygroundAccessExperiment" /* 14305 */;
-import showChannelTabLimitToast from "showChannelTabLimitToast" /* 14306 */;
+import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 12427 */;
+import ChannelTabRoutes from "ChannelTabRoutes" /* 14366 */;
+import TabsExperiment from "TabsExperiment" /* 14367 */;
+import ChannelTabsActionCreators from "ChannelTabsActionCreators" /* 14368 */;
+import PlaygroundAccessExperiment from "PlaygroundAccessExperiment" /* 14369 */;
+import showChannelTabLimitToast from "showChannelTabLimitToast" /* 14370 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelTabsStore from "ChannelTabsStore" /* 14301 */;
+import ChannelTabsStore from "ChannelTabsStore" /* 14365 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import LibraryApplicationStore from "LibraryApplicationStore" /* 2172 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import QuickSwitcherStore from "QuickSwitcherStore" /* 9227 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

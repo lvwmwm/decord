@@ -1,10 +1,10 @@
-// Module ID: 13467
-// Function ID: 13468
+// Module ID: 13537
+// Function ID: 13538
 // Name: CustomTypingIndicatorAnnounceActionSheet
-// Dependencies: [32, 19, 17, 1071, 5245, 21, 1405, 1114, 4501, 13463, 5398, 575, 7834, 7861, 5231, 5234, 8444, 7818, 7790, 7823, 13468, 13469, 13470, 13471, 13472, 13473, 13474, 13475, 1189, 5925, 5939, 2]
+// Dependencies: [32, 19, 17, 1071, 5245, 21, 1405, 1114, 4501, 13533, 5398, 575, 7835, 7862, 5231, 5234, 8444, 7819, 7791, 7824, 13538, 13539, 13540, 13541, 13542, 13543, 13544, 13545, 1189, 5926, 5940, 2]
 // Exports: default
 
-// Module 13467 (CustomTypingIndicatorAnnounceActionSheet)
+// Module 13537 (CustomTypingIndicatorAnnounceActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

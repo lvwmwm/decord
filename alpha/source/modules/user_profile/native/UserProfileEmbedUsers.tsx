@@ -1,12 +1,12 @@
-// Module ID: 12324
-// Function ID: 12325
+// Module ID: 12402
+// Function ID: 12403
 // Name: UserProfileEmbedUsers
-// Dependencies: [32, 6027, 12325, 9001, 12331, 2]
+// Dependencies: [32, 6028, 12403, 9001, 12409, 2]
 // Exports: areUserProfileEmbedUsersEqual, collectUserProfileEmbedUserIds, getUnloadedUserProfileEmbedFrameSkuIds, getUserProfileEmbedUsers
 
-// Module 12324 (UserProfileEmbedUsers)
-import CodedLink from "CodedLink" /* 6027 */;
-import UserProfileEmbedCard from "UserProfileEmbedCard" /* 12325 */;
+// Module 12402 (UserProfileEmbedUsers)
+import CodedLink from "CodedLink" /* 6028 */;
+import UserProfileEmbedCard from "UserProfileEmbedCard" /* 12403 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -81,7 +81,7 @@ export function getUnloadedUserProfileEmbedFrameSkuIds(arg0, guildId) {
       let tmp8 = skuId;
       let tmp9 = null != skuId;
       if (tmp9) {
-        let tmp3Result2 = tmp3(12331);
+        let tmp3Result2 = tmp3(12409);
         tmp9 = null == tmp3Result2.getUserProfileEmbedProfileFrame(tmp8);
       }
       if (tmp9) {

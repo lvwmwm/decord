@@ -1,14 +1,14 @@
-// Module ID: 18683
-// Function ID: 18684
+// Module ID: 18697
+// Function ID: 18698
 // Name: VEVOOPropBlurAmount
-// Dependencies: [32, 19, 5912, 21, 5398, 8423, 7880, 18684, 2]
+// Dependencies: [32, 19, 5913, 21, 5398, 8423, 7881, 18698, 2]
 
-// Module 18683 (VEVOOPropBlurAmount)
+// Module 18697 (VEVOOPropBlurAmount)
 import Fragment from "Fragment" /* 21 */;
 import _mod8423 from "module_8423" /* 8423 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import VEVOOStore from "VEVOOStore" /* 5912 */;
+import VEVOOStore from "VEVOOStore" /* 5913 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 

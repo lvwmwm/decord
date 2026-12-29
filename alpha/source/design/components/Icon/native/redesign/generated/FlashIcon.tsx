@@ -1,14 +1,14 @@
-// Module ID: 16288
-// Function ID: 16289
+// Module ID: 16338
+// Function ID: 16339
 // Name: FlashIcon
-// Dependencies: [19, 21, 575, 6120, 16289, 2]
+// Dependencies: [19, 21, 575, 6121, 16339, 2]
 // Exports: FlashIcon
 
-// Module 16288 (FlashIcon)
+// Module 16338 (FlashIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6120 */;
-import AssetRegistry from "AssetRegistry" /* 16289 */;
+import BaseIconImage2 from "BaseIconImage" /* 6121 */;
+import AssetRegistry from "AssetRegistry" /* 16339 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

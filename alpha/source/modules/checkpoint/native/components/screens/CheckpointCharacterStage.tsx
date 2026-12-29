@@ -1,18 +1,18 @@
-// Module ID: 13169
-// Function ID: 13170
+// Module ID: 13241
+// Function ID: 13242
 // Name: CheckpointCharacterStage
-// Dependencies: [32, 19, 17, 13115, 21, 5398, 13168, 1503, 504, 6884, 13170, 13336, 13338, 13339, 13341, 13342, 13343, 6708, 13344, 6705, 5437, 2]
+// Dependencies: [32, 19, 17, 13187, 21, 5398, 13240, 1503, 504, 6885, 13242, 13408, 13410, 13411, 13413, 13414, 13415, 6709, 13416, 6706, 5437, 2]
 // Exports: default
 
-// Module 13169 (CheckpointCharacterStage)
+// Module 13241 (CheckpointCharacterStage)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import CheckpointCharacterTextureUtils from "CheckpointCharacterTextureUtils" /* 13170 */;
-import CheckpointCharacterDataBinding from "CheckpointCharacterDataBinding" /* 13336 */;
+import CheckpointCharacterTextureUtils from "CheckpointCharacterTextureUtils" /* 13242 */;
+import CheckpointCharacterDataBinding from "CheckpointCharacterDataBinding" /* 13408 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CheckpointStore from "CheckpointStore" /* 13115 */;
+import CheckpointStore from "CheckpointStore" /* 13187 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 

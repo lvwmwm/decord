@@ -1,7 +1,7 @@
 // Module ID: 10910
 // Function ID: 10911
 // Name: InstantInvite
-// Dependencies: [19, 17, 5253, 1392, 1071, 21, 5398, 575, 504, 7840, 10911, 10912, 5833, 1114, 10913, 1100, 10915, 7024, 5924, 7844, 5925, 10251, 8276, 10920, 10921, 10923, 10994, 10996, 2]
+// Dependencies: [19, 17, 5253, 1392, 1071, 21, 5398, 575, 504, 7841, 10911, 10912, 5834, 1114, 10913, 1100, 10915, 7025, 5925, 7845, 5926, 10251, 8276, 10920, 10921, 10923, 10994, 10996, 2]
 // Exports: LinkedChannelInvite
 
 // Module 10910 (InstantInvite)
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
 import ArrowSmallRightIcon from "ArrowSmallRightIcon" /* 10913 */;
 import InstantInviteIconsDefault from "InstantInviteIcons" /* 10915 */;
 import InstantInviteCreatorDefault from "InstantInviteCreator" /* 10921 */;
@@ -59,12 +59,12 @@ const memoResult = react.memo(function InstantInvite(invite) {
     return roles.map((id) => id.id);
   }, items1);
   let tmp9Result = memo1.length > 0 && null != id;
-  const Card = tmp4(7024).Card;
+  const Card = tmp4(7025).Card;
   const obj2 = { direction: "horizontal", justify: "space-between", children: items2 };
-  const Stack = tmp4(5924).Stack;
+  const Stack = tmp4(5925).Stack;
   items2 = [, ];
   const obj3 = { variant: "body-lg/semibold", tabularNumbers: true, children: invite.code };
-  items2[0] = closure_8(invite(5925).Text, obj3);
+  items2[0] = closure_8(invite(5926).Text, obj3);
   const obj4 = {
     items: inviteActions,
     children(ref) {
@@ -91,7 +91,7 @@ const memoResult = react.memo(function InstantInvite(invite) {
   items3[2] = tmp9Result;
   const obj8 = { direction: "horizontal", align: "flex-end", children: items4 };
   const obj9 = { style: tmp.creatorWrapper, children: closure_8(InstantInviteCreatorDefault, obj10) };
-  const Stack2 = tmp4(5924).Stack;
+  const Stack2 = tmp4(5925).Stack;
   obj10 = { user: invite.inviter, guildId: id };
   items4 = [closure_8(View, obj9), closure_8(InstantInviteUsesLabelDefault, { uses, maxUses })];
   items3[3] = closure_9(Stack2, obj8);
@@ -126,8 +126,8 @@ export function LinkedChannelInvite(channel) {
   });
   let linkedLobby = channel.linkedLobby;
   let application_id;
-  const useGetOrFetchApplication = channel(7840).useGetOrFetchApplication;
-  const tmp5 = channel(7840);
+  const useGetOrFetchApplication = channel(7841).useGetOrFetchApplication;
+  const tmp5 = channel(7841);
   if (linkedLobby != null) {
     application_id = linkedLobby.application_id;
   }
@@ -182,15 +182,15 @@ export function LinkedChannelInvite(channel) {
     items[1] = obj2;
     return items;
   }, items2);
-  const Card = tmp2(7024).Card;
+  const Card = tmp2(7025).Card;
   let obj2 = { style: tmp.gameWrapper, children: items3 };
-  const Stack = tmp2(5924).Stack;
-  const obj3 = { game: getOrFetchApplication, size: channel(7844).GameIconSizes.SIZE_24 };
-  const tmp9Result = canUnlinkLobbyChannel(7844);
+  const Stack = tmp2(5925).Stack;
+  const obj3 = { game: getOrFetchApplication, size: channel(7845).GameIconSizes.SIZE_24 };
+  const tmp9Result = canUnlinkLobbyChannel(7845);
   items3 = [closure_8(tmp9Result, obj3), ];
   const obj4 = { ellipsizeMode: "tail", lineClamp: 1, variant: "body-lg/semibold", style: tmp.gameText, children: name };
   name = undefined;
-  const Text = tmp2(5925).Text;
+  const Text = tmp2(5926).Text;
   if (getOrFetchApplication != null) {
     name = getOrFetchApplication.name;
   }
@@ -215,7 +215,7 @@ export function LinkedChannelInvite(channel) {
   items5 = [closure_9(Stack, obj6), closure_8(tmp2(10920).InstantInviteDetails, { channel }), ];
   const obj8 = { direction: "horizontal", align: "flex-end", children: closure_8(View, obj9) };
   obj9 = { style: tmp.creatorWrapper, children: closure_8(canUnlinkLobbyChannel(10921), obj10) };
-  const Stack2 = tmp2(5924).Stack;
+  const Stack2 = tmp2(5925).Stack;
   obj10 = { user: stateFromStores, guildId: channel.guild_id };
   items5[2] = closure_8(Stack2, obj8);
   return closure_9(Card, obj5);

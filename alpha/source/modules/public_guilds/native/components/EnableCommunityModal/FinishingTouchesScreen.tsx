@@ -1,10 +1,10 @@
-// Module ID: 21214
-// Function ID: 21215
+// Module ID: 21236
+// Function ID: 21237
 // Name: FinishingTouchesScreen
-// Dependencies: [32, 19, 17, 9449, 5305, 8735, 1071, 21, 5916, 575, 504, 5335, 9448, 1083, 21112, 21203, 21202, 21200, 1114, 5925, 6121, 5924, 7113, 21212, 7879, 2198, 2]
+// Dependencies: [32, 19, 17, 9449, 5305, 8735, 1071, 21, 5917, 575, 504, 5335, 9448, 1083, 21134, 21225, 21224, 21222, 1114, 5926, 6122, 5925, 7114, 21234, 7880, 2198, 2]
 // Exports: default
 
-// Module 21214 (FinishingTouchesScreen)
+// Module 21236 (FinishingTouchesScreen)
 import react_native from "react-native" /* 17 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
@@ -67,13 +67,13 @@ export default function FinishingTouchesScreen() {
   let tmp14;
   let tmp4Result5;
   let tmp4Result6;
-  const f126009 = (item) => {
+  const f126304 = (item) => {
     const obj = PermissionUtilsAll;
     return obj.canEveryone(item, guild);
   };
   let obj = react;
   const ref = react.useRef(null);
-  let obj2 = guild(5916);
+  let obj2 = guild(5917);
   const tmp4 = defaultMessageNotifications;
   const token = obj2.useToken(defaultMessageNotifications(575).modules.mobile.TABLE_ROW_PADDING);
   let obj3 = guild(504);
@@ -87,8 +87,8 @@ export default function FinishingTouchesScreen() {
   defaultMessageNotifications = _slicedToArray(useState(prop), 1)[0];
   const ONLY_MENTIONS = constants2.ONLY_MENTIONS;
   [first1, tmp11] = obj.useState(false);
-  [tmp13, tmp14] = _slicedToArray(obj.useState(!closure_9.some(f126009)), 2);
-  const tmp12 = _slicedToArray(obj.useState(!closure_9.some(f126009)), 2);
+  [tmp13, tmp14] = _slicedToArray(obj.useState(!closure_9.some(f126304)), 2);
+  const tmp12 = _slicedToArray(obj.useState(!closure_9.some(f126304)), 2);
   const first2 = _slicedToArray(obj.useState(tmp13), 1)[0];
   let prop1;
   const tmp8 = constants2;
@@ -146,35 +146,35 @@ export default function FinishingTouchesScreen() {
       }
     }
   }, []);
-  const tmp20 = tmp4(21203)();
-  const tmp2Result = guild(21202);
+  const tmp20 = tmp4(21225)();
+  const tmp2Result = guild(21224);
   const enableCommunitySharedStyles = tmp2Result.useEnableCommunitySharedStyles();
-  let obj4 = { headerRef: ref, currentStep: tmp2(21200).EnableCommunityModalSteps.STEP_3, onSuccess: callback1, disableNextStep: !first1, buttonText: intl.string(tmp2(1114).t.XGl4ba), children: items3 };
-  const EnableCommunityModalScreen = tmp2(21200).EnableCommunityModalScreen;
+  let obj4 = { headerRef: ref, currentStep: tmp2(21222).EnableCommunityModalSteps.STEP_3, onSuccess: callback1, disableNextStep: !first1, buttonText: intl.string(tmp2(1114).t.XGl4ba), children: items3 };
+  const EnableCommunityModalScreen = tmp2(21222).EnableCommunityModalScreen;
   intl = tmp2(1114).intl;
   let obj5 = { style: enableCommunitySharedStyles.content, children: items2 };
   const obj6 = { ref, accessibilityRole: "header", variant: "body-md/semibold", color: "text-subtle", children: intl2.formatToPlainString(tmp2(1114).t.tInpJj, { number: 3, total: 3 }) };
-  const Text = tmp2(5925).Text;
+  const Text = tmp2(5926).Text;
   intl2 = tmp2(1114).intl;
   items2 = [closure_14(Text, obj6), , , ];
   const obj7 = { resizeMode: "contain", source: tmp20.finishingTouches };
-  items2[1] = closure_14(tmp4(6121), obj7);
+  items2[1] = closure_14(tmp4(6122), obj7);
   const obj8 = { style: enableCommunitySharedStyles.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl3.string(guild(1114).t["Pj/s/a"]) };
-  const Heading = tmp2(5925).Heading;
+  const Heading = tmp2(5926).Heading;
   intl3 = tmp2(1114).intl;
   items2[2] = closure_14(Heading, obj8);
   const obj9 = { style: enableCommunitySharedStyles.description, variant: "body-md/medium", color: "text-subtle", children: intl4.string(guild(1114).t["IL7/no"]) };
-  const Text2 = tmp2(5925).Text;
+  const Text2 = tmp2(5926).Text;
   intl4 = tmp2(1114).intl;
   items2[3] = closure_14(Text2, obj9);
   items3 = [closure_15(View, obj5), , ];
   const obj10 = { spacing: 24, style: { paddingHorizontal: token }, children: items5 };
-  const Stack = tmp2(5924).Stack;
-  const TableRowGroup = tmp2(7113).TableRowGroup;
+  const Stack = tmp2(5925).Stack;
+  const TableRowGroup = tmp2(7114).TableRowGroup;
   const obj11 = { formSwitchDisabled: defaultMessageNotifications === ONLY_MENTIONS, children: closure_14(TableSwitchRow, obj12) };
   obj12 = { label: intl5.format(guild(1114).t.K8Eg4P, obj13), value: prop2 === tmp8.ONLY_MENTIONS, disabled: defaultMessageNotifications === ONLY_MENTIONS, onValueChange: callback };
-  const tmp4Result = tmp4(21212);
-  TableSwitchRow = tmp2(7879).TableSwitchRow;
+  const tmp4Result = tmp4(21234);
+  TableSwitchRow = tmp2(7880).TableSwitchRow;
   intl5 = tmp2(1114).intl;
   prop2 = undefined;
   obj13 = {
@@ -189,8 +189,8 @@ export default function FinishingTouchesScreen() {
   items4 = [closure_14(tmp4Result, obj11), ];
   const obj15 = { formSwitchDisabled: first2, children: closure_14(TableSwitchRow2, obj16) };
   obj16 = { label: intl6.format(guild(1114).t.v8qCoG, obj17), value: tmp13, disabled: first2, onValueChange: tmp14 };
-  const tmp4Result4 = tmp4(21212);
-  TableSwitchRow2 = tmp2(7879).TableSwitchRow;
+  const tmp4Result4 = tmp4(21234);
+  TableSwitchRow2 = tmp2(7880).TableSwitchRow;
   intl6 = tmp2(1114).intl;
   obj17 = {
     infoHook() {
@@ -200,15 +200,15 @@ export default function FinishingTouchesScreen() {
   items4[1] = closure_14(tmp4Result4, obj15);
   items5 = [closure_15(TableRowGroup, obj14), ];
   const obj18 = { title: intl7.string(guild(1114).t["k+b2Cf"]), hasIcons: false, children: closure_14(TableSwitchRow3, obj19) };
-  const TableRowGroup2 = tmp2(7113).TableRowGroup;
+  const TableRowGroup2 = tmp2(7114).TableRowGroup;
   intl7 = tmp2(1114).intl;
   obj19 = { label: intl8.string(guild(1114).t["9AG3wI"]), value: first1, onValueChange: tmp11 };
-  TableSwitchRow3 = tmp2(7879).TableSwitchRow;
+  TableSwitchRow3 = tmp2(7880).TableSwitchRow;
   intl8 = tmp2(1114).intl;
   items5[1] = closure_14(TableRowGroup2, obj18);
   items3[1] = closure_15(Stack, obj10);
   const obj20 = { style: enableCommunitySharedStyles.formHint, variant: "body-xs/medium", color: "text-subtle", children: format(prop3, obj21) };
-  const Text3 = tmp2(5925).Text;
+  const Text3 = tmp2(5926).Text;
   const intl9 = tmp2(1114).intl;
   format = intl9.format;
   obj21 = { communityGuidelines: tmp4Result5.getArticleURL(constants.PUBLIC_GUILD_GUILDLINES), typesOfGuilds: tmp4Result6.getArticleURL(constants.FRIEND_COMMUNITY_DISCOVERABLE_GUILD_TYPES) };

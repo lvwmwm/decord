@@ -1,19 +1,19 @@
-// Module ID: 21000
-// Function ID: 21001
+// Module ID: 21023
+// Function ID: 21024
 // Name: HeaderRow
-// Dependencies: [5, 32, 19, 17, 20994, 1071, 1395, 21, 5398, 575, 9348, 11606, 1259, 1114, 1273, 6746, 5939, 5925, 504, 2]
+// Dependencies: [5, 32, 19, 17, 21017, 1071, 1395, 21, 5398, 575, 9348, 11605, 1259, 1114, 1273, 6747, 5940, 5926, 504, 2]
 // Exports: ConnectedHeaderRow
 
-// Module 21000 (HeaderRow)
+// Module 21023 (HeaderRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import EmojiConstants from "EmojiConstants" /* 1395 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildSettingsEmojiStore from "GuildSettingsEmojiStore" /* 20994 */;
+import GuildSettingsEmojiStore from "GuildSettingsEmojiStore" /* 21017 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -255,7 +255,7 @@ function HeaderRow(guild) {
   stringResult2 = intl4.string(guild(1114).t["8Vr5Qd"]);
   const tmp14 = closure_14;
   if (canCreateExpressions) {
-    const Button = tmp7(5939).Button;
+    const Button = tmp7(5940).Button;
     if (!tmp3) {
       tmp3 = isUploading;
     }
@@ -275,14 +275,14 @@ function HeaderRow(guild) {
   let tmp13Result = null != tmp5;
   if (tmp13Result) {
     let obj9 = { style: tmp.errorText, variant: "body-sm/medium", color: "text-feedback-critical", children: tmp5 };
-    tmp13Result = tmp13(tmp7(5925).Text, obj9);
+    tmp13Result = tmp13(tmp7(5926).Text, obj9);
   }
   let obj10 = { children: tmp15(tmp16, obj7) };
   items1[1] = tmp13Result;
   let obj11 = { style: tmp.uploadInstructionsContainer, children: items2 };
-  items2 = [tmp13(tmp7(5925).Text, { variant: "body-sm/medium", color: "text-muted", children: description }), , ];
+  items2 = [tmp13(tmp7(5926).Text, { variant: "body-sm/medium", color: "text-muted", children: description }), , ];
   const obj12 = { variant: "body-xs/semibold", color: "text-muted", style: tmp.uploadInstructionsHeading, children: str.toUpperCase() };
-  const Text = tmp7(5925).Text;
+  const Text = tmp7(5926).Text;
   const intl6 = tmp7(1114).intl;
   str = intl6.string(tmp7(1114).t.jrXfyw);
   items2[1] = tmp13(Text, obj12);

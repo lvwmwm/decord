@@ -1,22 +1,22 @@
-// Module ID: 14635
-// Function ID: 14636
+// Module ID: 14699
+// Function ID: 14700
 // Name: UserSettingsPremiumGifting
-// Dependencies: [32, 19, 17, 9098, 2188, 8573, 1071, 1394, 21, 5398, 575, 7113, 10456, 1509, 1637, 504, 14636, 12, 6153, 10459, 9830, 8983, 14638, 14639, 10564, 8576, 10461, 9103, 7526, 7530, 10328, 6121, 14640, 5925, 1114, 14641, 14647, 2999, 14651, 14663, 14666, 14668, 10490, 7532, 3031, 14669, 6867, 2]
+// Dependencies: [32, 19, 17, 9098, 2188, 8573, 1071, 1394, 21, 5398, 575, 7114, 10456, 1509, 1637, 504, 14700, 12, 6154, 10459, 9830, 8983, 14702, 14703, 10564, 8576, 10461, 9103, 7527, 7531, 10328, 6122, 14704, 5926, 1114, 14705, 14711, 2999, 14715, 14727, 14730, 14732, 10490, 7533, 3031, 14733, 6868, 2]
 // Exports: default
 
-// Module 14635 (UserSettingsPremiumGifting)
+// Module 14699 (UserSettingsPremiumGifting)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 6153 */;
-import TableRowGroup from "TableRowGroup" /* 7113 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7526 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7530 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 6154 */;
+import TableRowGroup from "TableRowGroup" /* 7114 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7527 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7531 */;
 import EntitlementActionCreators from "EntitlementActionCreators" /* 8576 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10328 */;
 import BillingActionCreatorsDefault from "BillingActionCreators" /* 10461 */;
-import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14636 */;
-import OutboundPromotionCardDefault from "OutboundPromotionCard" /* 14641 */;
-import EntitlementGiftGroupCardDefault from "EntitlementGiftGroupCard" /* 14651 */;
+import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14700 */;
+import OutboundPromotionCardDefault from "OutboundPromotionCard" /* 14705 */;
+import EntitlementGiftGroupCardDefault from "EntitlementGiftGroupCard" /* 14715 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

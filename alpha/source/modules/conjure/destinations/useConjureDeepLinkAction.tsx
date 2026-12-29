@@ -1,7 +1,7 @@
 // Module ID: 11181
 // Function ID: 11182
 // Name: useConjureDeepLinkAction
-// Dependencies: [19, 5250, 5262, 5330, 5552, 7999, 1071, 11075, 504, 11030, 8028, 11182, 1114, 4499, 11183, 558, 2]
+// Dependencies: [19, 5250, 5262, 5330, 5552, 8000, 1071, 11075, 504, 11030, 8028, 11182, 1114, 4499, 11183, 558, 2]
 // Exports: default
 
 // Module 11181 (useConjureDeepLinkAction)
@@ -18,7 +18,7 @@ import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

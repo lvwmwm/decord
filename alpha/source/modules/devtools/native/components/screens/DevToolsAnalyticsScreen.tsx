@@ -1,20 +1,20 @@
-// Module ID: 18234
-// Function ID: 18235
+// Module ID: 18248
+// Function ID: 18249
 // Name: DevToolsAnalyticsScreen
-// Dependencies: [32, 19, 17, 1392, 16833, 1071, 21, 5398, 575, 5925, 7022, 11659, 2178, 9497, 7031, 7868, 6134, 504, 7792, 5924, 7113, 7879, 13622, 6141, 18229, 7586, 2]
+// Dependencies: [32, 19, 17, 1392, 16884, 1071, 21, 5398, 575, 5926, 7023, 11658, 2178, 9497, 7032, 7869, 6135, 504, 7793, 5925, 7114, 7880, 13690, 6142, 18243, 7587, 2]
 // Exports: default
 
-// Module 18234 (DevToolsAnalyticsScreen)
+// Module 18248 (DevToolsAnalyticsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import _modDef2178 from "module_2178" /* 2178 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ClipboardUtils from "ClipboardUtils" /* 7868 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import AnalyticsLogStore from "AnalyticsLogStore" /* 16833 */;
+import AnalyticsLogStore from "AnalyticsLogStore" /* 16884 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -70,7 +70,7 @@ function LoggedEvent(arg0) {
   let tmp6 = View;
   let obj = {
     arrow: !tmp5Result2,
-    icon: closure_8(fingerprint(11659).AnalyticsIcon, {}),
+    icon: closure_8(fingerprint(11658).AnalyticsIcon, {}),
     label: event,
     subLabel: str2,
     onPress() {
@@ -79,7 +79,7 @@ function LoggedEvent(arg0) {
     start,
     end
   };
-  const TableRow = fingerprint(7022).TableRow;
+  const TableRow = fingerprint(7023).TableRow;
   if ("name" in properties) {
     str2 = properties.name;
   } else {
@@ -98,7 +98,7 @@ function LoggedEvent(arg0) {
     let obj3 = { style: tmp.commonPropertiesContainer, children: items1 };
     let obj4 = { name: "Timestamp (local)", children: tmp7(Text, obj5) };
     obj5 = { variant: "body-sm/semibold", color: "mobile-text-heading-primary", children: obj6.calendar() };
-    Text = tmp8(5925).Text;
+    Text = tmp8(5926).Text;
     obj6 = _modDef2178(timestamp);
     items1 = [tmp7(CommonProperty, obj4), , ];
     let tmp7Result = null != user;
@@ -120,14 +120,14 @@ function LoggedEvent(arg0) {
             },
         children: items3
       };
-      const PressableOpacity = tmp8(7031).PressableOpacity;
+      const PressableOpacity = tmp8(7032).PressableOpacity;
       const obj10 = { variant: "body-sm/medium", color: "mobile-text-heading-primary", style: items2, children: fingerprint };
       items2 = [tmp.monospace, { marginRight: 4 }];
-      items3 = [tmp7(fingerprint(5925).Text, obj10), tmp7(fingerprint(6134).CopyIcon, { size: "sm" })];
+      items3 = [tmp7(fingerprint(5926).Text, obj10), tmp7(fingerprint(6135).CopyIcon, { size: "sm" })];
       tmp7Result1 = tmp5(PressableOpacity, obj9);
     } else {
       const obj11 = { variant: "body-sm/medium", color: "text-muted", style: tmp.monospace, children: "null" };
-      tmp7Result1 = tmp7(tmp8(5925).Text, obj11);
+      tmp7Result1 = tmp7(tmp8(5926).Text, obj11);
     }
     const obj12 = { name: "Fingerprint", children: tmp7Result1 };
     items1[2] = closure_8(CommonProperty, obj12);
@@ -220,30 +220,30 @@ export default function DevToolsAnalyticsScreen() {
     reversed = items1;
   }
   const obj2 = { style: tmp.analyticsContainer, children: closure_8(FlashList, obj8) };
-  FlashList = tmp2(7792).FlashList;
-  const Stack = tmp2(5924).Stack;
+  FlashList = tmp2(7793).FlashList;
+  const Stack = tmp2(5925).Stack;
   const obj3 = { title: "Actions", hasIcons: true, children: items2 };
-  const TableRowGroup = tmp2(7113).TableRowGroup;
-  const obj4 = { icon: closure_8(trimmed(13622).ArrowsUpDownIcon, {}), label: "Reverse Events", value: first, onValueChange: tmp7 };
-  const TableSwitchRow = tmp2(7879).TableSwitchRow;
+  const TableRowGroup = tmp2(7114).TableRowGroup;
+  const obj4 = { icon: closure_8(trimmed(13690).ArrowsUpDownIcon, {}), label: "Reverse Events", value: first, onValueChange: tmp7 };
+  const TableSwitchRow = tmp2(7880).TableSwitchRow;
   items2 = [closure_8(TableSwitchRow, obj4), ];
-  const obj5 = { arrow: true, variant: "danger", icon: closure_8(trimmed(6141).TrashIcon, { color: "text-feedback-critical" }), label: "Clear Analytics Log", onPress: trimmed(18229).clearAnalyticsLog };
-  const TableRow = tmp2(7022).TableRow;
+  const obj5 = { arrow: true, variant: "danger", icon: closure_8(trimmed(6142).TrashIcon, { color: "text-feedback-critical" }), label: "Clear Analytics Log", onPress: trimmed(18243).clearAnalyticsLog };
+  const TableRow = tmp2(7023).TableRow;
   items2[1] = closure_8(TableRow, obj5);
   const items3 = [closure_9(TableRowGroup, obj3), , ];
-  const obj6 = { style: tmp.searchFieldContainer, children: closure_8(trimmed(7586).SearchBar, { placeholder: "Search by event name", onChange: tmp9 }) };
+  const obj6 = { style: tmp.searchFieldContainer, children: closure_8(trimmed(7587).SearchBar, { placeholder: "Search by event name", onChange: tmp9 }) };
   items3[1] = closure_8(View, obj6);
-  const TableRowGroup2 = tmp2(7113).TableRowGroup;
+  const TableRowGroup2 = tmp2(7114).TableRowGroup;
   const tmp13 = View;
   const tmp14 = closure_9;
   if (0 === loggedEvents.length) {
-    tmp12Result = tmp12(tmp2(7022).TableRow, { label: "No events logged." });
+    tmp12Result = tmp12(tmp2(7023).TableRow, { label: "No events logged." });
   } else {
     tmp12Result = null;
     if (0 === found.length) {
       const _HermesInternal = HermesInternal;
       const obj7 = { label: "No events match \"" + str + "\"" };
-      const TableRow2 = tmp2(7022).TableRow;
+      const TableRow2 = tmp2(7023).TableRow;
       tmp12Result = tmp12(TableRow2, obj7);
     }
   }

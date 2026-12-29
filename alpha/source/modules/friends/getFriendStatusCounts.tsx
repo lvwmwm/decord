@@ -1,12 +1,12 @@
-// Module ID: 20094
-// Function ID: 20095
+// Module ID: 20119
+// Function ID: 20120
 // Name: getFriendStatusCounts
-// Dependencies: [5786, 5340, 1071, 2]
+// Dependencies: [5787, 5340, 1071, 2]
 // Exports: default
 
-// Module 20094 (getFriendStatusCounts)
+// Module 20119 (getFriendStatusCounts)
 import Constants from "Constants" /* 1071 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import size from "module_2" /* 2 */;
 

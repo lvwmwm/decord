@@ -1,14 +1,14 @@
-// Module ID: 20382
-// Function ID: 20383
+// Module ID: 20407
+// Function ID: 20408
 // Name: isGuildSelectable
-// Dependencies: [5254, 5986, 9289, 6265, 2]
+// Dependencies: [5254, 5987, 9289, 6266, 2]
 // Exports: default
 
-// Module 20382 (isGuildSelectable)
+// Module 20407 (isGuildSelectable)
 import StageInstanceStore from "StageInstanceStore" /* 5254 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9289 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/launchpad/native/isGuildSelectable.tsx");

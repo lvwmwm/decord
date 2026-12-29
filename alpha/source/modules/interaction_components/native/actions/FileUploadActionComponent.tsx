@@ -1,23 +1,23 @@
-// Module ID: 12926
-// Function ID: 12927
+// Module ID: 12998
+// Function ID: 12999
 // Name: FileUploadActionComponent
-// Dependencies: [5, 19, 17, 5250, 8452, 1071, 21, 5398, 6084, 7022, 12927, 1114, 6337, 7850, 11475, 8276, 7106, 8865, 38, 504, 12929, 6771, 6742, 12930, 2126, 5832, 6746, 12931, 10185, 11922, 2027, 11921, 6744, 5924, 575, 7113, 2]
+// Dependencies: [5, 19, 17, 5250, 8452, 1071, 21, 5398, 6085, 7023, 12999, 1114, 6338, 7851, 11474, 8276, 7107, 8865, 38, 504, 13001, 6772, 6743, 13002, 2126, 5833, 6747, 13003, 10185, 11921, 2027, 11920, 6745, 5925, 575, 7114, 2]
 // Exports: default
 
-// Module 12926 (FileUploadActionComponent)
+// Module 12998 (FileUploadActionComponent)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
-import FileSizeUtils from "FileSizeUtils" /* 6084 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6337 */;
-import TableRow2 from "TableRow" /* 7022 */;
-import XSmallIcon from "XSmallIcon" /* 7106 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7850 */;
+import FileSizeUtils from "FileSizeUtils" /* 6085 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6338 */;
+import TableRow2 from "TableRow" /* 7023 */;
+import XSmallIcon from "XSmallIcon" /* 7107 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7851 */;
 import DraftStore from "DraftStore" /* 8452 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10185 */;
-import AttachmentPreview from "AttachmentPreview" /* 11475 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11921 */;
-import FileUpIcon from "FileUpIcon" /* 12927 */;
+import AttachmentPreview from "AttachmentPreview" /* 11474 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11920 */;
+import FileUpIcon from "FileUpIcon" /* 12999 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

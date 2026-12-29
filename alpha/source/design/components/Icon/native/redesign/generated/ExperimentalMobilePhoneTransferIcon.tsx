@@ -1,14 +1,14 @@
-// Module ID: 19266
-// Function ID: 19267
+// Module ID: 19289
+// Function ID: 19290
 // Name: ExperimentalMobilePhoneTransferIcon
-// Dependencies: [19, 21, 575, 6120, 19267, 2]
+// Dependencies: [19, 21, 575, 6121, 19290, 2]
 // Exports: ExperimentalMobilePhoneTransferIcon
 
-// Module 19266 (ExperimentalMobilePhoneTransferIcon)
+// Module 19289 (ExperimentalMobilePhoneTransferIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6120 */;
-import AssetRegistry from "AssetRegistry" /* 19267 */;
+import BaseIconImage2 from "BaseIconImage" /* 6121 */;
+import AssetRegistry from "AssetRegistry" /* 19290 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

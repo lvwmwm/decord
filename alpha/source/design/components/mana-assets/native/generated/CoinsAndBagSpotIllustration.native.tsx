@@ -1,14 +1,14 @@
-// Module ID: 21260
-// Function ID: 21261
+// Module ID: 21282
+// Function ID: 21283
 // Name: CoinsAndBagSpotIllustration
-// Dependencies: [19, 21, 21261, 21262, 21263, 7122, 6121, 2]
+// Dependencies: [19, 21, 21283, 21284, 21285, 7123, 6122, 2]
 
-// Module 21260 (CoinsAndBagSpotIllustration)
+// Module 21282 (CoinsAndBagSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7122 */;
-import _modDef21261 from "module_21261" /* 21261 */;
-import _modDef21262 from "module_21262" /* 21262 */;
-import _modDef21263 from "module_21263" /* 21263 */;
+import react_native from "react-native" /* 7123 */;
+import _modDef21283 from "module_21283" /* 21283 */;
+import _modDef21284 from "module_21284" /* 21284 */;
+import _modDef21285 from "module_21285" /* 21285 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class CoinsAndBagSpotIllustration {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef21261 };
+let obj2 = { uri: _modDef21283 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef21262 };
+let obj3 = { uri: _modDef21284 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef21263 };
+obj[3] = { uri: _modDef21285 };
 CoinsAndBagSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
-({ uri: _modDef21263 });
+({ uri: _modDef21285 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/CoinsAndBagSpotIllustration.native.tsx");
 

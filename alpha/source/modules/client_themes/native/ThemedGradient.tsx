@@ -1,7 +1,7 @@
 // Module ID: 10820
 // Function ID: 10821
 // Name: ThemedGradient
-// Dependencies: [19, 17, 5422, 21, 5398, 5405, 5396, 5537, 5395, 1503, 5952, 6214, 575, 5540, 671, 1245, 563, 5542, 10821, 1244, 2]
+// Dependencies: [19, 17, 5422, 21, 5398, 5405, 5396, 5537, 5395, 1503, 5953, 6215, 575, 5540, 671, 1245, 563, 5542, 10821, 1244, 2]
 // Exports: CustomThemedGradient, default, validateColors
 
 // Module 10820 (ThemedGradient)
@@ -18,8 +18,8 @@ import shared from "shared" /* 5405 */;
 import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5537 */;
 import GuildThemePresets from "GuildThemePresets" /* 5540 */;
 import useRoutedActiveGuildThemeDefault from "useRoutedActiveGuildTheme" /* 5542 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import useThemeDefault from "useTheme" /* 6214 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import useThemeDefault from "useTheme" /* 6215 */;
 import useCustomThemeDisplaySettings from "useCustomThemeDisplaySettings" /* 10821 */;
 import react from "react" /* 19 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5422 */;
@@ -285,7 +285,7 @@ function CustomThemesGradient(arg0) {
   let theme;
   let wide;
   let width;
-  const f101666 = function(item) {
+  const f101835 = function(item) {
     let b;
     let g;
     let r;
@@ -374,7 +374,7 @@ function CustomThemesGradient(arg0) {
   ({ mixColorOverride: c2, theme: c3 } = obj);
   let mapped = colors2;
   if (mix2) {
-    mapped = colors2.map(f101666);
+    mapped = colors2.map(f101835);
   }
   let obj2 = mapped;
   if (1 === mapped.length) {
@@ -402,7 +402,7 @@ function CustomThemesGradient(arg0) {
     ({ mixColorOverride: c2, theme: c3 } = obj3);
     let mapped1 = colors3;
     if (mix3) {
-      mapped1 = colors3.map(f101666);
+      mapped1 = colors3.map(f101835);
     }
     let tmp9 = mapped1;
     if (1 === mapped1.length) {

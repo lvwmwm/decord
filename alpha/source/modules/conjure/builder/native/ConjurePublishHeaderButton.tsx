@@ -1,19 +1,19 @@
-// Module ID: 19568
-// Function ID: 19569
+// Module ID: 19600
+// Function ID: 19601
 // Name: ConjurePublishHeaderButton
-// Dependencies: [19, 17, 5835, 21, 5398, 1383, 575, 19569, 19578, 19570, 19573, 504, 11075, 9069, 5945, 1114, 4499, 12858, 5939, 6867, 2]
+// Dependencies: [19, 17, 5836, 21, 5398, 1383, 575, 19601, 19610, 19602, 19605, 504, 11075, 9069, 5946, 1114, 4499, 12931, 5940, 6868, 2]
 // Exports: default
 
-// Module 19568 (ConjurePublishHeaderButton)
+// Module 19600 (ConjurePublishHeaderButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9069 */;
-import useConjureStartPublishDefault from "useConjureStartPublish" /* 19569 */;
+import useConjureStartPublishDefault from "useConjureStartPublish" /* 19601 */;
 import react from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5835 */;
+import ActionSheetStore from "ActionSheetStore" /* 5836 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
@@ -51,11 +51,11 @@ export default function ConjurePublishHeaderButton(project) {
   ({ publish, state, text, hint } = button);
   ({ publishOptions, variant } = button);
   importDefault = useConjureStartPublishDefault(project.id, publish, publishOptions);
-  const obj = project(19578);
+  const obj = project(19610);
   const publishReviewStatus = obj.usePublishReviewStatus((arg0) => arg0[project.id]);
-  const obj2 = project(19570);
+  const obj2 = project(19602);
   const conjurePublishStarting = obj2.useConjurePublishStarting(project.id);
-  const obj3 = project(19573);
+  const obj3 = project(19605);
   const conjurePublishChanges = obj3.useConjurePublishChanges(project.id);
   const items = [ActionSheetStore];
   const obj4 = project(504);
@@ -68,9 +68,9 @@ export default function ConjurePublishHeaderButton(project) {
   const tmp9 = useMeasuredLayoutDefault();
   const onLayout = tmp9.onLayout;
   const tmp10 = closure_6(tmp9.width);
-  const obj6 = project(5945);
+  const obj6 = project(5946);
   const color = obj6.useButtonTextColorStyles("primary").color;
-  project(5945);
+  project(5946);
   if (null == publish) {
     return null;
   } else {
@@ -83,7 +83,7 @@ export default function ConjurePublishHeaderButton(project) {
     }
     let listed = conjurePublishChanges.listed;
     if (listed) {
-      const tmp3Result = project(19578);
+      const tmp3Result = project(19610);
       listed = tmp3Result.hasReviewableChanges(conjurePublishChanges);
     }
     let tmp15 = "primary" === variant || listed;
@@ -123,7 +123,7 @@ export default function ConjurePublishHeaderButton(project) {
     }
     let tmp20 = "guild" === project.install_scope;
     if (tmp20) {
-      const tmp3Result5 = project(12858);
+      const tmp3Result5 = project(12931);
       tmp20 = "first_publish" === tmp3Result5.conjurePublishReviewReason(project, publish.status, null);
     }
     let tmp21 = tmp20;
@@ -137,7 +137,7 @@ export default function ConjurePublishHeaderButton(project) {
       const intl2 = tmp3(1114).intl;
       text = intl2.string(tmp(4499).ygxMYI);
     }
-    const Button = tmp3(5939).Button;
+    const Button = tmp3(5940).Button;
     if (tmp21) {
       str6 = "primary";
     } else {
@@ -145,7 +145,7 @@ export default function ConjurePublishHeaderButton(project) {
     }
     let tmp22Result;
     if (tmp21) {
-      const ActivityIndicator = tmp3(6867).ActivityIndicator;
+      const ActivityIndicator = tmp3(6868).ActivityIndicator;
       let str7 = 19.2;
       const tmp3Result6 = project(1383);
       if (tmp3Result6.isIOS()) {

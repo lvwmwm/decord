@@ -1,12 +1,12 @@
 // Module ID: 9045
 // Function ID: 9046
 // Name: ProfileFrame
-// Dependencies: [19, 17, 9046, 9055, 21, 5398, 9056, 6121, 9044, 9057, 2]
+// Dependencies: [19, 17, 9046, 9055, 21, 5398, 9056, 6122, 9044, 9057, 2]
 // Exports: default
 
 // Module 9045 (ProfileFrame)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import FramePreviewOverrideStore from "FramePreviewOverrideStore" /* 9046 */;
 import FramePreviewOverrideFrameDefault from "FramePreviewOverrideFrame" /* 9057 */;
 import react from "react" /* 19 */;

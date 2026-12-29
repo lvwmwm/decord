@@ -1,16 +1,16 @@
-// Module ID: 14002
-// Function ID: 14003
+// Module ID: 14070
+// Function ID: 14071
 // Name: GuildPowerupsBoostInfo
-// Dependencies: [17, 8701, 21, 5398, 575, 14003, 10344, 5925, 2]
+// Dependencies: [17, 8701, 21, 5398, 575, 14071, 10344, 5926, 2]
 // Exports: default
 
-// Module 14002 (GuildPowerupsBoostInfo)
+// Module 14070 (GuildPowerupsBoostInfo)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8701 */;
 import BoostGemIcon2 from "BoostGemIcon" /* 10344 */;
-import getGuildPowerupsBoostInfoText from "getGuildPowerupsBoostInfoText" /* 14003 */;
+import getGuildPowerupsBoostInfoText from "getGuildPowerupsBoostInfoText" /* 14071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -47,7 +47,7 @@ export default function GuildPowerupsBoostInfo(arg0) {
   }
   items = [hasOwnProperty(BoostGemIcon, { size: "sm", color: TEXT_MUTED }), ];
   let str = "text-subtle";
-  const Text = tmp2(5925).Text;
+  const Text = tmp2(5926).Text;
   if (type === tmp8.AVAILABLE) {
     str = "text-strong";
   }

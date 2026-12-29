@@ -1,15 +1,15 @@
-// Module ID: 12202
-// Function ID: 12203
+// Module ID: 12280
+// Function ID: 12281
 // Name: InappropriateConversationWarningBanner
-// Dependencies: [19, 5340, 10883, 21, 12177, 504, 12178, 5833, 12203, 2128, 12206, 12179, 1114, 2]
+// Dependencies: [19, 5340, 10883, 21, 12255, 504, 12256, 5834, 12281, 2128, 12284, 12257, 1114, 2]
 
-// Module 12202 (InappropriateConversationWarningBanner)
+// Module 12280 (InappropriateConversationWarningBanner)
 import Fragment from "Fragment" /* 21 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
 import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10883 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 12177 */;
-import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 12178 */;
-import SafetyToolsActionCreators from "SafetyToolsActionCreators" /* 12206 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 12255 */;
+import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 12256 */;
+import SafetyToolsActionCreators from "SafetyToolsActionCreators" /* 12284 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import size from "module_2" /* 2 */;

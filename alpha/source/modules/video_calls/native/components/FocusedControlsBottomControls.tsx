@@ -1,10 +1,10 @@
-// Module ID: 14811
-// Function ID: 14812
+// Module ID: 14870
+// Function ID: 14871
 // Name: FocusedControlsBottomControls
-// Dependencies: [32, 19, 17, 10122, 10123, 1071, 21, 1383, 5398, 575, 6010, 1189, 1637, 1662, 14812, 1091, 1114, 7823, 5951, 11647, 7189, 1715, 1503, 10154, 1109, 5431, 5911, 5405, 12105, 2]
+// Dependencies: [32, 19, 17, 10122, 10123, 1071, 21, 1383, 5398, 575, 6011, 1189, 1637, 1662, 14871, 1091, 1114, 7824, 5952, 11646, 7190, 1715, 1503, 10154, 1109, 5431, 5912, 5405, 12104, 2]
 // Exports: default
 
-// Module 14811 (FocusedControlsBottomControls)
+// Module 14870 (FocusedControlsBottomControls)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
@@ -12,9 +12,9 @@ import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import CallPTTButton from "CallPTTButton" /* 12105 */;
-import useCanShowTooltip from "useCanShowTooltip" /* 14812 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import CallPTTButton from "CallPTTButton" /* 12104 */;
+import useCanShowTooltip from "useCanShowTooltip" /* 14871 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -23,7 +23,7 @@ import ChannelCallConstants from "ChannelCallConstants" /* 10123 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
-import TextStyles from "TextStyles" /* 6010 */;
+import TextStyles from "TextStyles" /* 6011 */;
 import size_mod from "module_2" /* 2 */;
 
 const CallPTTButtonDefault = CallPTTButton;
@@ -46,7 +46,7 @@ let rect;
 let tmp2;
 let unpackModuleId;
 const _modDef1662 = tmp2(1662);
-const ActionSheetHeaderBar = tmp2(7823);
+const ActionSheetHeaderBar = tmp2(7824);
 function FocusedControlsExpanded(availableHeight) {
   let closure_3;
   let expandedControls;

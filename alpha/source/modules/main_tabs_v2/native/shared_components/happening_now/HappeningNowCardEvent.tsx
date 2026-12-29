@@ -1,9 +1,9 @@
-// Module ID: 18844
-// Function ID: 18845
+// Module ID: 18858
+// Function ID: 18859
 // Name: HappeningNowCardEvent
-// Dependencies: [19, 17, 2199, 1392, 17933, 1071, 21, 5398, 575, 1189, 9034, 504, 12967, 9343, 9470, 1259, 9480, 1419, 9469, 17934, 6979, 5925, 2034, 6121, 1114, 2]
+// Dependencies: [19, 17, 2199, 1392, 17947, 1071, 21, 5398, 575, 1189, 9034, 504, 13039, 9343, 9470, 1259, 9480, 1419, 9469, 17948, 6980, 5926, 2034, 6122, 1114, 2]
 
-// Module 18844 (HappeningNowCardEvent)
+// Module 18858 (HappeningNowCardEvent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,7 +14,7 @@ import guild_scheduled_events_GuildScheduledEventModalActionCreators from "guild
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import UserStore from "UserStore" /* 1392 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17933 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17947 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

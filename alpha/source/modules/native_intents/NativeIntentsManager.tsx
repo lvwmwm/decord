@@ -1,15 +1,15 @@
-// Module ID: 21439
-// Function ID: 21440
+// Module ID: 21461
+// Function ID: 21462
 // Name: NativeIntentsManager
-// Dependencies: [32, 5250, 5262, 5330, 5340, 5302, 1392, 1071, 21440, 21441, 6022, 15350, 1419, 1258, 5598, 7785, 2]
+// Dependencies: [32, 5250, 5262, 5330, 5340, 5302, 1392, 1071, 21462, 21463, 6023, 15404, 1419, 1258, 5599, 7786, 2]
 
-// Module 21439 (NativeIntentsManager)
+// Module 21461 (NativeIntentsManager)
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import useChannelName from "useChannelName" /* 6022 */;
-import getChannelIcon from "getChannelIcon" /* 15350 */;
-import NativeIntentsExperimentDefault from "NativeIntentsExperiment" /* 21440 */;
-import IntentsBindingsDefault from "IntentsBindings" /* 21441 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import useChannelName from "useChannelName" /* 6023 */;
+import getChannelIcon from "getChannelIcon" /* 15404 */;
+import NativeIntentsExperimentDefault from "NativeIntentsExperiment" /* 21462 */;
+import IntentsBindingsDefault from "IntentsBindings" /* 21463 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -18,7 +18,7 @@ import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 
 let id;

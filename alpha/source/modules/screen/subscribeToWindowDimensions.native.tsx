@@ -1,10 +1,10 @@
-// Module ID: 13497
-// Function ID: 13498
+// Module ID: 12199
+// Function ID: 12200
 // Name: subscribeToWindowDimensions
 // Dependencies: [1504, 2]
 // Exports: default
 
-// Module 13497 (subscribeToWindowDimensions)
+// Module 12199 (subscribeToWindowDimensions)
 import DimensionsStore from "DimensionsStore" /* 1504 */;
 import size from "module_2" /* 2 */;
 

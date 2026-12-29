@@ -1,10 +1,10 @@
-// Module ID: 14342
-// Function ID: 14343
+// Module ID: 14406
+// Function ID: 14407
 // Name: CollectiblesShopCheckoutDetails
-// Dependencies: [19, 17, 1073, 9020, 21, 5398, 575, 9030, 6121, 14343, 9079, 9043, 8909, 9019, 2118, 9039, 2121, 1074, 9739, 9738, 9031, 1114, 5925, 8536, 9749, 14344, 8927, 2183, 9764, 2]
+// Dependencies: [19, 17, 1073, 9020, 21, 5398, 575, 9030, 6122, 14407, 9079, 9043, 8909, 9019, 2118, 9039, 2121, 1074, 9739, 9738, 9031, 1114, 5926, 8536, 9749, 14408, 8927, 2183, 9764, 2]
 // Exports: default
 
-// Module 14342 (CollectiblesShopCheckoutDetails)
+// Module 14406 (CollectiblesShopCheckoutDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
@@ -12,8 +12,8 @@ import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
 import intl8 from "intl" /* 1114 */;
 import utils from "utils" /* 2118 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8536 */;
 import useShopProductItems from "useShopProductItems" /* 8909 */;
 import BundleSampleV2Default from "BundleSampleV2" /* 9019 */;
@@ -26,7 +26,7 @@ import _modDef9738 from "module_9738" /* 9738 */;
 import FractionalNitroCoinIllustration2 from "FractionalNitroCoinIllustration" /* 9739 */;
 import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9749 */;
 import getProductName from "getProductName" /* 9764 */;
-import _modDef14343 from "module_14343" /* 14343 */;
+import _modDef14407 from "module_14407" /* 14407 */;
 import react_mod from "react" /* 19 */;
 import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 9020 */;
 import Fragment from "Fragment" /* 21 */;
@@ -55,7 +55,7 @@ function ProfileEffectAssetPreview(item) {
   if (null != tmp4) {
     const obj = { style: tmp.profileEffectContainer, children: items };
     const obj2 = { source: obj3, accessibilityLabel: tmp4.accessibilityLabel, style: tmp.profileEffect, resizeMode: "cover" };
-    obj3 = { uri: _modDef14343 };
+    obj3 = { uri: _modDef14407 };
     const tmp2Result = FastImageDefault;
     items = [metroImportDefault(tmp2Result, obj2), ];
     const obj4 = { style: tmp.profileEffect, source: obj5, accessibilityLabel: tmp4.title, resizeMode: "cover" };

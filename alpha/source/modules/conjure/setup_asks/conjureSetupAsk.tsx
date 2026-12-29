@@ -1,13 +1,13 @@
-// Module ID: 19643
-// Function ID: 19644
+// Module ID: 19677
+// Function ID: 19678
 // Name: conjureSetupAsk
-// Dependencies: [5, 19, 8054, 19644, 11166, 7979, 19642, 504, 11171, 572, 8072, 1114, 4499, 2]
+// Dependencies: [5, 19, 8054, 19678, 11166, 7980, 19676, 504, 11171, 572, 8072, 1114, 4499, 2]
 // Exports: useConjureSetupAskBar
 
-// Module 19643 (conjureSetupAsk)
-import conjureChatTurns from "conjureChatTurns" /* 7979 */;
+// Module 19677 (conjureSetupAsk)
+import conjureChatTurns from "conjureChatTurns" /* 7980 */;
 import conjureSettingsRequest from "conjureSettingsRequest" /* 11166 */;
-import conjureSettingsAsks from "conjureSettingsAsks" /* 19644 */;
+import conjureSettingsAsks from "conjureSettingsAsks" /* 19678 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ConjureSettingsStore from "ConjureSettingsStore" /* 8054 */;
@@ -105,7 +105,7 @@ function newestOpenSetupAsk(message, stateFromStores, savedSettingsRequests) {
           if (null != secretRequest) {
             if (secretRequest.fields.length > 0) {
               let obj = { kind: "keys", request: secretRequest, status: str };
-              let tmp16Result = tmp16(19642);
+              let tmp16Result = tmp16(19676);
               let secrets;
               let secretRequestStatuses = tmp16Result.secretRequestStatuses;
               if (stateFromStores != null) {
@@ -122,14 +122,14 @@ function newestOpenSetupAsk(message, stateFromStores, savedSettingsRequests) {
               }
             }
           }
-          let tmp16Result6 = tmp16(19644);
+          let tmp16Result6 = tmp16(19678);
           let result1 = tmp16Result6.messageSettingsRequest(tmp3);
           tmp7 = null;
           if (null != result1) {
             let obj3 = { kind: "settings", request: result1, askId: null, canceled: null, saved: tmp16Result7.conjureSettingsRequestSaved(tmp3.id, message, tmp), superseded: result2.has(tmp3.id) };
             ({ id: obj2.askId, setupRequestCanceled: obj2.canceled } = tmp3);
-            tmp16Result7 = tmp16(19644);
-            let tmp16Result8 = tmp16(19644);
+            tmp16Result7 = tmp16(19678);
+            let tmp16Result8 = tmp16(19678);
             result2 = tmp16Result8.supersededSettingsRequests(message);
             tmp7 = obj3;
           }
@@ -139,7 +139,7 @@ function newestOpenSetupAsk(message, stateFromStores, savedSettingsRequests) {
     }
     if (null != tmp3.turn_id) {
       if (null == tmp3.settled_at) {
-        const tmp16Result9 = tmp16(7979);
+        const tmp16Result9 = tmp16(7980);
         const tmp10 = message[tmp16Result9.findTurnSegment(tmp16Result9, message, tmp3.turn_id)];
         let finished;
         if (tmp10 != null) {
@@ -156,7 +156,7 @@ function newestOpenSetupAsk(message, stateFromStores, savedSettingsRequests) {
     if (needed > 0) {
       const obj4 = { id: tmp16Result10.setupRequestId(tmp3), needed, form: tmp14 };
       tmp15 = obj4;
-      tmp16Result10 = tmp16(7979);
+      tmp16Result10 = tmp16(7980);
     }
     return tmp15;
   }

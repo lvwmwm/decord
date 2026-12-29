@@ -1,16 +1,16 @@
 // Module ID: 8674
 // Function ID: 8675
 // Name: SystemMessageUtils
-// Dependencies: [32, 5341, 502, 5250, 5262, 5340, 1392, 1071, 1114, 11, 7016, 8675, 6021, 6022, 8676, 8678, 6711, 6335, 8679, 8680, 8607, 8636, 2]
+// Dependencies: [32, 5341, 502, 5250, 5262, 5340, 1392, 1071, 1114, 11, 7017, 8675, 6022, 6023, 8676, 8678, 6712, 6336, 8679, 8680, 8607, 8636, 2]
 
 // Module 8674 (SystemMessageUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl21 from "intl" /* 1114 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
-import useChannelName from "useChannelName" /* 6022 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6335 */;
-import useMessageAuthor from "useMessageAuthor" /* 6711 */;
-import markup_MarkupParser from "markup/MarkupParser" /* 7016 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
+import useChannelName from "useChannelName" /* 6023 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6336 */;
+import useMessageAuthor from "useMessageAuthor" /* 6712 */;
+import markup_MarkupParser from "markup/MarkupParser" /* 7017 */;
 import GuildSpaceSystemMessageUtils from "GuildSpaceSystemMessageUtils" /* 8636 */;
 import AutomodNotificationEmbedTypeKeys from "AutomodNotificationEmbedTypeKeys" /* 8675 */;
 import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8676 */;
@@ -135,10 +135,10 @@ let obj = {
       const intl16 = intl21.intl;
       const formatToParts2 = intl16.formatToParts;
       if (isForumPost.isForumPost()) {
-        prop1 = tmp102(1114).t["qa0e/n"];
+        prop1 = tmp103(1114).t["qa0e/n"];
       } else {
         const isThreadResult = isForumPost.isThread();
-        const t = tmp102(1114).t;
+        const t = tmp103(1114).t;
         prop1 = isThreadResult ? t.yREUp4 : t.XCPMEG;
       }
       const obj7 = { username: name, usernameOnClick, channelName: mentions.content };

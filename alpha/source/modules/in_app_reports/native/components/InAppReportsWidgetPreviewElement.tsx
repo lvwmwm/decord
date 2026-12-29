@@ -1,10 +1,10 @@
-// Module ID: 15402
-// Function ID: 15403
+// Module ID: 15456
+// Function ID: 15457
 // Name: InAppReportsWidgetPreviewElement
-// Dependencies: [19, 17, 21, 5398, 575, 9077, 8031, 15403, 5925, 1114, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 9077, 8031, 15457, 5926, 1114, 2]
 // Exports: default
 
-// Module 15402 (InAppReportsWidgetPreviewElement)
+// Module 15456 (InAppReportsWidgetPreviewElement)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -40,14 +40,14 @@ export default function WidgetPreview(widget) {
     if (widget.games.length > 0) {
       const obj2 = { userId, widget, disableInteraction: true, cardStyle: items };
       items = [tmp3.card, tmp.card];
-      tmp5 = React3(tmp4(15403).WidgetSection, obj2);
+      tmp5 = React3(tmp4(15457).WidgetSection, obj2);
     }
   }
   let tmp7 = null;
   if (null !== tmp5) {
     const obj3 = { style: tmp.container, children: items1 };
     const obj4 = { style: tmp.title, accessibilityRole: "header", variant: "body-sm/medium", children: intl.string(intl2.t.SpsnDY) };
-    const Text = tmp4(5925).Text;
+    const Text = tmp4(5926).Text;
     intl = tmp4(1114).intl;
     items1 = [React3(Text, obj4), tmp5];
     tmp7 = hasOwnProperty(View, obj3);

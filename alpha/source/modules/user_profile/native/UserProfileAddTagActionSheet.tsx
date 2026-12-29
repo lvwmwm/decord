@@ -1,16 +1,16 @@
-// Module ID: 15435
-// Function ID: 15436
+// Module ID: 15489
+// Function ID: 15490
 // Name: UserProfileAddTagActionSheet
-// Dependencies: [19, 502, 8982, 21, 5398, 575, 7111, 15405, 7114, 1114, 15404, 7113, 7021, 7518, 504, 15410, 8031, 5848, 11033, 9097, 7818, 7817, 7161, 5924, 2]
+// Dependencies: [19, 502, 8982, 21, 5398, 575, 7112, 15459, 7115, 1114, 15458, 7114, 7022, 7519, 504, 15464, 8031, 5849, 11033, 9097, 7819, 7818, 7162, 5925, 2]
 // Exports: default
 
-// Module 15435 (UserProfileAddTagActionSheet)
+// Module 15489 (UserProfileAddTagActionSheet)
 import nativeDefault from "native" /* 575 */;
-import TableRowGroup2 from "TableRowGroup" /* 7113 */;
+import TableRowGroup2 from "TableRowGroup" /* 7114 */;
 import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8031 */;
 import Constants from "Constants" /* 8982 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15404 */;
-import UserProfileGameWidgetTagMetadata from "UserProfileGameWidgetTagMetadata" /* 15405 */;
+import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15458 */;
+import UserProfileGameWidgetTagMetadata from "UserProfileGameWidgetTagMetadata" /* 15459 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
@@ -51,9 +51,9 @@ function RadioTagSection(section) {
     },
     children: items
   };
-  const TableRadioGroup = section(7111).TableRadioGroup;
+  const TableRadioGroup = section(7112).TableRadioGroup;
   let obj2 = { label: intl.string(section(1114).t.PoWNfe), value: none };
-  let TableRadioRow = section(7114).TableRadioRow;
+  let TableRadioRow = section(7115).TableRadioRow;
   intl = section(1114).intl;
   items = [closure_6(TableRadioRow, obj2), ];
   const tags1 = section.tags;

@@ -1,21 +1,21 @@
-// Module ID: 15223
-// Function ID: 15224
+// Module ID: 15277
+// Function ID: 15278
 // Name: MediaViewer
-// Dependencies: [32, 19, 17, 21, 1383, 9109, 7834, 7861, 9140, 15224, 1662, 15208, 9175, 15226, 5919, 5951, 1715, 10137, 15227, 10139, 2]
+// Dependencies: [32, 19, 17, 21, 1383, 9109, 7835, 7862, 9140, 15278, 1662, 15262, 9175, 15280, 5920, 5952, 1715, 10137, 15281, 10139, 2]
 
-// Module 15223 (MediaViewer)
+// Module 15277 (MediaViewer)
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import useBackPressHandlerDefault from "useBackPressHandler" /* 5919 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7834 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import useBackPressHandlerDefault from "useBackPressHandler" /* 5920 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7835 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import useVideoControls from "useVideoControls" /* 9109 */;
 import MediaViewerDimensionsContext from "MediaViewerDimensionsContext" /* 9140 */;
 import DeviceOrientation from "DeviceOrientation" /* 9175 */;
-import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 15208 */;
-import useMediaViewerClosePositionDefault from "useMediaViewerClosePosition" /* 15224 */;
-import useMediaViewerPanGesture from "useMediaViewerPanGesture" /* 15226 */;
+import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 15262 */;
+import useMediaViewerClosePositionDefault from "useMediaViewerClosePosition" /* 15278 */;
+import useMediaViewerPanGesture from "useMediaViewerPanGesture" /* 15280 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -35,7 +35,7 @@ let tmp;
 const _modDef1662 = tmp(1662);
 const StatusBarDefault = tmp(10137);
 const HomeIndicatorDefault = tmp(10139);
-const MediaViewerPagerDefault = tmp(15227);
+const MediaViewerPagerDefault = tmp(15281);
 function handleOrientationChange() {
   const tmp = closure_9;
   if (tmp) {

@@ -1,7 +1,7 @@
 // Module ID: 8278
 // Function ID: 8279
 // Name: MethodPathIcon
-// Dependencies: [19, 17, 21, 5398, 575, 5916, 8279, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5917, 8279, 2]
 // Exports: default
 
 // Module 8278 (MethodPathIcon)

@@ -1,13 +1,13 @@
-// Module ID: 14768
-// Function ID: 14769
+// Module ID: 14827
+// Function ID: 14828
 // Name: PostMessageProxySocket
-// Dependencies: [1071, 14769, 7962, 14757, 2]
+// Dependencies: [1071, 14828, 7963, 14820, 2]
 
-// Module 14768 (PostMessageProxySocket)
+// Module 14827 (PostMessageProxySocket)
 import Constants from "Constants" /* 1071 */;
-import RPCErrorDefault from "RPCError" /* 7962 */;
-import RPCOpcodesDefault from "RPCOpcodes" /* 14757 */;
-import BaseSocket from "BaseSocket" /* 14769 */;
+import RPCErrorDefault from "RPCError" /* 7963 */;
+import RPCOpcodesDefault from "RPCOpcodes" /* 14820 */;
+import BaseSocket from "BaseSocket" /* 14828 */;
 import size from "module_2" /* 2 */;
 
 const RPCCloseCodes = Constants.RPCCloseCodes;

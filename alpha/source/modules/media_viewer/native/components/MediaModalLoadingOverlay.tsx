@@ -1,12 +1,12 @@
-// Module ID: 15220
-// Function ID: 15221
+// Module ID: 15274
+// Function ID: 15275
 // Name: MediaModalLoadingOverlay
-// Dependencies: [19, 17, 21, 5398, 575, 5925, 1114, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5926, 1114, 2]
 
-// Module 15220 (MediaModalLoadingOverlay)
+// Module 15274 (MediaModalLoadingOverlay)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment_mod from "Fragment" /* 21 */;

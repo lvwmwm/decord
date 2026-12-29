@@ -1,7 +1,7 @@
 // Module ID: 11008
 // Function ID: 11009
 // Name: PromoSheet
-// Dependencies: [109, 19, 17, 21, 5398, 575, 5916, 7818, 9069, 8219, 5952, 1089, 7575, 5924, 11009, 5925, 2]
+// Dependencies: [109, 19, 17, 21, 5398, 575, 5917, 7819, 9069, 8219, 5953, 1089, 7576, 5925, 11009, 5926, 2]
 // Exports: PromoSheet
 
 // Module 11008 (PromoSheet)
@@ -17,7 +17,7 @@ import size from "module_2" /* 2 */;
 let metroImportAll;
 let metroImportDefault;
 let tmp4;
-const LinearGradientDefault = tmp4(5952);
+const LinearGradientDefault = tmp4(5953);
 let closure_3 = ["title", "description", "illustration", "graphic", "gradientColor", "actions", "children"];
 const View = react_native.View;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
@@ -53,9 +53,9 @@ export function PromoSheet(actions) {
   actions = actions.actions;
   ({ title, children } = actions);
   const tmp = _objectWithoutProperties(actions, closure_3);
-  let obj = gradientColor(5916);
+  let obj = gradientColor(5917);
   const token = obj.useToken(nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND);
-  let obj2 = gradientColor(7818);
+  let obj2 = gradientColor(7819);
   const bottomSheetBottomInset = obj2.useBottomSheetBottomInset();
   const tmp7 = useMeasuredLayoutDefault();
   let num = tmp7.height;
@@ -79,7 +79,7 @@ export function PromoSheet(actions) {
     }) : undefined;
   }, items);
   const obj3 = { startExpanded: true, contentStyles: content, backgroundComponent: memo, footer: tmp14Result, children: closure_8(Stack, obj11) };
-  const BottomSheet = tmp2(7818).BottomSheet;
+  const BottomSheet = tmp2(7819).BottomSheet;
   let merged = Object.assign(tmp);
   if (null != actions) {
     const items1 = [, ];
@@ -101,11 +101,11 @@ export function PromoSheet(actions) {
     items2 = [str, token];
     items3 = [closure_7(tmp4Result, obj5), ];
     const obj6 = { style: tmp8Result.footer, children: items4 };
-    items4 = [actions, closure_7(gradientColor(7575).NavScrim, {})];
+    items4 = [actions, closure_7(gradientColor(7576).NavScrim, {})];
     items3[1] = closure_8(View, obj6);
     tmp14Result = tmp14(tmp15, obj4);
   }
-  Stack = tmp2(5924).Stack;
+  Stack = tmp2(5925).Stack;
   if (null != graphic) {
     const obj7 = { style: tmp8Result.graphic };
     const Graphic = tmp2(11009).Graphic;
@@ -119,14 +119,14 @@ export function PromoSheet(actions) {
     }
   }
   const items5 = [tmp11Result, , ];
-  const Stack2 = tmp2(5924).Stack;
+  const Stack2 = tmp2(5925).Stack;
   const items6 = [, ];
   const obj9 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp8Result.title, children: title };
-  items6[0] = closure_7(gradientColor(5925).Heading, obj9);
+  items6[0] = closure_7(gradientColor(5926).Heading, obj9);
   let tmp11Result2 = null;
   if (null != description) {
     const obj10 = { variant: "heading-md/medium", color: "text-subtle", style: tmp8Result.description, children: description };
-    tmp11Result2 = tmp11(tmp2(5925).Text, obj10);
+    tmp11Result2 = tmp11(tmp2(5926).Text, obj10);
   }
   obj11 = { spacing: 24, children: items5 };
   items6[1] = tmp11Result2;

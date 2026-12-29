@@ -1,12 +1,12 @@
 // Module ID: 9759
 // Function ID: 9760
 // Name: useOrderSigning
-// Dependencies: [5, 32, 19, 6151, 6158, 6080, 6201, 9760, 1114, 6202, 2]
+// Dependencies: [5, 32, 19, 6152, 6159, 6081, 6202, 9760, 1114, 6203, 2]
 // Exports: useOrderSigning
 
 // Module 9759 (useOrderSigning)
-import PaymentConstants from "PaymentConstants" /* 6151 */;
-import ClientBillingError2 from "ClientBillingError" /* 6158 */;
+import PaymentConstants from "PaymentConstants" /* 6152 */;
+import ClientBillingError2 from "ClientBillingError" /* 6159 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -123,7 +123,7 @@ export function useOrderSigning(order) {
                 orderSigningError = undefined;
                 c5 = 1;
                 c6 = 1;
-                return { value: "formatToPlainString", done: null };
+                return { value: "formatToPlainString", done: true };
               }
             } else if (1 === c5) {
               if (arg0 === 1) {

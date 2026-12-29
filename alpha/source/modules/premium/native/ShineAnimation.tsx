@@ -1,13 +1,13 @@
 // Module ID: 10500
 // Function ID: 10501
 // Name: ShineAnimation
-// Dependencies: [19, 17, 21, 5398, 575, 1662, 5951, 671, 10357, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 1662, 5952, 671, 10357, 2]
 
 // Module 10500 (ShineAnimation)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import timing_timing from "timing/timing" /* 5951 */;
+import timing_timing from "timing/timing" /* 5952 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

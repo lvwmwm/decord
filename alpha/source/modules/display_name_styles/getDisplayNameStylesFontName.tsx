@@ -1,10 +1,10 @@
-// Module ID: 17071
-// Function ID: 17072
+// Module ID: 17119
+// Function ID: 17120
 // Name: getDisplayNameStylesFontName
 // Dependencies: [1402, 3491, 4883, 2]
 // Exports: default
 
-// Module 17071 (getDisplayNameStylesFontName)
+// Module 17119 (getDisplayNameStylesFontName)
 import DisplayNameFont from "DisplayNameFont" /* 1402 */;
 import _modDef3491 from "module_3491" /* 3491 */;
 import _modDef4883 from "module_4883" /* 4883 */;

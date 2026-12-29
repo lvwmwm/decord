@@ -1,20 +1,20 @@
-// Module ID: 21399
-// Function ID: 21400
+// Module ID: 21421
+// Function ID: 21422
 // Name: MessageSendFailureNotificationManager
-// Dependencies: [5302, 5767, 1392, 2127, 1071, 16158, 11383, 11385, 13839, 1114, 7785, 2]
+// Dependencies: [5302, 5768, 1392, 2127, 1071, 16208, 11382, 11384, 13907, 1114, 7786, 2]
 
-// Module 21399 (MessageSendFailureNotificationManager)
+// Module 21421 (MessageSendFailureNotificationManager)
 import intl3 from "intl" /* 1114 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11383 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11385 */;
-import PushNotificationDefault from "PushNotification" /* 13839 */;
-import Constants2 from "Constants" /* 16158 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11382 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11384 */;
+import PushNotificationDefault from "PushNotification" /* 13907 */;
+import Constants2 from "Constants" /* 16208 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import UserStore from "UserStore" /* 1392 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;

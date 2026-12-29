@@ -1,13 +1,13 @@
-// Module ID: 11512
-// Function ID: 11513
+// Module ID: 11511
+// Function ID: 11512
 // Name: useCreateThread
-// Dependencies: [5, 19, 8452, 5403, 7834, 10182, 6228, 8831, 10188, 10185, 11513, 6742, 6771, 10189, 2]
+// Dependencies: [5, 19, 8452, 5403, 7835, 10182, 6229, 8831, 10188, 10185, 11512, 6743, 6772, 10189, 2]
 // Exports: default, useCreateForumPost
 
-// Module 11512 (useCreateThread)
+// Module 11511 (useCreateThread)
 import MessageConstants from "MessageConstants" /* 5403 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import DraftStore from "DraftStore" /* 8452 */;
 import MessageParserDefault from "MessageParser" /* 8831 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10185 */;
@@ -75,7 +75,7 @@ export function useCreateForumPost(parentChannel) {
   const threadSettings = parentChannel.threadSettings;
   let analyticsLocations;
   ({ appliedTags, onThreadCreated } = parentChannel);
-  analyticsLocations = analyticsLocations(7834)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7835)().analyticsLocations;
   const useCallback = react.useCallback;
   let closure_0 = _asyncToGenerator(async (arg0) => {
     let FirstThreadMessage;

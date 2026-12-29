@@ -1,27 +1,27 @@
-// Module ID: 15084
-// Function ID: 15085
+// Module ID: 15139
+// Function ID: 15140
 // Name: GuildProfileCTA
-// Dependencies: [19, 6024, 1071, 1081, 21, 12830, 10643, 5834, 9207, 8165, 12514, 15085, 5770, 6806, 6828, 6850, 9206, 6804, 5939, 1114, 2]
+// Dependencies: [19, 6025, 1071, 1081, 21, 12906, 10643, 5835, 9207, 8165, 12590, 15140, 5771, 6807, 6829, 6851, 9206, 6805, 5940, 1114, 2]
 // Exports: default
 
-// Module 15084 (GuildProfileCTA)
+// Module 15139 (GuildProfileCTA)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5770 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6804 */;
-import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6806 */;
-import GuildProfileTypes from "GuildProfileTypes" /* 6828 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5771 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6805 */;
+import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6807 */;
+import GuildProfileTypes from "GuildProfileTypes" /* 6829 */;
 import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9206 */;
 import transitionToGuild from "transitionToGuild" /* 9207 */;
-import handleNSFWGuildInvite from "handleNSFWGuildInvite" /* 12514 */;
+import handleNSFWGuildInvite from "handleNSFWGuildInvite" /* 12590 */;
 import react_mod from "react" /* 19 */;
-import InviteStore from "InviteStore" /* 6024 */;
+import InviteStore from "InviteStore" /* 6025 */;
 import size from "module_2" /* 2 */;
 
 let tmp4;
-const MemberVerificationModalActionCreators = tmp4(6850);
+const MemberVerificationModalActionCreators = tmp4(6851);
 let react = react_mod;
 const AnalyticsObjects = Constants.AnalyticsObjects;
 const constants = UserSettingsConstants.ProfileCustomizationScrollPositions;

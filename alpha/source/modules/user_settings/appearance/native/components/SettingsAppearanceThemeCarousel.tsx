@@ -1,21 +1,21 @@
-// Module ID: 17906
-// Function ID: 17907
+// Module ID: 17920
+// Function ID: 17921
 // Name: SettingsAppearanceThemeCarousel
-// Dependencies: [32, 19, 17, 17907, 1071, 5423, 21, 1662, 1189, 5398, 575, 5908, 16471, 17048, 6274, 1634, 5427, 5951, 6861, 12, 17908, 10327, 5925, 10714, 5836, 1114, 17911, 5431, 17170, 17915, 2]
+// Dependencies: [32, 19, 17, 17921, 1071, 5423, 21, 1662, 1189, 5398, 575, 5909, 16522, 17096, 6275, 1634, 5427, 5952, 6862, 12, 17922, 10327, 5926, 10714, 5837, 1114, 17925, 5431, 17218, 17929, 2]
 // Exports: default
 
-// Module 17906 (SettingsAppearanceThemeCarousel)
+// Module 17920 (SettingsAppearanceThemeCarousel)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1189 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 16471 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 16522 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 17907 */;
+import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 17921 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5423 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1662 from "module_1662" /* 1662 */;
@@ -42,7 +42,7 @@ let obj9;
 let size;
 let tmp2;
 let unpackModuleId;
-const timingPresets = tmp2(6861);
+const timingPresets = tmp2(6862);
 ({ View: hasOwnProperty, ScrollView: metroRequire } = react_native);
 let ThemeTypes = Constants.ThemeTypes;
 ({ HexagonCampaignPerk: c9, HexagonCampaignPerkAvailability: c10 } = HexagonCampaignConstants);

@@ -1,9 +1,9 @@
-// Module ID: 6676
-// Function ID: 6677
+// Module ID: 6677
+// Function ID: 6678
 // Name: CheckpointCharacterAura
 // Dependencies: [2]
 
-// Module 6676 (CheckpointCharacterAura)
+// Module 6677 (CheckpointCharacterAura)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CheckpointCharacterAura.tsx");

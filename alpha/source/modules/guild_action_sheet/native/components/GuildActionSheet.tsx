@@ -1,22 +1,22 @@
-// Module ID: 15919
-// Function ID: 15920
+// Module ID: 15971
+// Function ID: 15972
 // Name: GuildActionSheet
-// Dependencies: [19, 17, 21, 5398, 575, 1637, 8912, 7818, 7161, 1383, 15914, 15920, 15843, 15925, 15928, 7823, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 1637, 8912, 7819, 7162, 1383, 15966, 15972, 15895, 15977, 15980, 7824, 2]
 
-// Module 15919 (GuildActionSheet)
+// Module 15971 (GuildActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import BottomSheetModal from "BottomSheetModal" /* 7161 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7823 */;
+import BottomSheetModal from "BottomSheetModal" /* 7162 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7819 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7824 */;
 import react2 from "react" /* 8912 */;
-import GuildActionSheetActions from "GuildActionSheetActions" /* 15843 */;
-import GuildActionSheetHeaderDefault from "GuildActionSheetHeader" /* 15914 */;
-import GuildActionSheetTabItemsDefault from "GuildActionSheetTabItems" /* 15920 */;
-import GuildActionSheetProgressDefault from "GuildActionSheetProgress" /* 15925 */;
-import GuildActionSheetEmojiSectionDefault from "GuildActionSheetEmojiSection" /* 15928 */;
+import GuildActionSheetActions from "GuildActionSheetActions" /* 15895 */;
+import GuildActionSheetHeaderDefault from "GuildActionSheetHeader" /* 15966 */;
+import GuildActionSheetTabItemsDefault from "GuildActionSheetTabItems" /* 15972 */;
+import GuildActionSheetProgressDefault from "GuildActionSheetProgress" /* 15977 */;
+import GuildActionSheetEmojiSectionDefault from "GuildActionSheetEmojiSection" /* 15980 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

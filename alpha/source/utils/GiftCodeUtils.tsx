@@ -1,24 +1,24 @@
-// Module ID: 6153
-// Function ID: 6154
+// Module ID: 6154
+// Function ID: 6155
 // Name: GiftCodeUtils
-// Dependencies: [5, 32, 6154, 1392, 1071, 1394, 5972, 5816, 6155, 1259, 5222, 6177, 1114, 6178, 1258, 504, 6179, 2183, 2]
+// Dependencies: [5, 32, 6155, 1392, 1071, 1394, 5973, 5817, 6156, 1259, 5222, 6178, 1114, 6179, 1258, 504, 6180, 2183, 2]
 // Exports: cleanCode, findGiftCodes, firstLibraryApplicationForGiftCode, getBodyText, getButtonText, getErrorMessage, getGiftCodeURL, getGiftExperience, getHeaderText, getStep, getSubscriptionGiftStartHeaderText, getSubscriptionGiftSuccessText, isGiftCodeEmbed, makeComboId, parseComboId, processGiftCodeInput, resolveGiftCode, shouldShowCustomGiftExperience, trackGiftCodeCopy, trackStep, useGetGiftCode
 
-// Module 6153 (GiftCodeUtils)
+// Module 6154 (GiftCodeUtils)
 import intl13 from "intl" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
-import shared_PlatformUtils from "shared/PlatformUtils" /* 5816 */;
-import getAnalyticsDataForSKUDefault from "getAnalyticsDataForSKU" /* 6177 */;
-import GiftSubscriptionCodeUtils from "GiftSubscriptionCodeUtils" /* 6179 */;
+import shared_PlatformUtils from "shared/PlatformUtils" /* 5817 */;
+import getAnalyticsDataForSKUDefault from "getAnalyticsDataForSKU" /* 6178 */;
+import GiftSubscriptionCodeUtils from "GiftSubscriptionCodeUtils" /* 6180 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import PremiumPaymentModalStore from "PremiumPaymentModalStore" /* 6154 */;
+import PremiumPaymentModalStore from "PremiumPaymentModalStore" /* 6155 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
-import RegexUtils from "RegexUtils" /* 5972 */;
+import RegexUtils from "RegexUtils" /* 5973 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,7 +33,7 @@ let map1;
 let metroImportAll;
 let metroImportDefault;
 let unpackModuleId;
-const f92915 = () => "[abcdefghjkmnpqrstuvwxyzABCDEFGHJKMNPQRSTUVWXYZ23456789]{" + c0 + "}";
+const f93070 = () => "[abcdefghjkmnpqrstuvwxyzABCDEFGHJKMNPQRSTUVWXYZ23456789]{" + c0 + "}";
 let obj = function _resolveGiftCode() {
   obj = _asyncToGenerator(async (gift_code) => {
     let closure_1 = arg1;
@@ -83,7 +83,7 @@ let obj = function _resolveGiftCode() {
               body = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c6) {
             if (arg0 === 1) {
@@ -222,16 +222,16 @@ const items3 = [
 const regExp1 = new RegExp("(?: |^|https?://)(?:" + items3.join("|") + ")(/|(/)?\\?code=)([a-z0-9-]+)", "gi");
 const ArrayResult = Array(4);
 const fillResult = ArrayResult.fill(undefined);
-let mapped = fillResult.map(f92915);
+let mapped = fillResult.map(f93070);
 const items4 = [mapped.join("-?"), , , ];
 const ArrayResult1 = Array(6);
 const fillResult1 = ArrayResult1.fill(undefined);
-const mapped1 = fillResult1.map(f92915);
+const mapped1 = fillResult1.map(f93070);
 items4[1] = mapped1.join("-?");
 let c0 = 5;
 const ArrayResult2 = Array(3);
 const fillResult2 = ArrayResult2.fill(undefined);
-const mapped2 = fillResult2.map(f92915);
+const mapped2 = fillResult2.map(f93070);
 items4[2] = mapped2.join("-?");
 items4[3] = "[a-zA-Z]{4}-?[0-9a-zA-Z]{4}-?[a-zA-Z]{4}";
 const regExp2 = new RegExp("^(WUMP-?)?(" + items4.join("|") + ")$");
@@ -624,7 +624,7 @@ export function getBodyText(arg0) {
   } else if (constants3.SUCCESS === step) {
     let otherwiseResult;
     if (null != subscriptionPlan) {
-      const str = subscriptionPlan(6178);
+      const str = subscriptionPlan(6179);
       const match = str.match(subscriptionPlan);
       const obj3 = { interval: constants6.MONTH, premiumSubscriptionType: closure_13.TIER_2 };
       const obj4 = { interval: constants6.YEAR, premiumSubscriptionType: closure_13.TIER_2 };

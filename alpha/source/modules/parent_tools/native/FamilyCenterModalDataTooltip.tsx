@@ -1,28 +1,28 @@
-// Module ID: 17421
-// Function ID: 17422
+// Module ID: 17469
+// Function ID: 17470
 // Name: FamilyCenterModalDataTooltip
-// Dependencies: [19, 17, 8520, 21, 6961, 13090, 6119, 15604, 6963, 8261, 6143, 13092, 5398, 575, 5925, 13088, 1114, 2935, 13089, 8583, 8586, 8218, 8220, 12795, 5939, 5973, 7050, 12631, 2]
+// Dependencies: [19, 17, 8520, 21, 6962, 13162, 6120, 15656, 6964, 8261, 6144, 13164, 5398, 575, 5926, 13160, 1114, 2935, 13161, 8583, 8586, 8218, 8220, 12871, 5940, 5974, 7051, 12707, 2]
 // Exports: default
 
-// Module 17421 (FamilyCenterModalDataTooltip)
+// Module 17469 (FamilyCenterModalDataTooltip)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import _modDef2935 from "module_2935" /* 2935 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import FriendsIcon from "FriendsIcon" /* 6119 */;
-import ClockIcon from "ClockIcon" /* 6143 */;
-import ChatIcon from "ChatIcon" /* 6961 */;
-import ThreadIcon from "ThreadIcon" /* 6963 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import FriendsIcon from "FriendsIcon" /* 6120 */;
+import ClockIcon from "ClockIcon" /* 6144 */;
+import ChatIcon from "ChatIcon" /* 6962 */;
+import ThreadIcon from "ThreadIcon" /* 6964 */;
 import CreditCardIcon from "CreditCardIcon" /* 8261 */;
 import FamilyCenterConstants from "FamilyCenterConstants" /* 8520 */;
 import useSubscriptionParentalConsentEnabledDefault from "useSubscriptionParentalConsentEnabled" /* 8583 */;
-import Modal2 from "Modal" /* 12631 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 13089 */;
-import PhoneIcon from "PhoneIcon" /* 13090 */;
-import GiftIcon from "GiftIcon" /* 13092 */;
-import ServerGridIcon from "ServerGridIcon" /* 15604 */;
+import Modal2 from "Modal" /* 12707 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 13161 */;
+import PhoneIcon from "PhoneIcon" /* 13162 */;
+import GiftIcon from "GiftIcon" /* 13164 */;
+import ServerGridIcon from "ServerGridIcon" /* 15656 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

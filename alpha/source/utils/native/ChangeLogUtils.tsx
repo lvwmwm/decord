@@ -1,19 +1,19 @@
 // Module ID: 8758
 // Function ID: 8759
 // Name: utils/ChangeLogUtils
-// Dependencies: [19, 17, 21, 5398, 575, 6268, 5958, 5925, 5412, 8759, 7015, 8760, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 6269, 5959, 5926, 5412, 8759, 7016, 8760, 2]
 
 // Module 8758 (utils/ChangeLogUtils)
 import react_native from "react-native" /* 17 */;
 import Fragment2 from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react2 from "react" /* 5412 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import LegacyTokens from "LegacyTokens" /* 6268 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import LegacyTokens from "LegacyTokens" /* 6269 */;
 import ChangelogInlineImageDefault from "ChangelogInlineImage" /* 8760 */;
 import React from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5398 */;
-import CustomMarkup from "CustomMarkup" /* 5958 */;
+import CustomMarkup from "CustomMarkup" /* 5959 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -22,7 +22,7 @@ let closure_4, dependencyMap, item, length;
 let obj2;
 let obj3;
 let tmp2;
-const MarkupRulesUtils = tmp2(7015);
+const MarkupRulesUtils = tmp2(7016);
 function ChangeLogLink(arg0) {
   let node;
   let output;
@@ -101,7 +101,7 @@ function ChangeLogParagraph(state) {
     Paragraph = components.Paragraph;
   }
   if (Paragraph == null) {
-    Paragraph = output(5925).Text;
+    Paragraph = output(5926).Text;
   }
   let tmp6 = dependencyMap;
   const obj = output(8759);

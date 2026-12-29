@@ -1,14 +1,14 @@
 // Module ID: 9606
 // Function ID: 9607
 // Name: GameProfileScreen
-// Dependencies: [32, 19, 17, 9607, 21, 5398, 575, 5939, 1114, 8912, 9608, 6113, 9610, 9576, 7001, 1662, 9605, 9611, 5951, 1715, 9612, 9617, 9634, 5834, 9636, 7818, 7161, 9637, 9635, 9639, 9817, 9827, 9828, 7823, 2]
+// Dependencies: [32, 19, 17, 9607, 21, 5398, 575, 5940, 1114, 8912, 9608, 6114, 9610, 9576, 7002, 1662, 9605, 9611, 5952, 1715, 9612, 9617, 9634, 5835, 9636, 7819, 7162, 9637, 9635, 9639, 9817, 9827, 9828, 7824, 2]
 // Exports: default
 
 // Module 9606 (GameProfileScreen)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5834 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9605 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
 import getGameProfileStoreWebsiteDataDefault from "getGameProfileStoreWebsiteData" /* 9617 */;

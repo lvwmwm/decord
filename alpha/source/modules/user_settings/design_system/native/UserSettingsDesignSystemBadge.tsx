@@ -1,19 +1,19 @@
-// Module ID: 18482
-// Function ID: 18483
+// Module ID: 18496
+// Function ID: 18497
 // Name: UserSettingsDesignSystemBadge
-// Dependencies: [32, 19, 17, 21, 5398, 575, 6985, 9066, 14415, 14417, 14419, 14421, 10088, 5924, 5925, 7038, 7111, 7114, 7135, 7879, 7024, 1189, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 6986, 9066, 14479, 14481, 14483, 14485, 10088, 5925, 5926, 7039, 7112, 7115, 7136, 7880, 7025, 1189, 2]
 // Exports: default
 
-// Module 18482 (UserSettingsDesignSystemBadge)
+// Module 18496 (UserSettingsDesignSystemBadge)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import Card_Card from "Card/Card" /* 7024 */;
-import Badge_Badge from "Badge/Badge" /* 7038 */;
-import TableSwitchRow from "TableSwitchRow" /* 7879 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import Card_Card from "Card/Card" /* 7025 */;
+import Badge_Badge from "Badge/Badge" /* 7039 */;
+import TableSwitchRow from "TableSwitchRow" /* 7880 */;
 import StarIcon3 from "StarIcon" /* 10088 */;
-import ExperimentalEpicIcon from "ExperimentalEpicIcon" /* 14419 */;
+import ExperimentalEpicIcon from "ExperimentalEpicIcon" /* 14483 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -71,17 +71,17 @@ function Playground() {
   if (first3) {
     let StarIcon;
     if ("premium" === first) {
-      StarIcon = tmp14(6985).LockIcon;
+      StarIcon = tmp14(6986).LockIcon;
     } else if ("inverted" === first) {
       StarIcon = tmp14(9066).TagIcon;
     } else if ("rarity-common" === first) {
-      StarIcon = tmp14(14415).ExperimentalCommonIcon;
+      StarIcon = tmp14(14479).ExperimentalCommonIcon;
     } else if ("rarity-rare" === first) {
-      StarIcon = tmp14(14417).ExperimentalRareIcon;
+      StarIcon = tmp14(14481).ExperimentalRareIcon;
     } else if ("rarity-epic" === first) {
-      StarIcon = tmp14(14419).ExperimentalEpicIcon;
+      StarIcon = tmp14(14483).ExperimentalEpicIcon;
     } else if ("rarity-mythic" === first) {
-      StarIcon = tmp14(14421).ExperimentalMythicIcon;
+      StarIcon = tmp14(14485).ExperimentalMythicIcon;
     } else {
       StarIcon = tmp14(10088).StarIcon;
     }
@@ -98,7 +98,7 @@ function Playground() {
       return closure_1_7(require("TableRadioRow").TableRadioRow, obj, label);
     })
   };
-  const TableRadioGroup = tmp14(7111).TableRadioGroup;
+  const TableRadioGroup = tmp14(7112).TableRadioGroup;
   items[2] = metroImportDefault(TableRadioGroup, obj5);
   const obj6 = {
     title: "Type",
@@ -110,12 +110,12 @@ function Playground() {
       return closure_1_7(require("TableRadioRow").TableRadioRow, obj, label.value);
     })
   };
-  const TableRadioGroup2 = tmp14(7111).TableRadioGroup;
+  const TableRadioGroup2 = tmp14(7112).TableRadioGroup;
   items[3] = metroImportDefault(TableRadioGroup2, obj6);
   let tmp16Result = null;
   if ("custom" === first1) {
     const obj7 = { label: "Custom text", value: first2, onChange: tmp9 };
-    tmp16Result = tmp16(tmp14(7135).TextInput, obj7);
+    tmp16Result = tmp16(tmp14(7136).TextInput, obj7);
   }
   items[4] = tmp16Result;
   items[5] = metroImportDefault(TableSwitchRow.TableSwitchRow, { label: "Leading icon", value: first3, onValueChange: tmp12, start: true, end: true });
@@ -154,35 +154,35 @@ function VariantMatrix() {
       const Badge = Badge_Badge.Badge;
       const tmp5 = metroRequire;
       if ("premium" === variant) {
-        StarIcon = tmp2(6985).LockIcon;
+        StarIcon = tmp2(6986).LockIcon;
       } else if ("inverted" === variant) {
         StarIcon = tmp2(9066).TagIcon;
       } else if ("rarity-common" === variant) {
-        StarIcon = tmp2(14415).ExperimentalCommonIcon;
+        StarIcon = tmp2(14479).ExperimentalCommonIcon;
       } else if ("rarity-rare" === variant) {
-        StarIcon = tmp2(14417).ExperimentalRareIcon;
+        StarIcon = tmp2(14481).ExperimentalRareIcon;
       } else if ("rarity-epic" === variant) {
-        StarIcon = tmp2(14419).ExperimentalEpicIcon;
+        StarIcon = tmp2(14483).ExperimentalEpicIcon;
       } else if ("rarity-mythic" === variant) {
-        StarIcon = tmp2(14421).ExperimentalMythicIcon;
+        StarIcon = tmp2(14485).ExperimentalMythicIcon;
       } else {
         StarIcon = tmp2(10088).StarIcon;
       }
       items1[3] = metroImportDefault(Badge, obj7);
       const obj8 = { type: { text: "Custom" }, variant, icon: StarIcon2 };
-      const Badge2 = tmp2(7038).Badge;
+      const Badge2 = tmp2(7039).Badge;
       if ("premium" === variant) {
-        StarIcon2 = tmp2(6985).LockIcon;
+        StarIcon2 = tmp2(6986).LockIcon;
       } else if ("inverted" === variant) {
         StarIcon2 = tmp2(9066).TagIcon;
       } else if ("rarity-common" === variant) {
-        StarIcon2 = tmp2(14415).ExperimentalCommonIcon;
+        StarIcon2 = tmp2(14479).ExperimentalCommonIcon;
       } else if ("rarity-rare" === variant) {
-        StarIcon2 = tmp2(14417).ExperimentalRareIcon;
+        StarIcon2 = tmp2(14481).ExperimentalRareIcon;
       } else if ("rarity-epic" === variant) {
-        StarIcon2 = tmp2(14419).ExperimentalEpicIcon;
+        StarIcon2 = tmp2(14483).ExperimentalEpicIcon;
       } else if ("rarity-mythic" === variant) {
-        StarIcon2 = tmp2(14421).ExperimentalMythicIcon;
+        StarIcon2 = tmp2(14485).ExperimentalMythicIcon;
       } else {
         StarIcon2 = tmp2(10088).StarIcon;
       }

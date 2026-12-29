@@ -1,11 +1,11 @@
-// Module ID: 6762
-// Function ID: 6763
+// Module ID: 6763
+// Function ID: 6764
 // Name: react-native
-// Dependencies: [6763, 2]
+// Dependencies: [6764, 2]
 // Exports: default
 
-// Module 6762 (react-native)
-import react_nativeDefault from "react-native" /* 6763 */;
+// Module 6763 (react-native)
+import react_nativeDefault from "react-native" /* 6764 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/native_permissions/mobile/openPrivacySettings.native.tsx");

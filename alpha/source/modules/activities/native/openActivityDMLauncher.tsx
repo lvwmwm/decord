@@ -1,10 +1,10 @@
-// Module ID: 15932
-// Function ID: 15933
+// Module ID: 15984
+// Function ID: 15985
 // Name: openActivityDMLauncher
-// Dependencies: [5, 1508, 15340, 11197, 7861, 8488, 7835, 8194, 5991, 1635, 2]
+// Dependencies: [5, 1508, 15394, 11197, 7862, 8488, 7836, 8194, 5992, 1635, 2]
 // Exports: default
 
-// Module 15932 (openActivityDMLauncher)
+// Module 15984 (openActivityDMLauncher)
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1508 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -67,7 +67,7 @@ let obj = function _openActivityDMLauncher() {
               id = undefined;
               c3 = 1;
               linkChannelId = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c3) {
             if (arg0 === 1) {

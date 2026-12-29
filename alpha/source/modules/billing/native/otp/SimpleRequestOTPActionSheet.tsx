@@ -1,10 +1,10 @@
-// Module ID: 18358
-// Function ID: 18359
+// Module ID: 18372
+// Function ID: 18373
 // Name: SimpleRequestOTPActionSheet
-// Dependencies: [5, 32, 19, 17, 1392, 6794, 1071, 1394, 21, 3, 1637, 10681, 504, 12292, 8524, 2117, 10332, 14346, 5834, 5833, 8537, 5924, 5925, 7024, 5939, 10779, 1273, 10493, 7818, 10772, 2]
+// Dependencies: [5, 32, 19, 17, 1392, 6795, 1071, 1394, 21, 3, 1637, 10681, 504, 12370, 8524, 2117, 10332, 14410, 5835, 5834, 8537, 5925, 5926, 7025, 5940, 10779, 1273, 10493, 7819, 10772, 2]
 // Exports: default
 
-// Module 18358 (SimpleRequestOTPActionSheet)
+// Module 18372 (SimpleRequestOTPActionSheet)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
@@ -18,7 +18,7 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import SKUStore from "SKUStore" /* 6794 */;
+import SKUStore from "SKUStore" /* 6795 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -42,7 +42,7 @@ function GiftPurchaseSKUView(selectedSkuId) {
   let obj7;
   let tmp16;
   let tmp17;
-  const f117791 = () => {
+  const f117996 = () => {
     let items;
     if (null == c5) {
       items = ["Loading...", "Loading..."];
@@ -130,7 +130,7 @@ function GiftPurchaseSKUView(selectedSkuId) {
   let obj3 = selectedSkuId(504);
   let items = [closure_8];
   const stateFromStores = obj3.useStateFromStores(items, () => SKUStore.get(selectedSkuId));
-  let obj4 = selectedSkuId(12292);
+  let obj4 = selectedSkuId(12370);
   const fetchCollectiblesProduct = obj4.useFetchCollectiblesProduct(selectedSkuId);
   const product = fetchCollectiblesProduct.product;
   react = product;
@@ -280,10 +280,10 @@ function GiftPurchaseSKUView(selectedSkuId) {
     giftParams: obj7
   };
   obj7 = { isGift: true, options: { recipient_id: giftRecipientId, custom_message: giftMessage, gift_style: giftStyle } };
-  closure_8 = tmp(14346)(obj6);
+  closure_8 = tmp(14410)(obj6);
   const items5 = [product];
-  [tmp16, tmp17] = tmp3(obj.useMemo(f117791, items5), 2);
-  tmp3(obj.useMemo(f117791, items5), 2);
+  [tmp16, tmp17] = tmp3(obj.useMemo(f117996, items5), 2);
+  tmp3(obj.useMemo(f117996, items5), 2);
   if (!isFetching) {
     isFetching = first;
   }
@@ -291,9 +291,9 @@ function GiftPurchaseSKUView(selectedSkuId) {
     isFetching = null == product;
   }
   const obj8 = { spacing: 24, style: { paddingTop: rect.top, paddingBottom: rect.bottom, paddingHorizontal: 12 }, children: items7 };
-  const Stack = tmp7(5924).Stack;
+  const Stack = tmp7(5925).Stack;
   let name;
-  const Text = tmp7(5925).Text;
+  const Text = tmp7(5926).Text;
   if (stateFromStores != null) {
     name = stateFromStores.name;
   }
@@ -308,9 +308,9 @@ function GiftPurchaseSKUView(selectedSkuId) {
   }
   items6[14] = str;
   items7 = [tmp18(Text, { variant: "body-md/medium", color: "text-overlay-light", children: items6 }), , ];
-  const Card = tmp7(7024).Card;
+  const Card = tmp7(7025).Card;
   let str4 = "Send Gift";
-  const Button = tmp7(5939).Button;
+  const Button = tmp7(5940).Button;
   if (isFetching) {
     str4 = "Loading...";
   }
@@ -325,10 +325,10 @@ function GiftPurchaseSKUView(selectedSkuId) {
   };
   items7[1] = closure_12(Card, obj9);
   const obj11 = { children: items9 };
-  const Card2 = tmp7(7024).Card;
+  const Card2 = tmp7(7025).Card;
   const obj12 = { variant: "body-md/medium", color: "text-overlay-light", children: items8 };
   items8 = ["Select style: ", giftStyle];
-  items9 = [tmp18(tmp7(5925).Text, obj12), tmp21(tmp(10779), {})];
+  items9 = [tmp18(tmp7(5926).Text, obj12), tmp21(tmp(10779), {})];
   items7[2] = closure_11(Card2, obj11);
   return closure_11(Stack, obj8);
 }
@@ -373,7 +373,7 @@ function SimpleRequestOTPActionSheet(giftMessage) {
   tmp8 = closure_12;
   const items = [closure_12(require("Text/Text").Text, { variant: "body-lg/semibold", color: "text-feedback-warning", children: "Gift purchasing is the only supported feature on Android in this version." }), ];
   let str = "none";
-  const Text = tmp(5925).Text;
+  const Text = tmp(5926).Text;
   const tmp7 = View;
   if (null != requestType) {
     str = requestType;

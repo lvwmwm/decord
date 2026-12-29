@@ -1,17 +1,17 @@
-// Module ID: 12382
-// Function ID: 12383
+// Module ID: 12458
+// Function ID: 12459
 // Name: useScrollHandlers
-// Dependencies: [19, 10141, 3, 5908, 12349, 1266, 12009, 10034, 12011, 6274, 2]
+// Dependencies: [19, 10141, 3, 5909, 12427, 1266, 12008, 10034, 12010, 6275, 2]
 // Exports: default
 
-// Module 12382 (useScrollHandlers)
+// Module 12458 (useScrollHandlers)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 1266 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5908 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5909 */;
 import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 10034 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 12009 */;
-import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 12011 */;
-import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 12349 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 12008 */;
+import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 12010 */;
+import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 12427 */;
 import react from "react" /* 19 */;
 import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10141 */;
 import size from "module_2" /* 2 */;
@@ -21,7 +21,7 @@ let hasMoreAfter, importDefault;
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const QuestTypes = tmp(6274);
+const QuestTypes = tmp(6275);
 ({ updateIsAtBottom: closure_4, updateShouldShowJumpToPresentButton: hasOwnProperty } = useChatBottomManagerUIStore);
 const tmp3 = new LoggerDefault("useScrollHandlers");
 let closure_6 = tmp3;

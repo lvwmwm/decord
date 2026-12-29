@@ -1,9 +1,9 @@
-// Module ID: 12461
-// Function ID: 12462
+// Module ID: 12537
+// Function ID: 12538
 // Name: GuildRoleConnectionsConnectAccountsActionSheet
-// Dependencies: [5, 32, 19, 17, 7774, 2199, 1411, 502, 5250, 7641, 5311, 5330, 7859, 1071, 21, 5398, 575, 6214, 7643, 1419, 5405, 1189, 6920, 6022, 5925, 1114, 7858, 12462, 7837, 9498, 12463, 12464, 12, 5916, 12465, 38, 6116, 6138, 12468, 5934, 8423, 7857, 504, 7860, 6800, 1259, 5785, 5834, 8444, 12469, 8092, 572, 5973, 8075, 2128, 8073, 12474, 7818, 12475, 7882, 5939, 2]
+// Dependencies: [5, 32, 19, 17, 7775, 2199, 1411, 502, 5250, 7642, 5311, 5330, 7860, 1071, 21, 5398, 575, 6215, 7644, 1419, 5405, 1189, 6921, 6023, 5926, 1114, 7859, 12538, 7838, 9498, 12539, 12540, 12, 5917, 12541, 38, 6117, 6139, 12544, 5935, 8423, 7858, 504, 7861, 6801, 1259, 5786, 5835, 8444, 12545, 8092, 572, 5974, 8075, 2128, 8073, 12550, 7819, 12551, 7883, 5940, 2]
 
-// Module 12461 (GuildRoleConnectionsConnectAccountsActionSheet)
+// Module 12537 (GuildRoleConnectionsConnectAccountsActionSheet)
 import _modDef12 from "module_12" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -13,36 +13,36 @@ import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import shared from "shared" /* 5405 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useMountEffectDefault from "useMountEffect" /* 5934 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import useChannelNameDefault from "useChannelName" /* 6022 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;
-import useThemeDefault from "useTheme" /* 6214 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
-import PlatformsDefault from "Platforms" /* 7643 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7857 */;
-import ConnectionsUtils from "ConnectionsUtils" /* 7858 */;
-import getConnectionsRolesDefault from "getConnectionsRoles" /* 7860 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useMountEffectDefault from "useMountEffect" /* 5935 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import useChannelNameDefault from "useChannelName" /* 6023 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6139 */;
+import useThemeDefault from "useTheme" /* 6215 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6921 */;
+import PlatformsDefault from "Platforms" /* 7644 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7858 */;
+import ConnectionsUtils from "ConnectionsUtils" /* 7859 */;
+import getConnectionsRolesDefault from "getConnectionsRoles" /* 7861 */;
 import openUserSettings from "openUserSettings" /* 8444 */;
-import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12474 */;
+import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12550 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7774 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7775 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import Constants_mod from "Constants" /* 7859 */;
+import Constants_mod from "Constants" /* 7860 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -474,7 +474,7 @@ function ConnectionsChecks(eligibilityStatesGroups) {
       }
     }
   }, items3);
-  let obj2 = eligibilityStatesGroups(5916);
+  let obj2 = eligibilityStatesGroups(5917);
   roleColor = obj2.useToken(nativeDefault.unsafe_rawColors.GREEN_330);
   let obj3 = {
     children: sorted.map(function(item) {
@@ -939,7 +939,7 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
     let tmp4;
     let tmp58;
     let tmp9;
-    const f106110 = () => {
+    const f106412 = () => {
       let tmp3;
       let tmp2 = null;
       if (null != initialAttemptedPlatformType) {
@@ -1046,8 +1046,8 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
     const stateFromStores2 = obj3.useStateFromStores(items2, () => first2.getId());
     [first2, closure_13] = react.useState(null);
     [first3, closure_15] = react.useState(null);
-    [tmp27, c16] = react.useState(f106110);
-    _slicedToArray(react.useState(f106110), 2);
+    [tmp27, c16] = react.useState(f106412);
+    _slicedToArray(react.useState(f106412), 2);
     [arr6, c17] = react.useState(null);
     _slicedToArray(react.useState(null), 2);
     const tmp30 = role(initialAttemptedPlatformType[17])();

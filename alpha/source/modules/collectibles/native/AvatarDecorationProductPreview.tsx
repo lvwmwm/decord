@@ -1,10 +1,10 @@
-// Module ID: 15265
-// Function ID: 15266
+// Module ID: 15319
+// Function ID: 15320
 // Name: AvatarDecorationProductPreview
 // Dependencies: [19, 17, 21, 5398, 8927, 8909, 1114, 1189, 2]
 // Exports: default
 
-// Module 15265 (AvatarDecorationProductPreview)
+// Module 15319 (AvatarDecorationProductPreview)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;

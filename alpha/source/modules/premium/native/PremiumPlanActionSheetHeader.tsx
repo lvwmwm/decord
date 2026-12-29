@@ -1,16 +1,16 @@
-// Module ID: 6206
-// Function ID: 6207
+// Module ID: 6207
+// Function ID: 6208
 // Name: PremiumPlanActionSheetHeader
-// Dependencies: [19, 17, 1394, 6207, 21, 5398, 6208, 6209, 2183, 5952, 1091, 6121, 6210, 6211, 6212, 6213, 10357, 10356, 10449, 2]
+// Dependencies: [19, 17, 1394, 6208, 21, 5398, 6209, 6210, 2183, 5953, 1091, 6122, 6211, 6212, 6213, 6214, 10357, 10356, 10449, 2]
 // Exports: default
 
-// Module 6206 (PremiumPlanActionSheetHeader)
+// Module 6207 (PremiumPlanActionSheetHeader)
 import react_native from "react-native" /* 17 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import ColorConstants from "ColorConstants" /* 6207 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import ColorConstants from "ColorConstants" /* 6208 */;
 import react from "react" /* 19 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import Fragment from "Fragment" /* 21 */;
@@ -71,12 +71,12 @@ export default function PremiumPlanActionSheetHeader(arg0) {
   const tmp14 = LinearGradientDefault;
   tmp6Result = PremiumUtils;
   if (TIER_0.TIER_0 === premiumType) {
-    tmp17Result = tmp13(6208);
+    tmp17Result = tmp13(6209);
   } else {
     tmp17Result = null;
     if (TIER_0.TIER_1 !== premiumType) {
       if (TIER_0.TIER_2 === premiumType) {
-        tmp17Result = tmp13(6209);
+        tmp17Result = tmp13(6210);
       }
     }
   }
@@ -85,12 +85,12 @@ export default function PremiumPlanActionSheetHeader(arg0) {
     const tmp13Result5 = FastImageDefault;
     const tmp17 = metroImportDefault;
     if (TIER_0.TIER_0 === premiumType) {
-      tmp13Result6 = tmp13(6208);
+      tmp13Result6 = tmp13(6209);
     } else {
       tmp13Result6 = null;
       if (TIER_0.TIER_1 !== premiumType) {
         if (TIER_0.TIER_2 === premiumType) {
-          tmp13Result6 = tmp13(6209);
+          tmp13Result6 = tmp13(6210);
         }
       }
     }
@@ -102,23 +102,23 @@ export default function PremiumPlanActionSheetHeader(arg0) {
   const tmp13Result7 = FastImageDefault;
   const tmp20 = View;
   if (TIER_0.TIER_0 === premiumType) {
-    tmp13Result8 = tmp13(6210);
-  } else if (TIER_0.TIER_1 === premiumType) {
     tmp13Result8 = tmp13(6211);
-  } else if (TIER_0.TIER_2 === premiumType) {
+  } else if (TIER_0.TIER_1 === premiumType) {
     tmp13Result8 = tmp13(6212);
+  } else if (TIER_0.TIER_2 === premiumType) {
+    tmp13Result8 = tmp13(6213);
   }
   items1 = [metroImportDefault(tmp13Result7, { source: tmp13Result8, resizeMode: "contain" }), , ];
   let tmp21Result = null;
   if (tmp2) {
     const obj5 = { style: tmp.discountPill, trialOffer, premiumType, useWhiteBackground: true, hideTrialCountdown: true };
-    tmp21Result = tmp21(tmp6(6213).PremiumPill, obj5);
+    tmp21Result = tmp21(tmp6(6214).PremiumPill, obj5);
   }
   items1[1] = tmp21Result;
   let tmp21Result2 = null;
   if (tmp10) {
     const obj6 = { style: tmp.discountPill, discountOffer, premiumType, shouldShowDiscountUpsell: true, useWhiteBackground: true };
-    tmp21Result2 = tmp21(tmp6(6213).PremiumPill, obj6);
+    tmp21Result2 = tmp21(tmp6(6214).PremiumPill, obj6);
   }
   items1[2] = tmp21Result2;
   items[1] = metroImportAll(tmp20, obj4);

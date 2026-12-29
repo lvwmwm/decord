@@ -1,7 +1,7 @@
 // Module ID: 11184
 // Function ID: 11185
 // Name: ConjureFileMention
-// Dependencies: [5, 19, 17, 21, 5398, 575, 11180, 11185, 11188, 5925, 1114, 4499, 11146, 11192, 2128, 2]
+// Dependencies: [5, 19, 17, 21, 5398, 575, 11180, 11185, 11188, 5926, 1114, 4499, 11146, 11192, 2128, 2]
 // Exports: default
 
 // Module 11184 (ConjureFileMention)
@@ -59,7 +59,7 @@ export default function ConjureFileMention(variant) {
   items = [closure_7(tmp10, obj3), ];
   let obj4 = { variant: str, style: tmp.name, children: name };
   name = undefined;
-  const Text = context(5925).Text;
+  const Text = context(5926).Text;
   const tmp6 = closure_8;
   const tmp7 = closure_6;
   if (conjureStoredAttachment != null) {

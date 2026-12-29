@@ -1,21 +1,21 @@
-// Module ID: 20753
-// Function ID: 20754
+// Module ID: 20776
+// Function ID: 20777
 // Name: StreamFeedbackActionSheet
-// Dependencies: [19, 502, 1071, 12532, 21, 9570, 504, 1114, 3331, 12535, 20754, 1259, 20632, 20755, 5834, 20756, 2128, 6115, 2]
+// Dependencies: [19, 502, 1071, 12608, 21, 9570, 504, 1114, 3331, 12611, 20777, 1259, 20655, 20778, 5835, 20779, 2128, 6116, 2]
 // Exports: default
 
-// Module 20753 (StreamFeedbackActionSheet)
+// Module 20776 (StreamFeedbackActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import Constants2 from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ToastUtils from "ToastUtils" /* 6115 */;
-import FeedbackUtils from "FeedbackUtils" /* 12535 */;
-import trackStreamProblemDefault from "trackStreamProblem" /* 20632 */;
-import shouldShowLogUploadForCategory from "shouldShowLogUploadForCategory" /* 20755 */;
+import ToastUtils from "ToastUtils" /* 6116 */;
+import FeedbackUtils from "FeedbackUtils" /* 12611 */;
+import trackStreamProblemDefault from "trackStreamProblem" /* 20655 */;
+import shouldShowLogUploadForCategory from "shouldShowLogUploadForCategory" /* 20778 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import Constants from "Constants" /* 12532 */;
+import Constants from "Constants" /* 12608 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -67,7 +67,7 @@ export default function StreamFeedbackActionSheet(stream) {
     tmp10 = tmp8;
   }
   intl5 = tmp(1114).intl;
-  tmpResult = tmp(12535);
+  tmpResult = tmp(12611);
   obj4 = { value: constants2.FREEFORM, label: intl6.string(tmp(1114).t.emlT91) };
   intl6 = tmp(1114).intl;
   let obj5 = {
@@ -139,8 +139,8 @@ export default function StreamFeedbackActionSheet(stream) {
           if (obj3.shouldShowLogUploadForCategory(rating, category, reason)) {
             const obj7 = { mediaSessionId: null, rtcConnectionId: null };
             ({ media_session_id: obj6.mediaSessionId, rtc_connection_id: obj6.rtcConnectionId } = tmp9);
-            const tmp22Result = tmp22(5834);
-            tmp22Result.openLazy(asyncRequire(20756, dependencyMap.paths), "UploadLogs", obj7);
+            const tmp22Result = tmp22(5835);
+            tmp22Result.openLazy(asyncRequire(20779, dependencyMap.paths), "UploadLogs", obj7);
           }
         }
         const obj4 = ToastUtils;
@@ -148,7 +148,7 @@ export default function StreamFeedbackActionSheet(stream) {
       }
     }
   };
-  const tmp10Result = tmp10(20754);
+  const tmp10Result = tmp10(20777);
   const tmp11 = jsx;
   if (stateFromStores) {
     stringResult2 = stringResult1;

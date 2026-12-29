@@ -1,13 +1,13 @@
-// Module ID: 18906
-// Function ID: 18907
+// Module ID: 18920
+// Function ID: 18921
 // Name: FavoritesGuildAddCategoryActionSheet
-// Dependencies: [32, 19, 5597, 21, 5398, 575, 5601, 11002, 5834, 7818, 7817, 1114, 7135, 5939, 2]
+// Dependencies: [32, 19, 5598, 21, 5398, 575, 5602, 11002, 5835, 7819, 7818, 1114, 7136, 5940, 2]
 // Exports: openFavoritesGuildAddCategoryActionSheet
 
-// Module 18906 (FavoritesGuildAddCategoryActionSheet)
+// Module 18920 (FavoritesGuildAddCategoryActionSheet)
 import nativeDefault from "native" /* 575 */;
-import FavoritesConstants from "FavoritesConstants" /* 5597 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5834 */;
+import FavoritesConstants from "FavoritesConstants" /* 5598 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
 import FavoritesActionCreators from "FavoritesActionCreators" /* 11002 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -34,7 +34,7 @@ function FavoritesGuildAddCategoryActionSheet() {
   let value;
   let tmp = closure_9();
   [value, tmp4] = react.useState("");
-  let obj = value(5601);
+  let obj = value(5602);
   const result = obj.isFavoritesGuildCategoryNameValid(value);
   importDefault = result;
   const items = [result, value];
@@ -48,17 +48,17 @@ function FavoritesGuildAddCategoryActionSheet() {
     }
   }, items);
   let obj2 = { contentStyles: tmp.content, bodyStyles: tmp.body, keyboardShouldPersistTaps: "always", header: closure_6(BottomSheetTitleHeader, obj3), children: items1 };
-  const BottomSheet = value(7818).BottomSheet;
+  const BottomSheet = value(7819).BottomSheet;
   obj3 = { title: intl.string(value(1114).t["ISN+NM"]) };
-  BottomSheetTitleHeader = value(7817).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = value(7818).BottomSheetTitleHeader;
   intl = value(1114).intl;
   const obj4 = { label: intl2.string(value(1114).t.OCAkGP), placeholder: intl3.string(value(1114).t.eTVbtx), value, onChange: tmp4, maxLength, autoFocus: true, clearable: true, returnKeyType: "done", onSubmitEditing: callback };
-  const TextInput = value(7135).TextInput;
+  const TextInput = value(7136).TextInput;
   intl2 = value(1114).intl;
   intl3 = value(1114).intl;
   items1 = [closure_6(TextInput, obj4), ];
   const obj5 = { text: intl4.string(value(1114).t.CumH4u), onPress: callback, disabled: !result };
-  const Button = value(5939).Button;
+  const Button = value(5940).Button;
   intl4 = value(1114).intl;
   items1[1] = closure_6(Button, obj5);
   return closure_7(BottomSheet, obj2);

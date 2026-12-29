@@ -1,16 +1,16 @@
-// Module ID: 13748
-// Function ID: 13749
+// Module ID: 13816
+// Function ID: 13817
 // Name: VocalChannelJoinButton
-// Dependencies: [19, 17, 5330, 5590, 1071, 21, 5398, 575, 1383, 9303, 6214, 5405, 10126, 563, 6255, 6249, 6244, 13749, 5925, 1114, 5939, 6987, 6991, 2]
+// Dependencies: [19, 17, 5330, 5591, 1071, 21, 5398, 575, 1383, 9303, 6215, 5405, 10126, 563, 6256, 6250, 6245, 13817, 5926, 1114, 5940, 6988, 6992, 2]
 
-// Module 13748 (VocalChannelJoinButton)
+// Module 13816 (VocalChannelJoinButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import Constants from "Constants" /* 1071 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -66,7 +66,7 @@ const memoResult = react.memo(function VocalChannelJoinButton(channel) {
     small = false;
   }
   const tmp2 = voiceStates(9303)();
-  const tmp3 = voiceStates(6214)();
+  const tmp3 = voiceStates(6215)();
   const obj = channel(5405);
   const tmp5 = closure_11(tmp2, obj.isThemeLight(tmp3));
   const obj2 = channel(10126);
@@ -74,10 +74,10 @@ const memoResult = react.memo(function VocalChannelJoinButton(channel) {
   const items = [PermissionStore];
   const obj3 = channel(563);
   const stateFromStores = obj3.useStateFromStores(items, () => !PermissionStore.can(constants.CONNECT, channel));
-  const obj4 = channel(6255);
-  const stageParticipantsCount = obj4.useStageParticipantsCount(channel.id, channel(6249).StageChannelParticipantNamedIndex.AUDIENCE);
+  const obj4 = channel(6256);
+  const stageParticipantsCount = obj4.useStageParticipantsCount(channel.id, channel(6250).StageChannelParticipantNamedIndex.AUDIENCE);
   const isGuildStageVoiceResult = channel.isGuildStageVoice();
-  const obj5 = channel(6244);
+  const obj5 = channel(6245);
   obj5.useStageHasMedia(channel.id) && isGuildStageVoiceResult;
   const items1 = [VoiceStateStore];
   const tmp4Result = channel(563);
@@ -92,9 +92,9 @@ const memoResult = react.memo(function VocalChannelJoinButton(channel) {
     }
     return null != found;
   }, items2);
-  const tmp4Result3 = channel(13749);
+  const tmp4Result3 = channel(13817);
   const connectedUserLimit = tmp4Result3.useConnectedUserLimit({ channel, video: tmp14 });
-  const tmp4Result4 = channel(13749);
+  const tmp4Result4 = channel(13817);
   let connectedUserLimitFormatted = tmp4Result4.useConnectedUserLimitFormatted({ channel, video: tmp14, userCount: sum });
   let tmp19 = null;
   const tmp17 = !stateFromStores && !isConnectedToVoiceChannel && null != connectedUserLimitFormatted && sum > 0 && sum >= connectedUserLimit / 2 + 1;
@@ -102,7 +102,7 @@ const memoResult = react.memo(function VocalChannelJoinButton(channel) {
     let tmp20Result;
     if (small) {
       const obj6 = { accessibilityRole: "none", pointerEvents: "none", onPress, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no", style: tmp5.joinButton, children: null };
-      const Text = tmp4(5925).Text;
+      const Text = tmp4(5926).Text;
       const tmp27 = closure_5;
       if (connectedUserLimitFormatted == null) {
         const intl2 = tmp4(1114).intl;
@@ -111,7 +111,7 @@ const memoResult = react.memo(function VocalChannelJoinButton(channel) {
       tmp20Result = tmp20(tmp27, obj6);
     } else {
       let tmp21 = connectedUserLimitFormatted;
-      const Button = tmp4(5939).Button;
+      const Button = tmp4(5940).Button;
       if (!tmp17) {
         let formatted;
         const intl = tmp4(1114).intl;
@@ -137,9 +137,9 @@ const memoResult = react.memo(function VocalChannelJoinButton(channel) {
           const items3 = [joinButtonIconActive, { marginRight: 3, marginLeft: -1 }];
           if (!memo) {
             if (isGuildStageVoiceResult) {
-              let VoiceNormalIcon = tmp4(6987).StageIcon;
+              let VoiceNormalIcon = tmp4(6988).StageIcon;
             } else {
-              VoiceNormalIcon = tmp4(6991).VoiceNormalIcon;
+              VoiceNormalIcon = tmp4(6992).VoiceNormalIcon;
             }
             tmp20Result2 = <VoiceNormalIcon size="xs" style={items3} />;
           }

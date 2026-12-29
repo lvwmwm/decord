@@ -1,14 +1,14 @@
-// Module ID: 7832
-// Function ID: 7833
+// Module ID: 7833
+// Function ID: 7834
 // Name: ConnectionCard
-// Dependencies: [19, 7635, 21, 7833, 7853, 2]
+// Dependencies: [19, 7636, 21, 7834, 7854, 2]
 // Exports: default
 
-// Module 7832 (ConnectionCard)
+// Module 7833 (ConnectionCard)
 import Fragment from "Fragment" /* 21 */;
-import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7635 */;
-import ApplicationConnectionCardDefault from "ApplicationConnectionCard" /* 7833 */;
-import ProviderConnectionCardDefault from "ProviderConnectionCard" /* 7853 */;
+import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7636 */;
+import ApplicationConnectionCardDefault from "ApplicationConnectionCard" /* 7834 */;
+import ProviderConnectionCardDefault from "ProviderConnectionCard" /* 7854 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

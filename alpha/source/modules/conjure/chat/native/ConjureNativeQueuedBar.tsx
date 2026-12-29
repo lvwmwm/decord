@@ -1,16 +1,16 @@
-// Module ID: 19839
-// Function ID: 19840
+// Module ID: 19875
+// Function ID: 19876
 // Name: ConjureNativeQueuedBar
-// Dependencies: [32, 19, 17, 1392, 21, 5398, 575, 504, 19637, 1114, 4499, 7031, 5925, 12601, 11189, 14385, 13430, 7106, 2]
+// Dependencies: [32, 19, 17, 1392, 21, 5398, 575, 504, 19671, 1114, 4499, 7032, 5926, 12677, 11189, 14449, 13500, 7107, 2]
 // Exports: default
 
-// Module 19839 (ConjureNativeQueuedBar)
+// Module 19875 (ConjureNativeQueuedBar)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import conjureQueuedMessage from "conjureQueuedMessage" /* 19637 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import conjureQueuedMessage from "conjureQueuedMessage" /* 19671 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -88,19 +88,19 @@ function ConjureNativeQueuedMultiBar(arg0) {
         },
       children: items2
     };
-    PressableOpacity2 = tmp5(7031).PressableOpacity;
+    PressableOpacity2 = tmp5(7032).PressableOpacity;
     const obj4 = { style: tmp.rowMain, children: items };
     const obj5 = { variant: "body-sm/semibold", color: "text-muted", children: formatToPlainStringResult };
     items = [closure_8(Text_Text.Text, obj5), closure_8(Text_Text.Text, { variant: "body-sm/normal", color: "text-muted", accessible: false, children: "\u00B7" }), , , ];
     let tmp16Result = null;
     if (null != first.in_reply_to) {
       const obj6 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED };
-      const ArrowAngleLeftUpIcon = tmp5(12601).ArrowAngleLeftUpIcon;
+      const ArrowAngleLeftUpIcon = tmp5(12677).ArrowAngleLeftUpIcon;
       tmp16Result = tmp16(ArrowAngleLeftUpIcon, obj6);
     }
     items[2] = tmp16Result;
     let str5 = "text-default";
-    const Text = tmp5(5925).Text;
+    const Text = tmp5(5926).Text;
     if ("" === first.content) {
       str5 = "text-muted";
     }
@@ -119,7 +119,7 @@ function ConjureNativeQueuedMultiBar(arg0) {
     items[4] = tmp18Result;
     items2 = [closure_9(closure_6, obj4), ];
     const obj11 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED };
-    const ChevronSmallUpIcon = tmp5(14385).ChevronSmallUpIcon;
+    const ChevronSmallUpIcon = tmp5(14449).ChevronSmallUpIcon;
     items2[1] = closure_8(ChevronSmallUpIcon, obj11);
     return closure_8(closure_6, obj2);
   } else {
@@ -136,7 +136,7 @@ function ConjureNativeQueuedMultiBar(arg0) {
         },
       children: items4
     };
-    const PressableOpacity = tmp5(7031).PressableOpacity;
+    const PressableOpacity = tmp5(7032).PressableOpacity;
     const obj14 = { style: tmp.headerText, children: items3 };
     const obj15 = { variant: "body-xs/semibold", color: "text-default", children: formatToPlainStringResult };
     items3 = [closure_8(Text_Text.Text, obj15), closure_8(Text_Text.Text, { variant: "body-xs/normal", color: "text-muted", accessible: false, children: "\u00B7" }), ];
@@ -144,7 +144,7 @@ function ConjureNativeQueuedMultiBar(arg0) {
     items3[2] = closure_8(Text_Text.Text, obj16);
     items4 = [closure_9(closure_6, obj14), ];
     const obj17 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED };
-    const ChevronSmallDownIcon = tmp5(13430).ChevronSmallDownIcon;
+    const ChevronSmallDownIcon = tmp5(13500).ChevronSmallDownIcon;
     items4[1] = closure_8(ChevronSmallDownIcon, obj17);
     items5 = [closure_9(PressableOpacity, obj13), ];
     const obj18 = {
@@ -239,7 +239,7 @@ function ConjureNativeQueuedRow(steerable) {
   items[2] = tmp18;
   const items1 = [tmp.rowMain, ];
   let rowMainExpanded = tmp3;
-  const PressableOpacity = tmp11(7031).PressableOpacity;
+  const PressableOpacity = tmp11(7032).PressableOpacity;
   if (tmp3) {
     rowMainExpanded = tmp.rowMainExpanded;
   }
@@ -262,7 +262,7 @@ function ConjureNativeQueuedRow(steerable) {
   if (showQueuedPrefix) {
     const obj4 = { children: items2 };
     const obj5 = { variant: "body-sm/semibold", color: "text-muted", children: intl4.string(_modDef4499["8gvVyp"]) };
-    const Text = tmp11(5925).Text;
+    const Text = tmp11(5926).Text;
     intl4 = tmp11(1114).intl;
     items2 = [metroImportAll(Text, obj5), metroImportAll(Text_Text.Text, { variant: "body-sm/normal", color: "text-muted", accessible: false, children: "\u00B7" })];
     tmp16Result = tmp16(authStore, obj4);
@@ -276,13 +276,13 @@ function ConjureNativeQueuedRow(steerable) {
     }
     const obj6 = { style: metaIconExpanded, children: metroImportAll(ArrowAngleLeftUpIcon, obj7) };
     obj7 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED };
-    ArrowAngleLeftUpIcon = tmp11(12601).ArrowAngleLeftUpIcon;
+    ArrowAngleLeftUpIcon = tmp11(12677).ArrowAngleLeftUpIcon;
     tmp24Result = tmp24(tmp17, obj6);
   }
   items3[1] = tmp24Result;
   if ("" === content) {
     const obj8 = { variant: "body-sm/normal", color: "text-muted", lineClamp: 1, style: tmp.contentBox, children: intl5.string(_modDef4499["07XimM"]) };
-    const Text2 = tmp11(5925).Text;
+    const Text2 = tmp11(5926).Text;
     intl5 = tmp11(1114).intl;
     tmp16Result4 = metroImportAll(Text2, obj8);
     tmp28 = metroImportAll;
@@ -292,7 +292,7 @@ function ConjureNativeQueuedRow(steerable) {
     const obj10 = { style: tmp.measure, pointerEvents: "none", accessible: false, importantForAccessibility: "no-hide-descendants", children: metroImportAll(Text_Text.Text, obj11) };
     obj11 = { variant: "body-sm/normal", color: "text-default", onTextLayout: callback, children: content };
     items4 = [metroImportAll(metroRequire, obj10), ];
-    const Text3 = tmp11(5925).Text;
+    const Text3 = tmp11(5926).Text;
     const obj12 = { variant: "body-sm/normal", color: "text-default", lineClamp: 1, children: content };
     items4[1] = tmp28(Text3, obj12);
     tmp16Result4 = tmp16(tmp17, obj9);
@@ -326,7 +326,7 @@ function ConjureNativeQueuedRow(steerable) {
             },
         children: tmp28(Text_Text.Text, obj19)
       };
-      const PressableOpacity2 = tmp11(7031).PressableOpacity;
+      const PressableOpacity2 = tmp11(7032).PressableOpacity;
       intl6 = tmp11(1114).intl;
       obj18 = { action: stringResult1, message: stringResult };
       obj19 = { variant: "body-xs/medium", color: "text-default", children: stringResult1 };
@@ -344,11 +344,11 @@ function ConjureNativeQueuedRow(steerable) {
         },
       children: tmp28(XSmallIcon, obj22)
     };
-    const PressableOpacity3 = tmp11(7031).PressableOpacity;
+    const PressableOpacity3 = tmp11(7032).PressableOpacity;
     intl7 = tmp11(1114).intl;
     obj21 = { action: stringResult2, message: stringResult };
     obj22 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
-    XSmallIcon = tmp11(7106).XSmallIcon;
+    XSmallIcon = tmp11(7107).XSmallIcon;
     items7[1] = tmp28(PressableOpacity3, obj20);
     tmp16Result6 = tmp16(tmp17, obj16);
   }
@@ -362,15 +362,15 @@ let createStyles = createStyles_mod;
 let obj = { bar: obj2, header: obj3, headerText: obj4, subtitle: { flex: 1 }, scroller: { maxHeight: 168 }, row: obj5, rowSingle: { borderTopWidth: 0 }, rowExpanded: { alignItems: "flex-start" }, rowMain: obj6, rowMainExpanded: { alignItems: "flex-start" }, metaIconExpanded: obj7, contentBox: { flex: 1, minWidth: 0 }, measure: { position: "absolute", left: 0, right: 0, opacity: 0 }, attachmentBadge: obj8, actions: obj9, sendNowButton: obj10, removeButton: size };
 obj2 = { borderBottomWidth: 1, borderBottomColor: nativeDefault.colors.BORDER_MUTED, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };
 createStyles = createStyles.createStyles;
-obj3 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_12 };
+obj3 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16 };
 obj4 = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_6, minWidth: 0 };
-obj5 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_12, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE };
+obj5 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE };
 obj6 = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_6, minWidth: 0 };
 obj7 = { marginTop: nativeDefault.space.PX_4 };
 obj8 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
 obj9 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
-obj10 = { paddingVertical: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_6, borderRadius: nativeDefault.radii.xs };
-size = { alignItems: "center", justifyContent: "center", width: nativeDefault.space.PX_24, height: nativeDefault.space.PX_24, borderRadius: nativeDefault.radii.xs };
+obj10 = { paddingVertical: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_6, borderRadius: nativeDefault.radii.round };
+size = { alignItems: "center", justifyContent: "center", width: nativeDefault.space.PX_24, height: nativeDefault.space.PX_24, borderRadius: nativeDefault.radii.round };
 let closure_11 = createStyles(obj);
 size = size_mod;
 const result = size.fileFinishedImporting("modules/conjure/chat/native/ConjureNativeQueuedBar.tsx");

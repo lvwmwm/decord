@@ -1,7 +1,7 @@
 // Module ID: 8039
 // Function ID: 8040
 // Name: UserActionCreators
-// Dependencies: [5, 1411, 1392, 1071, 1072, 3, 1289, 572, 5772, 1352, 38, 6078, 2]
+// Dependencies: [5, 1411, 1392, 1071, 1072, 3, 1289, 572, 5773, 1352, 38, 6079, 2]
 // Exports: acceptAgreements, fetchCurrentUser, fetchMutualFriends, fetchProfile, getUser, insertStaticUser, setFlag
 
 // Module 8039 (UserActionCreators)
@@ -12,7 +12,7 @@ import Constants from "Constants" /* 1071 */;
 import RouteConstants from "RouteConstants" /* 1072 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import AnalyticsSchema from "AnalyticsSchema" /* 1352 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5772 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5773 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -83,7 +83,7 @@ let obj = function _fetchProfile() {
               closure_12 = undefined;
               join_request_id = 1;
               signal = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === join_request_id) {
             if (arg0 === 1) {

@@ -1,17 +1,17 @@
-// Module ID: 15093
-// Function ID: 15094
+// Module ID: 15148
+// Function ID: 15149
 // Name: GuildEventCard
-// Dependencies: [19, 17, 5594, 6036, 5255, 21, 5398, 575, 9461, 6257, 504, 9356, 7024, 8209, 9487, 2]
+// Dependencies: [19, 17, 5595, 6037, 5255, 21, 5398, 575, 9461, 6258, 504, 9356, 7025, 8209, 9487, 2]
 
-// Module 15093 (GuildEventCard)
+// Module 15148 (GuildEventCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5255 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6036 */;
-import ButtonGroup2 from "ButtonGroup" /* 6257 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6037 */;
+import ButtonGroup2 from "ButtonGroup" /* 6258 */;
 import GuildEventCardComponents from "GuildEventCardComponents" /* 9461 */;
 import react from "react" /* 19 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

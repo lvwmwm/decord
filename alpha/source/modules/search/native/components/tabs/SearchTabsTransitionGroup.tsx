@@ -1,10 +1,10 @@
-// Module ID: 20060
-// Function ID: 20061
+// Module ID: 20085
+// Function ID: 20086
 // Name: SearchTabsTransitionGroup
-// Dependencies: [19, 21, 5226, 11274, 1662, 5431, 5936, 5942, 1715, 13868, 2]
+// Dependencies: [19, 21, 5226, 11273, 1662, 5431, 5937, 5943, 1715, 13936, 2]
 // Exports: default
 
-// Module 20060 (SearchTabsTransitionGroup)
+// Module 20085 (SearchTabsTransitionGroup)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 5431 */;
 import react from "react" /* 19 */;
@@ -50,9 +50,9 @@ function AnimatedTabs(cleanUp) {
   let items = [closure_7, , , , , , , , ];
   const useAnimatedStyle = tmp(1662).useAnimatedStyle;
   tmp(1662);
-  items[1] = tmp(5936).withSpring;
+  items[1] = tmp(5937).withSpring;
   items[2] = sharedValue;
-  items[3] = tmp(5942).springStandard;
+  items[3] = tmp(5943).springStandard;
   items[4] = closure_6;
   items[5] = transitionState;
   items[6] = YEETED;
@@ -145,7 +145,7 @@ function AnimatedTabs(cleanUp) {
     const obj2 = transitionState(dependencyMap[3]);
     combined = "(" + obj2.defaultCountFormatter(toLocaleString) + ")";
   }, items3);
-  const context = react.useContext(tmp(13868).SwipeForMemberListContext);
+  const context = react.useContext(tmp(13936).SwipeForMemberListContext);
   let disallowGesture;
   if (context != null) {
     disallowGesture = context.disallowGesture;
@@ -201,7 +201,7 @@ function AnimatedTabs(cleanUp) {
   const animatedReaction = tmpResult2.useAnimatedReaction(SearchTabsTransitionGroupTsx4, SearchTabsTransitionGroupTsx5);
   const View = sharedValue(1662).View;
   gesture = undefined;
-  const Tabs = tmp(11274).Tabs;
+  const Tabs = tmp(11273).Tabs;
   if (context != null) {
     gesture = context.gesture;
   }

@@ -1,14 +1,14 @@
-// Module ID: 16585
-// Function ID: 16586
+// Module ID: 16636
+// Function ID: 16637
 // Name: Collapsible
-// Dependencies: [32, 19, 17, 21, 5398, 575, 1662, 5936, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 1662, 5937, 2]
 // Exports: default
 
-// Module 16585 (Collapsible)
+// Module 16636 (Collapsible)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import spring_spring from "spring/spring" /* 5936 */;
+import spring_spring from "spring/spring" /* 5937 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

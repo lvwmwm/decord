@@ -1,23 +1,23 @@
-// Module ID: 18992
-// Function ID: 18993
+// Module ID: 19015
+// Function ID: 19016
 // Name: VoiceChannel
-// Dependencies: [5, 19, 17, 9993, 5330, 5577, 6265, 5595, 5962, 1071, 21, 575, 6949, 6850, 2128, 9326, 9340, 18991, 18993, 10126, 504, 18984, 10834, 18995, 6889, 8628, 9459, 1259, 18985, 18871, 10881, 1114, 6013, 18882, 18876, 13523, 2]
+// Dependencies: [5, 19, 17, 9993, 5330, 5577, 6266, 5596, 5963, 1071, 21, 575, 6950, 6851, 2128, 9326, 9340, 19014, 19016, 10126, 504, 19007, 10834, 19018, 6890, 8628, 9459, 1259, 19008, 18885, 10881, 1114, 6014, 18896, 18890, 13592, 2]
 
-// Module 18992 (VoiceChannel)
+// Module 19015 (VoiceChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import SortedVoiceStateStore2 from "SortedVoiceStateStore" /* 5595 */;
+import SortedVoiceStateStore2 from "SortedVoiceStateStore" /* 5596 */;
 import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9459 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10881 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13523 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13592 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
 import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9993 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5962 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5963 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

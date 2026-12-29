@@ -1,15 +1,15 @@
-// Module ID: 21396
-// Function ID: 21397
+// Module ID: 21418
+// Function ID: 21419
 // Name: QuestFetchManager
-// Dependencies: [5, 9899, 1088, 7785, 9924, 1245, 9935, 21397, 2]
+// Dependencies: [5, 9899, 1088, 7786, 9924, 1245, 9935, 21419, 2]
 
-// Module 21396 (QuestFetchManager)
+// Module 21418 (QuestFetchManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import QuestsEligibility from "QuestsEligibility" /* 9924 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import QuestStore from "QuestStore" /* 9899 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 
 let c0;

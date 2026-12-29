@@ -1,14 +1,14 @@
 // Module ID: 10657
 // Function ID: 10658
 // Name: BalanceCounter
-// Dependencies: [32, 19, 21, 1662, 5412, 5936, 1715, 10658, 5925, 2]
+// Dependencies: [32, 19, 21, 1662, 5412, 5937, 1715, 10658, 5926, 2]
 
 // Module 10657 (BalanceCounter)
 import Fragment from "Fragment" /* 21 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import react2 from "react" /* 5412 */;
-import spring_spring from "spring/spring" /* 5936 */;
+import spring_spring from "spring/spring" /* 5937 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -20,7 +20,7 @@ let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const Text_Text = tmp(5925);
+const Text_Text = tmp(5926);
 let react = react_mod;
 ({ useState: closure_4, useEffect: hasOwnProperty, useRef: metroRequire, useCallback: metroImportDefault } = react);
 react = react_mod;
@@ -101,7 +101,7 @@ class BalanceCounter {
     const tmp9 = sharedValue(ref2(1), 2);
     let tmp12 = sharedValue(ref2(false), 2);
     [tmp13, c8] = tmp12;
-    const tmp14 = c7((set, channelDockHeight, duration) => {
+    const tmp14 = c7((set, point2, duration) => {
       let tmp3;
       let tmp4;
       let tmp5;
@@ -127,7 +127,7 @@ class BalanceCounter {
       BalanceCounterTsx1.__closure = items1;
       BalanceCounterTsx1.__workletHash = 2321092596604;
       BalanceCounterTsx1.__initData = tmp3;
-      const result = set(withSpring(channelDockHeight, obj, "respect-motion-settings", BalanceCounterTsx1));
+      const result = set(withSpring(point2, obj, "respect-motion-settings", BalanceCounterTsx1));
     }, []);
     jsx = tmp14;
     let items = [value, onValueChange, onValueReached, sharedValue, tmp14, enabled];

@@ -1,26 +1,26 @@
-// Module ID: 19162
-// Function ID: 19163
+// Module ID: 19185
+// Function ID: 19186
 // Name: GuildsBarWaterwheelsButton
-// Dependencies: [19, 17, 5767, 1071, 21, 5398, 19118, 5925, 1114, 2773, 19121, 7861, 15723, 5916, 575, 19106, 504, 19155, 18246, 2]
+// Dependencies: [19, 17, 5768, 1071, 21, 5398, 19141, 5926, 1114, 2773, 19144, 7862, 15775, 5917, 575, 19129, 504, 19178, 18260, 2]
 
-// Module 19162 (GuildsBarWaterwheelsButton)
+// Module 19185 (GuildsBarWaterwheelsButton)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef2773 from "module_2773" /* 2773 */;
-import useToken from "useToken" /* 5916 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15723 */;
-import CompassIcon2 from "CompassIcon" /* 18246 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 19106 */;
-import HomeDrawerShared from "HomeDrawerShared" /* 19118 */;
-import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19121 */;
-import GuildsBarSeparatorDefault from "GuildsBarSeparator" /* 19155 */;
+import useToken from "useToken" /* 5917 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15775 */;
+import CompassIcon2 from "CompassIcon" /* 18260 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 19129 */;
+import HomeDrawerShared from "HomeDrawerShared" /* 19141 */;
+import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19144 */;
+import GuildsBarSeparatorDefault from "GuildsBarSeparator" /* 19178 */;
 import react from "react" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

@@ -1,15 +1,15 @@
-// Module ID: 7897
-// Function ID: 7898
+// Module ID: 7898
+// Function ID: 7899
 // Name: NsfwGateGuild
-// Dependencies: [19, 17, 5311, 1392, 7898, 1071, 21, 5398, 575, 1114, 2198, 1259, 7899, 6862, 6121, 7901, 5925, 5939, 2]
+// Dependencies: [19, 17, 5311, 1392, 7899, 1071, 21, 5398, 575, 1114, 2198, 1259, 7900, 6863, 6122, 7902, 5926, 5940, 2]
 // Exports: default
 
-// Module 7897 (NsfwGateGuild)
+// Module 7898 (NsfwGateGuild)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import Constants2 from "Constants" /* 7898 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7899 */;
+import Constants2 from "Constants" /* 7899 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7900 */;
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -84,19 +84,19 @@ export default function NsfwGateGuild(guildId) {
     track(GUILD_NSFW_GATE_VIEWED, obj);
   }, items);
   const obj3 = { style: tmp.container, children: items1 };
-  items1 = [closure_10(currentUser(6862), {}), , , , , ];
+  items1 = [closure_10(currentUser(6863), {}), , , , , ];
   const obj4 = { source: obj5, style: tmp.image };
-  obj5 = { uri: currentUser(7901) };
-  const tmp7 = currentUser(6121);
+  obj5 = { uri: currentUser(7902) };
+  const tmp7 = currentUser(6122);
   items1[1] = closure_10(tmp7, obj4);
   const obj6 = { style: tmp.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: stringResult };
-  items1[2] = closure_10(guildId(5925).Heading, obj6);
+  items1[2] = closure_10(guildId(5926).Heading, obj6);
   const obj7 = { style: tmp.description, variant: "body-md/normal", color: "text-default", children: stringResult1 };
-  items1[3] = closure_10(guildId(5925).Text, obj7);
+  items1[3] = closure_10(guildId(5926).Text, obj7);
   const obj8 = { style: tmp.description, variant: "body-md/normal", color: "text-default", children: formatResult };
-  items1[4] = closure_10(guildId(5925).Text, obj8);
+  items1[4] = closure_10(guildId(5926).Text, obj8);
   const obj9 = { onPress: onClose, size: "md", text: intl4.string(guildId(1114).t.gRqiWV) };
-  const Button = guildId(5939).Button;
+  const Button = guildId(5940).Button;
   intl4 = guildId(1114).intl;
   items1[5] = closure_10(Button, obj9);
   return closure_11(View, obj3);

@@ -1,10 +1,10 @@
-// Module ID: 17627
-// Function ID: 17628
+// Module ID: 17675
+// Function ID: 17676
 // Name: useBadBundleFilter
 // Dependencies: [19, 1392, 8541, 563, 2183, 9063, 8537, 8536, 2]
 // Exports: useBadBundleFilter
 
-// Module 17627 (useBadBundleFilter)
+// Module 17675 (useBadBundleFilter)
 import react from "react" /* 19 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;

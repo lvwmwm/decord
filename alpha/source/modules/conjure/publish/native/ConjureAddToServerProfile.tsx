@@ -1,19 +1,19 @@
-// Module ID: 19587
-// Function ID: 19588
+// Module ID: 19619
+// Function ID: 19620
 // Name: ConjureAddToServerProfile
-// Dependencies: [19, 17, 21, 5398, 575, 5925, 6116, 11145, 1114, 4499, 6121, 10251, 7024, 11162, 11150, 9436, 5553, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5926, 6117, 11145, 1114, 4499, 6122, 10251, 7025, 11162, 11150, 9436, 5553, 2]
 // Exports: default
 
-// Module 19587 (ConjureAddToServerProfile)
+// Module 19619 (ConjureAddToServerProfile)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import Card_Card from "Card/Card" /* 7024 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import Card_Card from "Card/Card" /* 7025 */;
 import ConjureNativeCardSurface from "ConjureNativeCardSurface" /* 11162 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -188,7 +188,7 @@ export default function ConjureAddToServerProfile(arg0) {
     let tmp4Result = null;
     if (null != review.nameError) {
       const obj7 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: review.nameError };
-      tmp4Result = tmp4(tmp6(5925).Text, obj7);
+      tmp4Result = tmp4(tmp6(5926).Text, obj7);
     }
     items2[1] = tmp4Result;
     const obj9 = {
@@ -222,7 +222,7 @@ export default function ConjureAddToServerProfile(arg0) {
     let tmp4Result2 = null;
     if ("" !== identity.description) {
       const obj21 = { variant: "body-sm/normal", color: "text-subtle", children: identity.description };
-      tmp4Result2 = tmp4(tmp6(5925).Text, obj21);
+      tmp4Result2 = tmp4(tmp6(5926).Text, obj21);
     }
     items3[1] = tmp4Result2;
     obj5.children = items3;

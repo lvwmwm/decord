@@ -1,7 +1,7 @@
 // Module ID: 8225
 // Function ID: 8226
 // Name: AgeVerificationWebViewScreen
-// Dependencies: [32, 19, 17, 6061, 8211, 21, 3, 5398, 575, 5543, 6052, 8214, 6113, 8226, 1114, 3719, 1383, 6867, 2]
+// Dependencies: [32, 19, 17, 6062, 8211, 21, 3, 5398, 575, 5543, 6053, 8214, 6114, 8226, 1114, 3719, 1383, 6868, 2]
 // Exports: default
 
 // Module 8225 (AgeVerificationWebViewScreen)
@@ -9,8 +9,8 @@ import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
-import AgeVerificationConstants from "AgeVerificationConstants" /* 6061 */;
-import LinkingDefault from "Linking" /* 6113 */;
+import AgeVerificationConstants from "AgeVerificationConstants" /* 6062 */;
+import LinkingDefault from "Linking" /* 6114 */;
 import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 8214 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -30,7 +30,7 @@ let obj3;
 let rect;
 let tmp;
 let unpackModuleId;
-const AgeVerificationUtils = tmp(6052);
+const AgeVerificationUtils = tmp(6053);
 let react = react_mod;
 const View = react_native.View;
 let closure_6 = AgeVerificationConstants.AGE_VERIFICATION_MODAL_KEY;

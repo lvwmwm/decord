@@ -1,15 +1,15 @@
 // Module ID: 9642
 // Function ID: 9643
 // Name: GameProfileHeader
-// Dependencies: [19, 17, 9640, 21, 5398, 575, 1662, 9643, 9644, 6121, 5952, 9645, 9647, 5925, 9649, 2]
+// Dependencies: [19, 17, 9640, 21, 5398, 575, 1662, 9643, 9644, 6122, 5953, 9645, 9647, 5926, 9649, 2]
 // Exports: default
 
 // Module 9642 (GameProfileHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import useGameProfileHeroBackgroundURLDefault from "useGameProfileHeroBackgroundURL" /* 9644 */;
 import GameCoverArt from "GameCoverArt" /* 9645 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9649 */;
@@ -114,7 +114,7 @@ export default function GameProfileHeader(arg0) {
   if (tmp14) {
     const obj4 = { source: obj5, style: tmp.artHeroImage };
     obj5 = { uri: tmp11 };
-    tmp14 = metroRequire(tmp10(6121), obj4);
+    tmp14 = metroRequire(tmp10(6122), obj4);
   }
   items4 = [tmp14, ];
   const obj6 = { colors: items5, style: tmp.artHeroGradient };
@@ -137,7 +137,7 @@ export default function GameProfileHeader(arg0) {
   items9 = [, ];
   const obj12 = { style: tmp.titleRow, children: items10 };
   ({ textShadow: arr11[0], title: arr11[1] } = tmp);
-  items10 = [metroRequire(tmp2(5925).Text, obj13), ];
+  items10 = [metroRequire(tmp2(5926).Text, obj13), ];
   let tmp16Result3 = game.id === hasOwnProperty;
   if (tmp16Result3) {
     const obj14 = { source: AssetRegistryDefault, style: tmp.wavingWumpus, accessible: false, importantForAccessibility: "no" };
@@ -151,7 +151,7 @@ export default function GameProfileHeader(arg0) {
     tmp16Result4 = null;
     if ("" !== joined) {
       const obj15 = { variant: "body-md/normal", color: "text-overlay-light", lineClamp: 2, style: tmp.textShadow, children: joined };
-      tmp16Result4 = tmp16(tmp2(5925).Text, obj15);
+      tmp16Result4 = tmp16(tmp2(5926).Text, obj15);
     }
   }
   items8[2] = tmp16Result4;

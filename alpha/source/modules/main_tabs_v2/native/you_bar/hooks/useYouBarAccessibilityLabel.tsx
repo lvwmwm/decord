@@ -1,23 +1,23 @@
-// Module ID: 19187
-// Function ID: 19188
+// Module ID: 19210
+// Function ID: 19211
 // Name: useYouBarAccessibilityLabel
-// Dependencies: [5986, 5250, 5330, 5786, 5340, 7973, 5590, 1071, 5598, 5226, 10834, 8906, 504, 10832, 10833, 10840, 1114, 5787, 10843, 2]
+// Dependencies: [5987, 5250, 5330, 5787, 5340, 7974, 5591, 1071, 5599, 5226, 10834, 8906, 504, 10832, 10833, 10840, 1114, 5788, 10843, 2]
 // Exports: useYouBarAccessibilityLabel
 
-// Module 19187 (useYouBarAccessibilityLabel)
+// Module 19210 (useYouBarAccessibilityLabel)
 import Constants from "Constants" /* 1071 */;
-import UserUtils from "UserUtils" /* 5598 */;
+import UserUtils from "UserUtils" /* 5599 */;
 import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10832 */;
 import useUserVoiceActivity from "useUserVoiceActivity" /* 10833 */;
 import isGameActivityDefault from "isGameActivity" /* 10840 */;
 import getActivityStatusTextDefault from "getActivityStatusText" /* 10843 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7973 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7974 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,7 +31,7 @@ export function useYouBarAccessibilityLabel(stateFromStores) {
   let closure_2;
   let id;
   const tmp = dependencyMap;
-  let obj = id(5598);
+  let obj = id(5599);
   _require = obj.useName(stateFromStores);
   id = undefined;
   if (stateFromStores != null) {

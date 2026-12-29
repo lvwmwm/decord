@@ -1,16 +1,16 @@
-// Module ID: 11563
-// Function ID: 11564
+// Module ID: 11562
+// Function ID: 11563
 // Name: RoleSubscriptionEmojiUpsellAlert
-// Dependencies: [19, 5262, 5256, 21, 10197, 1114, 1503, 504, 6800, 5957, 11564, 10298, 2]
+// Dependencies: [19, 5262, 5256, 21, 10197, 1114, 1503, 504, 6801, 5958, 11563, 10298, 2]
 // Exports: default
 
-// Module 11563 (RoleSubscriptionEmojiUpsellAlert)
+// Module 11562 (RoleSubscriptionEmojiUpsellAlert)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1114 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import AssetRegistryDefault from "AssetRegistry" /* 10197 */;
-import CreatorRevenueButton2 from "CreatorRevenueButton" /* 11564 */;
+import CreatorRevenueButton2 from "CreatorRevenueButton" /* 11563 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import size_mod from "module_2" /* 2 */;

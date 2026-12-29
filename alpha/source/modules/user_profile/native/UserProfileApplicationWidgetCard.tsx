@@ -1,20 +1,20 @@
-// Module ID: 15462
-// Function ID: 15463
+// Module ID: 15516
+// Function ID: 15517
 // Name: UserProfileApplicationWidgetCard
-// Dependencies: [19, 17, 2199, 502, 21, 5398, 575, 11096, 15463, 15469, 15470, 15471, 15472, 15473, 15474, 5946, 504, 11090, 7840, 9576, 9601, 9610, 15475, 7837, 7834, 7861, 9096, 14047, 15479, 15170, 11147, 1114, 11629, 15460, 10251, 8090, 11089, 15483, 6042, 7889, 15419, 5925, 7886, 5939, 15484, 7031, 11445, 2]
+// Dependencies: [19, 17, 2199, 502, 21, 5398, 575, 11096, 15517, 15523, 15524, 15525, 15526, 15527, 15528, 5947, 504, 11090, 7841, 9576, 9601, 9610, 15529, 7838, 7835, 7862, 9096, 14115, 15533, 15224, 11147, 1114, 11628, 15514, 10251, 8090, 11089, 15537, 6043, 7890, 15473, 5926, 7887, 5940, 15538, 7032, 11444, 2]
 // Exports: default
 
-// Module 15462 (UserProfileApplicationWidgetCard)
+// Module 15516 (UserProfileApplicationWidgetCard)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import ContextMenu from "ContextMenu" /* 10251 */;
 import _mod11090 from "module_11090" /* 11090 */;
 import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 11096 */;
 import MagicWandIcon from "MagicWandIcon" /* 11147 */;
-import FlagIcon from "FlagIcon" /* 11629 */;
-import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 15463 */;
-import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 15469 */;
-import UserProfileApplicationWidgetTopConjureHeroLayoutDefault from "UserProfileApplicationWidgetTopConjureHeroLayout" /* 15470 */;
+import FlagIcon from "FlagIcon" /* 11628 */;
+import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 15517 */;
+import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 15523 */;
+import UserProfileApplicationWidgetTopConjureHeroLayoutDefault from "UserProfileApplicationWidgetTopConjureHeroLayout" /* 15524 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import LocaleStore from "LocaleStore" /* 2199 */;

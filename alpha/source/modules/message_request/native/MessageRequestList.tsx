@@ -1,15 +1,15 @@
-// Module ID: 20230
-// Function ID: 20231
+// Module ID: 20255
+// Function ID: 20256
 // Name: MessageRequestList
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 1114, 6116, 5965, 5973, 13888, 1259, 7031, 20231, 1189, 15353, 17458, 8423, 1637, 20236, 20238, 13887, 20241, 7792, 1383, 5925, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 1114, 6117, 5966, 5974, 13956, 1259, 7032, 20256, 1189, 15407, 17506, 8423, 1637, 20261, 20263, 13955, 20266, 7793, 1383, 5926, 2]
 // Exports: default
 
-// Module 20230 (MessageRequestList)
+// Module 20255 (MessageRequestList)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import transitionToChannel from "transitionToChannel" /* 5965 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import transitionToChannel from "transitionToChannel" /* 5966 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -217,19 +217,19 @@ export default function MessageRequestList(goToMessageRequestPreview) {
   const tmp3 = dependencyMap;
   let tmp2 = data;
   const bottom = data(1637)().bottom;
-  data = data(20236)();
-  let obj = goToMessageRequestPreview(20238);
+  data = data(20261)();
+  let obj = goToMessageRequestPreview(20263);
   dependencyMap = obj.useListHasSingleMessageRequest();
-  const obj2 = goToMessageRequestPreview(13887);
+  const obj2 = goToMessageRequestPreview(13955);
   const isRestricted = obj2.useIsMessageRequestRestrictedViewer();
   if (0 === data.length) {
     const obj3 = { bodyText: intl2.string(goToMessageRequestPreview(1114).t.SXrqTf) };
-    const tmp2Result = tmp2(20241);
+    const tmp2Result = tmp2(20266);
     intl2 = tmp4(1114).intl;
     tmp9Result = closure_7(tmp2Result, obj3);
   } else {
     const items = [tmp.list, ];
-    const FlashList = tmp4(7792).FlashList;
+    const FlashList = tmp4(7793).FlashList;
     let num = 0;
     const tmp4Result = goToMessageRequestPreview(1383);
     if (tmp4Result.isAndroid()) {
@@ -272,7 +272,7 @@ export default function MessageRequestList(goToMessageRequestPreview) {
     obj6 = { paddingHorizontal: 16, paddingBottom: bottom, paddingTop: 12 };
     obj7 = { style: tmp.sectionContainer, children: closure_7(Text, obj8) };
     obj8 = { variant: "body-sm/medium", color: "text-default", children: intl.format(goToMessageRequestPreview(1114).t.evH4Yb, obj9) };
-    Text = tmp4(5925).Text;
+    Text = tmp4(5926).Text;
     intl = tmp4(1114).intl;
     obj9 = { pendingRequestNumber: data.length };
     tmp9Result = tmp9(FlashList, obj4);

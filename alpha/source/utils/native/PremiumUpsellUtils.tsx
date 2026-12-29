@@ -1,7 +1,7 @@
 // Module ID: 10194
 // Function ID: 10195
 // Name: PremiumUpsellUtils
-// Dependencies: [19, 1392, 1071, 1394, 21, 6771, 10195, 6084, 2183, 2117, 10196, 1114, 3071, 10197, 10198, 10226, 10227, 10228, 10229, 5833, 10298, 2128, 6218, 10328, 5991, 1259, 5834, 10452, 2]
+// Dependencies: [19, 1392, 1071, 1394, 21, 6772, 10195, 6085, 2183, 2117, 10196, 1114, 3071, 10197, 10198, 10226, 10227, 10228, 10229, 5834, 10298, 2128, 6219, 10328, 5992, 1259, 5835, 10452, 2]
 // Exports: getUpsellItems, usePremiumUpsellConfig
 
 // Module 10194 (PremiumUpsellUtils)
@@ -12,10 +12,10 @@ import PremiumTypeUtils from "PremiumTypeUtils" /* 2117 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
 import _modDef3071 from "module_3071" /* 3071 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import ChatInputUtils from "ChatInputUtils" /* 5991 */;
-import FileSizeUtils from "FileSizeUtils" /* 6084 */;
-import UploadLimits from "UploadLimits" /* 6771 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import ChatInputUtils from "ChatInputUtils" /* 5992 */;
+import FileSizeUtils from "FileSizeUtils" /* 6085 */;
+import UploadLimits from "UploadLimits" /* 6772 */;
 import PremiumFeatureUtils from "PremiumFeatureUtils" /* 10195 */;
 import EclairExperiment from "EclairExperiment" /* 10196 */;
 import AssetRegistryDefault from "AssetRegistry" /* 10197 */;

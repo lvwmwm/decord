@@ -1,10 +1,10 @@
-// Module ID: 20913
-// Function ID: 20914
+// Module ID: 20936
+// Function ID: 20937
 // Name: GuildSettingsModalOverview
-// Dependencies: [19, 5268, 5250, 5329, 5766, 5330, 5340, 1392, 9449, 1071, 21, 5398, 575, 1114, 5431, 6115, 7050, 8096, 9448, 12090, 20914, 1410, 7873, 5833, 5957, 7135, 6022, 7113, 7022, 8676, 20717, 10861, 7879, 7111, 7114, 2198, 20917, 1419, 12136, 7620, 6827, 8423, 5924, 7575, 1509, 504, 2]
+// Dependencies: [19, 5268, 5250, 5329, 5767, 5330, 5340, 1392, 9449, 1071, 21, 5398, 575, 1114, 5431, 6116, 7051, 8096, 9448, 12089, 20937, 1410, 7874, 5834, 5958, 7136, 6023, 7114, 7023, 8676, 20740, 10861, 7880, 7112, 7115, 2198, 20940, 1419, 12135, 7621, 6828, 8423, 5925, 7576, 1509, 504, 2]
 // Exports: default
 
-// Module 20913 (GuildSettingsModalOverview)
+// Module 20936 (GuildSettingsModalOverview)
 import nativeDefault from "native" /* 575 */;
 import intl13 from "intl" /* 1114 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
@@ -12,31 +12,31 @@ import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
 import native from "native" /* 5431 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import AlertDefault from "Alert" /* 5957 */;
-import useChannelName from "useChannelName" /* 6022 */;
-import ToastUtils from "ToastUtils" /* 6115 */;
-import GuildProfileLimits from "GuildProfileLimits" /* 6827 */;
-import TableRow3 from "TableRow" /* 7022 */;
-import TableRadioGroup2 from "TableRadioGroup" /* 7111 */;
-import TableRowGroup2 from "TableRowGroup" /* 7113 */;
-import TableRadioRow3 from "TableRadioRow" /* 7114 */;
-import TextInput_TextInput from "TextInput/TextInput" /* 7135 */;
-import NavScrim from "NavScrim" /* 7575 */;
-import TextArea2 from "TextArea" /* 7620 */;
-import showSimpleActionSheet from "showSimpleActionSheet" /* 7873 */;
-import TableSwitchRow8 from "TableSwitchRow" /* 7879 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import AlertDefault from "Alert" /* 5958 */;
+import useChannelName from "useChannelName" /* 6023 */;
+import ToastUtils from "ToastUtils" /* 6116 */;
+import GuildProfileLimits from "GuildProfileLimits" /* 6828 */;
+import TableRow3 from "TableRow" /* 7023 */;
+import TableRadioGroup2 from "TableRadioGroup" /* 7112 */;
+import TableRowGroup2 from "TableRowGroup" /* 7114 */;
+import TableRadioRow3 from "TableRadioRow" /* 7115 */;
+import TextInput_TextInput from "TextInput/TextInput" /* 7136 */;
+import NavScrim from "NavScrim" /* 7576 */;
+import TextArea2 from "TextArea" /* 7621 */;
+import showSimpleActionSheet from "showSimpleActionSheet" /* 7874 */;
+import TableSwitchRow8 from "TableSwitchRow" /* 7880 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 8096 */;
 import _mod8423 from "module_8423" /* 8423 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
-import openChannelPickerDefault from "openChannelPicker" /* 12090 */;
-import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 12136 */;
-import AssetChooserDefault from "AssetChooser" /* 20917 */;
+import openChannelPickerDefault from "openChannelPicker" /* 12089 */;
+import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 12135 */;
+import AssetChooserDefault from "AssetChooser" /* 20940 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5766 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5767 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -411,15 +411,15 @@ class GuildSettingsModalOverview extends PureComponent {
       labelResult = obj2.label();
     }
     const obj3 = { title: intl2.string(tmp4(1114).t.qyGmGt), description: intl3.string(tmp4(1114).t.ffEOKP), hasIcons: false, children: items };
-    const TableRowGroup = tmp4(7113).TableRowGroup;
+    const TableRowGroup = tmp4(7114).TableRowGroup;
     intl2 = tmp4(1114).intl;
     intl3 = tmp4(1114).intl;
-    const obj4 = { label: intl4.string(tmp4(1114).t.KuYcnU), disabled: !canManage, trailing: closure_20(tmp4(7022).TableRow.TrailingText, { text: channelName }), arrow: true, onPress: self.handleAfkChannelChange };
-    const TableRow = tmp4(7022).TableRow;
+    const obj4 = { label: intl4.string(tmp4(1114).t.KuYcnU), disabled: !canManage, trailing: closure_20(tmp4(7023).TableRow.TrailingText, { text: channelName }), arrow: true, onPress: self.handleAfkChannelChange };
+    const TableRow = tmp4(7023).TableRow;
     intl4 = tmp4(1114).intl;
     items = [closure_20(TableRow, obj4), ];
-    const obj5 = { label: intl5.string(tmp4(1114).t.brhYaR), disabled: tmp15, trailing: closure_20(tmp4(7022).TableRow.TrailingText, { text: labelResult }), arrow: true, onPress: self.handleAFKTimeoutChange };
-    const TableRow2 = tmp4(7022).TableRow;
+    const obj5 = { label: intl5.string(tmp4(1114).t.brhYaR), disabled: tmp15, trailing: closure_20(tmp4(7023).TableRow.TrailingText, { text: labelResult }), arrow: true, onPress: self.handleAFKTimeoutChange };
+    const TableRow2 = tmp4(7023).TableRow;
     intl5 = tmp4(1114).intl;
     tmp15 = !canManage;
     const tmp13 = closure_21;
@@ -477,7 +477,7 @@ class GuildSettingsModalOverview extends PureComponent {
       const tmpResult14 = tmp(1410);
       hasFlagResult1 = tmpResult14.hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_ROLE_SUBSCRIPTION_PURCHASE_NOTIFICATION_REPLIES);
     }
-    const tmpResult15 = tmp(20717);
+    const tmpResult15 = tmp(20740);
     let result1 = tmpResult15.isPastVcActivityMessagesEnabled(guild.id, "GuildSettingsModalOverview");
     if (!result1) {
       const tmpResult16 = tmp(1410);
@@ -486,37 +486,37 @@ class GuildSettingsModalOverview extends PureComponent {
     const tmpResult17 = tmp(10861);
     let guildSpaceExperimentEnabled = tmpResult17.getGuildSpaceExperimentEnabled(guild.id, "GuildSettingsModalOverview");
     const obj2 = { title: intl2.string(tmp(1114).t.DP39VH), description: intl3.string(tmp(1114).t.BT9zR3), hasIcons: false, children: items };
-    const TableRowGroup = tmp(7113).TableRowGroup;
+    const TableRowGroup = tmp(7114).TableRowGroup;
     intl2 = tmp(1114).intl;
     intl3 = tmp(1114).intl;
-    const obj3 = { label: intl4.string(tmp(1114).t.GK18KJ), disabled: !canManage, trailing: closure_20(tmp(7022).TableRow.TrailingText, { text: channelName }), arrow: true, onPress: self.handleSystemChannelChange };
-    const TableRow = tmp(7022).TableRow;
+    const obj3 = { label: intl4.string(tmp(1114).t.GK18KJ), disabled: !canManage, trailing: closure_20(tmp(7023).TableRow.TrailingText, { text: channelName }), arrow: true, onPress: self.handleSystemChannelChange };
+    const TableRow = tmp(7023).TableRow;
     intl4 = tmp(1114).intl;
     items = [closure_20(TableRow, obj3), , , , , , , , ];
     const obj4 = { label: intl5.string(tmp(1114).t["+f0bXQ"]), disabled: !canManage, value: !tmpResult18.hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_JOIN_NOTIFICATIONS), onValueChange: self.handleSystemJoinMessages };
-    const TableSwitchRow = tmp(7879).TableSwitchRow;
+    const TableSwitchRow = tmp(7880).TableSwitchRow;
     intl5 = tmp(1114).intl;
     tmpResult18 = tmp(1410);
     items[1] = closure_20(TableSwitchRow, obj4);
     const obj5 = { label: intl6.string(tmp(1114).t["72k7jf"]), disabled: !canManage, value: !tmpResult19.hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_JOIN_NOTIFICATION_REPLIES), onValueChange: self.handleSystemJoinMessageReplies };
-    const TableSwitchRow2 = tmp(7879).TableSwitchRow;
+    const TableSwitchRow2 = tmp(7880).TableSwitchRow;
     intl6 = tmp(1114).intl;
     tmpResult19 = tmp(1410);
     items[2] = closure_20(TableSwitchRow2, obj5);
     const obj6 = { label: intl7.string(tmp(1114).t["2L8NCN"]), disabled: !canManage, value: !tmpResult20.hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_PREMIUM_SUBSCRIPTIONS), onValueChange: self.handleSystemPremiumSubscribe };
-    const TableSwitchRow3 = tmp(7879).TableSwitchRow;
+    const TableSwitchRow3 = tmp(7880).TableSwitchRow;
     intl7 = tmp(1114).intl;
     tmpResult20 = tmp(1410);
     items[3] = closure_20(TableSwitchRow3, obj6);
     const obj7 = { label: intl8.string(tmp(1114).t["NvnW+V"]), disabled: !canManage, value: !tmpResult21.hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_GUILD_REMINDER_NOTIFICATIONS), onValueChange: self.handleSystemReminderNotifications };
-    const TableSwitchRow4 = tmp(7879).TableSwitchRow;
+    const TableSwitchRow4 = tmp(7880).TableSwitchRow;
     intl8 = tmp(1114).intl;
     tmpResult21 = tmp(1410);
     items[4] = closure_20(TableSwitchRow4, obj7);
     const tmp16 = closure_21;
     if (hasFlagResult) {
       const obj8 = { label: intl9.string(tmp(1114).t["54n19R"]), disabled: !canManage, value: !tmpResult22.hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_ROLE_SUBSCRIPTION_PURCHASE_NOTIFICATIONS), onValueChange: self.handleSystemGuildRoleSubscriptionPurchaseMessages };
-      const TableSwitchRow5 = tmp(7879).TableSwitchRow;
+      const TableSwitchRow5 = tmp(7880).TableSwitchRow;
       intl9 = tmp(1114).intl;
       tmpResult22 = tmp(1410);
       hasFlagResult = tmp17(TableSwitchRow5, obj8);
@@ -524,7 +524,7 @@ class GuildSettingsModalOverview extends PureComponent {
     items[5] = hasFlagResult;
     if (hasFlagResult1) {
       const obj9 = { label: intl10.string(tmp(1114).t["IhF5d+"]), disabled: !canManage, value: !tmpResult23.hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_ROLE_SUBSCRIPTION_PURCHASE_NOTIFICATION_REPLIES), onValueChange: self.handleSystemGuildRoleSubscriptionPurchaseMessageReplies };
-      const TableSwitchRow6 = tmp(7879).TableSwitchRow;
+      const TableSwitchRow6 = tmp(7880).TableSwitchRow;
       intl10 = tmp(1114).intl;
       tmpResult23 = tmp(1410);
       hasFlagResult1 = tmp17(TableSwitchRow6, obj9);
@@ -532,7 +532,7 @@ class GuildSettingsModalOverview extends PureComponent {
     items[6] = hasFlagResult1;
     if (result1) {
       const obj10 = { label: intl11.string(tmp(1114).t.IMtHBW), disabled: !canManage, value: !tmpResult24.hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_VOICE_SESSION_NOTIFICATIONS), onValueChange: self.handleSystemVoiceSessionMessages };
-      const TableSwitchRow7 = tmp(7879).TableSwitchRow;
+      const TableSwitchRow7 = tmp(7880).TableSwitchRow;
       intl11 = tmp(1114).intl;
       tmpResult24 = tmp(1410);
       result1 = tmp17(TableSwitchRow7, obj10);
@@ -540,7 +540,7 @@ class GuildSettingsModalOverview extends PureComponent {
     items[7] = result1;
     if (guildSpaceExperimentEnabled) {
       const obj11 = { label: intl12.string(tmp(1114).t.OBskVU), arrow: true, onPress: self.handleGuildSpaceSettingsPress };
-      const TableRow2 = tmp(7022).TableRow;
+      const TableRow2 = tmp(7023).TableRow;
       intl12 = tmp(1114).intl;
       guildSpaceExperimentEnabled = tmp17(TableRow2, obj11);
     }
@@ -587,7 +587,7 @@ class GuildSettingsModalOverview extends PureComponent {
     }
     items = [closure_20(TableRadioRow, obj2), ];
     const obj3 = { value: tmp5.ONLY_MENTIONS, label: intl5.format(intl13.t.L2hmYy, {}), disabled: !canManage };
-    const TableRadioRow2 = tmp2(7114).TableRadioRow;
+    const TableRadioRow2 = tmp2(7115).TableRadioRow;
     intl5 = tmp2(1114).intl;
     items[1] = closure_20(TableRadioRow2, obj3);
     return tmp(TableRadioGroup, obj);
@@ -669,10 +669,10 @@ class GuildSettingsModalOverview extends PureComponent {
       obj3 = HelpdeskUtilsDefault;
       const obj4 = { title: intl2.string(intl13.t.XPDhcc), description: formatResult, hasIcons: false, children: closure_20(TableSwitchRow, obj5) };
       formatResult = format(prop, obj2);
-      const TableRowGroup = tmp(7113).TableRowGroup;
+      const TableRowGroup = tmp(7114).TableRowGroup;
       intl2 = tmp(1114).intl;
       obj5 = { label: intl3.string(intl13.t.vmEDQs), value: features.has(constants3.SUMMARIES_ENABLED_BY_USER), disabled: !canManage, onValueChange: this.handleSummariesToggle };
-      TableSwitchRow = tmp(7879).TableSwitchRow;
+      TableSwitchRow = tmp(7880).TableSwitchRow;
       intl3 = tmp(1114).intl;
       features = guild.features;
       return closure_20(TableRowGroup, obj4);

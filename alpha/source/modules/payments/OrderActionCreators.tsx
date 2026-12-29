@@ -1,19 +1,19 @@
-// Module ID: 6201
-// Function ID: 6202
+// Module ID: 6202
+// Function ID: 6203
 // Name: payments/OrderActionCreators
-// Dependencies: [5, 6196, 1071, 3, 6080, 6202, 1114, 6198, 2567, 1289, 6158, 2]
+// Dependencies: [5, 6197, 1071, 3, 6081, 6203, 1114, 6199, 2567, 1289, 6159, 2]
 // Exports: fetchOrderEntitlementsWithRetry, getOrder, signOrder
 
-// Module 6201 (payments/OrderActionCreators)
+// Module 6202 (payments/OrderActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _modDef2567 from "module_2567" /* 2567 */;
-import BillingError2 from "BillingError" /* 6080 */;
-import OrderSigningErrors from "OrderSigningErrors" /* 6202 */;
+import BillingError2 from "BillingError" /* 6081 */;
+import OrderSigningErrors from "OrderSigningErrors" /* 6203 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import OrderConstants from "OrderConstants" /* 6196 */;
+import OrderConstants from "OrderConstants" /* 6197 */;
 import size from "module_2" /* 2 */;
 
 const BillingError_mod = BillingError2;
@@ -21,7 +21,7 @@ let c11, c12, c7, closure_10, closure_4, error;
 
 let SPENDING_LIMIT_REACHED;
 let SPENDING_LIMIT_WILL_EXCEED;
-const f93212 = (reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED;
+const f93367 = (reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED;
 function getConflictingOrder(status) {
   let body1 = null;
   if (status instanceof HTTPUtils.HTTPResponseError) {
@@ -59,7 +59,7 @@ function getOrderSigningConstraintsError(status) {
                 if (prop == null) {
                   prop = [];
                 }
-                const someResult = prop.some(f93212);
+                const someResult = prop.some(f93367);
                 let orderSigningError = null;
                 if (someResult) {
                   obj = OrderSigningErrors;
@@ -159,7 +159,7 @@ let obj = function _signOrder() {
             closure_7 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c6) {
           if (arg0 === 1) {
@@ -654,7 +654,7 @@ class OrderSigningFailedWithConstraintsError extends BillingError {
     if (prop == null) {
       prop = [];
     }
-    const someResult = prop.some(f93212);
+    const someResult = prop.some(f93367);
     let orderSigningError = null;
     if (someResult) {
       let tmp3 = require;
@@ -710,7 +710,7 @@ class OrderSigningFailedWithConstraintsError extends BillingError {
     const prop = this.unsatisfiedConstraints;
     const found = prop.find((reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED);
     if (null != found) {
-      const obj3 = blockingReasonCode(6198);
+      const obj3 = blockingReasonCode(6199);
       if (null != obj3.getPurchaseRestrictionConsentErrorCode(found)) {
         let message2;
         if (null != found.message) {
@@ -723,8 +723,8 @@ class OrderSigningFailedWithConstraintsError extends BillingError {
     } else if (null != blockingReasonCode) {
       const prop1 = self.unsatisfiedConstraints;
       const found1 = prop1.find((reason_code) => reason_code.reason_code === blockingReasonCode);
-      const getOrderConstraintMessage = blockingReasonCode(6198).getOrderConstraintMessage;
-      blockingReasonCode(6198);
+      const getOrderConstraintMessage = blockingReasonCode(6199).getOrderConstraintMessage;
+      blockingReasonCode(6199);
       if (null != found1) {
         blockingReasonCode = found1;
       }
@@ -737,7 +737,7 @@ class OrderSigningFailedWithConstraintsError extends BillingError {
         return !obj.isOrderDriftReasonCode(reason_code.reason_code);
       });
       if (null != found2) {
-        const obj2 = blockingReasonCode(6198);
+        const obj2 = blockingReasonCode(6199);
         message = obj2.getOrderConstraintMessage(found2, fallbackMessage);
       } else {
         message = fallbackMessage;

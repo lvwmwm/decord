@@ -1,18 +1,18 @@
-// Module ID: 12783
-// Function ID: 12784
+// Module ID: 12859
+// Function ID: 12860
 // Name: GameOrganizationCantJoinActionSheet
-// Dependencies: [19, 5262, 12015, 21, 5834, 12784, 12785, 12786, 1267, 504, 9207, 2769, 11008, 7817, 1114, 5939, 2]
+// Dependencies: [19, 5262, 12014, 21, 5835, 12860, 12861, 12862, 1267, 504, 9207, 2769, 11008, 7818, 1114, 5940, 2]
 // Exports: default
 
-// Module 12783 (GameOrganizationCantJoinActionSheet)
+// Module 12859 (GameOrganizationCantJoinActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import transitionToGuild from "transitionToGuild" /* 9207 */;
-import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12784 */;
-import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12785 */;
+import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12860 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12861 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12015 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12014 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -20,7 +20,7 @@ let metroImportDefault;
 let metroRequire;
 let tmp;
 const _modDef2769 = tmp(2769);
-const useTrackGameOrganizationInviteJoinImpressionDefault = tmp(12786);
+const useTrackGameOrganizationInviteJoinImpressionDefault = tmp(12862);
 function hideSheet() {
   const obj = ActionSheetActionCreatorsDefault;
   obj.hideActionSheet(hasOwnProperty);
@@ -79,7 +79,7 @@ export default function GameOrganizationCantJoinActionSheet(reason) {
     const obj4 = { displayNoun };
     const intl2 = tmp12(1114).intl;
     const obj5 = { displayNoun, guildName: tmp3.linkedGuild.name };
-    const Button = tmp12(5939).Button;
+    const Button = tmp12(5940).Button;
     if (stateFromStores) {
       const obj6 = { text: intl4.string(_modDef2769.H1wMHV), size: "lg", onPress: tmp15 };
       intl4 = tmp12(1114).intl;

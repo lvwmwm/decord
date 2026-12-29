@@ -1,15 +1,15 @@
-// Module ID: 21438
-// Function ID: 21439
+// Module ID: 21460
+// Function ID: 21461
 // Name: LibdiscoreExperimentManager
-// Dependencies: [1249, 1369, 5274, 558, 1456, 7785, 2]
+// Dependencies: [1249, 1369, 5274, 558, 1456, 7786, 2]
 
-// Module 21438 (LibdiscoreExperimentManager)
+// Module 21460 (LibdiscoreExperimentManager)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import shim from "shim" /* 1369 */;
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import libdiscoreExperiments from "libdiscoreExperiments" /* 5274 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 
 let map, treatmentId;

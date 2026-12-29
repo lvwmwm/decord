@@ -1,17 +1,17 @@
-// Module ID: 21122
-// Function ID: 21123
+// Module ID: 21144
+// Function ID: 21145
 // Name: GuildSettingsRoleEditPermissions
-// Dependencies: [32, 19, 17, 5268, 5330, 1392, 1071, 21, 5398, 575, 5335, 38, 5925, 1114, 5834, 21123, 2128, 19781, 21120, 7586, 1259, 1083, 19785, 7879, 7113, 1189, 9440, 2]
+// Dependencies: [32, 19, 17, 5268, 5330, 1392, 1071, 21, 5398, 575, 5335, 38, 5926, 1114, 5835, 21145, 2128, 19819, 21142, 7587, 1259, 1083, 19823, 7880, 7114, 1189, 9440, 2]
 // Exports: default
 
-// Module 21122 (GuildSettingsRoleEditPermissions)
+// Module 21144 (GuildSettingsRoleEditPermissions)
 import nativeDefault from "native" /* 575 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -109,7 +109,7 @@ export default function GuildSettingsRoleEditPermission(guild) {
   }
   if (tmp19Result) {
     let obj3 = { variant: "body-sm/medium", color: "text-muted", children: intl.format(guild(1114).t.ZhSOBy, obj4) };
-    let Text = guild(5925).Text;
+    let Text = guild(5926).Text;
     intl = guild(1114).intl;
     obj4 = { onTemplateOpen: obj5 };
     obj5 = {
@@ -118,7 +118,7 @@ export default function GuildSettingsRoleEditPermission(guild) {
           const openLazy = ActionSheetActionCreatorsDefault.openLazy;
           ActionSheetActionCreatorsDefault;
           const obj = { permissionsEdited, onPermissionsChanged: dependencyMap, guildId: guild.id };
-          const tmp3 = asyncRequire(21123, dependencyMap.paths);
+          const tmp3 = asyncRequire(21145, dependencyMap.paths);
           openLazy(tmp3, "role-permission-templates-" + guild.id + "-" + role.id, obj);
         },
       accessibilityRole: "button"
@@ -126,7 +126,7 @@ export default function GuildSettingsRoleEditPermission(guild) {
     tmp19Result = tmp19(Text, obj3);
   }
   const tmp19Result3 = closure_14(closure_6, { children: tmp19Result });
-  const tmp15Result = role(19781);
+  const tmp15Result = role(19819);
   const guildPermissionSpec = tmp15Result.generateGuildPermissionSpec(guild);
   const mapped = guildPermissionSpec.map((permissions) => {
     const obj = {
@@ -146,8 +146,8 @@ export default function GuildSettingsRoleEditPermission(guild) {
   const mapped1 = found.map((title) => ({ title: title.title, data: title.permissions }));
   const children = [, , , ];
   const tmp25 = mapped1.length > 0;
-  children[0] = closure_14(role(21120), { role });
-  let obj6 = { children: tmp19(guild(7586).SearchBar, obj7) };
+  children[0] = closure_14(role(21142), { role });
+  let obj6 = { children: tmp19(guild(7587).SearchBar, obj7) };
   obj7 = {
     size: "md",
     onChange: function handleSearchQuery(str) {

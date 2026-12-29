@@ -1,10 +1,10 @@
-// Module ID: 15775
-// Function ID: 15776
+// Module ID: 15827
+// Function ID: 15828
 // Name: InterestReviewGamesSheet
-// Dependencies: [32, 19, 17, 21, 5398, 575, 7876, 1114, 2773, 5925, 9656, 15776, 8276, 7106, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 7877, 1114, 2773, 5926, 9656, 15828, 8276, 7107, 2]
 // Exports: default
 
-// Module 15775 (InterestReviewGamesSheet)
+// Module 15827 (InterestReviewGamesSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef2773 from "module_2773" /* 2773 */;
@@ -61,16 +61,16 @@ export default function InterestReviewGamesSheet(onRemove) {
   [arr, c2] = _slicedToArray(react.useState(initialGames), 2);
   const tmp2 = _slicedToArray(react.useState(initialGames), 2);
   let obj = { startExpanded: true, onDismiss, dismissAccessibilityLabel: intl.string(_modDef2773.e2w2u2), children: closure_7(View, obj2) };
-  const ActionSheet = onRemove(7876).ActionSheet;
+  const ActionSheet = onRemove(7877).ActionSheet;
   intl = onRemove(1114).intl;
   obj2 = { style: tmp.content, children: items1 };
   let obj3 = { style: tmp.header, children: items };
   let obj4 = { variant: "heading-md/semibold", color: "text-strong", children: intl2.string(_modDef2773.FMkmoG) };
-  const Heading = onRemove(5925).Heading;
+  const Heading = onRemove(5926).Heading;
   intl2 = onRemove(1114).intl;
   items = [closure_6(Heading, obj4), ];
   let obj5 = { variant: "body-sm/normal", color: "text-muted", children: intl3.format(onRemove(1114).t.DbUmqv, obj6) };
-  const Text = onRemove(5925).Text;
+  const Text = onRemove(5926).Text;
   intl3 = onRemove(1114).intl;
   obj6 = { num: arr.length };
   items[1] = closure_6(Text, obj5);

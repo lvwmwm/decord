@@ -1,9 +1,9 @@
-// Module ID: 6038
-// Function ID: 6039
+// Module ID: 6039
+// Function ID: 6040
 // Name: InviteTargetTypes
 // Dependencies: [2]
 
-// Module 6038 (InviteTargetTypes)
+// Module 6039 (InviteTargetTypes)
 import size from "module_2" /* 2 */;
 
 const obj = { HIDDEN: new Set([3, 4, 5]), USER_CREATABLE: new Set([1, 2]), STORE_PAGE: new Set([3, 4]) };

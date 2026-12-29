@@ -1,7 +1,7 @@
 // Module ID: 8921
 // Function ID: 8922
 // Name: EditCollectiblesCTAButton
-// Dependencies: [19, 17, 5399, 1073, 1633, 21, 5398, 575, 8922, 2183, 8537, 8923, 1114, 5836, 8924, 8925, 8524, 5834, 1637, 504, 1662, 5936, 5939, 2]
+// Dependencies: [19, 17, 5399, 1073, 1633, 21, 5398, 575, 8922, 2183, 8537, 8923, 1114, 5837, 8924, 8925, 8524, 5835, 1637, 504, 1662, 5937, 5940, 2]
 
 // Module 8921 (EditCollectiblesCTAButton)
 import react_native from "react-native" /* 17 */;
@@ -12,9 +12,9 @@ import intl4 from "intl" /* 1114 */;
 import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1633 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8524 */;
 import EditCollectiblesActionCreators from "EditCollectiblesActionCreators" /* 8924 */;
 import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8925 */;
@@ -329,7 +329,7 @@ const memoResult = react.memo(function EditCollectiblesCTAButton(onLayout) {
   const items9 = [tmp.buttonRowContainer, animatedStyle, { marginBottom: bottom }];
   const View2 = tmp2(1662).View;
   let str2 = "primary";
-  const Button = tmp4(5939).Button;
+  const Button = tmp4(5940).Button;
   if (needsNitro) {
     str2 = "active";
   }

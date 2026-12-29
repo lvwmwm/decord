@@ -1,14 +1,14 @@
-// Module ID: 19007
-// Function ID: 19008
+// Module ID: 19030
+// Function ID: 19031
 // Name: GenericUpsellActionSheet
-// Dependencies: [19, 17, 5245, 21, 5398, 575, 8912, 7818, 6121, 7823, 5925, 1189, 5939, 2]
+// Dependencies: [19, 17, 5245, 21, 5398, 575, 8912, 7819, 6122, 7824, 5926, 1189, 5940, 2]
 // Exports: default
 
-// Module 19007 (GenericUpsellActionSheet)
+// Module 19030 (GenericUpsellActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -58,15 +58,15 @@ export default function GenericUpsellActionSheet(markAsDismissed) {
     children: closure_6(View, obj5)
   };
   obj3 = { children: items };
-  const BottomSheet = markAsDismissed(7818).BottomSheet;
+  const BottomSheet = markAsDismissed(7819).BottomSheet;
   items = [, ];
   const obj4 = { source: imageSource, style: tmp.image };
   items[0] = closure_5(FastImageDefault, obj4);
-  items[1] = closure_5(markAsDismissed(7823).ActionSheetHeaderBar, { variant: "floating", onPress: bottomSheetClose });
+  items[1] = closure_5(markAsDismissed(7824).ActionSheetHeaderBar, { variant: "floating", onPress: bottomSheetClose });
   obj5 = { style: tmp.content, children: items1 };
-  items1 = [closure_5(markAsDismissed(5925).Text, { accessibilityRole: "header", variant: "heading-xl/medium", color: "mobile-text-heading-primary", children: header }), closure_5(markAsDismissed(1189).Spacer, { size: 12 }), , ];
+  items1 = [closure_5(markAsDismissed(5926).Text, { accessibilityRole: "header", variant: "heading-xl/medium", color: "mobile-text-heading-primary", children: header }), closure_5(markAsDismissed(1189).Spacer, { size: 12 }), , ];
   const obj6 = { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: body };
-  items1[2] = closure_5(markAsDismissed(5925).Text, obj6);
-  items1[3] = closure_5(markAsDismissed(5939).Button, { variant: "primary", grow: true, onPress: onCTAPress, text: cta });
+  items1[2] = closure_5(markAsDismissed(5926).Text, obj6);
+  items1[3] = closure_5(markAsDismissed(5940).Button, { variant: "primary", grow: true, onPress: onCTAPress, text: cta });
   return closure_5(BottomSheet, obj2);
 };

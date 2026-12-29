@@ -1,12 +1,12 @@
-// Module ID: 13117
-// Function ID: 13118
+// Module ID: 13189
+// Function ID: 13190
 // Name: CheckpointFlows
-// Dependencies: [6708, 6709, 13118, 13119, 2]
+// Dependencies: [6709, 6710, 13190, 13191, 2]
 // Exports: getCheckpointFlow, getCheckpointReplayRoute, getCheckpointRoutes, hasCheckpointSummaryRoute
 
-// Module 13117 (CheckpointFlows)
-import CheckpointNavigation from "CheckpointNavigation" /* 6708 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6709 */;
+// Module 13189 (CheckpointFlows)
+import CheckpointNavigation from "CheckpointNavigation" /* 6709 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6710 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,9 +31,9 @@ function getAdjacentCheckpointRoute(arg0) {
     isCharacterCreatorEnabled = true;
   }
   if (flow === require("CheckpointNavigation").CheckpointFlow.SHARED_DATA) {
-    prop = tmp2(13118).CHECKPOINT_SHARED_DATA_FLOW;
+    prop = tmp2(13190).CHECKPOINT_SHARED_DATA_FLOW;
   } else {
-    prop = tmp2(13119).CHECKPOINT_NO_SHARED_DATA_FLOW;
+    prop = tmp2(13191).CHECKPOINT_NO_SHARED_DATA_FLOW;
   }
   const found = prop.filter((item) => {
     if (item === CheckpointNavigation.CheckpointRoute.SHARE) {
@@ -43,7 +43,7 @@ function getAdjacentCheckpointRoute(arg0) {
     } else {
       let flag2 = isCharacterCreatorEnabled;
       if (!flag2) {
-        let result = item === tmp(6708).CheckpointRoute.INTRODUCTION;
+        let result = item === tmp(6709).CheckpointRoute.INTRODUCTION;
         if (!result) {
           const tmpResult = CheckpointNavigation;
           result = tmpResult.isCheckpointCustomizationRoute(item);
@@ -158,9 +158,9 @@ export function getCheckpointRoutes(flow) {
     isCharacterCreatorEnabled = true;
   }
   if (flow === CheckpointNavigation.CheckpointFlow.SHARED_DATA) {
-    prop = tmp(13118).CHECKPOINT_SHARED_DATA_FLOW;
+    prop = tmp(13190).CHECKPOINT_SHARED_DATA_FLOW;
   } else {
-    prop = tmp(13119).CHECKPOINT_NO_SHARED_DATA_FLOW;
+    prop = tmp(13191).CHECKPOINT_NO_SHARED_DATA_FLOW;
   }
   return prop.filter((item) => {
     if (item === CheckpointNavigation.CheckpointRoute.SHARE) {
@@ -170,7 +170,7 @@ export function getCheckpointRoutes(flow) {
     } else {
       let flag2 = isCharacterCreatorEnabled;
       if (!flag2) {
-        let result = item === tmp(6708).CheckpointRoute.INTRODUCTION;
+        let result = item === tmp(6709).CheckpointRoute.INTRODUCTION;
         if (!result) {
           const tmpResult = CheckpointNavigation;
           result = tmpResult.isCheckpointCustomizationRoute(item);

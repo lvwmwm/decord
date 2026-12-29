@@ -1,21 +1,21 @@
-// Module ID: 20418
-// Function ID: 20419
+// Module ID: 20443
+// Function ID: 20444
 // Name: VoicePanelPIPUtils
-// Dependencies: [5578, 5986, 502, 12119, 20419, 5592, 12120, 5987, 12124, 16476, 575, 2]
+// Dependencies: [5578, 5987, 502, 12118, 20444, 5593, 12119, 5988, 12123, 16527, 575, 2]
 // Exports: calculatePIPPositionFromVelocity, clampPIPScale, computePIPParticipantToShow, computePIPSize, createPIPBlockList, getClampedPIPPosition, getPIPMode, getPIPWindowDimensions, getScaledPIPContainerHeight, getVoicePanelPIPBorderRadius, pipXYtoAbsoluteXY
 
-// Module 20418 (VoicePanelPIPUtils)
+// Module 20443 (VoicePanelPIPUtils)
 import nativeDefault from "native" /* 575 */;
-import CallConstants from "CallConstants" /* 5592 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;
-import participantHasVideo from "participantHasVideo" /* 12124 */;
-import isActivityParticipantCurrentUserCurrentSession from "isActivityParticipantCurrentUserCurrentSession" /* 16476 */;
+import CallConstants from "CallConstants" /* 5593 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5988 */;
+import participantHasVideo from "participantHasVideo" /* 12123 */;
+import isActivityParticipantCurrentUserCurrentSession from "isActivityParticipantCurrentUserCurrentSession" /* 16527 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12119 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20419 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 12120 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12118 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20444 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 12119 */;
 import size_mod from "module_2" /* 2 */;
 
 let MIN_PIP_TOSS_VELOCITY;

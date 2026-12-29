@@ -1,11 +1,11 @@
-// Module ID: 19419
-// Function ID: 19420
+// Module ID: 19442
+// Function ID: 19443
 // Name: reactionUtils
-// Dependencies: [8831, 6228, 2]
+// Dependencies: [8831, 6229, 2]
 // Exports: sendMessageWithEmbed, sendMessageWithoutContentInventoryEntry
 
-// Module 19419 (reactionUtils)
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
+// Module 19442 (reactionUtils)
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
 import MessageParserDefault from "MessageParser" /* 8831 */;
 import size from "module_2" /* 2 */;
 

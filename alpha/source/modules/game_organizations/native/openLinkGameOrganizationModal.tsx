@@ -1,13 +1,13 @@
-// Module ID: 21138
-// Function ID: 21139
+// Module ID: 21160
+// Function ID: 21161
 // Name: openLinkGameOrganizationModal
-// Dependencies: [21137, 5973, 21139, 2128, 2]
+// Dependencies: [21159, 5974, 21161, 2128, 2]
 // Exports: default
 
-// Module 21138 (openLinkGameOrganizationModal)
+// Module 21160 (openLinkGameOrganizationModal)
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21137 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21159 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = GameOrganizationsConstants.LINK_GAME_ORGANIZATION_MODAL_KEY;
@@ -19,5 +19,5 @@ export default function openLinkGameOrganizationModal(arg0) {
   let guildId;
   ({ game, guildId, gameOrganizations } = arg0);
   const obj = ModalActionCreatorsDefault;
-  obj.pushLazy(asyncRequire(21139, dependencyMap.paths), { game, guildId, gameOrganizations }, closure_3);
+  obj.pushLazy(asyncRequire(21161, dependencyMap.paths), { game, guildId, gameOrganizations }, closure_3);
 };

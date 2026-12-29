@@ -1,16 +1,16 @@
-// Module ID: 15547
-// Function ID: 15548
+// Module ID: 15599
+// Function ID: 15600
 // Name: GuildSelector
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 5834, 9375, 2128, 1114, 1083, 5925, 1189, 8423, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 5835, 9375, 2128, 1114, 1083, 5926, 1189, 8423, 2]
 // Exports: default
 
-// Module 15547 (GuildSelector)
+// Module 15599 (GuildSelector)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -76,7 +76,7 @@ export default function GuildSelector(onGuildChange) {
   let obj = { style: tmp.selectorGroup, children: items1 };
   let tmp4 = closure_8;
   const obj2 = { variant: "body-sm/medium", color: "text-default", children: intl.string(selectedGuildId(1114).t["1DXFFd"]) };
-  const Text = selectedGuildId(5925).Text;
+  const Text = selectedGuildId(5926).Text;
   intl = selectedGuildId(1114).intl;
   items1 = [closure_7(Text, obj2), , , ];
   let tmp6Result = null;

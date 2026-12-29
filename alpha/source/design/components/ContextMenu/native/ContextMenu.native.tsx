@@ -1,15 +1,15 @@
 // Module ID: 10251
 // Function ID: 10252
 // Name: ContextMenu
-// Dependencies: [19, 21, 1383, 1662, 5963, 10252, 5925, 1503, 10253, 5946, 5918, 10254, 5405, 1114, 10255, 1715, 7189, 5836, 5908, 2]
+// Dependencies: [19, 21, 1383, 1662, 5964, 10252, 5926, 1503, 10253, 5947, 5919, 10254, 5405, 1114, 10255, 1715, 7190, 5837, 5909, 2]
 // Exports: ContextMenu
 
 // Module 10251 (ContextMenu)
 import intl2 from "intl" /* 1114 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5908 */;
-import react_native from "react-native" /* 5918 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5909 */;
+import react_native from "react-native" /* 5919 */;
 import ContextMenuConstants from "ContextMenuConstants" /* 10252 */;
 import ContextMenuState from "ContextMenuState" /* 10253 */;
 import UID from "UID" /* 10254 */;
@@ -605,7 +605,7 @@ export function ContextMenu(triggerOnLongPress) {
     onPanGestureEnd.__initData = tmp3;
     const tmp7 = flag;
     if (tmp7) {
-      const Gesture2 = tmp(7189).Gesture;
+      const Gesture2 = tmp(7190).Gesture;
       const PanResult = Gesture2.Pan();
       const items2 = [closure_12, , ];
       const onUpdate2 = PanResult.enabled(flag5).onUpdate;
@@ -627,7 +627,7 @@ export function ContextMenu(triggerOnLongPress) {
       ContextMenuNativeTsx6.__initData = tmp37;
       const onUpdate2Result = onUpdate2(ContextMenuNativeTsx6);
       const onEndResult = onUpdate2Result.onEnd(onPanGestureEnd);
-      const Gesture3 = tmp(7189).Gesture;
+      const Gesture3 = tmp(7190).Gesture;
       const LongPressResult = Gesture3.LongPress();
       const enabledResult1 = LongPressResult.enabled(tmp32);
       const minDurationResult = enabledResult1.minDuration(ContextMenuConstants.CONTEXT_MENU_LONG_PRESS_DURATION_MS);
@@ -654,11 +654,11 @@ export function ContextMenu(triggerOnLongPress) {
       ContextMenuNativeTsx7.__workletHash = 8112947832354;
       ContextMenuNativeTsx7.__initData = tmp45;
       const onStartResult = onStart(ContextMenuNativeTsx7);
-      const Gesture4 = tmp(7189).Gesture;
+      const Gesture4 = tmp(7190).Gesture;
       return Gesture4.Simultaneous(onStartResult, onEndResult);
     } else {
       let onStartResult1;
-      const Gesture = tmp(7189).Gesture;
+      const Gesture = tmp(7190).Gesture;
       if (flag2) {
         const items6 = [closure_14, callback3];
         c0 = undefined;

@@ -1,28 +1,28 @@
-// Module ID: 17258
-// Function ID: 17259
+// Module ID: 17306
+// Function ID: 17307
 // Name: SafetyHubPage
-// Dependencies: [19, 17, 502, 8242, 8216, 1071, 21, 6074, 13053, 8418, 8273, 1114, 3815, 5925, 17259, 1405, 504, 17260, 5398, 575, 17261, 13073, 13052, 17255, 5934, 13051, 1259, 6161, 6166, 5834, 17262, 2128, 17263, 17265, 2]
+// Dependencies: [19, 17, 502, 8242, 8216, 1071, 21, 6075, 13125, 8418, 8273, 1114, 3815, 5926, 17307, 1405, 504, 17308, 5398, 575, 17309, 13145, 13124, 17303, 5935, 13123, 1259, 6162, 6167, 5835, 17310, 2128, 17311, 17313, 2]
 // Exports: default
 
-// Module 17258 (SafetyHubPage)
+// Module 17306 (SafetyHubPage)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import _modDef3815 from "module_3815" /* 3815 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6074 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 6161 */;
-import MetricEvents from "MetricEvents" /* 6166 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6075 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 6162 */;
+import MetricEvents from "MetricEvents" /* 6167 */;
 import SafetyHubConstants from "SafetyHubConstants" /* 8216 */;
 import InlineNotice6 from "InlineNotice" /* 8273 */;
 import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8418 */;
-import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 13051 */;
-import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 13053 */;
-import useAvailableAgeVerificationMethods from "useAvailableAgeVerificationMethods" /* 17259 */;
-import useShouldShowInitialGoogleWalletBanner from "useShouldShowInitialGoogleWalletBanner" /* 17260 */;
+import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 13123 */;
+import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 13125 */;
+import useAvailableAgeVerificationMethods from "useAvailableAgeVerificationMethods" /* 17307 */;
+import useShouldShowInitialGoogleWalletBanner from "useShouldShowInitialGoogleWalletBanner" /* 17308 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -260,7 +260,7 @@ export default function SafetyHubPage(visible) {
     if (tmp) {
       if (null != safetyHubFetchError) {
         const obj2 = ActionSheetActionCreatorsDefault;
-        obj2.openLazy(asyncRequire(17262, dependencyMap.paths), "SafetyHubErrorActionSheet", {});
+        obj2.openLazy(asyncRequire(17310, dependencyMap.paths), "SafetyHubErrorActionSheet", {});
       }
     }
     const obj = ActionSheetActionCreatorsDefault;

@@ -1,16 +1,16 @@
-// Module ID: 17535
-// Function ID: 17536
+// Module ID: 17583
+// Function ID: 17584
 // Name: OrbChallengeListItem
-// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 16188, 1114, 2503, 15016, 10060, 5939, 7888, 5925, 8960, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 16238, 1114, 2503, 15071, 10060, 5940, 7889, 5926, 8960, 2]
 // Exports: OrbChallengeListItem
 
-// Module 17535 (OrbChallengeListItem)
+// Module 17583 (OrbChallengeListItem)
 import nativeDefault from "native" /* 575 */;
 import _modDef2503 from "module_2503" /* 2503 */;
 import OrbsIcon2 from "OrbsIcon" /* 8960 */;
 import _modDef10060 from "module_10060" /* 10060 */;
-import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 15016 */;
-import OrbChallengeTypes from "OrbChallengeTypes" /* 16188 */;
+import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 15071 */;
+import OrbChallengeTypes from "OrbChallengeTypes" /* 16238 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -175,14 +175,14 @@ export function OrbChallengeListItem(achievementIdentifier) {
         tmp6 = null;
         if (tmp3) {
           const obj = { size: "md", color: nativeDefault.colors.ICON_SUBTLE, accessible: false };
-          const ChevronSmallRightIcon = tmp4(7888).ChevronSmallRightIcon;
+          const ChevronSmallRightIcon = tmp4(7889).ChevronSmallRightIcon;
           tmp6 = metroImportAll(ChevronSmallRightIcon, obj);
         }
       }
       return tmp6;
     }
     const obj2 = { variant: "primary", size: "sm", text: intl.string(_modDef2503.WmfVjs), loading, onPress: tmp2 };
-    const Button = tmp4(5939).Button;
+    const Button = tmp4(5940).Button;
     intl = tmp4(1114).intl;
     tmp6 = metroImportAll(Button, obj2);
   }, items1);

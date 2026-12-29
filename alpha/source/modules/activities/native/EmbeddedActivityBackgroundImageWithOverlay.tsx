@@ -1,12 +1,12 @@
-// Module ID: 14788
-// Function ID: 14789
+// Module ID: 14847
+// Function ID: 14848
 // Name: EmbeddedActivityBackgroundImageWithOverlay
-// Dependencies: [32, 19, 17, 21, 5398, 575, 13521, 6121, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 13590, 6122, 2]
 // Exports: default
 
-// Module 14788 (EmbeddedActivityBackgroundImageWithOverlay)
+// Module 14847 (EmbeddedActivityBackgroundImageWithOverlay)
 import nativeDefault from "native" /* 575 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13521 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13590 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -20,7 +20,7 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp4;
-const FastImageDefault = tmp4(6121);
+const FastImageDefault = tmp4(6122);
 ({ View: closure_4, StyleSheet: hasOwnProperty } = react_native);
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 let obj = { overlay: obj2 };

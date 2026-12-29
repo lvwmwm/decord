@@ -1,9 +1,9 @@
-// Module ID: 13537
-// Function ID: 13538
+// Module ID: 13606
+// Function ID: 13607
 // Name: ApplicationDirectoryCategoriesStore
 // Dependencies: [504, 572, 2]
 
-// Module 13537 (ApplicationDirectoryCategoriesStore)
+// Module 13606 (ApplicationDirectoryCategoriesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

@@ -1,13 +1,13 @@
 // Module ID: 10824
 // Function ID: 10825
 // Name: getPrivateChannelCall
-// Dependencies: [5590, 1071, 9326, 8669, 1114, 9502, 2]
+// Dependencies: [5591, 1071, 9326, 8669, 1114, 9502, 2]
 // Exports: default
 
 // Module 10824 (getPrivateChannelCall)
 import Constants from "Constants" /* 1071 */;
 import CallsUtils from "CallsUtils" /* 9502 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,7 +1,7 @@
 // Module ID: 9486
 // Function ID: 9487
 // Name: EventDetailInfoSheet
-// Dependencies: [19, 17, 5399, 5311, 5262, 5594, 1392, 5255, 9351, 1082, 21, 5398, 575, 6010, 5834, 504, 9356, 9471, 9470, 9461, 9466, 5925, 1114, 1189, 5598, 8209, 6257, 9487, 2]
+// Dependencies: [19, 17, 5399, 5311, 5262, 5595, 1392, 5255, 9351, 1082, 21, 5398, 575, 6011, 5835, 504, 9356, 9471, 9470, 9461, 9466, 5926, 1114, 1189, 5599, 8209, 6258, 9487, 2]
 // Exports: closeGuildEventInfoActionSheet, default
 
 // Module 9486 (EventDetailInfoSheet)
@@ -10,8 +10,8 @@ import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import native from "native" /* 1189 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5255 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import StageChannelAgeVerificationNoticeDefault from "StageChannelAgeVerificationNotice" /* 8209 */;
 import GuildEventModalConstants from "GuildEventModalConstants" /* 9351 */;
 import useGuildScheduledEventUserCountDefault from "useGuildScheduledEventUserCount" /* 9470 */;
@@ -20,11 +20,11 @@ import react_mod from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
-import TextStyles_mod from "TextStyles" /* 6010 */;
+import TextStyles_mod from "TextStyles" /* 6011 */;
 import size from "module_2" /* 2 */;
 
 let closure_12;
@@ -145,7 +145,7 @@ export default function EventDetailInfoSheet(guildEvent) {
   const obj12 = { size: "sm", style: tmp.interestedIcon };
   items9[0] = closure_12(guildEvent(9466).BellIcon, obj12);
   const obj13 = { variant: "body-sm/medium", color: "text-default", children: intl.format(guildEvent(1114).t["+DLsD8"], { count: tmp8 }) };
-  const Text = guildEvent(5925).Text;
+  const Text = guildEvent(5926).Text;
   intl = guildEvent(1114).intl;
   items9[1] = closure_12(Text, obj13);
   items8[4] = closure_13(creator, obj11);
@@ -156,7 +156,7 @@ export default function EventDetailInfoSheet(guildEvent) {
     const Avatar = tmp2(1189).Avatar;
     items10 = [tmp13(Avatar, obj15), ];
     const obj16 = { variant: "body-sm/medium", color: "text-default", children: intl2.format(tmp2(1114).t["66DLFs"], obj17) };
-    const Text2 = tmp2(5925).Text;
+    const Text2 = tmp2(5926).Text;
     intl2 = tmp2(1114).intl;
     obj17 = {
       usernameHook: function renderUsername() {
@@ -229,7 +229,7 @@ export default function EventDetailInfoSheet(guildEvent) {
   }
   items8[7] = hasItem;
   const obj20 = { direction: "horizontal", style: tmp.controlsContainer, children: items12 };
-  const ButtonGroup = tmp2(6257).ButtonGroup;
+  const ButtonGroup = tmp2(6258).ButtonGroup;
   items12 = [, , ];
   const obj21 = {
     event: guildEvent,

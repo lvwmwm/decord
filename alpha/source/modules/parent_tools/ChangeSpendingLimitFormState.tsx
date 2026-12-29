@@ -1,11 +1,11 @@
-// Module ID: 17438
-// Function ID: 17439
+// Module ID: 17486
+// Function ID: 17487
 // Name: ChangeSpendingLimitFormState
-// Dependencies: [5, 32, 19, 8519, 17344, 504, 6194, 17346, 17439, 8522, 2]
+// Dependencies: [5, 32, 19, 8519, 17392, 504, 6195, 17394, 17487, 8522, 2]
 // Exports: useChangeSpendingLimitFormState
 
-// Module 17438 (ChangeSpendingLimitFormState)
-import SpendingLimitUtils from "SpendingLimitUtils" /* 17346 */;
+// Module 17486 (ChangeSpendingLimitFormState)
+import SpendingLimitUtils from "SpendingLimitUtils" /* 17394 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

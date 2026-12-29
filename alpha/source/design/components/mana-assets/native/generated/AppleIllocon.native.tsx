@@ -1,15 +1,15 @@
-// Module ID: 14176
-// Function ID: 14177
+// Module ID: 14244
+// Function ID: 14245
 // Name: AppleIllocon
-// Dependencies: [19, 21, 14177, 14178, 14179, 7122, 6121, 2]
+// Dependencies: [19, 21, 14245, 14246, 14247, 7123, 6122, 2]
 
-// Module 14176 (AppleIllocon)
+// Module 14244 (AppleIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import react_native from "react-native" /* 7122 */;
-import _modDef14177 from "module_14177" /* 14177 */;
-import _modDef14178 from "module_14178" /* 14178 */;
-import _modDef14179 from "module_14179" /* 14179 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import react_native from "react-native" /* 7123 */;
+import _modDef14245 from "module_14245" /* 14245 */;
+import _modDef14246 from "module_14246" /* 14246 */;
+import _modDef14247 from "module_14247" /* 14247 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -32,19 +32,19 @@ class AppleIllocon {
     }, items);
     obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
     FastImageDefault;
-    obj2 = num(7122);
+    obj2 = num(7123);
     return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
   }
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef14177 };
+let obj2 = { uri: _modDef14245 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef14178 };
-({ uri: _modDef14178 });
-obj[3] = { uri: _modDef14179 };
+obj[2] = { uri: _modDef14246 };
+({ uri: _modDef14246 });
+obj[3] = { uri: _modDef14247 };
 AppleIllocon.asset = { kind: "illocon", width: 64, height: 64 };
-({ uri: _modDef14179 });
+({ uri: _modDef14247 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AppleIllocon.native.tsx");
 

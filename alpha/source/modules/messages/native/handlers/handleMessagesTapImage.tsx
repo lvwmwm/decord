@@ -1,11 +1,11 @@
-// Module ID: 12388
-// Function ID: 12389
+// Module ID: 12464
+// Function ID: 12465
 // Name: handleMessagesTapImage
-// Dependencies: [5340, 1392, 9115, 12386, 12389, 9112, 6113, 6346, 6022, 6920, 12390, 12391, 9106, 2]
+// Dependencies: [5340, 1392, 9115, 12462, 12465, 9112, 6114, 6347, 6023, 6921, 12466, 12467, 9106, 2]
 // Exports: handleMessagesTapImage
 
-// Module 12388 (handleMessagesTapImage)
-import LinkingDefault from "Linking" /* 6113 */;
+// Module 12464 (handleMessagesTapImage)
+import LinkingDefault from "Linking" /* 6114 */;
 import MediaSourceUtil from "MediaSourceUtil" /* 9112 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -109,12 +109,12 @@ export function handleMessagesTapImage(tapImageData) {
         const obj4 = { disableDownload: tmp41, initialSources: found1, initialIndex: tmp42, originViewOrOriginLayout: layout, analyticsSource: "Channel", channelId: messageChannel.id, contextName: channelName, contextIcon: channelIcon };
         channelName = undefined;
         if (showContextName) {
-          const tmp19Result = tmp19(6022);
+          const tmp19Result = tmp19(6023);
           channelName = tmp19Result.computeChannelName(messageChannel, UserStore, RelationshipStore, false);
         }
         channelIcon = undefined;
         if (showContextName) {
-          const tmp19Result6 = tmp19(6920);
+          const tmp19Result6 = tmp19(6921);
           channelIcon = tmp19Result6.getChannelIcon(messageChannel);
         }
         const tmp19Result7 = tmp19(9112);
@@ -124,9 +124,9 @@ export function handleMessagesTapImage(tapImageData) {
           noCarousel = flattenSourceResult.noCarousel;
         }
         if (true !== noCarousel) {
-          const tmp19Result8 = tmp19(12390);
+          const tmp19Result8 = tmp19(12466);
           if (tmp19Result8.getIsMediaViewerChannelMediaEnabled("handleMessagesTapImage")) {
-            const tmp19Result9 = tmp19(12391);
+            const tmp19Result9 = tmp19(12467);
             const result1 = tmp19Result9.openChannelMediaModal(obj4, message, messageChannel);
           }
         }

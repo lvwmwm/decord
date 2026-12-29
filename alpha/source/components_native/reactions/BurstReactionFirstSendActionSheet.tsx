@@ -1,7 +1,7 @@
 // Module ID: 5397
 // Function ID: 5398
 // Name: BurstReactionFirstSendActionSheet
-// Dependencies: [19, 17, 21, 5398, 575, 5834, 16473, 1114, 7818, 5356, 11999, 8633, 1189, 5925, 5939, 7931, 5234, 5397, 2128, 572, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5835, 16524, 1114, 7819, 5356, 11998, 8633, 1189, 5926, 5940, 7932, 5234, 5397, 2128, 572, 2]
 // Exports: default, openBurstReactionFirstSendActionSheet
 
 // Module 5397 (BurstReactionFirstSendActionSheet)
@@ -12,14 +12,14 @@ import native from "native" /* 1189 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5356 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7931 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7819 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7932 */;
 import MessageReactionsTypes from "MessageReactionsTypes" /* 8633 */;
-import BurstReactionAnimationPreviewDefault from "BurstReactionAnimationPreview" /* 11999 */;
-import getDeviceSpecificString from "getDeviceSpecificString" /* 16473 */;
+import BurstReactionAnimationPreviewDefault from "BurstReactionAnimationPreview" /* 11998 */;
+import getDeviceSpecificString from "getDeviceSpecificString" /* 16524 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

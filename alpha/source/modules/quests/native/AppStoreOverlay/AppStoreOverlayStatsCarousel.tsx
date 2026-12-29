@@ -1,15 +1,15 @@
 // Module ID: 10083
 // Function ID: 10084
 // Name: AppStoreOverlayStatsCarousel
-// Dependencies: [19, 17, 21, 575, 5398, 10084, 1114, 10085, 5925, 1383, 7189, 9938, 9949, 2]
+// Dependencies: [19, 17, 21, 575, 5398, 10084, 1114, 10085, 5926, 1383, 7190, 9938, 9949, 2]
 // Exports: default
 
 // Module 10083 (AppStoreOverlayStatsCarousel)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
 import AnalyticsActions from "AnalyticsActions" /* 9938 */;
 import AppStoreOverlayStatCardUtils from "AppStoreOverlayStatCardUtils" /* 10084 */;
 import AppStoreOverlayStarRatingDefault from "AppStoreOverlayStarRating" /* 10085 */;
@@ -122,7 +122,7 @@ function AppStoreOverlayStatCardItem(onRatingPress) {
     const tmp26 = metroRequire;
     if (null == secondaryContent) {
       const obj9 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, children: secondaryText };
-      secondaryContent = tmp24(tmp21(5925).Text, obj9);
+      secondaryContent = tmp24(tmp21(5926).Text, obj9);
     }
     tmp24Result = tmp24(tmp26, obj8);
   }

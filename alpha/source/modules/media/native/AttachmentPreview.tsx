@@ -1,32 +1,32 @@
-// Module ID: 11475
-// Function ID: 11476
+// Module ID: 11474
+// Function ID: 11475
 // Name: AttachmentPreview
-// Dependencies: [19, 17, 21, 5398, 575, 11476, 11477, 11478, 11479, 11480, 11481, 11482, 11483, 11484, 11485, 11486, 11487, 11488, 11489, 6742, 6121, 5925, 1383, 1189, 9652, 9145, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 11475, 11476, 11477, 11478, 11479, 11480, 11481, 11482, 11483, 11484, 11485, 11486, 11487, 11488, 6743, 6122, 5926, 1383, 1189, 9652, 9145, 2]
 // Exports: default
 
-// Module 11475 (AttachmentPreview)
+// Module 11474 (AttachmentPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import FileUtils from "FileUtils" /* 6742 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import FileUtils from "FileUtils" /* 6743 */;
 import common_Video from "common/Video" /* 9145 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11476 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11477 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 11478 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 11479 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 11480 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 11481 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 11482 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 11483 */;
-import AssetRegistryDefault9 from "AssetRegistry" /* 11484 */;
-import AssetRegistryDefault10 from "AssetRegistry" /* 11485 */;
-import AssetRegistryDefault11 from "AssetRegistry" /* 11486 */;
-import AssetRegistryDefault12 from "AssetRegistry" /* 11487 */;
-import AssetRegistryDefault13 from "AssetRegistry" /* 11488 */;
-import AssetRegistryDefault14 from "AssetRegistry" /* 11489 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11475 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11476 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 11477 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 11478 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 11479 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 11480 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 11481 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 11482 */;
+import AssetRegistryDefault9 from "AssetRegistry" /* 11483 */;
+import AssetRegistryDefault10 from "AssetRegistry" /* 11484 */;
+import AssetRegistryDefault11 from "AssetRegistry" /* 11485 */;
+import AssetRegistryDefault12 from "AssetRegistry" /* 11486 */;
+import AssetRegistryDefault13 from "AssetRegistry" /* 11487 */;
+import AssetRegistryDefault14 from "AssetRegistry" /* 11488 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

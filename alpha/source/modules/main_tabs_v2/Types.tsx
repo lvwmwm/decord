@@ -1,9 +1,9 @@
-// Module ID: 5975
-// Function ID: 5976
+// Module ID: 5976
+// Function ID: 5977
 // Name: Types
 // Dependencies: [2]
 
-// Module 5975 (Types)
+// Module 5976 (Types)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/Types.tsx");

@@ -1,13 +1,13 @@
 // Module ID: 8902
 // Function ID: 8903
 // Name: UserProfileSettingsStore
-// Dependencies: [1071, 5597, 8903, 1072, 504, 8904, 572, 2]
+// Dependencies: [1071, 5598, 8903, 1072, 504, 8904, 572, 2]
 
 // Module 8902 (UserProfileSettingsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import RouteConstants from "RouteConstants" /* 1072 */;
-import FavoritesConstants from "FavoritesConstants" /* 5597 */;
+import FavoritesConstants from "FavoritesConstants" /* 5598 */;
 import NotificationsInboxConstants from "NotificationsInboxConstants" /* 8903 */;
 import BioMaxLengthExperiment from "BioMaxLengthExperiment" /* 8904 */;
 import Constants from "Constants" /* 1071 */;

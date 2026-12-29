@@ -1,10 +1,10 @@
-// Module ID: 19632
-// Function ID: 19633
+// Module ID: 19666
+// Function ID: 19667
 // Name: useConjureIncompleteAppNotice
-// Dependencies: [32, 19, 5262, 11324, 11075, 504, 1114, 4499, 2]
+// Dependencies: [32, 19, 5262, 11323, 11075, 504, 1114, 4499, 2]
 // Exports: default
 
-// Module 19632 (useConjureIncompleteAppNotice)
+// Module 19666 (useConjureIncompleteAppNotice)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -15,17 +15,17 @@ let _require;
 
 const result = size.fileFinishedImporting("modules/conjure/publish/useConjureIncompleteAppNotice.tsx");
 
-export default function useConjureIncompleteAppNotice(projectId) {
+export default function useConjureIncompleteAppNotice(projectId1) {
   let closure_2;
   let first;
   let guildId;
   let obj3;
-  _require = projectId;
+  _require = projectId1;
   const tmp = _require;
   let tmp2 = dependencyMap;
   const obj = require("conjureMoveSettling");
-  const conjureMoveSettlingState = obj.useConjureMoveSettlingState(projectId);
-  const tmp5 = guildId(11075)(projectId);
+  const conjureMoveSettlingState = obj.useConjureMoveSettlingState(projectId1);
+  const tmp5 = guildId(11075)(projectId1);
   guildId = undefined;
   if (tmp5 != null) {
     guildId = tmp5.guildId;
@@ -61,7 +61,7 @@ export default function useConjureIncompleteAppNotice(projectId) {
   let tmp11 = null;
   if (null != missingSurface) {
     tmp11 = null;
-    if (first !== projectId) {
+    if (first !== projectId1) {
       tmp11 = null;
       if ("settling" !== conjureMoveSettlingState) {
         if ("settled" !== conjureMoveSettlingState) {
@@ -80,7 +80,7 @@ export default function useConjureIncompleteAppNotice(projectId) {
           const obj2 = {
             message: format(Lm7IRC, obj3),
             onDismiss() {
-                      return closure_2(projectId);
+                      return closure_2(projectId1);
                     }
           };
           tmp11 = obj2;

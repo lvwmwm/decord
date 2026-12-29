@@ -1,13 +1,13 @@
-// Module ID: 15841
-// Function ID: 15842
+// Module ID: 15893
+// Function ID: 15894
 // Name: NsfwGateGuildSettingsActionSheet
-// Dependencies: [19, 21, 15842, 7876, 7817, 7878, 1114, 5834, 7786, 15843, 2]
+// Dependencies: [19, 21, 15894, 7877, 7818, 7879, 1114, 5835, 7787, 15895, 2]
 // Exports: default
 
-// Module 15841 (NsfwGateGuildSettingsActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7786 */;
-import GuildActionSheetActions from "GuildActionSheetActions" /* 15843 */;
+// Module 15893 (NsfwGateGuildSettingsActionSheet)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7787 */;
+import GuildActionSheetActions from "GuildActionSheetActions" /* 15895 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -25,13 +25,13 @@ export default function NsfwGateGuildSettingsActionSheet(guild) {
   let obj3;
   let obj4;
   guild = guild.guild;
-  let obj = guild(15842);
+  let obj = guild(15894);
   const messageRequestPrivacyOption = obj.useMessageRequestPrivacyOption({ guild });
-  let obj2 = { header: closure_3(guild(7817).BottomSheetTitleHeader, obj3), children: closure_4(Group, obj4) };
-  const ActionSheet = guild(7876).ActionSheet;
+  let obj2 = { header: closure_3(guild(7818).BottomSheetTitleHeader, obj3), children: closure_4(Group, obj4) };
+  const ActionSheet = guild(7877).ActionSheet;
   obj3 = { title: guild.name };
   obj4 = { hasIcons: false, children: items };
-  Group = guild(7878).ActionSheetRow.Group;
+  Group = guild(7879).ActionSheetRow.Group;
   const obj5 = {
     label: intl.string(guild(1114).t.h850Ss),
     onPress() {
@@ -41,9 +41,9 @@ export default function NsfwGateGuildSettingsActionSheet(guild) {
       obj2.open(guild.id);
     }
   };
-  const ActionSheetRow = guild(7878).ActionSheetRow;
+  const ActionSheetRow = guild(7879).ActionSheetRow;
   intl = guild(1114).intl;
-  items = [closure_3(ActionSheetRow, obj5), closure_3(guild(15843).RestrictedGuildPrivacyOption, { guild }), messageRequestPrivacyOption, ];
+  items = [closure_3(ActionSheetRow, obj5), closure_3(guild(15895).RestrictedGuildPrivacyOption, { guild }), messageRequestPrivacyOption, ];
   const obj6 = {
     variant: "danger",
     label: intl2.string(guild(1114).t.J2TBi3),
@@ -52,7 +52,7 @@ export default function NsfwGateGuildSettingsActionSheet(guild) {
       return obj.handleLeaveServer(guild);
     }
   };
-  const ActionSheetRow2 = guild(7878).ActionSheetRow;
+  const ActionSheetRow2 = guild(7879).ActionSheetRow;
   intl2 = guild(1114).intl;
   items[3] = closure_3(ActionSheetRow2, obj6);
   return closure_3(ActionSheet, obj2);

@@ -1,20 +1,20 @@
-// Module ID: 12113
-// Function ID: 12114
+// Module ID: 12112
+// Function ID: 12113
 // Name: AdminRestrictedServerUtils
-// Dependencies: [5268, 5330, 6071, 1071, 8210, 6062, 6094, 504, 6093, 1114, 3751, 6072, 8517, 2]
+// Dependencies: [5268, 5330, 6072, 1071, 8210, 6063, 6095, 504, 6094, 1114, 3751, 6073, 8517, 2]
 // Exports: useAdminRestrictedServerGate, useIsAgeRestrictedServerSettingVisible, useRestrictedServerSettingNotice
 
-// Module 12113 (AdminRestrictedServerUtils)
+// Module 12112 (AdminRestrictedServerUtils)
 import Constants from "Constants" /* 1071 */;
 import _modDef3751 from "module_3751" /* 3751 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6062 */;
-import AgeNoticeExperiment from "AgeNoticeExperiment" /* 6072 */;
-import AgeGroup from "AgeGroup" /* 6094 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6063 */;
+import AgeNoticeExperiment from "AgeNoticeExperiment" /* 6073 */;
+import AgeGroup from "AgeGroup" /* 6095 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8210 */;
 import useUserIsTeen from "useUserIsTeen" /* 8517 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import AgeNoticeConstants from "AgeNoticeConstants" /* 6071 */;
+import AgeNoticeConstants from "AgeNoticeConstants" /* 6072 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -56,15 +56,15 @@ export function useAdminRestrictedServerGate(stateFromStores, arg1) {
   [][0] = PermissionStore;
   if (flag) {
     const obj2 = { guild: stateFromStores, ageGroup, isAdmin: tmp5 };
-    const tmpResult = tmp(6093);
+    const tmpResult = tmp(6094);
     const adminRestrictedServerGateAgeGroup = tmpResult.getAdminRestrictedServerGateAgeGroup(obj2);
     let tmp8 = null;
     if (null != adminRestrictedServerGateAgeGroup) {
-      const obj3 = { title: intl.string(_modDef3751["Zu/c2d"]), description: string(F1bZkG), agreement: intl3.string(tmp(1114).t.FDSSia), disagreement: intl4.string(_modDef3751.UThTzx), modalType: tmp(6062).NsfwSpaceWarningModalType.GUILD_ADMIN_AGE_RESTRICTED, onAgree: handleConfirmAgeForRestrictedServer, onDisagree: handleOpenRestrictedServerTicket };
+      const obj3 = { title: intl.string(_modDef3751["Zu/c2d"]), description: string(F1bZkG), agreement: intl3.string(tmp(1114).t.FDSSia), disagreement: intl4.string(_modDef3751.UThTzx), modalType: tmp(6063).NsfwSpaceWarningModalType.GUILD_ADMIN_AGE_RESTRICTED, onAgree: handleConfirmAgeForRestrictedServer, onDisagree: handleOpenRestrictedServerTicket };
       intl = tmp(1114).intl;
       const intl2 = tmp(1114).intl;
       string = intl2.string;
-      if (adminRestrictedServerGateAgeGroup === tmp(6094).AgeGroup.TEEN) {
+      if (adminRestrictedServerGateAgeGroup === tmp(6095).AgeGroup.TEEN) {
         F1bZkG = tmp9(3751).JtvMPB;
       } else {
         F1bZkG = tmp9(3751).F1bZkG;

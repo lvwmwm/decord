@@ -1,21 +1,21 @@
-// Module ID: 6008
-// Function ID: 6009
+// Module ID: 6009
+// Function ID: 6010
 // Name: GuildLimitedAccessInfoAlert
-// Dependencies: [19, 5262, 6009, 1071, 21, 5398, 6010, 575, 1114, 5957, 1189, 5925, 2]
+// Dependencies: [19, 5262, 6010, 1071, 21, 5398, 6011, 575, 1114, 5958, 1189, 5926, 2]
 // Exports: default
 
-// Module 6008 (GuildLimitedAccessInfoAlert)
+// Module 6009 (GuildLimitedAccessInfoAlert)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import AlertDefault from "Alert" /* 5957 */;
-import GuildLimitedAccessConstants from "GuildLimitedAccessConstants" /* 6009 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import AlertDefault from "Alert" /* 5958 */;
+import GuildLimitedAccessConstants from "GuildLimitedAccessConstants" /* 6010 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
-import TextStyles from "TextStyles" /* 6010 */;
+import TextStyles from "TextStyles" /* 6011 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

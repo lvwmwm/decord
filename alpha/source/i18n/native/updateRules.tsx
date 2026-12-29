@@ -1,15 +1,15 @@
-// Module ID: 20648
-// Function ID: 20649
+// Module ID: 20671
+// Function ID: 20672
 // Name: updateRules
-// Dependencies: [19, 1071, 21, 5412, 5916, 575, 6113, 2077, 1189, 2]
+// Dependencies: [19, 1071, 21, 5412, 5917, 575, 6114, 2077, 1189, 2]
 // Exports: default
 
-// Module 20648 (updateRules)
+// Module 20671 (updateRules)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1189 */;
 import _modDef2077 from "module_2077" /* 2077 */;
-import LinkingDefault from "Linking" /* 6113 */;
+import LinkingDefault from "Linking" /* 6114 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,24 +1,24 @@
-// Module ID: 12248
-// Function ID: 12249
+// Module ID: 12326
+// Function ID: 12327
 // Name: ChannelHeaderShared
-// Dependencies: [32, 19, 17, 5340, 1392, 21, 5398, 575, 5925, 7031, 1383, 1189, 12249, 10670, 10257, 5916, 6920, 12250, 1114, 6022, 12251, 2]
+// Dependencies: [32, 19, 17, 5340, 1392, 21, 5398, 575, 5926, 7032, 1383, 1189, 12327, 10670, 10257, 5917, 6921, 12328, 1114, 6023, 12329, 2]
 // Exports: AppChannelTitle, renderChannelIcon, renderChannelIconRaw, renderChannelTitle, renderEmptyIcon, renderGroupDMIcon, renderMemberCountText, renderParentChannelSubTitle, renderTitleWrapper, renderUserAvatar
 
-// Module 12248 (ChannelHeaderShared)
+// Module 12326 (ChannelHeaderShared)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import useToken from "useToken" /* 5916 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useChannelName from "useChannelName" /* 6022 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
-import Pressables from "Pressables" /* 7031 */;
+import useToken from "useToken" /* 5917 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useChannelName from "useChannelName" /* 6023 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6921 */;
+import Pressables from "Pressables" /* 7032 */;
 import GroupDMAvatarDefault from "GroupDMAvatar" /* 10257 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10670 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12249 */;
-import GuildActionSheetMemberCount from "GuildActionSheetMemberCount" /* 12250 */;
-import AppChannelIconDefault from "AppChannelIcon" /* 12251 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12327 */;
+import GuildActionSheetMemberCount from "GuildActionSheetMemberCount" /* 12328 */;
+import AppChannelIconDefault from "AppChannelIcon" /* 12329 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -334,7 +334,7 @@ export function AppChannelTitle(arg0) {
     const obj8 = { variant: "body-xs/normal", color: "text-subtle", lineClamp: 1, maxFontSizeMultiplier: 2, style: items3, children: subtitle };
     items3 = [memberCountTextStyle, , ];
     ({ channelNameContainer: arr4[1], appSubtitle: arr4[2] } = tmp);
-    tmp10Result2 = tmp10(tmp2(5925).Text, obj8);
+    tmp10Result2 = tmp10(tmp2(5926).Text, obj8);
   }
   items2[1] = metroImportAll(hasOwnProperty, obj7);
   items[1] = React4(hasOwnProperty, obj4);

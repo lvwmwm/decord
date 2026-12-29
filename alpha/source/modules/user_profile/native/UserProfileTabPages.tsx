@@ -1,13 +1,13 @@
-// Module ID: 16440
-// Function ID: 16441
+// Module ID: 16491
+// Function ID: 16492
 // Name: UserProfileTabPages
-// Dependencies: [32, 19, 17, 21, 1662, 1503, 1637, 5908, 1715, 14068, 2]
+// Dependencies: [32, 19, 17, 21, 1662, 1503, 1637, 5909, 1715, 14136, 2]
 // Exports: useMeasuredTabItems
 
-// Module 16440 (UserProfileTabPages)
+// Module 16491 (UserProfileTabPages)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5908 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5909 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

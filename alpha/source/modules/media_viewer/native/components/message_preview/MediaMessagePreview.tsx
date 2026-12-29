@@ -1,29 +1,29 @@
-// Module ID: 15207
-// Function ID: 15208
+// Module ID: 15261
+// Function ID: 15262
 // Name: MediaMessagePreview
-// Dependencies: [32, 19, 17, 8454, 8482, 5250, 6333, 9208, 1071, 21, 8591, 8879, 5398, 9140, 10259, 1662, 1715, 575, 15208, 504, 12030, 1114, 11, 15209, 12444, 11966, 8632, 12555, 7189, 12696, 12511, 5965, 2]
+// Dependencies: [32, 19, 17, 8454, 8482, 5250, 6334, 9208, 1071, 21, 8591, 8879, 5398, 9140, 10259, 1662, 1715, 575, 15262, 504, 12029, 1114, 11, 15263, 12520, 11965, 8632, 12631, 7190, 12772, 12587, 5966, 2]
 // Exports: default
 
-// Module 15207 (MediaMessagePreview)
+// Module 15261 (MediaMessagePreview)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
 import RowGeneratorDefault from "RowGenerator" /* 8591 */;
 import RowGeneratorTypes from "RowGeneratorTypes" /* 8879 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11966 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12444 */;
-import handleMessagesTapLink from "handleMessagesTapLink" /* 12511 */;
-import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewActionSheet" /* 15209 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11965 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12520 */;
+import handleMessagesTapLink from "handleMessagesTapLink" /* 12587 */;
+import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewActionSheet" /* 15263 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8454 */;
 import SearchMessageStore from "SearchMessageStore" /* 8482 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import MessageStore from "MessageStore" /* 6333 */;
+import MessageStore from "MessageStore" /* 6334 */;
 import MessagePreviewStore from "MessagePreviewStore" /* 9208 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

@@ -1,12 +1,12 @@
-// Module ID: 13682
-// Function ID: 13683
+// Module ID: 13750
+// Function ID: 13751
 // Name: ErrorBlock
-// Dependencies: [19, 21, 13683, 2]
+// Dependencies: [19, 21, 13751, 2]
 // Exports: default
 
-// Module 13682 (ErrorBlock)
+// Module 13750 (ErrorBlock)
 import Fragment from "Fragment" /* 21 */;
-import MessageBlock from "MessageBlock" /* 13683 */;
+import MessageBlock from "MessageBlock" /* 13751 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

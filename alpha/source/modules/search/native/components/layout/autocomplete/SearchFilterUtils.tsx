@@ -1,23 +1,23 @@
-// Module ID: 19945
-// Function ID: 19946
+// Module ID: 19970
+// Function ID: 19971
 // Name: SearchFilterUtils
-// Dependencies: [9308, 9307, 1071, 1114, 11262, 10263, 16458, 6980, 9475, 19946, 10266, 12611, 12402, 12424, 12393, 5834, 9382, 2128, 12415, 2]
+// Dependencies: [9308, 9307, 1071, 1114, 11261, 10263, 16509, 6981, 9475, 19971, 10266, 12687, 12478, 12500, 12469, 5835, 9382, 2128, 12491, 2]
 // Exports: getSearchFilterSuggestions, getSearchTokenIcon, getSearchTokenLabel, getSearchTokenPressHandler, getSearchTokenSubLabel
 
-// Module 19945 (SearchFilterUtils)
+// Module 19970 (SearchFilterUtils)
 import intl10 from "intl" /* 1114 */;
-import AtIcon from "AtIcon" /* 6980 */;
+import AtIcon from "AtIcon" /* 6981 */;
 import TrackingConstants from "TrackingConstants" /* 9307 */;
 import CalendarIcon from "CalendarIcon" /* 9475 */;
 import AttachmentIcon from "AttachmentIcon" /* 10263 */;
 import CalendarPlusIcon from "CalendarPlusIcon" /* 10266 */;
-import UserIcon from "UserIcon" /* 11262 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 12393 */;
-import SearchTokens from "SearchTokens" /* 12402 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12424 */;
-import RobotIcon from "RobotIcon" /* 12611 */;
-import ChannelListMagnifyingGlassIcon from "ChannelListMagnifyingGlassIcon" /* 16458 */;
-import CalendarMinusIcon from "CalendarMinusIcon" /* 19946 */;
+import UserIcon from "UserIcon" /* 11261 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 12469 */;
+import SearchTokens from "SearchTokens" /* 12478 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12500 */;
+import RobotIcon from "RobotIcon" /* 12687 */;
+import ChannelListMagnifyingGlassIcon from "ChannelListMagnifyingGlassIcon" /* 16509 */;
+import CalendarMinusIcon from "CalendarMinusIcon" /* 19971 */;
 import SearchConstants from "SearchConstants" /* 9308 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -247,7 +247,7 @@ export function getSearchTokenPressHandler(arg0, token, CONTEXT_MENU) {
 export function getSearchFilterSuggestions(textInputValue) {
   let closure_0 = textInputValue;
   const items = [];
-  const keys = Object.keys(items(12402));
+  const keys = Object.keys(items(12478));
   const item = keys.forEach(function(token) {
     const obj = SearchTokens;
     if (obj.isSearchFilterTokenType(token)) {

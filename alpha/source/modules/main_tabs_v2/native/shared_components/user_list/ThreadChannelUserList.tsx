@@ -1,13 +1,13 @@
-// Module ID: 20029
-// Function ID: 20030
+// Module ID: 20054
+// Function ID: 20055
 // Name: ThreadChannelUserList
-// Dependencies: [19, 5250, 5311, 5262, 1392, 1071, 21, 7834, 504, 20030, 7585, 550, 12634, 5598, 5977, 10817, 2]
+// Dependencies: [19, 5250, 5311, 5262, 1392, 1071, 21, 7835, 504, 20055, 7586, 550, 12710, 5599, 5978, 10817, 2]
 
-// Module 20029 (ThreadChannelUserList)
+// Module 20054 (ThreadChannelUserList)
 import Fragment from "Fragment" /* 21 */;
 import throttleDefault from "throttle" /* 550 */;
 import Constants from "Constants" /* 1071 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;

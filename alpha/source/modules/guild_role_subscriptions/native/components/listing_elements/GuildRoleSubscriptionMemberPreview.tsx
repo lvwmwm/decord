@@ -1,10 +1,10 @@
-// Module ID: 17868
-// Function ID: 17869
+// Module ID: 17882
+// Function ID: 17883
 // Name: GuildRoleSubscriptionMemberPreview
-// Dependencies: [19, 17, 1392, 21, 5398, 575, 1114, 504, 6021, 1419, 7867, 6121, 5925, 1089, 1189, 7885, 17869, 2]
+// Dependencies: [19, 17, 1392, 21, 5398, 575, 1114, 504, 6022, 1419, 7868, 6122, 5926, 1089, 1189, 7886, 17883, 2]
 // Exports: GuildRoleSubscriptionMemberPreview
 
-// Module 17868 (GuildRoleSubscriptionMemberPreview)
+// Module 17882 (GuildRoleSubscriptionMemberPreview)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,12 +12,12 @@ import utils_ColorUtilsAll from "utils/ColorUtils" /* 1089 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import RoleIconUtils from "RoleIconUtils" /* 7867 */;
-import RoleIconDefault from "RoleIcon" /* 7885 */;
-import getGuildRoleSubscriptionPreviewTimeDefault from "getGuildRoleSubscriptionPreviewTime" /* 17869 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import RoleIconUtils from "RoleIconUtils" /* 7868 */;
+import RoleIconDefault from "RoleIcon" /* 7886 */;
+import getGuildRoleSubscriptionPreviewTimeDefault from "getGuildRoleSubscriptionPreviewTime" /* 17883 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
@@ -89,7 +89,7 @@ export function GuildRoleSubscriptionMemberPreview(content) {
     const obj5 = { style: tmp3.contextRow, children: items3 };
     const obj6 = { variant: "body-md/semibold", color: "interactive-text-active", style: obj7, children: tmp8 };
     obj7 = { color: obj11.int2hex(color) };
-    const Text = tmp4(5925).Text;
+    const Text = tmp4(5926).Text;
     obj11 = utils_ColorUtilsAll;
     items3 = [metroRequire(Text, obj6), , , ];
     let tmp12Result = null;
@@ -104,7 +104,7 @@ export function GuildRoleSubscriptionMemberPreview(content) {
     items3[1] = tmp12Result;
     items3[2] = metroRequire(native.Spacer, { size: 8 });
     const obj10 = { variant: "body-xs/medium", color: "text-muted", children: getGuildRoleSubscriptionPreviewTimeDefault() };
-    const Text2 = tmp4(5925).Text;
+    const Text2 = tmp4(5926).Text;
     items3[3] = metroRequire(Text2, obj10);
     items5 = [metroImportAll(View, obj5), ];
     const obj12 = { variant: "body-md/normal", color: "text-default", style: textStyle, children: content };

@@ -1,21 +1,21 @@
 // Module ID: 8427
 // Function ID: 8428
 // Name: BackgroundBlurFill
-// Dependencies: [19, 17, 21, 575, 5395, 5431, 5911, 5916, 5910, 1662, 5936, 5942, 2]
+// Dependencies: [19, 17, 21, 575, 5395, 5431, 5912, 5917, 5911, 1662, 5937, 5943, 2]
 // Exports: BackgroundBlurFill, BackgroundBlurFillAnimated, BackgroundBlurFillWithPress
 
 // Module 8427 (BackgroundBlurFill)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import VisualEffectView from "VisualEffectView" /* 5911 */;
+import VisualEffectView from "VisualEffectView" /* 5912 */;
 import react from "react" /* 19 */;
 import ColorUtils_mod from "ColorUtils" /* 5395 */;
 import size from "module_2" /* 2 */;
 
 let tmp4;
-const VisualEffectViewAnimatedDefault = tmp4(5910);
-const VisualEffectViewDefault = tmp4(5911);
+const VisualEffectViewAnimatedDefault = tmp4(5911);
+const VisualEffectViewDefault = tmp4(5912);
 const StyleSheet = react_native.StyleSheet;
 const jsx = Fragment.jsx;
 const BLACK = nativeDefault.unsafe_rawColors.BLACK;
@@ -66,10 +66,10 @@ export function BackgroundBlurFill(arg0) {
       return obj.isBlurThemeLight(blurTheme) ? closure_2_6 : closure_2_8;
     }, items1);
   }
-  const useToken = blurTheme(5916).useToken;
-  blurTheme(5916);
+  const useToken = blurTheme(5917).useToken;
+  blurTheme(5917);
   const BACKGROUND_SCRIM = nativeDefault.colors.BACKGROUND_SCRIM;
-  const tmpResult2 = blurTheme(5911);
+  const tmpResult2 = blurTheme(5912);
   if (android_fallbackColor == null) {
     android_fallbackColor = useToken(BACKGROUND_SCRIM, tmpResult2.normalizeBlurTheme(blurTheme));
   }
@@ -111,10 +111,10 @@ export function BackgroundBlurFillAnimated(arg0) {
       return obj.isBlurThemeLight(blurTheme) ? closure_2_6 : closure_2_8;
     }, items1);
   }
-  const useToken = blurTheme(5916).useToken;
-  blurTheme(5916);
+  const useToken = blurTheme(5917).useToken;
+  blurTheme(5917);
   const BACKGROUND_SCRIM = nativeDefault.colors.BACKGROUND_SCRIM;
-  const tmpResult2 = blurTheme(5911);
+  const tmpResult2 = blurTheme(5912);
   if (android_fallbackColor == null) {
     android_fallbackColor = useToken(BACKGROUND_SCRIM, tmpResult2.normalizeBlurTheme(blurTheme));
   }
@@ -165,27 +165,27 @@ export function BackgroundBlurFillWithPress(style) {
     }
     return str;
   }, items);
-  const tmp2Result = blurTheme(5911);
+  const tmp2Result = blurTheme(5912);
   const normalizeBlurThemeResult = tmp2Result.normalizeBlurTheme(blurTheme);
-  const tmp2Result8 = blurTheme(5911);
+  const tmp2Result8 = blurTheme(5912);
   const tmp6 = tmp2Result8.isBlurThemeLight(blurTheme) ? closure_6 : closure_8;
-  const tmp2Result9 = blurTheme(5911);
+  const tmp2Result9 = blurTheme(5912);
   const tmp7 = tmp2Result9.isBlurThemeLight(blurTheme) ? closure_7 : closure_9;
-  const tmp2Result10 = blurTheme(5916);
+  const tmp2Result10 = blurTheme(5917);
   const token = tmp2Result10.useToken(nativeDefault.colors.BACKGROUND_SCRIM, normalizeBlurThemeResult);
-  const tmp2Result11 = blurTheme(5916);
+  const tmp2Result11 = blurTheme(5917);
   const token1 = tmp2Result11.useToken(nativeDefault.colors.BACKGROUND_SCRIM_LIGHTBOX, normalizeBlurThemeResult);
-  const tmp2Result12 = blurTheme(5911);
+  const tmp2Result12 = blurTheme(5912);
   const isBlurDisabledResult = tmp2Result12.isBlurDisabled(merged);
   const items1 = [closure_10, , , , , , ];
   const useAnimatedStyle = tmp2(1662).useAnimatedStyle;
   blurTheme(1662);
-  items1[1] = blurTheme(5936).withSpring;
+  items1[1] = blurTheme(5937).withSpring;
   items1[2] = blurTheme(1662).interpolateColor;
   items1[3] = pressed;
   items1[4] = token;
   items1[5] = token1;
-  items1[6] = blurTheme(5942).ON_PRESS_SPRING;
+  items1[6] = blurTheme(5943).ON_PRESS_SPRING;
   let c0;
   let c1;
   let c2;
@@ -209,12 +209,12 @@ export function BackgroundBlurFillWithPress(style) {
   const items3 = [closure_11, isBlurDisabledResult, , , , , , ];
   const useAnimatedProps = tmp2(1662).useAnimatedProps;
   blurTheme(1662);
-  items3[2] = blurTheme(5936).withSpring;
+  items3[2] = blurTheme(5937).withSpring;
   items3[3] = blurTheme(1662).interpolateColor;
   items3[4] = pressed;
   items3[5] = tmp6;
   items3[6] = tmp7;
-  items3[7] = blurTheme(5942).ON_PRESS_SPRING;
+  items3[7] = blurTheme(5943).ON_PRESS_SPRING;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;

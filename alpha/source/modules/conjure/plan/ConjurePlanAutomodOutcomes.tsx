@@ -1,14 +1,14 @@
-// Module ID: 19789
-// Function ID: 19790
+// Module ID: 19827
+// Function ID: 19828
 // Name: ConjurePlanAutomodOutcomes
-// Dependencies: [5313, 1114, 4499, 6889, 2]
+// Dependencies: [5313, 1114, 4499, 6890, 2]
 // Exports: groupPlanAutomodExamples, planAutomodReasonText, renderPlanAutomodExampleContent
 
-// Module 19789 (ConjurePlanAutomodOutcomes)
+// Module 19827 (ConjurePlanAutomodOutcomes)
 import intl7 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5313 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6889 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6890 */;
 import size from "module_2" /* 2 */;
 
 const getFriendlyDurationString = GuildDisableCommunicationConstants.getFriendlyDurationString;

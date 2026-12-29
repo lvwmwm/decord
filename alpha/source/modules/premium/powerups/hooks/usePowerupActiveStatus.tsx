@@ -1,10 +1,10 @@
-// Module ID: 13963
-// Function ID: 13964
+// Module ID: 14031
+// Function ID: 14032
 // Name: usePowerupActiveStatus
 // Dependencies: [5262, 8700, 8701, 1071, 8702, 504, 2]
 // Exports: default, isPowerupActiveStatusActive, usePowerupsActiveStatuses
 
-// Module 13963 (usePowerupActiveStatus)
+// Module 14031 (usePowerupActiveStatus)
 import Constants from "Constants" /* 1071 */;
 import GameServerConstants from "GameServerConstants" /* 8702 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -19,8 +19,8 @@ let closure_4;
 let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
-const f109106 = () => GuildStore.getGuild(closure_0);
-const f109107 = () => GuildPowerupsStore.getStateForGuild(closure_0);
+const f109407 = () => GuildStore.getGuild(closure_0);
+const f109408 = () => GuildPowerupsStore.getStateForGuild(closure_0);
 ({ GUILD_POWERUP_TIER_3_OVERRIDDEN_SKUS: closure_4, PowerupActiveStatusType: hasOwnProperty, POWERUPS_INCLUDED_IN_LEVEL: metroRequire, BOOSTING_TIER_TO_LEVEL_SKU_ID: metroImportDefault } = GuildPowerupsConstants);
 const GuildFeatures = Constants.GuildFeatures;
 let closure_9 = GameServerConstants.GAME_SERVER_POWERUP_SKU_ID;
@@ -41,10 +41,10 @@ export default function usePowerupActiveStatus(arg0, arg1) {
   _require = arg0;
   let obj = require("get initialized");
   const items1 = [unlockedPowerups];
-  stateFromStores = obj.useStateFromStores(items1, f109106);
+  stateFromStores = obj.useStateFromStores(items1, f109407);
   let obj2 = require("get initialized");
   const items2 = [flag];
-  unlockedPowerups = obj2.useStateFromStores(items2, f109107);
+  unlockedPowerups = obj2.useStateFromStores(items2, f109408);
   flag = undefined;
   if (stateFromStores != null) {
     let features = stateFromStores.features;
@@ -157,10 +157,10 @@ export function usePowerupsActiveStatuses(guildId, powerups) {
   _require = guildId;
   const items = [closure_2];
   const obj = require("get initialized");
-  stateFromStores = obj.useStateFromStores(items, f109106);
+  stateFromStores = obj.useStateFromStores(items, f109407);
   const items1 = [flag];
   const obj2 = require("get initialized");
-  closure_2 = obj2.useStateFromStores(items1, f109107);
+  closure_2 = obj2.useStateFromStores(items1, f109408);
   flag = undefined;
   if (stateFromStores != null) {
     const features = stateFromStores.features;

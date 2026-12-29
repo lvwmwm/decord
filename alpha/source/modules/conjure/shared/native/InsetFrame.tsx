@@ -1,10 +1,10 @@
-// Module ID: 19513
-// Function ID: 19514
+// Module ID: 19537
+// Function ID: 19538
 // Name: InsetFrame
 // Dependencies: [19, 17, 21, 575, 5398, 2]
 // Exports: InsetFrameCard
 
-// Module 19513 (InsetFrame)
+// Module 19537 (InsetFrame)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

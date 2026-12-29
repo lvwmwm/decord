@@ -1,19 +1,19 @@
-// Module ID: 17760
-// Function ID: 17761
+// Module ID: 17774
+// Function ID: 17775
 // Name: QuestServerBlock
-// Dependencies: [32, 19, 17, 1392, 1071, 21, 5398, 575, 5916, 8535, 8884, 8279, 6214, 9586, 5952, 9584, 5271, 17761, 1419, 504, 5925, 6121, 6873, 9591, 1114, 2]
+// Dependencies: [32, 19, 17, 1392, 1071, 21, 5398, 575, 5917, 8535, 8884, 8279, 6215, 9586, 5953, 9584, 5271, 17775, 1419, 504, 5926, 6122, 6874, 9591, 1114, 2]
 // Exports: default
 
-// Module 17760 (QuestServerBlock)
+// Module 17774 (QuestServerBlock)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
-import useToken from "useToken" /* 5916 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import useThemeDefault from "useTheme" /* 6214 */;
-import GuildIconDefault from "GuildIcon" /* 6873 */;
+import useToken from "useToken" /* 5917 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import useThemeDefault from "useTheme" /* 6215 */;
+import GuildIconDefault from "GuildIcon" /* 6874 */;
 import inlineStyles from "inlineStyles" /* 8279 */;
 import _modDef8535 from "module_8535" /* 8535 */;
 import useAvatarColorDefault from "useAvatarColor" /* 8884 */;
@@ -184,7 +184,7 @@ export default function QuestServerBlock(profile) {
     const obj = GuildRecordUtils;
     return obj.fromGuildProfile(profile);
   }, items);
-  const QuestJoinServerBannerExperiment = profile(17761).QuestJoinServerBannerExperiment;
+  const QuestJoinServerBannerExperiment = profile(17775).QuestJoinServerBannerExperiment;
   const showBanner = QuestJoinServerBannerExperiment.useConfig({ location: "quest_join_server_mobile_sheet" }).showBanner;
   let guildDiscoverySplashURL = null;
   if (showBanner) {
@@ -208,9 +208,9 @@ export default function QuestServerBlock(profile) {
   const items1 = [UserStore];
   const tmp2Result = profile(504);
   const stateFromStores = tmp2Result.useStateFromStores(items1, () => currentUser.getCurrentUser());
-  const tmp2Result3 = profile(5916);
+  const tmp2Result3 = profile(5917);
   const token = tmp2Result3.useToken(nativeDefault.colors.BORDER_STRONG);
-  const tmp2Result4 = profile(5916);
+  const tmp2Result4 = profile(5917);
   const token1 = tmp2Result4.useToken(nativeDefault.colors.BORDER_SUBTLE);
   const id = obj.useId();
   const id1 = obj.useId();
@@ -228,7 +228,7 @@ export default function QuestServerBlock(profile) {
     if (null != guildDiscoverySplashURL) {
       const obj8 = { source: obj9, style: tmp7.banner, accessible: false, importantForAccessibility: "no-hide-descendants" };
       obj9 = { uri: guildDiscoverySplashURL };
-      tmp23 = closure_10(tmp8(6121), obj8);
+      tmp23 = closure_10(tmp8(6122), obj8);
     } else {
       const obj10 = { profile };
       tmp23 = closure_10(BannerGradient, obj10);
@@ -274,20 +274,20 @@ export default function QuestServerBlock(profile) {
   items2[1] = tmp16Result;
   const obj18 = { style: tmp7.body, children: items5 };
   const obj19 = { accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_10(tmp8Result, obj20) };
-  obj20 = { icon: guildIconURL, size: profile(6873).GuildIconSizes.LARGE, value: profile.name, selected: false, style: tmp7.icon };
+  obj20 = { icon: guildIconURL, size: profile(6874).GuildIconSizes.LARGE, value: profile.name, selected: false, style: tmp7.icon };
   tmp8Result = GuildIconDefault;
   items5 = [closure_10(closure_6, obj19), , ];
   const obj21 = { style: tmp7.nameRow, children: items6 };
   items6 = [, ];
   const obj22 = { variant: "heading-lg/semibold", color: "text-strong", lineClamp: 2, style: tmp7.name, children: profile.name };
-  items6[0] = closure_10(profile(5925).Text, obj22);
+  items6[0] = closure_10(profile(5926).Text, obj22);
   const obj23 = { guild: memo, style: tmp7.badge };
   items6[1] = closure_10(GuildBadgeV2Default, obj23);
   items5[1] = closure_11(closure_6, obj21);
   let tmp28Result = "" !== profile.description;
   if (tmp28Result) {
     const obj24 = { variant: "body-md/normal", color: "text-subtle", lineClamp: 3, style: tmp7.description, children: profile.description };
-    tmp28Result = tmp28(tmp2(5925).Text, obj24);
+    tmp28Result = tmp28(tmp2(5926).Text, obj24);
   }
   items5[2] = tmp28Result;
   items2[2] = closure_11(closure_6, obj18);
@@ -318,7 +318,7 @@ export default function QuestServerBlock(profile) {
   if (joined) {
     obj31.style = tmp7.member;
     const obj32 = { style: tmp7.avatars, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: items10 };
-    const obj33 = { icon: guildIconURL, size: profile(6873).GuildIconSizes.SMALL_32, value: profile.name, selected: false, style: tmp7.smallIcon };
+    const obj33 = { icon: guildIconURL, size: profile(6874).GuildIconSizes.SMALL_32, value: profile.name, selected: false, style: tmp7.smallIcon };
     const tmp8Result4 = GuildIconDefault;
     items10 = [closure_10(tmp8Result4, obj33), ];
     let tmp28Result2 = null != stateFromStores;
@@ -332,7 +332,7 @@ export default function QuestServerBlock(profile) {
     items10[1] = tmp28Result2;
     const items11 = [closure_11(closure_6, obj32), ];
     const obj36 = { variant: "body-sm/semibold", color: "text-feedback-positive", lineClamp: 1, children: intl5.string(profile(1114).t.IlqtL9) };
-    const Text3 = tmp2(5925).Text;
+    const Text3 = tmp2(5926).Text;
     intl5 = tmp2(1114).intl;
     items11[1] = closure_10(Text3, obj36);
     obj31.children = items11;
@@ -351,7 +351,7 @@ export default function QuestServerBlock(profile) {
     ({ dot: arr11[0], onlineDot: arr11[1] } = tmp7);
     items13 = [closure_10(closure_6, obj39), ];
     const obj40 = { variant: "body-xs/medium", color: "text-muted", style: tmp7.countText, children: intl2.format(profile(1114).t["4q108g"], obj41) };
-    const Text = tmp2(5925).Text;
+    const Text = tmp2(5926).Text;
     intl2 = tmp2(1114).intl;
     obj41 = { count: profile.onlineCount, countHook: renderCount };
     items13[1] = closure_10(Text, obj40);
@@ -362,7 +362,7 @@ export default function QuestServerBlock(profile) {
     const obj44 = { style: tmp7.dot };
     items15 = [closure_10(closure_6, obj44), ];
     const obj45 = { variant: "body-xs/medium", color: "text-muted", style: tmp7.countText, children: intl4.format(profile(1114).t["1DuiGd"], obj46) };
-    const Text2 = tmp2(5925).Text;
+    const Text2 = tmp2(5926).Text;
     intl4 = tmp2(1114).intl;
     obj46 = { count: profile.memberCount, countHook: renderCount };
     items15[1] = closure_10(Text2, obj45);

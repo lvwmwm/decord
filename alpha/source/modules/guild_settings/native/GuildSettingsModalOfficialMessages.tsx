@@ -1,22 +1,22 @@
-// Module ID: 21370
-// Function ID: 21371
+// Module ID: 21392
+// Function ID: 21393
 // Name: GuildSettingsModalOfficialMessages
-// Dependencies: [32, 19, 17, 7020, 5399, 5262, 9449, 5403, 1082, 21, 5398, 575, 1114, 17901, 12072, 17903, 1509, 504, 9448, 7050, 8096, 5834, 19103, 2128, 9069, 9483, 1662, 1715, 7022, 12985, 1089, 5925, 9484, 5223, 7944, 671, 1189, 17921, 2]
+// Dependencies: [32, 19, 17, 7021, 5399, 5262, 9449, 5403, 1082, 21, 5398, 575, 1114, 17915, 12071, 17917, 1509, 504, 9448, 7051, 8096, 5835, 19126, 2128, 9069, 9483, 1662, 1715, 7023, 13057, 1089, 5926, 9484, 5223, 7945, 671, 1189, 17935, 2]
 // Exports: default
 
-// Module 21370 (GuildSettingsModalOfficialMessages)
+// Module 21392 (GuildSettingsModalOfficialMessages)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1082 */;
 import intl4 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import TableRowConstants from "TableRowConstants" /* 7020 */;
-import GuildOfficialMessageUtils from "GuildOfficialMessageUtils" /* 7944 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import TableRowConstants from "TableRowConstants" /* 7021 */;
+import GuildOfficialMessageUtils from "GuildOfficialMessageUtils" /* 7945 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 8096 */;
-import AssetRegistryDefault from "AssetRegistry" /* 17921 */;
+import AssetRegistryDefault from "AssetRegistry" /* 17935 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -235,7 +235,7 @@ export default function GuildSettingsModalOfficialMessages(guildId) {
       }
     };
     ActionSheetActionCreatorsDefault;
-    const tmp2 = asyncRequire(19103, dependencyMap.paths);
+    const tmp2 = asyncRequire(19126, dependencyMap.paths);
     intl = intl4.intl;
     openLazy(tmp2, "RoleColorPicker", obj);
   }, items5);

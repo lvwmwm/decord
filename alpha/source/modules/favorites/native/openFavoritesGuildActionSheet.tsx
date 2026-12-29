@@ -1,12 +1,12 @@
-// Module ID: 18888
-// Function ID: 18889
+// Module ID: 18902
+// Function ID: 18903
 // Name: openFavoritesGuildActionSheet
-// Dependencies: [5834, 18889, 2128, 2]
+// Dependencies: [5835, 18903, 2128, 2]
 // Exports: default
 
-// Module 18888 (openFavoritesGuildActionSheet)
+// Module 18902 (openFavoritesGuildActionSheet)
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import size from "module_2" /* 2 */;
 
 const FavoritesGuildActionSheet = "FavoritesGuildActionSheet";
@@ -20,5 +20,5 @@ export default function openFavoritesGuildActionSheet() {
       obj.hideActionSheet(FavoritesGuildActionSheet);
     }
   };
-  obj.openLazy(asyncRequire(18889, dependencyMap.paths), FavoritesGuildActionSheet, obj2);
+  obj.openLazy(asyncRequire(18903, dependencyMap.paths), FavoritesGuildActionSheet, obj2);
 };

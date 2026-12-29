@@ -1,9 +1,9 @@
-// Module ID: 19367
-// Function ID: 19368
+// Module ID: 19390
+// Function ID: 19391
 // Name: ICYMIConstants
 // Dependencies: [1088, 2]
 
-// Module 19367 (ICYMIConstants)
+// Module 19390 (ICYMIConstants)
 import DurationsDefault from "Durations" /* 1088 */;
 import size from "module_2" /* 2 */;
 

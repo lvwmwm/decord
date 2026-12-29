@@ -1,18 +1,18 @@
-// Module ID: 13421
-// Function ID: 13422
+// Module ID: 13491
+// Function ID: 13492
 // Name: RarityBadge
-// Dependencies: [32, 19, 17, 6338, 21, 5398, 575, 6339, 8279, 6706, 5925, 1114, 8919, 2]
+// Dependencies: [32, 19, 17, 6339, 21, 5398, 575, 6340, 8279, 6707, 5926, 1114, 8919, 2]
 // Exports: default
 
-// Module 13421 (RarityBadge)
+// Module 13491 (RarityBadge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6339 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6706 */;
+import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6340 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6707 */;
 import inlineStylesDefault from "inlineStyles" /* 8279 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import CheckpointConstants from "CheckpointConstants" /* 6338 */;
+import CheckpointConstants from "CheckpointConstants" /* 6339 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -98,7 +98,7 @@ export default function RarityBadge(rarity) {
   items1 = [tmp7, ];
   const obj4 = { style: tmp.badgeContent, children: items2 };
   const obj5 = { variant: "mono-md/bold", style: tmp.badgeLabel, children: intl.string(metroImportDefault[rarity]) };
-  const Text = tmp3(5925).Text;
+  const Text = tmp3(5926).Text;
   intl = tmp3(1114).intl;
   items2 = [metroImportAll(Text, obj5), ];
   const tmp13 = metroImportAll;

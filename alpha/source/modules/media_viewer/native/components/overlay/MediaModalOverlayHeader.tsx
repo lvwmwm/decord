@@ -1,21 +1,21 @@
-// Module ID: 15199
-// Function ID: 15200
+// Module ID: 15253
+// Function ID: 15254
 // Name: MediaModalOverlayHeader
-// Dependencies: [19, 17, 9214, 21, 5398, 15196, 9177, 12561, 5543, 1662, 5951, 9218, 9219, 1114, 7106, 1189, 575, 5925, 15200, 10251, 1383, 15201, 8090, 2]
+// Dependencies: [19, 17, 9214, 21, 5398, 15250, 9177, 12637, 5543, 1662, 5952, 9218, 9219, 1114, 7107, 1189, 575, 5926, 15254, 10251, 1383, 15255, 8090, 2]
 // Exports: MediaModalOverlayHeader
 
-// Module 15199 (MediaModalOverlayHeader)
+// Module 15253 (MediaModalOverlayHeader)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
-import timing_timing from "timing/timing" /* 5951 */;
+import timing_timing from "timing/timing" /* 5952 */;
 import MediaShareActions from "MediaShareActions" /* 9177 */;
 import SharePreparingModalConstants from "SharePreparingModalConstants" /* 9214 */;
 import MediaViewerOverlayButtonDefault from "MediaViewerOverlayButton" /* 9219 */;
-import useShouldHideMediaOptionsDefault from "useShouldHideMediaOptions" /* 12561 */;
-import useOverlayLayoutDriver from "useOverlayLayoutDriver" /* 15196 */;
-import MediaViewerOverlayButtonFavoriteGIFDefault from "MediaViewerOverlayButtonFavoriteGIF" /* 15200 */;
+import useShouldHideMediaOptionsDefault from "useShouldHideMediaOptions" /* 12637 */;
+import useOverlayLayoutDriver from "useOverlayLayoutDriver" /* 15250 */;
+import MediaViewerOverlayButtonFavoriteGIFDefault from "MediaViewerOverlayButtonFavoriteGIF" /* 15254 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -29,8 +29,8 @@ let metroRequire;
 let tmp2;
 const intl2 = tmp2(1114);
 const native = tmp2(1189);
-const Text_Text = tmp2(5925);
-const XSmallIcon = tmp2(7106);
+const Text_Text = tmp2(5926);
+const XSmallIcon = tmp2(7107);
 const MediaModalOverlayHeaderWrapper2 = tmp2(9218);
 const ContextMenu = tmp2(10251);
 ({ StyleSheet: c3, View: closure_4 } = react_native);

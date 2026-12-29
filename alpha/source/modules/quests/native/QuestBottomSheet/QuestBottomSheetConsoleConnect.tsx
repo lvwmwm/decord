@@ -1,19 +1,19 @@
-// Module ID: 17767
-// Function ID: 17768
+// Module ID: 17781
+// Function ID: 17782
 // Name: QuestBottomSheetConsoleConnect
-// Dependencies: [19, 17, 1071, 21, 575, 5398, 9932, 10073, 10075, 5834, 8444, 17718, 2128, 9937, 10039, 6278, 9949, 6274, 8092, 7113, 7022, 9789, 1114, 9632, 2]
+// Dependencies: [19, 17, 1071, 21, 575, 5398, 9932, 10073, 10075, 5835, 8444, 17732, 2128, 9937, 10039, 6279, 9949, 6275, 8092, 7114, 7023, 9789, 1114, 9632, 2]
 // Exports: default
 
-// Module 17767 (QuestBottomSheetConsoleConnect)
+// Module 17781 (QuestBottomSheetConsoleConnect)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import QuestTypes from "QuestTypes" /* 6274 */;
-import AdCreativeType from "AdCreativeType" /* 6278 */;
-import TableRow3 from "TableRow" /* 7022 */;
-import TableRowGroup2 from "TableRowGroup" /* 7113 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import QuestTypes from "QuestTypes" /* 6275 */;
+import AdCreativeType from "AdCreativeType" /* 6279 */;
+import TableRow3 from "TableRow" /* 7023 */;
+import TableRowGroup2 from "TableRowGroup" /* 7114 */;
 import authorizeConnectionDefault from "authorizeConnection" /* 8092 */;
 import openUserSettings from "openUserSettings" /* 8444 */;
 import XboxNeutralIcon from "XboxNeutralIcon" /* 9632 */;
@@ -118,7 +118,7 @@ export default function QuestBottomSheetConsoleConnect(quest) {
   function openQuestBottomSheet() {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { questId: quest.id, initialStep: importDefault, sourceQuestContent: dependencyMap };
-    obj.openLazy(asyncRequire(17718, dependencyMap.paths), "QuestBottomSheet", obj2);
+    obj.openLazy(asyncRequire(17732, dependencyMap.paths), "QuestBottomSheet", obj2);
   }
   let obj = quest(9932);
   const xboxAndPlaystationAccounts = obj.useConnectedAccounts().xboxAndPlaystationAccounts;

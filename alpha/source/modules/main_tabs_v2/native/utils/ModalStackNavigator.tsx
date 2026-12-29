@@ -1,12 +1,12 @@
 // Module ID: 10892
 // Function ID: 10893
 // Name: ModalStackNavigator
-// Dependencies: [19, 21, 10893, 7534, 9286, 10903, 1383, 2]
+// Dependencies: [19, 21, 10893, 7535, 9286, 10903, 1383, 2]
 
 // Module 10892 (ModalStackNavigator)
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import Navigator2 from "Navigator" /* 7534 */;
+import Navigator2 from "Navigator" /* 7535 */;
 import HeaderShared from "HeaderShared" /* 9286 */;
 import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10903 */;
 import react from "react" /* 19 */;

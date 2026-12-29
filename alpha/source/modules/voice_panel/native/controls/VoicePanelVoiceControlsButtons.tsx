@@ -1,24 +1,24 @@
-// Module ID: 20624
-// Function ID: 20625
+// Module ID: 20647
+// Function ID: 20648
 // Name: VoicePanelVoiceControlsButtons
-// Dependencies: [32, 19, 5249, 5578, 1196, 10142, 5986, 502, 2140, 5330, 5590, 1071, 20625, 5602, 21, 5833, 20626, 2128, 1114, 14914, 7113, 14858, 504, 6116, 15088, 15089, 7022, 7034, 12118, 19238, 6996, 6961, 19289, 13974, 12742, 1259, 14939, 14880, 5752, 7879, 9519, 19251, 9502, 9509, 7035, 19233, 19234, 11338, 14909, 5969, 11404, 14865, 20627, 10346, 12180, 10114, 20628, 8493, 572, 14870, 10949, 19250, 10162, 14799, 5257, 6248, 8184, 14835, 12081, 6987, 8181, 2]
+// Dependencies: [32, 19, 5249, 5578, 1196, 10142, 5987, 502, 2140, 5330, 5591, 1071, 20648, 5603, 21, 5834, 20649, 2128, 1114, 14973, 7114, 14917, 504, 6117, 15143, 15144, 7023, 7035, 12117, 19261, 6997, 6962, 19312, 14042, 12818, 1259, 14998, 14939, 5753, 7880, 9519, 19274, 9502, 9509, 7036, 19256, 19257, 11337, 14968, 5970, 11403, 14924, 20650, 10346, 12258, 10114, 20651, 8493, 572, 14929, 10949, 19273, 10162, 14858, 5257, 6249, 8184, 14894, 12080, 6988, 8181, 2]
 // Exports: ActivitiesButton, AudioRouteButton, DeafenSwitch, GameConsoles, HideNonVideoParticipants, HideSelfVideo, InviteButton, LeaveActivitiesButton, RTCDebugPanelButton, ReportStreamIssueButton, ShareActivityLogsButton, SoundboardButton, StageButtons, StreamVolumeItem, ToggleShowActivitiesDebugOverlay, VoiceSettingsButton
 
-// Module 20624 (VoicePanelVoiceControlsButtons)
+// Module 20647 (VoicePanelVoiceControlsButtons)
 import get_initialized from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl4 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 5257 */;
-import Constants2 from "Constants" /* 5602 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5752 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5969 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import TableRow3 from "TableRow" /* 7022 */;
-import TableRowIcon3 from "TableRowIcon" /* 7034 */;
-import TableRowArrow from "TableRowArrow" /* 7035 */;
-import TableSwitchRow2 from "TableSwitchRow" /* 7879 */;
+import Constants2 from "Constants" /* 5603 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5753 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5970 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
+import TableRow3 from "TableRow" /* 7023 */;
+import TableRowIcon3 from "TableRowIcon" /* 7035 */;
+import TableRowArrow from "TableRowArrow" /* 7036 */;
+import TableSwitchRow2 from "TableSwitchRow" /* 7880 */;
 import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8181 */;
 import useStateChannelIsLiveDefault from "useStateChannelIsLive" /* 8184 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8493 */;
@@ -26,32 +26,32 @@ import CallsUtils from "CallsUtils" /* 9502 */;
 import showAudioOutputSelector from "showAudioOutputSelector" /* 9509 */;
 import HeadphonesSlashIcon from "HeadphonesSlashIcon" /* 9519 */;
 import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 10162 */;
-import GroupPlusIcon from "GroupPlusIcon" /* 11338 */;
-import speakOnStageDefault from "speakOnStage" /* 12081 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 12180 */;
-import SoundboardIcon from "SoundboardIcon" /* 13974 */;
-import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14858 */;
-import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 14870 */;
-import useMuteAwareLocalVolumeDefault from "useMuteAwareLocalVolume" /* 14939 */;
-import useCanInviteMembers from "useCanInviteMembers" /* 19233 */;
-import useInviteMembersCallback from "useInviteMembersCallback" /* 19234 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 19250 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 19251 */;
-import useSoundboardConfig from "useSoundboardConfig" /* 19289 */;
-import HideSelfStreamAndVideoConstants from "HideSelfStreamAndVideoConstants" /* 20625 */;
-import useHideSelfVideoDefault from "useHideSelfVideo" /* 20627 */;
-import ChannelCallUtils from "ChannelCallUtils" /* 20628 */;
+import GroupPlusIcon from "GroupPlusIcon" /* 11337 */;
+import speakOnStageDefault from "speakOnStage" /* 12080 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 12258 */;
+import SoundboardIcon from "SoundboardIcon" /* 14042 */;
+import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14917 */;
+import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 14929 */;
+import useMuteAwareLocalVolumeDefault from "useMuteAwareLocalVolume" /* 14998 */;
+import useCanInviteMembers from "useCanInviteMembers" /* 19256 */;
+import useInviteMembersCallback from "useInviteMembersCallback" /* 19257 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 19273 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 19274 */;
+import useSoundboardConfig from "useSoundboardConfig" /* 19312 */;
+import HideSelfStreamAndVideoConstants from "HideSelfStreamAndVideoConstants" /* 20648 */;
+import useHideSelfVideoDefault from "useHideSelfVideo" /* 20650 */;
+import ChannelCallUtils from "ChannelCallUtils" /* 20651 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10142 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -65,8 +65,8 @@ let closure_15;
 let closure_18;
 let closure_19;
 let tmp4;
-const VolumeSliderDefault = tmp4(14880);
-const AssetRegistryDefault3 = tmp4(14909);
+const VolumeSliderDefault = tmp4(14939);
+const AssetRegistryDefault3 = tmp4(14968);
 class GameConsoleAccountButton {
   constructor(channel) {
     let account;
@@ -180,7 +180,7 @@ class ChatButton {
     let obj2;
     openTab = openTab.openTab;
     let dismissPanel;
-    dismissPanel = react.useContext(dismissPanel(12118)).dismissPanel;
+    dismissPanel = react.useContext(dismissPanel(12117)).dismissPanel;
     const items = [dismissPanel, openTab];
     const callback = react.useCallback(() => {
       dismissPanel();
@@ -190,9 +190,9 @@ class ChatButton {
       }, 200);
     }, items);
     let obj = { onPress: callback, icon: closure_18(TableRowIcon, obj2), label: intl.string(openTab(1114).t["5KxXrK"]) };
-    const TableRow = openTab(7022).TableRow;
-    obj2 = { IconComponent: openTab(6961).ChatIcon };
-    TableRowIcon = openTab(7034).TableRowIcon;
+    const TableRow = openTab(7023).TableRow;
+    obj2 = { IconComponent: openTab(6962).ChatIcon };
+    TableRowIcon = openTab(7035).TableRowIcon;
     intl = openTab(1114).intl;
     return closure_18(TableRow, obj);
   }
@@ -203,7 +203,7 @@ class ScreenshareButton {
     let isFeatureEnabled;
     let text;
     let isActive;
-    const tmp = isActive(12742)(channel.channel);
+    const tmp = isActive(12818)(channel.channel);
     const onPress = tmp.onPress;
     isActive = tmp.isActive;
     const items = [isActive, onPress];
@@ -214,8 +214,8 @@ class ScreenshareButton {
       obj.track(constants.VOICE_PANEL_SCREENSHARE_BUTTON_TAPPED, obj2);
       onPress();
     }, items);
-    let obj = { disabled: !isFeatureEnabled, onPress: callback, icon: closure_18(onPress(7034).TableRowIcon, { source: imgSource }), label: text };
-    const TableRow = onPress(7022).TableRow;
+    let obj = { disabled: !isFeatureEnabled, onPress: callback, icon: closure_18(onPress(7035).TableRowIcon, { source: imgSource }), label: text };
+    const TableRow = onPress(7023).TableRow;
     return closure_18(TableRow, obj);
   }
 }
@@ -233,7 +233,7 @@ export function GameConsoles(channel) {
   let intl;
   channel = channel.channel;
   const connected = channel.connected;
-  const arr = connected(14914)();
+  const arr = connected(14973)();
   let tmp2 = null;
   if (!channel.isGuildStageVoice()) {
     let tmp3 = null;
@@ -246,7 +246,7 @@ export function GameConsoles(channel) {
               return closure_18(GameConsoleAccountButton, obj, account.type);
             })
       };
-      const TableRowGroup = channel(7113).TableRowGroup;
+      const TableRowGroup = channel(7114).TableRowGroup;
       intl = channel(1114).intl;
       tmp3 = closure_18(TableRowGroup, obj);
     }
@@ -261,7 +261,7 @@ export function ActivitiesButton(openTab) {
   let obj2;
   openTab = openTab.openTab;
   let dismissPanel;
-  dismissPanel = react.useContext(dismissPanel(12118)).dismissPanel;
+  dismissPanel = react.useContext(dismissPanel(12117)).dismissPanel;
   const items = [dismissPanel, openTab];
   const callback = react.useCallback(() => {
     dismissPanel();
@@ -271,9 +271,9 @@ export function ActivitiesButton(openTab) {
     }, 200);
   }, items);
   let obj = { onPress: callback, icon: closure_18(TableRowIcon, obj2), label: intl.string(openTab(1114).t.aeuOoh) };
-  const TableRow = openTab(7022).TableRow;
-  obj2 = { IconComponent: openTab(6996).AppsIcon };
-  TableRowIcon = openTab(7034).TableRowIcon;
+  const TableRow = openTab(7023).TableRow;
+  obj2 = { IconComponent: openTab(6997).AppsIcon };
+  TableRowIcon = openTab(7035).TableRowIcon;
   intl = openTab(1114).intl;
   return closure_18(TableRow, obj);
 }
@@ -288,10 +288,10 @@ export function SoundboardButton(channel) {
   const tmp2Result = tmp2(channel.id, useSoundboardConfig.SoundboardButtonLocation.VOICE_CONTROLS);
   if (tmp2Result.visible) {
     const obj = { label: intl.string(intl4.t.ABjMWI), onPress: tmp5, disabled: tmp6, accessibilityHint: tmp7, icon: closure_18(TableRowIcon, obj2) };
-    const TableRow = tmp3(7022).TableRow;
+    const TableRow = tmp3(7023).TableRow;
     intl = tmp3(1114).intl;
     obj2 = { IconComponent: SoundboardIcon.SoundboardIcon };
-    TableRowIcon = tmp3(7034).TableRowIcon;
+    TableRowIcon = tmp3(7035).TableRowIcon;
     tmp8 = closure_18(TableRow, obj);
   }
   return tmp8;
@@ -328,10 +328,10 @@ export function StreamVolumeItem() {
   let tmp10 = null;
   if (null != stateFromStores) {
     const obj2 = { title: intl.string(intl4.t.pEAl4b), hasIcons: false, children: closure_18(TableRow, obj3) };
-    const TableRowGroup = tmp(7113).TableRowGroup;
+    const TableRowGroup = tmp(7114).TableRowGroup;
     intl = tmp(1114).intl;
     obj3 = { label: closure_18(tmp4Result, obj4) };
-    TableRow = tmp(7022).TableRow;
+    TableRow = tmp(7023).TableRow;
     obj4 = { value: tmp8, onValueChange: tmp9, accessibilityLabel: intl2.string(intl4.t.pEAl4b) };
     tmp4Result = VolumeSliderDefault;
     intl2 = tmp(1114).intl;
@@ -395,9 +395,9 @@ export function InviteButton(channel) {
       tmp8 = null;
       if (connected) {
         const obj2 = { onPress: tmp7, icon: closure_18(TableRowIcon, obj3), label: intl.string(intl4.t["f1+QIK"]), trailing: closure_18(TableRowArrow.TableRowArrow, {}) };
-        const TableRow = tmp(7022).TableRow;
+        const TableRow = tmp(7023).TableRow;
         obj3 = { IconComponent: GroupPlusIcon.GroupPlusIcon, source: AssetRegistryDefault3 };
-        TableRowIcon = tmp(7034).TableRowIcon;
+        TableRowIcon = tmp(7035).TableRowIcon;
         intl = tmp(1114).intl;
         tmp8 = closure_18(TableRow, obj2);
       }
@@ -421,9 +421,9 @@ export function HideNonVideoParticipants(channelId) {
     const result = obj.toggleVoiceParticipantsHidden(channelId, !stateFromStores);
   }, items1);
   const obj2 = { icon: closure_18(TableRowIcon, obj3), accessibilityHint: intl.string(channelId(1114).t.ZMTRyc), value: stateFromStores, onValueChange: callback, label: intl2.string(channelId(1114).t.ZMTRyc), subLabel: intl3.string(channelId(1114).t.MlpCFS) };
-  const TableSwitchRow = channelId(7879).TableSwitchRow;
-  obj3 = { IconComponent: channelId(11404).VideoIcon, source: stateFromStores(14865) };
-  TableRowIcon = channelId(7034).TableRowIcon;
+  const TableSwitchRow = channelId(7880).TableSwitchRow;
+  obj3 = { IconComponent: channelId(11403).VideoIcon, source: stateFromStores(14924) };
+  TableRowIcon = channelId(7035).TableRowIcon;
   intl = channelId(1114).intl;
   intl2 = channelId(1114).intl;
   intl3 = channelId(1114).intl;
@@ -455,7 +455,7 @@ export function HideSelfVideo() {
             const tmp2 = closure_0;
             if (!tmp2) {
               const VIDEO = constants.VIDEO;
-              const f141532 = () => f141532(!VIDEO);
+              const f141869 = () => f141869(!VIDEO);
               let obj = actions_AlertActionCreatorsDefault;
               const obj2 = {
                 importer() {
@@ -480,9 +480,9 @@ export function HideSelfVideo() {
         },
       label: intl.string(require("intl").t.MH8ESU)
     };
-    const TableSwitchRow = tmp6(7879).TableSwitchRow;
+    const TableSwitchRow = tmp6(7880).TableSwitchRow;
     obj3 = { IconComponent: require("UserSquareIcon").UserSquareIcon };
-    TableRowIcon = tmp6(7034).TableRowIcon;
+    TableRowIcon = tmp6(7035).TableRowIcon;
     intl = tmp6(1114).intl;
     tmp7 = closure_18(TableSwitchRow, obj2);
   }
@@ -568,10 +568,10 @@ export function VoiceSettingsButton(guildId) {
     const obj = ChannelCallConnectingScreen;
     const result = obj.showVoiceSettingsActionSheet(guildId);
   }, items);
-  let obj = { onPress: callback, icon: closure_18(TableRowIcon, obj2), label: intl.string(guildId(1114).t.dsXapM), subLabel: intl2.string(guildId(1114).t["16SG+O"]), trailing: closure_18(guildId(7035).TableRowArrow, {}) };
-  const TableRow = guildId(7022).TableRow;
+  let obj = { onPress: callback, icon: closure_18(TableRowIcon, obj2), label: intl.string(guildId(1114).t.dsXapM), subLabel: intl2.string(guildId(1114).t["16SG+O"]), trailing: closure_18(guildId(7036).TableRowArrow, {}) };
+  const TableRow = guildId(7023).TableRow;
   obj2 = { IconComponent: guildId(10949).SettingsIcon, source: AssetRegistryDefault4 };
-  TableRowIcon = guildId(7034).TableRowIcon;
+  TableRowIcon = guildId(7035).TableRowIcon;
   intl = guildId(1114).intl;
   intl2 = guildId(1114).intl;
   return closure_18(TableRow, obj);
@@ -620,15 +620,15 @@ export function StageButtons(channel) {
   channel = channel.channel;
   const openTab = channel.openTab;
   const tmp2 = useCanSpeakInChannelDefault(channel.id);
-  let obj = channel(14799);
+  let obj = channel(14858);
   const isModerator = obj.useStageChannelStartEvent(channel.id).isModerator;
   const items = [PermissionStore];
   const obj2 = channel(504);
   const stateFromStores = obj2.useStateFromStores(items, () => PermissionStore.can(StageChannelPermissions.MODERATE_STAGE_CHANNEL_PERMISSIONS, channel));
-  const obj3 = channel(6248);
+  const obj3 = channel(6249);
   const isStageSpeakingDisabledForCurrentUser = obj3.useIsStageSpeakingDisabledForCurrentUser();
   const tmp6 = useStateChannelIsLiveDefault(channel.id);
-  const TableRowGroup = channel(7113).TableRowGroup;
+  const TableRowGroup = channel(7114).TableRowGroup;
   const tmp7 = closure_19;
   if (tmp2) {
     const obj4 = { channel };
@@ -645,9 +645,9 @@ export function StageButtons(channel) {
                   return speakOnStageDefault(channel);
                 }
         };
-        const TableRow = tmp3(7022).TableRow;
-        obj6 = { IconComponent: channel(14835).MicrophoneArrowRightIcon };
-        TableRowIcon = tmp3(7034).TableRowIcon;
+        const TableRow = tmp3(7023).TableRow;
+        obj6 = { IconComponent: channel(14894).MicrophoneArrowRightIcon };
+        TableRowIcon = tmp3(7035).TableRowIcon;
         intl = tmp3(1114).intl;
         tmp8 = closure_18(TableRow, obj5);
       }
@@ -672,9 +672,9 @@ export function StageButtons(channel) {
               return obj.openStageChannelSettings(channel);
             }
       };
-      const TableRow2 = tmp3(7022).TableRow;
-      obj9 = { IconComponent: channel(6987).StageIcon };
-      TableRowIcon2 = tmp3(7034).TableRowIcon;
+      const TableRow2 = tmp3(7023).TableRow;
+      obj9 = { IconComponent: channel(6988).StageIcon };
+      TableRowIcon2 = tmp3(7035).TableRowIcon;
       const intl2 = tmp3(1114).intl;
       const string = intl2.string;
       const t = tmp3(1114).t;

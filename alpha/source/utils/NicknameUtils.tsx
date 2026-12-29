@@ -1,12 +1,12 @@
-// Module ID: 6021
-// Function ID: 6022
+// Module ID: 6022
+// Function ID: 6023
 // Name: NicknameUtils
-// Dependencies: [5250, 5311, 5340, 1114, 5598, 504, 2]
+// Dependencies: [5250, 5311, 5340, 1114, 5599, 504, 2]
 // Exports: getNickname, useName
 
-// Module 6021 (NicknameUtils)
+// Module 6022 (NicknameUtils)
 import intl2 from "intl" /* 1114 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;

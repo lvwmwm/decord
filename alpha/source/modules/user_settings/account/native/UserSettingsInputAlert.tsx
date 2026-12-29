@@ -1,12 +1,12 @@
-// Module ID: 17291
-// Function ID: 17292
+// Module ID: 17339
+// Function ID: 17340
 // Name: UserSettingsInputAlert
-// Dependencies: [19, 21, 1289, 5924, 5925, 7135, 5957, 6868, 2]
+// Dependencies: [19, 21, 1289, 5925, 5926, 7136, 5958, 6869, 2]
 
-// Module 17291 (UserSettingsInputAlert)
+// Module 17339 (UserSettingsInputAlert)
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import AlertDefault from "Alert" /* 5957 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import AlertDefault from "Alert" /* 5958 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -14,7 +14,7 @@ import size from "module_2" /* 2 */;
 let c3;
 let closure_4;
 let tmp2;
-const KeyboardAwareViewDefault = tmp2(6868);
+const KeyboardAwareViewDefault = tmp2(6869);
 ({ jsx: c3, jsxs: closure_4 } = Fragment);
 const hasOwnProperty = { input: "", error: "backgroundColor" };
 const PureComponent = react.PureComponent;
@@ -91,7 +91,7 @@ class UserSettingsInputAlert extends PureComponent {
       const tmp3 = React3;
       if (tmp6) {
         let obj = { variant: "body-md/normal", children: helpText };
-        tmp6 = _false(tmp4(5925).Text, obj);
+        tmp6 = _false(tmp4(5926).Text, obj);
       }
       const items = [tmp6, ];
       const obj2 = {
@@ -113,7 +113,7 @@ class UserSettingsInputAlert extends PureComponent {
           }
       };
       str2 = undefined;
-      const TextInput = tmp4(7135).TextInput;
+      const TextInput = tmp4(7136).TextInput;
       const tmp8 = _false;
       if (secureTextEntry) {
         str2 = "current-password";

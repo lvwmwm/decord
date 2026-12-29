@@ -1,10 +1,10 @@
-// Module ID: 17012
-// Function ID: 17013
+// Module ID: 17060
+// Function ID: 17061
 // Name: SafeAreaProvider
 // Dependencies: [19, 17, 21, 1634, 1639, 1383, 1638, 1649, 1266, 1640, 1506, 2]
 // Exports: SafeAreaProvider, SafeAreaReporter
 
-// Module 17012 (SafeAreaProvider)
+// Module 17060 (SafeAreaProvider)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react_native2 from "react-native" /* 1266 */;

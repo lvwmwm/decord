@@ -1,11 +1,11 @@
 // Module ID: 8998
 // Function ID: 8999
 // Name: maybeFetchUserProfile
-// Dependencies: [5, 5250, 5311, 8029, 8524, 8884, 7858, 8039, 8999, 5490, 2]
+// Dependencies: [5, 5250, 5311, 8029, 8524, 8884, 7859, 8039, 8999, 5490, 2]
 // Exports: default, hasRecentProfileFetchFailure
 
 // Module 8998 (maybeFetchUserProfile)
-import ConnectionsUtils from "ConnectionsUtils" /* 7858 */;
+import ConnectionsUtils from "ConnectionsUtils" /* 7859 */;
 import UserActionCreators from "UserActionCreators" /* 8039 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8524 */;
 import useAvatarColor from "useAvatarColor" /* 8884 */;

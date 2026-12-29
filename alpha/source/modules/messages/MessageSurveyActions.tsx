@@ -1,11 +1,11 @@
-// Module ID: 15673
-// Function ID: 15674
+// Module ID: 15725
+// Function ID: 15726
 // Name: MessageSurveyActions
-// Dependencies: [5777, 5764, 2]
+// Dependencies: [5778, 5765, 2]
 // Exports: fireMessageSendSurvey
 
-// Module 15673 (MessageSurveyActions)
-import SurveyActionTypes from "SurveyActionTypes" /* 5777 */;
+// Module 15725 (MessageSurveyActions)
+import SurveyActionTypes from "SurveyActionTypes" /* 5778 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/MessageSurveyActions.tsx");
@@ -29,6 +29,6 @@ export function fireMessageSendSurvey(hasClipUpload) {
     tmp3 = require;
     EMOJI_MESSAGE_SENT = SurveyActionTypes.SurveyActionTypes.EMOJI_MESSAGE_SENT;
   }
-  const tmp3Result = tmp3(5764);
+  const tmp3Result = tmp3(5765);
   tmp3Result.fireSurveyAction(EMOJI_MESSAGE_SENT);
 }

@@ -1,12 +1,12 @@
 // Module ID: 8599
 // Function ID: 8600
 // Name: AutomodMessageUtils
-// Dependencies: [32, 19, 5250, 5330, 5340, 1392, 1071, 8600, 8601, 8602, 1114, 8603, 8604, 8605, 6022, 8606, 8607, 8608, 504, 8609, 2]
+// Dependencies: [32, 19, 5250, 5330, 5340, 1392, 1071, 8600, 8601, 8602, 1114, 8603, 8604, 8605, 6023, 8606, 8607, 8608, 504, 8609, 2]
 // Exports: default, extractAutomodNotificationFields, getActionHeaderText, getActionHeaderTextMobile, getQuarantineReasonString, getRaidAlertResolveCTAText, getUserIdOfAutomodAction, isAutomodMessageRecord, isAutomodNotification, useAutomodAlertActions
 
 // Module 8599 (AutomodMessageUtils)
 import intl10 from "intl" /* 1114 */;
-import useChannelName from "useChannelName" /* 6022 */;
+import useChannelName from "useChannelName" /* 6023 */;
 import AutomodMessageEmbedKeys from "AutomodMessageEmbedKeys" /* 8600 */;
 import AutomodQuarantineUserActionMessageEmbedKeys from "AutomodQuarantineUserActionMessageEmbedKeys" /* 8601 */;
 import AutomodBlockProfileUpdateMessageEmbedKeys from "AutomodBlockProfileUpdateMessageEmbedKeys" /* 8602 */;

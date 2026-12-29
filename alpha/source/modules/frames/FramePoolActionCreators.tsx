@@ -1,17 +1,21 @@
-// Module ID: 12856
-// Function ID: 12857
+// Module ID: 12177
+// Function ID: 12178
 // Name: FramePoolActionCreators
 // Dependencies: [572, 2]
 // Exports: updateFramePoolVisibility
 
-// Module 12856 (FramePoolActionCreators)
+// Module 12177 (FramePoolActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/FramePoolActionCreators.tsx");
 
-export function updateFramePoolVisibility(frameId, hidden) {
+export function updateFramePoolVisibility(frameId, hidden, arg2) {
+  let flag = arg2;
+  if (arg2 === undefined) {
+    flag = false;
+  }
   const obj = DispatcherDefault;
-  const obj2 = { type: "FRAME_POOL_VISIBILITY_UPDATE", frameId, poolVisibility: hidden };
+  const obj2 = { type: "FRAME_POOL_VISIBILITY_UPDATE", frameId, poolVisibility: hidden, allowHiddenAudio: flag };
   obj.dispatch(obj2);
 }

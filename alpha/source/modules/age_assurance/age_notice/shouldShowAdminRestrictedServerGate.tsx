@@ -1,20 +1,20 @@
-// Module ID: 6093
-// Function ID: 6094
+// Module ID: 6094
+// Function ID: 6095
 // Name: shouldShowAdminRestrictedServerGate
-// Dependencies: [5253, 5268, 5330, 6071, 1071, 6094, 6072, 2]
+// Dependencies: [5253, 5268, 5330, 6072, 1071, 6095, 6073, 2]
 // Exports: getAdminRestrictedServerGateAgeGroup, isAdminRestrictedServerGateChannel, shouldReplaceAgeGateModalWithAdminRestrictedServerGate, shouldShowAdminRestrictedServerGate
 
-// Module 6093 (shouldShowAdminRestrictedServerGate)
+// Module 6094 (shouldShowAdminRestrictedServerGate)
 import Constants from "Constants" /* 1071 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
-import AgeNoticeConstants from "AgeNoticeConstants" /* 6071 */;
-import AgeGroup from "AgeGroup" /* 6094 */;
+import AgeNoticeConstants from "AgeNoticeConstants" /* 6072 */;
+import AgeGroup from "AgeGroup" /* 6095 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const AgeNoticeExperiment = tmp(6072);
+const AgeNoticeExperiment = tmp(6073);
 const isGuildTextChannelType = ChannelRecord.isGuildTextChannelType;
 let closure_3 = GuildRecord.isGuildAgeRestrictedByDiscord;
 let closure_5 = AgeNoticeConstants.AGE_NOTICE_ADMIN_RESTRICTED_SERVER_LOCATION;
@@ -56,7 +56,7 @@ export function shouldShowAdminRestrictedServerGate(arg0) {
         tmp8 = null;
         if (closure_3(arg0)) {
           tmp8 = null;
-          const tmp2Result = tmp2(6072);
+          const tmp2Result = tmp2(6073);
           if (tmp2Result.isAgeNoticeEnabled(closure_5)) {
             tmp8 = ageGroup;
           }
@@ -90,7 +90,7 @@ export function shouldReplaceAgeGateModalWithAdminRestrictedServerGate(guild, ch
             tmp12 = null;
             if (closure_3(guild)) {
               tmp12 = null;
-              const tmp6Result = tmp6(6072);
+              const tmp6Result = tmp6(6073);
               if (tmp6Result.isAgeNoticeEnabled(closure_5)) {
                 tmp12 = ageGroup;
               }

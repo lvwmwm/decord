@@ -1,7 +1,7 @@
 // Module ID: 8486
 // Function ID: 8487
 // Name: ApplicationCommandUtils
-// Dependencies: [5253, 8452, 6895, 1071, 1082, 8487, 2126, 8488, 1083, 12, 38, 14, 5785, 2]
+// Dependencies: [5253, 8452, 6896, 1071, 1082, 8487, 2126, 8488, 1083, 12, 38, 14, 5786, 2]
 // Exports: allChannelsSentinel, applicationPermissionsList, buildApplicationCommands, canUseApplicationCommands, extractInteractionDataProps, getApplicationCommandOptionQueryOptions, getApplicationCommandSection, getCommandAttachmentDraftType, getCommandTriggerSection, getInitialInteractionMetadata, getMatchingGroupCommands, hasAccess, hasCommandIndexForApp, isSnowflake, trackCommandSelected
 
 // Module 8486 (ApplicationCommandUtils)
@@ -11,11 +11,11 @@ import _modDef38 from "module_38" /* 38 */;
 import Constants2 from "Constants" /* 1082 */;
 import Server from "Server" /* 2126 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
 import DraftStore from "DraftStore" /* 8452 */;
 import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8487 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8488 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6895 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6896 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;
@@ -37,7 +37,7 @@ function buildCommand(arg0) {
   let rootCommand;
   let subCommandPath;
   let useKeyedPermissions;
-  const f96978 = (choices) => {
+  const f97147 = (choices) => {
     let description;
     let mapped;
     let mapped1;
@@ -63,7 +63,7 @@ function buildCommand(arg0) {
     const options = choices.options;
     mapped1 = undefined;
     if (options != null) {
-      mapped1 = options.map(f96978);
+      mapped1 = options.map(f97147);
     }
     ({ name_localized: obj.serverLocalizedName, name_localized } = choices);
     if (name_localized == null) {
@@ -147,7 +147,7 @@ function buildCommand(arg0) {
   ({ description: obj3.untranslatedDescription, options } = command);
   mapped2 = undefined;
   if (options != null) {
-    mapped2 = options.map(f96978);
+    mapped2 = options.map(f97147);
   }
   deserializeResult = undefined;
   if (null != rootCommand.default_member_permissions) {

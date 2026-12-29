@@ -1,16 +1,16 @@
-// Module ID: 15464
-// Function ID: 15465
+// Module ID: 15518
+// Function ID: 15519
 // Name: UserProfileApplicationWidgetFieldUtils
-// Dependencies: [19, 17, 21, 5398, 575, 5946, 1383, 5925, 1114, 15465, 15466, 6121, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5947, 1383, 5926, 1114, 15519, 15520, 6122, 2]
 // Exports: FieldText, formatDurationNarrow, useEmojiOverflowStyle
 
-// Module 15464 (UserProfileApplicationWidgetFieldUtils)
+// Module 15518 (UserProfileApplicationWidgetFieldUtils)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import useFontScale from "useFontScale" /* 5946 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import ApplicationWidgetMarkupUtils from "ApplicationWidgetMarkupUtils" /* 15466 */;
+import useFontScale from "useFontScale" /* 5947 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import ApplicationWidgetMarkupUtils from "ApplicationWidgetMarkupUtils" /* 15520 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -23,7 +23,7 @@ let hasOwnProperty;
 let metroRequire;
 let obj2;
 let tmp;
-const Text_Text = tmp(5925);
+const Text_Text = tmp(5926);
 function getPlainText(surrogate) {
   let str;
   if (Array.isArray(surrogate)) {
@@ -123,7 +123,7 @@ export function FieldText(arg0) {
   let num = 0;
   const obj2 = PlatformUtils;
   if (obj2.isIOS()) {
-    num = _false.roundToNearestPixel(tmp2(5925).TextStyleSheet[variant].fontSize * fontScale * 0.25);
+    num = _false.roundToNearestPixel(tmp2(5926).TextStyleSheet[variant].fontSize * fontScale * 0.25);
   }
   if (num > 0) {
     text = closure_8(num).text;
@@ -133,11 +133,11 @@ export function FieldText(arg0) {
     let tmp16Result;
     if ("skeleton" === field.status) {
       const obj3 = { variant, widthChars: skeletonWidthChars };
-      tmp16Result = hasOwnProperty(tmp2(15465).TextSkeleton, obj3);
+      tmp16Result = hasOwnProperty(tmp2(15519).TextSkeleton, obj3);
     } else {
       const obj4 = { style: tmp.fieldTextRow, children: items };
       const obj5 = { variant, color, lineClamp: 2, style: text, children: result1 };
-      const Text = tmp2(5925).Text;
+      const Text = tmp2(5926).Text;
       const tmp2Result = ApplicationWidgetMarkupUtils;
       const tmp16 = metroRequire;
       const tmp17 = React3;

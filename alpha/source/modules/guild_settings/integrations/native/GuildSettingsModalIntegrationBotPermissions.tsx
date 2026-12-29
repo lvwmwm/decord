@@ -1,14 +1,14 @@
-// Module ID: 21083
-// Function ID: 21084
+// Module ID: 21105
+// Function ID: 21106
 // Name: GuildSettingsModalIntegrationBotPermissions
-// Dependencies: [19, 21, 5398, 575, 21079, 21075, 1114, 1509, 21053, 7050, 8423, 5924, 7575, 2]
+// Dependencies: [19, 21, 5398, 575, 21101, 21097, 1114, 1509, 21075, 7051, 8423, 5925, 7576, 2]
 // Exports: default
 
-// Module 21083 (GuildSettingsModalIntegrationBotPermissions)
+// Module 21105 (GuildSettingsModalIntegrationBotPermissions)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import GuildSettingsModalIntegrationPermissionListDefault from "GuildSettingsModalIntegrationPermissionList" /* 21075 */;
-import useIntegrationBotDefault from "useIntegrationBot" /* 21079 */;
+import GuildSettingsModalIntegrationPermissionListDefault from "GuildSettingsModalIntegrationPermissionList" /* 21097 */;
+import useIntegrationBotDefault from "useIntegrationBot" /* 21101 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -67,9 +67,9 @@ export default function GuildSettingsModalIntegrationBotPermissions(arg0) {
   const tmp = closure_7();
   let obj = navigation(1509);
   navigation = obj.useNavigation();
-  ({ guild, integration } = name(21053)(applicationId));
+  ({ guild, integration } = name(21075)(applicationId));
   let application;
-  name(21053)(applicationId);
+  name(21075)(applicationId);
   const tmp5 = name;
   if (integration != null) {
     application = integration.application;
@@ -101,9 +101,9 @@ export default function GuildSettingsModalIntegrationBotPermissions(arg0) {
       items1 = [tmp.formContent, contentContainerStyle];
       const Form = tmp2(8423).Form;
       obj4 = { spacing: tmp5(575).space.PX_24, children: closure_4(BotPermissions, obj5) };
-      Stack = tmp2(5924).Stack;
+      Stack = tmp2(5925).Stack;
       obj5 = { guild, application };
-      items2 = [closure_4(Form, obj3), closure_4(navigation(7575).NavScrim, {})];
+      items2 = [closure_4(Form, obj3), closure_4(navigation(7576).NavScrim, {})];
       tmp10 = closure_6(closure_5, obj2);
     }
   }

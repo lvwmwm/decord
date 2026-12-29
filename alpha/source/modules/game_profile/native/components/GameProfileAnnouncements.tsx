@@ -1,16 +1,16 @@
 // Module ID: 9717
 // Function ID: 9718
 // Name: GameProfileAnnouncements
-// Dependencies: [19, 17, 9640, 21, 1114, 5398, 575, 9709, 7491, 9708, 9718, 9719, 6121, 5925, 9722, 9724, 5223, 9725, 7834, 9727, 9610, 9605, 9730, 9656, 2]
+// Dependencies: [19, 17, 9640, 21, 1114, 5398, 575, 9709, 7492, 9708, 9718, 9719, 6122, 5926, 9722, 9724, 5223, 9725, 7835, 9727, 9610, 9605, 9730, 9656, 2]
 // Exports: default
 
 // Module 9717 (GameProfileAnnouncements)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import DateUtils from "DateUtils" /* 5223 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7491 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7492 */;
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9605 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
 import GameProfileConstants from "GameProfileConstants" /* 9640 */;
@@ -188,7 +188,7 @@ function EmbedAnnouncementCard(message) {
       items5 = [metroImportDefault(ReactionIcon, obj21), ];
       let tmp45 = null != obj16;
       const obj22 = { variant: "body-xs/medium", color: "text-muted", style: tmp.metadataText, children: format.format(reactionCount) };
-      const Text4 = tmp36(5925).Text;
+      const Text4 = tmp36(5926).Text;
       reactionCount = message.reactionCount;
       if (tmp45) {
         tmp45 = obj16.locale === tmp36(1114).intl.currentLocale;
@@ -315,7 +315,7 @@ function MessageAnnouncementCard(message) {
     items4 = [metroImportDefault(ReactionIcon, obj14), ];
     let tmp37 = null != obj16;
     const obj15 = { variant: "body-xs/medium", color: "text-muted", style: tmp.metadataText, children: format.format(reactionCount) };
-    const Text5 = tmp30(5925).Text;
+    const Text5 = tmp30(5926).Text;
     reactionCount = message.reactionCount;
     if (tmp37) {
       tmp37 = obj16.locale === tmp30(1114).intl.currentLocale;
@@ -372,7 +372,7 @@ function PollAnnouncementCard(message) {
     };
     obj3 = { style: tmp.cardBody, children: items };
     const obj4 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: poll.question.text };
-    items = [closure_7(message(5925).Text, obj4), , ];
+    items = [closure_7(message(5926).Text, obj4), , ];
     const obj5 = { style: tmp.pollAnswers, children: items1 };
     items1 = [
       substr.map((poll_media) => {
@@ -393,7 +393,7 @@ function PollAnnouncementCard(message) {
     const tmp8 = closure_5;
     if (tmp7Result) {
       let obj = { variant: "body-xs/medium", color: "text-muted", style: tmp.pollMoreOptions, children: intl.format(message(1114).t["mv/nIa"], obj6) };
-      let Text = tmp11(5925).Text;
+      let Text = tmp11(5926).Text;
       intl = tmp11(1114).intl;
       obj6 = { count: diff };
       tmp7Result = tmp7(Text, obj);
@@ -402,7 +402,7 @@ function PollAnnouncementCard(message) {
     items[1] = closure_8(closure_4, obj5);
     const obj7 = { style: tmp.metadataRow, children: closure_7(Text2, obj8) };
     obj8 = { variant: "body-xs/medium", color: "text-muted", children: format(t0FTsH, obj9) };
-    Text2 = tmp11(5925).Text;
+    Text2 = tmp11(5926).Text;
     const intl2 = tmp11(1114).intl;
     format = intl2.format;
     const _Date = Date;

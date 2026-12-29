@@ -1,9 +1,9 @@
-// Module ID: 7985
-// Function ID: 7986
+// Module ID: 7986
+// Function ID: 7987
 // Name: ConjurePagesStore
 // Dependencies: [504, 572, 2]
 
-// Module 7985 (ConjurePagesStore)
+// Module 7986 (ConjurePagesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

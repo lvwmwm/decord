@@ -1,19 +1,19 @@
-// Module ID: 20153
-// Function ID: 20154
+// Module ID: 20178
+// Function ID: 20179
 // Name: ChannelDetailsNavigator
-// Dependencies: [19, 17, 5250, 10884, 1071, 19959, 21, 10893, 563, 7946, 11947, 9286, 1114, 14272, 1259, 8447, 20154, 7534, 7056, 5544, 20213, 1383, 20214, 20215, 12494, 12495, 12507, 20216, 20217, 20046, 12492, 2]
+// Dependencies: [19, 17, 5250, 10884, 1071, 19984, 21, 10893, 563, 7947, 11946, 9286, 1114, 14340, 1259, 8447, 20179, 7535, 7057, 5544, 20238, 1383, 20239, 20240, 12570, 12571, 12583, 20241, 20242, 20071, 12568, 2]
 
-// Module 20153 (ChannelDetailsNavigator)
+// Module 20178 (ChannelDetailsNavigator)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HeaderShared from "HeaderShared" /* 9286 */;
 import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10884 */;
-import navigateToThreadCreation from "navigateToThreadCreation" /* 11947 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14272 */;
-import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19959 */;
-import ChannelSettingsModal from "ChannelSettingsModal" /* 20154 */;
+import navigateToThreadCreation from "navigateToThreadCreation" /* 11946 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14340 */;
+import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19984 */;
+import ChannelSettingsModal from "ChannelSettingsModal" /* 20179 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import Fragment from "Fragment" /* 21 */;
@@ -37,7 +37,7 @@ function ConnectedCreateThreadHeaderButton(channelId) {
 function CreateThreadHeaderButton(channel) {
   let intl;
   channel = channel.channel;
-  let obj = channel(7946);
+  let obj = channel(7947);
   [][0] = channel;
   const canStartThread = obj.useCanStartThread(channel);
   let tmp5 = null;

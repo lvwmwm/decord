@@ -1,11 +1,11 @@
 // Module ID: 8269
 // Function ID: 8270
 // Name: AgeVerificationSpotIllustration
-// Dependencies: [19, 21, 8270, 8271, 8272, 7122, 6121, 2]
+// Dependencies: [19, 21, 8270, 8271, 8272, 7123, 6122, 2]
 
 // Module 8269 (AgeVerificationSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7122 */;
+import react_native from "react-native" /* 7123 */;
 import _modDef8270 from "module_8270" /* 8270 */;
 import _modDef8271 from "module_8271" /* 8271 */;
 import _modDef8272 from "module_8272" /* 8272 */;

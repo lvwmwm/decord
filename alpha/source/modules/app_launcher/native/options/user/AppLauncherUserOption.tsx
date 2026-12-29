@@ -1,18 +1,18 @@
-// Module ID: 13659
-// Function ID: 13660
+// Module ID: 13727
+// Function ID: 13728
 // Name: AppLauncherUserOption
-// Dependencies: [32, 19, 5399, 21, 5398, 575, 504, 13651, 2027, 5834, 13660, 2128, 13660, 1189, 13654, 10885, 13657, 5925, 2]
+// Dependencies: [32, 19, 5399, 21, 5398, 575, 504, 13719, 2027, 5835, 13728, 2128, 13728, 1189, 13722, 10885, 13725, 5926, 2]
 // Exports: default
 
-// Module 13659 (AppLauncherUserOption)
+// Module 13727 (AppLauncherUserOption)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import AppLauncherSelectOptionFormRowDefault from "AppLauncherSelectOptionFormRow" /* 13651 */;
-import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13654 */;
-import AppLauncherUserListActionSheet from "AppLauncherUserListActionSheet" /* 13660 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import AppLauncherSelectOptionFormRowDefault from "AppLauncherSelectOptionFormRow" /* 13719 */;
+import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13722 */;
+import AppLauncherUserListActionSheet from "AppLauncherUserListActionSheet" /* 13728 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -87,7 +87,7 @@ export default function AppLauncherUserOption(option) {
         },
         onActionSheetDismiss: _slicedToArray
       };
-      const tmp5 = asyncRequire(13660, dependencyMap.paths);
+      const tmp5 = asyncRequire(13728, dependencyMap.paths);
       openLazy(tmp5, AppLauncherUserListActionSheet.APP_LAUNCHER_USER_LIST_ACTION_SHEET_KEY, obj2);
     },
     leading: tmp9Result,
@@ -111,12 +111,12 @@ export default function AppLauncherUserOption(option) {
   }
   if (null != tmp8) {
     const obj5 = { guildId: guild_id, user: tmp8 };
-    tmp9Result2 = tmp9(tmp10(13657), obj5);
+    tmp9Result2 = tmp9(tmp10(13725), obj5);
   } else {
     tmp9Result2 = null;
     if (null != tmp6) {
       const obj6 = { variant: "body-md/medium", color: "text-default", children: tmp6 };
-      tmp9Result2 = tmp9(tmp2(5925).Text, obj6);
+      tmp9Result2 = tmp9(tmp2(5926).Text, obj6);
     }
   }
   return jsx(tmp11, obj2);

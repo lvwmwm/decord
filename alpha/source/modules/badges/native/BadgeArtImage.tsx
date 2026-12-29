@@ -1,16 +1,16 @@
-// Module ID: 14404
-// Function ID: 14405
+// Module ID: 14468
+// Function ID: 14469
 // Name: BadgeArtImage
-// Dependencies: [32, 5, 19, 17, 21, 5490, 1088, 5606, 8279, 6121, 2]
+// Dependencies: [32, 5, 19, 17, 21, 5490, 1088, 5607, 8279, 6122, 2]
 // Exports: default
 
-// Module 14404 (BadgeArtImage)
+// Module 14468 (BadgeArtImage)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
-import TimeUtils from "TimeUtils" /* 5606 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import TimeUtils from "TimeUtils" /* 5607 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import inlineStyles from "inlineStyles" /* 8279 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

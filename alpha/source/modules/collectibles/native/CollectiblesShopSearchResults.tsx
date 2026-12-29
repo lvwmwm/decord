@@ -1,21 +1,21 @@
-// Module ID: 18566
-// Function ID: 18567
+// Module ID: 18580
+// Function ID: 18581
 // Name: CollectiblesShopSearchResults
-// Dependencies: [32, 19, 17, 21, 575, 12, 18564, 5398, 1637, 6121, 5925, 5939, 1114, 6867, 18567, 9773, 18560, 18568, 18570, 18571, 7792, 2]
+// Dependencies: [32, 19, 17, 21, 575, 12, 18578, 5398, 1637, 6122, 5926, 5940, 1114, 6868, 18581, 9773, 18574, 18582, 18584, 18585, 7793, 2]
 // Exports: default
 
-// Module 18566 (CollectiblesShopSearchResults)
+// Module 18580 (CollectiblesShopSearchResults)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6867 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6868 */;
 import SkeletonCardDefault from "SkeletonCard" /* 9773 */;
-import useCollectiblesShopSearchRequests from "useCollectiblesShopSearchRequests" /* 18564 */;
-import CollectiblesShopSearchResultTileDefault from "CollectiblesShopSearchResultTile" /* 18567 */;
+import useCollectiblesShopSearchRequests from "useCollectiblesShopSearchRequests" /* 18578 */;
+import CollectiblesShopSearchResultTileDefault from "CollectiblesShopSearchResultTile" /* 18581 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -78,7 +78,7 @@ function StatusMessage(onRetry) {
   const tmp5 = metroRequire;
   if (null != onRetry) {
     const obj5 = { variant: "secondary", size: "sm", text: intl.string(intl7.t["7NqTJn"]), onPress: onRetry };
-    const Button = tmp6(5939).Button;
+    const Button = tmp6(5940).Button;
     intl = tmp6(1114).intl;
     tmp5Result = tmp5(Button, obj5);
   }

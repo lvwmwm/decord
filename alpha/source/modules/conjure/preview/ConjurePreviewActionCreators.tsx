@@ -1,7 +1,7 @@
 // Module ID: 8070
 // Function ID: 8071
 // Name: ConjurePreviewActionCreators
-// Dependencies: [5, 5253, 5552, 8071, 1071, 8072, 5553, 572, 8027, 8002, 15563, 1289, 2]
+// Dependencies: [5, 5253, 5552, 8071, 1071, 8072, 5553, 572, 8027, 8003, 15614, 1289, 2]
 // Exports: loadConjurePreviewDm, pauseConjurePreview, reloadConjureAppFrames, reloadConjureProjectFrames, resumeConjurePreview, selectConjureGameCapture, setBuilderPreviewApplicationId, setBuilderPreviewLandscape, setBuilderPreviewMobile, wakeConjurePreview
 
 // Module 8070 (ConjurePreviewActionCreators)
@@ -10,17 +10,17 @@ import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 8002 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 8003 */;
 import leaveFrame from "leaveFrame" /* 8027 */;
 import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8072 */;
-import conjurePausedPreviewViews from "conjurePausedPreviewViews" /* 15563 */;
+import conjurePausedPreviewViews from "conjurePausedPreviewViews" /* 15614 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import ConjurePreviewPauseStore from "ConjurePreviewPauseStore" /* 8071 */;
 import size from "module_2" /* 2 */;
 
-function leaveConjureBuilderPreviewFrames(projectId) {
-  const project = ConjureProjectStore.getProject(projectId);
+function leaveConjureBuilderPreviewFrames(projectId1) {
+  const project = ConjureProjectStore.getProject(projectId1);
   let prop;
   if (project != null) {
     prop = project.preview_application_id;
@@ -107,18 +107,18 @@ export function setBuilderPreviewLandscape(landscape) {
   const obj2 = { type: "CONJURE_BUILDER_PREVIEW_LANDSCAPE_SET", landscape };
   obj.dispatch(obj2);
 }
-export function pauseConjurePreview(projectId, id) {
+export function pauseConjurePreview(projectId1, id) {
   obj = DispatcherDefault;
-  const obj2 = { type: "CONJURE_PREVIEW_PAUSED_SET", projectId, paused: true };
+  const obj2 = { type: "CONJURE_PREVIEW_PAUSED_SET", projectId: projectId1, paused: true };
   obj.dispatch(obj2);
   const obj3 = leaveFrame;
   obj3.leaveFrame(id);
-  leaveConjureBuilderPreviewFrames(projectId);
+  leaveConjureBuilderPreviewFrames(projectId1);
 }
 export { leaveConjureBuilderPreviewFrames };
-export function resumeConjurePreview(projectId) {
-  if (ConjurePreviewPauseStore.isPaused(projectId)) {
-    const obj2 = { type: "CONJURE_PREVIEW_PAUSED_SET", projectId, paused: false };
+export function resumeConjurePreview(projectId1) {
+  if (ConjurePreviewPauseStore.isPaused(projectId1)) {
+    const obj2 = { type: "CONJURE_PREVIEW_PAUSED_SET", projectId: projectId1, paused: false };
     obj = DispatcherDefault;
     obj.dispatch(obj2);
   }

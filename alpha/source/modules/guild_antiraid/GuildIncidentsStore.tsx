@@ -1,13 +1,13 @@
-// Module ID: 11365
-// Function ID: 11366
+// Module ID: 11364
+// Function ID: 11365
 // Name: GuildIncidentsStore
-// Dependencies: [5823, 1234, 5262, 5330, 8714, 504, 572, 2]
+// Dependencies: [5824, 1234, 5262, 5330, 8714, 504, 572, 2]
 
-// Module 11365 (GuildIncidentsStore)
+// Module 11364 (GuildIncidentsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8714 */;
-import ExperimentStore from "ExperimentStore" /* 5823 */;
+import ExperimentStore from "ExperimentStore" /* 5824 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

@@ -1,17 +1,17 @@
-// Module ID: 13629
-// Function ID: 13630
+// Module ID: 13697
+// Function ID: 13698
 // Name: AppLauncherCommandViewHeader
-// Dependencies: [19, 17, 1508, 21, 13598, 5398, 575, 13514, 1662, 5916, 8884, 6121, 5925, 13630, 2]
+// Dependencies: [19, 17, 1508, 21, 13667, 5398, 575, 13583, 1662, 5917, 8884, 6122, 5926, 13698, 2]
 // Exports: AppLauncherCommandViewHeader
 
-// Module 13629 (AppLauncherCommandViewHeader)
+// Module 13697 (AppLauncherCommandViewHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import useAvatarColorDefault from "useAvatarColor" /* 8884 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13514 */;
-import AppLauncherBackButton from "AppLauncherBackButton" /* 13598 */;
-import CommandDetailsOverflowMenuDefault from "CommandDetailsOverflowMenu" /* 13630 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13583 */;
+import AppLauncherBackButton from "AppLauncherBackButton" /* 13667 */;
+import CommandDetailsOverflowMenuDefault from "CommandDetailsOverflowMenu" /* 13698 */;
 import react from "react" /* 19 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1508 */;
 import Fragment from "Fragment" /* 21 */;
@@ -189,7 +189,7 @@ export function AppLauncherCommandViewHeader(onPressBack) {
   AppLauncherCommandViewHeaderTsx3.__workletHash = 3726184428877;
   AppLauncherCommandViewHeaderTsx3.__initData = tmp22;
   const animatedStyle3 = useAnimatedStyle3(AppLauncherCommandViewHeaderTsx3);
-  const tmp3Result4 = section(5916);
+  const tmp3Result4 = section(5917);
   let str = tmp3Result4.useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
   let tmp29 = memo;
   const tmp28 = useAvatarColorDefault;
@@ -206,7 +206,7 @@ export function AppLauncherCommandViewHeader(onPressBack) {
   const tmp28Result = tmp28(tmp29, str);
   if (null != memo) {
     let obj = { style: tmp.appIcon, source: memo };
-    tmp34 = closure_6(tmp27(6121), obj);
+    tmp34 = closure_6(tmp27(6122), obj);
     tmp35 = closure_6;
   } else {
     let obj2 = { style: items7 };
@@ -230,7 +230,7 @@ export function AppLauncherCommandViewHeader(onPressBack) {
   const obj5 = { lineClamp: 1, animated: true, style: items11, variant: "heading-lg/semibold", color: "text-overlay-light", children: displayName };
   items11 = [tmp.appSmallName, animatedStyle];
   displayName = undefined;
-  const Text = tmp3(5925).Text;
+  const Text = tmp3(5926).Text;
   if (command != null) {
     displayName = command.displayName;
   }

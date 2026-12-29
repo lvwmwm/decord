@@ -1,21 +1,21 @@
-// Module ID: 20049
-// Function ID: 20050
+// Module ID: 20074
+// Function ID: 20075
 // Name: ThreadBrowserRowSubtext
-// Dependencies: [19, 17, 5399, 5311, 1392, 8458, 1071, 1082, 21, 5398, 575, 504, 8489, 6899, 6800, 5925, 1114, 5598, 12967, 6711, 11, 1189, 8768, 8648, 2]
+// Dependencies: [19, 17, 5399, 5311, 1392, 8458, 1071, 1082, 21, 5398, 575, 504, 8489, 6900, 6801, 5926, 1114, 5599, 13039, 6712, 11, 1189, 8768, 8648, 2]
 // Exports: ThreadSubtext
 
-// Module 20049 (ThreadBrowserRowSubtext)
+// Module 20074 (ThreadBrowserRowSubtext)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import native from "native" /* 1189 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useMessageAuthorDefault from "useMessageAuthor" /* 6711 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
-import useHasEnhancedRoleColorsDefault from "useHasEnhancedRoleColors" /* 6899 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useMessageAuthorDefault from "useMessageAuthor" /* 6712 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
+import useHasEnhancedRoleColorsDefault from "useHasEnhancedRoleColors" /* 6900 */;
 import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8648 */;
 import renderMessageMarkupDefault from "renderMessageMarkup" /* 8768 */;
 import react_mod from "react" /* 19 */;
@@ -52,7 +52,7 @@ function MessageContent(arg0) {
   c4 = undefined;
   let roleStyle;
   let tmp = closure_13();
-  let obj = message(12967);
+  let obj = message(13039);
   items = [message.author.id];
   const subscribeGuildMembers = obj.useSubscribeGuildMembers({ [thread.guild_id]: items }, "ThreadBrowserRowSubtext");
   const items1 = [UserStore];
@@ -79,7 +79,7 @@ function MessageContent(arg0) {
   roleStyle = useHasEnhancedRoleColorsDefault(thread.guild_id, stateFromStores.id);
   const obj7 = { user: stateFromStores, timestamp: timestampString, accessibilityLabel: timestampAccessibilityLabel, children: closure_9(Text, obj8) };
   obj8 = { lineClamp: 1, ellipsizeMode: "tail", lineBreakMode: "tail", style: tmp.subtextContent, variant: "body-sm/medium", color: "text-default", children: intl.format(message(1114).t.M79KAH, obj9) };
-  Text = message(5925).Text;
+  Text = message(5926).Text;
   intl = message(1114).intl;
   obj9 = {
     usernameHook(arg0, arg1) {
@@ -175,7 +175,7 @@ function Username(usernameColor) {
   }
   const items1 = [shouldShowRoleDot, ];
   let tmp10;
-  const Text = tmp3(5925).Text;
+  const Text = tmp3(5926).Text;
   const tmp9 = React4;
   if (tmp5) {
     tmp10 = processColorStringsArray;

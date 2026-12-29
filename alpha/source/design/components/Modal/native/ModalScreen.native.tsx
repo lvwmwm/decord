@@ -1,15 +1,15 @@
 // Module ID: 8218
 // Function ID: 8219
 // Name: ModalScreen
-// Dependencies: [19, 17, 21, 575, 5398, 7518, 7576, 7536, 8219, 2]
+// Dependencies: [19, 17, 21, 575, 5398, 7519, 7577, 7537, 8219, 2]
 // Exports: ModalScreen
 
 // Module 8218 (ModalScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7518 */;
-import react2 from "react" /* 7536 */;
-import NavigatorGradientContext from "NavigatorGradientContext" /* 7576 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7519 */;
+import react2 from "react" /* 7537 */;
+import NavigatorGradientContext from "NavigatorGradientContext" /* 7577 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

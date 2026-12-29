@@ -1,7 +1,7 @@
 // Module ID: 10351
 // Function ID: 10352
 // Name: PremiumFeaturesBackground
-// Dependencies: [19, 6207, 1394, 21, 5398, 575, 671, 5952, 1091, 2]
+// Dependencies: [19, 6208, 1394, 21, 5398, 575, 671, 5953, 1091, 2]
 // Exports: default
 
 // Module 10351 (PremiumFeaturesBackground)
@@ -9,8 +9,8 @@ import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import ColorConstants from "ColorConstants" /* 6207 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import ColorConstants from "ColorConstants" /* 6208 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

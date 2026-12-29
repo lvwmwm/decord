@@ -1,14 +1,14 @@
-// Module ID: 16259
-// Function ID: 16260
+// Module ID: 16309
+// Function ID: 16310
 // Name: AddFriendNicknameModal
-// Dependencies: [5, 32, 19, 17, 5340, 1392, 21, 5398, 575, 10905, 504, 1114, 5973, 8197, 6868, 5957, 5925, 7142, 5598, 2]
+// Dependencies: [5, 32, 19, 17, 5340, 1392, 21, 5398, 575, 10905, 504, 1114, 5974, 8197, 6869, 5958, 5926, 7143, 5599, 2]
 // Exports: default
 
-// Module 16259 (AddFriendNicknameModal)
+// Module 16309 (AddFriendNicknameModal)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -213,20 +213,20 @@ export default function AddFriendNicknameModal(arg0) {
     onCancel: callback1,
     children: items3
   };
-  tmp3Result = tmp3(6868);
-  tmp3Result3 = tmp3(5957);
+  tmp3Result = tmp3(6869);
+  tmp3Result3 = tmp3(5958);
   intl3 = tmp5(1114).intl;
   intl4 = tmp5(1114).intl;
   let obj6 = { style: tmp.title, accessibilityRole: "header", variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: stringResult };
-  items3 = [closure_9(tmp5(5925).Text, obj6), , ];
+  items3 = [closure_9(tmp5(5926).Text, obj6), , ];
   let obj7 = { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: intl5.string(tmp5(1114).t["NdQ+lP"]) };
-  const Text = tmp5(5925).Text;
+  const Text = tmp5(5926).Text;
   intl5 = tmp5(1114).intl;
   items3[1] = closure_9(Text, obj7);
   let obj8 = { onChange: callback, autoFocus: true, accessibilityLabel: intl6.string(tmp5(1114).t.pqG6GS), placeholder: tmp3Result4.getName(stateFromStores1), defaultValue: stateFromStores, maxLength: 32, clearable: true };
-  const TextField = tmp5(7142).TextField;
+  const TextField = tmp5(7143).TextField;
   intl6 = tmp5(1114).intl;
-  tmp3Result4 = tmp3(5598);
+  tmp3Result4 = tmp3(5599);
   items3[2] = closure_9(TextField, obj8);
   return closure_9(callback1, obj3);
 };

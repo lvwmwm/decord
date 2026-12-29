@@ -1,19 +1,19 @@
-// Module ID: 18868
-// Function ID: 18869
+// Module ID: 18882
+// Function ID: 18883
 // Name: ThreadChannel
-// Dependencies: [19, 17, 5332, 5250, 5330, 5577, 5302, 1392, 5590, 5595, 5962, 1071, 6266, 1113, 21, 5398, 575, 8279, 5946, 504, 13749, 5965, 11498, 18869, 18871, 9459, 18874, 1189, 18876, 18882, 6013, 2]
+// Dependencies: [19, 17, 5332, 5250, 5330, 5577, 5302, 1392, 5591, 5596, 5963, 1071, 6267, 1113, 21, 5398, 575, 8279, 5947, 504, 13817, 5966, 11497, 18883, 18885, 9459, 18888, 1189, 18890, 18896, 6014, 2]
 // Exports: default
 
-// Module 18868 (ThreadChannel)
+// Module 18882 (ThreadChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ThreadConstants from "ThreadConstants" /* 1113 */;
-import transitionToChannel from "transitionToChannel" /* 5965 */;
-import ReadStateConstants from "ReadStateConstants" /* 6266 */;
+import transitionToChannel from "transitionToChannel" /* 5966 */;
+import ReadStateConstants from "ReadStateConstants" /* 6267 */;
 import inlineStyles from "inlineStyles" /* 8279 */;
-import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 11498 */;
-import showThreadLongPressActionSheetDefault from "showThreadLongPressActionSheet" /* 18869 */;
+import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 11497 */;
+import showThreadLongPressActionSheetDefault from "showThreadLongPressActionSheet" /* 18883 */;
 import react_mod from "react" /* 19 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -21,9 +21,9 @@ import PermissionStore from "PermissionStore" /* 5330 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import UserStore from "UserStore" /* 1392 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5595 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5962 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5596 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5963 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

@@ -1,22 +1,22 @@
-// Module ID: 21520
-// Function ID: 21521
+// Module ID: 21542
+// Function ID: 21543
 // Name: TTITestAction
-// Dependencies: [5, 20646, 5823, 5978, 502, 5250, 5546, 5262, 1071, 3, 572, 10029, 11459, 20803, 1377, 1382, 1259, 5543, 6228, 12701, 9248, 5965, 6074, 8165, 5966, 15003, 18225, 1199, 2]
+// Dependencies: [5, 20669, 5824, 5979, 502, 5250, 5546, 5262, 1071, 3, 572, 10029, 11458, 20826, 1377, 1382, 1259, 5543, 6229, 12777, 9248, 5966, 6075, 8165, 5967, 15062, 18239, 1199, 2]
 
-// Module 21520 (TTITestAction)
+// Module 21542 (TTITestAction)
 import LoggerDefault from "Logger" /* 3 */;
 import AnalyticsUtils from "AnalyticsUtils" /* 1259 */;
 import ProcessUtilsDefault from "ProcessUtils" /* 1377 */;
 import react_native from "react-native" /* 1382 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
-import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5978 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6074 */;
+import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5979 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6075 */;
 import react_nativeDefault from "react-native" /* 10029 */;
-import ComponentProfiler from "ComponentProfiler" /* 11459 */;
-import NativeAppStartup from "NativeAppStartup" /* 20646 */;
-import react_nativeDefault2 from "react-native" /* 20803 */;
+import ComponentProfiler from "ComponentProfiler" /* 11458 */;
+import NativeAppStartup from "NativeAppStartup" /* 20669 */;
+import react_nativeDefault2 from "react-native" /* 20826 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ExperimentStore from "ExperimentStore" /* 5823 */;
+import ExperimentStore from "ExperimentStore" /* 5824 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import DefaultRouteStore from "DefaultRouteStore" /* 5546 */;
@@ -433,7 +433,7 @@ obj = function _setupTTITest() {
               error2 = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
             break;
           }
@@ -1034,13 +1034,13 @@ obj = function _apiLogin() {
             closure_0 = iter;
             obj = password(closure_2_2[10]);
             closure_1 = iter;
-            const f149946 = () => {
+            const f150288 = () => {
               const error = new Error("Unable to login " + closure_0 + ". Login failed with action '" + obj + "'");
               closure_2_1(error);
             };
             function handler(arg0) {
               obj.unsubscribe(closure_1, handler);
-              return f149946(arg0);
+              return f150288(arg0);
             }
             const subscription = obj.subscribe(iter, handler);
           }
@@ -1072,7 +1072,7 @@ function subscribeOnce(subscribe, arg1, arg2) {
   let closure_2 = arg2;
   function handler(arg0) {
     obj.unsubscribe(closure_1, handler);
-    return f149946(arg0);
+    return f150288(arg0);
   }
   return subscribe.subscribe("LOGIN_SUCCESS", handler);
 }

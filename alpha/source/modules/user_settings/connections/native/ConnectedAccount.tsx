@@ -1,41 +1,41 @@
-// Module ID: 17476
-// Function ID: 17477
+// Module ID: 17524
+// Function ID: 17525
 // Name: ConnectedAccount
-// Dependencies: [5, 32, 19, 17, 7641, 5262, 1071, 7859, 21, 5398, 1189, 575, 6010, 7857, 504, 5939, 1114, 5925, 6873, 7643, 7019, 5431, 17477, 12300, 5832, 5957, 8092, 8273, 17478, 17481, 7879, 7858, 12476, 6113, 2198, 8276, 9015, 12849, 3847, 1419, 5405, 9565, 7023, 7022, 2]
+// Dependencies: [5, 32, 19, 17, 7642, 5262, 1071, 7860, 21, 5398, 1189, 575, 6011, 7858, 504, 5940, 1114, 5926, 6874, 7644, 7020, 5431, 17525, 12378, 5833, 5958, 8092, 8273, 17526, 17529, 7880, 7859, 12552, 6114, 2198, 8276, 9015, 12926, 3847, 1419, 5405, 9565, 7024, 7023, 2]
 
-// Module 17476 (ConnectedAccount)
+// Module 17524 (ConnectedAccount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import shared from "shared" /* 5405 */;
 import native2 from "native" /* 5431 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import AlertDefault from "Alert" /* 5957 */;
-import GuildIconDefault from "GuildIcon" /* 6873 */;
-import TableRowDivider from "TableRowDivider" /* 7019 */;
-import PlatformsDefault from "Platforms" /* 7643 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7857 */;
-import Constants2 from "Constants" /* 7859 */;
-import TableSwitchRow2 from "TableSwitchRow" /* 7879 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import AlertDefault from "Alert" /* 5958 */;
+import GuildIconDefault from "GuildIcon" /* 6874 */;
+import TableRowDivider from "TableRowDivider" /* 7020 */;
+import PlatformsDefault from "Platforms" /* 7644 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7858 */;
+import Constants2 from "Constants" /* 7860 */;
+import TableSwitchRow2 from "TableSwitchRow" /* 7880 */;
 import authorizeConnectionDefault from "authorizeConnection" /* 8092 */;
 import InlineNotice2 from "InlineNotice" /* 8273 */;
 import XLargeBoldIcon from "XLargeBoldIcon" /* 9565 */;
-import InfoBoxDefault from "InfoBox" /* 12300 */;
-import shouldWarnConnectedAccountTwoWayDefault from "shouldWarnConnectedAccountTwoWay" /* 17477 */;
-import XboxTwoWayLinkUpsell from "XboxTwoWayLinkUpsell" /* 17478 */;
-import PlayStationTwoWayLinkUpsell from "PlayStationTwoWayLinkUpsell" /* 17481 */;
+import InfoBoxDefault from "InfoBox" /* 12378 */;
+import shouldWarnConnectedAccountTwoWayDefault from "shouldWarnConnectedAccountTwoWay" /* 17525 */;
+import XboxTwoWayLinkUpsell from "XboxTwoWayLinkUpsell" /* 17526 */;
+import PlayStationTwoWayLinkUpsell from "PlayStationTwoWayLinkUpsell" /* 17529 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import native_mod from "native" /* 1189 */;
-import TextStyles from "TextStyles" /* 6010 */;
+import TextStyles from "TextStyles" /* 6011 */;
 import size from "module_2" /* 2 */;
 
 let importDefault, integrations;
@@ -100,7 +100,7 @@ function Integration(integration) {
       disabled: stateFromStores,
       text: stringResult
     };
-    Button = tmp(5939).Button;
+    Button = tmp(5940).Button;
     const intl = tmp(1114).intl;
     const string = intl.string;
     const t = tmp(1114).t;
@@ -115,20 +115,20 @@ function Integration(integration) {
   let tmp11 = tmp5 === integration.id;
   if (tmp11) {
     const obj6 = { style: legacyClassComponentStyles.integrationErrorText, variant: "body-sm/medium", color: "text-feedback-critical", children: intl2.string(integration(1114).t.fEptJP) };
-    const Text = tmp(5925).Text;
+    const Text = tmp(5926).Text;
     intl2 = tmp(1114).intl;
     tmp11 = closure_15(Text, obj6);
   }
   const obj7 = { style: legacyClassComponentStyles.integrationContainer, children: items6 };
   const obj8 = { style: legacyClassComponentStyles.integrationContainerInternal, children: items4 };
-  const obj9 = { guild: integration.guild, size: integration(6873).GuildIconSizes.SMALL, style: legacyClassComponentStyles.integrationGuildIcon };
+  const obj9 = { guild: integration.guild, size: integration(6874).GuildIconSizes.SMALL, style: legacyClassComponentStyles.integrationGuildIcon };
   const tmp16 = GuildIconDefault;
   items4 = [closure_15(tmp16, obj9), , ];
   const obj10 = { style: legacyClassComponentStyles.integrationTextRowContainer, children: items5 };
   items5 = [, ];
   const obj11 = { lineClamp: 1, variant: "body-sm/medium", children: integration.guild.name };
-  items5[0] = closure_15(integration(5925).Text, obj11);
-  const Text2 = tmp(5925).Text;
+  items5[0] = closure_15(integration(5926).Text, obj11);
+  const Text2 = tmp(5926).Text;
   const obj12 = PlatformsDefault;
   const value = obj12.get(integration.type);
   let platformUserUrl;
@@ -680,46 +680,46 @@ class ConnectedAccount extends PureComponent {
       if (metadata == null) {
         metadata = {};
       }
-      const obj2 = account(7858);
+      const obj2 = account(7859);
       const createdAtDate = obj2.getCreatedAtDate(metadata[MetadataFields.CREATED_AT], tmp2);
       const type = account.type;
       const tmp5 = MetadataFields;
       if (constants2.REDDIT === type) {
-        const tmp3Result = account(12476);
+        const tmp3Result = account(12552);
         redditMetadataItems = tmp3Result.generateRedditMetadataItems(metadata);
       } else if (constants2.STEAM === type) {
-        const tmp3Result7 = account(12476);
+        const tmp3Result7 = account(12552);
         redditMetadataItems = tmp3Result7.generateSteamMetadataItems(metadata);
       } else if (constants2.LETTERBOXD === type) {
-        const tmp3Result8 = account(12476);
+        const tmp3Result8 = account(12552);
         redditMetadataItems = tmp3Result8.generateLetterboxdMetadataItems(metadata);
       } else {
         if (constants2.BLUESKY !== type) {
           if (constants2.TWITTER !== type) {
             if (constants2.MASTODON !== type) {
               if (constants2.EBAY === type) {
-                const tmp3Result9 = account(12476);
+                const tmp3Result9 = account(12552);
                 redditMetadataItems = tmp3Result9.generateEbayMetadataItems(metadata);
               } else if (constants2.PAYPAL === type) {
-                const tmp3Result10 = account(12476);
+                const tmp3Result10 = account(12552);
                 redditMetadataItems = tmp3Result10.generatePaypalMetadataItems(metadata);
               } else {
                 redditMetadataItems = [];
                 if (constants2.TIKTOK === type) {
-                  const tmp3Result11 = account(12476);
+                  const tmp3Result11 = account(12552);
                   redditMetadataItems = tmp3Result11.generateTikTokMetadataItems(metadata);
                 }
               }
             }
           }
         }
-        const tmp3Result12 = account(12476);
+        const tmp3Result12 = account(12552);
         redditMetadataItems = tmp3Result12.generateTwitterMetadataItems(metadata);
       }
       if (null !== createdAtDate) {
         const push = redditMetadataItems.push;
         let obj = { variant: "body-xs/normal", color: "interactive-text-default", children: intl.format(account(1114).t["9rfonh"], obj3) };
-        const Text = tmp3(5925).Text;
+        const Text = tmp3(5926).Text;
         intl = tmp3(1114).intl;
         obj3 = { date: createdAtDate };
         push(closure_15(Text, obj, tmp5.CREATED_AT));
@@ -736,7 +736,7 @@ class ConnectedAccount extends PureComponent {
         });
       }
       if (0 === redditMetadataItems.length) {
-        const obj15 = self(7643);
+        const obj15 = self(7644);
         const value = obj15.get(account.type);
         let hasMetadata;
         if (value != null) {
@@ -753,13 +753,13 @@ class ConnectedAccount extends PureComponent {
           intl4 = tmp3(1114).intl;
           items1 = [closure_15(TextBadge, obj5), , , , ];
           const obj6 = { variant: "body-xs/normal", children: intl5.string(account(1114).t.eH16Gn) };
-          const Text2 = tmp3(5925).Text;
+          const Text2 = tmp3(5926).Text;
           intl5 = tmp3(1114).intl;
           items1[1] = closure_15(Text2, obj6);
           const obj7 = { style: tmp.rowDivider };
           items1[2] = closure_15(View, obj7);
           const obj8 = { style: tmp.addDetailsButton, children: closure_15(Button2, obj9) };
-          Button2 = tmp3(5939).Button;
+          Button2 = tmp3(5940).Button;
           const metadataAlreadyRefreshed = self.state.metadataAlreadyRefreshed;
           const intl6 = tmp3(1114).intl;
           const string = intl6.string;
@@ -784,7 +784,7 @@ class ConnectedAccount extends PureComponent {
                     return openURL(obj.getArticleURL(constants.CONNECTION_DETAILS));
                   }
           };
-          Button = tmp3(5939).Button;
+          Button = tmp3(5940).Button;
           intl3 = tmp3(1114).intl;
           items1[4] = closure_15(View, obj10);
           tmp21Result = tmp21(tmp22, obj4);
@@ -796,7 +796,7 @@ class ConnectedAccount extends PureComponent {
         if (self.state.metadataAlreadyRefreshed) {
           tmp20Result = tmp20(tmp3(9015).CheckmarkLargeBoldIcon, { size: "sm" });
         } else {
-          tmp20Result = tmp20(tmp3(12849).RefreshIcon, { size: "sm" });
+          tmp20Result = tmp20(tmp3(12926).RefreshIcon, { size: "sm" });
         }
         const obj12 = { size: "sm", variant: "icon-only", icon: tmp20Result, accessibilityLabel: intl2.string(account(1114).t.wzzjk9), onPress: handleRefresh, disabled: self.state.metadataRefreshing || self.state.metadataAlreadyRefreshed };
         intl2 = tmp3(1114).intl;
@@ -916,9 +916,9 @@ class ConnectedAccount extends PureComponent {
     const obj7 = { style: tmp.connectedAccountItem, children: null };
     const renderMetadataResult = self.renderMetadata();
     const obj8 = { style: tmp.connectedAccountHeader, children: closure_15(TableRow, obj9) };
-    const TableRowGroupContext = tmp7(7023).TableRowGroupContext;
+    const TableRowGroupContext = tmp7(7024).TableRowGroupContext;
     obj9 = { label: closure_15(Text_Text.Heading, { variant: "heading-sm/semibold", color: "text-strong", children: name }), subLabel: closure_15(Text_Text.Text, obj10), icon: tmp6Result, trailing: tmp6Result2 };
-    TableRow = tmp7(7022).TableRow;
+    TableRow = tmp7(7023).TableRow;
     obj10 = { variant: "body-sm/normal", color: "text-subtle", children: account.name };
     const items = [closure_15(View, obj8), , ];
     if (null == renderRevokedNoticeResult) {

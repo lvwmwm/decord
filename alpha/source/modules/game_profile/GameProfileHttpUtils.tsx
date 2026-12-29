@@ -1,7 +1,7 @@
 // Module ID: 9728
 // Function ID: 9729
 // Name: GameProfileHttpUtils
-// Dependencies: [5, 8545, 2199, 9607, 1071, 9729, 572, 6155, 1289, 504, 559, 1088, 9719, 2]
+// Dependencies: [5, 8545, 2199, 9607, 1071, 9729, 572, 6156, 1289, 504, 559, 1088, 9719, 2]
 // Exports: getGameAnnouncements, getShopCollection
 
 // Module 9728 (GameProfileHttpUtils)
@@ -10,7 +10,7 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import StoreUtils from "StoreUtils" /* 6155 */;
+import StoreUtils from "StoreUtils" /* 6156 */;
 import SimilarGamesConstants from "SimilarGamesConstants" /* 9729 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import StorefrontProductRecord from "StorefrontProductRecord" /* 8545 */;

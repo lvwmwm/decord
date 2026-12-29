@@ -1,10 +1,10 @@
-// Module ID: 11966
-// Function ID: 11967
+// Module ID: 11965
+// Function ID: 11966
 // Name: messages/MessagesUtils
-// Dependencies: [32, 5, 10141, 8614, 5250, 5311, 6241, 6333, 5739, 5330, 5577, 1392, 8592, 1071, 6018, 6337, 2126, 8853, 8632, 6949, 5318, 6116, 1114, 6138, 11967, 2117, 8633, 5342, 5836, 5837, 6850, 8449, 8451, 5785, 7868, 6013, 11, 6115, 12008, 9, 12, 1383, 1635, 12012, 1259, 12009, 6228, 6274, 6724, 9935, 12013, 8486, 6342, 5319, 8637, 2]
+// Dependencies: [32, 5, 10141, 8614, 5250, 5311, 6242, 6334, 5740, 5330, 5577, 1392, 8592, 1071, 6019, 6338, 2126, 8853, 8632, 6950, 5318, 6117, 1114, 6139, 11966, 2117, 8633, 5342, 5837, 5838, 6851, 8449, 8451, 5786, 7869, 6014, 11, 6116, 12007, 9, 12, 1383, 1635, 12011, 1259, 12008, 6229, 6275, 6725, 9935, 12012, 8486, 6343, 5319, 8637, 2]
 // Exports: canAddNewReactions, clearRows, findMessageIndex, findMessageIndexInRows, getChatRef, getLongPressSelectedMedia, getMessageAuthorMemberUserIds, getVoiceChannelIdChangedAuthorIds, getVoiceStateChannelSummaryFromVoiceStates, handleAddOrRemoveReaction, handleCopyLinkForumPost, handleFirstLayout, handleLongPressSticker, handleMediaPlayFinishedAnalytics, handleMessageVisibilityChanged, handleTapNavBar, handleTapTableView, handleToggleFollowForumPost, handleVisibleMessagesChange, isLoadingAtTop, jumpToPresent, loadMoreAfter, loadMoreBefore, maybeRescrollToMessageId, recordTimings, scrollToBottom, scrollToMessageIdWithRescroll, scrollToNewMessages, scrollToRelativeOffset, scrollToTop, scrollToTopMessage, shouldJumpToOriginalPost, startOrCancelChannelLatestMessagesLoad, syncMessageDisplay, toObscuredMedia
 
-// Module 11966 (messages/MessagesUtils)
+// Module 11965 (messages/MessagesUtils)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import _modDef12 from "module_12" /* 12 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -14,22 +14,22 @@ import Server from "Server" /* 2126 */;
 import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5318 */;
 import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5319 */;
 import ReactionUtils from "ReactionUtils" /* 5342 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5837 */;
-import ChannelUtils from "ChannelUtils" /* 6013 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 6018 */;
-import ToastUtils from "ToastUtils" /* 6115 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
-import QuestTypes from "QuestTypes" /* 6274 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6337 */;
-import InteractionTypes from "InteractionTypes" /* 6342 */;
-import flow_Client from "flow/Client" /* 6724 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6850 */;
-import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 6949 */;
-import ClipboardUtils from "ClipboardUtils" /* 7868 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5838 */;
+import ChannelUtils from "ChannelUtils" /* 6014 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 6019 */;
+import ToastUtils from "ToastUtils" /* 6116 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6139 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
+import QuestTypes from "QuestTypes" /* 6275 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6338 */;
+import InteractionTypes from "InteractionTypes" /* 6343 */;
+import flow_Client from "flow/Client" /* 6725 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6851 */;
+import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 6950 */;
+import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8449 */;
 import Tracking from "Tracking" /* 8451 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8486 */;
@@ -38,19 +38,19 @@ import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8
 import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8853 */;
 import QuestActionCreators from "QuestActionCreators" /* 9935 */;
 import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10141 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11967 */;
-import computeScrollData from "computeScrollData" /* 12008 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 12009 */;
-import MediaPlaybackFacts from "MediaPlaybackFacts" /* 12012 */;
-import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 12013 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11966 */;
+import computeScrollData from "computeScrollData" /* 12007 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 12008 */;
+import MediaPlaybackFacts from "MediaPlaybackFacts" /* 12011 */;
+import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 12012 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import ReferencedMessageStore from "ReferencedMessageStore" /* 8614 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6241 */;
-import MessageStore from "MessageStore" /* 6333 */;
-import NetworkStore from "NetworkStore" /* 5739 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6242 */;
+import MessageStore from "MessageStore" /* 6334 */;
+import NetworkStore from "NetworkStore" /* 5740 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -72,7 +72,7 @@ let tmp;
 let tmp9;
 const SnowflakeUtilsDefault = tmp9(11);
 const KeyboardTypes = tmp(1635);
-const f104831 = (id) => id.id;
+const f105004 = (id) => id.id;
 function getVisibleMessages(arg0) {
   let chatManager;
   let firstVisibleMessagePercentVisible;
@@ -581,7 +581,7 @@ export function startOrCancelChannelLatestMessagesLoad(hasJumpedToOriginalPost) 
 export function recordTimings(channelId, hasFetched) {
   const recordMessageRender = TTITrackerDefault.recordMessageRender;
   TTITrackerDefault;
-  const mapped = hasFetched.map(f104831);
+  const mapped = hasFetched.map(f105004);
   hasFetched = hasFetched.hasFetched;
   if (!hasFetched) {
     hasFetched = hasFetched.ready && !hasFetched.cached;
@@ -832,7 +832,7 @@ export function syncMessageDisplay(messages) {
   }
   const recordMessageRender = oldestUnreadMessageId(scrollToMessageId[39]).recordMessageRender;
   oldestUnreadMessageId(scrollToMessageId[39]);
-  const mapped = messages.map(f104831);
+  const mapped = messages.map(f105004);
   let hasFetched = messages.hasFetched;
   if (!hasFetched) {
     hasFetched = messages.ready && !messages.cached;

@@ -1,19 +1,19 @@
-// Module ID: 18406
-// Function ID: 18407
+// Module ID: 18420
+// Function ID: 18421
 // Name: PhoenixSetting
-// Dependencies: [1071, 21, 14442, 7038, 8919, 14436, 12315, 1114, 4979, 15071, 18407, 2]
+// Dependencies: [1071, 21, 14506, 7039, 8919, 14500, 12393, 1114, 4979, 15126, 18421, 2]
 
-// Module 18406 (PhoenixSetting)
+// Module 18420 (PhoenixSetting)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4979 from "module_4979" /* 4979 */;
-import Badge_Badge from "Badge/Badge" /* 7038 */;
+import Badge_Badge from "Badge/Badge" /* 7039 */;
 import NitroWheelIcon from "NitroWheelIcon" /* 8919 */;
-import PhoenixEntrypoint from "PhoenixEntrypoint" /* 14436 */;
-import PhoenixSwitchEntrypointExperimentDefault from "PhoenixSwitchEntrypointExperiment" /* 14442 */;
-import FireIcon from "FireIcon" /* 15071 */;
-import SettingBuilders from "SettingBuilders" /* 12315 */;
+import PhoenixEntrypoint from "PhoenixEntrypoint" /* 14500 */;
+import PhoenixSwitchEntrypointExperimentDefault from "PhoenixSwitchEntrypointExperiment" /* 14506 */;
+import FireIcon from "FireIcon" /* 15126 */;
+import SettingBuilders from "SettingBuilders" /* 12393 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

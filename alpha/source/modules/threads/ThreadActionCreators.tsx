@@ -1,7 +1,7 @@
 // Module ID: 8449
 // Function ID: 8450
 // Name: ThreadActionCreators
-// Dependencies: [5, 5253, 502, 5250, 5330, 8450, 5332, 8476, 1071, 5256, 1289, 572, 5832, 1114, 5785, 8477, 8478, 8489, 8491, 8492, 1258, 5260, 2]
+// Dependencies: [5, 5253, 502, 5250, 5330, 8450, 5332, 8476, 1071, 5256, 1289, 572, 5833, 1114, 5786, 8477, 8478, 8489, 8491, 8492, 1258, 5260, 2]
 
 // Module 8449 (ThreadActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -10,8 +10,8 @@ import GlobalUtils from "GlobalUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
 import ArchivedThreadsStore2 from "ArchivedThreadsStore" /* 8450 */;
 import DraftActionCreatorsDefault from "DraftActionCreators" /* 8477 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
@@ -33,7 +33,7 @@ let closure_15;
 let map1;
 let tmp;
 const ApplicationCommandActionCreators = tmp(8478);
-const f96869 = (body) => {
+const f97038 = (body) => {
   const obj = DispatcherDefault;
   const obj2 = { type: "THREAD_UPDATE", channel: closure_4(body.body) };
   obj.dispatch(obj2);
@@ -56,7 +56,7 @@ function patchThread(id, body) {
   const patch = HTTP.patch;
   obj2 = require("HTTPUtils");
   const patchResult = patch(request);
-  return patchResult.then(f96869);
+  return patchResult.then(f97038);
 }
 function dispatchThreadMemberLocalUpdate(id, isJoining) {
   const obj = DispatcherDefault;
@@ -82,7 +82,7 @@ let obj = {
     const patch = HTTP.patch;
     obj3 = require("HTTPUtils");
     const patchResult = patch(request);
-    return patchResult.then(f96869);
+    return patchResult.then(f97038);
   },
   lockThread(channel) {
     let closure_0 = channel;
@@ -445,7 +445,7 @@ let obj = {
     const patch = HTTP.patch;
     obj3 = require("HTTPUtils");
     const patchResult = patch(request);
-    return patchResult.then(f96869);
+    return patchResult.then(f97038);
   },
   joinThread(channel, arg1) {
     let closure_0 = channel;

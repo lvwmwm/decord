@@ -1,14 +1,14 @@
-// Module ID: 15349
-// Function ID: 15350
+// Module ID: 15403
+// Function ID: 15404
 // Name: GroupDMInvite
-// Dependencies: [5250, 5340, 1392, 6037, 8621, 15347, 1114, 15350, 1421, 6022, 2]
+// Dependencies: [5250, 5340, 1392, 6038, 8621, 15401, 1114, 15404, 1421, 6023, 2]
 // Exports: createGroupDMInvite
 
-// Module 15349 (GroupDMInvite)
+// Module 15403 (GroupDMInvite)
 import intl7 from "intl" /* 1114 */;
-import Constants from "Constants" /* 6037 */;
+import Constants from "Constants" /* 6038 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8621 */;
-import getChannelAndRecipientsFromInviteDefault from "getChannelAndRecipientsFromInvite" /* 15347 */;
+import getChannelAndRecipientsFromInviteDefault from "getChannelAndRecipientsFromInvite" /* 15401 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -72,7 +72,7 @@ export function createGroupDMInvite(invite, arg1, theme) {
   }
   let channelIconSource = null;
   if (null != channel) {
-    const tmp8Result = tmp8(15350);
+    const tmp8Result = tmp8(15404);
     channelIconSource = tmp8Result.getChannelIconSource(channel);
   }
   let uri = null;
@@ -84,7 +84,7 @@ export function createGroupDMInvite(invite, arg1, theme) {
   if (flag) {
     channelName = null;
     if (null != channel) {
-      const tmp8Result5 = tmp8(6022);
+      const tmp8Result5 = tmp8(6023);
       channelName = tmp8Result5.computeChannelName(channel, UserStore, RelationshipStore);
     }
   }
@@ -127,7 +127,7 @@ export function createGroupDMInvite(invite, arg1, theme) {
   if (flag) {
     channelName1 = channelName;
     if (null != channel) {
-      const tmp8Result6 = tmp8(6022);
+      const tmp8Result6 = tmp8(6023);
       channelName1 = tmp8Result6.computeChannelName(channel, UserStore, RelationshipStore);
     }
   }

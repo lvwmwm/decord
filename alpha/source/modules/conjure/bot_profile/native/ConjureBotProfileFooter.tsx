@@ -1,19 +1,19 @@
-// Module ID: 16220
-// Function ID: 16221
+// Module ID: 16270
+// Function ID: 16271
 // Name: ConjureBotProfileFooter
-// Dependencies: [32, 19, 17, 5835, 21, 5398, 575, 1383, 5963, 5834, 1637, 7821, 5431, 8986, 15234, 5946, 16221, 5939, 1114, 11328, 4499, 12879, 16223, 12883, 9365, 2]
+// Dependencies: [32, 19, 17, 5836, 21, 5398, 575, 1383, 5964, 5835, 1637, 7822, 5431, 8986, 15288, 5947, 16271, 5940, 1114, 11327, 4499, 12953, 16273, 12937, 2]
 // Exports: default
 
-// Module 16220 (ConjureBotProfileFooter)
+// Module 16270 (ConjureBotProfileFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11328 */;
-import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12879 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11327 */;
+import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12953 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5835 */;
+import ActionSheetStore from "ActionSheetStore" /* 5836 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -24,7 +24,7 @@ let importDefault;
 let metroImportAll;
 let metroImportDefault;
 let tmp3;
-const useScaledTextLineHeight = tmp3(5963);
+const useScaledTextLineHeight = tmp3(5964);
 function closeProfile() {
   const obj = ActionSheetActionCreatorsDefault;
   obj.hideActionSheet();
@@ -59,11 +59,11 @@ export default function ConjureBotProfileFooter(guildId) {
   let editProject;
   let intl;
   let intl2;
-  let items3;
+  let items1;
   let primaryColor;
   let secondaryColor;
   let theme;
-  let tmp18Result;
+  let tmp16Result;
   guildId = guildId.guildId;
   importDefault = undefined;
   editProject = undefined;
@@ -93,88 +93,81 @@ export default function ConjureBotProfileFooter(guildId) {
   if (null == tmp10) {
     return null;
   } else {
-    let tmp15Result;
+    let tmp11;
     ({ creator, editProject } = tmp10);
     remixProject = tmp10.remixProject;
-    let inlineCreator = fontScale <= 1.2 && null != editProject !== (null != remixProject);
-    let tmp11 = null;
+    const originalCreator = tmp10.originalCreator;
     if (null != editProject) {
       const obj3 = {
         variant: "secondary-overlay",
-        grow: !inlineCreator,
-        text: intl.string(tmp3(tmp2[18]).t.bt75uw),
+        grow: fontScale > 1.2,
+        text: intl2.string(tmp3(tmp2[18]).t.bt75uw),
         onPress() {
               openConjureProjectInBuilderDefault(editProject);
             }
       };
-      const Button = tmp3(tmp2[17]).Button;
-      intl = tmp3(tmp2[18]).intl;
-      tmp11 = closure_7(Button, obj3);
-    }
-    let tmp13 = null;
-    if (null != remixProject) {
-      const obj4 = {
-        variant: "secondary-overlay",
-        grow: !inlineCreator,
-        text: intl2.string(require("module_4499").XWgAfc),
-        onPress() {
-              let fn;
-              const stack = ActionSheetStore.getStack();
-              const atResult = stack.at(-2);
-              let str = "replaceTopSheet";
-              const tmp2 = openConjureSharedProjectRemixSheetDefault;
-              const tmp3 = remixProject;
-              const tmp4 = guildId;
-              if (1 === stack.length) {
-                str = "stack";
-              }
-              let obj = { stackingBehavior: str, closeParentSheet: fn };
-              if (null != atResult) {
-                fn = () => {
-                  const obj = close(editProject[9]);
-                  return obj.hideActionSheet(atResult.key);
-                };
-              } else if (close != null) {
-                fn = close.close;
-              }
-              tmp2(tmp3, tmp4, null, obj);
-            }
-      };
       const Button2 = tmp3(tmp2[17]).Button;
       intl2 = tmp3(tmp2[18]).intl;
-      tmp13 = closure_7(Button2, obj4);
+      tmp11 = closure_7(Button2, obj3);
+    } else {
+      tmp11 = null;
+      if (null != remixProject) {
+        const obj4 = {
+          variant: "secondary-overlay",
+          grow: fontScale > 1.2,
+          text: intl.string(require("module_4499").XWgAfc),
+          onPress() {
+                  let fn;
+                  const stack = ActionSheetStore.getStack();
+                  const atResult = stack.at(-2);
+                  let str = "replaceTopSheet";
+                  const tmp2 = openConjureSharedProjectRemixSheetDefault;
+                  const tmp3 = remixProject;
+                  const tmp4 = guildId;
+                  if (1 === stack.length) {
+                    str = "stack";
+                  }
+                  let obj = { stackingBehavior: str, closeParentSheet: fn };
+                  if (null != atResult) {
+                    fn = () => {
+                      const obj = close(editProject[9]);
+                      return obj.hideActionSheet(atResult.key);
+                    };
+                  } else if (close != null) {
+                    fn = close.close;
+                  }
+                  tmp2(tmp3, tmp4, null, obj);
+                }
+        };
+        const Button = tmp3(tmp2[17]).Button;
+        intl = tmp3(tmp2[18]).intl;
+        tmp11 = closure_7(Button, obj4);
+      }
     }
+    let inlineCreator = fontScale <= 1.2 && null != tmp11;
     const items = [tmp9.footer, ];
-    const obj5 = { style: items, children: null };
-    const tmp17 = inlineCreator && tmp9.inline;
-    items[1] = tmp17;
+    let inline = inlineCreator;
+    const tmp14 = closure_8;
+    if (inlineCreator) {
+      inline = tmp9.inline;
+    }
+    const obj5 = { style: items, children: items1 };
+    items[1] = inline;
     const obj6 = { backgroundColor: tmp7 };
-    const items1 = [closure_7(tmp3(tmp2[22]).ConjureProfileGlow, obj6), , ];
+    items1 = [closure_7(tmp3(tmp2[22]).ConjureProfileGlow, obj6), , ];
     const items2 = [tmp9.creator, ];
     if (inlineCreator) {
       inlineCreator = tmp9.inlineCreator;
     }
-    const obj7 = { style: items2, children: tmp18Result };
+    const obj7 = { style: items2, children: tmp16Result };
     items2[1] = inlineCreator;
-    tmp18Result = null != creator;
-    if (tmp18Result) {
-      const obj8 = { creator, guildId, onClose: closeProfile, showDivider: false };
-      tmp18Result = tmp18(tmp(tmp2[23]), obj8);
+    tmp16Result = null != creator;
+    if (tmp16Result) {
+      const obj8 = { creator, isCopy: null != originalCreator, guildId, onClose: closeProfile, showDivider: false };
+      tmp16Result = tmp16(tmp(tmp2[23]), obj8);
     }
     items1[1] = closure_7(View, obj7);
-    if (null != tmp11) {
-      if (null != tmp13) {
-        const obj9 = { children: items3 };
-        items3 = [tmp11, tmp13];
-        tmp15Result = tmp15(tmp3(tmp2[24]).TwinButtons, obj9);
-      }
-      items1[2] = tmp15Result;
-      obj5.children = items1;
-      return closure_8(View, obj5);
-    }
-    tmp15Result = tmp11;
-    if (tmp11 == null) {
-      tmp15Result = tmp13;
-    }
+    items1[2] = tmp11;
+    return tmp14(View, obj5);
   }
 };

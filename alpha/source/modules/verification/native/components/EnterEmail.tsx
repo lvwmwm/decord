@@ -1,10 +1,10 @@
-// Module ID: 7519
-// Function ID: 7520
+// Module ID: 7520
+// Function ID: 7521
 // Name: EnterEmail
-// Dependencies: [5, 32, 19, 17, 1392, 7049, 1071, 21, 5398, 575, 1509, 504, 1091, 7520, 1259, 5925, 1114, 7134, 5939, 2]
+// Dependencies: [5, 32, 19, 17, 1392, 7050, 1071, 21, 5398, 575, 1509, 504, 1091, 7521, 1259, 5926, 1114, 7135, 5940, 2]
 // Exports: default
 
-// Module 7519 (EnterEmail)
+// Module 7520 (EnterEmail)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -12,7 +12,7 @@ import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1392 */;
-import ChangeEmailStore from "ChangeEmailStore" /* 7049 */;
+import ChangeEmailStore from "ChangeEmailStore" /* 7050 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

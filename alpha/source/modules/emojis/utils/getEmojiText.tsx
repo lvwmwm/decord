@@ -1,10 +1,10 @@
-// Module ID: 13862
-// Function ID: 13863
+// Module ID: 13930
+// Function ID: 13931
 // Name: getEmojiText
 // Dependencies: [2]
 // Exports: default
 
-// Module 13862 (getEmojiText)
+// Module 13930 (getEmojiText)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/emojis/utils/getEmojiText.tsx");

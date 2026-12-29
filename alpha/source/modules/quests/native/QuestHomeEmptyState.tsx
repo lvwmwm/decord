@@ -1,19 +1,19 @@
-// Module ID: 17612
-// Function ID: 17613
+// Module ID: 17660
+// Function ID: 17661
 // Name: QuestHomeEmptyState
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 1114, 5916, 5547, 7790, 1383, 17613, 5952, 5925, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 1114, 5917, 5547, 7791, 1383, 17661, 5953, 5926, 2]
 // Exports: default
 
-// Module 17612 (QuestHomeEmptyState)
+// Module 17660 (QuestHomeEmptyState)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import useChatLayoutDefault from "useChatLayout" /* 5547 */;
-import useToken from "useToken" /* 5916 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
-import QuestHomeEmptyStateImage from "QuestHomeEmptyStateImage" /* 17613 */;
+import useToken from "useToken" /* 5917 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7791 */;
+import QuestHomeEmptyStateImage from "QuestHomeEmptyStateImage" /* 17661 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -28,7 +28,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp8;
-const LinearGradientDefault = tmp8(5952);
+const LinearGradientDefault = tmp8(5953);
 ({ View: c3, StyleSheet } = react_native);
 const VerticalGradient = Constants.VerticalGradient;
 ({ jsx: hasOwnProperty, Fragment: metroRequire, jsxs: metroImportDefault } = Fragment);

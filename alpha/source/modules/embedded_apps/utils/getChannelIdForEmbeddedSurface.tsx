@@ -1,10 +1,10 @@
-// Module ID: 5587
-// Function ID: 5588
+// Module ID: 5588
+// Function ID: 5589
 // Name: getChannelIdForEmbeddedSurface
 // Dependencies: [5581, 2]
 // Exports: default, getProxyTicketChannelId
 
-// Module 5587 (getChannelIdForEmbeddedSurface)
+// Module 5588 (getChannelIdForEmbeddedSurface)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import size from "module_2" /* 2 */;
 

@@ -1,7 +1,7 @@
 // Module ID: 8419
 // Function ID: 8420
 // Name: StageBlockedUsersActionSheet
-// Dependencies: [32, 19, 17, 5340, 6247, 6242, 21, 5398, 575, 504, 1114, 1189, 8420, 5925, 5834, 8421, 7790, 5939, 7818, 7608, 2]
+// Dependencies: [32, 19, 17, 5340, 6248, 6243, 21, 5398, 575, 504, 1114, 1189, 8420, 5926, 5835, 8421, 7791, 5940, 7819, 7609, 2]
 // Exports: default
 
 // Module 8419 (StageBlockedUsersActionSheet)
@@ -10,13 +10,13 @@ import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import StageChannelsConstants from "StageChannelsConstants" /* 6242 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import StageChannelsConstants from "StageChannelsConstants" /* 6243 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6247 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6248 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -81,7 +81,7 @@ function RestrictedUser(guildId) {
   const obj8 = { style: tmp.flex, children: items4 };
   const obj9 = { variant: "body-sm/medium", color: "mobile-text-heading-primary", children: str.toString() };
   str = participant.user;
-  const Text = tmp2(5925).Text;
+  const Text = tmp2(5926).Text;
   items4 = [closure_9(Text, obj9), ];
   const user2 = participant.user;
   let tmp9Result = !user2.hasUniqueUsername();
@@ -89,7 +89,7 @@ function RestrictedUser(guildId) {
   if (tmp9Result) {
     const obj10 = { variant: "body-sm/medium", color: "text-default", children: items5 };
     items5 = ["#", participant.user.discriminator];
-    tmp9Result = tmp9(tmp2(5925).Text, obj10);
+    tmp9Result = tmp9(tmp2(5926).Text, obj10);
   }
   items4[1] = tmp9Result;
   const items6 = [closure_10(View, obj8), ];
@@ -213,7 +213,7 @@ export default function StageBlockedUsersActionSheet(channel) {
     closure_2(nativeEvent.nativeEvent.layout.height);
   }, []);
   const obj3 = { bottom: true, style: tmp2.buttons, onLayout: callback, children: items };
-  const SafeAreaPaddingView = channel(7790).SafeAreaPaddingView;
+  const SafeAreaPaddingView = channel(7791).SafeAreaPaddingView;
   const obj4 = {
     text: intl.string(channel(1114).t.mbD50D),
     onPress: function handleJoin() {
@@ -222,7 +222,7 @@ export default function StageBlockedUsersActionSheet(channel) {
       obj.hideActionSheet(closure_8);
     }
   };
-  const Button = channel(5939).Button;
+  const Button = channel(5940).Button;
   intl = channel(1114).intl;
   items = [closure_9(Button, obj4), ];
   const obj5 = {
@@ -233,14 +233,14 @@ export default function StageBlockedUsersActionSheet(channel) {
       obj.hideActionSheet(closure_1_8);
     }
   };
-  const Button2 = channel(5939).Button;
+  const Button2 = channel(5940).Button;
   intl2 = channel(1114).intl;
   items[1] = closure_9(Button2, obj5);
   items1 = [];
   const tmp6 = closure_10(SafeAreaPaddingView, obj3);
   HermesBuiltin.arraySpread(items1, stageIgnoredUsers, HermesBuiltin.arraySpread(items1, stageBlockedUsers, 0));
   const obj6 = { scrollable: true, header: closure_9(StageBlockedUsersActionSheetHeader, { blockedUserCount: length, ignoredUserCount: length2 }), footer: tmp6, children: items3 };
-  const BottomSheet = channel(7818).BottomSheet;
+  const BottomSheet = channel(7819).BottomSheet;
   const obj7 = {
     inActionSheet: true,
     contentContainerStyle: tmp2.container,
@@ -254,7 +254,7 @@ export default function StageBlockedUsersActionSheet(channel) {
       return 48;
     }
   };
-  const tmp8 = onAccept(7608);
+  const tmp8 = onAccept(7609);
   intl3 = channel(1114).intl;
   items2 = [items1.length];
   items3 = [closure_9(tmp8, obj7), ];

@@ -1,21 +1,21 @@
-// Module ID: 14802
-// Function ID: 14803
+// Module ID: 14861
+// Function ID: 14862
 // Name: FocusedControls
-// Dependencies: [19, 17, 1071, 21, 5398, 1189, 1662, 12076, 5951, 7790, 1503, 8279, 14803, 14807, 10130, 5908, 7834, 7861, 13524, 14811, 1259, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 1189, 1662, 12075, 5952, 7791, 1503, 8279, 14862, 14866, 10130, 5909, 7835, 7862, 13593, 14870, 1259, 2]
 
-// Module 14802 (FocusedControls)
+// Module 14861 (FocusedControls)
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5908 */;
-import timing_timing from "timing/timing" /* 5951 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5909 */;
+import timing_timing from "timing/timing" /* 5952 */;
 import inlineStyles from "inlineStyles" /* 8279 */;
 import RevealProvider from "RevealProvider" /* 10130 */;
-import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 12076 */;
-import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 14803 */;
-import GlobalStatusIndicator from "GlobalStatusIndicator" /* 14807 */;
+import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 12075 */;
+import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 14862 */;
+import GlobalStatusIndicator from "GlobalStatusIndicator" /* 14866 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -96,7 +96,7 @@ function FocusedControlsHeader(arg0) {
   const View = _modDef1662.View;
   rect = { top: !tmp9, left: isTouchingLeftScreenEdge, right: true, children: metroImportDefault(hasOwnProperty, obj3) };
   obj3 = { style: tmp.headerContainer, children: header };
-  SafeAreaPaddingView = tmp2(7790).SafeAreaPaddingView;
+  SafeAreaPaddingView = tmp2(7791).SafeAreaPaddingView;
   return metroImportDefault(View, obj2);
 }
 function FocusedControlsHeaderGradient() {
@@ -174,7 +174,7 @@ const memoResult = react.memo(function FocusedControlsRevamped(disableGradient) 
   const globalStatusIndicatorState = obj.useGlobalStatusIndicatorState();
   const obj2 = GlobalStatusIndicator;
   const globalStatusIndicatorHeightSharedValue = obj2.useGlobalStatusIndicatorHeightSharedValue(globalStatusIndicatorState);
-  const tmp6 = analyticsLocations(12076)();
+  const tmp6 = analyticsLocations(12075)();
   let reveal = react.useContext(RevealProvider.RevealContext).reveal;
   const obj3 = useIsScreenReaderEnabled;
   const isScreenReaderEnabled = obj3.useIsScreenReaderEnabled();
@@ -244,9 +244,9 @@ const memoResult = react.memo(function FocusedControlsRevamped(disableGradient) 
   FocusedControlsTsx5.__workletHash = 13660104452358;
   FocusedControlsTsx5.__initData = tmp16;
   const animatedStyle = useAnimatedStyle(FocusedControlsTsx5);
-  const tmp5Result = analyticsLocations(7834);
-  analyticsLocations = tmp5Result(tmp5(7861).FOCUSED_VOICE_CONTROLS).analyticsLocations;
-  dependencyMap = tmp5(13524)();
+  const tmp5Result = analyticsLocations(7835);
+  analyticsLocations = tmp5Result(tmp5(7862).FOCUSED_VOICE_CONTROLS).analyticsLocations;
+  dependencyMap = tmp5(13593)();
   const View = tmp5(1662).View;
   const tmp23 = closure_8;
   if (containerStyle == null) {
@@ -294,7 +294,7 @@ const memoResult = react.memo(function FocusedControlsRevamped(disableGradient) 
         reveal,
         children
       };
-      tmp28Result = tmp28(tmp5(14811), obj5);
+      tmp28Result = tmp28(tmp5(14870), obj5);
     }
   }
   items7[2] = tmp28Result;

@@ -1,9 +1,9 @@
-// Module ID: 12635
-// Function ID: 12636
+// Module ID: 12711
+// Function ID: 12712
 // Name: GuildChannelSubscriptions
 // Dependencies: [1460, 12, 2]
 
-// Module 12635 (GuildChannelSubscriptions)
+// Module 12711 (GuildChannelSubscriptions)
 import _modDef12 from "module_12" /* 12 */;
 import LRUCacheDefault from "LRUCache" /* 1460 */;
 import size from "module_2" /* 2 */;

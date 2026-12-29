@@ -1,10 +1,10 @@
-// Module ID: 16214
-// Function ID: 16215
+// Module ID: 16264
+// Function ID: 16265
 // Name: canKeepVoiceCallRunning
 // Dependencies: [17, 1071, 1634, 10064, 2]
 // Exports: default
 
-// Module 16214 (canKeepVoiceCallRunning)
+// Module 16264 (canKeepVoiceCallRunning)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;

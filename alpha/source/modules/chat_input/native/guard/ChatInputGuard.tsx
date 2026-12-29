@@ -1,17 +1,17 @@
-// Module ID: 13894
-// Function ID: 13895
+// Module ID: 13962
+// Function ID: 13963
 // Name: ChatInputGuard
-// Dependencies: [19, 17, 10141, 21, 5398, 575, 669, 9303, 13726, 13725, 10820, 1383, 13731, 7022, 8276, 10913, 10908, 5925, 5939, 6257, 9365, 2]
+// Dependencies: [19, 17, 10141, 21, 5398, 575, 669, 9303, 13794, 13793, 10820, 1383, 13799, 7023, 8276, 10913, 10908, 5926, 5940, 6258, 9365, 2]
 // Exports: ChatInputGuardContainer, default
 
-// Module 13894 (ChatInputGuard)
+// Module 13962 (ChatInputGuard)
 import nativeDefault from "native" /* 575 */;
 import Radius from "Radius" /* 669 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9303 */;
 import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10141 */;
-import getChatInputPositionStyleDefault from "getChatInputPositionStyle" /* 13725 */;
+import getChatInputPositionStyleDefault from "getChatInputPositionStyle" /* 13793 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -123,13 +123,13 @@ export default function ChatInputGuard(type) {
         tmp13Result = null;
         if (subtext2.length > 0) {
           const obj = { style: tmp3.subtext, variant: "body-xs/medium", color: "text-muted", children: subtext2 };
-          tmp13Result = tmp13(tmp14(5925).Text, obj);
+          tmp13Result = tmp13(tmp14(5926).Text, obj);
         }
       }
     }
     items1[1] = tmp13Result;
     let tmp16Result = tmp15;
-    const ButtonGroup = tmp14(6257).ButtonGroup;
+    const ButtonGroup = tmp14(6258).ButtonGroup;
     if (null != buttonSecondaryText) {
       tmp16Result = tmp15;
       if (null != buttonSecondaryOnPress) {
@@ -166,7 +166,7 @@ export function ChatInputGuardContainer(screenIndex) {
   const channelId = screenIndex.channelId;
   ({ onJumpToPresent, children } = screenIndex);
   const tmp3 = useIsUsingClientThemeDefault();
-  const obj = screenIndex(13726);
+  const obj = screenIndex(13794);
   const chatInputFloatingOverlayStyle = obj.useChatInputFloatingOverlayStyle();
   const tmp6 = closure_9(tmp3);
   const items = [screenIndex];
@@ -175,7 +175,7 @@ export function ChatInputGuardContainer(screenIndex) {
     closure_6(screenIndex, nativeEvent.nativeEvent.layout.height);
   }, items);
   items1 = [getChatInputPositionStyleDefault({ isCreatingThread: false }), chatInputFloatingOverlayStyle];
-  items2 = [closure_7(screenIndex(13726).ChatInputScrimGradient, {}), ];
+  items2 = [closure_7(screenIndex(13794).ChatInputScrimGradient, {}), ];
   let tmp10Result = null;
   const obj3 = { style: tmp6.container, children: items3 };
   const tmp4 = screenIndex;
@@ -197,7 +197,7 @@ export function ChatInputGuardContainer(screenIndex) {
     tmp10Result4 = null;
     if (null != channelId) {
       const obj6 = { channelId, screenIndex, onJumpToPresent };
-      tmp10Result4 = tmp10(tmp(13731), obj6);
+      tmp10Result4 = tmp10(tmp(13799), obj6);
     }
   }
   items3[2] = tmp10Result4;

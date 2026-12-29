@@ -1,9 +1,9 @@
-// Module ID: 13810
-// Function ID: 13811
+// Module ID: 13878
+// Function ID: 13879
 // Name: Autocomplete
-// Dependencies: [19, 17, 5262, 5340, 1392, 1071, 11530, 21, 5398, 575, 8423, 504, 5598, 1189, 9497, 7022, 7037, 1114, 8877, 6920, 6022, 5925, 6121, 13811, 11662, 7031, 11443, 12, 6915, 2161, 2162, 8393, 13812, 2]
+// Dependencies: [19, 17, 5262, 5340, 1392, 1071, 11529, 21, 5398, 575, 8423, 504, 5599, 1189, 9497, 7023, 7038, 1114, 8877, 6921, 6023, 5926, 6122, 13879, 11661, 7032, 11442, 12, 6916, 2161, 2162, 8393, 13880, 2]
 
-// Module 13810 (Autocomplete)
+// Module 13878 (Autocomplete)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -11,20 +11,20 @@ import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2161 */;
 import StringUtils from "StringUtils" /* 2162 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useChannelName from "useChannelName" /* 6022 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import TimestampUtils from "TimestampUtils" /* 6915 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
-import TableRow2 from "TableRow" /* 7022 */;
-import Pressables from "Pressables" /* 7031 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useChannelName from "useChannelName" /* 6023 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import TimestampUtils from "TimestampUtils" /* 6916 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6921 */;
+import TableRow2 from "TableRow" /* 7023 */;
+import Pressables from "Pressables" /* 7032 */;
 import _mod8423 from "module_8423" /* 8423 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8877 */;
-import StickerDefault from "Sticker" /* 11443 */;
-import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 11530 */;
-import StickersHooks from "StickersHooks" /* 11662 */;
-import ChannelAutocompleteEmojiUpsellDefault from "ChannelAutocompleteEmojiUpsell" /* 13811 */;
-import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13812 */;
+import StickerDefault from "Sticker" /* 11442 */;
+import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 11529 */;
+import StickersHooks from "StickersHooks" /* 11661 */;
+import ChannelAutocompleteEmojiUpsellDefault from "ChannelAutocompleteEmojiUpsell" /* 13879 */;
+import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13880 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -47,7 +47,7 @@ let obj7;
 let size;
 let size1;
 let tmp3;
-const TableRowTrailingText2 = tmp3(7037);
+const TableRowTrailingText2 = tmp3(7038);
 function AutocompleteLabel(text) {
   const obj = { style: closure_11().leading, text: text.text };
   return React4(_mod8423.FormRow.Label, obj);
@@ -101,7 +101,7 @@ const obj10 = {
       nick = stateFromStores;
     }
     if (nick == null) {
-      const obj3 = guildId(5598);
+      const obj3 = guildId(5599);
       nick = obj3.getName(user);
     }
     obj4 = { status, user, size: user(1189).AvatarSizes.SMALL, guildId, autoStatusCutout: true };
@@ -166,7 +166,7 @@ const obj10 = {
     obj3 = { style: items, text: "@" + name };
     if (showDescription) {
       const obj4 = { text: intl.string(intl2.t.HrUmDH) };
-      const TableRowTrailingText = tmp3(7037).TableRowTrailingText;
+      const TableRowTrailingText = tmp3(7038).TableRowTrailingText;
       intl = tmp3(1114).intl;
       tmp2Result = tmp2(TableRowTrailingText, obj4);
     }
@@ -307,7 +307,7 @@ const obj10 = {
       items = [, ];
       ({ gameIcon: arr[0], gameIconBackground: arr[1] } = tmp);
       obj4 = { uri: tmp4 };
-      tmp6Result = tmp6(tmp2(6121), obj3);
+      tmp6Result = tmp6(tmp2(6122), obj3);
       tmp8 = tmp6;
     }
     const obj5 = { onPress, accessibilityRole: "menuitem", leading: tmp6Result, label: tmp8(AutocompleteLabel, obj6), trailing: tmp8(GamePlatformBadgeRowDefault, obj7) };
@@ -330,8 +330,8 @@ const obj10 = {
     if (null != result) {
       const obj2 = { onPress, accessibilityRole: "menuitem", label: React4(AutocompleteLabel, obj3), trailing: React4(TableRowTrailingText, obj4) };
       obj3 = { text: result.formatted };
-      const TableRow = tmp(7022).TableRow;
-      TableRowTrailingText = tmp(7037).TableRowTrailingText;
+      const TableRow = tmp(7023).TableRow;
+      TableRowTrailingText = tmp(7038).TableRowTrailingText;
       if (str == null) {
         str = "";
       }

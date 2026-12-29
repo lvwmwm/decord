@@ -1,9 +1,9 @@
-// Module ID: 8005
-// Function ID: 8006
+// Module ID: 8006
+// Function ID: 8007
 // Name: noopFrameLaunchTiming
 // Dependencies: [2]
 
-// Module 8005 (noopFrameLaunchTiming)
+// Module 8006 (noopFrameLaunchTiming)
 import size from "module_2" /* 2 */;
 
 const obj = {

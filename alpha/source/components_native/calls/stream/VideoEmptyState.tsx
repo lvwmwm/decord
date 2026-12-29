@@ -1,16 +1,16 @@
-// Module ID: 14686
-// Function ID: 14687
+// Module ID: 14750
+// Function ID: 14751
 // Name: VideoEmptyState
-// Dependencies: [19, 17, 5250, 1071, 21, 5398, 575, 14687, 1189, 1114, 5811, 504, 5934, 12519, 5987, 5925, 5939, 2]
+// Dependencies: [19, 17, 5250, 1071, 21, 5398, 575, 14751, 1189, 1114, 5812, 504, 5935, 12595, 5988, 5926, 5940, 2]
 // Exports: default
 
-// Module 14686 (VideoEmptyState)
+// Module 14750 (VideoEmptyState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import useMountEffectDefault from "useMountEffect" /* 5934 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;
-import StreamActionCreators from "StreamActionCreators" /* 12519 */;
+import useMountEffectDefault from "useMountEffect" /* 5935 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5988 */;
+import StreamActionCreators from "StreamActionCreators" /* 12595 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import Fragment from "Fragment" /* 21 */;
@@ -68,7 +68,7 @@ export default function VideoEmptyState(style) {
     const tmp8 = closure_7;
     const tmp9 = closure_6;
     if (!removeSplashImage) {
-      let obj2 = { style: tmp2.placeholderImage, children: closure_5(stream(14687).CouchSpotIllustration, { accessible: false, width: "100%", height: "100%" }) };
+      let obj2 = { style: tmp2.placeholderImage, children: closure_5(stream(14751).CouchSpotIllustration, { accessible: false, width: "100%", height: "100%" }) };
       tmp10 = closure_5(View, obj2);
     }
     const obj3 = { children: items };
@@ -87,13 +87,13 @@ export default function VideoEmptyState(style) {
     tmp8Result = null;
   }
   if (null != avError) {
-    const obj6 = stream(5811);
+    const obj6 = stream(5812);
     errorCode = obj6.getErrorInfo(avError).errorCode;
   } else {
     errorCode = null;
     if (type === obj.STREAM_FAILED) {
-      const obj5 = stream(5811);
-      errorCode = obj5.getErrorInfo(stream(5811).AVError.STREAM_FAILED_TO_START).errorCode;
+      const obj5 = stream(5812);
+      errorCode = obj5.getErrorInfo(stream(5812).AVError.STREAM_FAILED_TO_START).errorCode;
     }
   }
   const items1 = [ChannelStore];
@@ -121,7 +121,7 @@ export default function VideoEmptyState(style) {
   const tmp26 = closure_7;
   if (tmp29) {
     const obj9 = { variant: "body-sm/semibold", color: "text-muted", selectable: true, children: intl3.formatToPlainString(stream(1114).t.ejOT95, obj10) };
-    const Text = tmp23(5925).Text;
+    const Text = tmp23(5926).Text;
     intl3 = tmp23(1114).intl;
     obj10 = { errorCode };
     tmp29 = closure_5(Text, obj9);
@@ -143,7 +143,7 @@ export default function VideoEmptyState(style) {
           stopStream(obj.encodeStreamKey(stream));
         }
     };
-    Button = tmp23(5939).Button;
+    Button = tmp23(5940).Button;
     intl4 = tmp23(1114).intl;
     tmp31 = closure_5(tmp27, obj11);
   }

@@ -1,7 +1,7 @@
 // Module ID: 11158
 // Function ID: 11159
 // Name: ConjureProjectServer
-// Dependencies: [19, 5262, 5552, 21, 504, 5554, 7113, 1114, 4499, 7022, 11159, 2]
+// Dependencies: [19, 5262, 5552, 21, 504, 5554, 7114, 1114, 4499, 7023, 11159, 2]
 // Exports: default
 
 // Module 11158 (ConjureProjectServer)
@@ -52,7 +52,7 @@ export default function ConjureProjectServer(projectId) {
       tmp9Result = null;
       if ("guild" === stateFromStores.install_scope) {
         const obj4 = { title: intl3.string(stateFromStores(4499).n431L5), description: formatToPlainString(prop, obj5), hasIcons: false, children: null };
-        const TableRowGroup = tmp(7113).TableRowGroup;
+        const TableRowGroup = tmp(7114).TableRowGroup;
         intl3 = tmp(1114).intl;
         const intl4 = tmp(1114).intl;
         formatToPlainString = intl4.formatToPlainString;
@@ -70,7 +70,7 @@ export default function ConjureProjectServer(projectId) {
                   return openConjureUnpublishUserAppAlertDefault(stateFromStores);
                 }
         });
-        const TableRow = tmp(7022).TableRow;
+        const TableRow = tmp(7023).TableRow;
         intl2 = tmp(1114).intl;
         tmp9Result = tmp9(TableRowGroup, obj4);
       }

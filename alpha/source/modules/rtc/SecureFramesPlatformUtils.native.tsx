@@ -1,18 +1,18 @@
 // Module ID: 9550
 // Function ID: 9551
 // Name: SecureFramesPlatformUtils
-// Dependencies: [5250, 5594, 9547, 1071, 5973, 9551, 2128, 5834, 9560, 1114, 5833, 1189, 7902, 9563, 2]
+// Dependencies: [5250, 5595, 9547, 1071, 5974, 9551, 2128, 5835, 9560, 1114, 5834, 1189, 7903, 9563, 2]
 
 // Module 9550 (SecureFramesPlatformUtils)
 import intl3 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import safeTransitionToDefault from "safeTransitionTo" /* 7902 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import safeTransitionToDefault from "safeTransitionTo" /* 7903 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import SecureFramesConstants from "SecureFramesConstants" /* 9547 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

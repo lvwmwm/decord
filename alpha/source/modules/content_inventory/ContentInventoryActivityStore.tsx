@@ -1,21 +1,21 @@
-// Module ID: 16107
-// Function ID: 16108
+// Module ID: 16157
+// Function ID: 16158
 // Name: ContentInventoryActivityStore
-// Dependencies: [5250, 5786, 5590, 9179, 8883, 8887, 9201, 5787, 9006, 9005, 12, 504, 572, 2]
+// Dependencies: [5250, 5787, 5591, 9179, 8883, 8887, 9201, 5788, 9006, 9005, 12, 504, 572, 2]
 
-// Module 16107 (ContentInventoryActivityStore)
+// Module 16157 (ContentInventoryActivityStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ActivityTypes from "ActivityTypes" /* 5787 */;
+import ActivityTypes from "ActivityTypes" /* 5788 */;
 import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8883 */;
 import utils from "utils" /* 8887 */;
 import matchUtils from "matchUtils" /* 9005 */;
 import ContentInventoryTypes from "ContentInventoryTypes" /* 9006 */;
 import ContentInventoryAuthorType from "ContentInventoryAuthorType" /* 9201 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import ContentInventoryStore from "ContentInventoryStore" /* 9179 */;
 import size from "module_2" /* 2 */;
 
@@ -46,7 +46,7 @@ function getMatchingActivity(author_type) {
             }
             return result;
           }
-          let tmp4 = type.type !== tmp(5787).ActivityTypes.LISTENING;
+          let tmp4 = type.type !== tmp(5788).ActivityTypes.LISTENING;
           if (!tmp4) {
             const tmpResult5 = ContentInventoryTypes;
             tmp4 = !tmpResult5.isListenedSessionEntry(author_type);

@@ -1,10 +1,10 @@
-// Module ID: 20674
-// Function ID: 20675
+// Module ID: 20697
+// Function ID: 20698
 // Name: useIsInRestrictedHours
 // Dependencies: [1392, 8519, 504, 2]
 // Exports: default
 
-// Module 20674 (useIsInRestrictedHours)
+// Module 20697 (useIsInRestrictedHours)
 import get_initialized from "get initialized" /* 504 */;
 import UserStore from "UserStore" /* 1392 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8519 */;

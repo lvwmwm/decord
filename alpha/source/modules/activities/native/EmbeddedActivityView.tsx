@@ -1,17 +1,17 @@
-// Module ID: 14741
-// Function ID: 14742
+// Module ID: 14804
+// Function ID: 14805
 // Name: EmbeddedActivityView
-// Dependencies: [109, 32, 19, 17, 5249, 2153, 1368, 11198, 21, 5398, 14739, 1503, 572, 14742, 14743, 14746, 14771, 13525, 504, 14786, 10114, 14103, 5969, 14787, 2]
+// Dependencies: [109, 32, 19, 17, 5249, 2153, 1368, 11198, 21, 5398, 14802, 1503, 572, 14805, 14806, 14809, 14830, 13594, 504, 14845, 10114, 14171, 5970, 14846, 2]
 
-// Module 14741 (EmbeddedActivityView)
+// Module 14804 (EmbeddedActivityView)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApplicationConstants from "ApplicationConstants" /* 1368 */;
 import Constants from "Constants" /* 2153 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5969 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5970 */;
 import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 10114 */;
 import Constants2 from "Constants" /* 11198 */;
-import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 14742 */;
-import activityWebViewController from "activityWebViewController" /* 14746 */;
+import doesOrientationMatchLockStateDefault from "doesOrientationMatchLockState" /* 14805 */;
+import activityWebViewController from "activityWebViewController" /* 14809 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -124,7 +124,7 @@ function EmbeddedActivityWebView(applicationId) {
     return obj.getOrCreateActivityWebViewController(applicationId);
   }), 1)[0]);
   let obj = { iframeId, shellBridgeSecret, deepLinkQueryParams, applicationId };
-  const BaseEmbeddedAppWebView = applicationId(14771).BaseEmbeddedAppWebView;
+  const BaseEmbeddedAppWebView = applicationId(14830).BaseEmbeddedAppWebView;
   const merged1 = Object.assign(merged);
   return closure_13(BaseEmbeddedAppWebView, obj);
 }

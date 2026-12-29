@@ -1,14 +1,14 @@
-// Module ID: 14031
-// Function ID: 14032
+// Module ID: 14099
+// Function ID: 14100
 // Name: BoostTier1Icon
-// Dependencies: [19, 21, 575, 6120, 14032, 2]
+// Dependencies: [19, 21, 575, 6121, 14100, 2]
 // Exports: BoostTier1Icon
 
-// Module 14031 (BoostTier1Icon)
+// Module 14099 (BoostTier1Icon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6120 */;
-import AssetRegistry from "AssetRegistry" /* 14032 */;
+import BaseIconImage2 from "BaseIconImage" /* 6121 */;
+import AssetRegistry from "AssetRegistry" /* 14100 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,15 +1,15 @@
-// Module ID: 19561
-// Function ID: 19562
+// Module ID: 19591
+// Function ID: 19592
 // Name: showConjureMoveProjectSheet
-// Dependencies: [5, 19, 17, 21, 5398, 575, 19562, 19564, 1114, 4499, 5834, 6116, 7876, 11334, 7034, 11262, 6873, 7817, 5925, 19565, 7113, 7022, 11333, 5939, 2]
+// Dependencies: [5, 19, 17, 21, 5398, 575, 19592, 19594, 1114, 4499, 5835, 6117, 7877, 11333, 7035, 11261, 6874, 7818, 5926, 19595, 7114, 7023, 11332, 5940, 2]
 // Exports: default
 
-// Module 19561 (showConjureMoveProjectSheet)
+// Module 19591 (showConjureMoveProjectSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5834 */;
-import UserIcon from "UserIcon" /* 11262 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11333 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
+import UserIcon from "UserIcon" /* 11261 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11332 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -241,7 +241,7 @@ function ConjureMoveProjectSheet(onMakeCopy) {
             }
         };
         obj4 = { IconComponent: UserIcon.UserIcon };
-        TableRowIcon = tmp(7034).TableRowIcon;
+        TableRowIcon = tmp(7035).TableRowIcon;
         tmp7 = obj3;
       }
       showActionSheet(obj);

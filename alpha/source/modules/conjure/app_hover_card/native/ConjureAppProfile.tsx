@@ -1,18 +1,18 @@
-// Module ID: 12840
-// Function ID: 12841
+// Module ID: 12916
+// Function ID: 12917
 // Name: ConjureAppProfile
-// Dependencies: [19, 17, 21, 575, 5398, 6121, 7823, 12252, 5924, 5925, 12841, 2]
+// Dependencies: [19, 17, 21, 575, 5398, 6122, 7824, 12330, 5925, 5926, 12917, 2]
 // Exports: default
 
-// Module 12840 (ConjureAppProfile)
+// Module 12916 (ConjureAppProfile)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7823 */;
-import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 12252 */;
-import ConjureSharedProjectTypeTagsDefault from "ConjureSharedProjectTypeTags" /* 12841 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7824 */;
+import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 12330 */;
+import ConjureSharedProjectTypeTagsDefault from "ConjureSharedProjectTypeTags" /* 12917 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -56,6 +56,7 @@ export default function ConjureAppProfile(arg0) {
   let obj7;
   let onClose;
   let onCoverError;
+  let originalCreator;
   let tmp12;
   let types;
   ({ application, coverURL, hasFullDescription } = arg0);
@@ -63,7 +64,7 @@ export default function ConjureAppProfile(arg0) {
   if (hasFullDescription === undefined) {
     hasFullDescription = false;
   }
-  ({ actions, footer } = arg0);
+  ({ originalCreator, actions, footer } = arg0);
   const tmp = closure_7();
   let str2;
   if (application.description != null) {
@@ -98,7 +99,7 @@ export default function ConjureAppProfile(arg0) {
   const obj10 = { variant: "heading-lg/medium", color: "text-strong", lineClamp: 1, style: tmp.name, children: application.name };
   items4[0] = React3(Text_Text.Heading, obj10);
   items4[1] = React3(ConjureSharedProjectTypeTagsDefault, { types });
-  items5 = [hasOwnProperty(View, obj9), ];
+  items5 = [hasOwnProperty(View, obj9), , ];
   let tmp10Result = null;
   const tmp10 = React3;
   if ("" !== str2) {
@@ -108,6 +109,7 @@ export default function ConjureAppProfile(arg0) {
   }
   const obj12 = { children: items1 };
   items5[1] = tmp10Result;
+  items5[2] = originalCreator;
   items3[1] = hasOwnProperty(Stack, obj8);
   items3[2] = actions;
   items1[1] = hasOwnProperty(View, obj5);

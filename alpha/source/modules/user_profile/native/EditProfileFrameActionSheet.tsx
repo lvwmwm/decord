@@ -1,19 +1,19 @@
-// Module ID: 17177
-// Function ID: 17178
+// Module ID: 17225
+// Function ID: 17226
 // Name: EditProfileFrameActionSheet
-// Dependencies: [32, 19, 17, 8541, 8532, 1071, 21, 5398, 575, 9001, 8912, 7834, 7861, 1259, 8905, 8909, 7818, 7817, 1114, 8921, 8913, 504, 17178, 15307, 8910, 8998, 17179, 15312, 15313, 8922, 10667, 5952, 2]
+// Dependencies: [32, 19, 17, 8541, 8532, 1071, 21, 5398, 575, 9001, 8912, 7835, 7862, 1259, 8905, 8909, 7819, 7818, 1114, 8921, 8913, 504, 17226, 15361, 8910, 8998, 17227, 15366, 15367, 8922, 10667, 5953, 2]
 // Exports: default
 
-// Module 17177 (EditProfileFrameActionSheet)
+// Module 17225 (EditProfileFrameActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import ProfileFrameRecord from "ProfileFrameRecord" /* 8532 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8905 */;
 import useShopProductItems from "useShopProductItems" /* 8909 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8998 */;
-import EditProfileFrameSection from "EditProfileFrameSection" /* 17179 */;
+import EditProfileFrameSection from "EditProfileFrameSection" /* 17227 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -162,7 +162,7 @@ function ProfileFrameSectionPreview(arg0) {
   items1 = [closure_9(purchase(10667), { user, guildId, profileFrame: memo, maxWidth: 280 }), ];
   const obj2 = { style: tmp.previewGradient, start: { x: 0, y: 0.6 }, end: { x: 0, y: 1 }, colors: items2 };
   items2 = [, ];
-  const tmp4 = purchase(5952);
+  const tmp4 = purchase(5953);
   items2[0] = "" + tmp.previewGradient.color + "00";
   items2[1] = tmp.previewGradient.color;
   items1[1] = closure_9(tmp4, obj2);

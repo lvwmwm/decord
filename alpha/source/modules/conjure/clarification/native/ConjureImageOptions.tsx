@@ -1,17 +1,17 @@
-// Module ID: 19797
-// Function ID: 19798
+// Module ID: 19835
+// Function ID: 19836
 // Name: ConjureImageOptions
-// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 11191, 6971, 5925, 1114, 4499, 6121, 5432, 7024, 7041, 7115, 19795, 8276, 6141, 11292, 9069, 11187, 9106, 19798, 5939, 11150, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 11191, 6972, 5926, 1114, 4499, 6122, 5432, 7025, 7042, 7116, 19833, 8276, 6142, 11291, 9069, 11187, 9106, 19542, 5940, 11150, 2]
 // Exports: default
 
-// Module 19797 (ConjureImageOptions)
+// Module 19835 (ConjureImageOptions)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import react_native from "react-native" /* 5432 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import openMediaModal from "openMediaModal" /* 9106 */;
 import useConjureAttachmentImage from "useConjureAttachmentImage" /* 11191 */;
-import ConjureImageOptions2 from "ConjureImageOptions" /* 19795 */;
+import ConjureImageOptions2 from "ConjureImageOptions" /* 19833 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -65,10 +65,10 @@ function ImageOptionPicture(onMeasured) {
   if (gone) {
     const obj3 = { style: tmp.broken, children: items1 };
     const obj4 = { size: "md", color: nativeDefault.colors.ICON_MUTED };
-    const ImageWarningIcon = tmp2(6971).ImageWarningIcon;
+    const ImageWarningIcon = tmp2(6972).ImageWarningIcon;
     items1 = [metroImportAll(ImageWarningIcon, obj4), ];
     const obj5 = { variant: "body-xs/medium", color: "text-muted", style: tmp.brokenText, children: intl.string(_modDef4499.lhgD88) };
-    const Text = tmp2(5925).Text;
+    const Text = tmp2(5926).Text;
     intl = tmp2(1114).intl;
     items1[1] = metroImportAll(Text, obj5);
     obj2.children = React4(metroImportDefault, obj3);
@@ -185,7 +185,7 @@ function ImageOptionTile(option) {
     children: items4
   };
   tmp11 = disabled;
-  const Card = tmp2(7024).Card;
+  const Card = tmp2(7025).Card;
   if (disabled) {
     tmp11 = null == option.image;
   }
@@ -222,10 +222,10 @@ function ImageOptionTile(option) {
     const obj13 = { style: tmp.indicator, children: tmp13Result };
     if (multi) {
       const obj14 = { checked: selected };
-      tmp13Result = tmp13(tmp2(7041).FormCheckbox, obj14);
+      tmp13Result = tmp13(tmp2(7042).FormCheckbox, obj14);
     } else {
       const obj15 = { selected };
-      tmp13Result = tmp13(tmp2(7115).FormRadio, obj15);
+      tmp13Result = tmp13(tmp2(7116).FormRadio, obj15);
     }
     tmp13Result3 = tmp13(tmp9, obj13);
   } else {
@@ -234,7 +234,7 @@ function ImageOptionTile(option) {
   items3[1] = tmp13Result3;
   items4 = [React4(metroImportDefault, obj10), ];
   const obj16 = { variant: "body-xs/normal", color: "text-muted", lineClamp: 1, style: tmp.caption, children: tmp2Result.imageOptionCaption(option) };
-  const Text = tmp2(5925).Text;
+  const Text = tmp2(5926).Text;
   tmp2Result = ConjureImageOptions2;
   items4[1] = tmp13(Text, obj16);
   items5 = [React4(Card, obj6), ];
@@ -249,9 +249,9 @@ function ImageOptionTile(option) {
       const obj18 = { top: frameHeight - nativeDefault.space.PX_32 };
       IconButton = tmp2(8276).IconButton;
       if (null != onRemove) {
-        MaximizeIcon = tmp2(6141).TrashIcon;
+        MaximizeIcon = tmp2(6142).TrashIcon;
       } else {
-        MaximizeIcon = tmp2(11292).MaximizeIcon;
+        MaximizeIcon = tmp2(11291).MaximizeIcon;
       }
       obj19 = { icon: tmp13(MaximizeIcon, { size: "xs" }), size: "sm", variant: "secondary-overlay", onPress: onRemove, accessibilityLabel: intl4.formatToPlainString(_modDef4499.JGjZMs, obj20) };
       if (null == onRemove) {

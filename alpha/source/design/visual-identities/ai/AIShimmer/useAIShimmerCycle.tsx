@@ -1,11 +1,11 @@
-// Module ID: 15951
-// Function ID: 15952
+// Module ID: 16003
+// Function ID: 16004
 // Name: useAIShimmerCycle
-// Dependencies: [32, 19, 15950, 2]
+// Dependencies: [32, 19, 16002, 2]
 // Exports: linesFromKey, linesKeyFor, useAIShimmerCycle
 
-// Module 15951 (useAIShimmerCycle)
-import waveTransition from "waveTransition" /* 15950 */;
+// Module 16003 (useAIShimmerCycle)
+import waveTransition from "waveTransition" /* 16002 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

@@ -1,25 +1,25 @@
-// Module ID: 12087
-// Function ID: 12088
+// Module ID: 12086
+// Function ID: 12087
 // Name: NewChannelFollower
-// Dependencies: [32, 19, 17, 5253, 5250, 5329, 5262, 5330, 6262, 1071, 21, 5398, 575, 8912, 6214, 504, 6022, 5934, 5405, 12088, 12089, 7818, 7161, 6121, 6873, 1189, 6920, 5925, 1114, 5924, 7113, 7022, 5834, 9375, 2128, 12090, 8423, 6257, 5939, 12091, 7823, 2]
+// Dependencies: [32, 19, 17, 5253, 5250, 5329, 5262, 5330, 6263, 1071, 21, 5398, 575, 8912, 6215, 504, 6023, 5935, 5405, 12087, 12088, 7819, 7162, 6122, 6874, 1189, 6921, 5926, 1114, 5925, 7114, 7023, 5835, 9375, 2128, 12089, 8423, 6258, 5940, 12090, 7824, 2]
 // Exports: default
 
-// Module 12087 (NewChannelFollower)
+// Module 12086 (NewChannelFollower)
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import GuildChannelStore2 from "GuildChannelStore" /* 5329 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import openChannelPickerDefault from "openChannelPicker" /* 12090 */;
-import ChannelFollowerActionCreatorsDefault from "ChannelFollowerActionCreators" /* 12091 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import openChannelPickerDefault from "openChannelPicker" /* 12089 */;
+import ChannelFollowerActionCreatorsDefault from "ChannelFollowerActionCreators" /* 12090 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import SortedGuildStore from "SortedGuildStore" /* 6262 */;
+import SortedGuildStore from "SortedGuildStore" /* 6263 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

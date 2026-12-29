@@ -1,10 +1,10 @@
-// Module ID: 20761
-// Function ID: 20762
+// Module ID: 20784
+// Function ID: 20785
 // Name: trackVoiceFeedback
-// Dependencies: [109, 5, 2140, 5729, 1259, 5759, 2]
+// Dependencies: [109, 5, 2140, 5730, 1259, 5760, 2]
 // Exports: default
 
-// Module 20761 (trackVoiceFeedback)
+// Module 20784 (trackVoiceFeedback)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
@@ -95,7 +95,7 @@ let obj = function _trackVoiceFeedback() {
             closure_21 = undefined;
             feedback = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === feedback) {
           if (arg0 === 1) {

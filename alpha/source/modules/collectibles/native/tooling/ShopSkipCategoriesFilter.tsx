@@ -1,10 +1,10 @@
-// Module ID: 18384
-// Function ID: 18385
+// Module ID: 18398
+// Function ID: 18399
 // Name: ShopSkipCategoriesFilter
-// Dependencies: [19, 17, 8525, 21, 5398, 575, 504, 5924, 5925, 8524, 2]
+// Dependencies: [19, 17, 8525, 21, 5398, 575, 504, 5925, 5926, 8524, 2]
 // Exports: ShopSkipCategoriesFilter
 
-// Module 18384 (ShopSkipCategoriesFilter)
+// Module 18398 (ShopSkipCategoriesFilter)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8524 */;
 import react from "react" /* 19 */;
@@ -46,10 +46,10 @@ export function ShopSkipCategoriesFilter() {
   const items = [CollectiblesCategoryStore];
   stateFromStores = obj.useStateFromStores(items, () => skipNumCategories.skipNumCategories);
   const obj2 = { style: tmp.container, children: closure_6(Stack, obj7) };
-  Stack = stateFromStores(5924).Stack;
+  Stack = stateFromStores(5925).Stack;
   const items1 = [, ];
   const obj3 = { variant: "body-md/normal", style: tmp.label, children: "Hide first # of categories" };
-  items1[0] = closure_5(stateFromStores(5925).Text, obj3);
+  items1[0] = closure_5(stateFromStores(5926).Text, obj3);
   const items2 = [tmp.stepperButton, ];
   const obj4 = { style: tmp.stepperContainer, children: items3 };
   const tmp11 = stateFromStores <= 0 && tmp.stepperButtonDisabled;
@@ -64,11 +64,11 @@ export function ShopSkipCategoriesFilter() {
       }
     },
     disabled: stateFromStores <= 0,
-    children: closure_5(stateFromStores(5925).Text, { variant: "body-lg/semibold", children: "\u2212" })
+    children: closure_5(stateFromStores(5926).Text, { variant: "body-lg/semibold", children: "\u2212" })
   };
   items3[0] = closure_5(closure_3, obj5);
   const obj6 = { variant: "body-md/semibold", style: tmp.valueText, children: stateFromStores };
-  items3[1] = closure_5(stateFromStores(5925).Text, obj6);
+  items3[1] = closure_5(stateFromStores(5926).Text, obj6);
   const items4 = [tmp.stepperButton, ];
   obj7 = { spacing: 8, children: items1 };
   const tmp12 = stateFromStores >= 100 && tmp.stepperButtonDisabled;
@@ -82,7 +82,7 @@ export function ShopSkipCategoriesFilter() {
       }
     },
     disabled: stateFromStores >= 100,
-    children: closure_5(stateFromStores(5925).Text, { variant: "body-lg/semibold", children: "+" })
+    children: closure_5(stateFromStores(5926).Text, { variant: "body-lg/semibold", children: "+" })
   };
   items3[2] = closure_5(closure_3, obj8);
   items1[1] = closure_6(closure_2, obj4);

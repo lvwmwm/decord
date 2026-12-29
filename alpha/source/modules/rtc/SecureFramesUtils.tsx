@@ -1,7 +1,7 @@
 // Module ID: 9546
 // Function ID: 9547
 // Name: SecureFramesUtils
-// Dependencies: [32, 5, 502, 2140, 5594, 5982, 1392, 5616, 9547, 1071, 2198, 9548, 9549, 9531, 9550, 1114, 5598, 2178, 1088, 38, 206, 1289, 1245, 5832, 6021, 2]
+// Dependencies: [32, 5, 502, 2140, 5595, 5983, 1392, 5617, 9547, 1071, 2198, 9548, 9549, 9531, 9550, 1114, 5599, 2178, 1088, 38, 206, 1289, 1245, 5833, 6022, 2]
 // Exports: addVerification, deletePersistentVerification, deleteUserPersistentVerifications, deleteVerification, ensureCurrentUserPublicKey, getSecureFramesHelpdeskArticle, getSecureFramesPersistentCodesHelpdeskArticle, getSecureFramesUserVerifiedTimestamp, getSecureFramesVerifiedDevicesHelpdeskArticle, getUserVerificationDeeplink, getUserVerificationFooterText, getUserVerifyStateText, isCurrentUserPublicKeyMatch, showSecureFramesKeyInconsistentAlert, validateSecureFramesKeyConsistent
 
 // Module 9546 (SecureFramesUtils)
@@ -11,9 +11,9 @@ import DurationsDefault from "Durations" /* 1088 */;
 import intl15 from "intl" /* 1114 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
 import _mod9531 from "module_9531" /* 9531 */;
 import SecureFramesActionCreatorsDefault from "SecureFramesActionCreators" /* 9548 */;
 import SecureFramesTracking from "SecureFramesTracking" /* 9549 */;
@@ -22,10 +22,10 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5982 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5983 */;
 import UserStore from "UserStore" /* 1392 */;
-import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5616 */;
+import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5617 */;
 import SecureFramesConstants from "SecureFramesConstants" /* 9547 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

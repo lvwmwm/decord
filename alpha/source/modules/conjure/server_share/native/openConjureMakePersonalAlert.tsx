@@ -1,11 +1,11 @@
-// Module ID: 19816
-// Function ID: 19817
+// Module ID: 19853
+// Function ID: 19854
 // Name: openConjureMakePersonalAlert
-// Dependencies: [5, 19, 21, 19817, 5834, 6116, 5851, 1114, 4499, 5924, 19818, 5925, 5847, 2]
+// Dependencies: [5, 19, 21, 19854, 5835, 6117, 5852, 1114, 4499, 5925, 19855, 5926, 5848, 2]
 // Exports: default
 
-// Module 19816 (openConjureMakePersonalAlert)
-import useAlertStore from "useAlertStore" /* 5847 */;
+// Module 19853 (openConjureMakePersonalAlert)
+import useAlertStore from "useAlertStore" /* 5848 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -100,7 +100,7 @@ function ConjureMakePersonalAlert(project) {
     return obj(...arguments);
   };
   const tmp = obj;
-  const tmp3 = obj(19817)(project.project);
+  const tmp3 = obj(19854)(project.project);
   _require = tmp3;
   ({ keptChannels, error } = tmp3);
   const tmp4 = closure_4;
@@ -109,21 +109,21 @@ function ConjureMakePersonalAlert(project) {
   const AlertModal = require("AlertModal").AlertModal;
   intl = require("intl").intl;
   Stack = require("Stack/Stack").Stack;
-  items = [closure_4(obj(19818), { rows }), , ];
+  items = [closure_4(obj(19855), { rows }), , ];
   let tmp4Result = null;
   if (null != keptChannels) {
     let obj2 = { variant: "body-sm/normal", color: "text-muted", children: keptChannels };
-    tmp4Result = tmp4(tmp5(5925).Text, obj2);
+    tmp4Result = tmp4(tmp5(5926).Text, obj2);
   }
   items[1] = tmp4Result;
   let tmp4Result2 = null;
   if (null != error) {
     let obj3 = { variant: "body-sm/medium", color: "text-feedback-critical", accessibilityRole: "alert", children: error };
-    tmp4Result2 = tmp4(tmp5(5925).Text, obj3);
+    tmp4Result2 = tmp4(tmp5(5926).Text, obj3);
   }
   items[2] = tmp4Result2;
   let str = "primary";
-  const AlertActionButton = tmp5(5851).AlertActionButton;
+  const AlertActionButton = tmp5(5852).AlertActionButton;
   tmp9 = closure_6;
   if (destructive) {
     str = "destructive";
@@ -139,7 +139,7 @@ function ConjureMakePersonalAlert(project) {
   intl2 = tmp5(1114).intl;
   items1 = [tmp4(AlertActionButton, obj5), ];
   let obj6 = { variant: "secondary", text: intl3.string(tmp5(1114).t["ETE/oC"]) };
-  const AlertActionButton2 = tmp5(5851).AlertActionButton;
+  const AlertActionButton2 = tmp5(5852).AlertActionButton;
   intl3 = tmp5(1114).intl;
   items1[1] = tmp4(AlertActionButton2, obj6);
   return tmp4(AlertModal, obj);

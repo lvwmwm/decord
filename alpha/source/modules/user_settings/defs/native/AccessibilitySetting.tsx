@@ -1,26 +1,26 @@
-// Module ID: 17964
-// Function ID: 17965
+// Module ID: 17978
+// Function ID: 17979
 // Name: AccessibilitySetting
-// Dependencies: [32, 19, 1071, 5245, 21, 5234, 9917, 7038, 12315, 1114, 17965, 17967, 2]
+// Dependencies: [32, 19, 1071, 5245, 21, 5234, 9917, 7039, 12393, 1114, 17979, 17981, 2]
 
-// Module 17964 (AccessibilitySetting)
+// Module 17978 (AccessibilitySetting)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
 import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9917 */;
-import AccessibilityIcon from "AccessibilityIcon" /* 17965 */;
+import AccessibilityIcon from "AccessibilityIcon" /* 17979 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 12315 */;
+import SettingBuilders from "SettingBuilders" /* 12393 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let dependencyMap;
 
 let tmp;
-const Badge_Badge = tmp(7038);
+const Badge_Badge = tmp(7039);
 const UserSettingsSections = Constants.UserSettingsSections;
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;
 const jsx = Fragment.jsx;

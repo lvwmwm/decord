@@ -1,7 +1,7 @@
 // Module ID: 9074
 // Function ID: 9075
 // Name: UserProfilePreview
-// Dependencies: [32, 19, 17, 8902, 7887, 21, 5398, 575, 504, 9001, 9075, 9077, 9078, 8986, 8910, 9079, 9082, 8906, 9083, 9044, 5431, 9045, 9050, 9084, 9025, 9093, 15233, 15235, 15248, 15260, 9023, 2]
+// Dependencies: [32, 19, 17, 8902, 7888, 21, 5398, 575, 504, 9001, 9075, 9077, 9078, 8986, 8910, 9079, 9082, 8906, 9083, 9044, 5431, 9045, 9050, 9084, 9025, 9093, 15287, 15289, 15302, 15314, 9023, 2]
 // Exports: default
 
 // Module 9074 (UserProfilePreview)
@@ -11,7 +11,7 @@ import scaleProfileFrameDefault from "scaleProfileFrame" /* 9044 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8902 */;
-import Constants from "Constants" /* 7887 */;
+import Constants from "Constants" /* 7888 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -288,7 +288,7 @@ export default function UserProfilePreview(compact) {
   items7 = [, , ];
   ({ profileContentWrapper: arr9[0], profileContent: arr9[1] } = tmp9);
   let tmp41 = !tmp31Result5;
-  const tmp4Result9 = isPremiumTryItOut(15233);
+  const tmp4Result9 = isPremiumTryItOut(15287);
   if (!tmp31Result5) {
     tmp41 = { paddingTop };
     const obj15 = { paddingTop };
@@ -297,11 +297,11 @@ export default function UserProfilePreview(compact) {
   if (tmp31Result5) {
     const obj16 = { customStatusActivity, themeType: constants.PREVIEW, hasCustomProfileTheme: null != primaryColor, style: null, emojiOnlyStyle: null };
     ({ customStatusBubble: obj18.style, emojiOnlyCustomStatusBubble: obj18.emojiOnlyStyle } = tmp9);
-    tmp31Result5 = tmp31(tmp4(15235), obj16);
+    tmp31Result5 = tmp31(tmp4(15289), obj16);
   }
   items8 = [tmp31Result5, , ];
   const obj17 = { user, themeType: constants.PREVIEW, displayName, pronouns: tmp46, badges: items1, badgeContainerBackground: containerBackground, showBadgeToastOnPress: false, pendingDisplayNameStyles, primaryGuildOverride: tmp48, guildId, hideBadges: flag3, stableDisplayNameHeight: flag6 };
-  const tmp4Result10 = isPremiumTryItOut(15248);
+  const tmp4Result10 = isPremiumTryItOut(15302);
   if (displayName == null) {
     displayName = pendingGlobalName;
   }
@@ -327,7 +327,7 @@ export default function UserProfilePreview(compact) {
     items9 = [tmp9.card, tmp8.aboutMeCard, ];
     const obj20 = { backgroundColor: containerBackground };
     items9[2] = obj20;
-    tmp31Result6 = tmp31(tmp4(15260), obj19);
+    tmp31Result6 = tmp31(tmp4(15314), obj19);
   }
   items8[2] = tmp31Result6;
   items6[1] = closure_10(tmp4Result9, obj14);

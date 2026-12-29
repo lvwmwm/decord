@@ -1,14 +1,14 @@
-// Module ID: 20626
-// Function ID: 20627
+// Module ID: 20649
+// Function ID: 20650
 // Name: HideSelfStreamAndVideoConfirmDialog
-// Dependencies: [19, 17, 20625, 21, 5398, 1114, 5957, 5925, 5793, 2]
+// Dependencies: [19, 17, 20648, 21, 5398, 1114, 5958, 5926, 5794, 2]
 // Exports: default
 
-// Module 20626 (HideSelfStreamAndVideoConfirmDialog)
+// Module 20649 (HideSelfStreamAndVideoConfirmDialog)
 import react_native from "react-native" /* 17 */;
-import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5793 */;
-import AlertDefault from "Alert" /* 5957 */;
-import HideSelfStreamAndVideoConstants from "HideSelfStreamAndVideoConstants" /* 20625 */;
+import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5794 */;
+import AlertDefault from "Alert" /* 5958 */;
+import HideSelfStreamAndVideoConstants from "HideSelfStreamAndVideoConstants" /* 20648 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -67,7 +67,7 @@ export default function HideSelfStreamAndVideoConfirmDialog(arg0) {
   obj2 = { style: tmp2.body, children: items };
   items = [, ];
   const obj3 = { style: tmp2.description, variant: "body-sm/medium", children: stringResult1 };
-  items[0] = closure_5(tmp6(5925).Text, obj3);
+  items[0] = closure_5(tmp6(5926).Text, obj3);
   const obj4 = {
     accessibilityRole: "link",
     style: items1,
@@ -81,7 +81,7 @@ export default function HideSelfStreamAndVideoConfirmDialog(arg0) {
   };
   items1 = [, ];
   ({ ctaLink: arr2[0], description: arr2[1] } = tmp2);
-  const Text = tmp6(5925).Text;
+  const Text = tmp6(5926).Text;
   intl7 = tmp6(1114).intl;
   items[1] = closure_5(Text, obj4);
   return closure_5(tmp12, obj);

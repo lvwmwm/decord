@@ -1,7 +1,7 @@
 // Module ID: 8478
 // Function ID: 8479
 // Name: ApplicationCommandActionCreators
-// Dependencies: [502, 8479, 1071, 38, 8488, 572, 1289, 8486, 11, 6342, 2]
+// Dependencies: [502, 8479, 1071, 38, 8488, 572, 1289, 8486, 11, 6343, 2]
 // Exports: fetchCommand, fetchCommands, fetchCommandsForApplication, performAutocomplete, setActiveCommand, setAppLauncherActiveCommand, setMentionInputErrorLocations, setPreferredCommandId, updateApplicationGuildCommandPermissions, updateChannelState, updateOptionStates, updateOptionValidationStates, updateRegistry
 
 // Module 8478 (ApplicationCommandActionCreators)
@@ -10,7 +10,7 @@ import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import InteractionTypes from "InteractionTypes" /* 6342 */;
+import InteractionTypes from "InteractionTypes" /* 6343 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8486 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8488 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

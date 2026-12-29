@@ -1,13 +1,13 @@
-// Module ID: 20679
-// Function ID: 20680
+// Module ID: 20702
+// Function ID: 20703
 // Name: FriendInviteUtils
-// Dependencies: [5250, 5340, 8165, 6116, 1114, 572, 12712, 2]
+// Dependencies: [5250, 5340, 8165, 6117, 1114, 572, 12788, 2]
 // Exports: acceptFriendInvite, revokeAllFriendInvites
 
-// Module 20679 (FriendInviteUtils)
+// Module 20702 (FriendInviteUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1114 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8165 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -30,7 +30,7 @@ export function revokeAllFriendInvites() {
   });
 }
 export function acceptFriendInvite(invite, context) {
-  const f124496 = () => closure_1_1(closure_1_2[6])();
+  const f124792 = () => closure_1_1(closure_1_2[6])();
   let tmp = null == invite.channel && null == invite.guild && null != invite.inviter;
   if (tmp) {
     let dMFromUserId = null;
@@ -41,7 +41,7 @@ export function acceptFriendInvite(invite, context) {
       const obj3 = InstantInviteActionCreatorsDefault;
       obj3.transitionToInvite(invite, { forceTransition: true });
       const obj4 = DispatcherDefault;
-      obj4.wait(f124496);
+      obj4.wait(f124792);
     } else {
       let obj = InstantInviteActionCreatorsDefault;
       const obj2 = {
@@ -61,7 +61,7 @@ export function acceptFriendInvite(invite, context) {
               const obj = { text: formatToPlainString(st2dcs, { username }), variant: "success" };
               open("FRIEND_INVITE_ACCEPT_CONFIRMATION", obj);
               const tmpResult = DispatcherDefault;
-              tmpResult.wait(f124496);
+              tmpResult.wait(f124792);
             }
       };
       const result = obj.acceptInviteAndTransitionToInviteChannel(obj2);

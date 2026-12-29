@@ -1,28 +1,28 @@
-// Module ID: 13390
-// Function ID: 13391
+// Module ID: 13462
+// Function ID: 13463
 // Name: CheckpointTopServerStatsScreen
-// Dependencies: [17, 13115, 6338, 21, 5398, 575, 13358, 504, 6709, 1114, 3715, 13348, 13387, 6873, 13389, 13386, 10999, 13350, 13379, 13378, 13380, 2]
+// Dependencies: [17, 13187, 6339, 21, 5398, 575, 13430, 504, 6710, 1114, 3715, 13420, 13459, 6874, 13461, 13458, 10999, 13422, 13451, 13450, 13452, 2]
 // Exports: default
 
-// Module 13390 (CheckpointTopServerStatsScreen)
+// Module 13462 (CheckpointTopServerStatsScreen)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3715 from "module_3715" /* 3715 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6709 */;
-import GuildIcon from "GuildIcon" /* 6873 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6710 */;
+import GuildIcon from "GuildIcon" /* 6874 */;
 import ServerIcon from "ServerIcon" /* 10999 */;
-import CheckpointScreenDefault from "CheckpointScreen" /* 13348 */;
-import CheckpointTextDefault from "CheckpointText" /* 13350 */;
-import useIsCheckpointWide from "useIsCheckpointWide" /* 13358 */;
-import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 13378 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13379 */;
-import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 13380 */;
-import CheckpointGuildStatsDefault from "CheckpointGuildStats" /* 13386 */;
-import CheckpointRankTagDefault from "CheckpointRankTag" /* 13387 */;
-import CheckpointTruncatedTextDefault from "CheckpointTruncatedText" /* 13389 */;
-import CheckpointStore from "CheckpointStore" /* 13115 */;
-import CheckpointConstants from "CheckpointConstants" /* 6338 */;
+import CheckpointScreenDefault from "CheckpointScreen" /* 13420 */;
+import CheckpointTextDefault from "CheckpointText" /* 13422 */;
+import useIsCheckpointWide from "useIsCheckpointWide" /* 13430 */;
+import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 13450 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13451 */;
+import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 13452 */;
+import CheckpointGuildStatsDefault from "CheckpointGuildStats" /* 13458 */;
+import CheckpointRankTagDefault from "CheckpointRankTag" /* 13459 */;
+import CheckpointTruncatedTextDefault from "CheckpointTruncatedText" /* 13461 */;
+import CheckpointStore from "CheckpointStore" /* 13187 */;
+import CheckpointConstants from "CheckpointConstants" /* 6339 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

@@ -1,12 +1,12 @@
-// Module ID: 14316
-// Function ID: 14317
+// Module ID: 14380
+// Function ID: 14381
 // Name: useConjureChannelProject
-// Dependencies: [5311, 5262, 5330, 1392, 5552, 7905, 504, 1456, 14055, 2]
+// Dependencies: [5311, 5262, 5330, 1392, 5552, 7906, 504, 1456, 14123, 2]
 // Exports: default
 
-// Module 14316 (useConjureChannelProject)
+// Module 14380 (useConjureChannelProject)
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5552 */;
-import useEditableConjureProject from "useEditableConjureProject" /* 14055 */;
+import useEditableConjureProject from "useEditableConjureProject" /* 14123 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

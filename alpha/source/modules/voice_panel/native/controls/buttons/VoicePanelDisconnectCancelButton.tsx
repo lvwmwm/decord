@@ -1,24 +1,24 @@
-// Module ID: 20600
-// Function ID: 20601
+// Module ID: 20623
+// Function ID: 20624
 // Name: VoicePanelDisconnectCancelButton
-// Dependencies: [32, 19, 5249, 5986, 5250, 8182, 12119, 21, 5398, 575, 12118, 10132, 1662, 1715, 10114, 5969, 12519, 14831, 8181, 6239, 14829, 20601, 9314, 20596, 1114, 2]
+// Dependencies: [32, 19, 5249, 5987, 5250, 8182, 12118, 21, 5398, 575, 12117, 10132, 1662, 1715, 10114, 5970, 12595, 14890, 8181, 6240, 14888, 20624, 9314, 20619, 1114, 2]
 // Exports: default
 
-// Module 20600 (VoicePanelDisconnectCancelButton)
+// Module 20623 (VoicePanelDisconnectCancelButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5969 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6239 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5970 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6240 */;
 import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8181 */;
 import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 10114 */;
 import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10132 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12119 */;
-import StreamActionCreators from "StreamActionCreators" /* 12519 */;
-import shouldShowEndStageModalDefault from "shouldShowEndStageModal" /* 14831 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12118 */;
+import StreamActionCreators from "StreamActionCreators" /* 12595 */;
+import shouldShowEndStageModalDefault from "shouldShowEndStageModal" /* 14890 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import VoicePanelStore from "VoicePanelStore" /* 8182 */;
 import createStyles_mod from "createStyles" /* 5398 */;

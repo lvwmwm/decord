@@ -1,7 +1,7 @@
 // Module ID: 9817
 // Function ID: 9818
 // Name: GameProfileCommunities
-// Dependencies: [32, 5, 19, 17, 5262, 5302, 9640, 1071, 5256, 21, 5398, 575, 5271, 504, 9605, 9635, 9610, 5550, 9206, 7861, 6804, 9714, 1114, 9818, 9821, 5834, 9823, 5925, 8276, 9825, 12, 9709, 2]
+// Dependencies: [32, 5, 19, 17, 5262, 5302, 9640, 1071, 5256, 21, 5398, 575, 5271, 504, 9605, 9635, 9610, 5550, 9206, 7862, 6805, 9714, 1114, 9818, 9821, 5835, 9823, 5926, 8276, 9825, 12, 9709, 2]
 // Exports: default
 
 // Module 9817 (GameProfileCommunities)
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9605 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
 import GameProfileNavTypes from "GameProfileNavTypes" /* 9635 */;
@@ -258,7 +258,7 @@ export default function GameProfileCommunities(game) {
   let obj = { style: tmp.container, children: items2 };
   let obj2 = { style: tmp.header, children: items1 };
   const obj3 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.heading, children: intl.string(game(1114).t.r6bvTh) };
-  const Heading = game(5925).Heading;
+  const Heading = game(5926).Heading;
   intl = game(1114).intl;
   items1 = [closure_11(Heading, obj3), ];
   if (showLocaleFilter) {

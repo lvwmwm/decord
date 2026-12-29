@@ -1,9 +1,9 @@
-// Module ID: 6333
-// Function ID: 6334
+// Module ID: 6334
+// Function ID: 6335
 // Name: MessageStore
-// Dependencies: [32, 5304, 6334, 2199, 502, 5250, 6721, 5329, 5311, 5262, 5330, 5340, 5302, 5767, 1392, 1071, 3, 11, 6722, 5980, 6335, 1410, 12, 6727, 6711, 5342, 6730, 6790, 504, 6791, 6342, 2126, 572, 2]
+// Dependencies: [32, 5304, 6335, 2199, 502, 5250, 6722, 5329, 5311, 5262, 5330, 5340, 5302, 5768, 1392, 1071, 3, 11, 6723, 5981, 6336, 1410, 12, 6728, 6712, 5342, 6731, 6791, 504, 6792, 6343, 2126, 572, 2]
 
-// Module 6333 (MessageStore)
+// Module 6334 (MessageStore)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
@@ -11,28 +11,28 @@ import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
 import ReactionUtils from "ReactionUtils" /* 5342 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6335 */;
-import InteractionTypes from "InteractionTypes" /* 6342 */;
-import ChannelMessagesDefault from "ChannelMessages" /* 6722 */;
-import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 6727 */;
-import MessageQueue from "MessageQueue" /* 6730 */;
-import GuildAutomodMessageStoreUtils from "GuildAutomodMessageStoreUtils" /* 6790 */;
-import canEditMessageDefault from "canEditMessage" /* 6791 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6336 */;
+import InteractionTypes from "InteractionTypes" /* 6343 */;
+import ChannelMessagesDefault from "ChannelMessages" /* 6723 */;
+import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 6728 */;
+import MessageQueue from "MessageQueue" /* 6731 */;
+import GuildAutomodMessageStoreUtils from "GuildAutomodMessageStoreUtils" /* 6791 */;
+import canEditMessageDefault from "canEditMessage" /* 6792 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ImpersonateStore from "ImpersonateStore" /* 5304 */;
-import EphemeralMessageStore from "EphemeralMessageStore" /* 6334 */;
+import EphemeralMessageStore from "EphemeralMessageStore" /* 6335 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import DimensionStore from "DimensionStore" /* 6721 */;
+import DimensionStore from "DimensionStore" /* 6722 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -123,7 +123,7 @@ function receiveMediaMentionMessage(item10041) {
     }
     const receiveMessageResult = orCreate.receiveMessage(obj, false);
     const mutation = receiveMessageResult.mutate({ ready: true });
-    const tmp5Result = tmp5(6722);
+    const tmp5Result = tmp5(6723);
     tmp5Result.commit(mutation);
   }
 }
@@ -856,7 +856,7 @@ let obj = {
               const obj = FlagUtils;
               return set("flags", obj.addFlag(set.flags, constants.EPHEMERAL));
             });
-            const tmp11Result = tmp11(6722);
+            const tmp11Result = tmp11(6723);
             tmp11Result.commit(updateResult);
             const result = map.set(message.id, tmp);
           }
@@ -985,7 +985,7 @@ let obj = {
     ids = ids.ids;
     let mutation;
     const channelId = ids.channelId;
-    let obj = mutation(6722);
+    let obj = mutation(6723);
     const orCreate = obj.getOrCreate(channelId);
     if (null == orCreate) {
       return false;
@@ -1010,7 +1010,7 @@ let obj = {
               }
               if (null != message_id) {
                 const removeResult = value2.remove(message_id);
-                const tmp3Result = tmp3(6722);
+                const tmp3Result = tmp3(6723);
                 tmp3Result.commit(removeResult);
               }
             }
@@ -1038,7 +1038,7 @@ let obj = {
             mutation = removeManyResult.mutate({ revealedMessageId: null });
           }
         }
-        const tmpResult2 = mutation(6722);
+        const tmpResult2 = mutation(6723);
         tmpResult2.commit(tmp3);
         const item1 = ids.forEach((item) => {
           set.delete(item);
@@ -1249,7 +1249,7 @@ let obj = {
           const removeResult = orCreate.remove(messageId);
           const mergeResult = removeResult.merge(items);
           obj5.delete(messageId);
-          const tmp2Result = tmp2(6722);
+          const tmp2Result = tmp2(6723);
           tmp2Result.commit(mergeResult);
         }
       } else {

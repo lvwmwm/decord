@@ -1,15 +1,15 @@
-// Module ID: 7027
-// Function ID: 7028
+// Module ID: 7028
+// Function ID: 7029
 // Name: BaseIconButton
-// Dependencies: [19, 21, 5398, 5944, 1662, 5941, 5945, 5947, 5949, 2]
+// Dependencies: [19, 21, 5398, 5945, 1662, 5942, 5946, 5948, 5950, 2]
 // Exports: BaseIconButton
 
-// Module 7027 (BaseIconButton)
+// Module 7028 (BaseIconButton)
 import Fragment from "Fragment" /* 21 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import IconDefault from "Icon" /* 5941 */;
-import ButtonConstants from "ButtonConstants" /* 5944 */;
-import ButtonHooks from "ButtonHooks" /* 5945 */;
+import IconDefault from "Icon" /* 5942 */;
+import ButtonConstants from "ButtonConstants" /* 5945 */;
+import ButtonHooks from "ButtonHooks" /* 5946 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -76,17 +76,17 @@ export function BaseIconButton(ref) {
   const iconSizeStyles = obj3.useIconSizeStyles(DEFAULT_BUTTON_SIZE, true, maxFontSizeMultiplier);
   let MEDIUM_BUTTON_HEIGHT = ButtonConstants.LARGE_BUTTON_HEIGHT;
   if ("sm" === DEFAULT_BUTTON_SIZE) {
-    MEDIUM_BUTTON_HEIGHT = tmp5(5944).SMALL_BUTTON_HEIGHT;
+    MEDIUM_BUTTON_HEIGHT = tmp5(5945).SMALL_BUTTON_HEIGHT;
   } else if ("md" === DEFAULT_BUTTON_SIZE) {
-    MEDIUM_BUTTON_HEIGHT = tmp5(5944).MEDIUM_BUTTON_HEIGHT;
+    MEDIUM_BUTTON_HEIGHT = tmp5(5945).MEDIUM_BUTTON_HEIGHT;
   }
-  const bound = Math.max((tmp5(5944).MINIMUM_HIT_AREA - MEDIUM_BUTTON_HEIGHT) / 2, 0);
-  const BaseButton = tmp5(5947).BaseButton;
+  const bound = Math.max((tmp5(5945).MINIMUM_HIT_AREA - MEDIUM_BUTTON_HEIGHT) / 2, 0);
+  const BaseButton = tmp5(5948).BaseButton;
   const merged1 = Object.assign(merged);
   const items = [tmp4.button, style];
   const items1 = [tmp4.pill, pillStyle];
   let str3 = "xs";
-  const ButtonPill = tmp5(5949).ButtonPill;
+  const ButtonPill = tmp5(5950).ButtonPill;
   if ("lg" === DEFAULT_BUTTON_SIZE) {
     str3 = "sm";
   }

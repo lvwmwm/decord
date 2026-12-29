@@ -1,14 +1,14 @@
-// Module ID: 11389
-// Function ID: 11390
+// Module ID: 11388
+// Function ID: 11389
 // Name: playInAppMessageSound
-// Dependencies: [11366, 11390, 1071, 1634, 11391, 2]
+// Dependencies: [11365, 11389, 1071, 1634, 11390, 2]
 // Exports: playInAppMessageSound
 
-// Module 11389 (playInAppMessageSound)
+// Module 11388 (playInAppMessageSound)
 import Constants from "Constants" /* 1071 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
-import InAppMessageSoundsStore from "InAppMessageSoundsStore" /* 11390 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 11366 */;
+import InAppMessageSoundsStore from "InAppMessageSoundsStore" /* 11389 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 11365 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = InAppMessageSoundsStore.isInAppMessageSoundsEnabled;
@@ -28,7 +28,7 @@ export function playInAppMessageSound(notification) {
           const _Date = Date;
           timestamp = Date.now();
           if (timestamp - timestamp >= 1000) {
-            const tmp8Result = tmp8(11391);
+            const tmp8Result = tmp8(11390);
             tmp8Result.playSound(tmp3, 0.4);
           }
         }

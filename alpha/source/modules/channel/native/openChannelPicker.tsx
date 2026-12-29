@@ -1,13 +1,13 @@
-// Module ID: 12090
-// Function ID: 12091
+// Module ID: 12089
+// Function ID: 12090
 // Name: openChannelPicker
-// Dependencies: [5329, 5262, 5834, 11060, 2128, 1114, 2]
+// Dependencies: [5329, 5262, 5835, 11060, 2128, 1114, 2]
 // Exports: default
 
-// Module 12090 (openChannelPicker)
+// Module 12089 (openChannelPicker)
 import intl2 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import size from "module_2" /* 2 */;

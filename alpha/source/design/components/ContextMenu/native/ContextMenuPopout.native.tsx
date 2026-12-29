@@ -1,16 +1,16 @@
-// Module ID: 15990
-// Function ID: 15991
+// Module ID: 16042
+// Function ID: 16043
 // Name: ContextMenuPopout
-// Dependencies: [32, 19, 17, 21, 5398, 575, 10252, 5431, 7518, 1503, 1383, 6871, 6870, 5951, 1662, 5936, 1715, 10253, 7189, 5919, 5925, 15988, 5908, 5909, 1114, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 10252, 5431, 7519, 1503, 1383, 6872, 6871, 5952, 1662, 5937, 1715, 10253, 7190, 5920, 5926, 16040, 5909, 5910, 1114, 2]
 // Exports: ContextMenuPopout
 
-// Module 15990 (ContextMenuPopout)
+// Module 16042 (ContextMenuPopout)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import native from "native" /* 5431 */;
-import spring_spring from "spring/spring" /* 5936 */;
+import spring_spring from "spring/spring" /* 5937 */;
 import ContextMenuConstants from "ContextMenuConstants" /* 10252 */;
 import ContextMenuState from "ContextMenuState" /* 10253 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -76,7 +76,7 @@ function ContextMenuBackdrop(hasEntered) {
   let obj = { style: StyleSheet.absoluteFill, pointerEvents: "box-none", entering: backdropEnteringAnimation, exiting: callback, children: metroImportDefault(Backdrop, obj2) };
   const View = _modDef1662.View;
   obj2 = { blur: "none", accessibleDismissStyle: tmp.accessibleDismiss, onDismiss: onPress, accessibilityLabel: stringResult };
-  Backdrop = tmp3(5909).Backdrop;
+  Backdrop = tmp3(5910).Backdrop;
   const tmp3Result = PlatformUtils;
   const isAndroidResult = tmp3Result.isAndroid();
   const intl = tmp3(1114).intl;
@@ -421,7 +421,7 @@ export function ContextMenuPopout(cleanUp) {
     update.__closure = items1;
     update.__workletHash = 13202368878205;
     update.__initData = tmp3;
-    const Gesture = tmp(7189).Gesture;
+    const Gesture = tmp(7190).Gesture;
     const PanResult = Gesture.Pan();
     const enabledResult = PanResult.enabled(!first);
     const onStartResult = enabledResult.onStart(update);

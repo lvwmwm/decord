@@ -1,11 +1,11 @@
-// Module ID: 12851
-// Function ID: 12852
+// Module ID: 12928
+// Function ID: 12929
 // Name: FrameRenderTarget
-// Dependencies: [19, 17, 21, 5398, 12852, 12853, 8226, 2]
+// Dependencies: [19, 17, 21, 5398, 12929, 12174, 8226, 2]
 // Exports: default
 
-// Module 12851 (FrameRenderTarget)
-import FramePoolManagerDefault from "FramePoolManager" /* 12853 */;
+// Module 12928 (FrameRenderTarget)
+import FramePoolManagerDefault from "FramePoolManager" /* 12174 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -43,9 +43,10 @@ export default function FrameRenderTarget(frameId) {
   const layoutMode = presentation.layoutMode;
   const portraitSafeAreasConfig = presentation.portraitSafeAreasConfig;
   const landscapeSafeAreasConfig = presentation.landscapeSafeAreasConfig;
-  const items = [layoutMode, portraitSafeAreasConfig, landscapeSafeAreasConfig];
-  const memo = react.useMemo(() => ({ layoutMode, portraitSafeAreasConfig, landscapeSafeAreasConfig }), items);
-  const tmp4 = webViewKey(12852)(frameId, level, memo);
+  const allowBackgroundAudio = presentation.allowBackgroundAudio;
+  const items = [layoutMode, portraitSafeAreasConfig, landscapeSafeAreasConfig, allowBackgroundAudio];
+  const memo = react.useMemo(() => ({ layoutMode, portraitSafeAreasConfig, landscapeSafeAreasConfig, allowBackgroundAudio }), items);
+  const tmp4 = webViewKey(12929)(frameId, level, memo);
   webViewKey = tmp4.webViewKey;
   const temporaryParentNodeTag = tmp4.temporaryParentNodeTag;
   if (null == webViewKey) {

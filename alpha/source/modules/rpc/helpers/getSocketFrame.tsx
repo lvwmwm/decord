@@ -1,11 +1,11 @@
-// Module ID: 7955
-// Function ID: 7956
+// Module ID: 7956
+// Function ID: 7957
 // Name: getSocketFrame
-// Dependencies: [5579, 7956, 2]
+// Dependencies: [5579, 7957, 2]
 // Exports: default
 
-// Module 7955 (getSocketFrame)
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7956 */;
+// Module 7956 (getSocketFrame)
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7957 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import size from "module_2" /* 2 */;
 

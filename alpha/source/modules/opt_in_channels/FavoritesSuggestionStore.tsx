@@ -1,14 +1,14 @@
 // Module ID: 9996
 // Function ID: 9997
 // Name: FavoritesSuggestionStore
-// Dependencies: [5250, 5302, 6265, 504, 572, 2]
+// Dependencies: [5250, 5302, 6266, 504, 572, 2]
 
 // Module 9996 (FavoritesSuggestionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import size from "module_2" /* 2 */;
 
 let set;

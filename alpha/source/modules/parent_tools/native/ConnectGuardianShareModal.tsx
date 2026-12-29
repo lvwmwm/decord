@@ -1,18 +1,18 @@
-// Module ID: 20834
-// Function ID: 20835
+// Module ID: 20857
+// Function ID: 20858
 // Name: ConnectGuardianShareModal
-// Dependencies: [19, 17, 8519, 21, 5398, 575, 1114, 2935, 6115, 5973, 13085, 563, 17413, 8218, 8220, 5924, 5925, 15795, 6867, 7050, 12631, 2]
+// Dependencies: [19, 17, 8519, 21, 5398, 575, 1114, 2935, 6116, 5974, 13157, 563, 17461, 8218, 8220, 5925, 5926, 15847, 6868, 7051, 12707, 2]
 // Exports: default
 
-// Module 20834 (ConnectGuardianShareModal)
+// Module 20857 (ConnectGuardianShareModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import _modDef2935 from "module_2935" /* 2935 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import NavigatorHeader from "NavigatorHeader" /* 7050 */;
-import Modal2 from "Modal" /* 12631 */;
-import useOnNewPendingRequestDefault from "useOnNewPendingRequest" /* 17413 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import NavigatorHeader from "NavigatorHeader" /* 7051 */;
+import Modal2 from "Modal" /* 12707 */;
+import useOnNewPendingRequestDefault from "useOnNewPendingRequest" /* 17461 */;
 import react from "react" /* 19 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8519 */;
 import Fragment from "Fragment" /* 21 */;
@@ -40,7 +40,7 @@ function ConnectGuardianShareScreen() {
     const arr = ModalActionCreatorsDefault;
     arr.pop();
   }, []);
-  const obj2 = getLinkCode(13085);
+  const obj2 = getLinkCode(13157);
   getLinkCode = obj2.useFamilyCenterActions({ onError: callback }).getLinkCode;
   const items = [FamilyCenterStore];
   const obj3 = getLinkCode(563);
@@ -56,29 +56,29 @@ function ConnectGuardianShareScreen() {
   const ModalScreen = getLinkCode(8218).ModalScreen;
   const ModalContent = getLinkCode(8220).ModalContent;
   const obj5 = { spacing: nativeDefault.space.PX_40, children: null };
-  const Stack = getLinkCode(5924).Stack;
+  const Stack = getLinkCode(5925).Stack;
   const obj6 = { spacing: nativeDefault.space.PX_8, children: items2 };
-  const Stack2 = getLinkCode(5924).Stack;
+  const Stack2 = getLinkCode(5925).Stack;
   const obj7 = { style: tmp.title, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: intl.string(_modDef2935.ITlV6p) };
-  const Text = getLinkCode(5925).Text;
+  const Text = getLinkCode(5926).Text;
   intl = getLinkCode(1114).intl;
   items2 = [closure_6(Text, obj7), ];
   const obj8 = { style: tmp.body, variant: "body-sm/medium", color: "text-muted", children: intl2.format(_modDef2935.F4GT2S, { link: "https://support.discord.com/hc/articles/14155060633623" }) };
-  const Text2 = getLinkCode(5925).Text;
+  const Text2 = getLinkCode(5926).Text;
   intl2 = getLinkCode(1114).intl;
   items2[1] = closure_6(Text2, obj8);
   const items3 = [closure_7(Stack2, obj6), ];
   const obj9 = { spacing: nativeDefault.space.PX_24, style: tmp.cardSection, children: null };
-  const Stack3 = getLinkCode(5924).Stack;
+  const Stack3 = getLinkCode(5925).Stack;
   const obj10 = { style: tmp.qrLabel, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl3.string(_modDef2935.pojgfk) };
-  const Text3 = getLinkCode(5925).Text;
+  const Text3 = getLinkCode(5926).Text;
   intl3 = getLinkCode(1114).intl;
   const items4 = [closure_6(Text3, obj10), ];
   if (null != stateFromStores) {
     let tmp11Result;
     if (null != stateFromStores1) {
       const obj11 = { shareActions: "full", linkCode: stateFromStores, expiresAt: stateFromStores1, onRefresh: getLinkCode };
-      tmp11Result = tmp11(tmp2(15795).ConnectGuardianCard, obj11);
+      tmp11Result = tmp11(tmp2(15847).ConnectGuardianCard, obj11);
     }
     const obj12 = { children: closure_6(ModalContent, obj13) };
     items4[1] = tmp11Result;
@@ -88,7 +88,7 @@ function ConnectGuardianShareScreen() {
     obj5.children = items3;
     return closure_6(ModalScreen, obj12);
   }
-  const obj14 = { style: tmp.loading, children: closure_6(getLinkCode(6867).ActivityIndicator, {}) };
+  const obj14 = { style: tmp.loading, children: closure_6(getLinkCode(6868).ActivityIndicator, {}) };
   tmp11Result = tmp11(View, obj14);
 }
 const View = react_native.View;

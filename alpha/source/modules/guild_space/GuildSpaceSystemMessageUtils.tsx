@@ -1,12 +1,12 @@
 // Module ID: 8636
 // Function ID: 8637
 // Name: GuildSpaceSystemMessageUtils
-// Dependencies: [5341, 1392, 8637, 8638, 6021, 1114, 5319, 8639, 2]
+// Dependencies: [5341, 1392, 8637, 8638, 6022, 1114, 5319, 8639, 2]
 // Exports: stringifyGuildSpaceSystemMessage
 
 // Module 8636 (GuildSpaceSystemMessageUtils)
 import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5319 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
 import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8637 */;
 import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 8638 */;
 import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 8639 */;
@@ -110,7 +110,7 @@ export function stringifyGuildSpaceSystemMessage(message5, channel) {
       obj6 = NicknameUtilsDefault;
       const tmp31 = importDefault;
       if (guildSpaceLeaderboardMessage.data.event === GuildLeaderboardTypes.GuildSpaceLeaderboardEvent.LEADER_CHANGED) {
-        const tmp31Result = tmp31(6021);
+        const tmp31Result = tmp31(6022);
         str = tmp31Result.getName(guildId, channel_id, guildSpaceLeaderboardMessage.previousLeader);
       }
       const leaderboardSystemMessage = getLeaderboardSystemMessage(data, obj2);

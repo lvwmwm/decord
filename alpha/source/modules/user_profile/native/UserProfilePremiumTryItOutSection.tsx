@@ -1,18 +1,18 @@
-// Module ID: 17182
-// Function ID: 17183
+// Module ID: 17230
+// Function ID: 17231
 // Name: UserProfilePremiumTryItOutSection
-// Dependencies: [19, 17, 21, 5398, 575, 7834, 17112, 10452, 10328, 17136, 1114, 6985, 17137, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 7835, 17160, 10452, 10328, 17184, 1114, 6986, 17185, 2]
 // Exports: default
 
-// Module 17182 (UserProfilePremiumTryItOutSection)
+// Module 17230 (UserProfilePremiumTryItOutSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10328 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10452 */;
-import usePremiumTryItOutPresetShuffleDefault from "usePremiumTryItOutPresetShuffle" /* 17112 */;
-import UserProfileUpsellCardV2Default from "UserProfileUpsellCardV2" /* 17136 */;
-import UserProfileTryItOutFieldsDefault from "UserProfileTryItOutFields" /* 17137 */;
+import usePremiumTryItOutPresetShuffleDefault from "usePremiumTryItOutPresetShuffle" /* 17160 */;
+import UserProfileUpsellCardV2Default from "UserProfileUpsellCardV2" /* 17184 */;
+import UserProfileTryItOutFieldsDefault from "UserProfileTryItOutFields" /* 17185 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -69,7 +69,7 @@ export default function UserProfilePremiumTryItOutSection(arg0) {
   items1[0] = closure_5(View, obj3);
   const obj4 = { style: tmp.lockCircle, children: closure_5(LockIcon, obj5) };
   obj5 = { size: "xs", color: nativeDefault.colors.ICON_MUTED, style: tmp.lockIcon };
-  LockIcon = analyticsLocations(6985).LockIcon;
+  LockIcon = analyticsLocations(6986).LockIcon;
   items1[1] = closure_5(View, obj4);
   items2 = [closure_6(View, obj2), closure_5(UserProfileTryItOutFieldsDefault, { currentUser, mode: "entrypoint" })];
   return closure_6(tmp4, obj);

@@ -1,7 +1,7 @@
 // Module ID: 11164
 // Function ID: 11165
 // Name: useConjureAppSettingsForm
-// Dependencies: [109, 5, 32, 19, 17, 5329, 5262, 5330, 5340, 1392, 8054, 21, 5398, 575, 504, 5918, 11165, 11166, 11168, 1114, 4499, 11167, 11169, 11170, 11174, 6117, 11173, 7113, 11175, 7021, 7111, 7114, 11195, 11256, 11257, 7620, 7135, 11258, 5407, 5925, 7850, 5939, 10251, 8276, 5534, 8090, 11259, 7905, 7022, 7037, 6022, 5834, 11060, 11141, 11260, 2]
+// Dependencies: [109, 5, 32, 19, 17, 5329, 5262, 5330, 5340, 1392, 8054, 21, 5398, 575, 504, 5919, 11165, 11166, 11168, 1114, 4499, 11167, 11169, 11170, 11174, 6118, 11173, 7114, 11175, 7022, 7112, 7115, 11195, 11255, 11256, 7621, 7136, 11257, 5407, 5926, 7851, 5940, 10251, 8276, 5534, 8090, 11258, 7906, 7023, 7038, 6023, 5835, 11060, 11141, 11259, 2]
 // Exports: default
 
 // Module 11164 (useConjureAppSettingsForm)
@@ -11,15 +11,15 @@ import intl9 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import mergeProps from "mergeProps" /* 5534 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5834 */;
-import react_native2 from "react-native" /* 5918 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
+import react_native2 from "react-native" /* 5919 */;
 import MoreHorizontalIcon from "MoreHorizontalIcon" /* 8090 */;
 import IconButton2 from "IconButton" /* 8276 */;
 import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11060 */;
 import useConjureSettingPickerOptions from "useConjureSettingPickerOptions" /* 11165 */;
 import conjureSettingValues from "conjureSettingValues" /* 11167 */;
 import conjureSetupForm from "conjureSetupForm" /* 11169 */;
-import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 11260 */;
+import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 11259 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
@@ -134,7 +134,7 @@ function ConjureChannelSettingRow(def) {
   if (null != guildId) {
     if (null != stateFromStores) {
       let channelName;
-      const tmp2Result = guildId(7905);
+      const tmp2Result = guildId(7906);
       const result = tmp2Result.conjureSettingChannels(stateFromStores, def.channel_filter);
       c4 = result;
       closure_5 = tmp21;
@@ -143,7 +143,7 @@ function ConjureChannelSettingRow(def) {
         found = null;
       }
       const obj4 = { style: tmp.linkedField, children: items5 };
-      const TableRowGroup = tmp2(7113).TableRowGroup;
+      const TableRowGroup = tmp2(7114).TableRowGroup;
       const obj5 = {
         label: def.label,
         subLabel: tmp11Result,
@@ -184,19 +184,19 @@ function ConjureChannelSettingRow(def) {
             }
       };
       tmp11Result = undefined;
-      const TableRow = tmp2(7022).TableRow;
+      const TableRow = tmp2(7023).TableRow;
       const tmp10 = View;
       const tmp9 = closure_15;
       if (null != hint) {
         const obj6 = { variant: "body-xs/medium", color: "text-subtle", children: tmp2Result3.conjureLinkedNodes(hint, "body-xs/medium", shortLinks) };
-        const Text = tmp2(5925).Text;
+        const Text = tmp2(5926).Text;
         let str = "body-xs/medium";
         tmp2Result3 = guildId(11175);
         tmp11Result = tmp11(Text, obj6);
       }
-      TableRowTrailingText = tmp2(7037).TableRowTrailingText;
+      TableRowTrailingText = tmp2(7038).TableRowTrailingText;
       if (null != found) {
-        const tmp2Result4 = guildId(6022);
+        const tmp2Result4 = guildId(6023);
         channelName = tmp2Result4.computeChannelName(found, UserStore, RelationshipStore, true);
       } else {
         let intl = tmp2(1114).intl;
@@ -210,7 +210,7 @@ function ConjureChannelSettingRow(def) {
       let tmp11Result2 = null;
       if (null != conjureChannelBotAccessWarning) {
         const obj9 = { variant: "body-xs/normal", color: "text-feedback-warning", children: conjureChannelBotAccessWarning };
-        tmp11Result2 = tmp11(tmp2(5925).Text, obj9);
+        tmp11Result2 = tmp11(tmp2(5926).Text, obj9);
       }
       items5[1] = tmp11Result2;
       return tmp9(tmp10, obj4);
@@ -292,13 +292,13 @@ function ConjurePickerSettingRow(def) {
         }
       }
       let obj2 = { style: tmp.linkedField, children: items1 };
-      const TableRowGroup = tmp5(7113).TableRowGroup;
+      const TableRowGroup = tmp5(7114).TableRowGroup;
       const obj3 = {
         label: def.label,
         subLabel: tmp17Result,
         arrow: true,
         disabled,
-        trailing: closure_14(tmp5(7037).TableRowTrailingText, obj6),
+        trailing: closure_14(tmp5(7038).TableRowTrailingText, obj6),
         onPress() {
               let num;
               let tmp2 = dependencyMap;
@@ -336,12 +336,12 @@ function ConjurePickerSettingRow(def) {
             }
       };
       tmp17Result = undefined;
-      const TableRow = tmp5(7022).TableRow;
+      const TableRow = tmp5(7023).TableRow;
       const tmp15 = closure_15;
       const tmp16 = View;
       if (null != hint) {
         const obj4 = { variant: "body-xs/medium", color: "text-subtle", children: tmp5Result4.conjureLinkedNodes(hint, "body-xs/medium", shortLinks) };
-        const Text = tmp5(5925).Text;
+        const Text = tmp5(5926).Text;
         let str = "body-xs/medium";
         tmp5Result4 = tmp5(11175);
         tmp17Result = tmp17(Text, obj4);
@@ -352,7 +352,7 @@ function ConjurePickerSettingRow(def) {
       let tmp17Result2 = null;
       if (null != conjureChannelBotAccessWarning) {
         const obj7 = { variant: "body-xs/normal", color: "text-feedback-warning", children: conjureChannelBotAccessWarning };
-        tmp17Result2 = tmp17(tmp5(5925).Text, obj7);
+        tmp17Result2 = tmp17(tmp5(5926).Text, obj7);
       }
       items1[1] = tmp17Result2;
       return tmp15(tmp16, obj2);

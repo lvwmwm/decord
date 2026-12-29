@@ -1,10 +1,10 @@
-// Module ID: 14307
-// Function ID: 14308
+// Module ID: 14371
+// Function ID: 14372
 // Name: useAutocompleter
-// Dependencies: [32, 19, 6884, 9228, 2]
+// Dependencies: [32, 19, 6885, 9228, 2]
 // Exports: default
 
-// Module 14307 (useAutocompleter)
+// Module 14371 (useAutocompleter)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -25,7 +25,7 @@ export default function useAutocompleter(searchOptions) {
   _slicedToArray = undefined;
   let tmp = _slicedToArray(react.useState({ results: [], query: "", isSearching: false }), 2);
   [tmp2, c1] = tmp;
-  const tmp3 = searchOptions(6884)(() => {
+  const tmp3 = searchOptions(6885)(() => {
     let obj = new searchOptions(c1[3])((results, query) => {
       obj = { results, query, isSearching: obj.isSearching };
       c1(obj);

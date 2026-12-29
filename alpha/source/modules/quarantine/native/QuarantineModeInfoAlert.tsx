@@ -1,20 +1,20 @@
-// Module ID: 6803
-// Function ID: 6804
+// Module ID: 6804
+// Function ID: 6805
 // Name: QuarantineModeInfoAlert
-// Dependencies: [19, 1071, 21, 5398, 6010, 575, 5957, 1189, 1114, 5925, 2]
+// Dependencies: [19, 1071, 21, 5398, 6011, 575, 5958, 1189, 1114, 5926, 2]
 // Exports: default
 
-// Module 6803 (QuarantineModeInfoAlert)
+// Module 6804 (QuarantineModeInfoAlert)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import AlertDefault from "Alert" /* 5957 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import AlertDefault from "Alert" /* 5958 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
-import TextStyles from "TextStyles" /* 6010 */;
+import TextStyles from "TextStyles" /* 6011 */;
 import size from "module_2" /* 2 */;
 
 let c3;

@@ -1,7 +1,7 @@
 // Module ID: 10704
 // Function ID: 10705
 // Name: GiftingBadgesUtils
-// Dependencies: [19, 9098, 1392, 1114, 3031, 504, 7931, 5234, 8983, 9103, 2]
+// Dependencies: [19, 9098, 1392, 1114, 3031, 504, 7932, 5234, 8983, 9103, 2]
 // Exports: getGiftingBadgeAccessibilityLabel, getGiftingBadgeProgressPercent, getGiftingBadgeTierIconUrl, useIsEligibleToShowGiftingBadgeCoachmark
 
 // Module 10704 (GiftingBadgesUtils)
@@ -89,7 +89,7 @@ export function useIsEligibleToShowGiftingBadgeCoachmark() {
     }
     return flag;
   });
-  const obj3 = stateFromStores(7931);
+  const obj3 = stateFromStores(7932);
   const result = obj3.useIsDismissibleContentDismissed_UNSAFE(stateFromStores(5234).DismissibleContent.NEW_GIFTING_BADGES_COACHMARK);
   const items1 = [BadgeDirectoryStore];
   let tmp4 = !result;

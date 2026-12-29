@@ -1,21 +1,21 @@
-// Module ID: 17319
-// Function ID: 17320
+// Module ID: 17367
+// Function ID: 17368
 // Name: BlockedUsersListV2
-// Dependencies: [19, 17, 5340, 21, 5398, 575, 7834, 7861, 1189, 17320, 1114, 7790, 5925, 7113, 17327, 504, 2]
+// Dependencies: [19, 17, 5340, 21, 5398, 575, 7835, 7862, 1189, 17368, 1114, 7791, 5926, 7114, 17375, 504, 2]
 // Exports: default
 
-// Module 17319 (BlockedUsersListV2)
+// Module 17367 (BlockedUsersListV2)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import TableRowGroup2 from "TableRowGroup" /* 7113 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7834 */;
-import BlockedIllustration from "BlockedIllustration" /* 17320 */;
-import BlockedUserRowV2Default from "BlockedUserRowV2" /* 17327 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import TableRowGroup2 from "TableRowGroup" /* 7114 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7791 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7835 */;
+import BlockedIllustration from "BlockedIllustration" /* 17368 */;
+import BlockedUserRowV2Default from "BlockedUserRowV2" /* 17375 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import Fragment from "Fragment" /* 21 */;

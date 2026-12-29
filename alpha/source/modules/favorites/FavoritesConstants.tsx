@@ -1,9 +1,9 @@
-// Module ID: 5597
-// Function ID: 5598
+// Module ID: 5598
+// Function ID: 5599
 // Name: FavoritesConstants
 // Dependencies: [5271, 2]
 
-// Module 5597 (FavoritesConstants)
+// Module 5598 (FavoritesConstants)
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
 import size from "module_2" /* 2 */;
 

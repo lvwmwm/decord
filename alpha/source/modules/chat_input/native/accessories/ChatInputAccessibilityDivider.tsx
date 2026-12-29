@@ -1,13 +1,13 @@
-// Module ID: 13727
-// Function ID: 13728
+// Module ID: 13795
+// Function ID: 13796
 // Name: ChatInputAccessibilityDivider
-// Dependencies: [19, 17, 21, 5908, 1383, 1114, 2]
+// Dependencies: [19, 17, 21, 5909, 1383, 1114, 2]
 
-// Module 13727 (ChatInputAccessibilityDivider)
+// Module 13795 (ChatInputAccessibilityDivider)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5908 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5909 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;

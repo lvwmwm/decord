@@ -1,7 +1,7 @@
 // Module ID: 8760
 // Function ID: 8761
 // Name: ChangelogInlineImage
-// Dependencies: [32, 19, 17, 21, 5398, 575, 1503, 5226, 8759, 6121, 1114, 8761, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 1503, 5226, 8759, 6122, 1114, 8761, 2]
 // Exports: default
 
 // Module 8760 (ChangelogInlineImage)
@@ -24,7 +24,7 @@ let obj2;
 let obj3;
 let rect;
 let tmp2;
-const FastImageDefault = tmp2(6121);
+const FastImageDefault = tmp2(6122);
 const GifTagDefault = tmp2(8761);
 ({ Pressable: hasOwnProperty, View: metroRequire } = react_native);
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);

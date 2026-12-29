@@ -1,10 +1,10 @@
-// Module ID: 11606
-// Function ID: 11607
+// Module ID: 11605
+// Function ID: 11606
 // Name: EmojiActionCreators
-// Dependencies: [5, 5345, 6283, 5349, 5980, 6264, 1071, 1081, 5785, 5231, 1229, 572, 1289, 6779, 5405, 1114, 6079, 5344, 1258, 6288, 12, 5832, 2]
+// Dependencies: [5, 5345, 6284, 5349, 5981, 6265, 1071, 1081, 5786, 5231, 1229, 572, 1289, 6780, 5405, 1114, 6080, 5344, 1258, 6289, 12, 5833, 2]
 // Exports: deleteEmoji, favoriteEmoji, fetchEmoji, getFavoriteEmojiNameOrId, reorderFavoriteEmoji, setDiversityColor, unfavoriteEmoji, updateEmoji, uploadEmoji
 
-// Module 11606 (EmojiActionCreators)
+// Module 11605 (EmojiActionCreators)
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl3 from "intl" /* 1114 */;
@@ -12,16 +12,16 @@ import wrappers from "wrappers" /* 1229 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5344 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
-import dedupeEmojisByNameOrIdDefault from "dedupeEmojisByNameOrId" /* 6288 */;
-import InlineUploaderDefault from "InlineUploader" /* 6779 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
+import dedupeEmojisByNameOrIdDefault from "dedupeEmojisByNameOrId" /* 6289 */;
+import InlineUploaderDefault from "InlineUploader" /* 6780 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_5345 from "module_5345" /* 5345 */;
-import EmojiStore from "EmojiStore" /* 6283 */;
+import EmojiStore from "EmojiStore" /* 6284 */;
 import EmojiPackStore from "EmojiPackStore" /* 5349 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6264 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6265 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import size from "module_2" /* 2 */;
@@ -33,7 +33,7 @@ let c10;
 let c9;
 let closure_12;
 let unpackModuleId;
-const f103608 = (item) => {
+const f103781 = (item) => {
   customEmojiById = customEmojiById.getCustomEmojiById(item);
   if (customEmojiById == null) {
     customEmojiById = emoji.getEmoji(item);
@@ -87,7 +87,7 @@ let obj = function _updateEmoji() {
             ({ guildId: c0, emojiId: c1, name: c2, roles: c3 } = closure_0);
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c5) {
           if (arg0 === 1) {
@@ -311,7 +311,7 @@ export function favoriteEmoji(customEmojiFromJoinedGuild) {
       if (GuildAvailabilityStore.totalUnavailableGuilds <= 0) {
         tmp2 = emojis1;
         if (GatewayConnectionStore.isConnected()) {
-          const mapped = emojis1.map(f103608);
+          const mapped = emojis1.map(f103781);
           const found = mapped.filter(GlobalUtils.isNotNullish);
           const items = [];
           obj = dedupeEmojisByNameOrIdDefault(found);
@@ -323,7 +323,7 @@ export function favoriteEmoji(customEmojiFromJoinedGuild) {
       const obj2 = _modDef12;
       if (obj2.size(emojis.emojis) >= unpackModuleId) {
         const obj3 = { title: intl.string(intl3.t["+XYXtZ"]), body: intl2.formatToPlainString(intl3.t.JaIyFi, obj4) };
-        const show = tmp10(5832).show;
+        const show = tmp10(5833).show;
         AlertActionCreatorsDefault;
         intl = intl3.intl;
         intl2 = intl3.intl;
@@ -393,7 +393,7 @@ export function reorderFavoriteEmoji(id, id2) {
       if (GuildAvailabilityStore.totalUnavailableGuilds <= 0) {
         tmp2 = emojis;
         if (GatewayConnectionStore.isConnected()) {
-          const mapped = emojis.map(f103608);
+          const mapped = emojis.map(f103781);
           const found = mapped.filter(GlobalUtils.isNotNullish);
           const items = [];
           obj = dedupeEmojisByNameOrIdDefault(found);
@@ -451,7 +451,7 @@ export function unfavoriteEmoji(customEmojiFromJoinedGuild) {
       if (GuildAvailabilityStore.totalUnavailableGuilds <= 0) {
         tmp2 = emojis1;
         if (GatewayConnectionStore.isConnected()) {
-          const mapped = emojis1.map(f103608);
+          const mapped = emojis1.map(f103781);
           const found = mapped.filter(GlobalUtils.isNotNullish);
           obj = dedupeEmojisByNameOrIdDefault(found);
           const items = [];

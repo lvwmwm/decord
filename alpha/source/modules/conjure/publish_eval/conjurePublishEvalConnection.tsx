@@ -1,7 +1,7 @@
 // Module ID: 11084
 // Function ID: 11085
 // Name: conjurePublishEvalConnection
-// Dependencies: [572, 1273, 7995, 2]
+// Dependencies: [572, 1273, 7996, 2]
 // Exports: releasePublishEvalOnTicketRefused, sendConjurePublishEval
 
 // Module 11084 (conjurePublishEvalConnection)
@@ -98,7 +98,7 @@ export function sendConjurePublishEval(projectId, arg1) {
       const result = obj.set(tmp, obj3);
       const tmp3 = require;
       try {
-        const tmp3Result = tmp3(7995);
+        const tmp3Result = tmp3(7996);
         const conjureSocket = tmp3Result.getConjureSocket(tmp);
         const tmp9 = conjureSocket;
         if (null == conjureSocket) {

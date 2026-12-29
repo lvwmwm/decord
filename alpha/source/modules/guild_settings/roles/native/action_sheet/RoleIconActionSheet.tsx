@@ -1,17 +1,17 @@
-// Module ID: 21115
-// Function ID: 21116
+// Module ID: 21137
+// Function ID: 21138
 // Name: RoleIconActionSheet
-// Dependencies: [5, 19, 21094, 1071, 1395, 21, 504, 5834, 6746, 1500, 21116, 6115, 1114, 21112, 7876, 7817, 5925, 7113, 7022, 11979, 2]
+// Dependencies: [5, 19, 21116, 1071, 1395, 21, 504, 5835, 6747, 1500, 21138, 6116, 1114, 21134, 7877, 7818, 5926, 7114, 7023, 11978, 2]
 // Exports: default
 
-// Module 21115 (RoleIconActionSheet)
+// Module 21137 (RoleIconActionSheet)
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1395 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 21112 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 21134 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 21094 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 21116 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

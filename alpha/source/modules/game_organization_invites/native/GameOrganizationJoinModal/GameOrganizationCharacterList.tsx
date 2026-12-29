@@ -1,18 +1,18 @@
-// Module ID: 12794
-// Function ID: 12795
+// Module ID: 12870
+// Function ID: 12871
 // Name: GameOrganizationCharacterList
-// Dependencies: [19, 17, 21, 5398, 575, 5924, 7139, 5925, 5916, 5432, 1114, 2769, 7024, 12680, 7113, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5925, 7140, 5926, 5917, 5432, 1114, 2769, 7025, 12756, 7114, 2]
 // Exports: default
 
-// Module 12794 (GameOrganizationCharacterList)
+// Module 12870 (GameOrganizationCharacterList)
 import nativeDefault from "native" /* 575 */;
 import _modDef2769 from "module_2769" /* 2769 */;
 import react_native from "react-native" /* 5432 */;
-import useToken from "useToken" /* 5916 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import CircleErrorIcon2 from "CircleErrorIcon" /* 7139 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12680 */;
+import useToken from "useToken" /* 5917 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import CircleErrorIcon2 from "CircleErrorIcon" /* 7140 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12756 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -87,7 +87,7 @@ let closure_9 = react.memo(function CharacterCard(character) {
     formatToPlainStringResult = intl.formatToPlainString(tmp4(2769).VNY3C1, obj3);
   }
   let fn;
-  const Card = tmp2(7024).Card;
+  const Card = tmp2(7025).Card;
   if (eligible) {
     fn = () => closure_1_1(character.id);
   }
@@ -105,7 +105,7 @@ let closure_9 = react.memo(function CharacterCard(character) {
     name = character.name;
   }
   obj5 = { direction: "horizontal", spacing: nativeDefault.space.PX_16, align: "center", style: items1, children: items2 };
-  Stack = tmp2(5924).Stack;
+  Stack = tmp2(5925).Stack;
   items1 = [tmp.cardContent, selected && tmp.selectedCardContent];
   let tmp9Result = selected;
   if (tmp9Result) {
@@ -117,10 +117,10 @@ let closure_9 = react.memo(function CharacterCard(character) {
   const tmp4Result = GameOrganizationIconDefault;
   items2[1] = hasOwnProperty(tmp4Result, obj7);
   const obj8 = { spacing: nativeDefault.space.PX_4, style: tmp.labels, children: items3 };
-  const Stack2 = tmp2(5924).Stack;
+  const Stack2 = tmp2(5925).Stack;
   const obj9 = { variant: token, color: str3, children: character.name };
   str3 = "text-default";
-  const Text = tmp2(5925).Text;
+  const Text = tmp2(5926).Text;
   if (!eligible) {
     str3 = "text-muted";
   }
@@ -168,9 +168,9 @@ export default function GameOrganizationCharacterList(characters) {
   }, items);
   let someResult = characters.some((eligible) => !eligible.eligible);
   let obj = { spacing: nativeDefault.space.PX_12, children: items1 };
-  const Stack = characters(5924).Stack;
+  const Stack = characters(5925).Stack;
   const obj2 = { style: tmp.title, title: intl.formatToPlainString(_modDef2769["Xm+emB"], { displayNoun }) };
-  const TableRowGroupTitle = characters(7113).TableRowGroupTitle;
+  const TableRowGroupTitle = characters(7114).TableRowGroupTitle;
   intl = characters(1114).intl;
   items1 = [closure_5(TableRowGroupTitle, obj2), , ];
   const obj3 = {
@@ -186,7 +186,7 @@ export default function GameOrganizationCharacterList(characters) {
   const tmp7 = closure_5;
   if (someResult) {
     const obj4 = { variant: "body-md/normal", color: "text-muted", children: intl2.formatToPlainString(_modDef2769.ybJIQJ, obj5) };
-    const Text = tmp4(5925).Text;
+    const Text = tmp4(5926).Text;
     intl2 = tmp4(1114).intl;
     obj5 = { displayNoun };
     someResult = tmp7(Text, obj4);

@@ -1,18 +1,18 @@
-// Module ID: 17570
-// Function ID: 17571
+// Module ID: 17618
+// Function ID: 17619
 // Name: useBountyPauseAppStoreSheet
-// Dependencies: [19, 6271, 1071, 17568, 10073, 17567, 1109, 6276, 9949, 10075, 9938, 6278, 10098, 17564, 2]
+// Dependencies: [19, 6272, 1071, 17616, 10073, 17615, 1109, 6277, 9949, 10075, 9938, 6279, 10098, 17612, 2]
 // Exports: useBountyPauseAppStoreSheet
 
-// Module 17570 (useBountyPauseAppStoreSheet)
+// Module 17618 (useBountyPauseAppStoreSheet)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
-import QuestConstants from "QuestConstants" /* 6271 */;
-import AdCreativeType from "AdCreativeType" /* 6278 */;
+import QuestConstants from "QuestConstants" /* 6272 */;
+import AdCreativeType from "AdCreativeType" /* 6279 */;
 import AnalyticsActions from "AnalyticsActions" /* 9938 */;
 import trackAppStoreOverlaySurfaceClicked from "trackAppStoreOverlaySurfaceClicked" /* 10098 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 17564 */;
-import QuestCustomAppStoreOverlayUtils from "QuestCustomAppStoreOverlayUtils" /* 17567 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17612 */;
+import QuestCustomAppStoreOverlayUtils from "QuestCustomAppStoreOverlayUtils" /* 17615 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -137,7 +137,7 @@ export function useBountyPauseAppStoreSheet(bounty) {
         const tmp3 = require;
         if (arg0 === AdsVideoTypes.PlaybackTriggerSource.USER_INTERACTION) {
           if (null != c5) {
-            if (tmp5 === tmp3(17568).BountiesMobileQuestBarCtrVariant.FIRST_TAP_APP_STORE_OVERLAY) {
+            if (tmp5 === tmp3(17616).BountiesMobileQuestBarCtrVariant.FIRST_TAP_APP_STORE_OVERLAY) {
               if (!ref.current) {
                 tmp9.current = true;
                 const promise = callback1();

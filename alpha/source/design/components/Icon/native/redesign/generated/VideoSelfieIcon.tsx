@@ -1,13 +1,13 @@
 // Module ID: 8253
 // Function ID: 8254
 // Name: VideoSelfieIcon
-// Dependencies: [19, 21, 575, 6120, 8254, 2]
+// Dependencies: [19, 21, 575, 6121, 8254, 2]
 // Exports: VideoSelfieIcon
 
 // Module 8253 (VideoSelfieIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6120 */;
+import BaseIconImage2 from "BaseIconImage" /* 6121 */;
 import AssetRegistry from "AssetRegistry" /* 8254 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

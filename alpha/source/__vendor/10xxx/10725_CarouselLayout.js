@@ -1,7 +1,7 @@
 // Module ID: 10725
 // Function ID: 10726
 // Name: CarouselLayout
-// Dependencies: [19, 17, 21, 10724, 10719, 10726, 1662, 10731, 10732, 10717, 10735, 7189, 10736, 10739]
+// Dependencies: [19, 17, 21, 10724, 10719, 10726, 1662, 10731, 10732, 10717, 10735, 7190, 10736, 10739]
 
 // Module 10725 (CarouselLayout)
 import react_native from "react-native" /* 17 */;

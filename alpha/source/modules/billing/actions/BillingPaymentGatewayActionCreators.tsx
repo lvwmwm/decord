@@ -1,17 +1,17 @@
-// Module ID: 6168
-// Function ID: 6169
+// Module ID: 6169
+// Function ID: 6170
 // Name: BillingPaymentGatewayActionCreators
-// Dependencies: [5, 1071, 1082, 3, 1114, 6157, 6169, 572, 38, 6170, 6171, 1289, 6080, 6078, 2]
+// Dependencies: [5, 1071, 1082, 3, 1114, 6158, 6170, 572, 38, 6171, 6172, 1289, 6081, 6079, 2]
 // Exports: confirmCardPaymentSource, confirmEPS, confirmPaymentElementSource, confirmPrzelewy24, createAdyenPaymentSourceToken, createAdyenPrepaidPaymentSource, createAdyenVaultablePaymentSource, createBraintreePaymentSource, createCardToken, createExpressCheckoutPaymentMethod, createPaymentSourceToken, createStripePaymentSource, paymentIntentSucceeded, submitElementsAndCreateStripePaymentMethod
 
-// Module 6168 (BillingPaymentGatewayActionCreators)
+// Module 6169 (BillingPaymentGatewayActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1114 */;
-import BillingSharedActionCreators from "BillingSharedActionCreators" /* 6157 */;
-import react from "react" /* 6169 */;
-import StripeUtilsAll from "StripeUtils" /* 6171 */;
+import BillingSharedActionCreators from "BillingSharedActionCreators" /* 6158 */;
+import react from "react" /* 6170 */;
+import StripeUtilsAll from "StripeUtils" /* 6172 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants_mod from "Constants" /* 1071 */;
 import Constants_mod2 from "Constants" /* 1082 */;
@@ -420,29 +420,86 @@ function submitElementsForPaymentElement() {
   return obj(...arguments);
 }
 obj = function _submitElementsForPaymentElement() {
-  obj = _asyncToGenerator(async (arg0) => {
-    let c4;
-    let c5;
-    let closure_3;
+  obj = _asyncToGenerator(async (arg0, value) => {
     let closure_0 = arg0;
-    let closure_1 = arg1;
-    let value = tmp;
-    let tmp24 = closure_1;
-    if (closure_1 === undefined) {
-      tmp24 = null;
+    let closure_1 = value;
+    if (c5 === 2) {
+      c5 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: null };
+      }
+    } else {
+      try {
+        let c1;
+        c5 = 2;
+        if (0 === c4) {
+          if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            let closure_3 = tmp4;
+            value = tmp;
+            c1 = undefined;
+            let tmp24 = closure_1;
+            if (closure_1 === undefined) {
+              tmp24 = null;
+            }
+            c1 = tmp24;
+            value = undefined;
+            c4 = 1;
+            c5 = 1;
+            return { value: "formatToPlainString", done: true };
+          }
+        } else if (1 === c4) {
+          if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 3;
+            const obj4 = { value, done: true };
+            return obj4;
+          } else if (null == closure_0) {
+            throw closure_131_12("Stripe Elements not loaded", true, c1);
+          } else {
+            c4 = 2;
+            c5 = 1;
+            const obj5 = { value: closure_0.submit(), done: false };
+            return obj5;
+          }
+        } else if (arg0 === 1) {
+          c5 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c5 = 3;
+          const obj6 = { value, done: true };
+          return obj6;
+        } else {
+          closure_131_11.info("Stripe Elements submit response: ", value);
+          if (null != value.error) {
+            closure_131_11.error("Stripe Elements submit error: ", value.error);
+            throw closure_131_12(value.error, true, c1);
+          } else {
+            c5 = 3;
+            obj = { value, done: true };
+            return obj;
+          }
+        }
+      } catch (tmp25) {
+        c5 = 3;
+        throw tmp25;
+      }
     }
-    let c1 = tmp24;
-    await "formatToPlainString";
-    if (null == closure_0) {
-      throw closure_131_12("Stripe Elements not loaded", true, c1);
-    }
-    value = await closure_0.submit();
-    closure_131_11.info("Stripe Elements submit response: ", value);
-    if (null != value.error) {
-      closure_131_11.error("Stripe Elements submit error: ", value.error);
-      throw closure_131_12(value.error, true, c1);
-    }
-    return value;
   });
   return obj(...arguments);
 };
@@ -452,33 +509,93 @@ function createStripePaymentMethodWithElements() {
 obj = function _createStripePaymentMethodWithElements() {
   obj = _asyncToGenerator(async (arg0, elements) => {
     let closure_3;
-    let closure_4;
     let closure_0 = arg0;
     let closure_2 = arg2;
     let c5 = 0;
     let c6 = 0;
     const iter = (async (arg0, value) => {
-      let tmp31 = closure_2;
-      if (closure_2 === undefined) {
-        tmp31 = null;
+      if (c6 === 2) {
+        c6 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          return { value, done: true };
+        } else {
+          return { value: "JSON", done: null };
+        }
+      } else {
+        try {
+          let c2;
+          let tmp;
+          let paymentMethod;
+          let error;
+          c6 = 2;
+          if (0 === c5) {
+            if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 3;
+              return { value, done: true };
+            } else {
+              closure_4 = tmp4;
+              c2 = undefined;
+              let tmp31 = closure_2;
+              if (closure_2 === undefined) {
+                tmp31 = null;
+              }
+              c2 = tmp31;
+              tmp = undefined;
+              paymentMethod = undefined;
+              error = undefined;
+              c5 = 1;
+              c6 = 1;
+              return { value: "formatToPlainString", done: true };
+            }
+          } else if (1 === c5) {
+            if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 3;
+              return { value, done: true };
+            } else {
+              c5 = 2;
+              c6 = 1;
+              const obj5 = { elements };
+              const obj6 = { value: closure_0.createPaymentMethod(obj5), done: false };
+              return obj6;
+            }
+          } else if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 3;
+            return { value, done: true };
+          } else {
+            tmp = value;
+            paymentMethod = tmp.paymentMethod;
+            error = tmp.error;
+            if (null != error) {
+              closure_132_11.error("Stripe createPaymentMethod error: ", error);
+              throw closure_132_12(error, true, c2);
+            } else if (null == paymentMethod) {
+              const obj8 = { paymentMethod, error };
+              closure_132_11.warn("Stripe createPaymentMethod failed to return payment method: ", obj8);
+              throw closure_132_12("paymentMethod not available with successful stripe call", true, c2);
+            } else {
+              closure_132_20.hasCreatedPaymentMethod = true;
+              c6 = 3;
+              return { value: { paymentMethod, error }, done: true };
+            }
+          }
+        } catch (tmp32) {
+          c6 = 3;
+          throw tmp32;
+        }
       }
-      let c2 = tmp31;
-      await "formatToPlainString";
-      const obj5 = { elements };
-      const tmp = await closure_0.createPaymentMethod(obj5);
-      const paymentMethod = tmp.paymentMethod;
-      const error = tmp.error;
-      if (null != error) {
-        closure_132_11.error("Stripe createPaymentMethod error: ", error);
-        throw closure_132_12(error, true, c2);
-      }
-      if (null == paymentMethod) {
-        const obj8 = { paymentMethod, error };
-        closure_132_11.warn("Stripe createPaymentMethod failed to return payment method: ", obj8);
-        throw closure_132_12("paymentMethod not available with successful stripe call", true, c2);
-      }
-      closure_132_20.hasCreatedPaymentMethod = true;
-      return { paymentMethod, error };
     })();
     iter.next();
     return iter;
@@ -548,7 +665,7 @@ obj = function _createExpressCheckoutPaymentMethod() {
             billingAddressToken = undefined;
             c3 = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c3) {
           if (arg0 === 1) {
@@ -711,7 +828,7 @@ obj = function _confirmPaymentElementSource() {
                 billing_details = undefined;
                 c10 = 3;
                 c11 = 1;
-                return { value: "formatToPlainString", done: null };
+                return { value: "formatToPlainString", done: true };
               }
               break;
             }
@@ -1019,7 +1136,7 @@ obj = function _confirmCardPaymentSource() {
             closure_10 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c5) {
           if (arg0 === 1) {
@@ -1372,7 +1489,7 @@ obj = function _createAdyenVaultablePaymentSource() {
               adyen_redirect_url = undefined;
               c12 = 1;
               c13 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c12) {
             if (arg0 === 1) {

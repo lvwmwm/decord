@@ -1,10 +1,10 @@
-// Module ID: 6020
-// Function ID: 6021
+// Module ID: 6021
+// Function ID: 6022
 // Name: MediaFormatParamUtils
 // Dependencies: [1384, 2]
 // Exports: withMediaFormat
 
-// Module 6020 (MediaFormatParamUtils)
+// Module 6021 (MediaFormatParamUtils)
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import size from "module_2" /* 2 */;
 

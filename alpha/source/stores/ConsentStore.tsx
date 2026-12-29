@@ -1,9 +1,9 @@
-// Module ID: 6076
-// Function ID: 6077
+// Module ID: 6077
+// Function ID: 6078
 // Name: ConsentStore
 // Dependencies: [504, 572, 2]
 
-// Module 6076 (ConsentStore)
+// Module 6077 (ConsentStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

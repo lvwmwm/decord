@@ -1,13 +1,13 @@
-// Module ID: 21339
-// Function ID: 21340
+// Module ID: 21361
+// Function ID: 21362
 // Name: FormEmojiPicker
-// Dependencies: [19, 1395, 21, 5344, 17872, 5348, 1114, 17871, 7022, 9725, 5925, 11979, 2]
+// Dependencies: [19, 1395, 21, 5344, 17886, 5348, 1114, 17885, 7023, 9725, 5926, 11978, 2]
 // Exports: default
 
-// Module 21339 (FormEmojiPicker)
+// Module 21361 (FormEmojiPicker)
 import Fragment from "Fragment" /* 21 */;
 import EmojiConstants from "EmojiConstants" /* 1395 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11979 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11978 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -32,7 +32,7 @@ export default function FormEmojiPicker(emoji) {
     }
     emojiId = convertSurrogateToName(emojiName, false);
   }
-  let obj = guildId(17872);
+  let obj = guildId(17886);
   const emojiByIdOrName = obj.useEmojiByIdOrName(guildId, emojiId);
   let allEmojiNamesString = null;
   if (null != emojiByIdOrName) {
@@ -42,11 +42,11 @@ export default function FormEmojiPicker(emoji) {
   const intl = tmp4(1114).intl;
   const stringResult = intl.string(guildId(1114).t.gXAN3P);
   if (null != emojiId) {
-    tmp10 = jsx(onChange(17871), { guildId, id: emojiId });
+    tmp10 = jsx(onChange(17885), { guildId, id: emojiId });
     tmp9 = jsx;
   } else {
     tmp9 = jsx;
-    const Icon = tmp4(7022).TableRow.Icon;
+    const Icon = tmp4(7023).TableRow.Icon;
     tmp10 = <Icon IconComponent={guildId(9725).ReactionIcon} />;
   }
   const obj4 = {
@@ -75,10 +75,10 @@ export default function FormEmojiPicker(emoji) {
       const result = obj.openEmojiPickerActionSheet(obj2);
     }
   };
-  const TableRow = tmp4(7022).TableRow;
+  const TableRow = tmp4(7023).TableRow;
   if (allEmojiNamesString == null) {
     const obj5 = { variant: "body-md/medium", color: "text-muted", children: stringResult };
-    allEmojiNamesString = tmp9(tmp4(5925).Text, obj5);
+    allEmojiNamesString = tmp9(tmp4(5926).Text, obj5);
   }
   return tmp9(TableRow, obj4);
 };

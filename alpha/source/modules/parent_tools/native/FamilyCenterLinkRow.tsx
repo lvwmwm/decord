@@ -1,13 +1,13 @@
-// Module ID: 17453
-// Function ID: 17454
+// Module ID: 17501
+// Function ID: 17502
 // Name: FamilyCenterLinkRow
-// Dependencies: [19, 17, 21, 5398, 17454, 17455, 2]
+// Dependencies: [19, 17, 21, 5398, 17502, 17503, 2]
 // Exports: default
 
-// Module 17453 (FamilyCenterLinkRow)
+// Module 17501 (FamilyCenterLinkRow)
 import react_native from "react-native" /* 17 */;
-import FamilyCenterLinkWrapperDefault from "FamilyCenterLinkWrapper" /* 17454 */;
-import FamilyCenterRequestorDetailsDefault from "FamilyCenterRequestorDetails" /* 17455 */;
+import FamilyCenterLinkWrapperDefault from "FamilyCenterLinkWrapper" /* 17502 */;
+import FamilyCenterRequestorDetailsDefault from "FamilyCenterRequestorDetails" /* 17503 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

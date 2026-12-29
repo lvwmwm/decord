@@ -1,14 +1,14 @@
-// Module ID: 14259
-// Function ID: 14260
+// Module ID: 14327
+// Function ID: 14328
 // Name: TabsGradient
-// Dependencies: [19, 1071, 21, 1662, 5952, 5398, 5936, 2]
+// Dependencies: [19, 1071, 21, 1662, 5953, 5398, 5937, 2]
 // Exports: default
 
-// Module 14259 (TabsGradient)
+// Module 14327 (TabsGradient)
 import Constants from "Constants" /* 1071 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import spring_spring from "spring/spring" /* 5936 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
+import spring_spring from "spring/spring" /* 5937 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

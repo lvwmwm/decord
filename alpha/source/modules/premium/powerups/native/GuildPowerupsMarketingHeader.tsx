@@ -1,19 +1,19 @@
-// Module ID: 15592
-// Function ID: 15593
+// Module ID: 15644
+// Function ID: 15645
 // Name: GuildPowerupsMarketingHeader
-// Dependencies: [19, 17, 8700, 21, 5398, 575, 671, 5925, 15593, 13938, 13957, 1114, 2967, 15594, 2]
+// Dependencies: [19, 17, 8700, 21, 5398, 575, 671, 5926, 15645, 14006, 14025, 1114, 2967, 15646, 2]
 // Exports: default
 
-// Module 15592 (GuildPowerupsMarketingHeader)
+// Module 15644 (GuildPowerupsMarketingHeader)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13938 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13957 */;
-import useMarketablePowerupPerksDefault from "useMarketablePowerupPerks" /* 15593 */;
-import orderMarketablePerksForDisplayDefault from "orderMarketablePerksForDisplay" /* 15594 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 14006 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 14025 */;
+import useMarketablePowerupPerksDefault from "useMarketablePowerupPerks" /* 15645 */;
+import orderMarketablePerksForDisplayDefault from "orderMarketablePerksForDisplay" /* 15646 */;
 import react from "react" /* 19 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8700 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -64,7 +64,7 @@ export default function GuildPowerupsMarketingHeader(guild) {
     }
     if (0 !== num) {
       ({ style: tmp.text, variant: "body-sm/semibold", children: format(v7lwpzR, obj7) });
-      const Text = guild(5925).Text;
+      const Text = guild(5926).Text;
       const intl = guild(1114).intl;
       format = intl.format;
       let str2 = "";

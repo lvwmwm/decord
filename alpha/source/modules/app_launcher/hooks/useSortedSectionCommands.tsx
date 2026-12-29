@@ -1,13 +1,13 @@
-// Module ID: 13602
-// Function ID: 13603
+// Module ID: 13671
+// Function ID: 13672
 // Name: useSortedSectionCommands
-// Dependencies: [32, 19, 13603, 13536, 1088, 2]
+// Dependencies: [32, 19, 13672, 13605, 1088, 2]
 // Exports: default
 
-// Module 13602 (useSortedSectionCommands)
+// Module 13671 (useSortedSectionCommands)
 import DurationsDefault from "Durations" /* 1088 */;
-import ApplicationDirectoryActionCreatorsAll from "ApplicationDirectoryActionCreators" /* 13536 */;
-import AppLauncherConstants from "AppLauncherConstants" /* 13603 */;
+import ApplicationDirectoryActionCreatorsAll from "ApplicationDirectoryActionCreators" /* 13605 */;
+import AppLauncherConstants from "AppLauncherConstants" /* 13672 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -42,7 +42,7 @@ export default function useSortedSectionCommands(sectionId) {
   }, items);
   const items1 = [memo];
   const memo1 = react.useMemo(() => {
-    const f145755 = (command) => command.command;
+    const f146097 = (command) => command.command;
     if (memo.length <= 1) {
       return { popularSortedCommands: memo, canSort: false };
     } else {
@@ -72,8 +72,8 @@ export default function useSortedSectionCommands(sectionId) {
             return 1;
           }
         });
-        obj = { popularSortedCommands: mapped.map(f145755), canSort: true };
-        const obj3 = { popularSortedCommands: mapped.map(f145755), canSort: true };
+        obj = { popularSortedCommands: mapped.map(f146097), canSort: true };
+        const obj3 = { popularSortedCommands: mapped.map(f146097), canSort: true };
       } else {
         obj = { popularSortedCommands: memo, canSort: false };
       }

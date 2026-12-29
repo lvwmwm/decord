@@ -1,11 +1,11 @@
 // Module ID: 9740
 // Function ID: 9741
 // Name: NitroCoinSpotIllustration
-// Dependencies: [19, 21, 9741, 9742, 9743, 7122, 6121, 2]
+// Dependencies: [19, 21, 9741, 9742, 9743, 7123, 6122, 2]
 
 // Module 9740 (NitroCoinSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7122 */;
+import react_native from "react-native" /* 7123 */;
 import _modDef9741 from "module_9741" /* 9741 */;
 import _modDef9742 from "module_9742" /* 9742 */;
 import _modDef9743 from "module_9743" /* 9743 */;

@@ -1,15 +1,15 @@
 // Module ID: 10276
 // Function ID: 10277
 // Name: NitroLimitUpsellBar
-// Dependencies: [17, 21, 5398, 575, 8274, 6121, 10277, 5925, 1114, 10278, 5939, 2]
+// Dependencies: [17, 21, 5398, 575, 8274, 6122, 10277, 5926, 1114, 10278, 5940, 2]
 // Exports: default
 
 // Module 10276 (NitroLimitUpsellBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import WarningIcon from "WarningIcon" /* 8274 */;
 import AssetRegistryDefault from "AssetRegistry" /* 10277 */;
 import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10278 */;
@@ -65,7 +65,7 @@ export default function NitroLimitUpsellBar(isAtLimit) {
   if (isAtLimit) {
     Button = NitroUpsellButtonDefault;
   } else {
-    Button = tmp12(5939).Button;
+    Button = tmp12(5940).Button;
   }
   const obj6 = { size: "sm", text: intl2.string(intl3.t["8x0jKT"]), onPress, loading };
   intl2 = tmp12(1114).intl;

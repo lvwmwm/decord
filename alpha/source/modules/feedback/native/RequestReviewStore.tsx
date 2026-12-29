@@ -1,9 +1,9 @@
-// Module ID: 16127
-// Function ID: 16128
+// Module ID: 16177
+// Function ID: 16178
 // Name: RequestReviewStore
-// Dependencies: [5823, 1249, 5302, 1071, 1634, 16128, 5606, 16129, 5544, 5543, 7159, 16131, 1091, 510, 1259, 504, 572, 2]
+// Dependencies: [5824, 1249, 5302, 1071, 1634, 16178, 5607, 16179, 5544, 5543, 7160, 16181, 1091, 510, 1259, 504, 572, 2]
 
-// Module 16127 (RequestReviewStore)
+// Module 16177 (RequestReviewStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -13,11 +13,11 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import TimeUtils from "TimeUtils" /* 5606 */;
-import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7159 */;
-import requestReviewModalDefault from "requestReviewModal" /* 16129 */;
-import InstallTime from "InstallTime" /* 16131 */;
-import ExperimentStore from "ExperimentStore" /* 5823 */;
+import TimeUtils from "TimeUtils" /* 5607 */;
+import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7160 */;
+import requestReviewModalDefault from "requestReviewModal" /* 16179 */;
+import InstallTime from "InstallTime" /* 16181 */;
+import ExperimentStore from "ExperimentStore" /* 5824 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import size from "module_2" /* 2 */;
@@ -31,7 +31,7 @@ function delayShowReviewRequestModal() {
   }
   obj = MetaQuestUtils;
   if (!obj.isMetaQuest()) {
-    const RequestReviewNoTTIExperiment = tmp4(16128).RequestReviewNoTTIExperiment;
+    const RequestReviewNoTTIExperiment = tmp4(16178).RequestReviewNoTTIExperiment;
     let skipTTICheck = RequestReviewNoTTIExperiment.getConfig({ location: "RequestReviewStore" }).skipTTICheck;
     let tmp6 = closure_10;
     if (tmp6) {
@@ -43,7 +43,7 @@ function delayShowReviewRequestModal() {
     }
     if (tmp6) {
       const _setTimeout = setTimeout;
-      timeout = setTimeout(showReviewRequestModal, tmp4(5606).MS_PER_MINUTE);
+      timeout = setTimeout(showReviewRequestModal, tmp4(5607).MS_PER_MINUTE);
     }
   }
 }

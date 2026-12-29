@@ -1,12 +1,12 @@
-// Module ID: 16386
-// Function ID: 16387
+// Module ID: 16437
+// Function ID: 16438
 // Name: ConjureCustomWidget
-// Dependencies: [5262, 504, 1456, 7905, 15573, 2]
+// Dependencies: [5262, 504, 1456, 7906, 15625, 2]
 // Exports: composeConjureCustomWidgetPrompt, useCanConjureCustomWidget
 
-// Module 16386 (ConjureCustomWidget)
-import ConjureUtils from "ConjureUtils" /* 7905 */;
-import conjureLinkEmbeds from "conjureLinkEmbeds" /* 15573 */;
+// Module 16437 (ConjureCustomWidget)
+import ConjureUtils from "ConjureUtils" /* 7906 */;
+import conjureLinkEmbeds from "conjureLinkEmbeds" /* 15625 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import size from "module_2" /* 2 */;
 

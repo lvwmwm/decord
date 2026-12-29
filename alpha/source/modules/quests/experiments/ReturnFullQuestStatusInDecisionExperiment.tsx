@@ -1,10 +1,10 @@
-// Module ID: 17715
-// Function ID: 17716
+// Module ID: 12227
+// Function ID: 12228
 // Name: ReturnFullQuestStatusInDecisionExperiment
 // Dependencies: [1456, 2]
 // Exports: getReturnFullQuestStatusInDecision
 
-// Module 17715 (ReturnFullQuestStatusInDecisionExperiment)
+// Module 12227 (ReturnFullQuestStatusInDecisionExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 15273
-// Function ID: 15274
+// Module ID: 15327
+// Function ID: 15328
 // Name: InlinePriceTag
-// Dependencies: [19, 17, 6204, 1071, 21, 5398, 5925, 2121, 8536, 8537, 8960, 1114, 8927, 2183, 9770, 9749, 9752, 504, 9763, 1383, 9066, 8919, 15274, 575, 2]
+// Dependencies: [19, 17, 6205, 1071, 21, 5398, 5926, 2121, 8536, 8537, 8960, 1114, 8927, 2183, 9770, 9749, 9752, 504, 9763, 1383, 9066, 8919, 15328, 575, 2]
 // Exports: default
 
-// Module 15273 (InlinePriceTag)
+// Module 15327 (InlinePriceTag)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,7 +13,7 @@ import intl3 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8536 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 8537 */;
 import useCurrentUser from "useCurrentUser" /* 8927 */;
@@ -23,7 +23,7 @@ import useVirtualCurrencyData from "useVirtualCurrencyData" /* 9752 */;
 import CollectiblesShopPricePlaceholder from "CollectiblesShopPricePlaceholder" /* 9763 */;
 import useProductDisableState from "useProductDisableState" /* 9770 */;
 import react from "react" /* 19 */;
-import IAPStore from "IAPStore" /* 6204 */;
+import IAPStore from "IAPStore" /* 6205 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -32,7 +32,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp6;
-const ExpressiveNitroUpsellDefault = tmp6(15274);
+const ExpressiveNitroUpsellDefault = tmp6(15328);
 function PriceTag(color) {
   let icon;
   let items;

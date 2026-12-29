@@ -1,20 +1,20 @@
-// Module ID: 18218
-// Function ID: 18219
+// Module ID: 18232
+// Function ID: 18233
 // Name: UserSettingsStartupTimings
-// Dependencies: [5, 32, 19, 17, 1365, 1071, 21, 5398, 575, 5925, 10029, 1637, 11458, 504, 9, 9956, 9212, 7792, 5924, 7113, 7021, 1366, 7022, 12878, 2]
+// Dependencies: [5, 32, 19, 17, 1365, 1071, 21, 5398, 575, 5926, 10029, 1637, 11457, 504, 9, 9956, 9212, 7793, 5925, 7114, 7022, 1366, 7023, 12952, 2]
 // Exports: default
 
-// Module 18218 (UserSettingsStartupTimings)
+// Module 18232 (UserSettingsStartupTimings)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import TableCheckboxRow from "TableCheckboxRow" /* 7021 */;
-import TableRow4 from "TableRow" /* 7022 */;
-import TableRowGroup6 from "TableRowGroup" /* 7113 */;
-import serializeAppStartLogsDefault from "serializeAppStartLogs" /* 11458 */;
-import ShareIcon from "ShareIcon" /* 12878 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import TableCheckboxRow from "TableCheckboxRow" /* 7022 */;
+import TableRow4 from "TableRow" /* 7023 */;
+import TableRowGroup6 from "TableRowGroup" /* 7114 */;
+import serializeAppStartLogsDefault from "serializeAppStartLogs" /* 11457 */;
+import ShareIcon from "ShareIcon" /* 12952 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -285,14 +285,14 @@ export default function UserSettingsStartupTimings() {
       items2[8] = React4(Code, obj21);
       items[1] = metroImportAll(TableRowGroup2, obj18);
       const obj22 = { title: "Legend", hasIcons: false, children: metroImportAll(TableRow2, obj23) };
-      const TableRowGroup3 = tmp3(7113).TableRowGroup;
+      const TableRowGroup3 = tmp3(7114).TableRowGroup;
       obj23 = { label: React4(authStore, obj24) };
       obj24 = { children: items11 };
-      TableRow2 = tmp3(7022).TableRow;
+      TableRow2 = tmp3(7023).TableRow;
       items11 = [metroImportAll(Code, { children: "\u2615 - Java / Kotlin" }), metroImportAll(Code, { children: "\u{1F3A8} - React render" }), metroImportAll(Code, { children: "\u{1F4BE} - CacheStore" }), metroImportAll(Code, { children: "\u{1F9A5} - Slow Store Update / Handler" }), metroImportAll(Code, { children: "\u{1F3C3} - Startup Event" }), metroImportAll(Code, { children: "\u{1F310} - Socket Event" })];
       items[2] = metroImportAll(TableRowGroup3, obj22);
       const obj25 = { title: "Detailed Times", hasIcons: false, children: items12 };
-      const TableRowGroup4 = tmp3(7113).TableRowGroup;
+      const TableRowGroup4 = tmp3(7114).TableRowGroup;
       items12 = [, ];
       const obj26 = {
         label: "Hide the Noise",
@@ -312,9 +312,9 @@ export default function UserSettingsStartupTimings() {
       items12[1] = metroImportAll(TableCheckboxRow.TableCheckboxRow, obj27);
       items[3] = React4(TableRowGroup4, obj25);
       const obj28 = { title: "Share Timings", hasIcons: true, children: metroImportAll(TableRow3, obj29) };
-      const TableRowGroup5 = tmp3(7113).TableRowGroup;
+      const TableRowGroup5 = tmp3(7114).TableRowGroup;
       obj29 = { icon: metroImportAll(ShareIcon.ShareIcon, {}), label: "Copy timings to clipboard.", arrow: true, onPress };
-      TableRow3 = tmp3(7022).TableRow;
+      TableRow3 = tmp3(7023).TableRow;
       items[4] = metroImportAll(TableRowGroup5, obj28);
       items13 = [React4(Stack, obj), ];
       const obj30 = { style: border.border };
@@ -328,6 +328,6 @@ export default function UserSettingsStartupTimings() {
     }
   };
   obj6 = { paddingBottom: bottom + tmp2(575).space.PX_16 };
-  FlashList = tmp10(7792).FlashList;
+  FlashList = tmp10(7793).FlashList;
   return closure_8(checked, obj4);
 };

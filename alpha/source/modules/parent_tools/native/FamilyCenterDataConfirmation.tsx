@@ -1,29 +1,29 @@
-// Module ID: 13087
-// Function ID: 13088
+// Module ID: 13159
+// Function ID: 13160
 // Name: FamilyCenterDataConfirmation
-// Dependencies: [19, 21, 5924, 5925, 7113, 7022, 8583, 1114, 2935, 13088, 6124, 10999, 6978, 13090, 8261, 13092, 11629, 6143, 13093, 10949, 7106, 2]
+// Dependencies: [19, 21, 5925, 5926, 7114, 7023, 8583, 1114, 2935, 13160, 6125, 10999, 6979, 13162, 8261, 13164, 11628, 6144, 13165, 10949, 7107, 2]
 // Exports: default
 
-// Module 13087 (FamilyCenterDataConfirmation)
+// Module 13159 (FamilyCenterDataConfirmation)
 import intl37 from "intl" /* 1114 */;
 import _modDef2935 from "module_2935" /* 2935 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import UserPlusIcon from "UserPlusIcon" /* 6124 */;
-import ClockIcon from "ClockIcon" /* 6143 */;
-import ForumIcon from "ForumIcon" /* 6978 */;
-import TableRow2 from "TableRow" /* 7022 */;
-import XSmallIcon from "XSmallIcon" /* 7106 */;
-import TableRowGroup2 from "TableRowGroup" /* 7113 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import UserPlusIcon from "UserPlusIcon" /* 6125 */;
+import ClockIcon from "ClockIcon" /* 6144 */;
+import ForumIcon from "ForumIcon" /* 6979 */;
+import TableRow2 from "TableRow" /* 7023 */;
+import XSmallIcon from "XSmallIcon" /* 7107 */;
+import TableRowGroup2 from "TableRowGroup" /* 7114 */;
 import CreditCardIcon from "CreditCardIcon" /* 8261 */;
 import useSubscriptionParentalConsentEnabledDefault from "useSubscriptionParentalConsentEnabled" /* 8583 */;
 import SettingsIcon from "SettingsIcon" /* 10949 */;
 import ServerIcon from "ServerIcon" /* 10999 */;
-import FlagIcon from "FlagIcon" /* 11629 */;
-import useAgeSpecificText12 from "useAgeSpecificText" /* 13088 */;
-import PhoneIcon from "PhoneIcon" /* 13090 */;
-import GiftIcon from "GiftIcon" /* 13092 */;
-import PiggyBankIcon from "PiggyBankIcon" /* 13093 */;
+import FlagIcon from "FlagIcon" /* 11628 */;
+import useAgeSpecificText12 from "useAgeSpecificText" /* 13160 */;
+import PhoneIcon from "PhoneIcon" /* 13162 */;
+import GiftIcon from "GiftIcon" /* 13164 */;
+import PiggyBankIcon from "PiggyBankIcon" /* 13165 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -189,7 +189,7 @@ export default function FamilyCenterDataConfirmation() {
   intl36 = tmp4(1114).intl;
   items1[2] = obj10;
   const obj11 = { spacing: 24, children: items2 };
-  const Stack = tmp4(5924).Stack;
+  const Stack = tmp4(5925).Stack;
   items2 = [_false(RowGroup, { title: stringResult, rows: items }), _false(RowGroup, { title: stringResult1, rows: items1 }), ];
   const obj12 = { title: stringResult2, rows: items3 };
   items3 = [{ header: ageSpecificText10, description: ageSpecificText11, IconComponent: XSmallIcon.XSmallIcon, negative: true }];

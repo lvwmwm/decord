@@ -1,15 +1,15 @@
-// Module ID: 15033
-// Function ID: 15034
+// Module ID: 15088
+// Function ID: 15089
 // Name: openQuestCollectibleRewardModal
-// Dependencies: [1392, 6271, 21, 5398, 575, 504, 10053, 9932, 5925, 1114, 9907, 10630, 2]
+// Dependencies: [1392, 6272, 21, 5398, 575, 504, 10053, 9932, 5926, 1114, 9907, 10630, 2]
 // Exports: openQuestCollectibleRewardModal
 
-// Module 15033 (openQuestCollectibleRewardModal)
+// Module 15088 (openQuestCollectibleRewardModal)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import QuestConstants from "QuestConstants" /* 6271 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import QuestConstants from "QuestConstants" /* 6272 */;
 import getQuestLogger from "getQuestLogger" /* 9907 */;
 import hooks_QuestHooks from "hooks/QuestHooks" /* 9932 */;
 import QuestRewardUtils from "QuestRewardUtils" /* 10053 */;

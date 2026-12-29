@@ -1,17 +1,17 @@
-// Module ID: 13832
-// Function ID: 13833
+// Module ID: 13900
+// Function ID: 13901
 // Name: ApplicationCommandBar
-// Dependencies: [32, 19, 17, 5311, 21, 5398, 575, 6268, 7031, 1114, 1189, 504, 13691, 6121, 5925, 8423, 6066, 13833, 2]
+// Dependencies: [32, 19, 17, 5311, 21, 5398, 575, 6269, 7032, 1114, 1189, 504, 13759, 6122, 5926, 8423, 6067, 13901, 2]
 // Exports: default
 
-// Module 13832 (ApplicationCommandBar)
+// Module 13900 (ApplicationCommandBar)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import usePreviousDefault from "usePrevious" /* 6066 */;
-import LegacyTokens from "LegacyTokens" /* 6268 */;
-import Pressables from "Pressables" /* 7031 */;
-import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13691 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import usePreviousDefault from "usePrevious" /* 6067 */;
+import LegacyTokens from "LegacyTokens" /* 6269 */;
+import Pressables from "Pressables" /* 7032 */;
+import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13759 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -41,7 +41,7 @@ let size1;
 let tmp2;
 let tmp4;
 const native = tmp4(1189);
-const DescriptionEllipsisDefault = tmp2(13833);
+const DescriptionEllipsisDefault = tmp2(13901);
 function ApplicationCommandOptionItem(arg0) {
   let LegacyText;
   let intl;
@@ -341,11 +341,11 @@ export default function _default(command) {
   const tmp21 = closure_6;
   if (tmp22) {
     const obj4 = { style: tmp.applicationIcon, source: memo };
-    tmp22 = ref(section(6121), obj4);
+    tmp22 = ref(section(6122), obj4);
   }
   items5 = [tmp22, , , ];
   const obj5 = { style: tmp.applicationName, lineClamp: 1, variant: "body-sm/semibold", color: "mobile-text-heading-primary", children: `/ ${command.displayName}` };
-  items5[1] = ref(command(5925).Text, obj5);
+  items5[1] = ref(command(5926).Text, obj5);
   let options = command.options;
   let mapped;
   if (options != null) {
@@ -385,7 +385,7 @@ export default function _default(command) {
     items6[1] = applicationOptionalOptionsDividerWithNoRequired;
     const items7 = [ref(onPressOption, obj6), , ];
     const obj7 = { style: tmp.applicationOptionalOptionsIndicator, lineClamp: 1, variant: "body-sm/medium", color: "text-muted", children: intl.string(command(1114).t.U19GM3) };
-    const Text = tmp12(5925).Text;
+    const Text = tmp12(5926).Text;
     intl = tmp12(1114).intl;
     items7[1] = ref(Text, obj7);
     const options1 = command.options;

@@ -1,18 +1,18 @@
-// Module ID: 19864
-// Function ID: 19865
+// Module ID: 19896
+// Function ID: 19897
 // Name: ConjureHomeFeatureList
-// Dependencies: [19, 17, 21, 5398, 575, 7850, 5952, 9648, 5925, 8978, 12611, 1114, 4499, 5916, 6143, 11336, 671, 19865, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 7851, 5953, 9648, 5926, 8978, 12687, 1114, 4499, 5917, 6144, 11335, 671, 19897, 2]
 
-// Module 19864 (ConjureHomeFeatureList)
+// Module 19896 (ConjureHomeFeatureList)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import CircleCheckIcon2 from "CircleCheckIcon" /* 7850 */;
-import ShieldIcon2 from "ShieldIcon" /* 11336 */;
-import RobotIcon2 from "RobotIcon" /* 12611 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import CircleCheckIcon2 from "CircleCheckIcon" /* 7851 */;
+import ShieldIcon2 from "ShieldIcon" /* 11335 */;
+import RobotIcon2 from "RobotIcon" /* 12687 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -197,7 +197,7 @@ let closure_14 = {
     const obj7 = { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_WARNING };
     ({ left: nativeDefault.space.PX_6 });
     const TrophyIcon = styles(9648).TrophyIcon;
-    items4 = [closure_5(TrophyIcon, obj7), closure_5(styles(5925).Text, { variant: "footnote/semibold", color: "text-overlay-light", children: 128 })];
+    items4 = [closure_5(TrophyIcon, obj7), closure_5(styles(5926).Text, { variant: "footnote/semibold", color: "text-overlay-light", children: 128 })];
     items1[4] = closure_6(closure_4, obj5);
     const obj8 = { style: items5, children: items6 };
     items5 = [styles.pill, { right: nativeDefault.space.PX_6 }];
@@ -263,7 +263,7 @@ let closure_14 = {
     let items6;
     styles = styles.styles;
     let token;
-    let obj = styles(5916);
+    let obj = styles(5917);
     token = obj.useToken(token(575).colors.BACKGROUND_BRAND);
     items = [token];
     let obj2 = { style: items1, children: items2 };
@@ -274,7 +274,7 @@ let closure_14 = {
       return items;
     }, items);
     let obj3 = { style: styles.profileBanner, colors: memo, start: { x: 0, y: 0.5 }, end: { x: 1, y: 0.5 } };
-    items2 = [closure_5(token(5952), obj3), ];
+    items2 = [closure_5(token(5953), obj3), ];
     const obj5 = { style: items3 };
     items3 = [, ];
     const obj4 = { style: styles.profileBody, children: items4 };
@@ -349,7 +349,7 @@ let closure_14 = {
     items2 = [, ];
     ({ pill: arr3[0], overlayTimer: arr3[1] } = styles);
     const obj7 = { size: "xxs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT };
-    const ClockIcon = styles(6143).ClockIcon;
+    const ClockIcon = styles(6144).ClockIcon;
     items3 = [closure_5(ClockIcon, obj7), ];
     const obj8 = { style: styles.overlayTimerValue };
     items3[1] = closure_5(Line, obj8);

@@ -1,17 +1,17 @@
-// Module ID: 16398
-// Function ID: 16399
+// Module ID: 16449
+// Function ID: 16450
 // Name: UserProfileActivityEmptyStates
-// Dependencies: [32, 19, 17, 1071, 21, 1114, 5398, 575, 5925, 6021, 12, 8194, 5834, 5939, 8444, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 1114, 5398, 575, 5926, 6022, 12, 8194, 5835, 5940, 8444, 2]
 
-// Module 16398 (UserProfileActivityEmptyStates)
+// Module 16449 (UserProfileActivityEmptyStates)
 import _mod12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
 import openUserSettings from "openUserSettings" /* 8444 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -130,7 +130,7 @@ const memoResult = react.memo(function UserProfileActivityEmptyOtherUser(user) {
   let name;
   ({ guildId, channelId } = user);
   let tmp = closure_10();
-  let obj = name(6021);
+  let obj = name(6022);
   name = obj.getName(guildId, channelId, user);
   const intl = user(1114).intl;
   items = [user.id];
@@ -157,7 +157,7 @@ const memoResult = react.memo(function UserProfileActivityEmptyOtherUser(user) {
     obj3.hideAllActionSheets();
   }, items);
   obj4 = { size: "sm", variant: "secondary", text: intl2.string(user(1114).t["g33r/P"]), onPress: callback };
-  Button = user(5939).Button;
+  Button = user(5940).Button;
   intl2 = user(1114).intl;
   return closure_7(EmptyState, obj2);
 });

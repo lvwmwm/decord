@@ -1,16 +1,16 @@
-// Module ID: 11334
-// Function ID: 11335
+// Module ID: 11333
+// Function ID: 11334
 // Name: ConjureProgressCard
-// Dependencies: [19, 17, 21, 5398, 575, 7821, 11304, 5925, 7877, 7850, 7145, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 7822, 11303, 5926, 7878, 7851, 7146, 2]
 // Exports: default
 
-// Module 11334 (ConjureProgressCard)
+// Module 11333 (ConjureProgressCard)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import CircleXIcon2 from "CircleXIcon" /* 7145 */;
-import reactDefault from "react" /* 7821 */;
-import CircleCheckIcon2 from "CircleCheckIcon" /* 7850 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11304 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import CircleXIcon2 from "CircleXIcon" /* 7146 */;
+import reactDefault from "react" /* 7822 */;
+import CircleCheckIcon2 from "CircleCheckIcon" /* 7851 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11303 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -73,7 +73,7 @@ export default function ConjureProgressCard(arg0) {
   let tmp6Result = null;
   if (null != context) {
     let obj4 = { onPress: context.close };
-    tmp6Result = tmp6(tmp7(7877).ActionSheetCloseButton, obj4);
+    tmp6Result = tmp6(tmp7(7878).ActionSheetCloseButton, obj4);
   }
   items[2] = tmp6Result;
   items2 = [tmp4(closure_5, obj2), , ];
@@ -131,7 +131,7 @@ export default function ConjureProgressCard(arg0) {
   let tmp6Result2 = null;
   if (null != error) {
     let obj6 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: error };
-    tmp6Result2 = tmp6(tmp7(5925).Text, obj6);
+    tmp6Result2 = tmp6(tmp7(5926).Text, obj6);
   }
   items2[2] = tmp6Result2;
   return tmp4(closure_5, obj);

@@ -1,16 +1,16 @@
 // Module ID: 8057
 // Function ID: 8058
 // Name: conjureChatConnection
-// Dependencies: [572, 7983, 1114, 4499, 8058, 7995, 7986, 2]
+// Dependencies: [572, 7984, 1114, 4499, 8058, 7996, 7987, 2]
 // Exports: appendTurnStep, sendFailedStep, sendQueuedMessageAction
 
 // Module 8057 (conjureChatConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureAgentReaction from "conjureAgentReaction" /* 7983 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7995 */;
+import conjureAgentReaction from "conjureAgentReaction" /* 7984 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7987 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7996 */;
 import ConjureAnalytics from "ConjureAnalytics" /* 8058 */;
 import size from "module_2" /* 2 */;
 

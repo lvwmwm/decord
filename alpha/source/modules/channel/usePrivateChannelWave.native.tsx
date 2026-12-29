@@ -1,10 +1,10 @@
-// Module ID: 18792
-// Function ID: 18793
+// Module ID: 18806
+// Function ID: 18807
 // Name: usePrivateChannelWave
-// Dependencies: [5, 32, 19, 1071, 5403, 13729, 1100, 6228, 6116, 1114, 18793, 2]
+// Dependencies: [5, 32, 19, 1071, 5403, 13797, 1100, 6229, 6117, 1114, 18807, 2]
 // Exports: default
 
-// Module 18792 (usePrivateChannelWave)
+// Module 18806 (usePrivateChannelWave)
 import MessageConstants from "MessageConstants" /* 5403 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

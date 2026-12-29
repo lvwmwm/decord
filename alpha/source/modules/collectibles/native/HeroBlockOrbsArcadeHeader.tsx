@@ -1,21 +1,21 @@
-// Module ID: 18533
-// Function ID: 18534
+// Module ID: 18547
+// Function ID: 18548
 // Name: HeroBlockOrbsArcadeHeader
-// Dependencies: [32, 19, 17, 5399, 9930, 1071, 21, 575, 10048, 18534, 5398, 9929, 6276, 8279, 5916, 671, 5395, 504, 17633, 1510, 5946, 9145, 6121, 18535, 5952, 5925, 1114, 5939, 6214, 5405, 5431, 2]
+// Dependencies: [32, 19, 17, 5399, 9930, 1071, 21, 575, 10048, 18548, 5398, 9929, 6277, 8279, 5917, 671, 5395, 504, 17681, 1510, 5947, 9145, 6122, 18549, 5953, 5926, 1114, 5940, 6215, 5405, 5431, 2]
 // Exports: default
 
-// Module 18533 (HeroBlockOrbsArcadeHeader)
+// Module 18547 (HeroBlockOrbsArcadeHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import shared from "shared" /* 5405 */;
 import native from "native" /* 5431 */;
-import useToken from "useToken" /* 5916 */;
-import useThemeDefault from "useTheme" /* 6214 */;
-import QuestContent from "QuestContent" /* 6276 */;
+import useToken from "useToken" /* 5917 */;
+import useThemeDefault from "useTheme" /* 6215 */;
+import QuestContent from "QuestContent" /* 6277 */;
 import inlineStyles from "inlineStyles" /* 8279 */;
 import QuestUtils from "QuestUtils" /* 9929 */;
 import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9930 */;
-import _modDef18534 from "module_18534" /* 18534 */;
+import _modDef18548 from "module_18548" /* 18548 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -42,7 +42,7 @@ let obj5;
 let obj6;
 let tmp4;
 let unpackModuleId;
-const Text_Text = tmp4(5925);
+const Text_Text = tmp4(5926);
 function handleVisitArcade() {
   const obj = QuestUtils;
   const obj2 = { mergeExistingRoutes: true, fromContent: QuestContent.QuestContent.ORBS_SHOP_HERO_CTA, scrollToSection: QuestHomeSection.ORBS_ARCADE };
@@ -218,7 +218,7 @@ function HeroBlockOrbsArcadeHeaderContent(bleedsOntoPage) {
         preventsDisplaySleepDuringVideoPlayback: false,
         importantForAccessibility: "no-hide-descendants"
       };
-      obj9 = { uri: require("module_18534") };
+      obj9 = { uri: require("module_18548") };
       const VideoComponent = tmp2(tmp3[21]).VideoComponent;
       tmp28 = !isInView;
       if (isInView) {
@@ -278,7 +278,7 @@ function HeroBlockOrbsArcadeHeaderContent(bleedsOntoPage) {
     return closure_11(fontScale, obj5);
   }
   const obj21 = { source: obj22, style: tmp.image, accessible: false };
-  obj22 = { uri: require("module_18535") };
+  obj22 = { uri: require("module_18549") };
   const tmp4Result = require("FastImage");
   tmp26Result = tmp26(tmp4Result, obj21);
 }
@@ -290,7 +290,7 @@ const QuestHomeSection = QuestHomeNavigationStore.QuestHomeSection;
 ({ jsx: c10, jsxs: unpackModuleId, Fragment: closure_12 } = Fragment);
 let c13 = 289;
 const PX_16 = nativeDefault.space.PX_16;
-const metadata = AssetUtils.convertVideoToFirstFrameImageWithMediaProxy(_modDef18534);
+const metadata = AssetUtils.convertVideoToFirstFrameImageWithMediaProxy(_modDef18548);
 const PX_48 = nativeDefault.space.PX_48;
 const ellipse = { cx: 85.5, cy: 267.5, rx: 329, ry: 217, rotation: 63 };
 const ellipse2 = { cx: 67, cy: 231, rx: 185, ry: 155 };

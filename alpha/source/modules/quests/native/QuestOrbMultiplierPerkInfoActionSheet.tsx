@@ -1,10 +1,10 @@
-// Module ID: 17771
-// Function ID: 17772
+// Module ID: 17785
+// Function ID: 17786
 // Name: QuestOrbMultiplierPerkInfoActionSheet
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 5834, 8444, 10275, 6113, 2198, 5939, 1114, 1637, 7823, 5521, 5925, 10056, 4273, 7818, 17768, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 5835, 8444, 10275, 6114, 2198, 5940, 1114, 1637, 7824, 5521, 5926, 10056, 4273, 7819, 17782, 2]
 // Exports: default
 
-// Module 17771 (QuestOrbMultiplierPerkInfoActionSheet)
+// Module 17785 (QuestOrbMultiplierPerkInfoActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
@@ -12,11 +12,11 @@ import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import _modDef4273 from "module_4273" /* 4273 */;
 import NitroQuestOrbsMultiplierRive from "NitroQuestOrbsMultiplierRive" /* 5521 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import LinkingDefault from "Linking" /* 6113 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7823 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import LinkingDefault from "Linking" /* 6114 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7824 */;
 import openUserSettings from "openUserSettings" /* 8444 */;
 import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 10056 */;
 import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10275 */;
@@ -79,7 +79,7 @@ function Footer(eligibleToReceivePremiumRewards) {
     intl3 = tmp10(1114).intl;
     const items = [metroImportAll(Button, obj2), ];
     let obj3 = { size: "lg", variant: "secondary", text: intl4.string(intl5.t.cpT0Cq), onPress: callback2 };
-    const Button3 = tmp10(5939).Button;
+    const Button3 = tmp10(5940).Button;
     intl4 = tmp10(1114).intl;
     items[1] = metroImportAll(Button3, obj3);
     obj.children = items;
@@ -89,7 +89,7 @@ function Footer(eligibleToReceivePremiumRewards) {
     intl = tmp10(1114).intl;
     const items1 = [metroImportAll(Button, obj4), ];
     const obj5 = { size: "lg", variant: "secondary", text: intl2.string(intl5.t.PcTCB7), onPress: callback };
-    const Button2 = tmp10(5939).Button;
+    const Button2 = tmp10(5940).Button;
     intl2 = tmp10(1114).intl;
     items1[1] = metroImportAll(Button2, obj5);
     obj.children = items1;
@@ -186,8 +186,8 @@ export default function QuestOrbMultiplierPerkInfoActionSheet(multiplier) {
     return formatResult;
   }, items1);
   let obj2 = { scrollable: false, handleDisabled: true, startExpanded: true, contentStyles, children: closure_8(tmp7, obj3) };
-  const BottomSheet = tmp(7818).BottomSheet;
+  const BottomSheet = tmp(7819).BottomSheet;
   obj3 = { visible: tmp4, children: closure_8(SheetContent, { title: memo, body: memo1, eligibleToReceivePremiumRewards: result }) };
-  tmp7 = orbMultiplierEligibility(17768);
+  tmp7 = orbMultiplierEligibility(17782);
   return closure_8(BottomSheet, obj2);
 };

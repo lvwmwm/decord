@@ -1,13 +1,13 @@
 // Module ID: 9497
 // Function ID: 9498
 // Name: DiscordTag
-// Dependencies: [19, 17, 21, 5398, 575, 5925, 9498, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5926, 9498, 2]
 // Exports: default
 
 // Module 9497 (DiscordTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import BotTagDefault from "BotTag" /* 9498 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -58,7 +58,7 @@ export default function DiscordTag(arg0) {
       if (tmp2Result) {
         const obj4 = { variant: "body-md/semibold", color: "text-muted", style: discriminatorStyle, children: items1 };
         items1 = ["#", user.discriminator];
-        tmp2Result = tmp2(tmp4(5925).Text, obj4);
+        tmp2Result = tmp2(tmp4(5926).Text, obj4);
       }
       items[1] = tmp2Result;
       tmp2Result2 = tmp2(Text, obj3);

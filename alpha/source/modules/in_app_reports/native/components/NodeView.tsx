@@ -1,18 +1,18 @@
 // Module ID: 8504
 // Function ID: 8505
 // Name: NodeView
-// Dependencies: [32, 19, 17, 5928, 5250, 5330, 8505, 8503, 1071, 1082, 21, 5398, 575, 6884, 5958, 5925, 5395, 6138, 504, 8506, 8507, 1509, 5908, 5918, 8500, 8497, 5785, 8509, 8517, 8518, 7790, 8587, 8588, 8589, 8590, 15401, 15402, 15489, 15490, 15491, 15492, 15493, 15496, 15497, 15498, 15502, 15503, 15504, 15505, 15506, 15500, 15507, 15508, 15509, 15512, 2]
+// Dependencies: [32, 19, 17, 5929, 5250, 5330, 8505, 8503, 1071, 1082, 21, 5398, 575, 6885, 5959, 5926, 5395, 6139, 504, 8506, 8507, 1509, 5909, 5919, 8500, 8497, 5786, 8509, 8517, 8518, 7791, 8587, 8588, 8589, 8590, 15455, 15456, 15543, 15544, 15545, 15546, 15547, 15550, 15551, 15552, 15556, 15557, 15558, 15559, 15560, 15554, 15561, 15562, 15563, 15564, 2]
 // Exports: default
 
 // Module 8504 (NodeView)
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1082 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import CustomMarkupAll from "CustomMarkup" /* 5958 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;
-import reactDefault from "react" /* 6884 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import CustomMarkupAll from "CustomMarkup" /* 5959 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6139 */;
+import reactDefault from "react" /* 6885 */;
 import MenuTypes from "MenuTypes" /* 8497 */;
 import InAppReportsConstants from "InAppReportsConstants" /* 8503 */;
 import MenuConstants from "MenuConstants" /* 8505 */;
@@ -21,7 +21,7 @@ import ArrowDefault from "Arrow" /* 8507 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import DevSettingsStore from "DevSettingsStore" /* 5928 */;
+import DevSettingsStore from "DevSettingsStore" /* 5929 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import Constants from "Constants" /* 1071 */;
@@ -137,7 +137,7 @@ function ChildItem(child) {
   }
   if (stateFromStores) {
     const obj3 = { style: tmp.debugText, variant: "body-xs/normal", color: "text-muted", children: report_type };
-    stateFromStores = tmp10(tmp6(5925).Text, obj3);
+    stateFromStores = tmp10(tmp6(5926).Text, obj3);
   }
   return closure_16(tmp11, obj2);
 }

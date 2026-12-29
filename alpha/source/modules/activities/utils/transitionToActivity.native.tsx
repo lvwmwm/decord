@@ -1,22 +1,22 @@
 // Module ID: 10121
 // Function ID: 10122
 // Name: transitionToActivity
-// Dependencies: [10122, 5249, 5582, 10123, 5320, 5543, 10128, 11235, 11242, 5969, 10132, 5834, 10167, 2]
+// Dependencies: [10122, 5249, 5582, 10123, 5320, 5543, 10128, 11234, 11241, 5970, 10132, 5835, 10167, 2]
 // Exports: default
 
 // Module 10121 (transitionToActivity)
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5320 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5969 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5970 */;
 import ChannelCallStore from "ChannelCallStore" /* 10122 */;
 import ChannelCallConstants from "ChannelCallConstants" /* 10123 */;
 import ChannelCallModalDefault from "ChannelCallModal" /* 10128 */;
 import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10132 */;
 import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10167 */;
-import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11235 */;
-import openChannelCallModalForChannelIdDefault from "openChannelCallModalForChannelId" /* 11242 */;
+import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11234 */;
+import openChannelCallModalForChannelIdDefault from "openChannelCallModalForChannelId" /* 11241 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import size from "module_2" /* 2 */;
 

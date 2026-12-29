@@ -1,7 +1,7 @@
 // Module ID: 8186
 // Function ID: 8187
 // Name: StageChannelActionCreators
-// Dependencies: [5, 5302, 5590, 1071, 8187, 38, 5785, 8188, 1289, 8192, 6015, 6248, 6800, 2126, 5335, 1083, 8194, 8180, 8208, 2]
+// Dependencies: [5, 5302, 5591, 1071, 8187, 38, 5786, 8188, 1289, 8192, 6016, 6249, 6801, 2126, 5335, 1083, 8194, 8180, 8208, 2]
 // Exports: editStage, endStage, inviteUserToStage, moveSelfToAudience, moveUserToAudience, removeUserFromChannel, setEveryoneRolePermissionAllowed, setUserSuppress, startStage, toggleRequestToSpeak
 
 // Module 8186 (StageChannelActionCreators)
@@ -10,10 +10,10 @@ import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import Server from "Server" /* 2126 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6015 */;
-import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6248 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6016 */;
+import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6249 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8180 */;
 import Constants2 from "Constants" /* 8187 */;
 import StageChannelUtils from "StageChannelUtils" /* 8188 */;
@@ -21,7 +21,7 @@ import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 81
 import StageInstanceActionCreators from "StageInstanceActionCreators" /* 8208 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -32,7 +32,7 @@ let metroImportAll;
 let metroImportDefault;
 let tmp2;
 const ChannelActionCreatorsDefault = tmp2(8194);
-const f96269 = (error) => {
+const f96438 = (error) => {
   if (error.code === constants.STAGE_CHANNEL_USER_NOT_ALLOWED_TO_SPEAK) {
     obj = SafetyToastsActionCreatorsDefault;
     obj.showFailedToast(constants2.GENERIC_ERROR);
@@ -346,7 +346,7 @@ export function setUserSuppress(channel, id, suppress) {
   obj = { suppress, channel_id: channel.id };
   obj3 = HTTPUtils;
   const patchResult = patch(request);
-  return patchResult.catch(f96269);
+  return patchResult.catch(f96438);
 }
 export function moveUserToAudience(user, voiceChannel) {
   let constants2;
@@ -366,7 +366,7 @@ export function moveUserToAudience(user, voiceChannel) {
       obj = { suppress: true, channel_id: voiceChannel.id };
       obj3 = HTTPUtils;
       const patchResult = patch(request);
-      patchResult.catch(f96269);
+      patchResult.catch(f96438);
       const HTTP2 = HTTPUtils.HTTP;
       const request1 = { url: React4.UPDATE_VOICE_STATE(guildId, user.id), body: obj2, rejectWithError: obj6.rejectWithMigratedError() };
       const patch2 = HTTP2.patch;

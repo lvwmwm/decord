@@ -1,7 +1,7 @@
 // Module ID: 9458
 // Function ID: 9459
 // Name: GuildEventUtils
-// Dependencies: [9357, 9379, 6920, 9380, 2]
+// Dependencies: [9357, 9379, 6921, 9380, 2]
 // Exports: getEventLocationIconComponent, getEventLocationIconSource
 
 // Module 9458 (GuildEventUtils)
@@ -10,7 +10,7 @@ import AssetRegistryDefault from "AssetRegistry" /* 9379 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const utils_ChannelUtils = tmp(6920);
+const utils_ChannelUtils = tmp(6921);
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/native/components/GuildEventUtils.tsx");
 
 export function getEventLocationIconSource(event, channel, stateFromStores2) {

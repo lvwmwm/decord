@@ -1,16 +1,16 @@
-// Module ID: 12483
-// Function ID: 12484
+// Module ID: 12559
+// Function ID: 12560
 // Name: UserProfileSection
-// Dependencies: [19, 17, 21, 5398, 575, 5431, 7863, 5395, 8429, 5925, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5431, 7864, 5395, 8429, 5926, 2]
 // Exports: default
 
-// Module 12483 (UserProfileSection)
+// Module 12559 (UserProfileSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
 import native from "native" /* 5431 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useProfileThemeValues from "useProfileThemeValues" /* 7863 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useProfileThemeValues from "useProfileThemeValues" /* 7864 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

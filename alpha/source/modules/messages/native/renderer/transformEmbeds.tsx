@@ -1,7 +1,7 @@
 // Module ID: 8856
 // Function ID: 8857
 // Name: transformEmbeds
-// Dependencies: [17, 1071, 8857, 8858, 6718, 8859, 8860, 1383, 8623, 6018, 1114, 1089, 8743, 5223, 8848, 8853, 6052, 8861, 2]
+// Dependencies: [17, 1071, 8857, 8858, 6719, 8859, 8860, 1383, 8623, 6019, 1114, 1089, 8743, 5223, 8848, 8853, 6053, 8861, 2]
 // Exports: default
 
 // Module 8856 (transformEmbeds)
@@ -11,9 +11,9 @@ import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import intl6 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import DateUtils from "DateUtils" /* 5223 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 6018 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 6052 */;
-import EmbedUtils from "EmbedUtils" /* 6718 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 6019 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6053 */;
+import EmbedUtils from "EmbedUtils" /* 6719 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8623 */;
 import MarkupParsers from "MarkupParsers" /* 8743 */;
 import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8848 */;
@@ -196,7 +196,7 @@ export default function transformEmbeds(arg0) {
                               }
                               ({ proxyURL: proxyURL4, url: url4 } = type.video);
                               let tmp51 = url4;
-                              const isWebPlayerVideoUrl = tmp3(6018).isWebPlayerVideoUrl;
+                              const isWebPlayerVideoUrl = tmp3(6019).isWebPlayerVideoUrl;
                               MediaFormatTesters;
                               if (null != proxyURL4) {
                                 tmp51 = url4;

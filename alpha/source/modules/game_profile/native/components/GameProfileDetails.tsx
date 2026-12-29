@@ -1,7 +1,7 @@
 // Module ID: 9786
 // Function ID: 9787
 // Name: GameProfileDetails
-// Dependencies: [19, 17, 9186, 21, 9007, 9787, 7506, 9632, 9789, 9791, 9622, 5398, 575, 6113, 9793, 9794, 9643, 1114, 2126, 5223, 9795, 5925, 2]
+// Dependencies: [19, 17, 9186, 21, 9007, 9787, 7507, 9632, 9789, 9791, 9622, 5398, 575, 6114, 9793, 9794, 9643, 1114, 2126, 5223, 9795, 5926, 2]
 // Exports: default
 
 // Module 9786 (GameProfileDetails)
@@ -9,9 +9,9 @@ import nativeDefault from "native" /* 575 */;
 import intl13 from "intl" /* 1114 */;
 import Server from "Server" /* 2126 */;
 import DateUtilsAll from "DateUtils" /* 5223 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import LinkingDefault from "Linking" /* 6113 */;
-import MobilePhoneIcon from "MobilePhoneIcon" /* 7506 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import LinkingDefault from "Linking" /* 6114 */;
+import MobilePhoneIcon from "MobilePhoneIcon" /* 7507 */;
 import PlatformType from "PlatformType" /* 9007 */;
 import ContentInventoryConstants from "ContentInventoryConstants" /* 9186 */;
 import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9622 */;
@@ -258,7 +258,7 @@ export default function GameProfileDetails(game) {
     let tmp7 = closure_9;
     let obj2 = { style: tmp.container, children: items1 };
     let obj3 = { variant: "heading-xs/semibold", color: "mobile-text-heading-primary", style: tmp.headerText, children: intl.string(tmp2(1114).t["7OjmmH"]) };
-    const Heading = tmp2(5925).Heading;
+    const Heading = tmp2(5926).Heading;
     intl = tmp2(1114).intl;
     items1 = [closure_8(Heading, obj3), ];
     let obj4 = {

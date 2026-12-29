@@ -1,13 +1,13 @@
-// Module ID: 16225
-// Function ID: 16226
+// Module ID: 16275
+// Function ID: 16276
 // Name: ConjureDither
-// Dependencies: [19, 17, 21, 16224, 8279, 1662, 2]
+// Dependencies: [19, 17, 21, 16274, 8279, 1662, 2]
 // Exports: default
 
-// Module 16225 (ConjureDither)
+// Module 16275 (ConjureDither)
 import _modDef1662 from "module_1662" /* 1662 */;
 import inlineStyles from "inlineStyles" /* 8279 */;
-import _mod16224 from "module_16224" /* 16224 */;
+import _mod16274 from "module_16274" /* 16274 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -50,7 +50,7 @@ function BandPicture(width) {
     width: state(height[3]).TILE,
     height: state(height[3]).TILE,
     children: arr.map((item) => {
-      size = { x: item.x, y: item.y, width: _mod16224.CELL, height: _mod16224.CELL, rx: _mod16224.CORNER, fill: react, fillOpacity };
+      size = { x: item.x, y: item.y, width: _mod16274.CELL, height: _mod16274.CELL, rx: _mod16274.CORNER, fill: react, fillOpacity };
       const Rect = inlineStyles.Rect;
       return metroRequire(Rect, size, "" + item.x + "-" + item.y);
     })
@@ -77,12 +77,12 @@ function BandPicture(width) {
     const RadialGradient = inlineStyles.RadialGradient;
     const obj2 = { offset: isoStop(blobReachResult, obj4.blobReach(peak.peak, peak.radius, bound)), stopColor: "#fff", stopOpacity: 1 };
     const Stop = inlineStyles.Stop;
-    isoStop = _mod16224.isoStop;
-    _mod16224;
+    isoStop = _mod16274.isoStop;
+    _mod16274;
     ({ peak, radius } = peak);
-    const obj3 = _mod16224;
-    blobReachResult = obj3.blobReach(peak, radius, closure_5 + _mod16224.FADE_HALF);
-    obj4 = _mod16224;
+    const obj3 = _mod16274;
+    blobReachResult = obj3.blobReach(peak, radius, closure_5 + _mod16274.FADE_HALF);
+    obj4 = _mod16274;
     items = [metroRequire(Stop, obj2), metroRequire(inlineStyles.Stop, { offset: 1, stopColor: "#fff", stopOpacity: 0 })];
     return metroImportDefault(RadialGradient, obj, index);
   });
@@ -103,7 +103,7 @@ function BandPicture(width) {
     let ay;
     let x0;
     let y0;
-    const obj = _mod16224;
+    const obj = _mod16274;
     const blobReachResult = obj.blobReach(peak.peak, peak.radius, bound);
     if (blobReachResult <= 0) {
       return null;
@@ -147,17 +147,23 @@ export default function ConjureDither(width) {
   let tmp12;
   let tmp13;
   let tmp14;
-  let tmp16;
   let tmp17;
   let tmp18;
   let tmp19;
+  let tmp20;
   let tmp9;
   width = width.width;
   ({ height: importDefault, thinking } = width);
+  let flag = width.paused;
+  if (flag === undefined) {
+    flag = false;
+  }
   ({ fill: react, fillOpacity: closure_4 } = width);
   let sharedValue2;
-  let closure_6;
-  let closure_7;
+  let frameCallback;
+  thinking = undefined;
+  let closure_8;
+  let closure_9;
   let obj = width(thinking[5]);
   const sharedValue = obj.useSharedValue(0);
   let num = 1;
@@ -190,6 +196,7 @@ export default function ConjureDither(width) {
   let c3;
   let c4;
   [tmp9, tmp10, tmp11, tmp12, tmp13, tmp14] = items1;
+  const obj2 = react;
   const tmpResult4 = width(thinking[5]);
   class ConjureDitherAndroidTsx1 {
     constructor(timeSincePreviousFrame) {
@@ -214,10 +221,20 @@ export default function ConjureDither(width) {
   ConjureDitherAndroidTsx1.__closure = items2;
   ConjureDitherAndroidTsx1.__workletHash = 13577503851898;
   ConjureDitherAndroidTsx1.__initData = tmp9;
-  tmpResult4.useFrameCallback(ConjureDitherAndroidTsx1);
-  const items3 = [closure_11, sharedValue];
+  frameCallback = tmpResult4.useFrameCallback(ConjureDitherAndroidTsx1, false);
+  if (thinking) {
+    thinking = !flag;
+  }
+  if (thinking) {
+    thinking = width > 0;
+  }
+  const items3 = [thinking, frameCallback];
+  const effect1 = obj2.useEffect(() => {
+    frameCallback.setActive(thinking);
+  }, items3);
+  const items4 = [closure_11, sharedValue];
   c0 = undefined;
-  [tmp16, tmp17] = items3;
+  [tmp17, tmp18] = items4;
   const tmpResult5 = width(thinking[5]);
   class ConjureDitherAndroidTsx2 {
     constructor() {
@@ -225,14 +242,14 @@ export default function ConjureDither(width) {
       return obj;
     }
   }
-  const items4 = [tmp17];
-  ConjureDitherAndroidTsx2.__closure = items4;
+  const items5 = [tmp18];
+  ConjureDitherAndroidTsx2.__closure = items5;
   ConjureDitherAndroidTsx2.__workletHash = 2589685812342;
-  ConjureDitherAndroidTsx2.__initData = tmp16;
-  closure_6 = tmpResult5.useAnimatedStyle(ConjureDitherAndroidTsx2);
-  const items5 = [closure_12, sharedValue];
+  ConjureDitherAndroidTsx2.__initData = tmp17;
+  closure_8 = tmpResult5.useAnimatedStyle(ConjureDitherAndroidTsx2);
+  const items6 = [closure_12, sharedValue];
   c0 = undefined;
-  [tmp18, tmp19] = items5;
+  [tmp19, tmp20] = items6;
   const tmpResult6 = width(thinking[5]);
   class ConjureDitherAndroidTsx3 {
     constructor() {
@@ -240,21 +257,21 @@ export default function ConjureDither(width) {
       return obj;
     }
   }
-  const items6 = [tmp19];
-  ConjureDitherAndroidTsx3.__closure = items6;
+  const items7 = [tmp20];
+  ConjureDitherAndroidTsx3.__closure = items7;
   ConjureDitherAndroidTsx3.__workletHash = 9176560266449;
-  ConjureDitherAndroidTsx3.__initData = tmp18;
-  closure_7 = tmpResult6.useAnimatedStyle(ConjureDitherAndroidTsx3);
-  let tmp20 = null;
+  ConjureDitherAndroidTsx3.__initData = tmp19;
+  closure_9 = tmpResult6.useAnimatedStyle(ConjureDitherAndroidTsx3);
+  let tmp21 = null;
   if (width > 0) {
-    const obj2 = {
+    const obj3 = {
       style: fillOpacity.absoluteFill,
       pointerEvents: "none",
       children: LEVELS.map((item, index) => {
           const band = index;
-          return items.map((item, state) => {
+          return closure_8.map((item, state) => {
             items = [React3.absoluteFill, ];
-            items[1] = 0 === state ? metroRequire : closure_7;
+            items[1] = 0 === state ? closure_8 : closure_9;
             const obj = { style: items, renderToHardwareTextureAndroid: true, children: metroRequire(BandPicture, size) };
             size = { band, state, width, height: importDefault, fill: react, fillOpacity };
             const View = _modDef1662.View;
@@ -263,7 +280,7 @@ export default function ConjureDither(width) {
         })
     };
     LEVELS = tmp(tmp2[3]).LEVELS;
-    tmp20 = closure_6(sharedValue2, obj2);
+    tmp21 = frameCallback(sharedValue2, obj3);
   }
-  return tmp20;
+  return tmp21;
 };

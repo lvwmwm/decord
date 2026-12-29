@@ -1,14 +1,14 @@
-// Module ID: 12972
-// Function ID: 12973
+// Module ID: 13044
+// Function ID: 13045
 // Name: ForumPostPlaceholder
-// Dependencies: [32, 19, 5399, 21, 5398, 575, 504, 1662, 5951, 7024, 2]
+// Dependencies: [32, 19, 5399, 21, 5398, 575, 504, 1662, 5952, 7025, 2]
 
-// Module 12972 (ForumPostPlaceholder)
+// Module 13044 (ForumPostPlaceholder)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import timing_timing from "timing/timing" /* 5951 */;
+import timing_timing from "timing/timing" /* 5952 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;

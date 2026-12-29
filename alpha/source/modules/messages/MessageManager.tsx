@@ -1,7 +1,7 @@
 // Module ID: 9248
 // Function ID: 9249
 // Name: MessageManager
-// Dependencies: [32, 5578, 5980, 5253, 8481, 5250, 5262, 5577, 5302, 5767, 1071, 5256, 1088, 3, 9249, 6722, 9210, 6724, 9279, 8161, 6228, 9280, 510, 5557, 1100, 8483, 5832, 1114, 572, 7785, 2]
+// Dependencies: [32, 5578, 5981, 5253, 8481, 5250, 5262, 5577, 5302, 5768, 1071, 5256, 1088, 3, 9249, 6723, 9210, 6725, 9279, 8161, 6229, 9280, 510, 5557, 1100, 8483, 5833, 1114, 572, 7786, 2]
 
 // Module 9248 (MessageManager)
 import LoggerDefault from "Logger" /* 3 */;
@@ -13,10 +13,10 @@ import intl3 from "intl" /* 1114 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import matchPathCompat from "matchPathCompat" /* 5557 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
-import ChannelMessagesDefault from "ChannelMessages" /* 6722 */;
-import flow_Client from "flow/Client" /* 6724 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
+import ChannelMessagesDefault from "ChannelMessages" /* 6723 */;
+import flow_Client from "flow/Client" /* 6725 */;
 import SidebarActionTypes from "SidebarActionTypes" /* 8483 */;
 import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9210 */;
 import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 9249 */;
@@ -24,15 +24,15 @@ import RestoreFirstUnreadRecoveryExperiment from "RestoreFirstUnreadRecoveryExpe
 import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 9280 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 import ChannelSectionStore from "ChannelSectionStore" /* 8481 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 
 let map, obj5;

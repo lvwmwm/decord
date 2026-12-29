@@ -1,16 +1,16 @@
-// Module ID: 15314
-// Function ID: 15315
+// Module ID: 15368
+// Function ID: 15369
 // Name: AvatarGrid
-// Dependencies: [19, 17, 5399, 5786, 21, 5398, 575, 504, 1189, 9085, 2]
+// Dependencies: [19, 17, 5399, 5787, 21, 5398, 575, 504, 1189, 9085, 2]
 // Exports: default
 
-// Module 15314 (AvatarGrid)
+// Module 15368 (AvatarGrid)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

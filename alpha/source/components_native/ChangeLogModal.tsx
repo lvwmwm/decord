@@ -1,25 +1,25 @@
-// Module ID: 18193
-// Function ID: 18194
+// Module ID: 18207
+// Function ID: 18208
 // Name: ChangeLogModal
-// Dependencies: [19, 17, 1071, 5301, 21, 5398, 575, 5431, 1259, 9106, 18194, 6121, 9145, 1114, 7031, 13049, 11674, 1189, 8754, 1503, 8755, 1510, 7050, 2178, 8756, 5925, 5973, 7534, 2]
+// Dependencies: [19, 17, 1071, 5301, 21, 5398, 575, 5431, 1259, 9106, 18208, 6122, 9145, 1114, 7032, 13121, 11673, 1189, 8754, 1503, 8755, 1510, 7051, 2178, 8756, 5926, 5974, 7535, 2]
 // Exports: default
 
-// Module 18193 (ChangeLogModal)
+// Module 18207 (ChangeLogModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ChangelogConstants from "ChangelogConstants" /* 5301 */;
 import native from "native" /* 5431 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import NavigatorHeader2 from "NavigatorHeader" /* 7050 */;
-import Navigator from "Navigator" /* 7534 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import NavigatorHeader2 from "NavigatorHeader" /* 7051 */;
+import Navigator from "Navigator" /* 7535 */;
 import ChangeLogStandardTemplateDefault from "ChangeLogStandardTemplate" /* 8754 */;
 import openMediaModal2 from "openMediaModal" /* 9106 */;
 import common_VideoDefault from "common/Video" /* 9145 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11674 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 13049 */;
-import _modDef18194 from "module_18194" /* 18194 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11673 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 13121 */;
+import _modDef18208 from "module_18208" /* 18208 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -251,21 +251,21 @@ class ChangeLog extends PureComponent2 {
     const self = this;
     const changeLog = this.props.changeLog;
     if (null != changeLog) {
-      const obj3 = { change_log_id: "" + changeLog.date + ":" + changeLog.revision };
+      const obj2 = { change_log_id: "" + changeLog.date + ":" + changeLog.revision };
       const _HermesInternal = HermesInternal;
       const merged = Object.assign(obj);
-      let tmp10 = obj3;
+      let tmp4 = obj2;
       if (arg0 === AnalyticEvents.CHANGE_LOG_CLOSED) {
         const _Math = Math;
         const _Date = Date;
         const _parseInt = parseInt;
         const obj4 = { seconds_open: Math.round((Date.now() - self.mountedAt) / 1000), max_scrolled_percentage: 100 * parseInt(maxScrolledPercentage.toPrecision(4), 10) };
         maxScrolledPercentage = self.maxScrolledPercentage;
-        const merged1 = Object.assign(obj3);
-        tmp10 = obj4;
+        const merged1 = Object.assign(obj2);
+        tmp4 = obj4;
       }
-      const obj2 = AnalyticsUtilsDefault;
-      obj2.track(arg0, tmp10);
+      const obj3 = AnalyticsUtilsDefault;
+      obj3.track(arg0, tmp4);
     }
   }
   renderVideo() {
@@ -306,7 +306,7 @@ class ChangeLog extends PureComponent2 {
               },
           useLocalHTML: true
         };
-        items = [closure_7(_modDef18194, obj4), ];
+        items = [closure_7(_modDef18208, obj4), ];
         let tmp6Result = null;
         const tmp4 = closure_8;
         const tmp5 = View;
@@ -316,7 +316,7 @@ class ChangeLog extends PureComponent2 {
           const obj5 = { style: tmp.videoOverlay, source: obj6 };
           const _HermesInternal = HermesInternal;
           obj6 = { uri: "https://i.ytimg.com/vi/" + youtube_video_id + "/hqdefault.jpg" };
-          const tmp7Result = tmp7(6121);
+          const tmp7Result = tmp7(6122);
           tmp6Result = tmp6(tmp7Result, obj5);
         }
         items[1] = tmp6Result;
@@ -348,7 +348,7 @@ class ChangeLog extends PureComponent2 {
     tmp14 = closure_8;
     if (null != video) {
       const obj9 = { accessibilityLabel: "Play Video", accessibilityRole: "button", style: tmp.videoOverlay, onPress: self.playVideo, children: closure_7(tmp15Result, obj10) };
-      const PressableOpacity = tmp18(7031).PressableOpacity;
+      const PressableOpacity = tmp18(7032).PressableOpacity;
       obj10 = { accessibilityLabel: "Play Video", accessibilityRole: "button", source: AssetRegistryDefault, onPress: self.playVideo, style: tmp.playButton, iconSize: self(1189).IconSizes.CUSTOM, iconStyle: tmp.playIcon };
       tmp15Result = TouchableHitBoxDefault;
       tmp12Result = tmp12(PressableOpacity, obj9);

@@ -1,13 +1,13 @@
 // Module ID: 10625
 // Function ID: 10626
 // Name: PremiumMarketingButtonActions
-// Dependencies: [9831, 1394, 1071, 9840, 10626, 6187, 8796, 10629, 10678, 7861, 8524, 8444, 14400, 10645, 14435, 2]
+// Dependencies: [9831, 1394, 1071, 9840, 10626, 6188, 8796, 10629, 10678, 7862, 8524, 8444, 14464, 10645, 14499, 2]
 // Exports: getButtonActionHandler
 
 // Module 10625 (PremiumMarketingButtonActions)
 import PremiumConstants from "PremiumConstants" /* 1394 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6187 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6188 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import openUserSettings from "openUserSettings" /* 8444 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8524 */;
 import ProductIds from "ProductIds" /* 8796 */;
@@ -16,8 +16,8 @@ import navigateToSocialLayerStorefrontDefault from "navigateToSocialLayerStorefr
 import showMarketingMomentRewardScreen from "showMarketingMomentRewardScreen" /* 10629 */;
 import openProfileSettings from "openProfileSettings" /* 10645 */;
 import utils_openGiftModal from "utils/openGiftModal" /* 10678 */;
-import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14400 */;
-import openPhoenixSettings from "openPhoenixSettings" /* 14435 */;
+import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14464 */;
+import openPhoenixSettings from "openPhoenixSettings" /* 14499 */;
 import PromotionsStore from "PromotionsStore" /* 9831 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

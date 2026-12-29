@@ -1,15 +1,15 @@
-// Module ID: 19699
-// Function ID: 19700
+// Module ID: 19737
+// Function ID: 19738
 // Name: ConjureSetupAskCard
-// Dependencies: [5, 19, 17, 5399, 21, 5398, 575, 19700, 504, 1662, 5936, 5942, 11153, 7504, 11162, 5925, 7850, 5939, 1114, 19701, 11163, 11175, 11164, 4499, 2]
+// Dependencies: [5, 19, 17, 5399, 21, 5398, 575, 19738, 504, 1662, 5937, 5943, 11153, 7505, 11162, 5926, 7851, 5940, 1114, 19739, 11163, 11175, 11164, 4499, 2]
 // Exports: default
 
-// Module 19699 (ConjureSetupAskCard)
+// Module 19737 (ConjureSetupAskCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import spring_spring from "spring/spring" /* 5936 */;
-import springPresets from "springPresets" /* 5942 */;
-import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19701 */;
+import spring_spring from "spring/spring" /* 5937 */;
+import springPresets from "springPresets" /* 5943 */;
+import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19739 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;

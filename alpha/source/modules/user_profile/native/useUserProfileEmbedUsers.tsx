@@ -1,14 +1,14 @@
-// Module ID: 12323
-// Function ID: 12324
+// Module ID: 12401
+// Function ID: 12402
 // Name: useUserProfileEmbedUsers
-// Dependencies: [19, 5399, 8525, 8541, 8819, 1234, 5250, 5311, 5340, 6262, 5599, 1392, 8029, 12324, 504, 1456, 8861, 12332, 12333, 2]
+// Dependencies: [19, 5399, 8525, 8541, 8819, 1234, 5250, 5311, 5340, 6263, 5600, 1392, 8029, 12402, 504, 1456, 8861, 12410, 12411, 2]
 // Exports: default
 
-// Module 12323 (useUserProfileEmbedUsers)
+// Module 12401 (useUserProfileEmbedUsers)
 import NativeChatCapabilities from "NativeChatCapabilities" /* 8861 */;
-import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 12324 */;
-import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 12332 */;
-import UserProfileEmbedFrameFetchesDefault from "UserProfileEmbedFrameFetches" /* 12333 */;
+import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 12402 */;
+import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 12410 */;
+import UserProfileEmbedFrameFetchesDefault from "UserProfileEmbedFrameFetches" /* 12411 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8525 */;
@@ -18,8 +18,8 @@ import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
-import SortedGuildStore from "SortedGuildStore" /* 6262 */;
-import StreamerModeStore from "StreamerModeStore" /* 5599 */;
+import SortedGuildStore from "SortedGuildStore" /* 6263 */;
+import StreamerModeStore from "StreamerModeStore" /* 5600 */;
 import UserStore from "UserStore" /* 1392 */;
 import UserProfileStore from "UserProfileStore" /* 8029 */;
 import size from "module_2" /* 2 */;

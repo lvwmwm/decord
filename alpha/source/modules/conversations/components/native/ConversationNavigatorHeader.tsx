@@ -1,18 +1,18 @@
-// Module ID: 12495
-// Function ID: 12496
+// Module ID: 12571
+// Function ID: 12572
 // Name: ConversationNavigatorHeader
-// Dependencies: [19, 17, 5250, 21, 5398, 575, 504, 6022, 9286, 5916, 1363, 1114, 12496, 2]
+// Dependencies: [19, 17, 5250, 21, 5398, 575, 504, 6023, 9286, 5917, 1363, 1114, 12572, 2]
 // Exports: conversationNavigatorFocusHeaderOptions, conversationNavigatorListHeaderOptions
 
-// Module 12495 (ConversationNavigatorHeader)
+// Module 12571 (ConversationNavigatorHeader)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import useToken from "useToken" /* 5916 */;
-import useChannelNameDefault from "useChannelName" /* 6022 */;
+import useToken from "useToken" /* 5917 */;
+import useChannelNameDefault from "useChannelName" /* 6023 */;
 import HeaderShared from "HeaderShared" /* 9286 */;
-import ConversationNavigatorMoreMenuDefault from "ConversationNavigatorMoreMenu" /* 12496 */;
+import ConversationNavigatorMoreMenuDefault from "ConversationNavigatorMoreMenu" /* 12572 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import createStyles from "createStyles" /* 5398 */;

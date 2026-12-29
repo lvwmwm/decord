@@ -1,23 +1,23 @@
-// Module ID: 17855
-// Function ID: 17856
+// Module ID: 17869
+// Function ID: 17870
 // Name: UserSettingsGuildRoleSubscriptionsCancel
-// Dependencies: [5, 32, 19, 17, 2188, 21, 5398, 575, 17856, 2178, 1114, 6873, 1189, 5925, 17847, 6121, 17864, 7834, 7861, 10331, 5833, 6156, 6115, 6080, 5939, 17852, 17842, 17865, 17866, 504, 2]
+// Dependencies: [5, 32, 19, 17, 2188, 21, 5398, 575, 17870, 2178, 1114, 6874, 1189, 5926, 17861, 6122, 17878, 7835, 7862, 10331, 5834, 6157, 6116, 6081, 5940, 17866, 17856, 17879, 17880, 504, 2]
 // Exports: default
 
-// Module 17855 (UserSettingsGuildRoleSubscriptionsCancel)
+// Module 17869 (UserSettingsGuildRoleSubscriptionsCancel)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import _modDef2178 from "module_2178" /* 2178 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import GuildIconDefault from "GuildIcon" /* 6873 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17842 */;
-import FormSeparatorDefault from "FormSeparator" /* 17847 */;
-import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17852 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17856 */;
-import AssetRegistryDefault from "AssetRegistry" /* 17864 */;
-import GuildRoleSubscriptionCardAll from "GuildRoleSubscriptionCard" /* 17866 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import GuildIconDefault from "GuildIcon" /* 6874 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17856 */;
+import FormSeparatorDefault from "FormSeparator" /* 17861 */;
+import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17866 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17870 */;
+import AssetRegistryDefault from "AssetRegistry" /* 17878 */;
+import GuildRoleSubscriptionCardAll from "GuildRoleSubscriptionCard" /* 17880 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -36,7 +36,7 @@ let obj2;
 let obj4;
 let tmp2;
 let unpackModuleId;
-const FastAssetImageDefault = tmp2(17865);
+const FastAssetImageDefault = tmp2(17879);
 function WhatYouLose(subscription) {
   let guild;
   let intl3;
@@ -104,8 +104,8 @@ function CancelSubscriptionButtonFooter(guild) {
   [tmp3, c3] = cancelSubscription(isPurchasedViaAppleGeneric.useState(false), 2);
   const tmp4 = dependencyMap;
   const tmp2 = cancelSubscription(isPurchasedViaAppleGeneric.useState(false), 2);
-  const tmp5 = subscription(7834);
-  const analyticsLocations = tmp5(subscription(7861).GUILD_ROLE_SUBSCRIPTION_CANCELLATION_MODAL).analyticsLocations;
+  const tmp5 = subscription(7835);
+  const analyticsLocations = tmp5(subscription(7862).GUILD_ROLE_SUBSCRIPTION_CANCELLATION_MODAL).analyticsLocations;
   let obj = subscription(10331);
   const cancelSubscription1 = obj.useCancelSubscription(subscription.id, subscription.isACOM);
   cancelSubscription = cancelSubscription1.cancelSubscription;
@@ -281,7 +281,7 @@ function CancelSubscriptionButtonFooter(guild) {
       }
     }
   }), items);
-  Button = guild(5939).Button;
+  Button = guild(5940).Button;
   const tmp9 = closure_7;
   if (!tmp3) {
     if (isPurchasedViaAppleGeneric) {
@@ -328,7 +328,7 @@ function Content(subscription) {
       const obj5 = { guild, listingId: listing.id, subscription };
       items1 = [authStore(WhatYouLose, obj5), authStore(native.Spacer, { size: 24 }), , , ];
       const obj6 = { variant: "body-sm/semibold", color: "text-default", children: intl.string(intl4.t.xyvN8p) };
-      const Text = tmp5(5925).Text;
+      const Text = tmp5(5926).Text;
       intl = tmp5(1114).intl;
       items1[2] = authStore(Text, obj6);
       items1[3] = authStore(native.Spacer, { size: 16 });

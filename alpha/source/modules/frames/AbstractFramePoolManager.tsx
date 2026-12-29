@@ -1,10 +1,10 @@
-// Module ID: 12854
-// Function ID: 12855
+// Module ID: 12175
+// Function ID: 12176
 // Name: AbstractFramePoolManager
-// Dependencies: [32, 12855, 2]
+// Dependencies: [32, 12176, 2]
 
-// Module 12854 (AbstractFramePoolManager)
-import FrameStackLevel from "FrameStackLevel" /* 12855 */;
+// Module 12175 (AbstractFramePoolManager)
+import FrameStackLevel from "FrameStackLevel" /* 12176 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -85,18 +85,29 @@ class AbstractFramePoolManager {
     const result1 = value.set(target, obj);
     self.reconcile(id);
   }
-  updateFrameTargetState(arg0, arg1, state) {
+  updateFrameTargetState(id, arg1, state) {
     const self = this;
     const targets = this.targets;
-    const value = targets.get(arg0);
+    const value = targets.get(id);
     let value2;
     if (value != null) {
       value2 = value.get(arg1);
     }
-    const tmp3 = null != value2 && value2.state !== state;
-    if (tmp3) {
-      value2.state = state;
-      self.emitChange();
+    if (null != value2) {
+      if (value2.state !== state) {
+        value2.state = state;
+        if (self.hasFrameEntry(id)) {
+          const pickWinnerResult = self.pickWinner(id);
+          let target;
+          if (pickWinnerResult != null) {
+            target = pickWinnerResult.target;
+          }
+          if (target === arg1) {
+            const result = self.onWinningTargetStateChange(id, pickWinnerResult.level);
+          }
+        }
+        self.emitChange();
+      }
     }
   }
   removeFrameTarget(id, arg1) {
@@ -139,6 +150,9 @@ class AbstractFramePoolManager {
       tmp = state;
     }
     return tmp;
+  }
+  onWinningTargetStateChange() {
+
   }
   clearTargets(id) {
     const targets = this.targets;
@@ -252,3 +266,4 @@ class AbstractFramePoolManager {
 const prototype = AbstractFramePoolManager.prototype;
 
 export default AbstractFramePoolManager;
+export const FRAME_POOL_BACKGROUND_TIMEOUT_MS = 300000;

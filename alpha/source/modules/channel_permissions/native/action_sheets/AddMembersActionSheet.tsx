@@ -1,7 +1,7 @@
 // Module ID: 9430
 // Function ID: 9431
 // Name: AddMembersActionSheet
-// Dependencies: [5, 109, 32, 19, 17, 5311, 5305, 5262, 1392, 8189, 1082, 21, 5398, 575, 5335, 7518, 5972, 504, 9402, 5407, 1114, 1189, 5925, 9431, 7161, 7792, 9435, 6799, 8273, 9440, 6022, 6013, 9403, 6115, 5834, 7818, 7817, 5939, 2]
+// Dependencies: [5, 109, 32, 19, 17, 5311, 5305, 5262, 1392, 8189, 1082, 21, 5398, 575, 5335, 7519, 5973, 504, 9402, 5407, 1114, 1189, 5926, 9431, 7162, 7793, 9435, 6800, 8273, 9440, 6023, 6014, 9403, 6116, 5835, 7819, 7818, 5940, 2]
 // Exports: default
 
 // Module 9430 (AddMembersActionSheet)
@@ -10,8 +10,8 @@ import Constants from "Constants" /* 1082 */;
 import intl9 from "intl" /* 1114 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
-import RegexUtilsDefault from "RegexUtils" /* 5972 */;
-import GuildUtilsDefault from "GuildUtils" /* 6799 */;
+import RegexUtilsDefault from "RegexUtils" /* 5973 */;
+import GuildUtilsDefault from "GuildUtils" /* 6800 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -134,7 +134,7 @@ class AddMembersBody {
     const tmp8 = pendingAdditions;
     let obj2 = { isKeyboardAwareOnAndroid: !emptyStateInActionSheet };
     let tmp10 = importAll;
-    const insets = pendingAdditions(7518)(obj2).insets;
+    const insets = pendingAdditions(7519)(obj2).insets;
     let obj3 = PermissionUtilsAll;
     let canEveryoneRoleResult = obj3.canEveryoneRole(Permissions.ADMINISTRATOR, guild);
     const tmp12 = guild;
@@ -216,11 +216,11 @@ class AddMembersBody {
       return obj;
     });
     if (emptyStateInActionSheet) {
-      BottomSheetScrollView = tmp12(7161).BottomSheetScrollView;
+      BottomSheetScrollView = tmp12(7162).BottomSheetScrollView;
     } else {
       BottomSheetScrollView = num3;
     }
-    const tmp12Result = tmp12(7792);
+    const tmp12Result = tmp12(7793);
     const obj9 = { style: tmp4.inputContainer, children: closure_17(tmp8Result, obj10) };
     obj10 = {
       accessibilityLabel: intl5.string(tmp12(1114).t["5h0QOP"]),
@@ -515,7 +515,7 @@ export default function AddMembersActionSheet(channel) {
     }
     return getGuild(guildId);
   });
-  let str = pendingAdditions(6022)(channel, true);
+  let str = pendingAdditions(6023)(channel, true);
   if (str == null) {
     str = "";
   }
@@ -527,9 +527,9 @@ export default function AddMembersActionSheet(channel) {
     let num = 0;
     const tmp11 = 0 === Object.keys(pendingAdditions).length;
     let tmp12 = closure_17;
-    const BottomSheet = tmp5(7818).BottomSheet;
+    const BottomSheet = tmp5(7819).BottomSheet;
     let obj2 = { title: intl3.string(tmp5(1114).t.dMJ3Y6), subtitle: str, trailing: null };
-    const BottomSheetTitleHeader = tmp5(7817).BottomSheetTitleHeader;
+    const BottomSheetTitleHeader = tmp5(7818).BottomSheetTitleHeader;
     intl3 = tmp5(1114).intl;
     if (canSkip) {
       let obj7;

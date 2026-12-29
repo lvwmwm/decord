@@ -1,13 +1,13 @@
 // Module ID: 8239
 // Function ID: 8240
 // Name: AgeVerificationModal
-// Dependencies: [19, 21, 6113, 8226, 1114, 3719, 5398, 575, 5973, 8096, 7534, 2]
+// Dependencies: [19, 21, 6114, 8226, 1114, 3719, 5398, 575, 5974, 8096, 7535, 2]
 // Exports: default
 
 // Module 8239 (AgeVerificationModal)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import LinkingDefault from "Linking" /* 6113 */;
+import LinkingDefault from "Linking" /* 6114 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

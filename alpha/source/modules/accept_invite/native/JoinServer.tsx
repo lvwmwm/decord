@@ -1,18 +1,18 @@
-// Module ID: 7516
-// Function ID: 7517
+// Module ID: 7517
+// Function ID: 7518
 // Name: JoinServer
-// Dependencies: [19, 17, 7517, 21, 5398, 575, 5925, 1114, 7518, 1509, 1503, 7135, 5939, 2]
+// Dependencies: [19, 17, 7518, 21, 5398, 575, 5926, 1114, 7519, 1509, 1503, 7136, 5940, 2]
 // Exports: default
 
-// Module 7516 (JoinServer)
+// Module 7517 (JoinServer)
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1114 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7518 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7519 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CreateGuildConstants from "CreateGuildConstants" /* 7517 */;
+import CreateGuildConstants from "CreateGuildConstants" /* 7518 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -104,11 +104,11 @@ export default function JoinServer(arg0) {
   if (height > closure_6) {
     const obj4 = { children: items2 };
     const obj5 = { style: tmp.header, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(navigation(1114).t.jlfuFW) };
-    const Text = tmp3(5925).Text;
+    const Text = tmp3(5926).Text;
     intl = tmp3(1114).intl;
     items2 = [closure_8(Text, obj5), ];
     const obj6 = { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: intl2.string(navigation(1114).t.lVvN3A) };
-    const Text2 = tmp3(5925).Text;
+    const Text2 = tmp3(5926).Text;
     intl2 = tmp3(1114).intl;
     items2[1] = closure_8(Text2, obj6);
     tmp6Result = tmp6(closure_10, obj4);
@@ -116,12 +116,12 @@ export default function JoinServer(arg0) {
   const obj7 = { children: items3 };
   items3 = [tmp6Result, , ];
   const obj8 = { label: intl3.string(navigation(1114).t.qreV25), required: true, errorMessage: error, value: inviteString, onChange: onInviteChange, placeholder, accessibilityLabel: intl4.string(navigation(1114).t.qreV25), autoFocus: true, autoCapitalize: "none", autoCorrect: false, returnKeyType: "join", onSubmitEditing: onDone };
-  const TextInput = tmp3(7135).TextInput;
+  const TextInput = tmp3(7136).TextInput;
   intl3 = tmp3(1114).intl;
   intl4 = tmp3(1114).intl;
   items3[1] = closure_8(TextInput, obj8);
   const obj9 = { style: tmp.exampleText, variant: "body-sm/medium", color: "text-muted", children: intl5.format(navigation(1114).t.vwWaTe, obj10) };
-  const Text3 = tmp3(5925).Text;
+  const Text3 = tmp3(5926).Text;
   intl5 = tmp3(1114).intl;
   obj10 = {
     example1: items[0],
@@ -139,13 +139,13 @@ export default function JoinServer(arg0) {
   const obj12 = { style: tmp.growSpacing };
   items5[0] = closure_8(closure_4, obj12);
   const obj13 = { size: "lg", text: intl6.string(navigation(1114).t["+H/coT"]), accessibilityLabel: intl7.string(navigation(1114).t["+H/coT"]), loading: submitting, disabled: submitting, onPress: onDone };
-  const Button = tmp3(5939).Button;
+  const Button = tmp3(5940).Button;
   intl6 = tmp3(1114).intl;
   intl7 = tmp3(1114).intl;
   items5[1] = closure_8(Button, obj13);
   items5[2] = closure_8(OrSeparator, {});
   const obj14 = { size: "lg", variant: "secondary", text: intl8.string(navigation(1114).t["MOqX/G"]), accessibilityLabel: intl9.string(navigation(1114).t["MOqX/G"]), onPress: callback };
-  const Button2 = tmp3(5939).Button;
+  const Button2 = tmp3(5940).Button;
   intl8 = tmp3(1114).intl;
   intl9 = tmp3(1114).intl;
   items5[3] = closure_8(Button2, obj14);

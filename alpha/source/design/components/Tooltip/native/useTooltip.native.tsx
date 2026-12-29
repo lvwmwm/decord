@@ -1,7 +1,7 @@
 // Module ID: 8949
 // Function ID: 8950
 // Name: useTooltip
-// Dependencies: [32, 5, 19, 21, 3, 1273, 7827, 8950, 1503, 8955, 2]
+// Dependencies: [32, 5, 19, 21, 3, 1273, 7828, 8950, 1503, 8955, 2]
 // Exports: useTooltip, useTooltipHelper
 
 // Module 8949 (useTooltip)
@@ -44,7 +44,7 @@ export function useTooltip(ref, memo) {
   const tmp8 = context(1503)();
   let closure_3 = tmp8;
   let closure_4 = obj.useRef(tmp8);
-  const context1 = obj.useContext(tmp(7827).LayerContext);
+  const context1 = obj.useContext(tmp(7828).LayerContext);
   let closure_6 = obj.useRef(null);
   const items1 = [context1, ref];
   const effect = obj.useEffect(() => {

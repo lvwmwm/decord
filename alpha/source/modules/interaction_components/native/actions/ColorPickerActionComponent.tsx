@@ -1,15 +1,15 @@
-// Module ID: 12982
-// Function ID: 12983
+// Module ID: 13054
+// Function ID: 13055
 // Name: ColorPickerActionComponent
-// Dependencies: [19, 17, 21, 575, 1662, 5398, 8865, 38, 2126, 1089, 1114, 5951, 2027, 12983, 5925, 8276, 7106, 7035, 2]
+// Dependencies: [19, 17, 21, 575, 1662, 5398, 8865, 38, 2126, 1089, 1114, 5952, 2027, 13055, 5926, 8276, 7107, 7036, 2]
 
-// Module 12982 (ColorPickerActionComponent)
+// Module 13054 (ColorPickerActionComponent)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12983 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 13055 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -191,7 +191,7 @@ const memoResult = react.memo(function ColorPickerActionComponent(type) {
   }
   items4 = [closure_5(closure_4, obj7), ];
   let str2 = "text-subtle";
-  const Text = tmp(5925).Text;
+  const Text = tmp(5926).Text;
   if (null != formatted) {
     str2 = "text-default";
   }
@@ -205,7 +205,7 @@ const memoResult = react.memo(function ColorPickerActionComponent(type) {
       const obj10 = {
         size: "sm",
         variant: "tertiary",
-        icon: closure_5(type(7106).XSmallIcon, { size: "sm" }),
+        icon: closure_5(type(7107).XSmallIcon, { size: "sm" }),
         accessibilityLabel: formatToPlainStringResult1,
         onPress() {
               obj = { type, value: null };
@@ -225,7 +225,7 @@ const memoResult = react.memo(function ColorPickerActionComponent(type) {
     }
   }
   items5[1] = tmp24Result2;
-  const obj12 = { accessible: false, importantForAccessibility: "no-hide-descendants", accessibilityElementsHidden: true, onPress: handlePress, onPressIn: handlePressIn, onPressOut: handlePressOut, children: closure_5(type(7035).TableRowArrow, {}) };
+  const obj12 = { accessible: false, importantForAccessibility: "no-hide-descendants", accessibilityElementsHidden: true, onPress: handlePress, onPressIn: handlePressIn, onPressOut: handlePressOut, children: closure_5(type(7036).TableRowArrow, {}) };
   items5[2] = closure_5(sharedValue, obj12);
   return closure_6(View, obj3);
 });

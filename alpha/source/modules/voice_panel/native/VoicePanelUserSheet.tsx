@@ -1,15 +1,15 @@
-// Module ID: 20522
-// Function ID: 20523
+// Module ID: 20545
+// Function ID: 20546
 // Name: VoicePanelUserSheet
-// Dependencies: [5, 19, 17, 5250, 5340, 1392, 1071, 21, 5398, 575, 7834, 7861, 16246, 9096, 504, 13405, 5226, 16244, 5977, 1114, 16260, 8194, 6115, 1662, 10251, 8090, 6021, 16316, 20521, 9061, 7818, 1189, 6121, 5925, 16271, 16319, 2]
+// Dependencies: [5, 19, 17, 5250, 5340, 1392, 1071, 21, 5398, 575, 7835, 7862, 16296, 9096, 504, 13477, 5226, 16294, 5978, 1114, 16310, 8194, 6116, 1662, 10251, 8090, 6022, 16366, 20544, 9061, 7819, 1189, 6122, 5926, 16321, 16369, 2]
 // Exports: default
 
-// Module 20522 (VoicePanelUserSheet)
+// Module 20545 (VoicePanelUserSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import UserProfileActivity from "UserProfileActivity" /* 16271 */;
-import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 20521 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
+import UserProfileActivity from "UserProfileActivity" /* 16321 */;
+import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 20544 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -267,9 +267,9 @@ export default function VoicePanelUserSheet(userId) {
   const items2 = [UserStore];
   const obj4 = channelId(504);
   const stateFromStores2 = obj4.useStateFromStores(items2, () => currentUser.getCurrentUser());
-  const obj5 = channelId(6021);
+  const obj5 = channelId(6022);
   const name = obj5.useName(guildId, channelId, stateFromStores);
-  const live = userId(16316)(userId).live;
+  const live = userId(16366)(userId).live;
   let closure_5 = tmp8;
   const items3 = [null == stateFromStores || null == stateFromStores1 || null == stateFromStores2];
   const effect = stateFromStores2.useEffect(() => {
@@ -293,20 +293,20 @@ export default function VoicePanelUserSheet(userId) {
         const obj2 = { style: tmp.wrapper, children: items6 };
         const obj6 = { style: tmp.header, children: items5 };
         const obj7 = { style: tmp.user, children: items4 };
-        const BottomSheet = tmp2(7818).BottomSheet;
+        const BottomSheet = tmp2(7819).BottomSheet;
         if (null != avatarDecoration) {
           const obj8 = { source: cachedSourceFromURI, size: channelId(1189).AvatarSizes.LARGE_48, avatarDecoration };
           const Avatar = tmp2(1189).Avatar;
           tmp11Result = tmp11(Avatar, obj8);
         } else {
           size = { source: cachedSourceFromURI, resizeMode: "stretch", width: 48, height: 48, style: tmp.avatar };
-          const tmp7Result = userId(6121);
+          const tmp7Result = userId(6122);
           tmp11Result = tmp11(tmp7Result, size);
         }
         items4 = [tmp11Result, ];
         const obj10 = { variant: "body-md/semibold", style: tmp.username, lineClamp: 1, children: name };
         const obj9 = { children: closure_12(closure_5, obj2) };
-        items4[1] = closure_11(channelId(5925).Text, obj10);
+        items4[1] = closure_11(channelId(5926).Text, obj10);
         items5 = [closure_12(closure_5, obj7), ];
         const obj11 = { userId: stateFromStores.id, currentUserId: stateFromStores2.id, channelId, guildId };
         items5[1] = closure_11(OverflowMenu, obj11);
@@ -325,7 +325,7 @@ export default function VoicePanelUserSheet(userId) {
 
         ];
         const obj12 = { user: stateFromStores, channel: stateFromStores1, currentUser: stateFromStores2, style: tmp.card };
-        items6[2] = closure_11(userId(16319), obj12);
+        items6[2] = closure_11(userId(16369), obj12);
         return closure_11(BottomSheet, obj9);
       }
     }

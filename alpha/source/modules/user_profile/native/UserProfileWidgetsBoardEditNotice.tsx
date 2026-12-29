@@ -1,18 +1,18 @@
-// Module ID: 16392
-// Function ID: 16393
+// Module ID: 16443
+// Function ID: 16444
 // Name: UserProfileWidgetsBoardEditNotice
-// Dependencies: [19, 17, 5245, 21, 5398, 575, 9077, 11907, 5234, 6138, 5925, 1114, 7031, 7106, 2]
+// Dependencies: [19, 17, 5245, 21, 5398, 575, 9077, 11906, 5234, 6139, 5926, 1114, 7032, 7107, 2]
 // Exports: default
 
-// Module 16392 (UserProfileWidgetsBoardEditNotice)
+// Module 16443 (UserProfileWidgetsBoardEditNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
-import XSmallIcon from "XSmallIcon" /* 7106 */;
+import XSmallIcon from "XSmallIcon" /* 7107 */;
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9077 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11907 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11906 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -56,10 +56,10 @@ export default function UserProfileWidgetsBoardEditNotice() {
         items = [card.card, closure_0.container];
         const obj2 = { style: closure_0.icon, children: hasOwnProperty(CircleInformationIcon, obj3) };
         obj3 = { size: "xs", color: nativeDefault.colors.TEXT_MUTED };
-        CircleInformationIcon = tmp(6138).CircleInformationIcon;
+        CircleInformationIcon = tmp(6139).CircleInformationIcon;
         items1 = [hasOwnProperty(View, obj2), , ];
         const obj4 = { style: closure_0.text, variant: "body-sm/medium", color: "text-strong", children: intl.string(intl3.t.kv8ULD) };
-        const Text = tmp(5925).Text;
+        const Text = tmp(5926).Text;
         intl = tmp(1114).intl;
         items1[1] = hasOwnProperty(Text, obj4);
         const obj5 = {
@@ -71,7 +71,7 @@ export default function UserProfileWidgetsBoardEditNotice() {
           style: closure_0.closeButton,
           children: hasOwnProperty(XSmallIcon.XSmallIcon, { size: "sm" })
         };
-        const PressableOpacity = tmp(7031).PressableOpacity;
+        const PressableOpacity = tmp(7032).PressableOpacity;
         intl2 = tmp(1114).intl;
         items1[2] = hasOwnProperty(PressableOpacity, obj5);
         tmp3 = metroRequire(View, obj);

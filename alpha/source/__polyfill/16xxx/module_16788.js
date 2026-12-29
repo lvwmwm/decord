@@ -1,17 +1,13 @@
 // Module ID: 16788
 // Function ID: 16789
-// Dependencies: [16735, 16786, 16769]
+// Dependencies: [16789, 16793]
 
 // Module 16788
-import _mod16735 from "module_16735" /* 16735 */;
-import _mod16769 from "module_16769" /* 16769 */;
-import defineProperty2 from "defineProperty2" /* 16786 */;
+import _mod16789 from "module_16789" /* 16789 */;
+import _mod16793 from "module_16793" /* 16793 */;
 
 
-export default _mod16735 ? ((arg0, arg1, arg2) => {
-  const obj = defineProperty2;
-  return obj.f(arg0, arg1, _mod16769(1, arg2));
-}) : ((arg0, arg1, arg2) => {
-  arg0[arg1] = arg2;
-  return arg0;
-});
+export default (arg0) => {
+  const tmp = _mod16789;
+  return tmp(_mod16793(arg0));
+};

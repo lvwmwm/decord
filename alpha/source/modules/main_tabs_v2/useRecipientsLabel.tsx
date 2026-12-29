@@ -1,7 +1,7 @@
 // Module ID: 10879
 // Function ID: 10880
 // Name: useRecipientsLabel
-// Dependencies: [19, 1392, 1114, 504, 1258, 5598, 2]
+// Dependencies: [19, 1392, 1114, 504, 1258, 5599, 2]
 // Exports: useRecipientsLabel
 
 // Module 10879 (useRecipientsLabel)

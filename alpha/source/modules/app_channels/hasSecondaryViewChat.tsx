@@ -1,13 +1,13 @@
-// Module ID: 11377
-// Function ID: 11378
+// Module ID: 11376
+// Function ID: 11377
 // Name: hasSecondaryViewChat
-// Dependencies: [5253, 5250, 1071, 11378, 2]
+// Dependencies: [5253, 5250, 1071, 11377, 2]
 // Exports: default
 
-// Module 11377 (hasSecondaryViewChat)
+// Module 11376 (hasSecondaryViewChat)
 import Constants from "Constants" /* 1071 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
-import conjureDMAppChannel from "conjureDMAppChannel" /* 11378 */;
+import conjureDMAppChannel from "conjureDMAppChannel" /* 11377 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
 

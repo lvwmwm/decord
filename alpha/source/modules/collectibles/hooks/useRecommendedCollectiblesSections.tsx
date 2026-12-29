@@ -1,12 +1,12 @@
 // Module ID: 8898
 // Function ID: 8899
 // Name: useRecommendedCollectiblesSections
-// Dependencies: [19, 8899, 6884, 8900, 2]
+// Dependencies: [19, 8899, 6885, 8900, 2]
 // Exports: default
 
 // Module 8898 (useRecommendedCollectiblesSections)
 import react from "react" /* 19 */;
-import reactDefault from "react" /* 6884 */;
+import reactDefault from "react" /* 6885 */;
 import CollectiblesRecommendationStore from "CollectiblesRecommendationStore" /* 8899 */;
 import size from "module_2" /* 2 */;
 

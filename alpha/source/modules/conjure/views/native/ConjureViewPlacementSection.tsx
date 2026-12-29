@@ -1,19 +1,19 @@
-// Module ID: 19591
-// Function ID: 19592
+// Module ID: 19623
+// Function ID: 19624
 // Name: ConjureViewPlacementSection
-// Dependencies: [19, 17, 21, 5398, 575, 8001, 5925, 1114, 4499, 5939, 9768, 7045, 10251, 15609, 7135, 19590, 8276, 6141, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 8002, 5926, 1114, 4499, 5940, 9768, 7046, 10251, 15661, 7136, 19622, 8276, 6142, 2]
 // Exports: default
 
-// Module 19591 (ConjureViewPlacementSection)
+// Module 19623 (ConjureViewPlacementSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import TrashIcon from "TrashIcon" /* 6141 */;
-import TextInput_TextInput from "TextInput/TextInput" /* 7135 */;
-import ConjureViewsTypes from "ConjureViewsTypes" /* 8001 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import TrashIcon from "TrashIcon" /* 6142 */;
+import TextInput_TextInput from "TextInput/TextInput" /* 7136 */;
+import ConjureViewsTypes from "ConjureViewsTypes" /* 8002 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -35,7 +35,7 @@ let obj7;
 let obj8;
 let obj9;
 let tmp2;
-const ChevronLargeDownIcon = tmp2(15609);
+const ChevronLargeDownIcon = tmp2(15661);
 function StatusRow(row) {
   let items1;
   let string;
@@ -56,7 +56,7 @@ function StatusRow(row) {
   const obj2 = { variant: "body-sm/medium", color: str, style: tmp.statusName, children: row.name };
   items1[0] = hasOwnProperty(Text, obj2);
   let str2 = "text-muted";
-  const Text2 = tmp6(5925).Text;
+  const Text2 = tmp6(5926).Text;
   if ("cant_add" === row.status) {
     str2 = "text-feedback-warning";
   }
@@ -100,7 +100,7 @@ function ViewPicker(label) {
   label = choices.find((value) => value.value === dependencyMap);
   let obj = { style: tmp.pickerRow, children: items1 };
   let str = "text-strong";
-  const Text = label(5925).Text;
+  const Text = label(5926).Text;
   const tmp3 = closure_6;
   const tmp4 = disabled;
   const tmp6 = label;
@@ -199,7 +199,7 @@ function AppChannel(row) {
         disabled
       };
       ({ label: obj6.channelLabel, isPrivate: obj6.checked } = found);
-      tmp12Result = tmp12(tmp15(19590), obj7);
+      tmp12Result = tmp12(tmp15(19622), obj7);
     }
   }
   items2[1] = tmp12Result;

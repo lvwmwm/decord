@@ -1,7 +1,7 @@
 // Module ID: 10736
 // Function ID: 10737
 // Name: ScrollViewGesture
-// Dependencies: [19, 21, 10724, 1662, 10718, 10734, 10737, 7189]
+// Dependencies: [19, 21, 10724, 1662, 10718, 10734, 10737, 7190]
 // Exports: ScrollViewGesture
 
 // Module 10736 (ScrollViewGesture)
@@ -14,7 +14,7 @@ let _undefined;
 
 let tmp;
 const _mod1662 = tmp(1662);
-const LegacyBaseButton = tmp(7189);
+const LegacyBaseButton = tmp(7190);
 const DATA_LENGTH = tmp(10718);
 const dealWithAnimation = tmp(10734);
 const usePanGestureProxy = tmp(10737);

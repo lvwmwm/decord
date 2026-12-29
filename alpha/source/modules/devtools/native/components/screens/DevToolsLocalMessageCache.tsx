@@ -1,16 +1,16 @@
-// Module ID: 18239
-// Function ID: 18240
+// Module ID: 18253
+// Function ID: 18254
 // Name: DevToolsLocalMessageCache
-// Dependencies: [17, 5250, 21, 5398, 575, 7022, 5924, 7113, 9969, 5925, 2]
+// Dependencies: [17, 5250, 21, 5398, 575, 7023, 5925, 7114, 9969, 5926, 2]
 // Exports: default
 
-// Module 18239 (DevToolsLocalMessageCache)
+// Module 18253 (DevToolsLocalMessageCache)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import TableRow5 from "TableRow" /* 7022 */;
-import TableRowGroup3 from "TableRowGroup" /* 7113 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import TableRow5 from "TableRow" /* 7023 */;
+import TableRowGroup3 from "TableRowGroup" /* 7114 */;
 import MessageCacheStatsDefault from "MessageCacheStats" /* 9969 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import Fragment from "Fragment" /* 21 */;

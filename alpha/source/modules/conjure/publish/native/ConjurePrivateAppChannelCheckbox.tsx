@@ -1,17 +1,17 @@
-// Module ID: 19590
-// Function ID: 19591
+// Module ID: 19622
+// Function ID: 19623
 // Name: ConjurePrivateAppChannelCheckbox
-// Dependencies: [19, 21, 5398, 575, 5432, 7031, 1114, 4499, 7041, 5925, 2]
+// Dependencies: [19, 21, 5398, 575, 5432, 7032, 1114, 4499, 7042, 5926, 2]
 // Exports: default
 
-// Module 19590 (ConjurePrivateAppChannelCheckbox)
+// Module 19622 (ConjurePrivateAppChannelCheckbox)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import react_native from "react-native" /* 5432 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import Pressables from "Pressables" /* 7031 */;
-import FormCheckbox from "FormCheckbox" /* 7041 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import Pressables from "Pressables" /* 7032 */;
+import FormCheckbox from "FormCheckbox" /* 7042 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

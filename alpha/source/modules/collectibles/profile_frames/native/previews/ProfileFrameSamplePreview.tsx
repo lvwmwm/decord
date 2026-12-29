@@ -1,15 +1,15 @@
 // Module ID: 9043
 // Function ID: 9044
 // Name: ProfileFrameSamplePreview
-// Dependencies: [19, 17, 9020, 7887, 21, 5398, 575, 9044, 5916, 9045, 9050, 7090, 6121, 9058, 2]
+// Dependencies: [19, 17, 9020, 7888, 21, 5398, 575, 9044, 5917, 9045, 9050, 7091, 6122, 9058, 2]
 // Exports: default
 
 // Module 9043 (ProfileFrameSamplePreview)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5916 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import _modDef7090 from "module_7090" /* 7090 */;
-import Constants from "Constants" /* 7887 */;
+import useToken from "useToken" /* 5917 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import _modDef7091 from "module_7091" /* 7091 */;
+import Constants from "Constants" /* 7888 */;
 import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 9020 */;
 import scaleProfileFrameDefault from "scaleProfileFrame" /* 9044 */;
 import ProfileFrameDefault from "ProfileFrame" /* 9045 */;
@@ -70,7 +70,7 @@ export default function ProfileFrameSamplePreview(previewWidth) {
   obj4 = { style: absoluteFill.absoluteFill, children: items };
   items = [, , , , , , , ];
   const obj5 = { style: { position: "absolute", top: 0, left: 0, right: 0, height: overflowTop, backgroundColor: "black" } };
-  const tmp13 = _modDef7090;
+  const tmp13 = _modDef7091;
   items[0] = metroRequire(React3, obj5);
   const obj6 = { style: { position: "absolute", bottom: 0, left: 0, right: 0, height: overflowBottom, backgroundColor: "black" } };
   items[1] = metroRequire(React3, obj6);

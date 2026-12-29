@@ -1,12 +1,12 @@
-// Module ID: 16137
-// Function ID: 16138
+// Module ID: 16187
+// Function ID: 16188
 // Name: GlobalDiscoveryServersSearchResultsStore
-// Dependencies: [9450, 6078, 504, 572, 2]
+// Dependencies: [9450, 6079, 504, 572, 2]
 
-// Module 16137 (GlobalDiscoveryServersSearchResultsStore)
+// Module 16187 (GlobalDiscoveryServersSearchResultsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6078 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6079 */;
 import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9450 */;
 import size from "module_2" /* 2 */;
 

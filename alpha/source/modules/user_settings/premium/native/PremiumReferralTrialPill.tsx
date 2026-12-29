@@ -1,7 +1,7 @@
 // Module ID: 10562
 // Function ID: 10563
 // Name: PremiumReferralTrialPill
-// Dependencies: [17, 21, 5398, 575, 5925, 1114, 2]
+// Dependencies: [17, 21, 5398, 575, 5926, 1114, 2]
 // Exports: PremiumReferralTrialPill
 
 // Module 10562 (PremiumReferralTrialPill)
@@ -9,7 +9,7 @@ import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 

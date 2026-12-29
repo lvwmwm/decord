@@ -1,27 +1,27 @@
-// Module ID: 14536
-// Function ID: 14537
+// Module ID: 14600
+// Function ID: 14601
 // Name: PremiumFeaturesUploadsImage
-// Dependencies: [19, 21, 14537, 14538, 6121, 7122, 2]
+// Dependencies: [19, 21, 14601, 14602, 6122, 7123, 2]
 // Exports: PremiumFeaturesUploadsImage
 
-// Module 14536 (PremiumFeaturesUploadsImage)
+// Module 14600 (PremiumFeaturesUploadsImage)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import react_native from "react-native" /* 7122 */;
-import _modDef14537 from "module_14537" /* 14537 */;
-import _modDef14538 from "module_14538" /* 14538 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import react_native from "react-native" /* 7123 */;
+import _modDef14601 from "module_14601" /* 14601 */;
+import _modDef14602 from "module_14602" /* 14602 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef14537 };
+let obj2 = { uri: _modDef14601 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef14537 };
-({ uri: _modDef14537 });
-obj[3] = { uri: _modDef14538 };
+obj[2] = { uri: _modDef14601 };
+({ uri: _modDef14601 });
+obj[3] = { uri: _modDef14602 };
 let closure_5 = { width: 250, height: 175 };
-({ uri: _modDef14538 });
+({ uri: _modDef14602 });
 const result = size.fileFinishedImporting("modules/user_settings/premium/native/PremiumFeaturesUploadsImage.tsx");
 
 export function PremiumFeaturesUploadsImage(arg0) {

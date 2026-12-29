@@ -1,10 +1,10 @@
-// Module ID: 19658
-// Function ID: 19659
+// Module ID: 19690
+// Function ID: 19691
 // Name: conjureTranscriptScroll
 // Dependencies: [2]
 // Exports: decideConjureTranscriptReveal, isNearBottom, keepsBottomOnShrink
 
-// Module 19658 (conjureTranscriptScroll)
+// Module 19690 (conjureTranscriptScroll)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/chat/conjureTranscriptScroll.tsx");
@@ -22,28 +22,37 @@ export function keepsBottomOnShrink(current, height, current2) {
   }
   return tmp;
 }
-export function decideConjureTranscriptReveal(historySettled) {
-  let metrics;
+export function decideConjureTranscriptReveal(metrics) {
+  let hasOptimisticRows;
+  let historySettled;
+  let measuredRowCount;
   let rowCount;
-  ({ rowCount, metrics } = historySettled);
-  let str = "wait";
-  if (historySettled.historySettled) {
+  let str;
+  ({ rowCount, hasOptimisticRows } = metrics);
+  ({ measuredRowCount, historySettled } = metrics);
+  if (hasOptimisticRows === undefined) {
+    hasOptimisticRows = false;
+  }
+  metrics = metrics.metrics;
+  if (historySettled) {
     let str3 = "reveal";
     if (0 !== rowCount) {
-      let str4 = "wait";
+      let str5 = "wait";
       if (null != metrics) {
-        str4 = "wait";
-        if (tmp === rowCount) {
-          let str5 = "scroll-then-confirm";
+        str5 = "wait";
+        if (measuredRowCount === rowCount) {
+          let str6 = "scroll-then-confirm";
           if (metrics.contentHeight - metrics.offsetY - metrics.viewportHeight <= 16) {
-            str5 = "reveal";
+            str6 = "reveal";
           }
-          str4 = str5;
+          str5 = str6;
         }
       }
-      str3 = str4;
+      str3 = str5;
     }
     str = str3;
+  } else {
+    str = "wait";
   }
   return str;
 }

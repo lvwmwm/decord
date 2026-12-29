@@ -1,7 +1,7 @@
 // Module ID: 8094
 // Function ID: 8095
 // Name: XboxLinkModal
-// Dependencies: [19, 8095, 1071, 21, 8096, 8097, 8093, 1114, 8098, 8106, 8107, 8111, 8116, 8121, 8123, 8105, 8127, 7534, 2]
+// Dependencies: [19, 8095, 1071, 21, 8096, 8097, 8093, 1114, 8098, 8106, 8107, 8111, 8116, 8121, 8123, 8105, 8127, 7535, 2]
 // Exports: default
 
 // Module 8094 (XboxLinkModal)
@@ -117,7 +117,7 @@ export default function XboxLinkModal(startAtSignIn) {
   }, items);
   const tmpResult = flag(8127);
   const accountLinkStepTracking = tmpResult.useAccountLinkStepTracking(PlatformTypes.XBOX, locationStack, tmp6);
-  const Navigator = tmp(7534).Navigator;
+  const Navigator = tmp(7535).Navigator;
   const intl = tmp(1114).intl;
   return <Navigator onStateChange={accountLinkStepTracking} screens={memo} initialRouteName={tmp6} headerBackTitle={intl.string(flag(1114).t["13/7kX"])} />;
 };

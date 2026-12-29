@@ -1,7 +1,7 @@
 // Module ID: 8573
 // Function ID: 8574
 // Name: EntitlementStore
-// Dependencies: [2175, 2172, 6794, 1394, 504, 12, 8574, 8575, 2182, 1074, 572, 2]
+// Dependencies: [2175, 2172, 6795, 1394, 504, 12, 8574, 8575, 2182, 1074, 572, 2]
 
 // Module 8573 (EntitlementStore)
 import _modDef12 from "module_12" /* 12 */;
@@ -14,7 +14,7 @@ import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8574 */;
 import EntitlementSourceTypes from "EntitlementSourceTypes" /* 8575 */;
 import EntitlementRecord from "EntitlementRecord" /* 2175 */;
 import LibraryApplicationStore from "LibraryApplicationStore" /* 2172 */;
-import SKUStore from "SKUStore" /* 6794 */;
+import SKUStore from "SKUStore" /* 6795 */;
 import size from "module_2" /* 2 */;
 
 let closure_10, closure_7, closure_9, set2;

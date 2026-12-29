@@ -1,7 +1,7 @@
 // Module ID: 10038
 // Function ID: 10039
 // Name: BrandSafetyContext
-// Dependencies: [9936, 5250, 5262, 5340, 5767, 1392, 9943, 1419, 6022, 6273, 2]
+// Dependencies: [9936, 5250, 5262, 5340, 5768, 1392, 9943, 1419, 6023, 6274, 2]
 // Exports: getBrandSafetyContext
 
 // Module 10038 (BrandSafetyContext)
@@ -10,7 +10,7 @@ import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9936 
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 

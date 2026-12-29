@@ -1,20 +1,20 @@
-// Module ID: 14311
-// Function ID: 14312
+// Module ID: 14375
+// Function ID: 14376
 // Name: useChannelMoveAction
-// Dependencies: [7778, 5262, 5330, 5340, 5767, 6265, 1392, 14312, 1071, 504, 5601, 14313, 14315, 14314, 6022, 1114, 2]
+// Dependencies: [7779, 5262, 5330, 5340, 5768, 6266, 1392, 14376, 1071, 504, 5602, 14377, 14379, 14378, 6023, 1114, 2]
 // Exports: default
 
-// Module 14311 (useChannelMoveAction)
+// Module 14375 (useChannelMoveAction)
 import Constants from "Constants" /* 1071 */;
-import getChannelMoveBlockerDefault from "getChannelMoveBlocker" /* 14313 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7778 */;
+import getChannelMoveBlockerDefault from "getChannelMoveBlocker" /* 14377 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7779 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import UserStore from "UserStore" /* 1392 */;
-import getChannelListRecord from "getChannelListRecord" /* 14312 */;
+import getChannelListRecord from "getChannelListRecord" /* 14376 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -65,9 +65,9 @@ export default function useChannelMoveAction(getGuildId) {
   ({ categories, listChannel, guild } = stateFromStoresObject);
   const isBlocked = stateFromStoresObject.isBlocked;
   let isCategoryResult = listChannel.isCategory();
-  const tmpResult4 = tmp(14315);
+  const tmpResult4 = tmp(14379);
   const categoryKey = tmpResult4.getCategoryKey(listChannel.parent_id, categories);
-  const tmpResult5 = tmp(14315);
+  const tmpResult5 = tmp(14379);
   const reorderSiblings = tmpResult5.getReorderSiblings(listChannel, categories);
   let tmp12 = null;
   const tmp7 = GuildStore;

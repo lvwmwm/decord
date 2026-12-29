@@ -1,14 +1,14 @@
-// Module ID: 18530
-// Function ID: 18531
+// Module ID: 18544
+// Function ID: 18545
 // Name: HeroBlockHeader
-// Dependencies: [19, 17, 1071, 21, 9732, 5398, 575, 9929, 6276, 1509, 8943, 6214, 5916, 5395, 9924, 5405, 18531, 18532, 5952, 6121, 5925, 5939, 1114, 7031, 1259, 7888, 2]
+// Dependencies: [19, 17, 1071, 21, 9732, 5398, 575, 9929, 6277, 1509, 8943, 6215, 5917, 5395, 9924, 5405, 18545, 18546, 5953, 6122, 5926, 5940, 1114, 7032, 1259, 7889, 2]
 // Exports: default
 
-// Module 18530 (HeroBlockHeader)
+// Module 18544 (HeroBlockHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import QuestContent from "QuestContent" /* 6276 */;
+import QuestContent from "QuestContent" /* 6277 */;
 import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9732 */;
 import QuestUtils from "QuestUtils" /* 9929 */;
 import react from "react" /* 19 */;
@@ -74,16 +74,16 @@ export default function HeroBlockHeader(heroBlock) {
   dependencyMap = obj.useNavigation();
   let obj2 = heroBlock(8943);
   const analyticsContext = obj2.useCollectiblesAnalyticsContext();
-  const tmp4 = category(6214)();
+  const tmp4 = category(6215)();
   const tmp5 = closure_10();
-  const obj3 = heroBlock(5916);
+  const obj3 = heroBlock(5917);
   const token = obj3.useToken(category(575).colors.BACKGROUND_BASE_LOW);
   const hexToRgbaString = heroBlock(5395).hexToRgbaString;
   heroBlock(5395);
   const obj4 = heroBlock(5395);
   const isOrbsExclusive = category.isOrbsExclusive;
   const hexToRgbaStringResult = hexToRgbaString(obj4.hexWithOpacity(token, 0));
-  const obj5 = heroBlock(5916);
+  const obj5 = heroBlock(5917);
   const token1 = obj5.useToken(category(575).colors.BACKGROUND_BASE_LOWEST);
   const obj6 = heroBlock(9924);
   let isEligibleForQuests = obj6.getIsEligibleForQuests();
@@ -98,9 +98,9 @@ export default function HeroBlockHeader(heroBlock) {
     let tmp3Result;
     const tmpResult = tmp(5405);
     if (tmpResult.isThemeDark(tmp4)) {
-      tmp3Result = tmp3(18531);
+      tmp3Result = tmp3(18545);
     } else {
-      tmp3Result = tmp3(18532);
+      tmp3Result = tmp3(18546);
     }
     heroBannerUrl = tmp3Result;
   }
@@ -111,17 +111,17 @@ export default function HeroBlockHeader(heroBlock) {
     if (tmp16Result) {
       const obj8 = { colors: ["rgba(39, 30, 173, 0.3)", "transparent"], start: null, end: null, style: tmp5.orbsBackgroundGradient };
       ({ START: obj9.start, END: obj9.end } = closure_6);
-      tmp16Result = tmp16(tmp3(5952), obj8);
+      tmp16Result = tmp16(tmp3(5953), obj8);
     }
     const obj10 = { children: items };
     items = [tmp16Result, , ];
     const obj11 = { style: tmp5.heroBannerImage, source: obj12 };
     obj12 = { uri: heroBannerUrl };
-    items[1] = closure_7(category(6121), obj11);
+    items[1] = closure_7(category(6122), obj11);
     const obj14 = { colors: items1, start: null, end: null, style: tmp5.fadeOutGradient };
     items1 = [hexToRgbaStringResult, token1];
     ({ START: obj13.start, END: obj13.end } = closure_6);
-    items[2] = closure_7(category(5952), obj14);
+    items[2] = closure_7(category(5953), obj14);
     tmp14Result = tmp14(tmp15, obj10);
   }
   const items2 = [closure_7(analyticsContext, obj7), ];
@@ -131,20 +131,20 @@ export default function HeroBlockHeader(heroBlock) {
     const obj16 = { style: tmp5.orbsInnerContainer, children: items4 };
     if (tmp16Result4) {
       const obj17 = { variant: "display-md", color: "mobile-text-heading-primary", style: tmp5.orbsTitle, children: tmp11 };
-      tmp16Result4 = tmp16(tmp(5925).Text, obj17);
+      tmp16Result4 = tmp16(tmp(5926).Text, obj17);
     }
     const items3 = [tmp16Result4, ];
     let tmp16Result5 = null != tmp12 && "" !== tmp12;
     if (tmp16Result5) {
       const obj18 = { variant: "body-md/medium", children: tmp12 };
-      tmp16Result5 = tmp16(tmp(5925).Text, obj18);
+      tmp16Result5 = tmp16(tmp(5926).Text, obj18);
     }
     const obj19 = { children: items3 };
     items3[1] = tmp16Result5;
     items4 = [closure_9(analyticsContext, obj19), ];
     if (isEligibleForQuests) {
       const obj20 = { variant: "tertiary", shrink: true, grow: false, size: "sm", text: intl3.string(tmp(1114).t.ynollq), onPress: onTapEarnOrbs };
-      const Button = tmp(5939).Button;
+      const Button = tmp(5940).Button;
       intl3 = tmp(1114).intl;
       isEligibleForQuests = tmp16(Button, obj20);
     }
@@ -190,7 +190,7 @@ export default function HeroBlockHeader(heroBlock) {
         },
       children: closure_9(analyticsContext, obj24)
     };
-    const PressableOpacity = tmp(7031).PressableOpacity;
+    const PressableOpacity = tmp(7032).PressableOpacity;
     intl = tmp(1114).intl;
     obj22 = { category: category.name };
     intl2 = tmp(1114).intl;
@@ -198,13 +198,13 @@ export default function HeroBlockHeader(heroBlock) {
     obj23 = { radius: category(575).radii.lg };
     obj24 = { style: tmp5.innerContainer, children: items5 };
     if (tmp16Result6) {
-      const obj25 = { style: tmp5.heroLogoContainer, children: closure_7(category(6121), obj26) };
+      const obj25 = { style: tmp5.heroLogoContainer, children: closure_7(category(6122), obj26) };
       obj26 = { style: tmp5.heroLogo, source: obj27 };
       obj27 = { uri: heroLogoUrl };
       tmp16Result6 = tmp16(tmp17, obj25);
     }
     items5 = [tmp16Result6, ];
-    const obj28 = { style: tmp5.heroViewAllIcon, children: closure_7(tmp(7888).ChevronSmallRightIcon, { size: "sm", color: "white" }) };
+    const obj28 = { style: tmp5.heroViewAllIcon, children: closure_7(tmp(7889).ChevronSmallRightIcon, { size: "sm", color: "white" }) };
     items5[1] = closure_7(analyticsContext, obj28);
     tmp14Result2 = tmp16(PressableOpacity, obj21, category.storeListingId);
   }

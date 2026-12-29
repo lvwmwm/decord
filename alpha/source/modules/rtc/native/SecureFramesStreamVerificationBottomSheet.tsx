@@ -1,7 +1,7 @@
 // Module ID: 9560
 // Function ID: 9561
 // Name: SecureFramesStreamVerificationBottomSheet
-// Dependencies: [19, 5982, 1071, 21, 504, 9549, 9212, 9561, 1114, 9546, 2]
+// Dependencies: [19, 5983, 1071, 21, 504, 9549, 9212, 9561, 1114, 9546, 2]
 // Exports: default
 
 // Module 9560 (SecureFramesStreamVerificationBottomSheet)
@@ -10,7 +10,7 @@ import Constants from "Constants" /* 1071 */;
 import showShareActionSheet from "showShareActionSheet" /* 9212 */;
 import SecureFramesTracking from "SecureFramesTracking" /* 9549 */;
 import react from "react" /* 19 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5982 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5983 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticsSections = Constants.AnalyticsSections;

@@ -1,14 +1,14 @@
-// Module ID: 20076
-// Function ID: 20077
+// Module ID: 20101
+// Function ID: 20102
 // Name: ChannelDetailsTopic
-// Dependencies: [32, 19, 17, 1392, 10884, 1071, 21, 5398, 1383, 20077, 1662, 5936, 6889, 7018, 7031, 5925, 1114, 5952, 504, 5598, 6013, 2]
+// Dependencies: [32, 19, 17, 1392, 10884, 1071, 21, 5398, 1383, 20102, 1662, 5937, 6890, 7019, 7032, 5926, 1114, 5953, 504, 5599, 6014, 2]
 
-// Module 20076 (ChannelDetailsTopic)
+// Module 20101 (ChannelDetailsTopic)
 import Constants from "Constants" /* 1071 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import ChannelUtils from "ChannelUtils" /* 6013 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6889 */;
-import MentionPillOffset from "MentionPillOffset" /* 7018 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import ChannelUtils from "ChannelUtils" /* 6014 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6890 */;
+import MentionPillOffset from "MentionPillOffset" /* 7019 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -312,7 +312,7 @@ function PrivateChannelDetailsTopic(channel) {
   if (null != stateFromStores) {
     const obj2 = { variant: "heading-xs/medium", color: "interactive-text-default", style: obj3, children: stateFromStores };
     obj3 = { textAlign };
-    tmp4 = closure_11(tmp(5925).Text, obj2);
+    tmp4 = closure_11(tmp(5926).Text, obj2);
   }
   return tmp4;
 }
@@ -331,7 +331,7 @@ function GroupDMChannelDetailsTopic(channel) {
   if (null != stateFromStores) {
     const obj2 = { variant: "heading-xs/medium", color: "interactive-text-default", style: obj3, children: stateFromStores };
     obj3 = { textAlign };
-    tmp4 = closure_11(tmp(5925).Text, obj2);
+    tmp4 = closure_11(tmp(5926).Text, obj2);
   }
   return tmp4;
 }

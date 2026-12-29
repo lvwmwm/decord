@@ -1,16 +1,16 @@
-// Module ID: 16111
-// Function ID: 16112
+// Module ID: 16161
+// Function ID: 16162
 // Name: DiscordLabsDefinitions
-// Dependencies: [1392, 16112, 16115, 2]
+// Dependencies: [1392, 16162, 16165, 2]
 // Exports: getLabFeedbackPrompt, isDefinedLab
 
-// Module 16111 (DiscordLabsDefinitions)
-import TestLabs from "TestLabs" /* 16112 */;
+// Module 16161 (DiscordLabsDefinitions)
+import TestLabs from "TestLabs" /* 16162 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const LabsFeedbackPrompts = tmp(16115);
+const LabsFeedbackPrompts = tmp(16165);
 let TEST_LABS = TestLabs.TEST_LABS;
 const set = new Set(TEST_LABS.map((labId) => labId.labId));
 const TEST_LABS1 = TestLabs.TEST_LABS;

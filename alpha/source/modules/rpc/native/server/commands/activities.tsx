@@ -1,18 +1,18 @@
-// Module ID: 16940
-// Function ID: 16941
+// Module ID: 16988
+// Function ID: 16989
 // Name: commands/activities
-// Dependencies: [5, 6083, 1071, 6747, 16874, 6042, 16901, 7962, 10927, 16892, 7956, 5587, 8002, 6748, 6754, 10167, 6079, 2]
+// Dependencies: [5, 6084, 1071, 6748, 16922, 6043, 16949, 7963, 10927, 16940, 7957, 5588, 8003, 6749, 6755, 10167, 6080, 2]
 
-// Module 16940 (commands/activities)
-import OAuth2Scopes from "OAuth2Scopes" /* 6042 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6747 */;
-import RPCErrorDefault from "RPCError" /* 7962 */;
+// Module 16988 (commands/activities)
+import OAuth2Scopes from "OAuth2Scopes" /* 6043 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6748 */;
+import RPCErrorDefault from "RPCError" /* 7963 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10927 */;
-import validateOpenInviteDialog from "validateOpenInviteDialog" /* 16901 */;
+import validateOpenInviteDialog from "validateOpenInviteDialog" /* 16949 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import Constants_mod from "Constants" /* 6083 */;
+import Constants_mod from "Constants" /* 6084 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16874 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16922 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, c4;

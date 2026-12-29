@@ -1,7 +1,7 @@
 // Module ID: 9033
 // Function ID: 9034
 // Name: CutoutableAvatarDecoration
-// Dependencies: [19, 5399, 21, 563, 1419, 9034, 6121, 2]
+// Dependencies: [19, 5399, 21, 563, 1419, 9034, 6122, 2]
 // Exports: default
 
 // Module 9033 (CutoutableAvatarDecoration)

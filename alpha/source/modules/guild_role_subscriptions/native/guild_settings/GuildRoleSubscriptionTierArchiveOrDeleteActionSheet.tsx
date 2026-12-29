@@ -1,21 +1,21 @@
-// Module ID: 21319
-// Function ID: 21320
+// Module ID: 21341
+// Function ID: 21342
 // Name: GuildRoleSubscriptionTierArchiveOrDeleteActionSheet
-// Dependencies: [19, 17, 21, 5398, 575, 1637, 38, 21320, 7818, 7161, 5925, 1189, 5939, 5834, 1114, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 1637, 38, 21342, 7819, 7162, 5926, 1189, 5940, 5835, 1114, 2]
 // Exports: default
 
-// Module 21319 (GuildRoleSubscriptionTierArchiveOrDeleteActionSheet)
+// Module 21341 (GuildRoleSubscriptionTierArchiveOrDeleteActionSheet)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import BottomSheetModal from "BottomSheetModal" /* 7161 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
-import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 21320 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import BottomSheetModal from "BottomSheetModal" /* 7162 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7819 */;
+import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 21342 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -82,7 +82,7 @@ export default function GuildRoleSubscriptionTierArchiveOrDeleteActionSheet(grou
     children: hasOwnProperty(Text, obj6)
   };
   obj6 = { variant: "body-sm/semibold", color: "interactive-text-active", children: intl.string(intl2.t["ETE/oC"]) };
-  Text = tmp6(5925).Text;
+  Text = tmp6(5926).Text;
   intl = tmp6(1114).intl;
   items[6] = hasOwnProperty(_false, obj5);
   return hasOwnProperty(BottomSheet, obj4);

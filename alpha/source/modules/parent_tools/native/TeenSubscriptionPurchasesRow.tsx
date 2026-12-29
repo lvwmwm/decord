@@ -1,10 +1,10 @@
-// Module ID: 17441
-// Function ID: 17442
+// Module ID: 17489
+// Function ID: 17490
 // Name: TeenSubscriptionPurchasesRow
-// Dependencies: [19, 8519, 21, 504, 7879, 1114, 2935, 5925, 2]
+// Dependencies: [19, 8519, 21, 504, 7880, 1114, 2935, 5926, 2]
 // Exports: default, useShowTeenSubscriptionPurchasesRow
 
-// Module 17441 (TeenSubscriptionPurchasesRow)
+// Module 17489 (TeenSubscriptionPurchasesRow)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import _modDef2935 from "module_2935" /* 2935 */;
@@ -23,10 +23,10 @@ export default function TeenSubscriptionPurchasesRow() {
   const stateFromStores = obj.useStateFromStores(items, () => subscriptionPurchasesAllowed.getSubscriptionPurchasesAllowed());
   let tmp4 = null;
   if (null != stateFromStores) {
-    const TableSwitchRow = tmp(7879).TableSwitchRow;
+    const TableSwitchRow = tmp(7880).TableSwitchRow;
     const intl = tmp(1114).intl;
     ({ variant: "body-xs/medium", color: "text-muted", children: intl2.string(_modDef2935["v4z/im"]) });
-    const Text = tmp(5925).Text;
+    const Text = tmp(5926).Text;
     intl2 = tmp(1114).intl;
     tmp4 = <TableSwitchRow label={intl.string(_modDef2935.bUeYRf)} subLabel={null} value={stateFromStores} disabled onValueChange={function onValueChange() {
 

@@ -1,29 +1,29 @@
-// Module ID: 11967
-// Function ID: 11968
+// Module ID: 11966
+// Function ID: 11967
 // Name: reactions/ReactionUtils
-// Dependencies: [5250, 6333, 5767, 1392, 1071, 1395, 21, 5342, 5836, 5837, 8632, 2183, 5834, 11968, 2128, 5991, 11979, 8633, 5785, 11988, 12005, 12006, 12007, 9725, 10342, 5832, 1114, 5925, 2]
+// Dependencies: [5250, 6334, 5768, 1392, 1071, 1395, 21, 5342, 5837, 5838, 8632, 2183, 5835, 11967, 2128, 5992, 11978, 8633, 5786, 11987, 12004, 12005, 12006, 9725, 10342, 5833, 1114, 5926, 2]
 // Exports: handleAddNewReactions, handleOutOfSuperReactions, handleRemoveAllReactions, handleViewPreviewReactions, handleViewReactions
 
-// Module 11967 (reactions/ReactionUtils)
+// Module 11966 (reactions/ReactionUtils)
 import Fragment from "Fragment" /* 21 */;
 import EmojiConstants from "EmojiConstants" /* 1395 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
 import ReactionUtils from "ReactionUtils" /* 5342 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5837 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5838 */;
 import ReactionActionCreators from "ReactionActionCreators" /* 8632 */;
 import MessageReactionsTypes from "MessageReactionsTypes" /* 8633 */;
 import ReactionIcon from "ReactionIcon" /* 9725 */;
 import SuperReactionIcon from "SuperReactionIcon" /* 10342 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12006 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 12007 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12005 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 12006 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import MessageStore from "MessageStore" /* 6333 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import MessageStore from "MessageStore" /* 6334 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -55,7 +55,7 @@ export function handleOutOfSuperReactions(onDismiss) {
     if (!obj.isPremium(currentUser)) {
       const obj3 = { onDismiss };
       const obj2 = ActionSheetActionCreatorsDefault;
-      openLazyResult = obj2.openLazy(tmp2(2128)(11968, tmp3.paths), "SuperReactionUpsellActionSheet", obj3);
+      openLazyResult = obj2.openLazy(tmp2(2128)(11967, tmp3.paths), "SuperReactionUpsellActionSheet", obj3);
     }
     return openLazyResult;
   }
@@ -174,7 +174,7 @@ export function handleViewReactions(isPoll) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     const obj3 = { messageId, channelId, emoji };
     ActionSheetActionCreatorsDefault;
-    const tmp21 = asyncRequire(11988, dependencyMap.paths);
+    const tmp21 = asyncRequire(11987, dependencyMap.paths);
     const merged2 = Object.assign(merged);
     openLazy(tmp21, "MessageReactions", obj3);
   }
@@ -183,7 +183,7 @@ export function handleViewReactions(isPoll) {
 export function handleViewPreviewReactions(id2, id, emoji) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { messageId: id2, channelId: id, emoji };
-  obj.openLazy(asyncRequire(12005, dependencyMap.paths), "MessagePreviewReactions", obj2);
+  obj.openLazy(asyncRequire(12004, dependencyMap.paths), "MessagePreviewReactions", obj2);
 }
 export const ADD_REACTION_ICONS = obj;
 export const ADD_REACTION_ICON_COMPONENTS = obj2;

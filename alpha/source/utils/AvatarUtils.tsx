@@ -801,11 +801,11 @@ function isAnimatedIconHash(storageHash) {
   const startsWithResult = null != storageHash && storageHash.startsWith("a_");
   return startsWithResult;
 }
-function makeSource(automodAvatarURL) {
-  let tmp = automodAvatarURL;
-  if (typeof automodAvatarURL !== "number") {
-    tmp = { uri: automodAvatarURL };
-    const obj = { uri: automodAvatarURL };
+function makeSource(src) {
+  let tmp = src;
+  if (typeof src !== "number") {
+    tmp = { uri: src };
+    const obj = { uri: src };
   }
   return tmp;
 }

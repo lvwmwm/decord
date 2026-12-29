@@ -1,7 +1,7 @@
 // Module ID: 8754
 // Function ID: 8755
 // Name: ChangeLogStandardTemplate
-// Dependencies: [19, 17, 2199, 1071, 21, 5398, 575, 1114, 1189, 563, 8755, 1259, 6113, 2077, 8757, 6889, 7790, 8276, 8762, 5213, 8764, 8766, 2]
+// Dependencies: [19, 17, 2199, 1071, 21, 5398, 575, 1114, 1189, 563, 8755, 1259, 6114, 2077, 8757, 6890, 7791, 8276, 8762, 5213, 8764, 8766, 2]
 // Exports: changelogRules, getRenderChangelog
 
 // Module 8754 (ChangeLogStandardTemplate)
@@ -10,8 +10,8 @@ import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _mod2077 from "module_2077" /* 2077 */;
 import getLocalizedLinkDefault from "getLocalizedLink" /* 5213 */;
-import LinkingDefault from "Linking" /* 6113 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6889 */;
+import LinkingDefault from "Linking" /* 6114 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6890 */;
 import ChangeLogUtilsDefault from "ChangeLogUtils" /* 8757 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -45,7 +45,7 @@ function LHeading(className) {
   let combined;
   let items;
   let stringResult;
-  const f131792 = (item) => {
+  const f132090 = (item) => {
     let obj;
     if ("marginTop" === item) {
       obj = { marginTop: 10 };
@@ -91,7 +91,7 @@ function LHeading(className) {
   combined = undefined;
   if (null != className.className) {
     const parts1 = str.split(" ");
-    const mapped = parts1.map(f131792);
+    const mapped = parts1.map(f132090);
     combined = mapped.concat(tmp8);
   }
   items = [authStore(LegacyText, obj2), ];
@@ -99,7 +99,7 @@ function LHeading(className) {
   let combined1;
   if (null != className.className) {
     const parts2 = str.split(" ");
-    const mapped1 = parts2.map(f131792);
+    const mapped1 = parts2.map(f132090);
     combined1 = mapped1.concat(tmp10);
   }
   items[1] = authStore(React3, { style: combined1 });
@@ -144,7 +144,7 @@ function LinkInner(target) {
       }
       const obj = { change_log_id: "" + date + ":" + num, cta_type: "inline_link", target };
       track(CHANGE_LOG_CTA_CLICKED, obj);
-      const openURL = tmp(6113).openURL;
+      const openURL = tmp(6114).openURL;
       LinkingDefault;
       const obj2 = _mod2077;
       openURL(obj2.sanitizeUrl(target));
@@ -228,7 +228,7 @@ const memoResult1 = react.memo((video) => {
   items1[1] = reactParserFor(defaultRules)(changeLog.body, false);
   items2 = [closure_11(tmp4, obj2), ];
   const obj6 = { bottom: true, style: tmp.footer, children: items3 };
-  const SafeAreaPaddingView = onScroll(7790).SafeAreaPaddingView;
+  const SafeAreaPaddingView = onScroll(7791).SafeAreaPaddingView;
   const obj7 = {
     size: "sm",
     variant: "tertiary",

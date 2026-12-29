@@ -1,12 +1,12 @@
-// Module ID: 13024
-// Function ID: 13025
+// Module ID: 13096
+// Function ID: 13097
 // Name: KickConfirmModal
-// Dependencies: [19, 21, 10890, 10892, 1114, 13013, 2]
+// Dependencies: [19, 21, 10890, 10892, 1114, 13085, 2]
 // Exports: default
 
-// Module 13024 (KickConfirmModal)
+// Module 13096 (KickConfirmModal)
 import Fragment from "Fragment" /* 21 */;
-import KickConfirmDefault from "KickConfirm" /* 13013 */;
+import KickConfirmDefault from "KickConfirm" /* 13085 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

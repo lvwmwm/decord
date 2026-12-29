@@ -1,13 +1,13 @@
-// Module ID: 21079
-// Function ID: 21080
+// Module ID: 21101
+// Function ID: 21102
 // Name: useIntegrationBot
-// Dependencies: [19, 1411, 5311, 5305, 504, 6800, 1083, 7990, 2]
+// Dependencies: [19, 1411, 5311, 5305, 504, 6801, 1083, 7991, 2]
 // Exports: default
 
-// Module 21079 (useIntegrationBot)
+// Module 21101 (useIntegrationBot)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
-import permissions2 from "permissions" /* 7990 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
+import permissions2 from "permissions" /* 7991 */;
 import react from "react" /* 19 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;

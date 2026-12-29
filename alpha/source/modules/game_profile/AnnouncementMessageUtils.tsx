@@ -1,7 +1,7 @@
 // Module ID: 9719
 // Function ID: 9720
 // Name: AnnouncementMessageUtils
-// Dependencies: [5341, 2126, 6345, 6018, 1089, 9720, 6335, 9721, 1114, 1453, 1384, 2]
+// Dependencies: [5341, 2126, 6346, 6019, 1089, 9720, 6336, 9721, 1114, 1453, 1384, 2]
 // Exports: getAnnouncementMediaURL, getPollExpiryLabel, getPosterUrl, toAnnouncementMessages
 
 // Module 9719 (AnnouncementMessageUtils)

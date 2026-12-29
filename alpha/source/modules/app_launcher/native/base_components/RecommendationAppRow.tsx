@@ -1,13 +1,13 @@
-// Module ID: 13559
-// Function ID: 13560
+// Module ID: 13628
+// Function ID: 13629
 // Name: RecommendationAppRow
-// Dependencies: [19, 21, 1419, 13548, 2]
+// Dependencies: [19, 21, 1419, 13617, 2]
 // Exports: default
 
-// Module 13559 (RecommendationAppRow)
+// Module 13628 (RecommendationAppRow)
 import Fragment from "Fragment" /* 21 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
-import AppLauncherHomeScreen from "AppLauncherHomeScreen" /* 13548 */;
+import AppLauncherHomeScreen from "AppLauncherHomeScreen" /* 13617 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

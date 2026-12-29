@@ -1,12 +1,12 @@
-// Module ID: 7883
-// Function ID: 7884
+// Module ID: 7884
+// Function ID: 7885
 // Name: getIconColorOnRoleColor
-// Dependencies: [575, 7884, 2]
+// Dependencies: [575, 7885, 2]
 // Exports: getIconColorOnRoleColor
 
-// Module 7883 (getIconColorOnRoleColor)
+// Module 7884 (getIconColorOnRoleColor)
 import nativeDefault from "native" /* 575 */;
-import getHigherContrastColor from "getHigherContrastColor" /* 7884 */;
+import getHigherContrastColor from "getHigherContrastColor" /* 7885 */;
 import size from "module_2" /* 2 */;
 
 const WHITE = nativeDefault.unsafe_rawColors.WHITE;

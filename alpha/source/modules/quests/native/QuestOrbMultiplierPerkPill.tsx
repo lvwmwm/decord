@@ -1,20 +1,20 @@
-// Module ID: 17769
-// Function ID: 17770
+// Module ID: 17783
+// Function ID: 17784
 // Name: QuestOrbMultiplierPerkPill
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 6214, 5420, 5916, 5395, 9932, 10056, 1114, 8919, 5925, 7031, 17770, 5952, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 6215, 5420, 5917, 5395, 9932, 10056, 1114, 8919, 5926, 7032, 17784, 5953, 2]
 // Exports: QuestOrbMultiplierPerkPill
 
-// Module 17769 (QuestOrbMultiplierPerkPill)
+// Module 17783 (QuestOrbMultiplierPerkPill)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
 import themes from "themes" /* 5420 */;
-import useToken from "useToken" /* 5916 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useTheme from "useTheme" /* 6214 */;
+import useToken from "useToken" /* 5917 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useTheme from "useTheme" /* 6215 */;
 import hooks_QuestHooks from "hooks/QuestHooks" /* 9932 */;
 import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 10056 */;
-import openQuestOrbMultiplierPerkInfoActionSheetDefault from "openQuestOrbMultiplierPerkInfoActionSheet" /* 17770 */;
+import openQuestOrbMultiplierPerkInfoActionSheetDefault from "openQuestOrbMultiplierPerkInfoActionSheet" /* 17784 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -127,10 +127,10 @@ export function QuestOrbMultiplierPerkPill(questId) {
     const obj17 = { backgroundColor: tmp14 };
     items3[1] = obj17;
     const tmp16Result = closure_8(tmp17, obj13);
-    const PressableOpacity = tmp2(7031).PressableOpacity;
+    const PressableOpacity = tmp2(7032).PressableOpacity;
     if (!tmp13) {
       const obj18 = { style: tmp.fullGradient, colors: items, start, end };
-      tmp21Result = tmp21(tmp6(5952), obj18);
+      tmp21Result = tmp21(tmp6(5953), obj18);
     }
     items4 = [tmp21Result, ];
     const obj19 = { style: tmp.fullGradientContent, children: tmp16Result };

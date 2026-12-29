@@ -1,12 +1,12 @@
 // Module ID: 10651
 // Function ID: 10652
 // Name: OrbLottieAnimation
-// Dependencies: [19, 21, 6214, 5405, 10652, 10655, 2]
+// Dependencies: [19, 21, 6215, 5405, 10652, 10655, 2]
 
 // Module 10651 (OrbLottieAnimation)
 import Fragment from "Fragment" /* 21 */;
 import shared from "shared" /* 5405 */;
-import useTheme from "useTheme" /* 6214 */;
+import useTheme from "useTheme" /* 6215 */;
 import "react";
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;

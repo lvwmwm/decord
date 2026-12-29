@@ -1,11 +1,11 @@
 // Module ID: 10234
 // Function ID: 10235
 // Name: ReactionsSpotIllustration
-// Dependencies: [19, 21, 10235, 10236, 10237, 7122, 6121, 2]
+// Dependencies: [19, 21, 10235, 10236, 10237, 7123, 6122, 2]
 
 // Module 10234 (ReactionsSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7122 */;
+import react_native from "react-native" /* 7123 */;
 import _modDef10235 from "module_10235" /* 10235 */;
 import _modDef10236 from "module_10236" /* 10236 */;
 import _modDef10237 from "module_10237" /* 10237 */;

@@ -1,15 +1,15 @@
-// Module ID: 15124
-// Function ID: 15125
+// Module ID: 15179
+// Function ID: 15180
 // Name: ProvisionalAccountNoCallAllowed
-// Dependencies: [19, 1071, 21, 5398, 5851, 7139, 1114, 2198, 5851, 2]
+// Dependencies: [19, 1071, 21, 5398, 5852, 7140, 1114, 2198, 5852, 2]
 // Exports: default
 
-// Module 15124 (ProvisionalAccountNoCallAllowed)
+// Module 15179 (ProvisionalAccountNoCallAllowed)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
-import AlertModal2 from "AlertModal" /* 5851 */;
+import AlertModal2 from "AlertModal" /* 5852 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

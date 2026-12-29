@@ -1,16 +1,16 @@
-// Module ID: 17593
-// Function ID: 17594
+// Module ID: 17641
+// Function ID: 17642
 // Name: BountiesScrollIndicatorOverlay
-// Dependencies: [32, 19, 17, 21, 6861, 5398, 575, 1662, 5951, 1715, 5952, 17594, 5925, 1114, 2]
+// Dependencies: [32, 19, 17, 21, 6862, 5398, 575, 1662, 5952, 1715, 5953, 17642, 5926, 1114, 2]
 // Exports: default
 
-// Module 17593 (BountiesScrollIndicatorOverlay)
+// Module 17641 (BountiesScrollIndicatorOverlay)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import timingPresets from "timingPresets" /* 6861 */;
-import BountiesScrollIndicatorAnimationDefault from "BountiesScrollIndicatorAnimation" /* 17594 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import timingPresets from "timingPresets" /* 6862 */;
+import BountiesScrollIndicatorAnimationDefault from "BountiesScrollIndicatorAnimation" /* 17642 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -90,7 +90,7 @@ export default function BountiesScrollIndicatorOverlay(enabled) {
   let items = [enabled];
   const effect = obj.useEffect(() => {
     let timeout;
-    const f149111 = () => {
+    const f149456 = () => {
       importDefault(closure_0);
       closure_0 = !closure_0;
       let num = 5000;
@@ -98,13 +98,13 @@ export default function BountiesScrollIndicatorOverlay(enabled) {
       if (closure_0) {
         num = closure_2_9;
       }
-      enabled = _setTimeout(f149111, num);
+      enabled = _setTimeout(f149456, num);
     };
     const tmp = timeout;
     if (tmp) {
       let c0 = false;
       let _setTimeout = setTimeout;
-      timeout = setTimeout(f149111, closure_1_9);
+      timeout = setTimeout(f149456, closure_1_9);
       return () => clearTimeout(closure_0);
     }
   }, items);
@@ -263,7 +263,7 @@ export default function BountiesScrollIndicatorOverlay(enabled) {
   const View3 = _modDef1662.View;
   items12 = [closure_6(BountiesScrollIndicatorAnimationDefault, { visible: enabled && first, isFadingInContent: first1 }), ];
   const obj6 = { variant: "body-sm/semibold", color: "text-default", style: tmp.scrollIndicatorText, children: intl.string(require("intl").t.eafsh4) };
-  const Text = tmp18(5925).Text;
+  const Text = tmp18(5926).Text;
   intl = tmp18(1114).intl;
   items12[1] = closure_6(Text, obj6);
   items9[1] = closure_7(View3, obj5);

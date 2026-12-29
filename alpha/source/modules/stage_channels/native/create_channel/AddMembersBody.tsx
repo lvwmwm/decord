@@ -1,7 +1,7 @@
 // Module ID: 9445
 // Function ID: 9446
 // Name: AddMembersBody
-// Dependencies: [109, 32, 19, 17, 5311, 5305, 1392, 8189, 1082, 21, 5398, 575, 5335, 7518, 504, 5972, 9402, 1189, 1114, 9431, 5407, 7161, 9435, 6799, 5925, 8273, 9440, 2]
+// Dependencies: [109, 32, 19, 17, 5311, 5305, 1392, 8189, 1082, 21, 5398, 575, 5335, 7519, 504, 5973, 9402, 1189, 1114, 9431, 5407, 7162, 9435, 6800, 5926, 8273, 9440, 2]
 // Exports: default
 
 // Module 9445 (AddMembersBody)
@@ -10,9 +10,9 @@ import Constants from "Constants" /* 1082 */;
 import intl6 from "intl" /* 1114 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import RegexUtilsDefault from "RegexUtils" /* 5972 */;
-import GuildUtilsDefault from "GuildUtils" /* 6799 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import RegexUtilsDefault from "RegexUtils" /* 5973 */;
+import GuildUtilsDefault from "GuildUtils" /* 6800 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -146,7 +146,7 @@ export default function AddMembersBody(pendingAdditions) {
   const tmp4 = pendingAdditions;
   let tmp5 = dependencyMap;
   let obj = { isKeyboardAwareOnAndroid: !inActionSheet };
-  const insets = pendingAdditions(7518)(obj).insets;
+  const insets = pendingAdditions(7519)(obj).insets;
   let obj2 = guild(504);
   let items = [GuildRoleStore];
   const stateFromStores = obj2.useStateFromStores(items, () => GuildRoleStore.getSortedRoles(guild.id));
@@ -202,12 +202,12 @@ export default function AddMembersBody(pendingAdditions) {
     }
   }, items4);
   if (inActionSheet) {
-    BottomSheetScrollView = tmp6(7161).BottomSheetScrollView;
+    BottomSheetScrollView = tmp6(7162).BottomSheetScrollView;
   } else {
     BottomSheetScrollView = c8;
   }
   if (inActionSheet) {
-    BottomSheetSectionList = tmp6(7161).BottomSheetSectionList;
+    BottomSheetSectionList = tmp6(7162).BottomSheetSectionList;
   } else {
     BottomSheetSectionList = closure_9;
   }
@@ -245,7 +245,7 @@ export default function AddMembersBody(pendingAdditions) {
   const tmp25 = closure_18;
   const tmp26 = closure_17;
   if (null != inputDesc) {
-    const obj11 = { style: tmp3.inputDescContainer, children: closure_16(guild(5925).Text, obj12) };
+    const obj11 = { style: tmp3.inputDescContainer, children: closure_16(guild(5926).Text, obj12) };
     obj12 = { style: tmp3.inputDescText, variant: "body-xs/medium", color: "text-default", children: inputDesc };
     tmp27Result = tmp27(tmp28, obj11);
   }

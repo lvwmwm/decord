@@ -1,7 +1,7 @@
 // Module ID: 8811
 // Function ID: 8812
 // Name: UserOfferActionCreators
-// Dependencies: [5, 8812, 6225, 6221, 1394, 1071, 1383, 572, 1259, 1289, 1245, 7931, 5234, 5231, 2]
+// Dependencies: [5, 8812, 6226, 6222, 1394, 1071, 1383, 572, 1259, 1289, 1245, 7932, 5234, 5231, 2]
 // Exports: acknowledgeUserOffer, fetchChurnDiscountOffer, fetchExistingChurnDiscountOffer, fetchUserOffer, triggerUserOffer
 
 // Module 8811 (UserOfferActionCreators)
@@ -11,8 +11,8 @@ import PlatformUtils from "PlatformUtils" /* 1383 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8812 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6225 */;
-import UserOfferStore from "UserOfferStore" /* 6221 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6226 */;
+import UserOfferStore from "UserOfferStore" /* 6222 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -100,7 +100,7 @@ let obj = function _fetchUserOffer() {
               error = undefined;
               c13 = 1;
               c14 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c13) {
             if (arg0 === 1) {

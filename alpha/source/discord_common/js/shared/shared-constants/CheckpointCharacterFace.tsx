@@ -1,9 +1,9 @@
-// Module ID: 6587
-// Function ID: 6588
+// Module ID: 6588
+// Function ID: 6589
 // Name: CheckpointCharacterFace
 // Dependencies: [2]
 
-// Module 6587 (CheckpointCharacterFace)
+// Module 6588 (CheckpointCharacterFace)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CheckpointCharacterFace.tsx");

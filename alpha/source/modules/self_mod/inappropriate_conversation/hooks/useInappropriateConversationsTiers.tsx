@@ -1,14 +1,14 @@
-// Module ID: 14292
-// Function ID: 14293
+// Module ID: 14356
+// Function ID: 14357
 // Name: useInappropriateConversationsTiers
-// Dependencies: [1392, 10883, 12171, 504, 12170, 2]
+// Dependencies: [1392, 10883, 12249, 504, 12248, 2]
 // Exports: useInappropriateConversationsTiers
 
-// Module 14292 (useInappropriateConversationsTiers)
+// Module 14356 (useInappropriateConversationsTiers)
 import get_initialized from "get initialized" /* 504 */;
 import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10883 */;
-import useInappropriateConversationBannerForChannel from "useInappropriateConversationBannerForChannel" /* 12170 */;
-import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 12171 */;
+import useInappropriateConversationBannerForChannel from "useInappropriateConversationBannerForChannel" /* 12248 */;
+import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 12249 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 

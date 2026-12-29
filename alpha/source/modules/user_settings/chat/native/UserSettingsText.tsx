@@ -1,17 +1,17 @@
-// Module ID: 18104
-// Function ID: 18105
+// Module ID: 18118
+// Function ID: 18119
 // Name: UserSettingsText
-// Dependencies: [19, 17, 1392, 2188, 1195, 1196, 1071, 21, 5398, 575, 1259, 5226, 5793, 5916, 504, 2183, 1509, 7526, 1189, 11675, 5925, 1114, 8423, 5924, 7113, 7879, 7111, 7114, 2]
+// Dependencies: [19, 17, 1392, 2188, 1195, 1196, 1071, 21, 5398, 575, 1259, 5226, 5794, 5917, 504, 2183, 1509, 7527, 1189, 11674, 5926, 1114, 8423, 5925, 7114, 7880, 7112, 7115, 2]
 // Exports: default, setDataSavingMode, setImageDescriptions, setLowQualityImageMode, setStickerAutocomplete, setVideoUploadQuality
 
-// Module 18104 (UserSettingsText)
+// Module 18118 (UserSettingsText)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import UnsyncedUserSettingsStore2 from "UnsyncedUserSettingsStore" /* 1196 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5793 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7526 */;
+import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5794 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7527 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;

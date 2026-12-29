@@ -1,10 +1,10 @@
-// Module ID: 14360
-// Function ID: 14361
+// Module ID: 14424
+// Function ID: 14425
 // Name: GiftBadgePostPurchase
-// Dependencies: [19, 17, 9098, 14361, 5245, 21, 5398, 575, 1637, 5973, 5544, 5939, 13092, 1114, 3031, 14362, 5925, 10704, 504, 8983, 14363, 5836, 5837, 9103, 10705, 14364, 7931, 5234, 2]
+// Dependencies: [19, 17, 9098, 14425, 5245, 21, 5398, 575, 1637, 5974, 5544, 5940, 13164, 1114, 3031, 14426, 5926, 10704, 504, 8983, 14427, 5837, 5838, 9103, 10705, 14428, 7932, 5234, 2]
 // Exports: default
 
-// Module 14360 (GiftBadgePostPurchase)
+// Module 14424 (GiftBadgePostPurchase)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,15 +12,15 @@ import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _modDef3031 from "module_3031" /* 3031 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7931 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7932 */;
 import BadgeId from "BadgeId" /* 8983 */;
 import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9103 */;
-import GiftingBadgeProgressDefault from "GiftingBadgeProgress" /* 14362 */;
+import GiftingBadgeProgressDefault from "GiftingBadgeProgress" /* 14426 */;
 import react from "react" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9098 */;
-import GiftingBadgeConstants from "GiftingBadgeConstants" /* 14361 */;
+import GiftingBadgeConstants from "GiftingBadgeConstants" /* 14425 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -34,7 +34,7 @@ let metroRequire;
 let tmp;
 let unpackModuleId;
 const GiftingBadgeIconDefault = tmp(10705);
-const GiftingBadgeLevelUpProgressDefault = tmp(14364);
+const GiftingBadgeLevelUpProgressDefault = tmp(14428);
 function PostPurchaseFooter(onSendGift) {
   let GiftIcon;
   let intl;
@@ -60,13 +60,13 @@ function PostPurchaseFooter(onSendGift) {
     }
   }, []);
   const obj2 = { grow: true, variant: "primary", icon: closure_10(GiftIcon, obj3), text: intl.string(_modDef3031.g86YiI), onPress: callback };
-  const Button = onSendGift(5939).Button;
+  const Button = onSendGift(5940).Button;
   obj3 = { size: "sm", color: nativeDefault.colors.CONTROL_PRIMARY_TEXT_DEFAULT };
-  GiftIcon = onSendGift(13092).GiftIcon;
+  GiftIcon = onSendGift(13164).GiftIcon;
   intl = onSendGift(1114).intl;
   items1 = [closure_10(Button, obj2), ];
   const obj4 = { grow: true, variant: "secondary", text: intl2.string(_modDef3031["sa/cfM"]), onPress: callback1 };
-  const Button2 = onSendGift(5939).Button;
+  const Button2 = onSendGift(5940).Button;
   intl2 = onSendGift(1114).intl;
   items1[1] = closure_10(Button2, obj4);
   return closure_11(View, obj);
@@ -137,7 +137,7 @@ function LevelUpScreen(newTier) {
     }
     return true === has_updates && badgeById.current_tier === newTier.key;
   }, items1);
-  const obj3 = newTier(14363);
+  const obj3 = newTier(14427);
   const tmp7 = stateFromStores && obj3.useIsBadgeUnreadStateEnabled({ location: "GiftBadgePostPurchase", hasUnread: stateFromStores });
   importDefault = tmp7;
   const effect = react.useEffect(() => {
@@ -167,7 +167,7 @@ function LevelUpScreen(newTier) {
   items4[0] = closure_10(GiftingBadgeLevelUpProgressDefault, obj9);
   const obj10 = { style: tmp3.messageSection, children: items5 };
   const obj11 = { variant: "heading-xxl/semibold", style: tmp3.centerText, children: format(k8MmO8, { tierName: str }) };
-  const Text = tmp4(5925).Text;
+  const Text = tmp4(5926).Text;
   const intl = tmp4(1114).intl;
   format = intl.format;
   str = newTier.name;
@@ -179,7 +179,7 @@ function LevelUpScreen(newTier) {
   let tmp12Result2 = null != nextTier && null != giftsToNextTier && giftsToNextTier > 0;
   if (tmp12Result2) {
     const obj12 = { variant: "body-md/normal", color: "text-subtle", style: tmp3.centerText, children: format2(v6QVlxw, obj13) };
-    const Text2 = tmp4(5925).Text;
+    const Text2 = tmp4(5926).Text;
     const intl2 = tmp4(1114).intl;
     format2 = intl2.format;
     obj13 = { count: giftsToNextTier, nextTierName: str2 };

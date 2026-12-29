@@ -1,16 +1,16 @@
-// Module ID: 15711
-// Function ID: 15712
+// Module ID: 15763
+// Function ID: 15764
 // Name: SteamContactSyncSettings
-// Dependencies: [5, 502, 7641, 1071, 3, 7857, 15710, 572, 2]
+// Dependencies: [5, 502, 7642, 1071, 3, 7858, 15762, 572, 2]
 // Exports: queueSteamContactSyncSave, saveSteamContactSyncSettings
 
-// Module 15711 (SteamContactSyncSettings)
+// Module 15763 (SteamContactSyncSettings)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7857 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7858 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;
 import size from "module_2" /* 2 */;
 
 let accounts, c10, c9, id;

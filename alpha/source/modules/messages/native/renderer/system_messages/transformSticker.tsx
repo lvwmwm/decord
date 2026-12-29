@@ -1,7 +1,7 @@
 // Module ID: 8682
 // Function ID: 8683
 // Name: transformSticker
-// Dependencies: [5229, 6720, 8683, 8628, 1114, 5226, 2]
+// Dependencies: [5229, 6721, 8683, 8628, 1114, 5226, 2]
 // Exports: transformSticker
 
 // Module 8682 (transformSticker)

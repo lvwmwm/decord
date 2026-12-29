@@ -1,35 +1,35 @@
-// Module ID: 18445
-// Function ID: 18446
+// Module ID: 18459
+// Function ID: 18460
 // Name: UserSettingsDesignSystemTableRow
-// Dependencies: [32, 19, 17, 5767, 1392, 1071, 21, 7022, 10949, 504, 1637, 5924, 7113, 5925, 6121, 1419, 1189, 7879, 7021, 7111, 7114, 7034, 16601, 16598, 16599, 16600, 8425, 5952, 2]
+// Dependencies: [32, 19, 17, 5768, 1392, 1071, 21, 7023, 10949, 504, 1637, 5925, 7114, 5926, 6122, 1419, 1189, 7880, 7022, 7112, 7115, 7035, 16652, 16649, 16650, 16651, 8425, 5953, 2]
 // Exports: default
 
-// Module 18445 (UserSettingsDesignSystemTableRow)
+// Module 18459 (UserSettingsDesignSystemTableRow)
 import get_initialized from "get initialized" /* 504 */;
 import native from "native" /* 1189 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import TableCheckboxRow4 from "TableCheckboxRow" /* 7021 */;
-import TableRow19 from "TableRow" /* 7022 */;
-import TableRowIcon5 from "TableRowIcon" /* 7034 */;
-import TableRadioGroup3 from "TableRadioGroup" /* 7111 */;
-import TableRowGroup6 from "TableRowGroup" /* 7113 */;
-import TableRadioRow5 from "TableRadioRow" /* 7114 */;
-import TableSwitchRow4 from "TableSwitchRow" /* 7879 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import TableCheckboxRow4 from "TableCheckboxRow" /* 7022 */;
+import TableRow19 from "TableRow" /* 7023 */;
+import TableRowIcon5 from "TableRowIcon" /* 7035 */;
+import TableRadioGroup3 from "TableRadioGroup" /* 7112 */;
+import TableRowGroup6 from "TableRowGroup" /* 7114 */;
+import TableRadioRow5 from "TableRadioRow" /* 7115 */;
+import TableSwitchRow4 from "TableSwitchRow" /* 7880 */;
 import RowButton3 from "RowButton" /* 8425 */;
 import SettingsIcon from "SettingsIcon" /* 10949 */;
-import AssetRegistryDefault from "AssetRegistry" /* 16598 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 16599 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 16600 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 16601 */;
+import AssetRegistryDefault from "AssetRegistry" /* 16649 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 16650 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 16651 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 16652 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,7 +1,7 @@
 // Module ID: 10905
 // Function ID: 10906
 // Name: useAnnounceAsyncCompletion
-// Dependencies: [19, 17, 5405, 1383, 5908, 2]
+// Dependencies: [19, 17, 5405, 1383, 5909, 2]
 // Exports: default
 
 // Module 10905 (useAnnounceAsyncCompletion)

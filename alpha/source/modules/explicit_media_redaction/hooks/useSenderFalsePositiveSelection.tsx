@@ -1,17 +1,17 @@
-// Module ID: 13081
-// Function ID: 13082
+// Module ID: 13153
+// Function ID: 13154
 // Name: useSenderFalsePositiveSelection
 // Dependencies: [32, 19, 2]
 // Exports: getInitialSelection, getReportedAttachments, getSubmittedAttachments, useSenderFalsePositiveSelection
 
-// Module 13081 (useSenderFalsePositiveSelection)
+// Module 13153 (useSenderFalsePositiveSelection)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-const f107435 = (id) => id.id;
-const f107436 = (filename) => filename.filename;
-const f107437 = (id) => id.id;
+const f107737 = (id) => id.id;
+const f107738 = (filename) => filename.filename;
+const f107739 = (id) => id.id;
 let _slicedToArray = _slicedToArray_mod;
 let react = react_mod;
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/hooks/useSenderFalsePositiveSelection.tsx");
@@ -19,7 +19,7 @@ const result = size.fileFinishedImporting("modules/explicit_media_redaction/hook
 export function getReportedAttachments(arr, arg1) {
   let closure_0 = arg1;
   const found = arr.filter((id) => mapped.includes(id.id));
-  const obj = { attachmentIds: found.map(f107435), filenames: found.map(f107436) };
+  const obj = { attachmentIds: found.map(f107737), filenames: found.map(f107738) };
   return obj;
 }
 export function getInitialSelection(arg0) {
@@ -36,10 +36,10 @@ export function getSubmittedAttachments(arr, arg1, arg2) {
   let mapped = arg1;
   const tmp2 = arg2;
   if (!tmp2) {
-    mapped = arr.map(f107437);
+    mapped = arr.map(f107739);
   }
   const found = arr.filter((id) => mapped.includes(id.id));
-  const obj = { attachmentIds: found.map(f107435), filenames: found.map(f107436) };
+  const obj = { attachmentIds: found.map(f107737), filenames: found.map(f107738) };
   return obj;
 }
 export function useSenderFalsePositiveSelection(attachments, requiresSelection) {
@@ -62,10 +62,10 @@ export function useSenderFalsePositiveSelection(attachments, requiresSelection) 
     let mapped = first;
     const tmp2 = requiresSelection;
     if (!tmp2) {
-      mapped = arr.map(f107437);
+      mapped = arr.map(f107739);
     }
     const found = arr.filter((id) => mapped.includes(id.id));
-    const obj = { attachmentIds: found.map(f107435), filenames: found.map(f107436) };
+    const obj = { attachmentIds: found.map(f107737), filenames: found.map(f107738) };
     return obj;
   }, items);
   let obj = { selectedIds, setSelectedIds: tmp3, reported: memo, needsSelection: requiresSelection, hasSelection: memo.attachmentIds.length > 0 };

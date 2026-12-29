@@ -1,15 +1,15 @@
-// Module ID: 21371
-// Function ID: 21372
+// Module ID: 21393
+// Function ID: 21394
 // Name: GuildSettingsModalGuildSpace
-// Dependencies: [19, 5330, 9449, 1071, 21, 5398, 575, 1410, 9448, 20914, 7879, 504, 8423, 5924, 7113, 1114, 2805, 7575, 2]
+// Dependencies: [19, 5330, 9449, 1071, 21, 5398, 575, 1410, 9448, 20937, 7880, 504, 8423, 5925, 7114, 1114, 2805, 7576, 2]
 // Exports: default
 
-// Module 21371 (GuildSettingsModalGuildSpace)
+// Module 21393 (GuildSettingsModalGuildSpace)
 import nativeDefault from "native" /* 575 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
 import _modDef2805 from "module_2805" /* 2805 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
-import ServerHubAnalytics from "ServerHubAnalytics" /* 20914 */;
+import ServerHubAnalytics from "ServerHubAnalytics" /* 20937 */;
 import react from "react" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
@@ -91,23 +91,23 @@ export default function GuildSettingsModalGuildSpace(contentContainerStyle) {
     items3 = [tmp.content, contentContainerStyle];
     const Form = tmp2(8423).Form;
     obj5 = { style: tmp.stackPadding, spacing: nativeDefault.space.PX_24, children: closure_9(TableRowGroup, obj6) };
-    Stack = tmp2(5924).Stack;
+    Stack = tmp2(5925).Stack;
     obj6 = { title: intl.string(stateFromStores(1114).t["0JLdD3"]), description: intl2.string(stateFromStores(1114).t.Xa1KEN), hasIcons: false, children: items4 };
-    TableRowGroup = tmp2(7113).TableRowGroup;
+    TableRowGroup = tmp2(7114).TableRowGroup;
     intl = tmp2(1114).intl;
     intl2 = tmp2(1114).intl;
-    const obj7 = { guild: stateFromStores, flag: constants2.SUPPRESS_GAMING_LEADERBOARD_NOTIFICATIONS, settingType: stateFromStores(20914).ServerHubSettingType.LEADERBOARD_SYSTEM_MESSAGES, label: intl3.string(_modDef2805.btBTIw), subLabel: intl4.string(stateFromStores(1114).t.n3aRYQ), disabled: !stateFromStores1 };
+    const obj7 = { guild: stateFromStores, flag: constants2.SUPPRESS_GAMING_LEADERBOARD_NOTIFICATIONS, settingType: stateFromStores(20937).ServerHubSettingType.LEADERBOARD_SYSTEM_MESSAGES, label: intl3.string(_modDef2805.btBTIw), subLabel: intl4.string(stateFromStores(1114).t.n3aRYQ), disabled: !stateFromStores1 };
     intl3 = tmp2(1114).intl;
     intl4 = tmp2(1114).intl;
     items4 = [closure_8(GuildSpaceSystemMessageSwitch, obj7), , ];
-    const obj8 = { guild: stateFromStores, flag: constants2.SUPPRESS_GUILD_SPACE_WHITEBOARD_NOTIFICATIONS, settingType: stateFromStores(20914).ServerHubSettingType.WHITEBOARD_SYSTEM_MESSAGES, label: intl5.string(stateFromStores(1114).t["9tlK5J"]), disabled: !stateFromStores1 };
+    const obj8 = { guild: stateFromStores, flag: constants2.SUPPRESS_GUILD_SPACE_WHITEBOARD_NOTIFICATIONS, settingType: stateFromStores(20937).ServerHubSettingType.WHITEBOARD_SYSTEM_MESSAGES, label: intl5.string(stateFromStores(1114).t["9tlK5J"]), disabled: !stateFromStores1 };
     intl5 = tmp2(1114).intl;
     items4[1] = closure_8(GuildSpaceSystemMessageSwitch, obj8);
-    const obj9 = { guild: stateFromStores, flag: constants2.SUPPRESS_GUILD_SPACE_MUSIC_NOTIFICATIONS, settingType: stateFromStores(20914).ServerHubSettingType.MUSIC_SYSTEM_MESSAGES, label: intl6.string(_modDef2805["5xxUI2"]), subLabel: intl7.string(_modDef2805.FMGoDB), disabled: !stateFromStores1 };
+    const obj9 = { guild: stateFromStores, flag: constants2.SUPPRESS_GUILD_SPACE_MUSIC_NOTIFICATIONS, settingType: stateFromStores(20937).ServerHubSettingType.MUSIC_SYSTEM_MESSAGES, label: intl6.string(_modDef2805["5xxUI2"]), subLabel: intl7.string(_modDef2805.FMGoDB), disabled: !stateFromStores1 };
     intl6 = tmp2(1114).intl;
     intl7 = tmp2(1114).intl;
     items4[2] = closure_8(GuildSpaceSystemMessageSwitch, obj9);
-    items5 = [closure_8(Form, obj4), closure_8(stateFromStores(7575).NavScrim, {})];
+    items5 = [closure_8(Form, obj4), closure_8(stateFromStores(7576).NavScrim, {})];
     tmp6 = closure_9(closure_10, obj3);
   }
   return tmp6;

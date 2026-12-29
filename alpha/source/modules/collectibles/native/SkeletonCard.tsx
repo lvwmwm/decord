@@ -1,14 +1,14 @@
 // Module ID: 9773
 // Function ID: 9774
 // Name: SkeletonCard
-// Dependencies: [19, 21, 5398, 575, 9732, 1662, 5951, 2]
+// Dependencies: [19, 21, 5398, 575, 9732, 1662, 5952, 2]
 // Exports: default
 
 // Module 9773 (SkeletonCard)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import timing_timing from "timing/timing" /* 5951 */;
+import timing_timing from "timing/timing" /* 5952 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

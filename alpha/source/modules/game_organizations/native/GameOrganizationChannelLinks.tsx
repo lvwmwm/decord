@@ -1,16 +1,16 @@
-// Module ID: 21167
-// Function ID: 21168
+// Module ID: 21189
+// Function ID: 21190
 // Name: GameOrganizationChannelLinks
-// Dependencies: [19, 21, 5398, 5924, 575, 7024, 6969, 5925, 1114, 2]
+// Dependencies: [19, 21, 5398, 5925, 575, 7025, 6970, 5926, 1114, 2]
 // Exports: default
 
-// Module 21167 (GameOrganizationChannelLinks)
+// Module 21189 (GameOrganizationChannelLinks)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import TextControllerIcon2 from "TextControllerIcon" /* 6969 */;
-import Card_Card from "Card/Card" /* 7024 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import TextControllerIcon2 from "TextControllerIcon" /* 6970 */;
+import Card_Card from "Card/Card" /* 7025 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

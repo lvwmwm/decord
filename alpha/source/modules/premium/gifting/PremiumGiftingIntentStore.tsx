@@ -1,7 +1,7 @@
 // Module ID: 8827
 // Function ID: 8828
 // Name: PremiumGiftingIntentStore
-// Dependencies: [5823, 1249, 8819, 1234, 6076, 5340, 1071, 8828, 5226, 8829, 12, 504, 572, 2]
+// Dependencies: [5824, 1249, 8819, 1234, 6077, 5340, 1071, 8828, 5226, 8829, 12, 504, 572, 2]
 
 // Module 8827 (PremiumGiftingIntentStore)
 import _modDef12 from "module_12" /* 12 */;
@@ -11,17 +11,17 @@ import Constants from "Constants" /* 1071 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import FriendAnniversaryUtils from "FriendAnniversaryUtils" /* 8828 */;
 import FriendAnniversaryGate from "FriendAnniversaryGate" /* 8829 */;
-import ExperimentStore from "ExperimentStore" /* 5823 */;
+import ExperimentStore from "ExperimentStore" /* 5824 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8819 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import ConsentStore from "ConsentStore" /* 6076 */;
+import ConsentStore from "ConsentStore" /* 6077 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import size from "module_2" /* 2 */;
 
 let _null, closure_10, closure_14, set2;
 
-const f97475 = (userId) => {
+const f97644 = (userId) => {
   const userAffinity = UserAffinitiesV2Store.getUserAffinity(userId);
   let dmProbability;
   if (userAffinity != null) {
@@ -40,7 +40,7 @@ function getCurrentTime() {
 function categorizeTopAffinityFriendAnniversaries() {
   const flag = false;
   const obj = FriendAnniversaryUtils;
-  const result = obj.categorizeFriendAnniversariesByAffinity(closure_11, f97475, flag);
+  const result = obj.categorizeFriendAnniversariesByAffinity(closure_11, f97644, flag);
   ({ highestAffinity: set, highAffinity: set1 } = result);
 }
 function updateFriendAnniversaries() {
@@ -137,7 +137,7 @@ function generateFriendAnniversaries(c15) {
           });
           const sorted = obj.sort((arg0, arg1) => UserAffinitiesV2Store.compareByDmProbability(arg0, arg1));
           const tmp3Result = set2(8828);
-          const result = tmp3Result.categorizeFriendAnniversariesByAffinity(obj, f97475, true);
+          const result = tmp3Result.categorizeFriendAnniversariesByAffinity(obj, f97644, true);
           ({ highestAffinity: set, highAffinity: set1 } = result);
         }
       }

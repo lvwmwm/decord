@@ -1,10 +1,10 @@
-// Module ID: 17773
-// Function ID: 17774
+// Module ID: 17787
+// Function ID: 17788
 // Name: useShallowArrayMemo
 // Dependencies: [8945, 558, 2]
 // Exports: default
 
-// Module 17773 (useShallowArrayMemo)
+// Module 17787 (useShallowArrayMemo)
 import shallowEqual from "shallowEqual" /* 558 */;
 import useMemoWithEqualityFunctionDefault from "useMemoWithEqualityFunction" /* 8945 */;
 import size from "module_2" /* 2 */;

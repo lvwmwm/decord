@@ -1,13 +1,13 @@
 // Module ID: 10355
 // Function ID: 10356
 // Name: PremiumFeaturesWumpus
-// Dependencies: [19, 1394, 21, 5398, 7491, 10356, 10445, 10446, 10447, 10448, 10449, 6121, 10357, 2]
+// Dependencies: [19, 1394, 21, 5398, 7492, 10356, 10445, 10446, 10447, 10448, 10449, 6122, 10357, 2]
 // Exports: default
 
 // Module 10355 (PremiumFeaturesWumpus)
 import PremiumConstants from "PremiumConstants" /* 1394 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7491 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7492 */;
 import PremiumImages from "PremiumImages" /* 10356 */;
 import AssetRegistryDefault from "AssetRegistry" /* 10449 */;
 import react from "react" /* 19 */;

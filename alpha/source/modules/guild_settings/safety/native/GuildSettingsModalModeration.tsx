@@ -1,17 +1,17 @@
-// Module ID: 20922
-// Function ID: 20923
+// Module ID: 20945
+// Function ID: 20946
 // Name: GuildSettingsModalModeration
-// Dependencies: [19, 5268, 5262, 5330, 9449, 1071, 21, 5398, 575, 504, 12113, 9448, 5924, 7113, 1114, 2198, 7879, 8273, 5431, 7050, 8096, 7111, 17364, 7114, 5925, 8423, 7575, 1509, 2]
+// Dependencies: [19, 5268, 5262, 5330, 9449, 1071, 21, 5398, 575, 504, 12112, 9448, 5925, 7114, 1114, 2198, 7880, 8273, 5431, 7051, 8096, 7112, 17412, 7115, 5926, 8423, 7576, 1509, 2]
 // Exports: default
 
-// Module 20922 (GuildSettingsModalModeration)
+// Module 20945 (GuildSettingsModalModeration)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
 import native from "native" /* 5431 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import TableRadioRow2 from "TableRadioRow" /* 7114 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import TableRadioRow2 from "TableRadioRow" /* 7115 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 8096 */;
 import _mod8423 from "module_8423" /* 8423 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
@@ -36,8 +36,8 @@ let obj2;
 let tmp2;
 let tmp5;
 let unpackModuleId;
-const Text_Text = tmp2(5925);
-const NavScrim = tmp5(7575);
+const Text_Text = tmp2(5926);
+const NavScrim = tmp5(7576);
 function GuildSettingsOwnerConfiguredContentLevel(guild) {
   let TableSwitchRow;
   let format;
@@ -57,16 +57,16 @@ function GuildSettingsOwnerConfiguredContentLevel(guild) {
   const items = [GuildStore];
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(guild.id));
   const tmp5 = closure_4(stateFromStores);
-  let obj2 = guild(12113);
+  let obj2 = guild(12112);
   const isAgeRestrictedServerSettingVisible = obj2.useIsAgeRestrictedServerSettingVisible(stateFromStores);
-  const obj3 = guild(12113);
+  const obj3 = guild(12112);
   const restrictedServerSettingNotice = obj3.useRestrictedServerSettingNotice(stateFromStores);
   let tmp10Result = null;
   if (isAgeRestrictedServerSettingVisible) {
     const obj4 = { spacing: nativeDefault.space.PX_8, children: items1 };
-    const Stack = tmp2(5924).Stack;
+    const Stack = tmp2(5925).Stack;
     const obj5 = { title: intl.string(guild(1114).t.YJlvBM), hasIcons: false, description: format(iyQQ62, obj6), children: closure_12(TableSwitchRow, obj8) };
-    const TableRowGroup = tmp2(7113).TableRowGroup;
+    const TableRowGroup = tmp2(7114).TableRowGroup;
     intl = tmp2(1114).intl;
     const intl2 = tmp2(1114).intl;
     format = intl2.format;
@@ -74,7 +74,7 @@ function GuildSettingsOwnerConfiguredContentLevel(guild) {
     iyQQ62 = tmp2(1114).t.iyQQ62;
     obj7 = HelpdeskUtilsDefault;
     obj8 = { label: intl3.string(guild(1114).t.N9xEJF), value: DEFAULT === constants4.AGE_RESTRICTED, onValueChange: tmp8, disabled: tmp5 };
-    TableSwitchRow = tmp2(7879).TableSwitchRow;
+    TableSwitchRow = tmp2(7880).TableSwitchRow;
     intl3 = tmp2(1114).intl;
     items1 = [closure_12(TableRowGroup, obj5, "filter-section"), ];
     let tmp12Result = null;
@@ -182,10 +182,10 @@ class GuildSettingsModalModeration extends PureComponent {
         return authStore2(TableRadioRow, obj, "level-" + value);
       })
     };
-    const TableRadioGroup = self(7111).TableRadioGroup;
+    const TableRadioGroup = self(7112).TableRadioGroup;
     intl = self(1114).intl;
     intl2 = self(1114).intl;
-    let obj2 = self(17364);
+    let obj2 = self(17412);
     const features = guild.features;
     verificationLevelOptions = obj2.generateVerificationLevelOptions(features.has(constants.COMMUNITY));
     return closure_12(TableRadioGroup, obj, "level-section");
@@ -225,7 +225,7 @@ class GuildSettingsModalModeration extends PureComponent {
         return tmp(TableRadioRow, obj, "filter-" + value);
       })
     };
-    const TableRadioGroup = self(7111).TableRadioGroup;
+    const TableRadioGroup = self(7112).TableRadioGroup;
     intl = self(1114).intl;
     const intl2 = self(1114).intl;
     format = intl2.format;
@@ -233,7 +233,7 @@ class GuildSettingsModalModeration extends PureComponent {
     BI4ukC = self(1114).t.BI4ukC;
     const features = guild.features;
     obj3 = HelpdeskUtilsDefault;
-    const obj4 = self(17364);
+    const obj4 = self(17412);
     contentFilterOptions = obj4.generateContentFilterOptions(features.has(constants.COMMUNITY));
     return closure_12(TableRadioGroup, obj, "filter-section");
   }

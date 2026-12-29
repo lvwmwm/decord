@@ -1,10 +1,10 @@
-// Module ID: 16344
-// Function ID: 16345
+// Module ID: 16395
+// Function ID: 16396
 // Name: useBadgeDirectoryNuxEntryPoint
 // Dependencies: [19, 5245, 2]
 // Exports: useBadgeDirectoryNuxEntryPoint
 
-// Module 16344 (useBadgeDirectoryNuxEntryPoint)
+// Module 16395 (useBadgeDirectoryNuxEntryPoint)
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;

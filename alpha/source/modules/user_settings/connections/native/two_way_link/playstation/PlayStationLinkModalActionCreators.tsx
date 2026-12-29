@@ -1,11 +1,11 @@
 // Module ID: 8128
 // Function ID: 8129
 // Name: PlayStationLinkModalActionCreators
-// Dependencies: [5973, 8129, 2128, 2]
+// Dependencies: [5974, 8129, 2128, 2]
 
 // Module 8128 (PlayStationLinkModalActionCreators)
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import size from "module_2" /* 2 */;
 
 const USER_SETTINGS_CONNECTIONS_PS_LINK_MODAL_KEY = "USER_SETTINGS_CONNECTIONS_PS_LINK_MODAL_KEY";

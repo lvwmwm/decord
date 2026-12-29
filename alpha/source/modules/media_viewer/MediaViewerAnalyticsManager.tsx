@@ -1,12 +1,12 @@
 // Module ID: 9108
 // Function ID: 9109
 // Name: MediaViewerAnalyticsManager
-// Dependencies: [5250, 5739, 1071, 560, 1259, 2]
+// Dependencies: [5250, 5740, 1071, 560, 1259, 2]
 
 // Module 9108 (MediaViewerAnalyticsManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import NetworkStore from "NetworkStore" /* 5739 */;
+import NetworkStore from "NetworkStore" /* 5740 */;
 import Constants from "Constants" /* 1071 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;

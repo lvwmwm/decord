@@ -1,7 +1,7 @@
 // Module ID: 8481
 // Function ID: 8482
 // Name: ChannelSectionStore
-// Dependencies: [2174, 5823, 8482, 5250, 5262, 5330, 5302, 5767, 1392, 1071, 5256, 1082, 8483, 8484, 8485, 1109, 11, 5816, 504, 1456, 572, 2]
+// Dependencies: [2174, 5824, 8482, 5250, 5262, 5330, 5302, 5768, 1392, 1071, 5256, 1082, 8483, 8484, 8485, 1109, 11, 5817, 504, 1456, 572, 2]
 // Exports: isViewChannelSidebar
 
 // Module 8481 (ChannelSectionStore)
@@ -11,18 +11,18 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants2 from "Constants" /* 1082 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import ApexExperiment from "ApexExperiment" /* 1456 */;
-import shared_PlatformUtils from "shared/PlatformUtils" /* 5816 */;
+import shared_PlatformUtils from "shared/PlatformUtils" /* 5817 */;
 import SidebarActionTypes from "SidebarActionTypes" /* 8483 */;
 import FriendsSidebarExperimentDefault from "FriendsSidebarExperiment" /* 8484 */;
 import FriendsSidebarTracking from "FriendsSidebarTracking" /* 8485 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import ExperimentStore from "ExperimentStore" /* 5823 */;
+import ExperimentStore from "ExperimentStore" /* 5824 */;
 import SearchMessageStore from "SearchMessageStore" /* 8482 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;

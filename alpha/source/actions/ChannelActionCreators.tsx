@@ -1,7 +1,7 @@
 // Module ID: 8194
 // Function ID: 8195
 // Name: ChannelActionCreators
-// Dependencies: [32, 5, 8195, 5253, 5250, 5577, 1071, 8196, 1289, 5764, 5777, 6802, 5544, 5965, 6239, 572, 8161, 1259, 1100, 5405, 1114, 8206, 5968, 6155, 2]
+// Dependencies: [32, 5, 8195, 5253, 5250, 5577, 1071, 8196, 1289, 5765, 5778, 6803, 5544, 5966, 6240, 572, 8161, 1259, 1100, 5405, 1114, 8206, 5969, 6156, 2]
 
 // Module 8194 (ChannelActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -11,9 +11,9 @@ import HTTPUtils from "HTTPUtils" /* 1289 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import shared from "shared" /* 5405 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 5764 */;
-import preloadChannelDefault from "preloadChannel" /* 5968 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6239 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 5765 */;
+import preloadChannelDefault from "preloadChannel" /* 5969 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6240 */;
 import isChangelogChannelDefault from "isChangelogChannel" /* 8161 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -32,8 +32,8 @@ let map1;
 let tmp;
 let tmp5;
 let unpackModuleId;
-const SurveyActionTypes = tmp(5777);
-const transitionToChannel = tmp5(5965);
+const SurveyActionTypes = tmp(5778);
+const transitionToChannel = tmp5(5966);
 let closure_6 = ChannelRecord.createChannelRecordFromServer;
 ({ AnalyticEvents: c9, AbortCodes: c10, Endpoints: unpackModuleId, Routes: closure_12, ChannelTypes: map1 } = Constants);
 let obj = {
@@ -316,7 +316,7 @@ let obj = {
         const tmp6 = require;
         if (null != obj2.getRootNavigationRef()) {
           const obj4 = { navigationReplace: flag2 };
-          const tmp6Result = tmp6(5965);
+          const tmp6Result = tmp6(5966);
           tmp6Result.transitionToChannel(channel.id, obj4);
           tmp3 = channel;
         } else {

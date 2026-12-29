@@ -1,15 +1,15 @@
-// Module ID: 14094
-// Function ID: 14095
+// Module ID: 14162
+// Function ID: 14163
 // Name: ChatPlaceholder
-// Dependencies: [19, 17, 10141, 21, 5398, 575, 1637, 7518, 1503, 6870, 1662, 14095, 14096, 14097, 2]
+// Dependencies: [19, 17, 10141, 21, 5398, 575, 1637, 7519, 1503, 6871, 1662, 14163, 14164, 14165, 2]
 
-// Module 14094 (ChatPlaceholder)
+// Module 14162 (ChatPlaceholder)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10141 */;
-import getChatPlaceholderRowHeightDefault from "getChatPlaceholderRowHeight" /* 14096 */;
-import ChatPlaceholderRowDefault from "ChatPlaceholderRow" /* 14097 */;
+import getChatPlaceholderRowHeightDefault from "getChatPlaceholderRowHeight" /* 14164 */;
+import ChatPlaceholderRowDefault from "ChatPlaceholderRow" /* 14165 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -47,8 +47,8 @@ const memoResult = react.memo(function ChatPlaceholder(screenIndex) {
   const rect = height(1637)();
   let sum = rect.top + rect.bottom;
   dependencyMap = sum;
-  let diff = height(7518)({ isKeyboardAwareOnAndroid: false, includeKeyboardHeight: true }).insets.bottom - rect.bottom;
-  const tmp7 = height(6870)(diff);
+  let diff = height(7519)({ isKeyboardAwareOnAndroid: false, includeKeyboardHeight: true }).insets.bottom - rect.bottom;
+  const tmp7 = height(6871)(diff);
   let obj = require("module_1662");
   let items = [closure_7, tmp2, tmp7];
   let c0;
@@ -78,7 +78,7 @@ const memoResult = react.memo(function ChatPlaceholder(screenIndex) {
     return tmp2;
   }, []);
   const items2 = [height, sum, tmp2, callback];
-  const tmp13 = tmp3(14095)({ visible: true, animated: true });
+  const tmp13 = tmp3(14163)({ visible: true, animated: true });
   const memo = callback.useMemo(() => {
     let diff;
     const items = [];

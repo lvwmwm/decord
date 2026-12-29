@@ -1,7 +1,7 @@
 // Module ID: 9397
 // Function ID: 9398
 // Name: CreateChannelModal
-// Dependencies: [32, 19, 17, 5253, 5268, 5250, 5262, 5330, 5340, 1392, 1071, 8189, 21, 5398, 575, 6970, 6978, 6991, 6987, 6984, 6977, 6996, 6968, 6976, 6988, 6986, 6983, 6975, 6995, 1114, 5925, 2198, 5432, 7022, 7115, 8423, 1189, 7518, 504, 38, 6022, 6243, 9398, 9399, 1509, 9400, 9402, 5785, 7050, 9405, 8096, 9406, 12, 9408, 5924, 7135, 7113, 9410, 9417, 7879, 6985, 8273, 9421, 6013, 9430, 1267, 9444, 6884, 7534, 2]
+// Dependencies: [32, 19, 17, 5253, 5268, 5250, 5262, 5330, 5340, 1392, 1071, 8189, 21, 5398, 575, 6971, 6979, 6992, 6988, 6985, 6978, 6997, 6969, 6977, 6989, 6987, 6984, 6976, 6996, 1114, 5926, 2198, 5432, 7023, 7116, 8423, 1189, 7519, 504, 38, 6023, 6244, 9398, 9399, 1509, 9400, 9402, 5786, 7051, 9405, 8096, 9406, 12, 9408, 5925, 7136, 7114, 9410, 9417, 7880, 6986, 8273, 9421, 6014, 9430, 1267, 9444, 6885, 7535, 2]
 // Exports: default
 
 // Module 9397 (CreateChannelModal)
@@ -13,24 +13,24 @@ import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
 import react_native from "react-native" /* 5432 */;
-import ChannelUtils from "ChannelUtils" /* 6013 */;
-import reactDefault from "react" /* 6884 */;
-import TextLockIcon from "TextLockIcon" /* 6968 */;
-import TextIcon from "TextIcon" /* 6970 */;
-import ImageLockIcon from "ImageLockIcon" /* 6975 */;
-import ForumLockIcon from "ForumLockIcon" /* 6976 */;
-import ImageIcon from "ImageIcon" /* 6977 */;
-import ForumIcon from "ForumIcon" /* 6978 */;
-import AnnouncementsLockIcon from "AnnouncementsLockIcon" /* 6983 */;
-import AnnouncementsIcon from "AnnouncementsIcon" /* 6984 */;
-import StageLockIcon from "StageLockIcon" /* 6986 */;
-import StageIcon from "StageIcon" /* 6987 */;
-import VoiceLockIcon from "VoiceLockIcon" /* 6988 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 6991 */;
-import AppsLockIcon from "AppsLockIcon" /* 6995 */;
-import AppsIcon from "AppsIcon" /* 6996 */;
-import NavigatorHeader from "NavigatorHeader" /* 7050 */;
-import FormRadio from "FormRadio" /* 7115 */;
+import ChannelUtils from "ChannelUtils" /* 6014 */;
+import reactDefault from "react" /* 6885 */;
+import TextLockIcon from "TextLockIcon" /* 6969 */;
+import TextIcon from "TextIcon" /* 6971 */;
+import ImageLockIcon from "ImageLockIcon" /* 6976 */;
+import ForumLockIcon from "ForumLockIcon" /* 6977 */;
+import ImageIcon from "ImageIcon" /* 6978 */;
+import ForumIcon from "ForumIcon" /* 6979 */;
+import AnnouncementsLockIcon from "AnnouncementsLockIcon" /* 6984 */;
+import AnnouncementsIcon from "AnnouncementsIcon" /* 6985 */;
+import StageLockIcon from "StageLockIcon" /* 6987 */;
+import StageIcon from "StageIcon" /* 6988 */;
+import VoiceLockIcon from "VoiceLockIcon" /* 6989 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 6992 */;
+import AppsLockIcon from "AppsLockIcon" /* 6996 */;
+import AppsIcon from "AppsIcon" /* 6997 */;
+import NavigatorHeader from "NavigatorHeader" /* 7051 */;
+import FormRadio from "FormRadio" /* 7116 */;
 import HeaderActionButton from "HeaderActionButton" /* 8096 */;
 import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8189 */;
 import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9405 */;
@@ -134,11 +134,11 @@ function ChannelTypeRow(selected) {
     intl13 = tmp2(1114).intl;
     obj9 = { children: items };
     const obj10 = { variant: "body-xs/normal", color: "text-muted", children: intl14.string(intl16.t.JyCrwS) };
-    const Text = tmp2(5925).Text;
+    const Text = tmp2(5926).Text;
     intl14 = tmp2(1114).intl;
     items = [closure_20(Text, obj10), ];
     obj11 = { variant: "body-xs/normal", children: format(v2Sapx1, obj12) };
-    const Text2 = tmp2(5925).Text;
+    const Text2 = tmp2(5926).Text;
     const intl15 = tmp2(1114).intl;
     format = intl15.format;
     obj12 = { hcArticleUrl: obj15.getCreatorSupportArticleURL(constants3.MEDIA_CHANNEL) };
@@ -164,7 +164,7 @@ function ChannelTypeRow(selected) {
     subLabel: description
   };
   obj14 = { style: tmp.flexRow, children: closure_20(IconComponent, {}) };
-  const TableRow = tmp2(7022).TableRow;
+  const TableRow = tmp2(7023).TableRow;
   tmp9 = label;
   const tmp8 = metroRequire;
   if (true === isBeta) {

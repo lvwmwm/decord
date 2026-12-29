@@ -1,7 +1,7 @@
 // Module ID: 10461
 // Function ID: 10462
 // Name: BillingActionCreators
-// Dependencies: [109, 5, 19, 9777, 10462, 6186, 1392, 2188, 6204, 1071, 1082, 21, 3, 1254, 510, 1259, 1289, 5214, 10463, 8796, 10465, 8928, 572, 6156, 1383, 7914, 12, 10459, 10488, 1114, 10493, 5833, 10494, 2128, 5973, 10453, 10348, 2195, 10501, 6201, 6078, 10503, 10504, 6080, 5772, 1267, 10505, 10506, 5261, 10507, 10508, 10510, 1273, 2]
+// Dependencies: [109, 5, 19, 9777, 10462, 6187, 1392, 2188, 6205, 1071, 1082, 21, 3, 1254, 510, 1259, 1289, 5214, 10463, 8796, 10465, 8928, 572, 6157, 1383, 7915, 12, 10459, 10488, 1114, 10493, 5834, 10494, 2128, 5974, 10453, 10348, 2195, 10501, 6202, 6079, 10503, 10504, 6081, 5773, 1267, 10505, 10506, 5261, 10507, 10508, 10510, 1273, 2]
 // Exports: applyTransactionFromListener, cancelGenericSubscription, createGenericSubscription, migrateToACOM, mobilePurchaseSKU, modifyGenericSubscription, resubscribeGenericSubscription
 
 // Module 10461 (BillingActionCreators)
@@ -14,11 +14,11 @@ import intl10 from "intl" /* 1114 */;
 import _modDef1254 from "module_1254" /* 1254 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import BillingUtils from "BillingUtils" /* 5214 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5772 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6078 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6156 */;
-import payments_OrderActionCreators from "payments/OrderActionCreators" /* 6201 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5773 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6079 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6157 */;
+import payments_OrderActionCreators from "payments/OrderActionCreators" /* 6202 */;
 import ProductIds from "ProductIds" /* 8796 */;
 import ACOMExperiments from "ACOMExperiments" /* 8928 */;
 import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 10459 */;
@@ -35,10 +35,10 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GenericIAPStore from "GenericIAPStore" /* 9777 */;
 import GiftPromotionStore from "GiftPromotionStore" /* 10462 */;
-import PremiumPlanPurchasedStore from "PremiumPlanPurchasedStore" /* 6186 */;
+import PremiumPlanPurchasedStore from "PremiumPlanPurchasedStore" /* 6187 */;
 import UserStore from "UserStore" /* 1392 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
-import IAPStore from "IAPStore" /* 6204 */;
+import IAPStore from "IAPStore" /* 6205 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -398,7 +398,7 @@ function handlePurchaseException(code, purchase_type, arg2, orderId) {
       if (!(code instanceof V6OrEarlierAPIError.BillingError)) {
         const self = this;
         const self2 = this;
-        billingError = new tmp(6078).BillingError(code);
+        billingError = new tmp(6079).BillingError(code);
       }
       orderSigningConstraintsError = billingError;
     }
@@ -500,9 +500,9 @@ function handlePurchaseException(code, purchase_type, arg2, orderId) {
         if (!(code instanceof V6OrEarlierAPIError.BillingError)) {
           const self3 = this;
           const self4 = this;
-          billingError1 = new tmp(6078).BillingError(code);
+          billingError1 = new tmp(6079).BillingError(code);
         }
-        const tmp34 = message4 === stringResult && flag && billingError1.code !== tmp(6080).ErrorCodes.UNKNOWN && -1 !== billingError1.code && null != billingError1.message;
+        const tmp34 = message4 === stringResult && flag && billingError1.code !== tmp(6081).ErrorCodes.UNKNOWN && -1 !== billingError1.code && null != billingError1.message;
         if (tmp34) {
           message4 = billingError1.message;
         }
@@ -1190,7 +1190,7 @@ obj = function _createGenericSubscription() {
             originalPurchase = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c5) {
           if (arg0 === 1) {
@@ -1425,7 +1425,7 @@ obj = function _modifyGenericSubscription() {
               originalPurchase = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
             break;
           }
@@ -1744,7 +1744,7 @@ obj = function _resubscribeGenericSubscription() {
               originalPurchase = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c6) {
             if (arg0 === 1) {
@@ -2179,7 +2179,7 @@ obj = function _mobilePurchaseSKU() {
               closure_24 = undefined;
               c8 = 1;
               orderId = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
             break;
           }

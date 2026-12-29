@@ -1,14 +1,14 @@
 // Module ID: 9639
 // Function ID: 9640
 // Name: GameProfileView
-// Dependencies: [19, 17, 9640, 21, 5398, 575, 7834, 7861, 9641, 9642, 9650, 9657, 9658, 9672, 9707, 9713, 9717, 9731, 9783, 9786, 9808, 9814, 2]
+// Dependencies: [19, 17, 9640, 21, 5398, 575, 7835, 7862, 9641, 9642, 9650, 9657, 9658, 9672, 9707, 9713, 9717, 9731, 9783, 9786, 9808, 9814, 2]
 // Exports: default
 
 // Module 9639 (GameProfileView)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7834 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7835 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import GameProfileConstants from "GameProfileConstants" /* 9640 */;
 import useGameProfileInvite from "useGameProfileInvite" /* 9641 */;
 import GameProfileHeaderDefault from "GameProfileHeader" /* 9642 */;

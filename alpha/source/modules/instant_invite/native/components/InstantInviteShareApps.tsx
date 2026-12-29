@@ -1,7 +1,7 @@
 // Module ID: 10951
 // Function ID: 10952
 // Name: InstantInviteShareApps
-// Dependencies: [32, 19, 17, 10952, 21, 5398, 575, 5946, 7189, 10987, 8276, 9465, 2]
+// Dependencies: [32, 19, 17, 10952, 21, 5398, 575, 5947, 7190, 10987, 8276, 9465, 2]
 
 // Module 10951 (InstantInviteShareApps)
 import Fragment from "Fragment" /* 21 */;
@@ -34,11 +34,11 @@ const memoResult = react.memo(function InstantInviteShareApps(onItemPressed) {
   dependencyMap = undefined;
   const contentContainerStyle = onItemPressed.contentContainerStyle;
   let tmp = closure_10();
-  const obj = onItemPressed(5946);
+  const obj = onItemPressed(5947);
   let closure_1 = obj.useFontScale();
   const tmp2 = _slicedToArray(react.useState(closure_8), 2);
   [arr, c2] = tmp2;
-  let obj2 = onItemPressed(7189);
+  let obj2 = onItemPressed(7190);
   gesture = obj2.useNativeGesture({ disallowInterruption: true });
   const effect = react.useEffect(() => {
     const allPromises = Promise.all(metroImportDefault.map((isAvailable) => isAvailable.isAvailable));
@@ -96,7 +96,7 @@ const memoResult = react.memo(function InstantInviteShareApps(onItemPressed) {
     }
     return <tmp2 key={type} style={obj2}>{tmpResult}</tmp2>;
   })}</closure_6>;
-  return jsx(onItemPressed(7189).GestureDetector, { gesture, children });
+  return jsx(onItemPressed(7190).GestureDetector, { gesture, children });
 });
 const result = size.fileFinishedImporting("modules/instant_invite/native/components/InstantInviteShareApps.tsx");
 

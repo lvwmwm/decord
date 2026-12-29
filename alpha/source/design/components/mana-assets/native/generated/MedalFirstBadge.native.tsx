@@ -1,11 +1,11 @@
 // Module ID: 10865
 // Function ID: 10866
 // Name: MedalFirstBadge
-// Dependencies: [19, 21, 10866, 10867, 10868, 7122, 6121, 2]
+// Dependencies: [19, 21, 10866, 10867, 10868, 7123, 6122, 2]
 
 // Module 10865 (MedalFirstBadge)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7122 */;
+import react_native from "react-native" /* 7123 */;
 import _modDef10866 from "module_10866" /* 10866 */;
 import _modDef10867 from "module_10867" /* 10867 */;
 import _modDef10868 from "module_10868" /* 10868 */;

@@ -1,12 +1,12 @@
 // Module ID: 9198
 // Function ID: 9199
 // Name: DiscoverFetchFailureTelemetry
-// Dependencies: [9196, 6161, 6166, 2]
+// Dependencies: [9196, 6162, 6167, 2]
 // Exports: reportDiscoverFetchFailure
 
 // Module 9198 (DiscoverFetchFailureTelemetry)
-import MonitoringAgentDefault from "MonitoringAgent" /* 6161 */;
-import MetricEvents from "MetricEvents" /* 6166 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 6162 */;
+import MetricEvents from "MetricEvents" /* 6167 */;
 import DiscoverFetchFailureReason from "DiscoverFetchFailureReason" /* 9196 */;
 import size from "module_2" /* 2 */;
 

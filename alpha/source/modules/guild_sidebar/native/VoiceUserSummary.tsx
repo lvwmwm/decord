@@ -1,9 +1,9 @@
-// Module ID: 18882
-// Function ID: 18883
+// Module ID: 18896
+// Function ID: 18897
 // Name: VoiceUserSummary
-// Dependencies: [19, 17, 21, 1189, 5398, 9303, 9302, 6987, 6991, 2]
+// Dependencies: [19, 17, 21, 1189, 5398, 9303, 9302, 6988, 6992, 2]
 
-// Module 18882 (VoiceUserSummary)
+// Module 18896 (VoiceUserSummary)
 import react_native from "react-native" /* 17 */;
 import native from "native" /* 1189 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9303 */;
@@ -41,7 +41,7 @@ const memoResult = react.memo(function UserSummaryItem(guildId) {
   if (renderIcon) {
     let VoiceNormalIcon;
     if (stageIcon) {
-      VoiceNormalIcon = tmp4(6987).StageIcon;
+      VoiceNormalIcon = tmp4(6988).StageIcon;
     }
     const obj3 = { size: "sm", color: "channel-icon", style: tmp.redesignChannelIcon };
     const items1 = [closure_4(VoiceNormalIcon, obj3), ];
@@ -70,7 +70,7 @@ const memoResult = react.memo(function UserSummaryItem(guildId) {
     obj2.children = items1;
     return tmp5(tmp6, obj2);
   }
-  VoiceNormalIcon = tmp4(6991).VoiceNormalIcon;
+  VoiceNormalIcon = tmp4(6992).VoiceNormalIcon;
 });
 const result = size.fileFinishedImporting("modules/guild_sidebar/native/VoiceUserSummary.tsx");
 

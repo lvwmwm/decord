@@ -1,10 +1,10 @@
-// Module ID: 14921
-// Function ID: 14922
+// Module ID: 14980
+// Function ID: 14981
 // Name: GameConsoleAlertUtils
-// Dependencies: [2, 14922]
+// Dependencies: [2, 14981]
 
-// Module 14921 (GameConsoleAlertUtils)
-import game_console_GameConsoleAlertUtils from "game_console/GameConsoleAlertUtils" /* 14922 */;
+// Module 14980 (GameConsoleAlertUtils)
+import game_console_GameConsoleAlertUtils from "game_console/GameConsoleAlertUtils" /* 14981 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_console/GameConsoleAlertUtils.tsx");

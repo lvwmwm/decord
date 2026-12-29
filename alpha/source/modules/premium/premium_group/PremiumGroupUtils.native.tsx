@@ -1,13 +1,13 @@
 // Module ID: 8791
 // Function ID: 8792
 // Name: PremiumGroupUtils
-// Dependencies: [1392, 2197, 5598, 1114, 3911, 2, 8792]
+// Dependencies: [1392, 2197, 5599, 1114, 3911, 2, 8792]
 // Exports: getPremiumGroupInviteEmbedText, useCheckoutInstancePremiumGroupPurchaseEligibility, useIsEligibleForPremiumGroupPurchase
 
 // Module 8791 (PremiumGroupUtils)
 import intl7 from "intl" /* 1114 */;
 import _modDef3911 from "module_3911" /* 3911 */;
-import UserUtils from "UserUtils" /* 5598 */;
+import UserUtils from "UserUtils" /* 5599 */;
 import _mod8792 from "module_8792" /* 8792 */;
 import UserStore from "UserStore" /* 1392 */;
 import PremiumGroupConstants from "PremiumGroupConstants" /* 2197 */;

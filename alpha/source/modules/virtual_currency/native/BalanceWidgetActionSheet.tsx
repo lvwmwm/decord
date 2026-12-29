@@ -1,7 +1,7 @@
 // Module ID: 10660
 // Function ID: 10661
 // Name: BalanceWidgetActionSheet
-// Dependencies: [19, 17, 1071, 5245, 21, 10661, 10662, 10663, 1114, 6109, 2198, 5412, 5916, 575, 1259, 7931, 5234, 5431, 7818, 6121, 9145, 7823, 10664, 8960, 5925, 5939, 5398, 1383, 2]
+// Dependencies: [19, 17, 1071, 5245, 21, 10661, 10662, 10663, 1114, 6110, 2198, 5412, 5917, 575, 1259, 7932, 5234, 5431, 7819, 6122, 9145, 7824, 10664, 8960, 5926, 5940, 5398, 1383, 2]
 // Exports: default
 
 // Module 10660 (BalanceWidgetActionSheet)
@@ -11,7 +11,7 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7931 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7932 */;
 import _mod10661 from "module_10661" /* 10661 */;
 import _mod10662 from "module_10662" /* 10662 */;
 import _mod10663 from "module_10663" /* 10663 */;

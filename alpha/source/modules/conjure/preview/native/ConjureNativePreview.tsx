@@ -1,34 +1,34 @@
-// Module ID: 19594
-// Function ID: 19595
+// Module ID: 19626
+// Function ID: 19627
 // Name: ConjureNativePreview
-// Dependencies: [5, 32, 19, 17, 5579, 502, 5250, 5577, 2127, 19551, 5552, 7999, 1071, 5580, 21, 5398, 575, 7024, 5925, 19595, 8025, 504, 8002, 14286, 8072, 7835, 2160, 7986, 8027, 10110, 7518, 19596, 12847, 1114, 4499, 5939, 15135, 19597, 12851, 12855, 19599, 19602, 9077, 6214, 8986, 8033, 15475, 15462, 19603, 8070, 8194, 7777, 12107, 1383, 19605, 15563, 8143, 5553, 2]
+// Dependencies: [5, 32, 19, 17, 5579, 502, 5250, 5577, 2127, 19536, 5552, 8000, 1071, 5580, 21, 5398, 575, 7025, 5926, 19627, 8026, 504, 8003, 14353, 8072, 7836, 2160, 7987, 8027, 10110, 7519, 19628, 12924, 1114, 4499, 5940, 15189, 19629, 12928, 12176, 19631, 19634, 9077, 6215, 8986, 8033, 15529, 15516, 19635, 8070, 8194, 7778, 12106, 1383, 19637, 15614, 8143, 5553, 2]
 // Exports: default
 
-// Module 19594 (ConjureNativePreview)
+// Module 19626 (ConjureNativePreview)
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import useThemeDefault from "useTheme" /* 6214 */;
-import Card_Card from "Card/Card" /* 7024 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7777 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 8002 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import useThemeDefault from "useTheme" /* 6215 */;
+import Card_Card from "Card/Card" /* 7025 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7778 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 8003 */;
 import leaveFrame from "leaveFrame" /* 8027 */;
 import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8033 */;
 import ConjurePlatformUtils from "ConjurePlatformUtils" /* 8072 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9077 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 10110 */;
-import restartFrames from "restartFrames" /* 15135 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15462 */;
-import conjurePausedPreviewViews from "conjurePausedPreviewViews" /* 15563 */;
-import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19595 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19596 */;
-import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19602 */;
-import ConjureProfileWidgetActionButtonDefault from "ConjureProfileWidgetActionButton" /* 19603 */;
+import restartFrames from "restartFrames" /* 15189 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15516 */;
+import conjurePausedPreviewViews from "conjurePausedPreviewViews" /* 15614 */;
+import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19627 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19628 */;
+import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19634 */;
+import ConjureProfileWidgetActionButtonDefault from "ConjureProfileWidgetActionButton" /* 19635 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -38,9 +38,9 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
-import conjureDesignFeedbackStore from "conjureDesignFeedbackStore" /* 19551 */;
+import conjureDesignFeedbackStore from "conjureDesignFeedbackStore" /* 19536 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -500,7 +500,7 @@ function PreviewWidgetAuthorize(arg0) {
   const tmp8 = closure_24;
   if (failed) {
     const obj3 = { variant: "body-sm/normal", color: "text-feedback-critical", style: tmp.cardText, accessibilityRole: "alert", children: intl4.string(_modDef4499.UWeNpn) };
-    const Text = tmp7(5925).Text;
+    const Text = tmp7(5926).Text;
     intl4 = tmp7(1114).intl;
     tmp8Result = tmp8(Text, obj3);
   }
@@ -671,7 +671,7 @@ function PreviewBot(projectId) {
     intl = tmp7(1114).intl;
     intl2 = tmp7(1114).intl;
     obj4 = { variant: "secondary", size: "sm", text: intl3.string(projectId(1114).t["5911Lb"]), onPress: callback };
-    Button = tmp7(5939).Button;
+    Button = tmp7(5940).Button;
     intl3 = tmp7(1114).intl;
     tmp28Result = closure_24(StatusCard, obj3);
   } else if (null == stateFromStores) {
@@ -680,14 +680,14 @@ function PreviewBot(projectId) {
   } else {
     const obj6 = { style: tmp.dm, children: items8 };
     const obj7 = { guildId, channelId: stateFromStores.id, chatInputRef: tmp19, screenIndex: "conjure-preview", alwaysRespectKeyboard: true, disableGradient: true, hideSafeAreaBottom: true };
-    items8 = [closure_24(previewApplicationId(12107), obj7, stateFromStores.id), ];
+    items8 = [closure_24(previewApplicationId(12106), obj7, stateFromStores.id), ];
     let tmp30Result = null;
     const tmp28 = closure_25;
     const tmp29 = stateFromStores1;
     const tmp30 = closure_24;
     const tmp7Result4 = projectId(1383);
     if (tmp7Result4.isAndroid()) {
-      tmp30Result = tmp30(tmp7(19605).PortalKeyboardRenderer, { portal: true });
+      tmp30Result = tmp30(tmp7(19637).PortalKeyboardRenderer, { portal: true });
     }
     items8[1] = tmp30Result;
     tmp28Result = tmp28(tmp29, obj6);
@@ -712,7 +712,7 @@ function PausedPreview(onResume) {
   const tmp5 = StatusCard;
   if (null != onResume) {
     const obj3 = { variant: "primary", size: "sm", icon: closure_24(PlayIcon, obj4), text: intl3.string(_modDef4499.ZKd2Cw), onPress: onResume };
-    const Button = tmp(5939).Button;
+    const Button = tmp(5940).Button;
     obj4 = { size: "xs", color: nativeDefault.colors.TEXT_OVERLAY_LIGHT };
     PlayIcon = tmp(8143).PlayIcon;
     intl3 = tmp(1114).intl;
@@ -808,7 +808,7 @@ export default function ConjureNativePreview(projectId) {
         let tmp9 = importDefault;
         intl2 = tmp2(1114).intl;
         obj5 = { variant: "primary", size: "sm", text: intl3.string(_modDef4499.RGeB11), onPress: null, loading: null };
-        Button = tmp2(5939).Button;
+        Button = tmp2(5940).Button;
         intl3 = tmp2(1114).intl;
         ({ onAddBot: obj3.onPress, loading: obj3.loading } = botInstall);
         return closure_24(StatusCard, obj4);
@@ -818,7 +818,7 @@ export default function ConjureNativePreview(projectId) {
       const obj6 = { style: tmp.settling, accessibilityRole: "progressbar", accessible: true, children: items2 };
       items2 = [closure_24(closure_6, {}), ];
       const obj7 = { variant: "body-md/normal", color: "text-muted", style: tmp.cardText, children: intl8.string(_modDef4499["+1Em5x"]) };
-      const Text = tmp2(5925).Text;
+      const Text = tmp2(5926).Text;
       intl8 = tmp2(1114).intl;
       items2[1] = closure_24(Text, obj7);
       return closure_25(closure_8, obj6);

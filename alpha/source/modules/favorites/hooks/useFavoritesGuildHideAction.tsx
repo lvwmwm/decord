@@ -1,17 +1,17 @@
-// Module ID: 18890
-// Function ID: 18891
+// Module ID: 18904
+// Function ID: 18905
 // Name: useFavoritesGuildHideAction
-// Dependencies: [19, 5767, 1071, 11002, 5601, 1100, 1114, 4077, 2]
+// Dependencies: [19, 5768, 1071, 11002, 5602, 1100, 1114, 4077, 2]
 // Exports: default
 
-// Module 18890 (useFavoritesGuildHideAction)
+// Module 18904 (useFavoritesGuildHideAction)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef4077 from "module_4077" /* 4077 */;
-import FavoritesUtils from "FavoritesUtils" /* 5601 */;
+import FavoritesUtils from "FavoritesUtils" /* 5602 */;
 import FavoritesActionCreators from "FavoritesActionCreators" /* 11002 */;
 import react from "react" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;

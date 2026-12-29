@@ -1,14 +1,14 @@
-// Module ID: 19611
-// Function ID: 19612
+// Module ID: 19643
+// Function ID: 19644
 // Name: MediaKeyboardFloatingSend
-// Dependencies: [32, 19, 17, 8459, 21, 5398, 575, 504, 1662, 1637, 5936, 5942, 671, 5952, 9372, 1114, 6132, 2]
+// Dependencies: [32, 19, 17, 8459, 21, 5398, 575, 504, 1662, 1637, 5937, 5943, 671, 5953, 9372, 1114, 6133, 2]
 
-// Module 19611 (MediaKeyboardFloatingSend)
+// Module 19643 (MediaKeyboardFloatingSend)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8459 */;

@@ -1,14 +1,14 @@
-// Module ID: 5956
-// Function ID: 5957
+// Module ID: 5957
+// Function ID: 5958
 // Name: ButtonEllipsis
-// Dependencies: [19, 17, 21, 1662, 5398, 575, 5951, 5945, 5934, 2]
+// Dependencies: [19, 17, 21, 1662, 5398, 575, 5952, 5946, 5935, 2]
 // Exports: Ellipsis
 
-// Module 5956 (ButtonEllipsis)
+// Module 5957 (ButtonEllipsis)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import timing_timing from "timing/timing" /* 5951 */;
+import timing_timing from "timing/timing" /* 5952 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

@@ -1,18 +1,18 @@
-// Module ID: 6040
-// Function ID: 6041
+// Module ID: 6041
+// Function ID: 6042
 // Name: Authorize
-// Dependencies: [5250, 5767, 1071, 6041, 6042, 6043, 5335, 1083, 6026, 2]
+// Dependencies: [5250, 5768, 1071, 6042, 6043, 6044, 5335, 1083, 6027, 2]
 // Exports: filterScopes, parseOAuth2AuthorizeProps
 
-// Module 6040 (Authorize)
+// Module 6041 (Authorize)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
-import QueryStringUtils from "QueryStringUtils" /* 6026 */;
-import scopes from "scopes" /* 6041 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 6042 */;
-import _mod6043 from "module_6043" /* 6043 */;
+import QueryStringUtils from "QueryStringUtils" /* 6027 */;
+import scopes from "scopes" /* 6042 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 6043 */;
+import _mod6044 from "module_6044" /* 6044 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ export function filterScopes(items) {
     const RemovedScopes = scopes.RemovedScopes;
     return !RemovedScopes.includes(item);
   });
-  const hasItem = found.includes(OAuth2Scopes.OAuth2Scopes.BOT) && !found.includes(tmp(6042).OAuth2Scopes.APPLICATIONS_COMMANDS);
+  const hasItem = found.includes(OAuth2Scopes.OAuth2Scopes.BOT) && !found.includes(tmp(6043).OAuth2Scopes.APPLICATIONS_COMMANDS);
   if (hasItem) {
     found.push(OAuth2Scopes.OAuth2Scopes.APPLICATIONS_COMMANDS);
   }
@@ -43,7 +43,7 @@ export function parseOAuth2AuthorizeProps(query) {
       return guild_id;
     }
   }
-  const obj = _mod6043;
+  const obj = _mod6044;
   const parsed = obj.parse(query, { arrayFormat: "bracket" });
   let NONE = PermissionUtilsAll.NONE;
   try {
@@ -73,7 +73,7 @@ export function parseOAuth2AuthorizeProps(query) {
   }
   const scope = parsed.scope;
   const tmp11 = sanitizeOAuthGuild(guild_id);
-  const getFirstQueryStringValue = tmp(6026).getFirstQueryStringValue;
+  const getFirstQueryStringValue = tmp(6027).getFirstQueryStringValue;
   QueryStringUtils;
   let str4 = getFirstQueryStringValue(scope);
   if (str4 == null) {

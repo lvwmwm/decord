@@ -1,18 +1,18 @@
-// Module ID: 13530
-// Function ID: 13531
+// Module ID: 13599
+// Function ID: 13600
 // Name: BotsBanner
-// Dependencies: [19, 21, 13531, 13513, 13527, 1114, 2]
+// Dependencies: [19, 21, 13600, 13582, 13596, 1114, 2]
 // Exports: default
 
-// Module 13530 (BotsBanner)
+// Module 13599 (BotsBanner)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
-import useBannerBots from "useBannerBots" /* 13531 */;
+import useBannerBots from "useBannerBots" /* 13600 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp5;
-const BannerBaseDefault = tmp5(13527);
+const BannerBaseDefault = tmp5(13596);
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/app_launcher/native/onboarding/banner/BotsBanner.tsx");
 

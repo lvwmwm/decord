@@ -1,14 +1,14 @@
-// Module ID: 11230
-// Function ID: 11231
+// Module ID: 11229
+// Function ID: 11230
 // Name: confirmActivityChangeAlert
-// Dependencies: [5340, 1392, 6022, 5832, 1114, 2162, 2]
+// Dependencies: [5340, 1392, 6023, 5833, 1114, 2162, 2]
 // Exports: default
 
-// Module 11230 (confirmActivityChangeAlert)
+// Module 11229 (confirmActivityChangeAlert)
 import intl7 from "intl" /* 1114 */;
 import StringUtils from "StringUtils" /* 2162 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
-import useChannelName from "useChannelName" /* 6022 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
+import useChannelName from "useChannelName" /* 6023 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;

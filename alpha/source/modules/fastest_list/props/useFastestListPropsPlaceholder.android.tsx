@@ -1,13 +1,13 @@
-// Module ID: 7597
-// Function ID: 7598
+// Module ID: 7598
+// Function ID: 7599
 // Name: useFastestListPropsPlaceholder
-// Dependencies: [19, 17, 7598, 5395, 2]
+// Dependencies: [19, 17, 7599, 5395, 2]
 // Exports: default
 
-// Module 7597 (useFastestListPropsPlaceholder)
+// Module 7598 (useFastestListPropsPlaceholder)
 import react_native from "react-native" /* 17 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
-import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7598 */;
+import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7599 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -24,7 +24,7 @@ function createNativePlaceholderConfig(listFooter) {
   if (type == null) {
     NONE = FastestListPropsPlaceholder.FastestListPropsPlaceholderType.NONE;
   }
-  size = { borderRadius: "t", borderTopLeftRadius: "description", borderTopRightRadius: "flags", borderBottomLeftRadius: "JSON", borderBottomRightRadius: "Date", divider: "AnalyticEvents", dividerColor: "AnalyticEvents", dividerPaddingLeft: "LengthDelimited", dividerPaddingRight: "Date", placeholderShape: "AnalyticEvents", placeholderShapeColor: "AnalyticEvents", placeholderShapeCount: "d", placeholderShapeGap: "Date", placeholderShapePaddingHorizontal: "AnalyticEvents", placeholderShapePaddingVertical: "AnalyticEvents", placeholderFeedBackgroundColor: "Map", placeholderFeedColor: "Date", placeholderFeedLabelPadding: "AnalyticEvents", placeholderFeedLabelPaddingInnerRatio: "AnalyticEvents", placeholderFeedLabelSize: "Math", placeholderFeedLabelSecondarySize: "Date", placeholderFeedPadding: "AnalyticEvents", placeholderFeedShape: "AnalyticEvents", placeholderFeedShapeSize: "code", placeholderType: NONE, width: "Number", height: "Date", verticalAlignment: "AnalyticEvents", horizontalAlignment: "AnalyticEvents" };
+  size = { borderRadius: "t", borderTopLeftRadius: "description", borderTopRightRadius: "backgroundColor", borderBottomLeftRadius: "id", borderBottomRightRadius: "enumerable", divider: "t", dividerColor: "AnalyticEvents", dividerPaddingLeft: "isArray", dividerPaddingRight: "fileBytes", placeholderShape: "HermesInternal", placeholderShapeColor: "AnalyticEvents", placeholderShapeCount: "AnalyticEvents", placeholderShapeGap: "AnalyticEvents", placeholderShapePaddingHorizontal: "backgroundColor", placeholderShapePaddingVertical: "_distance", placeholderFeedBackgroundColor: "T", placeholderFeedColor: "t", placeholderFeedLabelPadding: "AnalyticEvents", placeholderFeedLabelPaddingInnerRatio: "fileBytes", placeholderFeedLabelSize: "variant", placeholderFeedLabelSecondarySize: "AnalyticEvents", placeholderFeedPadding: "AnalyticEvents", placeholderFeedShape: "AnalyticEvents", placeholderFeedShapeSize: "LengthDelimited", placeholderType: NONE, width: null, height: null, verticalAlignment: true, horizontalAlignment: true };
   if (null == listFooter) {
     return size;
   } else {

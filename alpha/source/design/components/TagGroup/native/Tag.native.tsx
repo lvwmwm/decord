@@ -1,13 +1,13 @@
 // Module ID: 11156
 // Function ID: 11157
 // Name: Tag
-// Dependencies: [19, 17, 21, 5398, 11154, 575, 11157, 5925, 2]
+// Dependencies: [19, 17, 21, 5398, 11154, 575, 11157, 5926, 2]
 // Exports: Tag
 
 // Module 11156 (Tag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import TagGroupTypes from "TagGroupTypes" /* 11154 */;
 import TagGraphic from "TagGraphic" /* 11157 */;
 import react from "react" /* 19 */;

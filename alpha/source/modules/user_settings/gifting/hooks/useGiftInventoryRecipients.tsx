@@ -1,12 +1,12 @@
-// Module ID: 14638
-// Function ID: 14639
+// Module ID: 14702
+// Function ID: 14703
 // Name: useGiftInventoryRecipients
-// Dependencies: [5, 19, 1392, 8039, 14636, 2]
+// Dependencies: [5, 19, 1392, 8039, 14700, 2]
 // Exports: default
 
-// Module 14638 (useGiftInventoryRecipients)
+// Module 14702 (useGiftInventoryRecipients)
 import UserActionCreators from "UserActionCreators" /* 8039 */;
-import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14636 */;
+import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14700 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;

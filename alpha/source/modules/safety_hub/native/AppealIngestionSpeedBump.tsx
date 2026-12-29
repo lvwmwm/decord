@@ -1,14 +1,14 @@
-// Module ID: 13056
-// Function ID: 13057
+// Module ID: 13128
+// Function ID: 13129
 // Name: AppealIngestionSpeedBump
-// Dependencies: [19, 17, 8242, 8216, 21, 5398, 504, 13050, 13057, 1114, 13055, 13058, 13063, 13064, 5925, 2]
+// Dependencies: [19, 17, 8242, 8216, 21, 5398, 504, 13122, 13129, 1114, 13127, 13130, 13135, 13136, 5926, 2]
 // Exports: default
 
-// Module 13056 (AppealIngestionSpeedBump)
+// Module 13128 (AppealIngestionSpeedBump)
 import react_native from "react-native" /* 17 */;
-import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 13058 */;
-import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 13063 */;
-import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 13064 */;
+import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 13130 */;
+import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 13135 */;
+import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 13136 */;
 import react from "react" /* 19 */;
 import SafetyHubStore from "SafetyHubStore" /* 8242 */;
 import SafetyHubConstants from "SafetyHubConstants" /* 8216 */;
@@ -71,7 +71,7 @@ export default function AppealIngestionSpeedBump(arg0) {
   const stringResult = intl.string(require("intl").t["C5q+pW"]);
   const intl2 = tmp2(1114).intl;
   const stringResult1 = intl2.string(require("intl").t.URt7VI);
-  const AppealIngestionModalScreen = tmp2(13055).AppealIngestionModalScreen;
+  const AppealIngestionModalScreen = tmp2(13127).AppealIngestionModalScreen;
   const items1 = [closure_7(require("AppealIngestionModal").AppealIngestionModalHeader, { headerText: stringResult, subHeaderText: stringResult1 }), ];
   let tmp9Result = flagged_content.length > 0;
   const obj4 = { style: tmp.container, children: items2 };
@@ -126,7 +126,7 @@ export default function AppealIngestionSpeedBump(arg0) {
   items2[4] = tmp9Result4;
   if (isDsaEligible) {
     const obj10 = { variant: "body-xs/normal", children: intl6.format(require("intl").t.WMUgCX, {}) };
-    const Text = tmp2(5925).Text;
+    const Text = tmp2(5926).Text;
     intl6 = tmp2(1114).intl;
     isDsaEligible = tmp9(Text, obj10);
   }

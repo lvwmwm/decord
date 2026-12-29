@@ -1,10 +1,10 @@
-// Module ID: 17755
-// Function ID: 17756
+// Module ID: 17769
+// Function ID: 17770
 // Name: VideoQuestTranscriptActionSheet
-// Dependencies: [19, 17, 9901, 21, 5398, 575, 1637, 10048, 9935, 7876, 7817, 1114, 7161, 5924, 5925, 2]
+// Dependencies: [19, 17, 9901, 21, 5398, 575, 1637, 10048, 9935, 7877, 7818, 1114, 7162, 5925, 5926, 2]
 // Exports: default
 
-// Module 17755 (VideoQuestTranscriptActionSheet)
+// Module 17769 (VideoQuestTranscriptActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
@@ -42,7 +42,7 @@ export default function VideoQuestTranscriptActionSheet(quest) {
   let obj3;
   let obj4;
   let tmp8;
-  const f116802 = (children, index) => {
+  const f117007 = (children, index) => {
     const obj = { variant: "heading-sm/medium", color: "text-muted", children };
     return closure_1_7(quest(dependencyMap[14]).Text, obj, index);
   };
@@ -99,15 +99,15 @@ export default function VideoQuestTranscriptActionSheet(quest) {
     return items;
   }, items1);
   let obj = { scrollable: true, header: closure_7(BottomSheetTitleHeader, obj2), children: tmp7(BottomSheetScrollView, obj3) };
-  const ActionSheet = quest(7876).ActionSheet;
+  const ActionSheet = quest(7877).ActionSheet;
   obj2 = { title: intl.string(quest(1114).t["1YS80z"]) };
-  BottomSheetTitleHeader = quest(7817).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = quest(7818).BottomSheetTitleHeader;
   intl = quest(1114).intl;
   obj3 = { contentContainerStyle: { paddingBottom: bottom }, children: tmp8(Stack, obj4) };
-  BottomSheetScrollView = quest(7161).BottomSheetScrollView;
+  BottomSheetScrollView = quest(7162).BottomSheetScrollView;
   let fetchStatus;
   obj4 = { spacing: 16, style: tmp.content, children: items2 };
-  Stack = quest(5924).Stack;
+  Stack = quest(5925).Stack;
   tmp8 = closure_8;
   if (tmp2 != null) {
     fetchStatus = tmp2.fetchStatus;
@@ -117,7 +117,7 @@ export default function VideoQuestTranscriptActionSheet(quest) {
     const obj5 = { style: tmp.loadingSpinner, size: "large" };
     tmp7Result = tmp7(ActivityIndicator, obj5);
   }
-  items2 = [tmp7Result, memo.length > 0 && memo.map(f116802)];
-  memo.length > 0 && memo.map(f116802);
+  items2 = [tmp7Result, memo.length > 0 && memo.map(f117007)];
+  memo.length > 0 && memo.map(f117007);
   return closure_7(ActionSheet, obj);
 };

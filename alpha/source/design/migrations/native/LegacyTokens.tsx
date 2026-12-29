@@ -1,9 +1,9 @@
-// Module ID: 6268
-// Function ID: 6269
+// Module ID: 6269
+// Function ID: 6270
 // Name: LegacyTokens
 // Dependencies: [17, 5398, 5405, 575, 5395, 2]
 
-// Module 6268 (LegacyTokens)
+// Module 6269 (LegacyTokens)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import shared from "shared" /* 5405 */;

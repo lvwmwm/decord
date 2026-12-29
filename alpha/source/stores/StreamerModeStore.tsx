@@ -1,14 +1,14 @@
-// Module ID: 5599
-// Function ID: 5600
+// Module ID: 5600
+// Function ID: 5601
 // Name: StreamerModeStore
-// Dependencies: [502, 1071, 1259, 504, 5600, 572, 2]
+// Dependencies: [502, 1071, 1259, 504, 5601, 572, 2]
 
-// Module 5599 (StreamerModeStore)
+// Module 5600 (StreamerModeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import OverlayV3Experiment from "OverlayV3Experiment" /* 5600 */;
+import OverlayV3Experiment from "OverlayV3Experiment" /* 5601 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 

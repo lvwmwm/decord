@@ -1,10 +1,10 @@
-// Module ID: 20177
-// Function ID: 20178
+// Module ID: 20202
+// Function ID: 20203
 // Name: ChannelSettingsPermissionsOverview
-// Dependencies: [32, 5, 19, 17, 5306, 5250, 5305, 5262, 5340, 1392, 1071, 21, 5398, 575, 5832, 1114, 6022, 5335, 12670, 9404, 8447, 12, 7113, 7022, 12849, 1509, 14252, 11537, 17950, 504, 2126, 10922, 20178, 14210, 9286, 8194, 1662, 2]
+// Dependencies: [32, 5, 19, 17, 5306, 5250, 5305, 5262, 5340, 1392, 1071, 21, 5398, 575, 5833, 1114, 6023, 5335, 12746, 9404, 8447, 12, 7114, 7023, 12926, 1509, 14320, 11536, 17964, 504, 2126, 10922, 20203, 14278, 9286, 8194, 1662, 2]
 // Exports: default
 
-// Module 20177 (ChannelSettingsPermissionsOverview)
+// Module 20202 (ChannelSettingsPermissionsOverview)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,12 +12,12 @@ import intl5 from "intl" /* 1114 */;
 import Server from "Server" /* 2126 */;
 import GuildRoleRecord from "GuildRoleRecord" /* 5306 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
-import TableRow3 from "TableRow" /* 7022 */;
+import TableRow3 from "TableRow" /* 7023 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
 import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10922 */;
-import RoleLabel from "RoleLabel" /* 11537 */;
-import CircleMinusIcon2 from "CircleMinusIcon" /* 17950 */;
-import useGetOrFetchChannelOverwriteUsersDefault from "useGetOrFetchChannelOverwriteUsers" /* 20178 */;
+import RoleLabel from "RoleLabel" /* 11536 */;
+import CircleMinusIcon2 from "CircleMinusIcon" /* 17964 */;
+import useGetOrFetchChannelOverwriteUsersDefault from "useGetOrFetchChannelOverwriteUsers" /* 20203 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
@@ -149,10 +149,10 @@ function ChannelPermissionSyncModule(channel) {
     });
     show(obj);
   }, items);
-  let obj = channel(6022);
+  let obj = channel(6023);
   const channelName = obj.computeChannelName(category, UserStore, RelationshipStore);
   let obj2 = { style: tmp.tableRowGroupContainer, children: tmp6(TableRowGroup, obj5) };
-  TableRowGroup = channel(7113).TableRowGroup;
+  TableRowGroup = channel(7114).TableRowGroup;
   let intl = channel(1114).intl;
   const formatToPlainString = intl.formatToPlainString;
   const t = channel(1114).t;
@@ -165,8 +165,8 @@ function ChannelPermissionSyncModule(channel) {
     formatToPlainStringResult = formatToPlainString(t.OIhm0M, obj4);
   }
   obj5 = { title: formatToPlainStringResult, hasIcons: true, children: tmp6(TableRow, obj6) };
-  obj6 = { icon: tmp6(tmp3(12849).RefreshIcon, {}), label: intl2.string(tmp3(1114).t.NVwuHq), onPress: callback };
-  TableRow = tmp3(7022).TableRow;
+  obj6 = { icon: tmp6(tmp3(12926).RefreshIcon, {}), label: intl2.string(tmp3(1114).t.NVwuHq), onPress: callback };
+  TableRow = tmp3(7023).TableRow;
   intl2 = tmp3(1114).intl;
   return closure_16(tmp7, obj2);
 }
@@ -232,7 +232,7 @@ function RoleRow(onDelete) {
     tmp2Result = null;
     if (!tmp) {
       const obj3 = { color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL, accessibilityLabel: intl.string(intl5.t.N86XcP) };
-      const CircleMinusIcon = tmp3(17950).CircleMinusIcon;
+      const CircleMinusIcon = tmp3(17964).CircleMinusIcon;
       intl = tmp3(1114).intl;
       tmp2Result = tmp2(CircleMinusIcon, obj3);
     }
@@ -290,7 +290,7 @@ function RoleOverwrites(guild) {
       return closure_1_16(RoleRow, obj, role.id);
     })
   };
-  TableRowGroup = tmp2(7113).TableRowGroup;
+  TableRowGroup = tmp2(7114).TableRowGroup;
   intl = tmp2(1114).intl;
   return closure_16(View, obj4);
 }
@@ -357,7 +357,7 @@ function MemberOverwrites(channel) {
           return closure_1_16(MemberRow, obj, user.id);
         })
     };
-    TableRowGroup = guild_id(7113).TableRowGroup;
+    TableRowGroup = guild_id(7114).TableRowGroup;
     intl = guild_id(1114).intl;
     tmp4 = closure_16(View, obj2);
   }

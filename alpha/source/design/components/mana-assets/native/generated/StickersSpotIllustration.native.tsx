@@ -1,11 +1,11 @@
 // Module ID: 10238
 // Function ID: 10239
 // Name: StickersSpotIllustration
-// Dependencies: [19, 21, 10239, 10240, 10241, 7122, 6121, 2]
+// Dependencies: [19, 21, 10239, 10240, 10241, 7123, 6122, 2]
 
 // Module 10238 (StickersSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7122 */;
+import react_native from "react-native" /* 7123 */;
 import _modDef10239 from "module_10239" /* 10239 */;
 import _modDef10240 from "module_10240" /* 10240 */;
 import _modDef10241 from "module_10241" /* 10241 */;

@@ -1,17 +1,17 @@
-// Module ID: 5920
-// Function ID: 5921
+// Module ID: 5921
+// Function ID: 5922
 // Name: KeyCommands
-// Dependencies: [19, 5921, 2]
+// Dependencies: [19, 5922, 2]
 // Exports: subscribeKeyCommand, useKeyCommands
 
-// Module 5920 (KeyCommands)
+// Module 5921 (KeyCommands)
 import react from "react" /* 19 */;
-import react_native_mod from "react-native" /* 5921 */;
+import react_native_mod from "react-native" /* 5922 */;
 import size from "module_2" /* 2 */;
 
 let importDefault, map;
 
-const f92451 = () => {
+const f92606 = () => {
   c4 = false;
   map = new Map();
   for (const item10012 of closure_1_3) {
@@ -50,7 +50,7 @@ function registerKeyCommand(arg0) {
   if (!tmp4) {
     c4 = true;
     const _queueMicrotask = queueMicrotask;
-    queueMicrotask(f92451);
+    queueMicrotask(f92606);
   }
 }
 function unregisterKeyCommand(arg0) {
@@ -60,7 +60,7 @@ function unregisterKeyCommand(arg0) {
   if (!tmp) {
     c4 = true;
     const _queueMicrotask = queueMicrotask;
-    queueMicrotask(f92451);
+    queueMicrotask(f92606);
   }
 }
 let react_native = react_native_mod;
@@ -100,7 +100,7 @@ export function subscribeKeyCommand(arg0) {
   if (!tmp4) {
     c4 = true;
     let _queueMicrotask = queueMicrotask;
-    queueMicrotask(f92451);
+    queueMicrotask(f92606);
   }
   return () => {
     items = items.filter((item) => item !== closure_0);
@@ -108,7 +108,7 @@ export function subscribeKeyCommand(arg0) {
     if (!tmp) {
       c4 = true;
       const _queueMicrotask = queueMicrotask;
-      queueMicrotask(f92451);
+      queueMicrotask(f92606);
     }
   };
 }

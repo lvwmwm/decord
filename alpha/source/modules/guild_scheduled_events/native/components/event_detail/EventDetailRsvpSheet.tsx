@@ -1,7 +1,7 @@
 // Module ID: 9492
 // Function ID: 9493
 // Name: EventDetailRsvpSheet
-// Dependencies: [19, 17, 5786, 1392, 1082, 21, 5398, 575, 6010, 9493, 9496, 5925, 1114, 8423, 6121, 7834, 504, 1189, 9497, 5598, 5977, 9500, 7161, 6867, 7792, 2]
+// Dependencies: [19, 17, 5787, 1392, 1082, 21, 5398, 575, 6011, 9493, 9496, 5926, 1114, 8423, 6122, 7835, 504, 1189, 9497, 5599, 5978, 9500, 7162, 6868, 7793, 2]
 // Exports: default
 
 // Module 9492 (EventDetailRsvpSheet)
@@ -9,20 +9,20 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl2 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import BottomSheetModal from "BottomSheetModal" /* 7161 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import BottomSheetModal from "BottomSheetModal" /* 7162 */;
 import _mod8423 from "module_8423" /* 8423 */;
 import StageSparkleDefault from "StageSparkle" /* 9493 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9496 */;
 import EventDetailTypes from "EventDetailTypes" /* 9500 */;
 import react from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
-import TextStyles from "TextStyles" /* 6010 */;
+import TextStyles from "TextStyles" /* 6011 */;
 import size_mod from "module_2" /* 2 */;
 
 let item;
@@ -119,7 +119,7 @@ const memoResult = react.memo(function UserRow(eventUser) {
   let analyticsLocations;
   const guildId = eventUser.guildId;
   const tmp = closure_9();
-  analyticsLocations = analyticsLocations(7834)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7835)().analyticsLocations;
   let obj = eventUser(504);
   const items = [UserStore];
   const stateFromStores = obj.useStateFromStores(items, () => UserStore.getUser(eventUser.user_id));
@@ -155,7 +155,7 @@ const memoResult = react.memo(function UserRow(eventUser) {
     nick = member.nick;
   }
   if (nick == null) {
-    const tmp2Result2 = analyticsLocations(5598);
+    const tmp2Result2 = analyticsLocations(5599);
     nick = tmp2Result2.getName(eventUser.user);
   }
   ({ userName: obj5.usernameStyle, userName: obj5.nicknameStyle } = tmp);
@@ -214,7 +214,7 @@ export default function EventDetailRsvpSheet(arg0) {
   }, items);
   if (loading) {
     if (0 === userListItems.length) {
-      let obj2 = { children: closure_7(guildId(6867).ActivityIndicator, obj3) };
+      let obj2 = { children: closure_7(guildId(6868).ActivityIndicator, obj3) };
       obj3 = { style: items1 };
       items1 = [, ];
       class StaticMessageContainer {
@@ -297,7 +297,7 @@ export default function EventDetailRsvpSheet(arg0) {
     }
     tmp6[0] = safeBottomPadding;
     items4[1] = tmp6;
-    const BottomSheetFlashList = guildId(7792).BottomSheetFlashList;
+    const BottomSheetFlashList = guildId(7793).BottomSheetFlashList;
     tmp8 = closure_7(BottomSheetFlashList, obj);
   }
 };

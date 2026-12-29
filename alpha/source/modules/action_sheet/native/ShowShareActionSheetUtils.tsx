@@ -1,7 +1,7 @@
 // Module ID: 9213
 // Function ID: 9214
 // Name: ShowShareActionSheetUtils
-// Dependencies: [1071, 9214, 1259, 9215, 1384, 1383, 6843, 2]
+// Dependencies: [1071, 9214, 1259, 9215, 1384, 1383, 6844, 2]
 // Exports: getMediaShareParams, resolveShareFileExtension, trackAppClickInNativeShareSheet
 
 // Module 9213 (ShowShareActionSheetUtils)
@@ -9,7 +9,7 @@ import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
-import FileExtensionUtils from "FileExtensionUtils" /* 6843 */;
+import FileExtensionUtils from "FileExtensionUtils" /* 6844 */;
 import SharePreparingModalConstants from "SharePreparingModalConstants" /* 9214 */;
 import MobileMediaViewerShareExperiment from "MobileMediaViewerShareExperiment" /* 9215 */;
 import size from "module_2" /* 2 */;

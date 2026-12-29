@@ -1,17 +1,17 @@
-// Module ID: 13448
-// Function ID: 13449
+// Module ID: 13518
+// Function ID: 13519
 // Name: createChannelStream
-// Dependencies: [12277, 12279, 8618, 8592, 1071, 11, 8646, 12510, 13449, 1114, 5223, 8662, 6791, 7946, 13452, 2]
+// Dependencies: [12355, 12357, 8618, 8592, 1071, 11, 8646, 12586, 13519, 1114, 5223, 8662, 6792, 7947, 13522, 2]
 // Exports: default
 
-// Module 13448 (createChannelStream)
+// Module 13518 (createChannelStream)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
 import UnlinkedGamePlayerPlaceholders from "UnlinkedGamePlayerPlaceholders" /* 8646 */;
-import isNewMessageGroupDefault from "isNewMessageGroup" /* 12510 */;
-import tryInjectMessage from "tryInjectMessage" /* 13449 */;
-import PushFeedbackStore_mod from "PushFeedbackStore" /* 12277 */;
-import EditMessageStore from "EditMessageStore" /* 12279 */;
+import isNewMessageGroupDefault from "isNewMessageGroup" /* 12586 */;
+import tryInjectMessage from "tryInjectMessage" /* 13519 */;
+import PushFeedbackStore_mod from "PushFeedbackStore" /* 12355 */;
+import EditMessageStore from "EditMessageStore" /* 12357 */;
 import UploadStore from "UploadStore" /* 8618 */;
 import RowGeneratorConstants from "RowGeneratorConstants" /* 8592 */;
 import size from "module_2" /* 2 */;
@@ -189,7 +189,7 @@ export default function createChannelStream(roleStyle) {
     let tmp88;
     let tmp9;
     let tmp99;
-    const f135234 = (message) => {
+    const f135571 = (message) => {
       obj = { message, updateMessageIds, forceRender };
       return chatManager.determineChangeType(obj, false) !== constants.NOOP;
     };
@@ -345,8 +345,8 @@ export default function createChannelStream(roleStyle) {
         obj17.changeType = determineChangeType(message);
         let tmp148 = obj17.changeType === constants.NOOP;
         if (tmp148) {
-          tmp148 = null != length && tmp149 !== message.length || items.some(f135234);
-          null != length && tmp149 !== message.length || items.some(f135234);
+          tmp148 = null != length && tmp149 !== message.length || items.some(f135571);
+          null != length && tmp149 !== message.length || items.some(f135571);
         }
         if (tmp148) {
           obj17.changeType = constants.UPDATE;

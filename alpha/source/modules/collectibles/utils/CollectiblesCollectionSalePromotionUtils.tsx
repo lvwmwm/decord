@@ -1,11 +1,11 @@
 // Module ID: 8973
 // Function ID: 8974
 // Name: CollectiblesCollectionSalePromotionUtils
-// Dependencies: [8934, 7926, 8965, 2]
+// Dependencies: [8934, 7927, 8965, 2]
 // Exports: getCollectionSalePromotionForCollectiblesProduct
 
 // Module 8973 (CollectiblesCollectionSalePromotionUtils)
-import StorefrontTypes from "StorefrontTypes" /* 7926 */;
+import StorefrontTypes from "StorefrontTypes" /* 7927 */;
 import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8934 */;
 import size from "module_2" /* 2 */;
 

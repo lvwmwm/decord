@@ -1,20 +1,20 @@
-// Module ID: 19431
-// Function ID: 19432
+// Module ID: 19454
+// Function ID: 19455
 // Name: ICYMIServerRecommendationRow
-// Dependencies: [32, 5, 19, 17, 5399, 5262, 9178, 1071, 21, 19368, 575, 504, 1419, 5271, 9034, 6121, 6873, 9190, 6116, 1114, 6800, 5925, 5939, 19407, 7591, 2]
+// Dependencies: [32, 5, 19, 17, 5399, 5262, 9178, 1071, 21, 19391, 575, 504, 1419, 5271, 9034, 6122, 6874, 9190, 6117, 1114, 6801, 5926, 5940, 19430, 7592, 2]
 // Exports: ICYMIServerRecommendationRow
 
-// Module 19431 (ICYMIServerRecommendationRow)
+// Module 19454 (ICYMIServerRecommendationRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
-import GuildIconDefault from "GuildIcon" /* 6873 */;
-import FastestListDefault from "FastestList" /* 7591 */;
+import GuildIconDefault from "GuildIcon" /* 6874 */;
+import FastestListDefault from "FastestList" /* 7592 */;
 import ClipViewDefault from "ClipView" /* 9034 */;
-import ICYMIShared from "ICYMIShared" /* 19407 */;
+import ICYMIShared from "ICYMIShared" /* 19430 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -23,7 +23,7 @@ import GuildStore from "GuildStore" /* 5262 */;
 import ICYMIStore from "ICYMIStore" /* 9178 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 19368 */;
+import createICYMIStyles from "createICYMIStyles" /* 19391 */;
 import size_mod from "module_2" /* 2 */;
 
 let c1, c2, c3, closure_0;
@@ -73,7 +73,7 @@ function CutoutGuildBanner(guild) {
   const tmp14 = ClipViewDefault;
   if (null != guild.banner) {
     const obj5 = { style: tmp.bannerImage, source: animatableSourceWithFallback, resizeMode: "cover" };
-    tmp12Result = tmp12(tmp13(6121), obj5);
+    tmp12Result = tmp12(tmp13(6122), obj5);
   } else {
     const obj6 = { style: items3 };
     items3 = [, ];
@@ -81,7 +81,7 @@ function CutoutGuildBanner(guild) {
     tmp12Result = tmp12(tmp11, obj6);
   }
   items4 = [closure_14(tmp14, obj4), ];
-  const obj7 = { style: tmp.guildIcon, guild: memo, size: guild(6873).GuildIconSizes.LARGE, animate: !stateFromStores };
+  const obj7 = { style: tmp.guildIcon, guild: memo, size: guild(6874).GuildIconSizes.LARGE, animate: !stateFromStores };
   const tmp13Result = GuildIconDefault;
   items4[1] = closure_14(tmp13Result, obj7);
   return tmp10(View, obj3);
@@ -275,13 +275,13 @@ function FeaturedServer(guild) {
   items2 = [closure_14(CutoutGuildBanner, { guild }), , ];
   let obj3 = { style: tmp.featuredServerInnerContainer, children: items3 };
   let obj4 = { maxFontSizeMultiplier: 1, lineClamp: 1, style: tmp.featuredServerTitle, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: guild.name };
-  items3 = [closure_14(guild(5925).Text, obj4), ];
+  items3 = [closure_14(guild(5926).Text, obj4), ];
   let obj5 = { maxFontSizeMultiplier: 1, lineClamp: 3, variant: "body-xs/normal", color: "text-default", children: guild.description };
-  items3[1] = closure_14(guild(5925).Text, obj5);
+  items3[1] = closure_14(guild(5926).Text, obj5);
   items2[1] = closure_15(View, obj3);
   let obj6 = { style: tmp.buttonContainer, children: tmp8(Button, obj7) };
   obj7 = { disabled: stateFromStores, loading: first, text: stringResult, size: "sm", onPress: callback, grow: true };
-  Button = guild(5939).Button;
+  Button = guild(5940).Button;
   let intl = guild(1114).intl;
   const string = intl.string;
   const t = guild(1114).t;
@@ -340,11 +340,11 @@ export function ICYMIServerRecommendationRow() {
     const obj2 = { children: items2 };
     const obj3 = { style: tmp3.container, children: items1 };
     const obj4 = { style: tmp3.title, variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: intl.string(intl3.t.lv1tce) };
-    const Text = tmp(5925).Text;
+    const Text = tmp(5926).Text;
     intl = tmp(1114).intl;
     items1 = [gesture(Text, obj4), , ];
     const obj5 = { style: tmp3.subtitle, variant: "heading-xs/medium", color: "text-muted", children: intl2.string(intl3.t.x4OezN) };
-    const Text2 = tmp(5925).Text;
+    const Text2 = tmp(5926).Text;
     intl2 = tmp(1114).intl;
     items1[1] = gesture(Text2, obj5);
     const obj6 = { discoverableGuilds: stateFromStoresArray };

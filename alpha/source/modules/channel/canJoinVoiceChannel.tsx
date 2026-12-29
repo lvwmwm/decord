@@ -1,10 +1,10 @@
-// Module ID: 6012
-// Function ID: 6013
+// Module ID: 6013
+// Function ID: 6014
 // Name: canJoinVoiceChannel
 // Dependencies: [5253, 1071, 2]
 // Exports: default
 
-// Module 6012 (canJoinVoiceChannel)
+// Module 6013 (canJoinVoiceChannel)
 import Constants from "Constants" /* 1071 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import size from "module_2" /* 2 */;

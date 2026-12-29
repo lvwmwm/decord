@@ -1,11 +1,11 @@
 // Module ID: 9910
 // Function ID: 9911
 // Name: Task
-// Dependencies: [9911, 6279, 9912, 9913, 2]
+// Dependencies: [9911, 6280, 9912, 9913, 2]
 // Exports: questTaskConfigFromServer, questTaskConfigV2FromServer
 
 // Module 9910 (Task)
-import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6279 */;
+import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6280 */;
 import QuestTaskConfigTypes from "QuestTaskConfigTypes" /* 9911 */;
 import v2_Video from "v2/Video" /* 9912 */;
 import QuestTaskJoinOperator from "QuestTaskJoinOperator" /* 9913 */;

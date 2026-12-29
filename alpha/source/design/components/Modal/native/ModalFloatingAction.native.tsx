@@ -1,11 +1,11 @@
-// Module ID: 14308
-// Function ID: 14309
+// Module ID: 14372
+// Function ID: 14373
 // Name: ModalFloatingAction
-// Dependencies: [19, 17, 21, 5398, 1662, 5412, 1637, 5936, 5942, 5952, 671, 14309, 2]
+// Dependencies: [19, 17, 21, 5398, 1662, 5412, 1637, 5937, 5943, 5953, 671, 14373, 2]
 // Exports: ModalFloatingAction, ModalFloatingActionSpacer
 
-// Module 14308 (ModalFloatingAction)
-import spring_spring from "spring/spring" /* 5936 */;
+// Module 14372 (ModalFloatingAction)
+import spring_spring from "spring/spring" /* 5937 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -19,7 +19,7 @@ let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
 let tmp2;
-const springPresets = tmp2(5942);
+const springPresets = tmp2(5943);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = react_native);
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 let closure_8 = createStyles.createStyles({ floating: { position: "absolute", bottom: 0, width: "100%", paddingHorizontal: 16 }, spacer: { height: 96 } });
@@ -104,7 +104,7 @@ export function ModalFloatingAction(isVisible) {
     str = "auto";
   }
   let obj2 = { colors: items4, locations: [0, 0.5], style: absoluteFill.absoluteFill };
-  const tmp7Result = sharedValue(5952);
+  const tmp7Result = sharedValue(5953);
   items4 = [, ];
   const obj3 = sharedValue(671)(floatingBackgroundColor);
   const alphaResult = obj3.alpha(0);
@@ -112,7 +112,7 @@ export function ModalFloatingAction(isVisible) {
   items4[1] = floatingBackgroundColor;
   items5 = [closure_6(tmp7Result, obj2), ];
   const obj4 = { variant: "primary" };
-  const ModalActionButton = tmp3(14309).ModalActionButton;
+  const ModalActionButton = tmp3(14373).ModalActionButton;
   const merged1 = Object.assign(merged);
   items5[1] = closure_6(ModalActionButton, obj4);
   return tmp17(View, obj);

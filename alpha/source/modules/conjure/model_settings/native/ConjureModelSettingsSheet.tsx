@@ -1,17 +1,17 @@
-// Module ID: 11313
-// Function ID: 11314
+// Module ID: 11312
+// Function ID: 11313
 // Name: ConjureModelSettingsSheet
-// Dependencies: [32, 19, 17, 8040, 8050, 21, 504, 8068, 11314, 5924, 575, 11315, 5925, 1114, 4499, 7984, 7876, 7817, 7113, 7879, 2]
+// Dependencies: [32, 19, 17, 8040, 8050, 21, 504, 8068, 11313, 5925, 575, 11314, 5926, 1114, 4499, 7985, 7877, 7818, 7114, 7880, 2]
 // Exports: default
 
-// Module 11313 (ConjureModelSettingsSheet)
+// Module 11312 (ConjureModelSettingsSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureAgentHiddenMessages from "conjureAgentHiddenMessages" /* 7984 */;
+import conjureAgentHiddenMessages from "conjureAgentHiddenMessages" /* 7985 */;
 import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 8068 */;
-import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 11314 */;
-import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 11315 */;
+import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 11313 */;
+import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 11314 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 8040 */;
@@ -56,11 +56,11 @@ function ModelSettingsPicker(projectId) {
   [tmp4, tmp5] = useConjureModelSettingsDraftDefault(tierSettings, callback);
   const obj2 = { direction: "vertical", spacing: nativeDefault.space.PX_16, children: items3 };
   _slicedToArray(useConjureModelSettingsDraftDefault(tierSettings, callback), 2);
-  const Stack = projectId(5924).Stack;
+  const Stack = projectId(5925).Stack;
   items3 = [, ];
   const obj3 = { settings: tmp4, tiers: modelSettings.tiers, choices: modelSettings.choices, disabled: tmp, onChange: tmp5 };
   items3[0] = closure_8(ConjureEffortPickerDefault, obj3);
-  const Text = projectId(5925).Text;
+  const Text = projectId(5926).Text;
   const intl = projectId(1114).intl;
   const string = intl.string;
   const tmp8 = _modDef4499;
@@ -91,7 +91,7 @@ export default function ConjureModelSettingsSheet(projectId) {
   let obj5;
   let obj7;
   projectId = projectId.projectId;
-  let obj = projectId(7984);
+  let obj = projectId(7985);
   const items = [projectId];
   const conjureAgentHiddenMode = obj.useConjureAgentHiddenMode(projectId);
   const callback = react.useCallback((arg0) => {
@@ -99,18 +99,18 @@ export default function ConjureModelSettingsSheet(projectId) {
     return obj.setConjureAgentHiddenMode(projectId, arg0);
   }, items);
   const obj2 = { header: closure_8(BottomSheetTitleHeader, obj3), children: closure_8(View, obj4) };
-  const ActionSheet = projectId(7876).ActionSheet;
+  const ActionSheet = projectId(7877).ActionSheet;
   obj3 = { title: intl.string(_modDef4499["3E7Yc0"]) };
-  BottomSheetTitleHeader = projectId(7817).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = projectId(7818).BottomSheetTitleHeader;
   intl = projectId(1114).intl;
   obj4 = { children: closure_9(Stack, obj5) };
   obj5 = { direction: "vertical", spacing: nativeDefault.space.PX_16, children: items1 };
-  Stack = projectId(5924).Stack;
+  Stack = projectId(5925).Stack;
   items1 = [closure_8(ConjureModelSettingsContent, { projectId }), ];
   const obj6 = { hasIcons: false, children: closure_8(TableSwitchRow, obj7) };
-  const TableRowGroup = projectId(7113).TableRowGroup;
+  const TableRowGroup = projectId(7114).TableRowGroup;
   obj7 = { label: intl2.string(_modDef4499["GXR2+3"]), subLabel: intl3.string(_modDef4499["6iSAlk"]), value: conjureAgentHiddenMode, onValueChange: callback };
-  TableSwitchRow = projectId(7879).TableSwitchRow;
+  TableSwitchRow = projectId(7880).TableSwitchRow;
   intl2 = projectId(1114).intl;
   intl3 = projectId(1114).intl;
   items1[1] = closure_8(TableRowGroup, obj6);

@@ -1,9 +1,9 @@
-// Module ID: 5743
-// Function ID: 5744
+// Module ID: 5744
+// Function ID: 5745
 // Name: constants/DeviceState
 // Dependencies: [2]
 
-// Module 5743 (constants/DeviceState)
+// Module 5744 (constants/DeviceState)
 import size from "module_2" /* 2 */;
 
 const obj = { NOMINAL: "NOMINAL", FAIR: "FAIR", SERIOUS: "SERIOUS", CRITICAL: "CRITICAL", UNKNOWN: "UNKNOWN" };

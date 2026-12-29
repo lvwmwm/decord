@@ -1,20 +1,20 @@
-// Module ID: 19925
-// Function ID: 19926
+// Module ID: 12166
+// Function ID: 12167
 // Name: conjureBackgroundFrameRules
-// Dependencies: [5249, 5579, 1196, 19926, 15560, 5580, 8026, 16867, 5581, 8002, 2]
+// Dependencies: [5249, 5579, 1196, 12156, 12157, 5580, 12167, 12159, 5581, 8003, 2]
 // Exports: isBuilderPreviewFrame, shouldRunInBackgroundOnRelease
 
-// Module 19925 (conjureBackgroundFrameRules)
+// Module 12166 (conjureBackgroundFrameRules)
 import FramesConstants from "FramesConstants" /* 5580 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 8002 */;
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 8026 */;
-import validateConjureAppFrame from "validateConjureAppFrame" /* 16867 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 8003 */;
+import validateConjureAppFrame from "validateConjureAppFrame" /* 12159 */;
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12167 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
-import VoiceChannelAppStore from "VoiceChannelAppStore" /* 19926 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15560 */;
+import VoiceChannelAppStore from "VoiceChannelAppStore" /* 12156 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12157 */;
 import size from "module_2" /* 2 */;
 
 const FrameIntent = FramesConstants.FrameIntent;
@@ -37,7 +37,7 @@ export function shouldRunInBackgroundOnRelease(frame) {
     let tmp11 = frame.surface.type === EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL;
     const tmp10 = require;
     if (tmp11) {
-      const tmp10Result = tmp10(8002);
+      const tmp10Result = tmp10(8003);
       tmp11 = !tmp10Result.isConjurePreviewSurface(frame.surface);
     }
     let isAppVisibleResult = !tmp11;

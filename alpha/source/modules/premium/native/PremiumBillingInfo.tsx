@@ -1,7 +1,7 @@
 // Module ID: 10553
 // Function ID: 10554
 // Name: PremiumBillingInfo
-// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 2196, 5925, 1114, 2183, 10548, 7834, 7861, 10554, 10555, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 2196, 5926, 1114, 2183, 10548, 7835, 7862, 10554, 10555, 2]
 // Exports: default
 
 // Module 10553 (PremiumBillingInfo)
@@ -10,9 +10,9 @@ import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
 import BillingPlatformUtils from "BillingPlatformUtils" /* 2196 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import PremiumSubscriptionInvoice from "PremiumSubscriptionInvoice" /* 10548 */;
 import BillingInformation from "BillingInformation" /* 10554 */;
 import PremiumManagementUtils from "PremiumManagementUtils" /* 10555 */;
@@ -42,7 +42,7 @@ class GoogleManagementLink {
       tmp3 = null;
       if (subscription.isPurchasedViaGoogle) {
         const obj2 = { style, variant: "body-sm/medium", color: "text-link", children: format(prop, obj3) };
-        const Text = tmp(5925).Text;
+        const Text = tmp(5926).Text;
         const intl = tmp(1114).intl;
         format = intl.format;
         obj3 = { onClick: tmpResult.getExternalSubscriptionMethodUrl(subscription.paymentGateway, "SUBSCRIPTION_MANAGEMENT") };
@@ -84,12 +84,12 @@ export default function PremiumBillingInfo(subscription) {
     const externalManagementMessage = tmp2Result.getExternalManagementMessage(subscription, { shouldAllowExternalManagement: true });
     const obj5 = { style, children: items };
     const obj6 = { style: tmp.title, accessibilityRole: "header", variant: "body-sm/medium", color: "text-default", children: intl.string(intl3.t.Sb6wI1) };
-    const Text = tmp2(5925).Text;
+    const Text = tmp2(5926).Text;
     intl = tmp2(1114).intl;
     items = [metroRequire(Text, obj6), , ];
     const obj7 = { style: tmp.billingContainer, children: items1 };
     const obj8 = { variant: "body-md/semibold", children: intl2.string(intl3.t.KXQjfc) };
-    const Text2 = tmp2(5925).Text;
+    const Text2 = tmp2(5926).Text;
     intl2 = tmp2(1114).intl;
     items1 = [metroRequire(Text2, obj8), , ];
     const obj9 = { style: tmp.billingRenewalInfo, variant: "body-sm/medium", children: tmp7 };
@@ -103,7 +103,7 @@ export default function PremiumBillingInfo(subscription) {
     const tmp12 = metroRequire;
     if (null != externalManagementMessage) {
       const obj11 = { style: tmp.externalSubtext, variant: "body-sm/medium", children: externalManagementMessage };
-      tmp12Result = tmp12(tmp2(5925).Text, obj11);
+      tmp12Result = tmp12(tmp2(5926).Text, obj11);
     }
     items[2] = tmp12Result;
     return tmp10(tmp11, obj5);

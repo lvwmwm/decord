@@ -1,15 +1,15 @@
-// Module ID: 15472
-// Function ID: 15473
+// Module ID: 15526
+// Function ID: 15527
 // Name: UserProfileApplicationWidgetBottomProgressLayout
-// Dependencies: [19, 17, 21, 5398, 575, 15464, 11090, 6121, 15465, 5925, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 15518, 11090, 6122, 15519, 5926, 2]
 // Exports: default
 
-// Module 15472 (UserProfileApplicationWidgetBottomProgressLayout)
+// Module 15526 (UserProfileApplicationWidgetBottomProgressLayout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import _mod11090 from "module_11090" /* 11090 */;
-import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 15464 */;
+import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 15518 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -96,7 +96,7 @@ export default function UserProfileApplicationWidgetBottomProgressLayout(arg0) {
     tmp17 = React3;
   } else {
     const obj6 = { style: tmp.image };
-    tmp16 = React3(tmp2(15465).ImageSkeleton, obj6);
+    tmp16 = React3(tmp2(15519).ImageSkeleton, obj6);
     tmp17 = React3;
   }
   items3 = [tmp16, ];
@@ -125,25 +125,25 @@ export default function UserProfileApplicationWidgetBottomProgressLayout(arg0) {
   const obj12 = { style: tmp.textLeft, children: items6 };
   if ("value" === singleStringOrSkeleton.status) {
     const obj13 = { variant: "heading-xs/medium", lineClamp: 2, style: emojiOverflowStyle, children: singleStringOrSkeleton.text };
-    tmp17Result = tmp17(tmp2(5925).Text, obj13);
+    tmp17Result = tmp17(tmp2(5926).Text, obj13);
   } else {
-    tmp17Result = tmp17(tmp2(15465).TextSkeleton, { variant: "heading-xs/medium" });
+    tmp17Result = tmp17(tmp2(15519).TextSkeleton, { variant: "heading-xs/medium" });
   }
   items6 = [tmp17Result, ];
   if ("value" === singleStringOrSkeleton1.status) {
     const obj14 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 2, style: emojiOverflowStyle1, children: singleStringOrSkeleton1.text };
-    tmp17Result3 = tmp17(tmp2(5925).Text, obj14);
+    tmp17Result3 = tmp17(tmp2(5926).Text, obj14);
   } else {
     tmp17Result3 = null;
     if ("skeleton" === singleStringOrSkeleton1.status) {
-      tmp17Result3 = tmp17(tmp2(15465).TextSkeleton, { variant: "body-xs/medium" });
+      tmp17Result3 = tmp17(tmp2(15519).TextSkeleton, { variant: "body-xs/medium" });
     }
   }
   items6[1] = tmp17Result3;
   items7 = [hasOwnProperty(View, obj12), ];
   if (null != iter) {
     const obj15 = { variant: "body-sm/medium", lineClamp: 1, style: tmp.progressText, children: combined };
-    const Text = tmp2(5925).Text;
+    const Text = tmp2(5926).Text;
     if (null != iter2) {
       const _HermesInternal2 = HermesInternal;
       combined = "" + iter.value + "/" + iter2.value;
@@ -154,7 +154,7 @@ export default function UserProfileApplicationWidgetBottomProgressLayout(arg0) {
     }
     tmp17Result4 = tmp17(Text, obj15);
   } else {
-    tmp17Result4 = tmp17(tmp2(15465).TextSkeleton, { variant: "body-sm/medium", widthChars: 4 });
+    tmp17Result4 = tmp17(tmp2(15519).TextSkeleton, { variant: "body-sm/medium", widthChars: 4 });
   }
   items7[1] = tmp17Result4;
   items5[1] = hasOwnProperty(View, obj11);

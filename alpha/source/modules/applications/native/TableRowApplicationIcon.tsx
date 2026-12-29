@@ -1,14 +1,14 @@
 // Module ID: 9413
 // Function ID: 9414
 // Name: TableRowApplicationIcon
-// Dependencies: [19, 21, 5398, 575, 6121, 1419, 2]
+// Dependencies: [19, 21, 5398, 575, 6122, 1419, 2]
 // Exports: default
 
 // Module 9413 (TableRowApplicationIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

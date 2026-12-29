@@ -1,10 +1,10 @@
-// Module ID: 5914
-// Function ID: 5915
+// Module ID: 5915
+// Function ID: 5916
 // Name: requireNativeComponentOrDefault
 // Dependencies: [17, 3, 2]
 // Exports: default
 
-// Module 5914 (requireNativeComponentOrDefault)
+// Module 5915 (requireNativeComponentOrDefault)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;

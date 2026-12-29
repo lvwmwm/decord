@@ -1,11 +1,11 @@
 // Module ID: 10873
 // Function ID: 10874
 // Name: WinnerTrophyBadge
-// Dependencies: [19, 21, 10874, 10875, 10876, 7122, 6121, 2]
+// Dependencies: [19, 21, 10874, 10875, 10876, 7123, 6122, 2]
 
 // Module 10873 (WinnerTrophyBadge)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7122 */;
+import react_native from "react-native" /* 7123 */;
 import _modDef10874 from "module_10874" /* 10874 */;
 import _modDef10875 from "module_10875" /* 10875 */;
 import _modDef10876 from "module_10876" /* 10876 */;

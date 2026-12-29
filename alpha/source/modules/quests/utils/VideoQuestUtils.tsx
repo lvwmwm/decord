@@ -1,7 +1,7 @@
 // Module ID: 10103
 // Function ID: 10104
 // Name: VideoQuestUtils
-// Dependencies: [5739, 9899, 9901, 1071, 9906, 9935, 9946, 1114, 9938, 5543, 2, 10104]
+// Dependencies: [5740, 9899, 9901, 1071, 9906, 9935, 9946, 1114, 9938, 5543, 2, 10104]
 // Exports: computeMaxSeekableTime, formatVideoProgressRatio, getVideoOrientation, getVideoQuestModalKey, getVideoQuestProgressRemainingAccessibilityLabel, handleVideoQuestModalClose, isValidDuration, isVideoQuestProgressing, sendVideoProgress
 
 // Module 10103 (VideoQuestUtils)
@@ -11,7 +11,7 @@ import QuestExpirationUtils from "QuestExpirationUtils" /* 9906 */;
 import AnalyticsActions from "AnalyticsActions" /* 9938 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 9946 */;
 import MobileQuestVideoWatchCtaCopy from "MobileQuestVideoWatchCtaCopy" /* 10104 */;
-import NetworkStore from "NetworkStore" /* 5739 */;
+import NetworkStore from "NetworkStore" /* 5740 */;
 import QuestStore from "QuestStore" /* 9899 */;
 import VideoQuestUIStore from "VideoQuestUIStore" /* 9901 */;
 import size from "module_2" /* 2 */;

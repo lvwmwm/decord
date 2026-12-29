@@ -1,10 +1,10 @@
-// Module ID: 17035
-// Function ID: 17036
+// Module ID: 17083
+// Function ID: 17084
 // Name: useFreshBadgeCatalog
 // Dependencies: [19, 9098, 504, 9103, 2]
 // Exports: default
 
-// Module 17035 (useFreshBadgeCatalog)
+// Module 17083 (useFreshBadgeCatalog)
 import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9103 */;
 import react from "react" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9098 */;

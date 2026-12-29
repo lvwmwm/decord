@@ -1,17 +1,17 @@
-// Module ID: 16305
-// Function ID: 16306
+// Module ID: 16355
+// Function ID: 16356
 // Name: UserProfileActivityVoiceChannel
-// Dependencies: [17, 5268, 5330, 1082, 21, 5398, 1383, 7834, 9096, 5908, 16306, 6022, 504, 6987, 6991, 1114, 6873, 7031, 6116, 7888, 5925, 9459, 9326, 5834, 16307, 2128, 5977, 16004, 1189, 2]
+// Dependencies: [17, 5268, 5330, 1082, 21, 5398, 1383, 7835, 9096, 5909, 16356, 6023, 504, 6988, 6992, 1114, 6874, 7032, 6117, 7889, 5926, 9459, 9326, 5835, 16357, 2128, 5978, 16056, 1189, 2]
 // Exports: default
 
-// Module 16305 (UserProfileActivityVoiceChannel)
+// Module 16355 (UserProfileActivityVoiceChannel)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1082 */;
 import native from "native" /* 1189 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9326 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import Fragment from "Fragment" /* 21 */;
@@ -161,7 +161,7 @@ export default function UserProfileActivityVoiceChannel(guild) {
           return tmp(obj);
         }
       };
-      obj.openLazy(asyncRequire(16307, dependencyMap.paths), "UserProfileActivityVoiceChannelUsers", obj2, "stack");
+      obj.openLazy(asyncRequire(16357, dependencyMap.paths), "UserProfileActivityVoiceChannelUsers", obj2, "stack");
     },
     children: tmp13(AvatarPile, obj17)
   };

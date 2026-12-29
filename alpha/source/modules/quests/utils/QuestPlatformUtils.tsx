@@ -1,17 +1,17 @@
 // Module ID: 10075
 // Function ID: 10076
 // Name: QuestPlatformUtils
-// Dependencies: [6271, 1071, 9946, 6279, 9937, 10039, 6278, 8092, 1114, 1383, 10058, 6145, 10076, 9938, 1109, 10071, 6109, 10077, 10080, 1273, 10096, 10098, 10099, 9949, 8444, 572, 2]
+// Dependencies: [6272, 1071, 9946, 6280, 9937, 10039, 6279, 8092, 1114, 1383, 10058, 6146, 10076, 9938, 1109, 10071, 6110, 10077, 10080, 1273, 10096, 10098, 10099, 9949, 8444, 572, 2]
 // Exports: getExpiredCredentialsHintMessage, getPlatformTypeForHintMessage, isQuestSupportedOnWeb, openAdGameLinkDirectly, openAddConsoleConnectionModal, openAuthorizationConnectionModal, openConsoleConnectionSettings, openGameLinkDirectly, openSingleConsoleConnectionModal, supportedTaskPlatforms
 
 // Module 10075 (QuestPlatformUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import BrowserManager from "BrowserManager" /* 6145 */;
-import QuestConstants from "QuestConstants" /* 6271 */;
-import AdCreativeType from "AdCreativeType" /* 6278 */;
-import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6279 */;
+import BrowserManager from "BrowserManager" /* 6146 */;
+import QuestConstants from "QuestConstants" /* 6272 */;
+import AdCreativeType from "AdCreativeType" /* 6279 */;
+import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6280 */;
 import authorizeConnectionDefault from "authorizeConnection" /* 8092 */;
 import openUserSettings from "openUserSettings" /* 8444 */;
 import captureAdUserAction3 from "captureAdUserAction" /* 9937 */;
@@ -39,7 +39,7 @@ function supportedConsoles(quest) {
     let tmp2 = require;
     if (FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_XBOX === item10013) {
       let arr = items.push(metroRequire.XBOX);
-    } else if (tmp2(6279).FirstPartyQuestTaskTypes.PLAY_ON_PLAYSTATION === item10013) {
+    } else if (tmp2(6280).FirstPartyQuestTaskTypes.PLAY_ON_PLAYSTATION === item10013) {
       let arr3 = items.push(metroRequire.PLAYSTATION);
     }
     continue;

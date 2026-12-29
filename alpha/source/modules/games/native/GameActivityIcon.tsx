@@ -1,7 +1,7 @@
 // Module ID: 9578
 // Function ID: 9579
 // Name: GameActivityIcon
-// Dependencies: [19, 17, 21, 5398, 575, 5431, 8393, 5405, 6121, 1419, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5431, 8393, 5405, 6122, 1419, 2]
 
 // Module 9578 (GameActivityIcon)
 import react_native from "react-native" /* 17 */;
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import shared from "shared" /* 5405 */;
 import native from "native" /* 5431 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

@@ -1,12 +1,12 @@
 // Module ID: 8964
 // Function ID: 8965
 // Name: CollectiblesPricingPromotionUtils
-// Dependencies: [7925, 8933, 1392, 1071, 8536, 8965, 8967, 8966, 504, 2183, 2]
+// Dependencies: [7926, 8933, 1392, 1071, 8536, 8965, 8967, 8966, 504, 2183, 2]
 // Exports: getPricingPromotionForCollectiblesProduct, useCollectiblesPricingPromotionForProduct
 
 // Module 8964 (CollectiblesPricingPromotionUtils)
 import Constants from "Constants" /* 1071 */;
-import SKUPricesStore from "SKUPricesStore" /* 7925 */;
+import SKUPricesStore from "SKUPricesStore" /* 7926 */;
 import StorefrontPromotionStore from "StorefrontPromotionStore" /* 8933 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;

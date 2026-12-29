@@ -1,7 +1,7 @@
 // Module ID: 9103
 // Function ID: 9104
 // Name: BadgeDirectoryActionCreators
-// Dependencies: [5, 1392, 1071, 572, 1289, 6161, 6166, 559, 1088, 1245, 2]
+// Dependencies: [5, 1392, 1071, 572, 1289, 6162, 6167, 559, 1088, 1245, 2]
 // Exports: ackBadge, fetchBadgeDirectory, fetchBadgeSummary, markBadgeDirectoryBadgeIndicatorSeen
 
 // Module 9103 (BadgeDirectoryActionCreators)

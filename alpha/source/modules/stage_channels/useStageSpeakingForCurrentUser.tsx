@@ -1,14 +1,14 @@
-// Module ID: 6248
-// Function ID: 6249
+// Module ID: 6249
+// Function ID: 6250
 // Name: useStageSpeakingForCurrentUser
-// Dependencies: [5250, 5330, 5302, 1082, 6052, 6065, 6064, 504, 2]
+// Dependencies: [5250, 5330, 5302, 1082, 6053, 6066, 6065, 504, 2]
 // Exports: isStageSpeakingDisabledForCurrentUser, shouldAgeVerifyToSpeakForCurrentUser, useIsStageSpeakingDisabledForCurrentUser, useShouldAgeVerifyToSpeakForCurrentUser, useShouldShowAgeVerificationForEvent, useShouldShowAgeVerificationPopover
 
-// Module 6248 (useStageSpeakingForCurrentUser)
+// Module 6249 (useStageSpeakingForCurrentUser)
 import Constants from "Constants" /* 1082 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 6052 */;
-import AgeGatedFeature from "AgeGatedFeature" /* 6064 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6065 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6053 */;
+import AgeGatedFeature from "AgeGatedFeature" /* 6065 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6066 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
@@ -63,10 +63,10 @@ export function useShouldAgeVerifyToSpeakForCurrentUser(id) {
     const canResult = null != channel && PermissionStore.can(Permissions.REQUEST_TO_SPEAK, channel);
     return canResult;
   }, items1);
-  const obj2 = channelId(6052);
+  const obj2 = channelId(6053);
   const isVerifiedAdult = obj2.useIsVerifiedAdult();
-  const obj3 = channelId(6065);
-  const tmp5 = obj3.useIsFeatureAgeGated(channelId(6064).AgeGatedFeature.STAGE_SPEAKING) && !isVerifiedAdult && stateFromStores;
+  const obj3 = channelId(6066);
+  const tmp5 = obj3.useIsFeatureAgeGated(channelId(6065).AgeGatedFeature.STAGE_SPEAKING) && !isVerifiedAdult && stateFromStores;
   return tmp5;
 }
 export function useShouldShowAgeVerificationPopover(id) {
@@ -85,10 +85,10 @@ export function useShouldShowAgeVerificationPopover(id) {
     const canResult = null != channel && PermissionStore.can(Permissions.REQUEST_TO_SPEAK, channel);
     return canResult;
   }, items1);
-  const obj2 = channelId(6052);
+  const obj2 = channelId(6053);
   const isAgeVerified = obj2.useIsAgeVerified();
-  const obj3 = channelId(6065);
-  const tmp5 = obj3.useIsFeatureAgeGated(channelId(6064).AgeGatedFeature.STAGE_SPEAKING) && !isAgeVerified && stateFromStores;
+  const obj3 = channelId(6066);
+  const tmp5 = obj3.useIsFeatureAgeGated(channelId(6065).AgeGatedFeature.STAGE_SPEAKING) && !isAgeVerified && stateFromStores;
   return tmp5;
 }
 export function useShouldShowAgeVerificationForEvent() {

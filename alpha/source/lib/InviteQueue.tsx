@@ -1,14 +1,14 @@
 // Module ID: 10992
 // Function ID: 10993
 // Name: InviteQueue
-// Dependencies: [5250, 1088, 6731, 3, 6228, 8194, 2]
+// Dependencies: [5250, 1088, 6732, 3, 6229, 8194, 2]
 
 // Module 10992 (InviteQueue)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import Queue from "Queue" /* 6731 */;
+import Queue from "Queue" /* 6732 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;

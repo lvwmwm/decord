@@ -1,9 +1,9 @@
-// Module ID: 14349
-// Function ID: 14350
+// Module ID: 14413
+// Function ID: 14414
 // Name: PremiumGiftingConstants
 // Dependencies: [1394, 2999, 2]
 
-// Module 14349 (PremiumGiftingConstants)
+// Module 14413 (PremiumGiftingConstants)
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import _modDef2999 from "module_2999" /* 2999 */;
 import size from "module_2" /* 2 */;

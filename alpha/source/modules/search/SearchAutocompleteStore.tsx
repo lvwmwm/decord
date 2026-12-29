@@ -1,27 +1,27 @@
-// Module ID: 20067
-// Function ID: 20068
+// Module ID: 20092
+// Function ID: 20093
 // Name: SearchAutocompleteStore
-// Dependencies: [5250, 5311, 5262, 5302, 5599, 1392, 12404, 1071, 6795, 12401, 9231, 5598, 1415, 6799, 6269, 12405, 12402, 504, 572, 2]
+// Dependencies: [5250, 5311, 5262, 5302, 5600, 1392, 12480, 1071, 6796, 12477, 9231, 5599, 1415, 6800, 6270, 12481, 12478, 504, 572, 2]
 
-// Module 20067 (SearchAutocompleteStore)
+// Module 20092 (SearchAutocompleteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import isEqualDefault from "isEqual" /* 1415 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import AutocompleteUtils from "AutocompleteUtils" /* 6269 */;
-import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6795 */;
-import GuildUtilsDefault from "GuildUtils" /* 6799 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import AutocompleteUtils from "AutocompleteUtils" /* 6270 */;
+import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6796 */;
+import GuildUtilsDefault from "GuildUtils" /* 6800 */;
 import UserSearchManagerDefault from "UserSearchManager" /* 9231 */;
-import SearchUtils from "SearchUtils" /* 12401 */;
-import SearchTokens from "SearchTokens" /* 12402 */;
-import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 12405 */;
+import SearchUtils from "SearchUtils" /* 12477 */;
+import SearchTokens from "SearchTokens" /* 12478 */;
+import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 12481 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import StreamerModeStore from "StreamerModeStore" /* 5599 */;
+import StreamerModeStore from "StreamerModeStore" /* 5600 */;
 import UserStore from "UserStore" /* 1392 */;
-import SelectedSearchContextStore from "SelectedSearchContextStore" /* 12404 */;
+import SelectedSearchContextStore from "SelectedSearchContextStore" /* 12480 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -46,14 +46,14 @@ function handleUserSearchResults(searchContext, results) {
         break;
       } else {
         user = user.getUser(tmp2.id);
-        let obj3 = user;
+        let obj = user;
         if (null != user) {
-          if (!obj3.isNonUserBot()) {
-            let obj = UserUtilsDefault;
-            let userTag = obj.getUserTag(obj3);
+          if (!obj.isNonUserBot()) {
+            let obj2 = UserUtilsDefault;
+            let userTag = obj2.getUserTag(obj);
             if (null != userTag) {
-              let obj2 = { text: tmp8, user: obj3 };
-              let arr = items.push(obj2);
+              let obj3 = { text: tmp11, user: obj };
+              let arr = items.push(obj3);
             }
           }
         }
@@ -79,7 +79,8 @@ function handleUserSearchResults(searchContext, results) {
         const filter = mode1.filter;
         let tmp6 = null != filter;
         if (tmp6) {
-          tmp6 = filter === SearchTokenTypes.FILTER_FROM || filter === SearchTokenTypes.FILTER_MENTIONS;
+          let tmp7 = filter === SearchTokenTypes.FILTER_FROM || filter === SearchTokenTypes.FILTER_MENTIONS;
+          tmp6 = tmp7;
         }
         tmp8 = tmp6;
       }
@@ -92,13 +93,12 @@ function handleUserSearchResults(searchContext, results) {
         ({ mode, tokens } = value3);
         let tmp9 = getAutocompleteList;
         ({ query, cursorScope } = value3);
-        let tmp10 = getAutocompleteList(searchContext, mode, tokens);
+        const tmp10 = getAutocompleteList(searchContext, mode, tokens);
         const tmpResult = SearchUtils;
         const searchContextId1 = tmpResult.getSearchContextId(searchContext);
         let value4 = obj2.get(searchContextId1);
         if (value4 == null) {
           let tmp13 = importDefault;
-          let tmp14 = handleUserSearchResults;
           const obj4 = { results: [], context: obj6.getUserSearchContext(handleUserSearchResults.bind(null, searchContext)) };
           value4 = obj4;
           obj6 = UserSearchManagerDefault;
@@ -113,11 +113,11 @@ function handleUserSearchResults(searchContext, results) {
 }
 function getAutocompleteList(searchContext, autocompleteMode, tokens) {
   let filter;
-  let obj3;
+  let obj5;
   let token;
   const type = autocompleteMode.type;
   if (constants.FILTER === type) {
-    let tmp25;
+    let tmp26;
     ({ filter, token } = autocompleteMode);
     let num = c18;
     if (c18 === undefined) {
@@ -149,23 +149,23 @@ function getAutocompleteList(searchContext, autocompleteMode, tokens) {
             const tmp6Result = SearchUtils;
             const searchContextId = tmp6Result.getSearchContextId(searchContext);
             let value = map1.get(searchContextId);
-            const obj9 = map1;
+            const obj3 = map1;
             if (value == null) {
-              const obj2 = { results: [], context: obj3.getUserSearchContext(handleUserSearchResults.bind(null, searchContext)) };
+              const obj2 = { results: [], context: obj5.getUserSearchContext(handleUserSearchResults.bind(null, searchContext)) };
               value = obj2;
-              obj3 = UserSearchManagerDefault;
+              obj5 = UserSearchManagerDefault;
             }
-            const result = obj9.set(searchContextId, value);
+            const result = obj3.set(searchContextId, value);
             results = value.results;
           }
           let arr3 = results;
           if (null != results) {
-            let tmp19 = null != filter;
-            if (tmp19) {
-              tmp19 = filter === SearchTokenTypes.FILTER_FROM || filter === SearchTokenTypes.FILTER_MENTIONS;
+            let tmp20 = null != filter;
+            if (tmp20) {
+              tmp20 = filter === SearchTokenTypes.FILTER_FROM || filter === SearchTokenTypes.FILTER_MENTIONS;
             }
             arr3 = results;
-            if (tmp19) {
+            if (tmp20) {
               arr3 = results;
               const tmp6Result2 = SearchTokens;
               if (tmp6Result2.isMeAutcompleteAnswer(str)) {
@@ -187,25 +187,25 @@ function getAutocompleteList(searchContext, autocompleteMode, tokens) {
               }
             }
           }
-          let tmp24 = null;
+          let tmp25 = null;
           if (null != arr3) {
-            tmp24 = null;
+            tmp25 = null;
             if (0 !== arr3.length) {
-              tmp24 = { group: filter, results: arr3 };
-              const obj5 = { group: filter, results: arr3 };
+              tmp25 = { group: filter, results: arr3 };
+              const obj6 = { group: filter, results: arr3 };
             }
           }
-          tmp4 = tmp24;
+          tmp4 = tmp25;
         }
       }
-      const tmp15 = SearchTokensDefault[filter];
+      const tmp16 = SearchTokensDefault[filter];
       let getAutocompletions;
-      if (tmp15 != null) {
-        getAutocompletions = tmp15.getAutocompletions;
+      if (tmp16 != null) {
+        getAutocompletions = tmp16.getAutocompletions;
       }
       if (null != getAutocompletions) {
-        const obj6 = { query: str, searchContext, maxResults: num, tokens };
-        autocompletions = getAutocompletions(obj6);
+        const obj7 = { query: str, searchContext, maxResults: num, tokens };
+        autocompletions = getAutocompletions(obj7);
       } else {
         autocompletions = [];
       }
@@ -213,11 +213,11 @@ function getAutocompleteList(searchContext, autocompleteMode, tokens) {
     }
     if (null != tmp4) {
       const items = [tmp4];
-      tmp25 = items;
+      tmp26 = items;
     } else {
-      tmp25 = closure_15;
+      tmp26 = closure_15;
     }
-    return tmp25;
+    return tmp26;
   } else {
     return closure_15;
   }

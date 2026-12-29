@@ -1,9 +1,9 @@
-// Module ID: 16831
-// Function ID: 16832
+// Module ID: 16882
+// Function ID: 16883
 // Name: ShareStore
-// Dependencies: [502, 5250, 5262, 5302, 5767, 1392, 1071, 1258, 9211, 1267, 1259, 504, 572, 2]
+// Dependencies: [502, 5250, 5262, 5302, 5768, 1392, 1071, 1258, 9211, 1267, 1259, 504, 572, 2]
 
-// Module 16831 (ShareStore)
+// Module 16882 (ShareStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
@@ -15,7 +15,7 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 

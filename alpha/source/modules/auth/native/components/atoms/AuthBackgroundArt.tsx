@@ -1,10 +1,10 @@
-// Module ID: 6859
-// Function ID: 6860
+// Module ID: 6860
+// Function ID: 6861
 // Name: AuthBackgroundArt
-// Dependencies: [19, 17, 21, 6860, 1662, 5951, 6861, 6862, 6865, 6866, 2]
+// Dependencies: [19, 17, 21, 6861, 1662, 5952, 6862, 6863, 6866, 6867, 2]
 
-// Module 6859 (AuthBackgroundArt)
-import timing_timing from "timing/timing" /* 5951 */;
+// Module 6860 (AuthBackgroundArt)
+import timing_timing from "timing/timing" /* 5952 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -17,7 +17,7 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp2;
-const timingPresets = tmp2(6861);
+const timingPresets = tmp2(6862);
 const StyleSheet = react_native.StyleSheet;
 let View = react_native.View;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
@@ -37,7 +37,7 @@ const memoResult = react.memo(function AuthBackgroundArt() {
   let tmp9;
   let tmpResult2;
   let tmp2 = dependencyMap;
-  const tmp3 = sharedValue(6860)();
+  const tmp3 = sharedValue(6861)();
   _require = tmp3;
   const tmp4 = _require;
   let num = 0;
@@ -74,14 +74,14 @@ const memoResult = react.memo(function AuthBackgroundArt() {
   AuthBackgroundArtTsx1.__initData = tmp8;
   let obj = { style: container.container, pointerEvents: "none", accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: items3 };
   const animatedStyle = tmp4Result.useAnimatedStyle(AuthBackgroundArtTsx1);
-  const obj2 = { backgroundImageSource: sharedValue(6865), backgroundImageCover: true };
-  const tmpResult = sharedValue(6862);
+  const obj2 = { backgroundImageSource: sharedValue(6866), backgroundImageCover: true };
+  const tmpResult = sharedValue(6863);
   items3 = [closure_6(tmpResult, obj2), ];
   const obj3 = { style: items4, children: closure_6(tmpResult2, obj4) };
   items4 = [StyleSheet.absoluteFill, animatedStyle];
   View = tmp(1662).View;
-  obj4 = { backgroundImageSource: sharedValue(6866), backgroundImageCover: true };
-  tmpResult2 = sharedValue(6862);
+  obj4 = { backgroundImageSource: sharedValue(6867), backgroundImageCover: true };
+  tmpResult2 = sharedValue(6863);
   items3[1] = closure_6(View, obj3);
   return closure_7(View, obj);
 });

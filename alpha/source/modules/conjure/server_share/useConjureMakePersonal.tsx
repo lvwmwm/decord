@@ -1,17 +1,17 @@
-// Module ID: 19817
-// Function ID: 19818
+// Module ID: 19854
+// Function ID: 19855
 // Name: useConjureMakePersonal
-// Dependencies: [5, 32, 19, 5552, 7999, 7986, 11160, 504, 18970, 11324, 1114, 4499, 11325, 2]
+// Dependencies: [5, 32, 19, 5552, 8000, 7987, 11160, 504, 18986, 11323, 1114, 4499, 11324, 2]
 // Exports: default
 
-// Module 19817 (useConjureMakePersonal)
-import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
-import conjureChangeRows from "conjureChangeRows" /* 18970 */;
+// Module 19854 (useConjureMakePersonal)
+import ConjureActionCreators from "ConjureActionCreators" /* 7987 */;
+import conjureChangeRows from "conjureChangeRows" /* 18986 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

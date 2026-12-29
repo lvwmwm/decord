@@ -1,14 +1,14 @@
 // Module ID: 9937
 // Function ID: 9938
 // Name: captureAdUserAction
-// Dependencies: [5, 9899, 1071, 6278, 9938, 9943, 9949, 10037, 1259, 1273, 1383, 9955, 10038, 9950, 9907, 10039, 2]
+// Dependencies: [5, 9899, 1071, 6279, 9938, 9943, 9949, 10037, 1259, 1273, 1383, 9955, 10038, 9950, 9907, 10039, 2]
 // Exports: captureAdUserAction
 
 // Module 9937 (captureAdUserAction)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import AdCreativeType from "AdCreativeType" /* 6278 */;
+import AdCreativeType from "AdCreativeType" /* 6279 */;
 import getQuestLogger from "getQuestLogger" /* 9907 */;
 import AnalyticsActions from "AnalyticsActions" /* 9938 */;
 import QuestDataUtils from "QuestDataUtils" /* 9943 */;

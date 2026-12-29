@@ -1,17 +1,17 @@
-// Module ID: 17157
-// Function ID: 17158
+// Module ID: 17205
+// Function ID: 17206
 // Name: useHexagonCampaignNewFontBadge
-// Dependencies: [19, 17158, 16830, 5423, 5427, 504, 17159, 17047, 17048, 6274, 2]
+// Dependencies: [19, 17206, 16881, 5423, 5427, 504, 17207, 17095, 17096, 6275, 2]
 // Exports: useHexagonCampaignDisplayNameStylePromo, useHexagonCampaignHasVisitedDisplayNameStyles, useHexagonCampaignNewFontBadge, useMarkHexagonCampaignDisplayNameStylesVisited
 
-// Module 17157 (useHexagonCampaignNewFontBadge)
+// Module 17205 (useHexagonCampaignNewFontBadge)
 import get_initialized from "get initialized" /* 504 */;
 import HexagonCampaignPerkAvailability from "HexagonCampaignPerkAvailability" /* 5427 */;
-import HexagonActionCreators from "HexagonActionCreators" /* 17047 */;
-import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 17048 */;
+import HexagonActionCreators from "HexagonActionCreators" /* 17095 */;
+import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 17096 */;
 import react from "react" /* 19 */;
-import DisplayNameStylesSeenStore from "DisplayNameStylesSeenStore" /* 17158 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16830 */;
+import DisplayNameStylesSeenStore from "DisplayNameStylesSeenStore" /* 17206 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16881 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5423 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ let _require, seenFonts;
 let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
-const f115314 = () => HexagonCampaignPersistedStore.hasVisitedDisplayNameStyles;
+const f115582 = () => HexagonCampaignPersistedStore.hasVisitedDisplayNameStyles;
 ({ HEXAGON_CAMPAIGN_DISPLAY_NAME_FONT: hasOwnProperty, HexagonCampaignPerk: metroRequire, HexagonCampaignPerkAvailability: metroImportDefault } = HexagonCampaignConstants);
 let result = size.fileFinishedImporting("modules/hexagon_campaign/useHexagonCampaignNewFontBadge.tsx");
 
@@ -48,7 +48,7 @@ export function useHexagonCampaignNewFontBadge(DisplayNameStylesEditScreen) {
 export function useHexagonCampaignHasVisitedDisplayNameStyles() {
   const items = [HexagonCampaignPersistedStore];
   const obj = get_initialized;
-  return obj.useStateFromStores(items, f115314);
+  return obj.useStateFromStores(items, f115582);
 }
 export function useMarkHexagonCampaignDisplayNameStylesVisited(DisplayNameStylesEditScreen) {
   let closure_0;
@@ -58,7 +58,7 @@ export function useMarkHexagonCampaignDisplayNameStylesVisited(DisplayNameStyles
   _require = tmp;
   const items = [HexagonCampaignPersistedStore];
   const obj2 = require("get initialized");
-  stateFromStores = obj2.useStateFromStores(items, f115314);
+  stateFromStores = obj2.useStateFromStores(items, f115582);
   const items1 = [tmp, stateFromStores];
   const effect = react.useEffect(() => {
     const tmp = closure_0 && !stateFromStores;
@@ -89,12 +89,12 @@ export function useHexagonCampaignDisplayNameStylePromo(arg0) {
   }
   const useTrackHexagonCampaignContentViewed = HexagonCampaignAnalytics.useTrackHexagonCampaignContentViewed;
   HexagonCampaignAnalytics;
-  const trackHexagonCampaignContentViewed = useTrackHexagonCampaignContentViewed(tmp(6274).QuestContent.DISPLAY_NAME_STYLES_SETTINGS, tmp(17048).HexagonCampaignContentSurface.PROFILE_ROW_PROMO, tmp3);
+  const trackHexagonCampaignContentViewed = useTrackHexagonCampaignContentViewed(tmp(6275).QuestContent.DISPLAY_NAME_STYLES_SETTINGS, tmp(17096).HexagonCampaignContentSurface.PROFILE_ROW_PROMO, tmp3);
   const items = [HexagonCampaignPersistedStore];
   const obj2 = { showCampaignPromo: tmp3, showCampaignNewBadge: tmp3 };
   const tmpResult2 = get_initialized;
   if (tmp3) {
-    tmp3 = !tmpResult2.useStateFromStores(items, f115314);
+    tmp3 = !tmpResult2.useStateFromStores(items, f115582);
   }
   return obj2;
 }

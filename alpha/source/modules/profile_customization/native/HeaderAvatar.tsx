@@ -1,7 +1,7 @@
 // Module ID: 9094
 // Function ID: 9095
 // Name: HeaderAvatar
-// Dependencies: [19, 17, 5399, 5311, 5786, 21, 5398, 575, 1189, 504, 5787, 8908, 8910, 9095, 9085, 7031, 2]
+// Dependencies: [19, 17, 5399, 5311, 5787, 21, 5398, 575, 1189, 504, 5788, 8908, 8910, 9095, 9085, 7032, 2]
 // Exports: default
 
 // Module 9094 (HeaderAvatar)
@@ -11,7 +11,7 @@ import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -107,7 +107,7 @@ export default function HeaderAvatar(animate) {
   }
   if (null != onPress) {
     const obj6 = { ref: animate.ref, onPress, onLongPress: onPress, style, activeOpacity: 0.8, accessibilityRole: "imagebutton", children: <Avatar {...obj8} /> };
-    const PressableOpacity = tmp5(7031).PressableOpacity;
+    const PressableOpacity = tmp5(7032).PressableOpacity;
     const merged1 = Object.assign(merged);
     const Avatar = tmp5(1189).Avatar;
     if (undefined !== pendingAvatarSrc) {

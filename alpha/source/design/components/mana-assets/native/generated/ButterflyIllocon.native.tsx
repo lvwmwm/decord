@@ -1,15 +1,15 @@
-// Module ID: 19735
-// Function ID: 19736
+// Module ID: 19773
+// Function ID: 19774
 // Name: ButterflyIllocon
-// Dependencies: [19, 21, 19736, 19737, 19738, 7122, 6121, 2]
+// Dependencies: [19, 21, 19774, 19775, 19776, 7123, 6122, 2]
 
-// Module 19735 (ButterflyIllocon)
+// Module 19773 (ButterflyIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import react_native from "react-native" /* 7122 */;
-import _modDef19736 from "module_19736" /* 19736 */;
-import _modDef19737 from "module_19737" /* 19737 */;
-import _modDef19738 from "module_19738" /* 19738 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import react_native from "react-native" /* 7123 */;
+import _modDef19774 from "module_19774" /* 19774 */;
+import _modDef19775 from "module_19775" /* 19775 */;
+import _modDef19776 from "module_19776" /* 19776 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -32,19 +32,19 @@ class ButterflyIllocon {
     }, items);
     obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
     FastImageDefault;
-    obj2 = num(7122);
+    obj2 = num(7123);
     return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
   }
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19736 };
+let obj2 = { uri: _modDef19774 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef19737 };
-({ uri: _modDef19737 });
-obj[3] = { uri: _modDef19738 };
+obj[2] = { uri: _modDef19775 };
+({ uri: _modDef19775 });
+obj[3] = { uri: _modDef19776 };
 ButterflyIllocon.asset = { kind: "illocon", width: 64, height: 64 };
-({ uri: _modDef19738 });
+({ uri: _modDef19776 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ButterflyIllocon.native.tsx");
 

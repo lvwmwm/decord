@@ -1,16 +1,16 @@
-// Module ID: 11255
-// Function ID: 11256
+// Module ID: 11254
+// Function ID: 11255
 // Name: SelectComponentActionSheet
-// Dependencies: [19, 17, 5250, 5302, 7819, 21, 5398, 575, 7817, 1114, 5939, 9435, 5432, 7022, 7041, 9499, 7518, 5407, 1637, 1503, 7108, 504, 5834, 7818, 7792, 2]
+// Dependencies: [19, 17, 5250, 5302, 7820, 21, 5398, 575, 7818, 1114, 5940, 9435, 5432, 7023, 7042, 9499, 7519, 5407, 1637, 1503, 7109, 504, 5835, 7819, 7793, 2]
 // Exports: default
 
-// Module 11255 (SelectComponentActionSheet)
+// Module 11254 (SelectComponentActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import react_native2 from "react-native" /* 5432 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7819 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7820 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
@@ -64,7 +64,7 @@ function SelectionHeader(renderIcon) {
     return mapped;
   }, items);
   let label;
-  const BottomSheetTitleHeader = renderIcon(7817).BottomSheetTitleHeader;
+  const BottomSheetTitleHeader = renderIcon(7818).BottomSheetTitleHeader;
   const tmp3 = closure_10;
   const tmp4 = closure_9;
   if (labelComponent != null) {
@@ -89,7 +89,7 @@ function SelectionHeader(renderIcon) {
   tmp5Result = undefined;
   if (tmp2) {
     let str = "primary";
-    const Button = tmp6(5939).Button;
+    const Button = tmp6(5940).Button;
     if (selectButtonDisabled) {
       str = "secondary";
     }
@@ -209,7 +209,7 @@ function SelectionOptionItem(item) {
     trailing: tmp13(tmp14, obj4)
   };
   result = undefined;
-  const TableRow = tmp2(7022).TableRow;
+  const TableRow = tmp2(7023).TableRow;
   if (itemAccessibilityLabel != null) {
     result = itemAccessibilityLabel(item);
   }
@@ -234,7 +234,7 @@ function SelectionOptionItem(item) {
   }
   items1 = [renderOptionSuffixResult, ];
   if (clearable) {
-    const FormCheckbox = tmp2(7041).FormCheckbox;
+    const FormCheckbox = tmp2(7042).FormCheckbox;
     if (!selected) {
       selected = false;
     }

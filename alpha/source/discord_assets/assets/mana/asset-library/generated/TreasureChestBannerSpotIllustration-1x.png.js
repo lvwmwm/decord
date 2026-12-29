@@ -1,8 +1,8 @@
-// Module ID: 14621
-// Function ID: 14622
+// Module ID: 14685
+// Function ID: 14686
 // Dependencies: [2]
 
-// Module 14621
+// Module 14685
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/TreasureChestBannerSpotIllustration-1x.png.js");

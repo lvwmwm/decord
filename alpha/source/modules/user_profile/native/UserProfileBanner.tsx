@@ -1,7 +1,7 @@
 // Module ID: 9084
 // Function ID: 9085
 // Name: UserProfileBanner
-// Dependencies: [32, 19, 17, 1071, 21, 5398, 5226, 9085, 1419, 9092, 7031, 1114, 8761, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 5226, 9085, 1419, 9092, 7032, 1114, 8761, 2]
 // Exports: default
 
 // Module 9084 (UserProfileBanner)
@@ -90,7 +90,7 @@ export default function UserProfileBanner(user) {
           accessibilityLabel: intl.string(intl2.t["3fzj/l"]),
           children: items
         };
-        const PressableOpacity = tmp2(7031).PressableOpacity;
+        const PressableOpacity = tmp2(7032).PressableOpacity;
         intl = tmp2(1114).intl;
         let banner;
         const obj4 = { style, bannerSource: source, backgroundColor: userProfileBannerColor, bannerSafeArea, bannerHeight };

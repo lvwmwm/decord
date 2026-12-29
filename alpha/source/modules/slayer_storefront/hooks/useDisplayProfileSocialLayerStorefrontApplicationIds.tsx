@@ -1,14 +1,14 @@
 // Module ID: 9000
 // Function ID: 9001
 // Name: useDisplayProfileSocialLayerStorefrontApplicationIds
-// Dependencies: [19, 7921, 9001, 9003, 504, 8031, 8033, 12, 2]
+// Dependencies: [19, 7922, 9001, 9003, 504, 8031, 8033, 12, 2]
 // Exports: default
 
 // Module 9000 (useDisplayProfileSocialLayerStorefrontApplicationIds)
 import _mod12 from "module_12" /* 12 */;
 import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8031 */;
 import react from "react" /* 19 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7921 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7922 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

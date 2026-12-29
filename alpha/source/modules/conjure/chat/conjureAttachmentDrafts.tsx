@@ -1,13 +1,13 @@
-// Module ID: 19650
-// Function ID: 19651
+// Module ID: 19543
+// Function ID: 19544
 // Name: conjureAttachmentDrafts
-// Dependencies: [109, 5995, 8040, 11187, 1114, 4499, 11146, 572, 2]
+// Dependencies: [109, 5996, 8040, 11187, 1114, 4499, 11146, 572, 2]
 // Exports: addConjureAttachmentDrafts, clearConjureAttachmentDrafts, conjureAttachmentTooLargeText, removeConjureAttachmentDraft, sendConjureCardReply, uploadConjureAttachment, useConjureAttachmentDraftList
 
-// Module 19650 (conjureAttachmentDrafts)
+// Module 19543 (conjureAttachmentDrafts)
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ZustandStore from "ZustandStore" /* 5995 */;
+import ZustandStore from "ZustandStore" /* 5996 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 8040 */;
 import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 11146 */;
 import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11187 */;
@@ -18,7 +18,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require, closure_8;
 
-const f121582 = () => {
+const f121240 = () => {
 
 };
 function _toPropertyKey(obj) {
@@ -82,7 +82,7 @@ function discardDraft(projectId, item10010) {
     const id = item10010.ref.id;
     const obj = conjureAttachmentRequests;
     const result = obj.deleteStagedAttachment(projectId, id);
-    result.catch(f121582);
+    result.catch(f121240);
   }
 }
 function discardProject(projectId, deleteFromWorker) {
@@ -286,7 +286,7 @@ export function removeConjureAttachmentDraft(projectId, chat, arg2) {
       const id = found.ref.id;
       const obj2 = conjureAttachmentRequests;
       const result = obj2.deleteStagedAttachment(projectId, id);
-      result.catch(f121582);
+      result.catch(f121240);
     }
     const found1 = tmp2.filter((localId) => localId.localId !== closure_0);
     const draftsByProject = obj.getState().draftsByProject;

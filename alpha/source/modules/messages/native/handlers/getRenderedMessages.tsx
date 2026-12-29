@@ -1,10 +1,10 @@
-// Module ID: 12389
-// Function ID: 12390
+// Module ID: 12465
+// Function ID: 12466
 // Name: getRenderedMessages
 // Dependencies: [8614, 1071, 2]
 // Exports: getRenderedComponents, getRenderedMessages
 
-// Module 12389 (getRenderedMessages)
+// Module 12465 (getRenderedMessages)
 import Constants from "Constants" /* 1071 */;
 import ReferencedMessageStore from "ReferencedMessageStore" /* 8614 */;
 import size from "module_2" /* 2 */;

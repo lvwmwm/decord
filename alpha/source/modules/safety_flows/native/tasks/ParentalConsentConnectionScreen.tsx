@@ -1,18 +1,18 @@
-// Module ID: 21458
-// Function ID: 21459
+// Module ID: 21480
+// Function ID: 21481
 // Name: ParentalConsentConnectionScreen
-// Dependencies: [5, 32, 19, 17, 8519, 1392, 8520, 21, 5398, 575, 21450, 21449, 13085, 5934, 20839, 17413, 8518, 504, 15797, 21459, 21445, 6116, 1114, 3363, 5834, 17412, 2128, 21453, 12795, 5924, 21460, 14309, 21461, 5925, 2935, 15795, 2]
+// Dependencies: [5, 32, 19, 17, 8519, 1392, 8520, 21, 5398, 575, 21472, 21471, 13157, 5935, 20862, 17461, 8518, 504, 15849, 21481, 21467, 6117, 1114, 3363, 5835, 17460, 2128, 21475, 12871, 5925, 21482, 14373, 21483, 5926, 2935, 15847, 2]
 // Exports: default
 
-// Module 21458 (ParentalConsentConnectionScreen)
+// Module 21480 (ParentalConsentConnectionScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import _modDef3363 from "module_3363" /* 3363 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import FamilyCenterConstants from "FamilyCenterConstants" /* 8520 */;
-import shareGuardianConnectLink from "shareGuardianConnectLink" /* 15797 */;
+import shareGuardianConnectLink from "shareGuardianConnectLink" /* 15849 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -242,7 +242,7 @@ export default function ParentalConsentConnectionScreen() {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     const obj = { linkCode: str2, expiresAt: parsed, onRefresh: getLinkCode, title: intl.string(_modDef3363.dMMSA0), body: intl2.format(_modDef3363["6GaRTu"], obj2) };
     ActionSheetActionCreatorsDefault;
-    const tmp2 = asyncRequire(17412, dependencyMap.paths);
+    const tmp2 = asyncRequire(17460, dependencyMap.paths);
     intl = intl5.intl;
     intl2 = intl5.intl;
     obj2 = { link };

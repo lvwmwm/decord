@@ -1,14 +1,14 @@
 // Module ID: 8918
 // Function ID: 8919
 // Name: CollectiblesOptionTile
-// Dependencies: [19, 17, 21, 5398, 575, 6985, 1114, 8919, 5432, 1258, 5836, 5837, 7031, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 6986, 1114, 8919, 5432, 1258, 5837, 5838, 7032, 2]
 // Exports: CollectiblesOptionTile
 
 // Module 8918 (CollectiblesOptionTile)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5837 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5838 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -61,7 +61,7 @@ export function CollectiblesOptionTile(onSelect) {
   if (null != badge) {
     let tmp6;
     if ("locked" === badge) {
-      const obj2 = { icon: isSelected(6985).LockIcon, label: intl.string(isSelected(1114).t.Ac5fm1) };
+      const obj2 = { icon: isSelected(6986).LockIcon, label: intl.string(isSelected(1114).t.Ac5fm1) };
       intl = tmp2(1114).intl;
       tmp6 = obj2;
     } else if ("nitro" === badge) {
@@ -99,7 +99,7 @@ export function CollectiblesOptionTile(onSelect) {
   items3 = [children, ];
   const items4 = [tmp.border, ];
   let selectedBorder = null;
-  const PressableHighlight = tmp2(7031).PressableHighlight;
+  const PressableHighlight = tmp2(7032).PressableHighlight;
   if (isSelected) {
     selectedBorder = tmp.selectedBorder;
   }

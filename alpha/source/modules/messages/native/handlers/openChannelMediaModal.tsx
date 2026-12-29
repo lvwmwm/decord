@@ -1,15 +1,15 @@
-// Module ID: 12391
-// Function ID: 12392
+// Module ID: 12467
+// Function ID: 12468
 // Name: openChannelMediaModal
-// Dependencies: [8482, 6333, 5340, 1071, 9308, 12392, 12393, 12437, 9107, 9106, 11, 12438, 2]
+// Dependencies: [8482, 6334, 5340, 1071, 9308, 12468, 12469, 12513, 9107, 9106, 11, 12514, 2]
 // Exports: openChannelMediaModal
 
-// Module 12391 (openChannelMediaModal)
+// Module 12467 (openChannelMediaModal)
 import useMediaViewerSources from "useMediaViewerSources" /* 9107 */;
-import SearchActionCreatorsDefault from "SearchActionCreators" /* 12437 */;
-import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 12438 */;
+import SearchActionCreatorsDefault from "SearchActionCreators" /* 12513 */;
+import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 12514 */;
 import SearchMessageStore from "SearchMessageStore" /* 8482 */;
-import MessageStore_mod from "MessageStore" /* 6333 */;
+import MessageStore_mod from "MessageStore" /* 6334 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import Constants from "Constants" /* 1071 */;
 import SearchConstants from "SearchConstants" /* 9308 */;
@@ -117,18 +117,18 @@ export function openChannelMediaModal(initialIndex, message, messageChannel) {
     items = [];
   } else {
     let substr = reversed.slice(0, findIndexResult);
-    let getMediaViewerSources = tmp(12393).getMediaViewerSources;
-    tmp(12393);
-    const tmpResult5 = tmp(12393);
+    let getMediaViewerSources = tmp(12469).getMediaViewerSources;
+    tmp(12469);
+    const tmpResult5 = tmp(12469);
     items = getMediaViewerSources(tmpResult5.getMedia(channelDetailsSearchContext, substr));
   }
   if (hasMoreAfter) {
     items1 = [];
   } else {
     const substr1 = reversed.slice(findIndexResult + 1);
-    const getMediaViewerSources2 = tmp(12393).getMediaViewerSources;
-    tmp(12393);
-    const tmpResult7 = tmp(12393);
+    const getMediaViewerSources2 = tmp(12469).getMediaViewerSources;
+    tmp(12469);
+    const tmpResult7 = tmp(12469);
     items1 = getMediaViewerSources2(tmpResult7.getMedia(channelDetailsSearchContext, substr1));
   }
   const items2 = [...items1];

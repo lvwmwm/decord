@@ -1,7 +1,7 @@
 // Module ID: 8863
 // Function ID: 8864
 // Name: transformMessageComponents
-// Dependencies: [109, 17, 6338, 8864, 8768, 1258, 2126, 6337, 1114, 8865, 8872, 8873, 8875, 8878, 8879, 6052, 6743, 8880, 8882, 1089, 8628, 6018, 1410, 6345, 8858, 8857, 1384, 1460, 1088, 6889, 6347, 6710, 6363, 8595, 6360, 2]
+// Dependencies: [109, 17, 6339, 8864, 8768, 1258, 2126, 6338, 1114, 8865, 8872, 8873, 8875, 8878, 8879, 6053, 6744, 8880, 8882, 1089, 8628, 6019, 1410, 6346, 8858, 8857, 1384, 1460, 1088, 6890, 6348, 6711, 6364, 8595, 6361, 2]
 // Exports: default, getUnfurledMediaItemType
 
 // Module 8863 (transformMessageComponents)
@@ -9,8 +9,8 @@ import react_native from "react-native" /* 17 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 6018 */;
-import CheckpointConstants from "CheckpointConstants" /* 6338 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 6019 */;
+import CheckpointConstants from "CheckpointConstants" /* 6339 */;
 import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8858 */;
 import InteractionComponentConstants from "InteractionComponentConstants" /* 8864 */;
 import RowGeneratorTypes from "RowGeneratorTypes" /* 8879 */;
@@ -24,8 +24,8 @@ let _require, importDefault;
 let tmp4;
 const intl7 = tmp4(1114);
 const FlagUtils = tmp4(1410);
-const AgeVerificationUtils = tmp4(6052);
-const MediaTypes = tmp4(6345);
+const AgeVerificationUtils = tmp4(6053);
+const MediaTypes = tmp4(6346);
 const sanitizeMediaDimension = tmp4(8857);
 const ExplicitMediaUtils = tmp4(8878);
 function transformToRowGeneratedComponent(message, accessory) {
@@ -89,7 +89,7 @@ function transformToRowGeneratedComponent(message, accessory) {
   function expensive() {
     if (null != found1) {
       if (0 !== found1.length) {
-        const mapped = arr.map(f97542);
+        const mapped = arr.map(f97711);
         const intl = closure_0(message[8]).intl;
         const formatToPlainString = intl.formatToPlainString;
         const obj = { selections: mapped.join(",") };
@@ -153,7 +153,7 @@ function transformToRowGeneratedComponent(message, accessory) {
     const merged2 = Object.assign(accessory);
     tmpResult34 = tmp(tmp2[9]);
     _require = accessory;
-    const f97542 = (arg0) => found1.options[arg0].label;
+    const f97711 = (arg0) => found1.options[arg0].label;
     tmpResult35 = tmp(tmp2[7]);
     obj6 = { expensive, cheap: tmpResult37.getSelectPlaceholder(accessory) };
     getAccessibilityLabelOrCheapFallbackUnsafe2 = tmp(tmp2[20]).getAccessibilityLabelOrCheapFallbackUnsafe;
@@ -383,8 +383,8 @@ function transformToRowGeneratedComponent(message, accessory) {
                 name = intl3.string(tmp(tmp2[8]).t.GnuJ5u);
               }
               num4 = accessory.size;
-              filesize = require("module_6743").filesize;
-              require("module_6743");
+              filesize = require("module_6744").filesize;
+              require("module_6744");
               if (num4 == null) {
                 num4 = 0;
               }
@@ -542,7 +542,7 @@ function transformToRowGeneratedComponent(message, accessory) {
     tmpResult58 = tmp(tmp2[9]);
     tmpResult59 = tmp(tmp2[12]);
     _require = accessory;
-    const f97543 = (label) => label.label;
+    const f97712 = (label) => label.label;
     tmpResult60 = tmp(tmp2[7]);
     obj27 = { expensive, cheap: tmpResult62.getSelectPlaceholder(accessory) };
     getAccessibilityLabelOrCheapFallbackUnsafe = tmp(tmp2[20]).getAccessibilityLabelOrCheapFallbackUnsafe;

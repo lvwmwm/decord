@@ -1,13 +1,13 @@
 // Module ID: 9480
 // Function ID: 9481
 // Name: guild_scheduled_events/GuildScheduledEventModalActionCreators
-// Dependencies: [5, 5255, 9351, 5834, 9481, 2128, 9343, 9501, 2]
+// Dependencies: [5, 5255, 9351, 5835, 9481, 2128, 9343, 9501, 2]
 // Exports: openEndEventModal, transitionToEventDetailsFromInvite
 
 // Module 9480 (guild_scheduled_events/GuildScheduledEventModalActionCreators)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5255 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import GuildEventModalConstants from "GuildEventModalConstants" /* 9351 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

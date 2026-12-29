@@ -1,14 +1,14 @@
-// Module ID: 16094
-// Function ID: 16095
+// Module ID: 16146
+// Function ID: 16147
 // Name: VoiceChannelAnimationStateStore
-// Dependencies: [32, 5767, 5590, 504, 572, 2]
+// Dependencies: [32, 5768, 5591, 504, 572, 2]
 
-// Module 16094 (VoiceChannelAnimationStateStore)
+// Module 16146 (VoiceChannelAnimationStateStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -30,7 +30,7 @@ function updateChannelAnimationState(arg0, arg1) {
   let constants;
   let flag;
   let obj;
-  const f113321 = () => {
+  const f113592 = () => {
     if (null != closure_2_4[closure_0]) {
       const obj = { style: constants.GENTLE_AMBIENT };
       const merged = Object.assign(tmp2);
@@ -59,7 +59,7 @@ function updateChannelAnimationState(arg0, arg1) {
         delete closure_5[arg0];
       }
       const _setTimeout2 = setTimeout;
-      closure_5[arg0] = setTimeout(f113321, 2000);
+      closure_5[arg0] = setTimeout(f113592, 2000);
       flag = true;
     }
     return flag;
@@ -75,7 +75,7 @@ function updateChannelAnimationState(arg0, arg1) {
         delete closure_5[arg0];
       }
       const _setTimeout = setTimeout;
-      closure_5[arg0] = setTimeout(f113321, 2000);
+      closure_5[arg0] = setTimeout(f113592, 2000);
       flag = true;
     }
   }

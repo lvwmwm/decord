@@ -1,10 +1,10 @@
-// Module ID: 13065
-// Function ID: 13066
+// Module ID: 13137
+// Function ID: 13138
 // Name: AppealIngestionCollectSignal
-// Dependencies: [19, 17, 8216, 21, 5398, 575, 5432, 8423, 8215, 13050, 572, 5834, 13066, 2128, 1114, 13055, 5925, 2]
+// Dependencies: [19, 17, 8216, 21, 5398, 575, 5432, 8423, 8215, 13122, 572, 5835, 13138, 2128, 1114, 13127, 5926, 2]
 // Exports: default
 
-// Module 13065 (AppealIngestionCollectSignal)
+// Module 13137 (AppealIngestionCollectSignal)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
@@ -27,7 +27,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp;
-const ActionSheetActionCreatorsDefault = tmp(5834);
+const ActionSheetActionCreatorsDefault = tmp(5835);
 function AppealSignalRadioRow(signal) {
   let Label;
   let accessibilityRole;
@@ -103,20 +103,20 @@ export default function AppealIngestionCollectSignal(isDsaEligible) {
           }
       };
       const tmpResult = ActionSheetActionCreatorsDefault;
-      tmpResult.openLazy(asyncRequire(13066, tmp2.paths), "AppealIngestionFreeTextAppealReasonActionSheet", obj3);
+      tmpResult.openLazy(asyncRequire(13138, tmp2.paths), "AppealIngestionFreeTextAppealReasonActionSheet", obj3);
     }
   }
   let tmp = closure_8();
   const formRow = tmp;
-  let obj = isDsaEligible(13050);
+  let obj = isDsaEligible(13122);
   dependencyMap = obj.useSafetyHubAppealSignal();
   const intl = isDsaEligible(1114).intl;
   const stringResult = intl.string(isDsaEligible(1114).t["C5q+pW"]);
   const intl2 = isDsaEligible(1114).intl;
   let obj2 = { children: items };
   const stringResult1 = intl2.string(isDsaEligible(1114).t.VEcRhw);
-  const AppealIngestionModalScreen = isDsaEligible(13055).AppealIngestionModalScreen;
-  items = [closure_6(isDsaEligible(13055).AppealIngestionModalHeader, { headerText: stringResult, subHeaderText: stringResult1 }), ];
+  const AppealIngestionModalScreen = isDsaEligible(13127).AppealIngestionModalScreen;
+  items = [closure_6(isDsaEligible(13127).AppealIngestionModalHeader, { headerText: stringResult, subHeaderText: stringResult1 }), ];
   let obj3 = { style: tmp.container, children: closure_7(Form, obj4) };
   obj4 = { style: tmp.form, children: items1 };
   Form = isDsaEligible(8423).Form;
@@ -132,7 +132,7 @@ export default function AppealIngestionCollectSignal(isDsaEligible) {
   items1 = [closure_6(FormSection, obj5), ];
   const obj6 = { style: tmp.disclaimer, children: closure_6(Text, obj7) };
   obj7 = { variant: "body-sm/normal", children: intl3.format(isDsaEligible(1114).t["8k9GCW"], {}) };
-  Text = isDsaEligible(5925).Text;
+  Text = isDsaEligible(5926).Text;
   intl3 = isDsaEligible(1114).intl;
   items1[1] = closure_6(handleAppealSignalSelect, obj6);
   items[1] = closure_6(handleAppealSignalSelect, obj3);

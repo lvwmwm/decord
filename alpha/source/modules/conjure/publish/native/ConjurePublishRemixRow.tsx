@@ -1,15 +1,15 @@
-// Module ID: 19589
-// Function ID: 19590
+// Module ID: 19621
+// Function ID: 19622
 // Name: ConjurePublishRemixRow
-// Dependencies: [19, 21, 7113, 7879, 1114, 4499, 2]
+// Dependencies: [19, 21, 7114, 7880, 1114, 4499, 2]
 // Exports: default
 
-// Module 19589 (ConjurePublishRemixRow)
+// Module 19621 (ConjurePublishRemixRow)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import TableRowGroup2 from "TableRowGroup" /* 7113 */;
-import TableSwitchRow2 from "TableSwitchRow" /* 7879 */;
+import TableRowGroup2 from "TableRowGroup" /* 7114 */;
+import TableSwitchRow2 from "TableSwitchRow" /* 7880 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

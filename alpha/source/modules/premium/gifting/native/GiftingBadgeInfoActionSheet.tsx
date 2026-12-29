@@ -1,7 +1,7 @@
 // Module ID: 10703
 // Function ID: 10704
 // Name: GiftingBadgeInfoActionSheet
-// Dependencies: [19, 17, 5399, 9098, 1071, 21, 5398, 575, 1637, 504, 8983, 1259, 7818, 5925, 1114, 3031, 10704, 10705, 2]
+// Dependencies: [19, 17, 5399, 9098, 1071, 21, 5398, 575, 1637, 504, 8983, 1259, 7819, 5926, 1114, 3031, 10704, 10705, 2]
 // Exports: default
 
 // Module 10703 (GiftingBadgeInfoActionSheet)
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _modDef3031 from "module_3031" /* 3031 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 9098 */;
 import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10704 */;
 import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10705 */;
@@ -139,7 +139,7 @@ export default function GiftingBadgeInfoActionSheet() {
         const tmp13 = React4;
         if (tmp13Result) {
           const obj6 = { variant: "body-md/normal", color: "text-subtle", children: intl.formatToPlainString(_modDef3031.qvx9E4, obj7) };
-          const Text = tmp8(5925).Text;
+          const Text = tmp8(5926).Text;
           intl = tmp8(1114).intl;
           obj7 = { count: tmp4 };
           tmp13Result = tmp13(Text, obj6);

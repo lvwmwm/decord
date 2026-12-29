@@ -1,12 +1,12 @@
-// Module ID: 12777
-// Function ID: 12778
+// Module ID: 12853
+// Function ID: 12854
 // Name: gameOrganizationAccountLinkStatus
-// Dependencies: [2174, 7774, 7839, 504, 2]
+// Dependencies: [2174, 7775, 7840, 504, 2]
 // Exports: useGameOrganizationAccountLinkStatus
 
-// Module 12777 (gameOrganizationAccountLinkStatus)
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7774 */;
-import useAuthorizationApp from "useAuthorizationApp" /* 7839 */;
+// Module 12853 (gameOrganizationAccountLinkStatus)
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7775 */;
+import useAuthorizationApp from "useAuthorizationApp" /* 7840 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import size from "module_2" /* 2 */;
 

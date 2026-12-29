@@ -1,11 +1,11 @@
-// Module ID: 7599
-// Function ID: 7600
+// Module ID: 7600
+// Function ID: 7601
 // Name: useFastestListSections
-// Dependencies: [19, 6884, 7600, 7601, 2]
+// Dependencies: [19, 6885, 7601, 7602, 2]
 // Exports: default
 
-// Module 7599 (useFastestListSections)
-import FastestListItemTypeDefault from "FastestListItemType" /* 7600 */;
+// Module 7600 (useFastestListSections)
+import FastestListItemTypeDefault from "FastestListItemType" /* 7601 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

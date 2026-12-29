@@ -1,20 +1,20 @@
-// Module ID: 6011
-// Function ID: 6012
+// Module ID: 6012
+// Function ID: 6013
 // Name: StreamPermissionUtils
-// Dependencies: [5588, 5253, 5329, 5262, 5330, 5590, 1071, 6012, 6013, 6051, 6068, 504, 2]
+// Dependencies: [5589, 5253, 5329, 5262, 5330, 5591, 1071, 6013, 6014, 6052, 6069, 504, 2]
 // Exports: getStreamEligibleChannels, useCanWatchStream
 
-// Module 6011 (StreamPermissionUtils)
+// Module 6012 (StreamPermissionUtils)
 import Constants from "Constants" /* 1071 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
-import canJoinVoiceChannelDefault from "canJoinVoiceChannel" /* 6012 */;
-import ChannelUtils from "ChannelUtils" /* 6013 */;
-import shouldAgeVerifyForAgeGate from "shouldAgeVerifyForAgeGate" /* 6051 */;
-import GameConsoleStore from "GameConsoleStore" /* 5588 */;
+import canJoinVoiceChannelDefault from "canJoinVoiceChannel" /* 6013 */;
+import ChannelUtils from "ChannelUtils" /* 6014 */;
+import shouldAgeVerifyForAgeGate from "shouldAgeVerifyForAgeGate" /* 6052 */;
+import GameConsoleStore from "GameConsoleStore" /* 5589 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -74,7 +74,7 @@ function canWatchStream(basicChannel1, VoiceStateStore, GuildStore, PermissionSt
     let result = obj2.shouldAgeVerifyForAgeGate();
     const tmp11 = require;
     if (result) {
-      const tmp11Result = tmp11(6068);
+      const tmp11Result = tmp11(6069);
       result = tmp11Result.shouldShowAgeGateForChannelId(basicChannel1.id);
     }
     if (tmp10) {

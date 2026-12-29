@@ -1,9 +1,9 @@
-// Module ID: 6241
-// Function ID: 6242
+// Module ID: 6242
+// Function ID: 6243
 // Name: GuildVerificationStore
 // Dependencies: [5268, 5311, 5305, 5262, 1392, 1071, 5317, 1410, 572, 11, 504, 2]
 
-// Module 6241 (GuildVerificationStore)
+// Module 6242 (GuildVerificationStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

@@ -1,12 +1,12 @@
-// Module ID: 12438
-// Function ID: 12439
+// Module ID: 12514
+// Function ID: 12515
 // Name: SearchTabsFetchManager
-// Dependencies: [109, 9308, 1071, 12439, 12440, 2]
+// Dependencies: [109, 9308, 1071, 12515, 12516, 2]
 
-// Module 12438 (SearchTabsFetchManager)
+// Module 12514 (SearchTabsFetchManager)
 import Constants from "Constants" /* 1071 */;
-import AbstractSearchFetchManager2 from "AbstractSearchFetchManager" /* 12439 */;
-import SearchFetcher from "SearchFetcher" /* 12440 */;
+import AbstractSearchFetchManager2 from "AbstractSearchFetchManager" /* 12515 */;
+import SearchFetcher from "SearchFetcher" /* 12516 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import SearchConstants from "SearchConstants" /* 9308 */;
 import size from "module_2" /* 2 */;

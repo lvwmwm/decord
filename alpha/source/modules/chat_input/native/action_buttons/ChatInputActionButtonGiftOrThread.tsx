@@ -1,16 +1,16 @@
-// Module ID: 13705
-// Function ID: 13706
+// Module ID: 13773
+// Function ID: 13774
 // Name: ChatInputActionButtonGiftOrThread
-// Dependencies: [19, 17, 13460, 21, 5398, 13706, 13699, 1114, 13697, 13708, 5916, 575, 5431, 2]
+// Dependencies: [19, 17, 13530, 21, 5398, 13774, 13767, 1114, 13765, 13776, 5917, 575, 5431, 2]
 
-// Module 13705 (ChatInputActionButtonGiftOrThread)
+// Module 13773 (ChatInputActionButtonGiftOrThread)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5916 */;
-import ChatInputConstants from "ChatInputConstants" /* 13460 */;
-import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13699 */;
-import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13706 */;
+import useToken from "useToken" /* 5917 */;
+import ChatInputConstants from "ChatInputConstants" /* 13530 */;
+import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13767 */;
+import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13774 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -33,7 +33,7 @@ function renderChatInputActionButtonGiftAndThread(arg0, styleButton, state, clea
       accessible,
       accessibilityLabel: intl.string(onPress(1114).t["4WNcpu"]),
       disabled: !canStartThreads,
-      IconComponent: onPress(13697).ThreadPlusIcon,
+      IconComponent: onPress(13765).ThreadPlusIcon,
       onPress(arg0) {
           return onPress(arg0, ChatInputActionType.THREAD);
         },
@@ -44,7 +44,7 @@ function renderChatInputActionButtonGiftAndThread(arg0, styleButton, state, clea
     tmpResult = tmp(tmp2Result, obj2);
   } else {
     const obj3 = { accessible, channel, onPress, style: styleButtonWrapper, styleButton };
-    tmpResult = tmp(tmp2(13708), obj3);
+    tmpResult = tmp(tmp2(13776), obj3);
   }
   return <tmp4 key={arg0} cleanup={arg3} state={arg2}>{tmpResult}</tmp4>;
 }

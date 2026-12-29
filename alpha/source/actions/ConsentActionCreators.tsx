@@ -1,14 +1,14 @@
-// Module ID: 17381
-// Function ID: 17382
+// Module ID: 17429
+// Function ID: 17430
 // Name: ConsentActionCreators
-// Dependencies: [6076, 1392, 1071, 572, 1114, 1289, 2]
+// Dependencies: [6077, 1392, 1071, 572, 1114, 1289, 2]
 // Exports: fetchConsents, setConsents
 
-// Module 17381 (ConsentActionCreators)
+// Module 17429 (ConsentActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
-import ConsentStore from "ConsentStore" /* 6076 */;
+import ConsentStore from "ConsentStore" /* 6077 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 

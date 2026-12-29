@@ -1,10 +1,10 @@
-// Module ID: 15305
-// Function ID: 15306
+// Module ID: 15359
+// Function ID: 15360
 // Name: UserProfileCosmeticSheetKeys
 // Dependencies: [2]
 // Exports: isCosmeticSheetWithProfilePreview
 
-// Module 15305 (UserProfileCosmeticSheetKeys)
+// Module 15359 (UserProfileCosmeticSheetKeys)
 import size from "module_2" /* 2 */;
 
 const items = ["EditAvatarDecorationActionSheetV2"];

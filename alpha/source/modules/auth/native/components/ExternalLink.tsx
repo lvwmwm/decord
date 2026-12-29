@@ -1,10 +1,10 @@
-// Module ID: 18727
-// Function ID: 18728
+// Module ID: 18741
+// Function ID: 18742
 // Name: ExternalLink
-// Dependencies: [19, 17, 21, 5398, 575, 7490, 1509, 7514, 1114, 5925, 6257, 5939, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 7491, 1509, 7515, 1114, 5926, 6258, 5940, 2]
 // Exports: default
 
-// Module 18727 (ExternalLink)
+// Module 18741 (ExternalLink)
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

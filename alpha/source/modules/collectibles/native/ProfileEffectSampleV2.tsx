@@ -1,13 +1,13 @@
 // Module ID: 9021
 // Function ID: 9022
 // Name: ProfileEffectSampleV2
-// Dependencies: [17, 9020, 21, 5398, 575, 6121, 9022, 9023, 2]
+// Dependencies: [17, 9020, 21, 5398, 575, 6122, 9022, 9023, 2]
 // Exports: default
 
 // Module 9021 (ProfileEffectSampleV2)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 9020 */;
 import _modDef9022 from "module_9022" /* 9022 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,7 +1,7 @@
 // Module ID: 9472
 // Function ID: 9473
 // Name: GuildScheduledEventHeaderUtils
-// Dependencies: [6036, 5255, 9343, 575, 9473, 1114, 8442, 9474, 2]
+// Dependencies: [6037, 5255, 9343, 575, 9473, 1114, 8442, 9474, 2]
 // Exports: getGuildScheduledEventHeaderProps
 
 // Module 9472 (GuildScheduledEventHeaderUtils)
@@ -10,7 +10,7 @@ import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 525
 import ScheduleUtils from "ScheduleUtils" /* 9343 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9473 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 9474 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6036 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6037 */;
 import size from "module_2" /* 2 */;
 
 let c3;

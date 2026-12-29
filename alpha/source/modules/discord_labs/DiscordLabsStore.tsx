@@ -1,20 +1,20 @@
-// Module ID: 16110
-// Function ID: 16111
+// Module ID: 16160
+// Function ID: 16161
 // Name: DiscordLabsStore
-// Dependencies: [1392, 559, 1415, 16111, 504, 572, 2]
+// Dependencies: [1392, 559, 1415, 16161, 504, 572, 2]
 
-// Module 16110 (DiscordLabsStore)
+// Module 16160 (DiscordLabsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import isEqualDefault from "isEqual" /* 1415 */;
-import DiscordLabsDefinitions from "DiscordLabsDefinitions" /* 16111 */;
+import DiscordLabsDefinitions from "DiscordLabsDefinitions" /* 16161 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 let closure_12, closure_13;
 
-const f137341 = (item) => {
+const f137661 = (item) => {
   let tmp;
   let tmp2;
   [tmp, tmp2] = item;
@@ -177,7 +177,7 @@ let obj2 = {
         [tmp] = item;
         return tmp !== labId;
       }));
-      const f113367 = (arg0) => {
+      const f113633 = (arg0) => {
         currentUser = currentUser.getCurrentUser();
         let enabled;
         if (currentUser != null) {
@@ -195,7 +195,7 @@ let obj2 = {
       const found = keys.filter((item) => {
         let tmp2 = null == closure_12[item];
         if (tmp2) {
-          tmp2 = f113368(item);
+          tmp2 = f113634(item);
         }
         return tmp2;
       });
@@ -241,10 +241,10 @@ let obj2 = {
       labs = {};
     }
     const entries1 = entries(labs);
-    const fromEntriesResult = fromEntries(entries1.map(f137341));
+    const fromEntriesResult = fromEntries(entries1.map(f137661));
     let tmp3 = null == c14 || !isEqualDefault(fromEntriesResult, c14);
     c14 = fromEntriesResult;
-    const f113367 = (arg0) => {
+    const f113633 = (arg0) => {
       currentUser = currentUser.getCurrentUser();
       let enabled;
       if (currentUser != null) {
@@ -261,7 +261,7 @@ let obj2 = {
     const found = keys.filter((item) => {
       let tmp2 = null == closure_12[item];
       if (tmp2) {
-        tmp2 = f113368(item);
+        tmp2 = f113634(item);
       }
       return tmp2;
     });
@@ -287,15 +287,15 @@ let obj2 = {
       labs = {};
     }
     const entries1 = entries(labs);
-    const fromEntriesResult = fromEntries(entries1.map(f137341));
+    const fromEntriesResult = fromEntries(entries1.map(f137661));
     let tmp3 = null == c14 || !isEqualDefault(fromEntriesResult, c14);
     c14 = fromEntriesResult;
-    const f113368 = () => true;
+    const f113634 = () => true;
     const keys = Object.keys(closure_13);
     const found = keys.filter((item) => {
       let tmp2 = null == closure_12[item];
       if (tmp2) {
-        tmp2 = f113368(item);
+        tmp2 = f113634(item);
       }
       return tmp2;
     });

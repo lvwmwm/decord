@@ -1,11 +1,11 @@
 // Module ID: 9332
 // Function ID: 9333
 // Name: ServerChannelsAbstractUI
-// Dependencies: [19, 21, 9333, 9334, 9335, 7122, 6121, 2]
+// Dependencies: [19, 21, 9333, 9334, 9335, 7123, 6122, 2]
 
 // Module 9332 (ServerChannelsAbstractUI)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7122 */;
+import react_native from "react-native" /* 7123 */;
 import _modDef9333 from "module_9333" /* 9333 */;
 import _modDef9334 from "module_9334" /* 9334 */;
 import _modDef9335 from "module_9335" /* 9335 */;

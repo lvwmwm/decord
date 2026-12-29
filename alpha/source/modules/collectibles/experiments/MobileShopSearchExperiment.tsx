@@ -1,10 +1,10 @@
-// Module ID: 18555
-// Function ID: 18556
+// Module ID: 18569
+// Function ID: 18570
 // Name: MobileShopSearchExperiment
 // Dependencies: [1456, 2]
 // Exports: useIsMobileShopSearchEnabled
 
-// Module 18555 (MobileShopSearchExperiment)
+// Module 18569 (MobileShopSearchExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

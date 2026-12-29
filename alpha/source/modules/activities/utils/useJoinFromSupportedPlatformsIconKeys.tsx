@@ -1,10 +1,10 @@
-// Module ID: 15385
-// Function ID: 15386
+// Module ID: 15439
+// Function ID: 15440
 // Name: useJoinFromSupportedPlatformsIconKeys
 // Dependencies: [19, 8113, 2]
 // Exports: useJoinFromSupportedPlatformsIconKeys
 
-// Module 15385 (useJoinFromSupportedPlatformsIconKeys)
+// Module 15439 (useJoinFromSupportedPlatformsIconKeys)
 import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8113 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

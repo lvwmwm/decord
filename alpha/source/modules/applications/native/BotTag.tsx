@@ -1,7 +1,7 @@
 // Module ID: 9498
 // Function ID: 9499
 // Name: BotTag
-// Dependencies: [19, 17, 1368, 21, 5398, 575, 1114, 9499, 5925, 2]
+// Dependencies: [19, 17, 1368, 21, 5398, 575, 1114, 9499, 5926, 2]
 
 // Module 9498 (BotTag)
 import react_native from "react-native" /* 17 */;
@@ -105,7 +105,7 @@ class BotTag {
     items = [tmp2.tag, tmp11, style, prop];
     items1 = [tmp7Result, ];
     let str3 = "body-xs/semibold";
-    const Text = tmp17(5925).Text;
+    const Text = tmp17(5926).Text;
     const tmp24 = metroRequire;
     const tmp25 = View;
     const tmp26 = hasOwnProperty;

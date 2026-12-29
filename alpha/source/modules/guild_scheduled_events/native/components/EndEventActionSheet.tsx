@@ -1,7 +1,7 @@
 // Module ID: 9501
 // Function ID: 9502
 // Name: EndEventActionSheet
-// Dependencies: [19, 17, 5255, 1071, 21, 5398, 575, 9340, 5834, 9502, 15090, 1189, 1114, 5925, 5939, 9355, 2]
+// Dependencies: [19, 17, 5255, 1071, 21, 5398, 575, 9340, 5835, 9502, 15145, 1189, 1114, 5926, 5940, 9355, 2]
 // Exports: default
 
 // Module 9501 (EndEventActionSheet)
@@ -9,7 +9,7 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5255 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9355 */;
 import CallsUtils from "CallsUtils" /* 9502 */;
 import react from "react" /* 19 */;
@@ -55,18 +55,18 @@ export default function EndEventActionSheet(channel) {
     }
     let obj2 = { children: closure_6(View, obj3) };
     obj3 = { style: tmp.container, children: items };
-    const tmp7 = activeEvent(15090);
+    const tmp7 = activeEvent(15145);
     const obj4 = { style: tmp.title, accessibilityRole: "header", children: intl.string(channel(1114).t["4Ao8LC"]) };
     const LegacyText = tmp2(1189).LegacyText;
     intl = tmp2(1114).intl;
     items = [closure_5(LegacyText, obj4), , , ];
     const obj5 = { style: tmp.subtitle, variant: "body-md/medium", color: "text-default", children: intl2.string(channel(1114).t["0I0B8f"]) };
-    const Text = tmp2(5925).Text;
+    const Text = tmp2(5926).Text;
     intl2 = tmp2(1114).intl;
     items[1] = closure_5(Text, obj5);
     const obj6 = { style: tmp.cancelButtonContainer, children: closure_5(Button, obj7) };
     obj7 = { text: intl3.string(channel(1114).t.P60OAX), grow: true, onPress: handleClose };
-    Button = tmp2(5939).Button;
+    Button = tmp2(5940).Button;
     intl3 = tmp2(1114).intl;
     items[2] = closure_5(View, obj6);
     const obj8 = { style: tmp.confirmButtonContainer, children: closure_5(Button2, obj9) };
@@ -85,7 +85,7 @@ export default function EndEventActionSheet(channel) {
           }
         }
     };
-    Button2 = tmp2(5939).Button;
+    Button2 = tmp2(5940).Button;
     intl4 = tmp2(1114).intl;
     items[3] = closure_5(View, obj8);
     return closure_5(tmp7, obj2);

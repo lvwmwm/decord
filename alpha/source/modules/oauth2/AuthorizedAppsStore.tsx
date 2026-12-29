@@ -1,23 +1,23 @@
-// Module ID: 7774
-// Function ID: 7775
+// Module ID: 7775
+// Function ID: 7776
 // Name: AuthorizedAppsStore
-// Dependencies: [32, 5250, 7775, 6333, 1258, 504, 572, 2]
+// Dependencies: [32, 5250, 7776, 6334, 1258, 504, 572, 2]
 
-// Module 7774 (AuthorizedAppsStore)
+// Module 7775 (AuthorizedAppsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import ConnectedAppsStore from "ConnectedAppsStore" /* 7775 */;
-import MessageStore from "MessageStore" /* 6333 */;
+import ConnectedAppsStore from "ConnectedAppsStore" /* 7776 */;
+import MessageStore from "MessageStore" /* 6334 */;
 import size from "module_2" /* 2 */;
 
-const f95184 = (application) => null == application.application.parent_id;
+const f95339 = (application) => null == application.application.parent_id;
 function recomputeFromAppTokens() {
   const items = [...map.values()];
   closure_8 = items;
-  closure_9 = items.filter(f95184);
+  closure_9 = items.filter(f95339);
 }
 function updateFetchStates(FETCHED, applicationIds) {
   if (null == applicationIds) {
@@ -153,7 +153,7 @@ const obj2 = {
     const result = map.set(application.id, obj);
     const items = [...map.values()];
     closure_8 = items;
-    closure_9 = items.filter(f95184);
+    closure_9 = items.filter(f95339);
   },
   OAUTH2_TOKEN_DELETE: function handleOAuth2TokenDelete(id) {
     id = id.id;
@@ -164,7 +164,7 @@ const obj2 = {
         const items = [];
         HermesBuiltin.arraySpread(items, map.values(), 0);
         closure_8 = items;
-        closure_9 = items.filter(f95184);
+        closure_9 = items.filter(f95339);
       }
     }
     return false;

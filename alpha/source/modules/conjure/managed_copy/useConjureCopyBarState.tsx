@@ -1,10 +1,10 @@
-// Module ID: 19653
-// Function ID: 19654
+// Module ID: 19685
+// Function ID: 19686
 // Name: useConjureCopyBarState
 // Dependencies: [32, 19, 8049, 1114, 4499, 504, 11138, 8067, 2]
 // Exports: default
 
-// Module 19653 (useConjureCopyBarState)
+// Module 19685 (useConjureCopyBarState)
 import intl16 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 8067 */;

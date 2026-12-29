@@ -1,9 +1,9 @@
-// Module ID: 6874
-// Function ID: 6875
+// Module ID: 6875
+// Function ID: 6876
 // Name: ExpressionSourceRecord
 // Dependencies: [5, 1412, 1071, 1289, 1419, 5265, 5271, 2]
 
-// Module 6874 (ExpressionSourceRecord)
+// Module 6875 (ExpressionSourceRecord)
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import SetUtils from "SetUtils" /* 5265 */;

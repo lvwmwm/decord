@@ -1,10 +1,10 @@
-// Module ID: 7138
-// Function ID: 7139
+// Module ID: 7139
+// Function ID: 7140
 // Name: ErrorText
-// Dependencies: [19, 21, 5532, 5405, 5924, 7139, 5925, 2]
+// Dependencies: [19, 21, 5532, 5405, 5925, 7140, 5926, 2]
 // Exports: ErrorText
 
-// Module 7138 (ErrorText)
+// Module 7139 (ErrorText)
 import shared from "shared" /* 5405 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -31,7 +31,7 @@ export function ErrorText(children) {
     }
   }, items);
   const obj2 = { direction: "horizontal", spacing: 4, align: "flex-start", style, children: items1 };
-  const Stack = nodeText(5924).Stack;
-  items1 = [closure_3(nodeText(7139).CircleErrorIcon, { size: "xs", color: "text-feedback-critical" }), closure_3(nodeText(5925).Text, { variant: "body-xs/medium", color: "text-feedback-critical", children })];
+  const Stack = nodeText(5925).Stack;
+  items1 = [closure_3(nodeText(7140).CircleErrorIcon, { size: "xs", color: "text-feedback-critical" }), closure_3(nodeText(5926).Text, { variant: "body-xs/medium", color: "text-feedback-critical", children })];
   return closure_4(Stack, obj2);
 }

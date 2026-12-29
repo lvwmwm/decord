@@ -1,10 +1,10 @@
-// Module ID: 19602
-// Function ID: 19603
+// Module ID: 19634
+// Function ID: 19635
 // Name: useConjureAuthorizePreviewWidget
-// Dependencies: [5, 32, 19, 7986, 15481, 15480, 2]
+// Dependencies: [5, 32, 19, 7987, 15535, 15534, 2]
 // Exports: default
 
-// Module 19602 (useConjureAuthorizePreviewWidget)
+// Module 19634 (useConjureAuthorizePreviewWidget)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

@@ -1,13 +1,13 @@
-// Module ID: 16318
-// Function ID: 16319
+// Module ID: 16368
+// Function ID: 16369
 // Name: useUserProfileVoiceActivity
-// Dependencies: [5786, 5590, 9571, 10833, 504, 2]
+// Dependencies: [5787, 5591, 9571, 10833, 504, 2]
 // Exports: default, isUserProfileVoiceActivityForChannel
 
-// Module 16318 (useUserProfileVoiceActivity)
+// Module 16368 (useUserProfileVoiceActivity)
 import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9571 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/hooks/useUserProfileVoiceActivity.tsx");

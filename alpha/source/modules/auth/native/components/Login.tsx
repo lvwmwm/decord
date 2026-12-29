@@ -1,21 +1,21 @@
-// Module ID: 7488
-// Function ID: 7489
+// Module ID: 7489
+// Function ID: 7490
 // Name: Login
-// Dependencies: [5, 32, 19, 17, 7489, 502, 1071, 21, 5398, 7031, 5925, 5833, 1114, 1383, 6763, 7490, 1509, 504, 1512, 6074, 7492, 5847, 7493, 7494, 7495, 6078, 7496, 7500, 7501, 7503, 7497, 5939, 7504, 1634, 7506, 7508, 7135, 7512, 5924, 7516, 7487, 2]
+// Dependencies: [5, 32, 19, 17, 7490, 502, 1071, 21, 5398, 7032, 5926, 5834, 1114, 1383, 6764, 7491, 1509, 504, 1512, 6075, 7493, 5848, 7494, 7495, 7496, 6079, 7497, 7501, 7502, 7504, 7498, 5940, 7505, 1634, 7507, 7509, 7136, 7513, 5925, 7517, 7488, 2]
 // Exports: default
 
-// Module 7488 (Login)
+// Module 7489 (Login)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl10 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import Pressables from "Pressables" /* 7031 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import Pressables from "Pressables" /* 7032 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import PhoneStore from "PhoneStore" /* 7489 */;
+import PhoneStore from "PhoneStore" /* 7490 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -319,7 +319,7 @@ export default function Login(isMultiAccount) {
               authenticationErrorsFromV6OrEarlierAPIError = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {

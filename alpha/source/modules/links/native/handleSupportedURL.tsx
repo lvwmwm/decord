@@ -1,27 +1,27 @@
-// Module ID: 6185
-// Function ID: 6186
+// Module ID: 6186
+// Function ID: 6187
 // Name: handleSupportedURL
-// Dependencies: [109, 5, 5978, 6036, 5979, 6186, 10561, 502, 1071, 5256, 5983, 6747, 12848, 8520, 6151, 15685, 8661, 3, 14128, 5973, 5544, 15686, 5977, 8444, 14424, 14400, 9715, 12757, 2027, 12281, 1259, 12283, 7903, 12556, 10754, 10627, 10628, 6794, 7861, 13082, 15692, 14161, 8075, 2128, 12893, 12892, 15694, 15696, 1634, 6754, 15705, 6113, 15707, 5262, 9207, 9355, 9480, 9809, 12522, 14917, 5543, 6043, 1100, 572, 7857, 15710, 15711, 15712, 1384, 9448, 15798, 15813, 1383, 5833, 15822, 10927, 13072, 15839, 6156, 15840, 8524, 9550, 15931, 9938, 6276, 9929, 15012, 6277, 10678, 15932, 6258, 10111, 15933, 9610, 9605, 11270, 5790, 15531, 15529, 6145, 2]
+// Dependencies: [109, 5, 5979, 6037, 5980, 6187, 10561, 502, 1071, 5256, 5984, 6748, 12925, 8520, 6152, 15737, 8661, 3, 14196, 5974, 5544, 15738, 5978, 8444, 14488, 14464, 9715, 12833, 2027, 12359, 1259, 12361, 7904, 12632, 10754, 10627, 10628, 6795, 7862, 13154, 15744, 14229, 8075, 2128, 12965, 12964, 15746, 15748, 1634, 6755, 15757, 6114, 15759, 5262, 9207, 9355, 9480, 9809, 12598, 14976, 5543, 6044, 1100, 572, 7858, 15762, 15763, 15764, 1384, 9448, 15850, 15865, 1383, 5834, 15874, 10927, 13144, 15891, 6157, 15892, 8524, 9550, 15983, 9938, 6277, 9929, 12212, 6278, 10678, 15984, 6259, 10111, 15985, 9610, 9605, 11269, 5791, 15583, 15581, 6146, 2]
 // Exports: default
 
-// Module 6185 (handleSupportedURL)
+// Module 6186 (handleSupportedURL)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5790 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5978 */;
-import Constants2 from "Constants" /* 5983 */;
-import PaymentConstants from "PaymentConstants" /* 6151 */;
-import PremiumPlanPurchasedStore from "PremiumPlanPurchasedStore" /* 6186 */;
-import BoostingActionCreators from "BoostingActionCreators" /* 6258 */;
-import QuestContent from "QuestContent" /* 6276 */;
-import AdPlacement from "AdPlacement" /* 6277 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6747 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5791 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5979 */;
+import Constants2 from "Constants" /* 5984 */;
+import PaymentConstants from "PaymentConstants" /* 6152 */;
+import PremiumPlanPurchasedStore from "PremiumPlanPurchasedStore" /* 6187 */;
+import BoostingActionCreators from "BoostingActionCreators" /* 6259 */;
+import QuestContent from "QuestContent" /* 6277 */;
+import AdPlacement from "AdPlacement" /* 6278 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6748 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import openUserSettings from "openUserSettings" /* 8444 */;
 import FamilyCenterConstants from "FamilyCenterConstants" /* 8520 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8524 */;
@@ -35,19 +35,19 @@ import QuestUtils from "QuestUtils" /* 9929 */;
 import AnalyticsActions from "AnalyticsActions" /* 9938 */;
 import closeVoicePanelsDefault from "closeVoicePanels" /* 10111 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10927 */;
-import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12757 */;
-import Constants3 from "Constants" /* 12848 */;
-import ApplicationUtils from "ApplicationUtils" /* 12892 */;
-import BountyActionCreators from "BountyActionCreators" /* 15012 */;
-import openConjureProjectLinkSheetDefault from "openConjureProjectLinkSheet" /* 15531 */;
-import ShareScreenConstants from "ShareScreenConstants" /* 15685 */;
-import MidjourneyOnboardingUtils from "MidjourneyOnboardingUtils" /* 15692 */;
-import GuildSettingsPickerActionCreators from "GuildSettingsPickerActionCreators" /* 15813 */;
-import AgeKeyReturnHandler from "AgeKeyReturnHandler" /* 15931 */;
+import BountyActionCreators from "BountyActionCreators" /* 12212 */;
+import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12833 */;
+import Constants3 from "Constants" /* 12925 */;
+import ApplicationUtils from "ApplicationUtils" /* 12964 */;
+import openConjureProjectLinkSheetDefault from "openConjureProjectLinkSheet" /* 15583 */;
+import ShareScreenConstants from "ShareScreenConstants" /* 15737 */;
+import MidjourneyOnboardingUtils from "MidjourneyOnboardingUtils" /* 15744 */;
+import GuildSettingsPickerActionCreators from "GuildSettingsPickerActionCreators" /* 15865 */;
+import AgeKeyReturnHandler from "AgeKeyReturnHandler" /* 15983 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6036 */;
-import NewUserStore from "NewUserStore" /* 5979 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6037 */;
+import NewUserStore from "NewUserStore" /* 5980 */;
 import PremiumNitroNavigationStore from "PremiumNitroNavigationStore" /* 10561 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
@@ -63,9 +63,9 @@ let closure_18;
 let map1;
 let tmp;
 let tmp3;
-const authorizeCallbackDefault = tmp(12893);
-const FamilyCenterNativeUtils = tmp3(13082);
-const CreateGuildModalActionCreatorsDefault = tmp(14161);
+const authorizeCallbackDefault = tmp(12965);
+const FamilyCenterNativeUtils = tmp3(13154);
+const CreateGuildModalActionCreatorsDefault = tmp(14229);
 let closure_4 = ["code", "state"];
 PostConnectionCallbackStore.addPostConnectionCallback;
 let closure_10 = PremiumPlanPurchasedStore.handleMobileWebCheckoutStatus;
@@ -352,9 +352,9 @@ export default function handleSupportedURL(payload) {
           }
           inviteCode = 3;
           return { value: "JSON", done: null };
-        } catch (tmp22) {
+        } catch (tmp26) {
           inviteCode = 3;
-          throw tmp22;
+          throw tmp26;
         }
       }
     }));
@@ -430,7 +430,7 @@ export default function handleSupportedURL(payload) {
               });
             } else {
               const obj3 = { callback: authorizeCallbackDefault };
-              const openOAuth2Modal = tmp4(12892).openOAuth2Modal;
+              const openOAuth2Modal = tmp4(12964).openOAuth2Modal;
               ApplicationUtils;
               let merged = Object.assign(payload.props);
               openOAuth2Modal(obj3);
@@ -450,7 +450,7 @@ export default function handleSupportedURL(payload) {
           pathname(null != remoteAuthFingerprint ? (() => {
             const obj = ModalActionCreatorsDefault;
             const obj2 = { remoteAuthFingerprint };
-            obj.pushLazy(asyncRequire(15696, dependencyMap.paths), obj2, "REMOTE_AUTH_MODAL");
+            obj.pushLazy(asyncRequire(15748, dependencyMap.paths), obj2, "REMOTE_AUTH_MODAL");
           }) : (() => {
             let paths;
             let tmp = inviteCode;
@@ -770,7 +770,7 @@ export default function handleSupportedURL(payload) {
                       id = undefined;
                       c9 = 1;
                       c10 = 1;
-                      return { value: "formatToPlainString", done: null };
+                      return { value: "formatToPlainString", done: true };
                     }
                     break;
                   }
@@ -1449,7 +1449,7 @@ export default function handleSupportedURL(payload) {
                 });
                 flag = true;
               } else if (tmp.QUEST_PREVIEW_TOOL === type) {
-                pathname(() => {
+                const tmp26 = pathname(() => {
                   let questId;
                   let obj = ModalActionCreatorsDefault;
                   obj.popAll();

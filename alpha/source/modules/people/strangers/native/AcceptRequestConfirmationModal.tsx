@@ -1,14 +1,14 @@
 // Module ID: 10829
 // Function ID: 10830
 // Name: AcceptRequestConfirmationModal
-// Dependencies: [19, 17, 21, 5398, 575, 5957, 1114, 5832, 5925, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5958, 1114, 5833, 5926, 2]
 // Exports: default
 
 // Module 10829 (AcceptRequestConfirmationModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
-import AlertDefault from "Alert" /* 5957 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
+import AlertDefault from "Alert" /* 5958 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -50,11 +50,11 @@ export default function AcceptRequestConfirmationModal(onConfirm) {
   intl2 = onConfirm(1114).intl;
   obj2 = { style: tmp.bodyText, children: items };
   const obj3 = { variant: "heading-lg/semibold", color: "text-strong", style: tmp.text, children: intl3.string(onConfirm(1114).t.eJzSDT) };
-  const Text = onConfirm(5925).Text;
+  const Text = onConfirm(5926).Text;
   intl3 = onConfirm(1114).intl;
   items = [closure_4(Text, obj3), ];
   const obj4 = { variant: "body-md/medium", color: "text-subtle", style: tmp.text, children: intl4.string(onConfirm(1114).t.GB4jUw) };
-  const Text2 = onConfirm(5925).Text;
+  const Text2 = onConfirm(5926).Text;
   intl4 = onConfirm(1114).intl;
   items[1] = closure_4(Text2, obj4);
   return closure_4(tmp2, obj);

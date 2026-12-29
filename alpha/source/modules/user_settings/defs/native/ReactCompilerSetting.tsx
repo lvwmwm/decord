@@ -1,13 +1,13 @@
-// Module ID: 18624
-// Function ID: 18625
+// Module ID: 18638
+// Function ID: 18639
 // Name: ReactCompilerSetting
-// Dependencies: [5226, 16571, 12315, 18213, 2]
+// Dependencies: [5226, 16622, 12393, 18227, 2]
 
-// Module 18624 (ReactCompilerSetting)
+// Module 18638 (ReactCompilerSetting)
 import UserSettings from "UserSettings" /* 5226 */;
-import ReactCompilerGating from "ReactCompilerGating" /* 16571 */;
-import WrenchIcon from "WrenchIcon" /* 18213 */;
-import SettingBuilders from "SettingBuilders" /* 12315 */;
+import ReactCompilerGating from "ReactCompilerGating" /* 16622 */;
+import WrenchIcon from "WrenchIcon" /* 18227 */;
+import SettingBuilders from "SettingBuilders" /* 12393 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

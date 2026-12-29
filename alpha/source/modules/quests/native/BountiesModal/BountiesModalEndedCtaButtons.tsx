@@ -1,14 +1,14 @@
-// Module ID: 17602
-// Function ID: 17603
+// Module ID: 17650
+// Function ID: 17651
 // Name: BountiesModalEndedCtaButtons
-// Dependencies: [21, 5398, 575, 10073, 1662, 5951, 6861, 17596, 5939, 10075, 6278, 6276, 9949, 1114, 2]
+// Dependencies: [21, 5398, 575, 10073, 1662, 5952, 6862, 17644, 5940, 10075, 6279, 6277, 9949, 1114, 2]
 // Exports: default
 
-// Module 17602 (BountiesModalEndedCtaButtons)
+// Module 17650 (BountiesModalEndedCtaButtons)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
-import QuestContent from "QuestContent" /* 6276 */;
-import AdCreativeType from "AdCreativeType" /* 6278 */;
+import QuestContent from "QuestContent" /* 6277 */;
+import AdCreativeType from "AdCreativeType" /* 6279 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
 import QuestPlatformUtils from "QuestPlatformUtils" /* 10075 */;
 import Fragment from "Fragment" /* 21 */;
@@ -56,9 +56,9 @@ export default function BountiesModalEndedCtaButtons(bounty) {
   const items = [closure_6, , , ];
   const useAnimatedStyle = bounty(1662).useAnimatedStyle;
   bounty(1662);
-  items[1] = bounty(5951).withTiming;
+  items[1] = bounty(5952).withTiming;
   items[2] = visible;
-  items[3] = bounty(6861).timingStandard;
+  items[3] = bounty(6862).timingStandard;
   let c0;
   let c1;
   let c2;
@@ -79,7 +79,7 @@ export default function BountiesModalEndedCtaButtons(bounty) {
   BountiesModalEndedCtaButtonsTsx1.__workletHash = 17030874897727;
   BountiesModalEndedCtaButtonsTsx1.__initData = tmp5;
   const animatedStyle = useAnimatedStyle(BountiesModalEndedCtaButtonsTsx1);
-  bounty(17596);
+  bounty(17644);
   if (visible) {
     let obj2 = { style: items2, children: items3 };
     items2 = [tmp.container, animatedStyle];
@@ -96,13 +96,13 @@ export default function BountiesModalEndedCtaButtons(bounty) {
           const result = openAdGameLinkDirectly(obj, obj2);
         }
     };
-    items3 = [closure_3(bounty(5939).Button, obj3), ];
+    items3 = [closure_3(bounty(5940).Button, obj3), ];
     let tmp14Result = null;
     const tmp12 = closure_4;
     const tmp14 = closure_3;
     if (showCloseButton) {
       const obj4 = { variant: "secondary-overlay", text: intl.string(bounty(1114).t.cpT0Cq), size: "lg", disabled: flag, onPress: onClose };
-      const Button = tmp2(5939).Button;
+      const Button = tmp2(5940).Button;
       intl = tmp2(1114).intl;
       tmp14Result = tmp14(Button, obj4);
     }

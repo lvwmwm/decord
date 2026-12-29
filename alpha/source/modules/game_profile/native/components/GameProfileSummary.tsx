@@ -1,7 +1,7 @@
 // Module ID: 9672
 // Function ID: 9673
 // Name: GameProfileSummary
-// Dependencies: [32, 19, 17, 21, 5398, 1383, 575, 9673, 9674, 5946, 9702, 9610, 1114, 5925, 9703, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 1383, 575, 9673, 9674, 5947, 9702, 9610, 1114, 5926, 9703, 2]
 // Exports: default
 
 // Module 9672 (GameProfileSummary)

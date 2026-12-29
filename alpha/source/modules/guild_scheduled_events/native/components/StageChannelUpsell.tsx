@@ -1,7 +1,7 @@
 // Module ID: 9394
 // Function ID: 9395
 // Name: StageChannelUpsell
-// Dependencies: [32, 19, 17, 5253, 9395, 9351, 1071, 21, 5398, 575, 7031, 1189, 8097, 6121, 9396, 5925, 1114, 5939, 5973, 9397, 2128, 5834, 2]
+// Dependencies: [32, 19, 17, 5253, 9395, 9351, 1071, 21, 5398, 575, 7032, 1189, 8097, 6122, 9396, 5926, 1114, 5940, 5974, 9397, 2128, 5835, 2]
 // Exports: default
 
 // Module 9394 (StageChannelUpsell)
@@ -12,12 +12,12 @@ import intl5 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import Pressables from "Pressables" /* 7031 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import Pressables from "Pressables" /* 7032 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8097 */;
 import GuildEventModalConstants from "GuildEventModalConstants" /* 9351 */;
 import StageChannelUpsellCardStore from "StageChannelUpsellCardStore" /* 9395 */;

@@ -1,10 +1,10 @@
-// Module ID: 19821
-// Function ID: 19822
+// Module ID: 19858
+// Function ID: 19859
 // Name: useConjureDiscordAccessCard
-// Dependencies: [5, 32, 19, 7978, 5552, 1114, 4499, 504, 7986, 5405, 2]
+// Dependencies: [5, 32, 19, 7979, 5552, 1114, 4499, 504, 7987, 5405, 2]
 // Exports: default
 
-// Module 19821 (useConjureDiscordAccessCard)
+// Module 19858 (useConjureDiscordAccessCard)
 import intl4 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import shared from "shared" /* 5405 */;
@@ -12,7 +12,7 @@ import ConjureProjectStore2 from "ConjureProjectStore" /* 5552 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7978 */;
+import ConjureChatStore from "ConjureChatStore" /* 7979 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

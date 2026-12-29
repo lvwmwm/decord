@@ -1,16 +1,16 @@
-// Module ID: 7530
-// Function ID: 7531
+// Module ID: 7531
+// Function ID: 7532
 // Name: UserSettingsUtils
-// Dependencies: [6264, 5262, 1071, 5226, 5785, 7531, 1114, 1109, 2]
+// Dependencies: [6265, 5262, 1071, 5226, 5786, 7532, 1114, 1109, 2]
 // Exports: computeFlags, generateNonSpamRetrainingOptInSettingOptions, getSanitizedActivityJoiningRestrictedGuilds, getSanitizedActivityRestrictedGuilds, getSanitizedMessageRequestRestrictedGuilds, getSanitizedRestrictedGuilds, shakeUserSettings, trackUserSettingsPaneViewed
 
-// Module 7530 (UserSettingsUtils)
+// Module 7531 (UserSettingsUtils)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import intl7 from "intl" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
-import SettingSearchSessionAnalyticsManagerDefault from "SettingSearchSessionAnalyticsManager" /* 7531 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6264 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
+import SettingSearchSessionAnalyticsManagerDefault from "SettingSearchSessionAnalyticsManager" /* 7532 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6265 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

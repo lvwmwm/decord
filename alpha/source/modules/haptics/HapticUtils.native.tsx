@@ -1,13 +1,13 @@
-// Module ID: 5836
-// Function ID: 5837
+// Module ID: 5837
+// Function ID: 5838
 // Name: HapticUtils
-// Dependencies: [5837, 5838, 1383, 5355, 2]
+// Dependencies: [5838, 5839, 1383, 5355, 2]
 // Exports: triggerHapticFeedback
 
-// Module 5836 (HapticUtils)
+// Module 5837 (HapticUtils)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5837 */;
-import Patterns from "Patterns" /* 5838 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5838 */;
+import Patterns from "Patterns" /* 5839 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/haptics/HapticUtils.native.tsx");

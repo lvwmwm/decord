@@ -1,11 +1,11 @@
 // Module ID: 9810
 // Function ID: 9811
 // Name: SimpleLoadingModal
-// Dependencies: [5973, 9811, 2128, 2]
+// Dependencies: [5974, 9811, 2128, 2]
 // Exports: showSimpleLoadingModal
 
 // Module 9810 (SimpleLoadingModal)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

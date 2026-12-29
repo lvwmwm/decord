@@ -1,8 +1,8 @@
-// Module ID: 13232
-// Function ID: 13233
+// Module ID: 13304
+// Function ID: 13305
 // Dependencies: [2]
 
-// Module 13232
+// Module 13304
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_headwear_13_teddyBeanie.webp.js");

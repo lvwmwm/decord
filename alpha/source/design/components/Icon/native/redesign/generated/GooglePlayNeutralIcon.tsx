@@ -1,13 +1,13 @@
 // Module ID: 9659
 // Function ID: 9660
 // Name: GooglePlayNeutralIcon
-// Dependencies: [19, 21, 575, 6120, 9660, 2]
+// Dependencies: [19, 21, 575, 6121, 9660, 2]
 // Exports: GooglePlayNeutralIcon
 
 // Module 9659 (GooglePlayNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6120 */;
+import BaseIconImage2 from "BaseIconImage" /* 6121 */;
 import AssetRegistry from "AssetRegistry" /* 9660 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

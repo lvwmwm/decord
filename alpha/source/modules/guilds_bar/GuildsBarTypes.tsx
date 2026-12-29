@@ -1,9 +1,9 @@
-// Module ID: 19170
-// Function ID: 19171
+// Module ID: 19193
+// Function ID: 19194
 // Name: GuildsBarTypes
 // Dependencies: [2]
 
-// Module 19170 (GuildsBarTypes)
+// Module 19193 (GuildsBarTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guilds_bar/GuildsBarTypes.tsx");

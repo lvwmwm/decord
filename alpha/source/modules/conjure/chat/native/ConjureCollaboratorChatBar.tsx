@@ -1,14 +1,14 @@
-// Module ID: 19840
-// Function ID: 19841
+// Module ID: 19876
+// Function ID: 19877
 // Name: ConjureCollaboratorChatBar
-// Dependencies: [19, 17, 5399, 5552, 21, 5398, 575, 19528, 504, 7984, 5598, 14073, 1114, 4499, 16004, 1189, 1662, 5925, 7880, 7106, 2]
+// Dependencies: [19, 17, 5399, 5552, 21, 5398, 575, 18983, 504, 7985, 5599, 14141, 1114, 4499, 16056, 1189, 1662, 5926, 7881, 7107, 2]
 // Exports: default
 
-// Module 19840 (ConjureCollaboratorChatBar)
+// Module 19876 (ConjureCollaboratorChatBar)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import conjureAgentHiddenMessages from "conjureAgentHiddenMessages" /* 7984 */;
-import AvatarPile2 from "AvatarPile" /* 16004 */;
+import conjureAgentHiddenMessages from "conjureAgentHiddenMessages" /* 7985 */;
+import AvatarPile2 from "AvatarPile" /* 16056 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -32,7 +32,7 @@ let size;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
 let createStyles = createStyles_mod;
 let obj = { bar: obj2, copy: obj3, controls: obj4, closeButton: size };
-obj2 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_8, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: nativeDefault.colors.BORDER_SUBTLE, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };
+obj2 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_8, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: nativeDefault.colors.BORDER_SUBTLE, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };
 createStyles = createStyles.createStyles;
 obj3 = { flex: 1, flexDirection: "row", flexWrap: "wrap", alignItems: "center", columnGap: nativeDefault.space.PX_4, rowGap: nativeDefault.space.PX_4 };
 obj4 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
@@ -60,7 +60,7 @@ export default function ConjureCollaboratorChatBar(projectId) {
   let substr;
   let mapped;
   const tmp = closure_9();
-  arr = arr(19528)(projectId);
+  arr = arr(18983)(projectId);
   let obj = projectId(504);
   const items = [ConjureProjectStore];
   const items1 = [projectId];
@@ -72,9 +72,9 @@ export default function ConjureCollaboratorChatBar(projectId) {
     }
     return guild_id;
   }, items1);
-  let obj2 = projectId(7984);
+  let obj2 = projectId(7985);
   const conjureAgentHiddenMode = obj2.useConjureAgentHiddenMode(projectId);
-  const obj3 = projectId(7984);
+  const obj3 = projectId(7985);
   const conjureAgentHiddenUpsellDismissed = obj3.useConjureAgentHiddenUpsellDismissed();
   const items2 = [AccessibilityStore];
   const obj4 = projectId(504);
@@ -89,7 +89,7 @@ export default function ConjureCollaboratorChatBar(projectId) {
         const obj = projectId(closure_2[10]);
         return obj.getName(item);
       });
-      const tmp4Result = projectId(14073);
+      const tmp4Result = projectId(14141);
       const listSummaryLabel = tmp4Result.getListSummaryLabel(mapped, arr.length);
       const intl = tmp4(1114).intl;
       const obj5 = { users: listSummaryLabel };
@@ -164,13 +164,13 @@ export default function ConjureCollaboratorChatBar(projectId) {
             },
         accessibilityLabel: intl3.string(arr(4499)["GXR2+3"])
       };
-      const FormSwitch = tmp4(7880).FormSwitch;
+      const FormSwitch = tmp4(7881).FormSwitch;
       intl3 = tmp4(1114).intl;
       items5 = [closure_7(FormSwitch, obj11), ];
-      const obj12 = { style: tmp.closeButton, hitSlop: 8, onPress: projectId(7984).dismissConjureAgentHiddenUpsell, accessibilityRole: "button", accessibilityLabel: intl4.string(projectId(1114).t.WAI6xu), testID: "conjure-collaborator-chat-bar-dismiss", children: closure_7(XSmallIcon, obj13) };
+      const obj12 = { style: tmp.closeButton, hitSlop: 8, onPress: projectId(7985).dismissConjureAgentHiddenUpsell, accessibilityRole: "button", accessibilityLabel: intl4.string(projectId(1114).t.WAI6xu), testID: "conjure-collaborator-chat-bar-dismiss", children: closure_7(XSmallIcon, obj13) };
       intl4 = tmp4(1114).intl;
       obj13 = { size: "xs", color: arr(575).colors.ICON_MUTED };
-      XSmallIcon = tmp4(7106).XSmallIcon;
+      XSmallIcon = tmp4(7107).XSmallIcon;
       items5[1] = closure_7(substr, obj12);
       items4[1] = closure_8(mapped, obj10);
       return closure_8(View, obj7);

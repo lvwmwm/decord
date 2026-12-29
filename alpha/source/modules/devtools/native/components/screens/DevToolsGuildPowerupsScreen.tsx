@@ -1,10 +1,10 @@
-// Module ID: 18367
-// Function ID: 18368
+// Module ID: 18381
+// Function ID: 18382
 // Name: DevToolsGuildPowerupsScreen
-// Dependencies: [5, 19, 17, 1234, 14011, 5262, 5767, 18368, 1071, 21, 5398, 575, 1289, 2178, 8693, 13938, 18269, 7879, 13944, 5231, 5234, 1637, 504, 5925, 7113, 7022, 2]
+// Dependencies: [5, 19, 17, 1234, 14079, 5262, 5768, 18382, 1071, 21, 5398, 575, 1289, 2178, 8693, 14006, 18283, 7880, 14012, 5231, 5234, 1637, 504, 5926, 7114, 7023, 2]
 // Exports: default
 
-// Module 18367 (DevToolsGuildPowerupsScreen)
+// Module 18381 (DevToolsGuildPowerupsScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
@@ -12,17 +12,17 @@ import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5231 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
-import TableSwitchRow2 from "TableSwitchRow" /* 7879 */;
-import GuildDismissibleContentUtils from "GuildDismissibleContentUtils" /* 13944 */;
-import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 18269 */;
+import TableSwitchRow2 from "TableSwitchRow" /* 7880 */;
+import GuildDismissibleContentUtils from "GuildDismissibleContentUtils" /* 14012 */;
+import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 18283 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 14011 */;
+import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 14079 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
-import DevToolsGuildPowerupsConstants from "DevToolsGuildPowerupsConstants" /* 18368 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
+import DevToolsGuildPowerupsConstants from "DevToolsGuildPowerupsConstants" /* 18382 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -197,7 +197,7 @@ function GuildDCSwitchRow(dc) {
     }
   }, items);
   obj = { label: closure_14(dc), value: isDismissed, onValueChange: callback };
-  const TableSwitchRow = dc(7879).TableSwitchRow;
+  const TableSwitchRow = dc(7880).TableSwitchRow;
   return closure_17(TableSwitchRow, obj);
 }
 ({ ScrollView: hasOwnProperty, View: metroRequire } = react_native);
@@ -274,7 +274,7 @@ export default function DevToolsGuildPowerupsScreen() {
     return items;
   });
   if (null == stateFromStores) {
-    const obj5 = { style: items4, children: closure_17(stateFromStores(5925).Text, { variant: "heading-sm/semibold", color: "text-muted", children: "No guild selected" }) };
+    const obj5 = { style: items4, children: closure_17(stateFromStores(5926).Text, { variant: "heading-sm/semibold", color: "text-muted", children: "No guild selected" }) };
     items4 = [, ];
     ({ container: arr7[0], noGuildContainer: arr7[1] } = tmp);
     tmp15Result = closure_17(closure_6, obj5);
@@ -284,13 +284,13 @@ export default function DevToolsGuildPowerupsScreen() {
     items5[1] = { paddingBottom: tmp4.bottom + nativeDefault.space.PX_16 };
     let str = stateFromStores1;
     const obj7 = { paddingBottom: tmp4.bottom + nativeDefault.space.PX_16 };
-    const TableRowGroup6 = tmp5(7113).TableRowGroup;
+    const TableRowGroup6 = tmp5(7114).TableRowGroup;
     const tmp16 = closure_5;
     if (stateFromStores1 == null) {
       str = "Unknown";
     }
     const _HermesInternal = HermesInternal;
-    const obj8 = { title: "Current Guild: " + str, hasIcons: false, children: closure_17(stateFromStores(7022).TableRow, obj9) };
+    const obj8 = { title: "Current Guild: " + str, hasIcons: false, children: closure_17(stateFromStores(7023).TableRow, obj9) };
     obj9 = {
       label: "Reset Notification Indicators",
       onPress() {
@@ -300,21 +300,21 @@ export default function DevToolsGuildPowerupsScreen() {
     };
     items6 = [closure_17(TableRowGroup6, obj8), , , , , ];
     const obj10 = { title: "Warning State", hasIcons: false, children: items7 };
-    const TableRowGroup = tmp5(7113).TableRowGroup;
+    const TableRowGroup = tmp5(7114).TableRowGroup;
     const obj11 = {
       label: "Set Half Boosts expiring in 1 day",
       onPress() {
           return setWarningBoosts(stateFromStores, closure_2.slice(Math.floor(closure_2.length / 2)), false);
         }
     };
-    items7 = [closure_17(tmp5(7022).TableRow, obj11), ];
+    items7 = [closure_17(tmp5(7023).TableRow, obj11), ];
     const obj12 = {
       label: "Reset End Date",
       onPress() {
           return setWarningBoosts(stateFromStores, closure_2, true);
         }
     };
-    items7[1] = closure_17(stateFromStores(7022).TableRow, obj12);
+    items7[1] = closure_17(stateFromStores(7023).TableRow, obj12);
     items6[1] = closure_18(TableRowGroup, obj10);
     const obj13 = {
       title: "User Level DCs",
@@ -324,7 +324,7 @@ export default function DevToolsGuildPowerupsScreen() {
           return closure_1_17(UserDCSwitchRow, obj, dc);
         })
     };
-    const TableRowGroup2 = tmp5(7113).TableRowGroup;
+    const TableRowGroup2 = tmp5(7114).TableRowGroup;
     items6[2] = closure_17(TableRowGroup2, obj13);
     const obj14 = {
       title: "Guild Level DCs",
@@ -334,7 +334,7 @@ export default function DevToolsGuildPowerupsScreen() {
           return authStore4(GuildDCSwitchRow, obj, dc);
         })
     };
-    const TableRowGroup3 = tmp5(7113).TableRowGroup;
+    const TableRowGroup3 = tmp5(7114).TableRowGroup;
     items6[3] = closure_17(TableRowGroup3, obj14);
     const obj15 = {
       title: "Server Tag Guild Level DCs",
@@ -344,10 +344,10 @@ export default function DevToolsGuildPowerupsScreen() {
           return authStore4(GuildDCSwitchRow, obj, dc);
         })
     };
-    const TableRowGroup4 = tmp5(7113).TableRowGroup;
+    const TableRowGroup4 = tmp5(7114).TableRowGroup;
     items6[4] = closure_17(TableRowGroup4, obj15);
-    const obj16 = { title: "System Messages", hasIcons: false, children: closure_17(stateFromStores(7022).TableRow, obj17) };
-    const TableRowGroup5 = tmp5(7113).TableRowGroup;
+    const obj16 = { title: "System Messages", hasIcons: false, children: closure_17(stateFromStores(7023).TableRow, obj17) };
+    const TableRowGroup5 = tmp5(7114).TableRowGroup;
     obj17 = {
       label: "Send Powerups System Message",
       onPress() {

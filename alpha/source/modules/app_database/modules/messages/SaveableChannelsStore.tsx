@@ -1,7 +1,7 @@
 // Module ID: 9959
 // Function ID: 9960
 // Name: SaveableChannelsStore
-// Dependencies: [5250, 5766, 1070, 5302, 9960, 9961, 9962, 9964, 9965, 9966, 9967, 2]
+// Dependencies: [5250, 5767, 1070, 5302, 9960, 9961, 9962, 9964, 9965, 9966, 9967, 2]
 
 // Module 9959 (SaveableChannelsStore)
 import ExtendedMemoryLru from "ExtendedMemoryLru" /* 9961 */;
@@ -10,7 +10,7 @@ import isPrivateChannel from "isPrivateChannel" /* 9964 */;
 import isReadableChannel from "isReadableChannel" /* 9965 */;
 import withFallbacks from "withFallbacks" /* 9967 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5766 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5767 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import FileSystemStore from "FileSystemStore" /* 9960 */;

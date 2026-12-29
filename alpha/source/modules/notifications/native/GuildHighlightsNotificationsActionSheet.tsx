@@ -1,23 +1,23 @@
-// Module ID: 12531
-// Function ID: 12532
+// Module ID: 12607
+// Function ID: 12608
 // Name: GuildHighlightsNotificationsActionSheet
-// Dependencies: [32, 19, 17, 5262, 6265, 1071, 12532, 21, 5398, 575, 6873, 5925, 12533, 563, 1114, 12534, 1637, 7818, 7161, 2198, 7024, 8423, 7786, 7781, 5834, 2]
+// Dependencies: [32, 19, 17, 5262, 6266, 1071, 12608, 21, 5398, 575, 6874, 5926, 12609, 563, 1114, 12610, 1637, 7819, 7162, 2198, 7025, 8423, 7787, 7782, 5835, 2]
 // Exports: default
 
-// Module 12531 (GuildHighlightsNotificationsActionSheet)
+// Module 12607 (GuildHighlightsNotificationsActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import GuildIcon from "GuildIcon" /* 6873 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7781 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7786 */;
-import Constants2 from "Constants" /* 12532 */;
-import PushFeedbackActions from "PushFeedbackActions" /* 12533 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import GuildIcon from "GuildIcon" /* 6874 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7782 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7787 */;
+import Constants2 from "Constants" /* 12608 */;
+import PushFeedbackActions from "PushFeedbackActions" /* 12609 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

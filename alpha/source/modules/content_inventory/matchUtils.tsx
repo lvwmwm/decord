@@ -1,11 +1,11 @@
 // Module ID: 9005
 // Function ID: 9006
 // Name: matchUtils
-// Dependencies: [8147, 7950, 9006, 9008, 9009, 8887, 5787, 2]
+// Dependencies: [8147, 7951, 9006, 9008, 9009, 8887, 5788, 2]
 // Exports: findMatchingEntry, isCrunchyrollEntry, isMatchingApplicationActivity, isMatchingWatchActivity, isSpotifyEntry
 
 // Module 9005 (matchUtils)
-import SpotifyConstants from "SpotifyConstants" /* 7950 */;
+import SpotifyConstants from "SpotifyConstants" /* 7951 */;
 import CrunchyrollConnectionConstants from "CrunchyrollConnectionConstants" /* 8147 */;
 import ContentInventoryTypes from "ContentInventoryTypes" /* 9006 */;
 import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 9009 */;
@@ -126,10 +126,10 @@ export function findMatchingEntry(entries, activity) {
       }
       return tmp2;
     });
-  } else if (activity.type === tmp(5787).ActivityTypes.LISTENING) {
+  } else if (activity.type === tmp(5788).ActivityTypes.LISTENING) {
     const found3 = found.filter(tmp(9006).isListenedSessionEntry);
     found2 = found3.find((item) => isMatchingListeningActivity(item, activity));
-  } else if (activity.type === tmp(5787).ActivityTypes.WATCHING) {
+  } else if (activity.type === tmp(5788).ActivityTypes.WATCHING) {
     const found4 = entries.filter(tmp(9006).isWatchedMediaEntry);
     found2 = found4.find((extra) => {
       const tmp3 = isCrunchyrollActivityDefault(activity);

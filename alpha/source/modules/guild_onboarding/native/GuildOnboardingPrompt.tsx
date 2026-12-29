@@ -1,29 +1,29 @@
-// Module ID: 7791
-// Function ID: 7792
+// Module ID: 7792
+// Function ID: 7793
 // Name: GuildOnboardingPrompt
-// Dependencies: [32, 19, 17, 6283, 6854, 5262, 7634, 7631, 1395, 21, 5398, 7108, 575, 1509, 504, 1637, 5916, 671, 7790, 7792, 6888, 5925, 1114, 5939, 6825, 5952, 1091, 7640, 7793, 7794, 7798, 1419, 5834, 7803, 2128, 7031, 6121, 7830, 2]
+// Dependencies: [32, 19, 17, 6284, 6855, 5262, 7635, 7632, 1395, 21, 5398, 7109, 575, 1509, 504, 1637, 5917, 671, 7791, 7793, 6889, 5926, 1114, 5940, 6826, 5953, 1091, 7641, 7794, 7795, 7799, 1419, 5835, 7804, 2128, 7032, 6122, 7831, 2]
 // Exports: DropdownPrompt, MultipleChoicePrompt, RulesPrompt
 
-// Module 7791 (GuildOnboardingPrompt)
+// Module 7792 (GuildOnboardingPrompt)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import EmojiConstants from "EmojiConstants" /* 1395 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import MemberVerificationActionCreatorsDefault from "MemberVerificationActionCreators" /* 6825 */;
-import TermsFieldListDefault from "TermsFieldList" /* 6888 */;
-import NavigatorConstants from "NavigatorConstants" /* 7108 */;
-import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7631 */;
-import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7640 */;
-import EmojiDefault from "Emoji" /* 7798 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import MemberVerificationActionCreatorsDefault from "MemberVerificationActionCreators" /* 6826 */;
+import TermsFieldListDefault from "TermsFieldList" /* 6889 */;
+import NavigatorConstants from "NavigatorConstants" /* 7109 */;
+import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7632 */;
+import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7641 */;
+import EmojiDefault from "Emoji" /* 7799 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import EmojiStore from "EmojiStore" /* 6283 */;
-import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6854 */;
+import EmojiStore from "EmojiStore" /* 6284 */;
+import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6855 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7634 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7635 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -72,7 +72,7 @@ function PromptHeader(currentPrompt) {
     const obj5 = { style: tmp.requiredSeparator };
     items1 = [map1(hasOwnProperty, obj5), ];
     const obj6 = { variant: "body-sm/medium", color: "text-brand", children: intl2.string(intl3.t.Ur8Vrt) };
-    const Text2 = tmp6(5925).Text;
+    const Text2 = tmp6(5926).Text;
     intl2 = tmp6(1114).intl;
     items1[1] = map1(Text2, obj6);
     tmp2Result = tmp2(tmp3, obj4);
@@ -266,7 +266,7 @@ function DropdownOption(option) {
   }
   items1 = [closure_13(closure_5, obj3), ];
   const obj7 = { variant: "body-md/semibold", children: option.title };
-  items1[1] = closure_13(tmp2(5925).Text, obj7);
+  items1[1] = closure_13(tmp2(5926).Text, obj7);
   return tmp5(closure_5, obj2);
 }
 let _slicedToArray = _slicedToArray_mod;
@@ -560,7 +560,7 @@ export function DropdownPrompt(guildId) {
         return tmp(id, id2, flag);
       }
     };
-    obj.openLazy(asyncRequire(7803, dependencyMap.paths), "DropdownOptions", obj2);
+    obj.openLazy(asyncRequire(7804, dependencyMap.paths), "DropdownOptions", obj2);
   }, items2);
   items4 = [closure_13(PromptHeader, { currentPrompt, numberOfPrompts, currentPromptIndex }), ];
   let tmp11Result = 0 === found.length;

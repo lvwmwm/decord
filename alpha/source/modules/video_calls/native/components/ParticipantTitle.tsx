@@ -1,14 +1,14 @@
-// Module ID: 14988
-// Function ID: 14989
+// Module ID: 15047
+// Function ID: 15048
 // Name: ParticipantTitle
-// Dependencies: [19, 21, 5398, 575, 1189, 14966, 2]
+// Dependencies: [19, 21, 5398, 575, 1189, 15025, 2]
 // Exports: default
 
-// Module 14988 (ParticipantTitle)
+// Module 15047 (ParticipantTitle)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import getParticipantTitleDefault from "getParticipantTitle" /* 14966 */;
+import getParticipantTitleDefault from "getParticipantTitle" /* 15025 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

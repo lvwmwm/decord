@@ -1,19 +1,19 @@
-// Module ID: 15271
-// Function ID: 15272
+// Module ID: 15325
+// Function ID: 15326
 // Name: ProductDetailsActionSheetInfo
-// Dependencies: [17, 21, 5398, 575, 15272, 5925, 8537, 9063, 1114, 15273, 2121, 2]
+// Dependencies: [17, 21, 5398, 575, 15326, 5926, 8537, 9063, 1114, 15327, 2121, 2]
 // Exports: default
 
-// Module 15271 (ProductDetailsActionSheetInfo)
+// Module 15325 (ProductDetailsActionSheetInfo)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 8537 */;
 import useProductPurchaseState from "useProductPurchaseState" /* 9063 */;
-import useProductDescription from "useProductDescription" /* 15272 */;
-import InlinePriceTagDefault from "InlinePriceTag" /* 15273 */;
+import useProductDescription from "useProductDescription" /* 15326 */;
+import InlinePriceTagDefault from "InlinePriceTag" /* 15327 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -47,12 +47,12 @@ function ProductPurchaseStatus(product) {
   const tmp7 = View;
   if (productPurchaseState.isPurchased) {
     const obj3 = { variant: "body-md/semibold", color: "interactive-text-active", children: intl2.string(intl3.t["6cfuDj"]) };
-    const Text2 = tmp(5925).Text;
+    const Text2 = tmp(5926).Text;
     intl2 = tmp(1114).intl;
     children = tmp6(Text2, obj3);
   } else if (tmp5) {
     const obj4 = { variant: "body-md/semibold", color: "interactive-text-active", children: intl.string(intl3.t.BEjTij) };
-    const Text = tmp(5925).Text;
+    const Text = tmp(5926).Text;
     intl = tmp(1114).intl;
     children = tmp6(Text, obj4);
   } else {

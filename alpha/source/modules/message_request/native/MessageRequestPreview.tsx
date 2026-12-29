@@ -1,9 +1,9 @@
-// Module ID: 20233
-// Function ID: 20234
+// Module ID: 20258
+// Function ID: 20259
 // Name: MessageRequestPreview
-// Dependencies: [19, 17, 5340, 1071, 21, 5398, 6010, 575, 14048, 504, 1259, 1114, 8768, 6720, 1189, 2]
+// Dependencies: [19, 17, 5340, 1071, 21, 5398, 6011, 575, 14116, 504, 1259, 1114, 8768, 6721, 1189, 2]
 
-// Module 20233 (MessageRequestPreview)
+// Module 20258 (MessageRequestPreview)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,7 +12,7 @@ import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import Constants from "Constants" /* 1071 */;
 import createStyles_mod from "createStyles" /* 5398 */;
-import TextStyles_mod from "TextStyles" /* 6010 */;
+import TextStyles_mod from "TextStyles" /* 6011 */;
 import size from "module_2" /* 2 */;
 
 let Fonts;
@@ -41,7 +41,7 @@ const memoResult = react.memo(function MessageRequestPreview(channel) {
   channel = channel.channel;
   const style = channel.style;
   const tmp = closure_9();
-  let obj = channel(14048);
+  let obj = channel(14116);
   const messageRequestPreview = obj.useMessageRequestPreview(channel);
   const message = messageRequestPreview.message;
   ({ loaded, error } = messageRequestPreview);
@@ -102,7 +102,7 @@ const memoResult = react.memo(function MessageRequestPreview(channel) {
         }
       }
       if (null != message) {
-        const tmp2Result = channel(6720);
+        const tmp2Result = channel(6721);
         if (tmp2Result.getMessageStickers(message).length > 0) {
           const intl5 = tmp2(1114).intl;
           let stringResult1 = intl5.string(tmp2(1114).t["zuI+by"]);

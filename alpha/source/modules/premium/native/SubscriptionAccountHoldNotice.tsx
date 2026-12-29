@@ -1,7 +1,7 @@
 // Module ID: 10551
 // Function ID: 10552
 // Name: SubscriptionAccountHoldNotice
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 1189, 10552, 5925, 1114, 2183, 5939, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 1189, 10552, 5926, 1114, 2183, 5940, 2]
 // Exports: default
 
 // Module 10551 (SubscriptionAccountHoldNotice)
@@ -46,7 +46,7 @@ export default function SubscriptionAccountHoldNotice(subscription) {
     const Icon = subscription(1189).Icon;
     items = [closure_6(Icon, obj3), ];
     const obj4 = { style: tmp.text, variant: "body-sm/medium", children: format(v7I21Iz, obj5) };
-    const Text = subscription(5925).Text;
+    const Text = subscription(5926).Text;
     const intl = subscription(1114).intl;
     format = intl.format;
     obj5 = { endDate: subscription.currentPeriodEnd, planDescription: obj6.getDisplayName(subscription.planId) };
@@ -63,7 +63,7 @@ export default function SubscriptionAccountHoldNotice(subscription) {
           return c3(obj.getExternalSubscriptionMethodUrl(subscription.paymentGateway, "PAYMENT_SOURCE_MANAGEMENT"));
         }
     };
-    const Button = subscription(5939).Button;
+    const Button = subscription(5940).Button;
     intl2 = subscription(1114).intl;
     items1[1] = closure_6(Button, obj7);
     tmp2 = closure_7(closure_4, obj);

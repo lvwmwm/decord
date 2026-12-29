@@ -1,16 +1,16 @@
-// Module ID: 20500
-// Function ID: 20501
+// Module ID: 20523
+// Function ID: 20524
 // Name: VoicePanelHeaderUserState
-// Dependencies: [19, 5578, 21, 1662, 9365, 5398, 575, 20501, 20499, 9516, 6876, 12118, 504, 5951, 2]
+// Dependencies: [19, 5578, 21, 1662, 9365, 5398, 575, 20524, 20522, 9516, 6877, 12117, 504, 5952, 2]
 
-// Module 20500 (VoicePanelHeaderUserState)
+// Module 20523 (VoicePanelHeaderUserState)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import NativeViewDefault from "NativeView" /* 6876 */;
+import NativeViewDefault from "NativeView" /* 6877 */;
 import native from "native" /* 9365 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12118 */;
-import useStableParticipant from "useStableParticipant" /* 20499 */;
-import useVoicePanelCardUserStateIcons from "useVoicePanelCardUserStateIcons" /* 20501 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12117 */;
+import useStableParticipant from "useStableParticipant" /* 20522 */;
+import useVoicePanelCardUserStateIcons from "useVoicePanelCardUserStateIcons" /* 20524 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import module_1662 from "module_1662" /* 1662 */;
@@ -49,7 +49,7 @@ function useVoicePanelHeaderUserStateIcons(participant, guildId, userIcons) {
       let obj3 = { style: tmp.floatingIcon, state: tmp9.videoIconState };
       let arr = push(<BackgroundBlurView key="video" blurTheme="dark" style={tmp.floatingIconWrapper}>{null}</BackgroundBlurView>);
     }
-    if (tmp9.type === tmp11(20501).VoicePanelCardUserStateIconType.MUTE_DEAFEN_ICON) {
+    if (tmp9.type === tmp11(20524).VoicePanelCardUserStateIconType.MUTE_DEAFEN_ICON) {
       let tmp35 = jsx;
       let push2 = items.push;
       let tmp36 = jsx;
@@ -104,7 +104,7 @@ const memoResult = react.memo(function VoicePanelHeaderUserState(isHeaderHidden)
   });
   const tmp4 = useVoicePanelHeaderUserStateIcons(useStableParticipantDefault(stateFromStores, channelId, guildId), guildId);
   channelId(1662);
-  const items1 = [closure_10, channelId(5951).withTiming, isHeaderHidden, closure_7];
+  const items1 = [closure_10, channelId(5952).withTiming, isHeaderHidden, closure_7];
   let c0;
   let c1;
   let c2;

@@ -1,7 +1,7 @@
 // Module ID: 10988
 // Function ID: 10989
 // Name: InstantInviteAgeText
-// Dependencies: [19, 17, 10928, 21, 5398, 504, 5925, 10929, 7031, 10927, 1114, 2]
+// Dependencies: [19, 17, 10928, 21, 5398, 504, 5926, 10929, 7032, 10927, 1114, 2]
 // Exports: default
 
 // Module 10988 (InstantInviteAgeText)
@@ -48,7 +48,7 @@ export default function InstantInviteAgeText(style) {
     const obj2 = { style: items1, children: items3 };
     items1 = [tmp.inviteAgeContainer, style];
     const obj3 = { variant: "body-md/normal", children: items2 };
-    const Text = tmp2(5925).Text;
+    const Text = tmp2(5926).Text;
     items2 = [, ];
     const tmp2Result = InstantInviteUtils;
     items2[0] = tmp2Result.maxAgeString(stateFromStores.maxAge, stateFromStores.maxUses);
@@ -70,10 +70,10 @@ export default function InstantInviteAgeText(style) {
         hitSlop: { top: 8, left: 8, bottom: 8, right: 8 },
         children: closure_5(Text2, obj5)
       };
-      const PressableOpacity = tmp2(7031).PressableOpacity;
+      const PressableOpacity = tmp2(7032).PressableOpacity;
       intl = tmp2(1114).intl;
       obj5 = { variant: "body-md/medium", color: "text-link", children: intl2.string(intl3.t["VNe8P/"]) };
-      Text2 = tmp2(5925).Text;
+      Text2 = tmp2(5926).Text;
       intl2 = tmp2(1114).intl;
       canEditInvite = closure_5(PressableOpacity, obj4);
     }

@@ -1,15 +1,15 @@
-// Module ID: 6138
-// Function ID: 6139
+// Module ID: 6139
+// Function ID: 6140
 // Name: CircleInformationIcon
-// Dependencies: [19, 17, 21, 575, 6120, 6139, 6140, 2]
+// Dependencies: [19, 17, 21, 575, 6121, 6140, 6141, 2]
 // Exports: CircleInformationIcon
 
-// Module 6138 (CircleInformationIcon)
+// Module 6139 (CircleInformationIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage3 from "BaseIconImage" /* 6120 */;
-import AssetRegistry from "AssetRegistry" /* 6139 */;
-import AssetRegistry2 from "AssetRegistry" /* 6140 */;
+import BaseIconImage3 from "BaseIconImage" /* 6121 */;
+import AssetRegistry from "AssetRegistry" /* 6140 */;
+import AssetRegistry2 from "AssetRegistry" /* 6141 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

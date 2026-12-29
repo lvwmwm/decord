@@ -16,7 +16,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require, dependencyMap;
 
-const f102171 = (arr, arr2) => {
+const f102340 = (arr, arr2) => {
   let MAX_SAFE_INTEGER = Number(arr.slice(5));
   if (!Number.isFinite(MAX_SAFE_INTEGER)) {
     const _Number = Number;
@@ -29,7 +29,7 @@ const f102171 = (arr, arr2) => {
   }
   return MAX_SAFE_INTEGER - MAX_SAFE_INTEGER2;
 };
-const f102176 = (fields) => isConjureItemVisible(fields.fields, fn, c1);
+const f102345 = (fields) => isConjureItemVisible(fields.fields, fn, c1);
 function conjureItemSlots(arr) {
   set = new Set(arr.flatMap((fields) => Object.keys(fields.fields)));
   return set;
@@ -223,9 +223,9 @@ function hasVisibleConjureSurface(surfaceConfigs, fn, result1) {
           const startsWithResult = item.startsWith("item_") && null != components[item];
           return startsWithResult;
         });
-        const sorted = found.sort(f102171);
+        const sorted = found.sort(f102340);
         const mapped = sorted.map((key) => ({ key, fields: components[key].fields }));
-        tmp5 = mapped.filter(f102176).length > 0;
+        tmp5 = mapped.filter(f102345).length > 0;
       }
       return tmp5;
     }
@@ -292,7 +292,7 @@ export function orderedConjureItems(arg0) {
     const startsWithResult = item.startsWith("item_") && null != components[item];
     return startsWithResult;
   });
-  const sorted = found.sort(f102171);
+  const sorted = found.sort(f102340);
   return sorted.map((key) => ({ key, fields: components[key].fields }));
 }
 export { conjureItemSlots };
@@ -311,9 +311,9 @@ export function visibleConjureItems(components, resolveFieldValue, flag) {
     const startsWithResult = item.startsWith("item_") && null != components[item];
     return startsWithResult;
   });
-  const sorted = found.sort(f102171);
+  const sorted = found.sort(f102340);
   const mapped = sorted.map((key) => ({ key, fields: components[key].fields }));
-  return mapped.filter(f102176);
+  return mapped.filter(f102345);
 }
 export function visibleConjureItemSlots(visibleConjureItemsResult, resolveFieldValue, flag) {
   const tmp = flag;

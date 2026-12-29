@@ -1,10 +1,10 @@
-// Module ID: 20112
-// Function ID: 20113
+// Module ID: 20137
+// Function ID: 20138
 // Name: UsernameSearchScreen
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 1259, 7518, 5908, 9302, 1383, 6868, 10820, 15689, 1114, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 1259, 7519, 5909, 9302, 1383, 6869, 10820, 15741, 1114, 2]
 // Exports: default
 
-// Module 20112 (UsernameSearchScreen)
+// Module 20137 (UsernameSearchScreen)
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -57,7 +57,7 @@ export default function UsernameSearchScreen(navigation) {
     const obj2 = { friend_add_type: constants2.FRIENDS_ADD_BY_USERNAME_MODAL };
     obj.track(constants.FRIEND_ADD_VIEWED, obj2);
   }, []);
-  const insets = ref(7518)().insets;
+  const insets = ref(7519)().insets;
   ref = react.useRef(null);
   const items = [navigation];
   const effect1 = react.useEffect(() => navigation.addListener("transitionEnd", (data) => {
@@ -90,13 +90,13 @@ export default function UsernameSearchScreen(navigation) {
   obj4 = { style: items1, children: items2 };
   items1 = [tmp.content, clientThemesOverride];
   items2 = [, ];
-  tmp3Result = ref(6868);
+  tmp3Result = ref(6869);
   items2[0] = closure_8(ref(10820), { absolute: true });
   const obj5 = { alwaysBounceVertical: false, keyboardShouldPersistTaps: "handled", contentContainerStyle: items3, children: closure_8(tmp3Result2, obj7) };
   items3 = [tmp.container, prop, { paddingBottom: insets.bottom + tmp3(575).space.PX_16 }];
   obj7 = { style: tmp.inputContainer, autoFocusInput: false, headerText: intl.string(navigation(1114).t.YEOwDM), headerTextStyle: tmp.headerText, ref };
   ({ paddingBottom: insets.bottom + ref(575).space.PX_16 });
-  tmp3Result2 = ref(15689);
+  tmp3Result2 = ref(15741);
   intl = tmp7(1114).intl;
   items2[1] = closure_8(closure_4, obj5);
   return closure_8(closure_5, obj3);

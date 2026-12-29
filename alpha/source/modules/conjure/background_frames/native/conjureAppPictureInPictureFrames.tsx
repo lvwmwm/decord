@@ -1,40 +1,33 @@
-// Module ID: 19929
-// Function ID: 19930
+// Module ID: 12171
+// Function ID: 12172
 // Name: conjureAppPictureInPictureFrames
-// Dependencies: [2174, 5579, 1196, 15560, 5552, 5580, 19928, 8002, 19925, 19930, 8026, 504, 14287, 6116, 1114, 4499, 10110, 2]
+// Dependencies: [2174, 5579, 1196, 5552, 5580, 12170, 12167, 504, 12172, 6117, 1114, 4499, 10110, 2]
 // Exports: enterConjureAppPictureInPicture, exitConjureAppPictureInPicture, getFloatableFrames, getStrandedFloatingFrames, useConjureAppPictureInPictureFrameIds
 
-// Module 19929 (conjureAppPictureInPictureFrames)
+// Module 12171 (conjureAppPictureInPictureFrames)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 8002 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 10110 */;
-import closeFrameDefault from "closeFrame" /* 14287 */;
-import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 19925 */;
-import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 19928 */;
+import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 12170 */;
+import closeFrameDefault from "closeFrame" /* 12172 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15560 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
 let metroRequire;
-const f122282 = (id) => id.id;
+let tmp;
+const frameRunsInBackgroundDefault = tmp(12167);
+const f105375 = (id) => id.id;
 function canFloat(id) {
-  let tmp3;
-  if (isConjureAppChannelFrameDefault(id)) {
-    const obj = conjureBackgroundFrameRules;
-    tmp3 = !obj.isBuilderPreviewFrame(id);
-  } else {
-    tmp3 = tmp(19930)(id);
-  }
+  let tmp3 = isConjureAppChannelFrameDefault(id);
   if (tmp3) {
-    tmp3 = tmp(8026)(id, UnsyncedUserSettingsStore);
+    tmp3 = frameRunsInBackgroundDefault(id, UnsyncedUserSettingsStore);
   }
   if (tmp3) {
     const mainFrame = FramesStore.getMainFrame();
@@ -47,15 +40,9 @@ function canFloat(id) {
   return tmp3;
 }
 function isConjureAppPictureInPictureFrame(frame) {
-  let tmp3;
-  if (isConjureAppChannelFrameDefault(frame)) {
-    const obj = conjureBackgroundFrameRules;
-    tmp3 = !obj.isBuilderPreviewFrame(frame);
-  } else {
-    tmp3 = tmp(19930)(frame);
-  }
+  let tmp3 = isConjureAppChannelFrameDefault(frame);
   if (tmp3) {
-    tmp3 = tmp(8026)(frame, UnsyncedUserSettingsStore);
+    tmp3 = frameRunsInBackgroundDefault(frame, UnsyncedUserSettingsStore);
   }
   if (tmp3) {
     const mainFrame = FramesStore.getMainFrame();
@@ -66,10 +53,10 @@ function isConjureAppPictureInPictureFrame(frame) {
     tmp3 = id !== frame.id;
   }
   if (tmp3) {
-    const tmp11 = metroRequire(frame);
+    const tmp10 = metroRequire(frame);
     let layoutMode;
-    if (tmp11 != null) {
-      layoutMode = tmp11.data.layoutMode;
+    if (tmp10 != null) {
+      layoutMode = tmp10.data.layoutMode;
     }
     tmp3 = layoutMode === metroImportDefault.PIP;
   }
@@ -78,7 +65,7 @@ function isConjureAppPictureInPictureFrame(frame) {
 function getConjureAppPictureInPictureFrameIds() {
   const allFrames = FramesStore.getAllFrames();
   const found = allFrames.filter(isConjureAppPictureInPictureFrame);
-  return found.map(f122282);
+  return found.map(f105375);
 }
 function closeToMakeRoom(arg0) {
   let intl;
@@ -108,7 +95,7 @@ function closeToMakeRoom(arg0) {
   }
 }
 ({ asLaunched: metroRequire, FrameLayoutModes: metroImportDefault } = FramesConstants);
-const items = [FramesStore, UnsyncedUserSettingsStore, ApplicationStore, ConjureProjectStore, ConjureBuilderPreviewStore];
+const items = [FramesStore, UnsyncedUserSettingsStore, ApplicationStore, ConjureProjectStore];
 let result = size.fileFinishedImporting("modules/conjure/background_frames/native/conjureAppPictureInPictureFrames.tsx");
 
 export const FLOATING_APP_STORES = items;
@@ -118,42 +105,29 @@ export function getFloatableFrames() {
 }
 export function getStrandedFloatingFrames() {
   const allFrames = FramesStore.getAllFrames();
-  return allFrames.filter((surface) => {
-    let result = isConjureAppChannelFrameDefault(surface);
-    if (!result) {
-      const obj = conjurePreviewSurface;
-      result = obj.isConjurePreviewSurface(surface.surface);
-    }
-    if (result) {
-      const tmp6 = closure_1_6(surface);
+  return allFrames.filter((id) => {
+    let tmp3 = isConjureAppChannelFrameDefault(id);
+    if (tmp3) {
+      const tmp5 = closure_1_6(id);
       let layoutMode;
-      if (tmp6 != null) {
-        layoutMode = tmp6.data.layoutMode;
+      if (tmp5 != null) {
+        layoutMode = tmp5.data.layoutMode;
       }
-      result = layoutMode === constants.PIP;
+      tmp3 = layoutMode === constants.PIP;
     }
-    if (result) {
-      let tmp10;
-      if (isConjureAppChannelFrameDefault(surface)) {
-        const obj2 = conjureBackgroundFrameRules;
-        tmp10 = !obj2.isBuilderPreviewFrame(surface);
-      } else {
-        tmp10 = tmp(tmp2[9])(surface);
-      }
-      if (tmp10) {
-        tmp10 = tmp(tmp2[10])(surface, UnsyncedUserSettingsStore);
-      }
-      if (tmp10) {
+    if (tmp3) {
+      let tmp9 = tmp(tmp2[5])(id) && tmp(tmp2[6])(id, UnsyncedUserSettingsStore);
+      if (tmp9) {
         mainFrame = mainFrame.getMainFrame();
-        let id;
+        id = undefined;
         if (mainFrame != null) {
           id = mainFrame.id;
         }
-        tmp10 = id !== surface.id;
+        tmp9 = id !== id.id;
       }
-      result = !tmp10;
+      tmp3 = !tmp9;
     }
-    return result;
+    return tmp3;
   });
 }
 export { isConjureAppPictureInPictureFrame };
@@ -165,36 +139,43 @@ export function useConjureAppPictureInPictureFrameIds() {
 export function enterConjureAppPictureInPicture(id) {
   const frame = FramesStore.getFrame(id);
   if (null != frame) {
-    let tmp2;
-    if (isConjureAppChannelFrameDefault(frame)) {
-      const obj2 = conjureBackgroundFrameRules;
-      tmp2 = !obj2.isBuilderPreviewFrame(frame);
-    } else {
-      tmp2 = tmp13(19930)(frame);
-    }
-    if (tmp2) {
-      tmp2 = tmp13(8026)(frame, UnsyncedUserSettingsStore);
-    }
-    if (tmp2) {
+    let tmp3 = isConjureAppChannelFrameDefault(frame) && tmp20(12167)(frame, UnsyncedUserSettingsStore);
+    if (tmp3) {
       const mainFrame = obj.getMainFrame();
       id = undefined;
       if (mainFrame != null) {
         id = mainFrame.id;
       }
-      tmp2 = id !== frame.id;
+      tmp3 = id !== frame.id;
     }
-    if (tmp2) {
-      const tmp7 = isConjureAppPictureInPictureFrame;
-      if (!isConjureAppPictureInPictureFrame(frame)) {
+    if (tmp3) {
+      let tmp6 = tmp20(12170)(frame) && tmp20(12167)(frame, UnsyncedUserSettingsStore);
+      if (tmp6) {
+        const mainFrame1 = obj.getMainFrame();
+        let id1;
+        if (mainFrame1 != null) {
+          id1 = mainFrame1.id;
+        }
+        tmp6 = id1 !== frame.id;
+      }
+      if (tmp6) {
+        const tmp11 = metroRequire(frame);
+        let layoutMode;
+        if (tmp11 != null) {
+          layoutMode = tmp11.data.layoutMode;
+        }
+        tmp6 = layoutMode === metroImportDefault.PIP;
+      }
+      if (!tmp6) {
         const allFrames = obj.getAllFrames();
-        const found = allFrames.filter(tmp7);
-        const mapped = found.map(f122282);
+        const found = allFrames.filter(isConjureAppPictureInPictureFrame);
+        const mapped = found.map(f105375);
         const _Math = Math;
         const substr = mapped.slice(0, Math.max(0, mapped.length - 2 + 1));
         const item = substr.forEach(closeToMakeRoom);
-        const obj3 = { frameId: id, layoutMode: metroImportDefault.PIP };
-        const tmp13Result = FramesActionCreatorsDefault;
-        const result = tmp13Result.updateFrameLayoutMode(obj3);
+        const obj2 = { frameId: id, layoutMode: metroImportDefault.PIP };
+        const tmp20Result = FramesActionCreatorsDefault;
+        const result = tmp20Result.updateFrameLayoutMode(obj2);
       }
     }
   }

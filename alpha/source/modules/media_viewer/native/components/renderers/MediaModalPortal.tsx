@@ -1,7 +1,7 @@
 // Module ID: 9115
 // Function ID: 9116
 // Name: MediaModalPortal
-// Dependencies: [19, 17, 21, 5398, 1383, 9116, 7511, 9117, 2]
+// Dependencies: [19, 17, 21, 5398, 1383, 9116, 7512, 9117, 2]
 // Exports: createPortalControls, isPortalExpired, markPortalAlive
 
 // Module 9115 (MediaModalPortal)
@@ -43,7 +43,7 @@ const memoResult = react.memo(function MediaModalPortal(paused) {
   ({ onLoad: dependencyMap, portal } = paused);
   ({ style, pointerEvents } = paused);
   let tmp = closure_5();
-  const tmp2 = muted(7511)(() => {
+  const tmp2 = muted(7512)(() => {
     let tmp;
     if (dependencyMap != null) {
       tmp = dependencyMap();

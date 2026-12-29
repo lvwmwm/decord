@@ -1,12 +1,12 @@
-// Module ID: 19246
-// Function ID: 19247
+// Module ID: 19269
+// Function ID: 19270
 // Name: getChannelInfoSubtitle
-// Dependencies: [6021, 1114, 2]
+// Dependencies: [6022, 1114, 2]
 // Exports: default
 
-// Module 19246 (getChannelInfoSubtitle)
+// Module 19269 (getChannelInfoSubtitle)
 import intl3 from "intl" /* 1114 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_panel/native/utils/getChannelInfoSubtitle.tsx");

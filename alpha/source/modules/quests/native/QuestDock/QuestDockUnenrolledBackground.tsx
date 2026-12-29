@@ -1,15 +1,15 @@
-// Module ID: 17814
-// Function ID: 17815
+// Module ID: 17828
+// Function ID: 17829
 // Name: QuestDockUnenrolledBackground
-// Dependencies: [19, 6271, 17688, 21, 17722, 17682, 5916, 575, 17810, 17811, 9949, 17815, 2]
+// Dependencies: [19, 6272, 12154, 21, 17736, 12194, 5917, 575, 17824, 17825, 9949, 17829, 2]
 
-// Module 17814 (QuestDockUnenrolledBackground)
+// Module 17828 (QuestDockUnenrolledBackground)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import QuestConstants from "QuestConstants" /* 6271 */;
+import QuestConstants from "QuestConstants" /* 6272 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
-import QuestDockConstants from "QuestDockConstants" /* 17688 */;
-import QuestDockVideoBackgroundDefault from "QuestDockVideoBackground" /* 17815 */;
+import QuestDockConstants from "QuestDockConstants" /* 12154 */;
+import QuestDockVideoBackgroundDefault from "QuestDockVideoBackground" /* 17829 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -23,19 +23,19 @@ const memoResult = react.memo(function QuestDockUnenrolledBackground() {
   let tmp15;
   let url;
   let videoAsset;
-  const obj = handleAcceptQuest(17722);
+  const obj = handleAcceptQuest(17736);
   const questDockQuest = obj.useQuestDockQuest();
-  const obj2 = handleAcceptQuest(17682);
+  const obj2 = handleAcceptQuest(12194);
   const questDockHeroAsset = obj2.useQuestDockHeroAsset(questDockQuest);
   ({ videoAsset, staticUrl } = questDockHeroAsset);
-  const obj3 = handleAcceptQuest(5916);
+  const obj3 = handleAcceptQuest(5917);
   const token = obj3.useToken(nativeDefault.colors.BACKGROUND_SURFACE_HIGH);
-  const obj4 = handleAcceptQuest(17682);
+  const obj4 = handleAcceptQuest(12194);
   const hasWatchVideoOnMobileTasks = obj4.useHasWatchVideoOnMobileTasks(questDockQuest.config);
-  const QuestBarStartQuestOnClickExperiment = handleAcceptQuest(17810).QuestBarStartQuestOnClickExperiment;
+  const QuestBarStartQuestOnClickExperiment = handleAcceptQuest(17824).QuestBarStartQuestOnClickExperiment;
   const obj5 = { location: QuestsExperimentLocations.QUESTS_BAR_MOBILE };
   let tmp8 = QuestBarStartQuestOnClickExperiment.useConfig(obj5, { autoTrackExposure: hasWatchVideoOnMobileTasks }).enabled && hasWatchVideoOnMobileTasks;
-  const tmpResult = handleAcceptQuest(17811);
+  const tmpResult = handleAcceptQuest(17825);
   const questDockAcceptQuest = tmpResult.useQuestDockAcceptQuest();
   handleAcceptQuest = questDockAcceptQuest.handleAcceptQuest;
   const items = [handleAcceptQuest];

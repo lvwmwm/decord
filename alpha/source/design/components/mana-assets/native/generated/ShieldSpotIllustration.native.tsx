@@ -1,11 +1,11 @@
 // Module ID: 8221
 // Function ID: 8222
 // Name: ShieldSpotIllustration
-// Dependencies: [19, 21, 8222, 8223, 8224, 7122, 6121, 2]
+// Dependencies: [19, 21, 8222, 8223, 8224, 7123, 6122, 2]
 
 // Module 8221 (ShieldSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7122 */;
+import react_native from "react-native" /* 7123 */;
 import _modDef8222 from "module_8222" /* 8222 */;
 import _modDef8223 from "module_8223" /* 8223 */;
 import _modDef8224 from "module_8224" /* 8224 */;

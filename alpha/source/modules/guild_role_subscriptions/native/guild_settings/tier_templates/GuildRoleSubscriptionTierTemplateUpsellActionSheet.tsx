@@ -1,19 +1,19 @@
-// Module ID: 19011
-// Function ID: 19012
+// Module ID: 19034
+// Function ID: 19035
 // Name: GuildRoleSubscriptionTierTemplateUpsellActionSheet
-// Dependencies: [32, 19, 17, 5399, 1071, 5245, 21, 5398, 575, 10163, 563, 7818, 1114, 9145, 5925, 5924, 5939, 9448, 5834, 2]
+// Dependencies: [32, 19, 17, 5399, 1071, 5245, 21, 5398, 575, 10163, 563, 7819, 1114, 9145, 5926, 5925, 5940, 9448, 5835, 2]
 // Exports: default
 
-// Module 19011 (GuildRoleSubscriptionTierTemplateUpsellActionSheet)
+// Module 19034 (GuildRoleSubscriptionTierTemplateUpsellActionSheet)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7819 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
 import useIsScreenLandscape from "useIsScreenLandscape" /* 10163 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;

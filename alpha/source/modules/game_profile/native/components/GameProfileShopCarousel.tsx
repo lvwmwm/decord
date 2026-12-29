@@ -1,14 +1,14 @@
 // Module ID: 9731
 // Function ID: 9732
 // Name: GameProfileShopCarousel
-// Dependencies: [19, 17, 21, 5398, 575, 9732, 9708, 9718, 9773, 9774, 9610, 8524, 7861, 1114, 7792, 9656, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 9732, 9708, 9718, 9773, 9774, 9610, 8524, 7862, 1114, 7793, 9656, 2]
 // Exports: default
 
 // Module 9731 (GameProfileShopCarousel)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8524 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
 import GameProfileSection from "GameProfileSection" /* 9708 */;
@@ -81,7 +81,7 @@ function GameProfileShopCarouselContent(trackAction) {
         snapToInterval: closeModal(9732).COLLECTIBLES_SHOP_CARD_WIDTH + closeModal(9732).COLLECTIBLES_SHOP_CARD_GAP,
         maintainVisibleContentPosition
       });
-      const FlashList = tmp2(7792).FlashList;
+      const FlashList = tmp2(7793).FlashList;
       tmp6 = <tmp11 style={null} headerStyle={null} title={intl.string(tmp2(1114).t["5DYPT8"])} onPressViewAll={tmp5}>{null}</tmp11>;
     }
   }

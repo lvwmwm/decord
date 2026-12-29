@@ -1,20 +1,20 @@
 // Module ID: 8069
 // Function ID: 8070
 // Name: conjurePreviewConnection
-// Dependencies: [5, 1392, 5552, 8070, 8072, 15564, 8025, 572, 11057, 7998, 8057, 7986, 8020, 7995, 11172, 11171, 15565, 2]
+// Dependencies: [5, 1392, 5552, 8070, 8072, 15615, 8026, 572, 11057, 7999, 8057, 7987, 8021, 7996, 11172, 11171, 15616, 2]
 // Exports: getOverlayBackgroundUrl, getPreviewScreenshotUrl, requestConjureCoverCapture, resetOverlayBackground, sendOverlayBackgroundBlur, uploadOverlayBackground
 
 // Module 8069 (conjurePreviewConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7995 */;
-import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 8020 */;
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 8025 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7987 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7996 */;
+import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 8021 */;
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 8026 */;
 import conjureChatConnection from "conjureChatConnection" /* 8057 */;
 import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 8070 */;
 import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8072 */;
 import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11057 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 15564 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 15615 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -548,7 +548,7 @@ obj = function _relayControlRequest() {
                           const obj3 = c0(closure_1_2[5]);
                           await obj3.awaitConjurePreviewClaim(closure_2_0, user.id);
                           return null != arg1;
-                        })),
+                        }), (failed) => closure_1_1.sendControlAck(user.id, failed)),
                 done: false
               };
               return obj4;
@@ -789,7 +789,7 @@ let obj2 = {
       });
       const tmp4 = require;
       if (true === has_activity.has_activity) {
-        const tmp4Result = tmp4(7998);
+        const tmp4Result = tmp4(7999);
         const result1 = tmp4Result.prefetchConjurePreviewFrame(projectId, { known: true });
       }
     }

@@ -1,17 +1,17 @@
-// Module ID: 12997
-// Function ID: 12998
+// Module ID: 13069
+// Function ID: 13070
 // Name: ModerateUserActionSheet
-// Dependencies: [19, 5311, 5262, 5330, 1392, 1071, 21, 5398, 504, 12998, 12999, 6021, 5834, 7878, 1114, 10949, 5973, 13000, 2128, 12996, 5318, 13021, 13003, 6128, 13023, 13025, 13027, 7818, 7817, 13029, 7113, 2]
+// Dependencies: [19, 5311, 5262, 5330, 1392, 1071, 21, 5398, 504, 13070, 13071, 6022, 5835, 7879, 1114, 10949, 5974, 13072, 2128, 13068, 5318, 13093, 13075, 6129, 13095, 13097, 13099, 7819, 7818, 13101, 7114, 2]
 
-// Module 12997 (ModerateUserActionSheet)
+// Module 13069 (ModerateUserActionSheet)
 import Constants from "Constants" /* 1071 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import GuildMemberUtils from "GuildMemberUtils" /* 12998 */;
-import useCanToggleCommunicationDisableOnUser from "useCanToggleCommunicationDisableOnUser" /* 12999 */;
-import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 13003 */;
-import showKickConfirmModalDefault from "showKickConfirmModal" /* 13023 */;
-import showBanConfirmModalDefault from "showBanConfirmModal" /* 13027 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import GuildMemberUtils from "GuildMemberUtils" /* 13070 */;
+import useCanToggleCommunicationDisableOnUser from "useCanToggleCommunicationDisableOnUser" /* 13071 */;
+import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 13075 */;
+import showKickConfirmModalDefault from "showKickConfirmModal" /* 13095 */;
+import showBanConfirmModalDefault from "showBanConfirmModal" /* 13099 */;
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -129,7 +129,7 @@ const memoResult = react.memo(function ModerateUserActionSheet(user) {
                       arr.pop();
                     }
                   };
-                  obj.pushLazy(asyncRequire(13000, dependencyMap.paths), obj2);
+                  obj.pushLazy(asyncRequire(13072, dependencyMap.paths), obj2);
                 }
         };
         const ActionSheetRow = tmp2(tmp3[13]).ActionSheetRow;

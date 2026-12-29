@@ -1,18 +1,18 @@
-// Module ID: 14390
-// Function ID: 14391
+// Module ID: 14454
+// Function ID: 14455
 // Name: GiftingPostPurchaseBadgeSection
-// Dependencies: [32, 19, 17, 9098, 21, 5398, 575, 14391, 1114, 3031, 10705, 5925, 3037, 14384, 5939, 8836, 2]
+// Dependencies: [32, 19, 17, 9098, 21, 5398, 575, 14455, 1114, 3031, 10705, 5926, 3037, 14448, 5940, 8836, 2]
 // Exports: default
 
-// Module 14390 (GiftingPostPurchaseBadgeSection)
+// Module 14454 (GiftingPostPurchaseBadgeSection)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef3031 from "module_3031" /* 3031 */;
 import _modDef3037 from "module_3037" /* 3037 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8836 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9098 */;
-import GiftingPostPurchaseSection from "GiftingPostPurchaseSection" /* 14384 */;
-import useGiftingPostPurchaseBadge from "useGiftingPostPurchaseBadge" /* 14391 */;
+import GiftingPostPurchaseSection from "GiftingPostPurchaseSection" /* 14448 */;
+import useGiftingPostPurchaseBadge from "useGiftingPostPurchaseBadge" /* 14455 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -109,14 +109,14 @@ function GiftingBadgeTier(tier) {
   items1[2] = metroImportAll(tmp9, { fill: outgoingFill, isHidden: isLast, isIncoming: false });
   items3 = [React4(metroRequire, obj3), , ];
   let str = "text-default";
-  const Text = tmp2(5925).Text;
+  const Text = tmp2(5926).Text;
   if (state === LOCKED) {
     str = "text-muted";
   }
   const obj6 = { variant: "body-xs/semibold", color: str, style: tmp.tierLabel, lineClamp: 1, children: tier2.name };
   items3[1] = metroImportAll(Text, obj6);
   let str2 = "text-subtle";
-  const Text2 = tmp2(5925).Text;
+  const Text2 = tmp2(5926).Text;
   if (state === LOCKED) {
     str2 = "text-muted";
   }
@@ -234,7 +234,7 @@ export default function GiftingPostPurchaseBadgeSection(isExpanded) {
     if (tmp9Result) {
       const obj5 = { style: tmp.footer, children: metroImportAll(Button, obj9) };
       obj9 = { variant: "primary", size: "sm", grow: true, icon: AssetRegistryDefault, text: intl.string(_modDef3037.pDCIPB), onPress: onSendGift };
-      Button = tmp2(5939).Button;
+      Button = tmp2(5940).Button;
       intl = tmp2(1114).intl;
       tmp9Result = tmp9(metroRequire, obj5);
     }

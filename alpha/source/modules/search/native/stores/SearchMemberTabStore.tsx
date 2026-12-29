@@ -1,13 +1,13 @@
-// Module ID: 12427
-// Function ID: 12428
+// Module ID: 12503
+// Function ID: 12504
 // Name: SearchMemberTabStore
-// Dependencies: [5250, 1071, 9228, 5335, 6799, 504, 572, 2]
+// Dependencies: [5250, 1071, 9228, 5335, 6800, 504, 572, 2]
 
-// Module 12427 (SearchMemberTabStore)
+// Module 12503 (SearchMemberTabStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import GuildUtilsDefault from "GuildUtils" /* 6799 */;
+import GuildUtilsDefault from "GuildUtils" /* 6800 */;
 import _modDef9228 from "module_9228" /* 9228 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;

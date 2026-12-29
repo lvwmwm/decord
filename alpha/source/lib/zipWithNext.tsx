@@ -1,10 +1,10 @@
-// Module ID: 5705
-// Function ID: 5706
+// Module ID: 5706
+// Function ID: 5707
 // Name: zipWithNext
 // Dependencies: [2]
 // Exports: default
 
-// Module 5705 (zipWithNext)
+// Module 5706 (zipWithNext)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/zipWithNext.tsx");

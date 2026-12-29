@@ -1,20 +1,20 @@
-// Module ID: 5594
-// Function ID: 5595
+// Module ID: 5595
+// Function ID: 5596
 // Name: RTCConnectionStore
-// Dependencies: [5588, 502, 5595, 1071, 5602, 3, 5604, 5718, 572, 16462, 5246, 5606, 504, 16463, 1259, 2128, 2]
+// Dependencies: [5589, 502, 5596, 1071, 5603, 3, 5605, 5719, 572, 16513, 5246, 5607, 504, 16514, 1259, 2128, 2]
 
-// Module 5594 (RTCConnectionStore)
+// Module 5595 (RTCConnectionStore)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import Constants2 from "Constants" /* 5602 */;
-import TimeUtils from "TimeUtils" /* 5606 */;
-import VoiceStateAnalyticsDefault from "VoiceStateAnalytics" /* 16462 */;
-import trackVideoToggle from "trackVideoToggle" /* 16463 */;
-import GameConsoleStore from "GameConsoleStore" /* 5588 */;
+import Constants2 from "Constants" /* 5603 */;
+import TimeUtils from "TimeUtils" /* 5607 */;
+import VoiceStateAnalyticsDefault from "VoiceStateAnalytics" /* 16513 */;
+import trackVideoToggle from "trackVideoToggle" /* 16514 */;
+import GameConsoleStore from "GameConsoleStore" /* 5589 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5595 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5596 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -38,8 +38,8 @@ function createRTCConnection(guildId, channelId, createdTime) {
     let obj = { userId: id, sessionId, guildId, channelId, joinVoiceId, createdTime };
     const self3 = this;
     const self4 = this;
-    _default = new _default(5604).default(obj);
-    _default.on(_default(5718).RTCConnectionEvent.State, (state, arg1, arg2) => {
+    _default = new _default(5605).default(obj);
+    _default.on(_default(5719).RTCConnectionEvent.State, (state, arg1, arg2) => {
       const dispatch = DispatcherDefault.dispatch;
       const obj = { type: "RTC_CONNECTION_STATE", state };
       DispatcherDefault;
@@ -47,57 +47,57 @@ function createRTCConnection(guildId, channelId, createdTime) {
       const merged1 = Object.assign(arg2);
       dispatch(obj);
     });
-    _default.on(_default(5718).RTCConnectionEvent.Video, (guildId, channelId, userId, streamId, rtcServerId) => {
+    _default.on(_default(5719).RTCConnectionEvent.Video, (guildId, channelId, userId, streamId, rtcServerId) => {
       const obj = DispatcherDefault;
       obj2 = { type: "RTC_CONNECTION_VIDEO", guildId, channelId, userId, streamId, rtcServerId, context: MediaEngineContextTypes.DEFAULT, mediaEngineConnectionId: _default.getMediaEngineConnectionId() };
       obj.dispatch(obj2);
     });
-    _default.on(_default(5718).RTCConnectionEvent.Ping, (pings, quality) => {
+    _default.on(_default(5719).RTCConnectionEvent.Ping, (pings, quality) => {
       const obj = DispatcherDefault;
       obj2 = { type: "RTC_CONNECTION_PING", pings, quality };
       obj.dispatch(obj2);
     });
-    _default.on(_default(5718).RTCConnectionEvent.OutboundLossRate, (lossRate) => {
+    _default.on(_default(5719).RTCConnectionEvent.OutboundLossRate, (lossRate) => {
       const obj = DispatcherDefault;
       obj2 = { type: "RTC_CONNECTION_LOSS_RATE", lossRate };
       obj.dispatch(obj2);
     });
-    _default.on(_default(5718).RTCConnectionEvent.Speaking, (userId, speaking) => {
+    _default.on(_default(5719).RTCConnectionEvent.Speaking, (userId, speaking) => {
       const obj = closure_17;
       if (closure_17 != null) {
         obj.setSpeaking(userId, speaking);
       }
     });
-    _default.on(_default(5718).RTCConnectionEvent.Flags, (userId, flags) => {
+    _default.on(_default(5719).RTCConnectionEvent.Flags, (userId, flags) => {
       const obj = DispatcherDefault;
       obj2 = { type: "RTC_CONNECTION_FLAGS", flags, userId, guildId: _default.guildId, channelId: _default.channelId, context: _default.context };
       obj.dispatch(obj2);
     });
-    _default.on(_default(5718).RTCConnectionEvent.UsersMerged, (userIds, context) => {
+    _default.on(_default(5719).RTCConnectionEvent.UsersMerged, (userIds, context) => {
       const obj = DispatcherDefault;
       obj2 = { type: "RTC_CONNECTION_USERS_MERGED", userIds, context };
       obj.dispatch(obj2);
     });
-    _default.on(_default(5718).RTCConnectionEvent.ClientConnect, (userIds) => {
+    _default.on(_default(5719).RTCConnectionEvent.ClientConnect, (userIds) => {
       const obj = DispatcherDefault;
       obj2 = { type: "RTC_CONNECTION_CLIENT_CONNECT", userIds, guildId: _default.guildId, channelId: _default.channelId, context: _default.context };
       obj.dispatch(obj2);
     });
-    _default.on(_default(5718).RTCConnectionEvent.ClientDisconnect, (userId) => {
+    _default.on(_default(5719).RTCConnectionEvent.ClientDisconnect, (userId) => {
       const obj = DispatcherDefault;
       obj2 = { type: "RTC_CONNECTION_CLIENT_DISCONNECT", userId, guildId: _default.guildId, channelId: _default.channelId, context: _default.context };
       obj.dispatch(obj2);
     });
-    _default.on(_default(5718).RTCConnectionEvent.Platform, (userId, platform, channelId) => {
+    _default.on(_default(5719).RTCConnectionEvent.Platform, (userId, platform, channelId) => {
       const obj = DispatcherDefault;
       obj2 = { type: "RTC_CONNECTION_PLATFORM", platform, userId, channelId };
       obj.dispatch(obj2);
     });
-    _default.on(_default(5718).RTCConnectionEvent.SecureFramesUpdate, () => {
+    _default.on(_default(5719).RTCConnectionEvent.SecureFramesUpdate, () => {
       const obj = DispatcherDefault;
       obj.dispatch({ type: "RTC_CONNECTION_SECURE_FRAMES_UPDATE" });
     });
-    _default.on(_default(5718).RTCConnectionEvent.RosterMapUpdate, (userIds) => {
+    _default.on(_default(5719).RTCConnectionEvent.RosterMapUpdate, (userIds) => {
       const obj = DispatcherDefault;
       obj2 = { type: "RTC_CONNECTION_ROSTER_MAP_UPDATE", userIds };
       obj.dispatch(obj2);

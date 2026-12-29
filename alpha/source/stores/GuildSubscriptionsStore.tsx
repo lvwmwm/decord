@@ -1,28 +1,28 @@
-// Module ID: 7948
-// Function ID: 7949
+// Module ID: 7949
+// Function ID: 7950
 // Name: GuildSubscriptionsStore
-// Dependencies: [32, 5823, 5331, 7949, 502, 7972, 8481, 5250, 6264, 5311, 5262, 5594, 5340, 5302, 5767, 1071, 15579, 572, 5270, 12, 504, 2]
+// Dependencies: [32, 5824, 5331, 7950, 502, 7973, 8481, 5250, 6265, 5311, 5262, 5595, 5340, 5302, 5768, 1071, 15631, 572, 5270, 12, 504, 2]
 
-// Module 7948 (GuildSubscriptionsStore)
+// Module 7949 (GuildSubscriptionsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5270 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 7972 */;
-import GuildSubscriptionsDefault from "GuildSubscriptions" /* 15579 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7973 */;
+import GuildSubscriptionsDefault from "GuildSubscriptions" /* 15631 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ExperimentStore from "ExperimentStore" /* 5823 */;
+import ExperimentStore from "ExperimentStore" /* 5824 */;
 import LurkingStore from "LurkingStore" /* 5331 */;
-import SpotifyStore from "SpotifyStore" /* 7949 */;
+import SpotifyStore from "SpotifyStore" /* 7950 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelSectionStore from "ChannelSectionStore" /* 8481 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6264 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6265 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

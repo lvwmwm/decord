@@ -1,16 +1,16 @@
-// Module ID: 21065
-// Function ID: 21066
+// Module ID: 21087
+// Function ID: 21088
 // Name: useCommandPermissionIdentifier
-// Dependencies: [5250, 5311, 5305, 5340, 5599, 1392, 8486, 504, 6022, 2]
+// Dependencies: [5250, 5311, 5305, 5340, 5600, 1392, 8486, 504, 6023, 2]
 // Exports: useCommandPermissionChannel, useCommandPermissionRole, useCommandPermissionUser
 
-// Module 21065 (useCommandPermissionIdentifier)
-import useChannelName from "useChannelName" /* 6022 */;
+// Module 21087 (useCommandPermissionIdentifier)
+import useChannelName from "useChannelName" /* 6023 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
-import StreamerModeStore from "StreamerModeStore" /* 5599 */;
+import StreamerModeStore from "StreamerModeStore" /* 5600 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
@@ -33,7 +33,7 @@ export function useCommandPermissionChannel(id, id2, getChannelIconComponentWith
     let channelName1;
     const tmp = closure_3;
     if (tmp) {
-      return { icon: "tag", name: "code", categoryName: "default" };
+      return { icon: "t", name: "code", categoryName: "constructor" };
     } else {
       const channel = ChannelStore.getChannel(closure_1);
       let parent_id;

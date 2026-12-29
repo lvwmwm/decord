@@ -1,13 +1,13 @@
 // Module ID: 10541
 // Function ID: 10542
 // Name: WhatYouLoseProfileImage
-// Dependencies: [19, 21, 10542, 10543, 6121, 7122, 2]
+// Dependencies: [19, 21, 10542, 10543, 6122, 7123, 2]
 // Exports: WhatYouLoseProfileImage
 
 // Module 10541 (WhatYouLoseProfileImage)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import react_native from "react-native" /* 7122 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import react_native from "react-native" /* 7123 */;
 import _modDef10542 from "module_10542" /* 10542 */;
 import _modDef10543 from "module_10543" /* 10543 */;
 import react from "react" /* 19 */;

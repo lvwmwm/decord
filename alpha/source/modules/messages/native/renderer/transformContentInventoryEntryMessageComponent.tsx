@@ -1,7 +1,7 @@
 // Module ID: 8882
 // Function ID: 8883
 // Name: transformContentInventoryEntryMessageComponent
-// Dependencies: [17, 2174, 2199, 1392, 2153, 8883, 6021, 1421, 8394, 8884, 8885, 5395, 8887, 1088, 1114, 8843, 8102, 6925, 7970, 8889, 8890, 8891, 8888, 2]
+// Dependencies: [17, 2174, 2199, 1392, 2153, 8883, 6022, 1421, 8394, 8884, 8885, 5395, 8887, 1088, 1114, 8843, 8102, 6926, 7971, 8889, 8890, 8891, 8888, 2]
 // Exports: transformToRowGeneratedContentInventoryEntryComponent
 
 // Module 8882 (transformContentInventoryEntryMessageComponent)
@@ -10,8 +10,8 @@ import intl5 from "intl" /* 1114 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1421 */;
 import Constants from "Constants" /* 2153 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7970 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7971 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8102 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 8394 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 8843 */;
@@ -251,7 +251,7 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
             const items9 = [];
             const push = items9.push;
             const timestamp = message.timestamp;
-            const obj10 = { badgeUrl: obj.resolveAssetSource(tmp6(6925)).uri };
+            const obj10 = { badgeUrl: obj.resolveAssetSource(tmp6(6926)).uri };
             const time = timestamp.getTime();
             const obj12 = { text: tmpResult46.formatEntryTimestamp(contentInventoryEntry, LocaleStore.locale, time), ariaDescription: formatEntryTimestamp(contentInventoryEntry, locale, time, obj13) };
             const merged = Object.assign(obj10);

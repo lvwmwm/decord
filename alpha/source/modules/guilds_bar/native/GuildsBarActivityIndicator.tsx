@@ -1,27 +1,27 @@
-// Module ID: 19141
-// Function ID: 19142
+// Module ID: 19164
+// Function ID: 19165
 // Name: GuildsBarActivityIndicator
-// Dependencies: [19, 21, 5398, 575, 5916, 6876, 1189, 9475, 9473, 6987, 8442, 9787, 19142, 11404, 19143, 6991, 19144, 6996, 6925, 19140, 2]
+// Dependencies: [19, 21, 5398, 575, 5917, 6877, 1189, 9475, 9473, 6988, 8442, 9787, 19165, 11403, 19166, 6992, 19167, 6997, 6926, 19163, 2]
 // Exports: useActivityIndicatorState
 
-// Module 19141 (GuildsBarActivityIndicator)
+// Module 19164 (GuildsBarActivityIndicator)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5916 */;
-import NativeViewDefault from "NativeView" /* 6876 */;
-import AssetRegistryDefault from "AssetRegistry" /* 6925 */;
-import StageIcon from "StageIcon" /* 6987 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 6991 */;
-import AppsIcon from "AppsIcon" /* 6996 */;
+import useToken from "useToken" /* 5917 */;
+import NativeViewDefault from "NativeView" /* 6877 */;
+import AssetRegistryDefault from "AssetRegistry" /* 6926 */;
+import StageIcon from "StageIcon" /* 6988 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 6992 */;
+import AppsIcon from "AppsIcon" /* 6997 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 8442 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 9473 */;
 import CalendarIcon from "CalendarIcon" /* 9475 */;
 import ScreenIcon from "ScreenIcon" /* 9787 */;
-import VideoIcon from "VideoIcon" /* 11404 */;
-import useGuildsBarGuildMediaStateDefault from "useGuildsBarGuildMediaState" /* 19140 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 19142 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 19143 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 19144 */;
+import VideoIcon from "VideoIcon" /* 11403 */;
+import useGuildsBarGuildMediaStateDefault from "useGuildsBarGuildMediaState" /* 19163 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 19165 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 19166 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 19167 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

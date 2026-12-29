@@ -1,7 +1,7 @@
 // Module ID: 9223
 // Function ID: 9224
 // Name: ForwardModal
-// Dependencies: [5, 32, 19, 17, 8615, 9178, 5250, 6333, 9208, 9224, 9225, 21, 5398, 575, 1503, 9226, 504, 9221, 9220, 7056, 9243, 6116, 1114, 1258, 9246, 5847, 9247, 9248, 5965, 9281, 9282, 6013, 5836, 5837, 6115, 7868, 1383, 9285, 8096, 6130, 10820, 14298, 15176, 14308, 2]
+// Dependencies: [5, 32, 19, 17, 8615, 9178, 5250, 6334, 9208, 9224, 9225, 21, 5398, 575, 1503, 9226, 504, 9221, 9220, 7057, 9243, 6117, 1114, 1258, 9246, 5848, 9247, 9248, 5966, 9281, 9282, 6014, 5837, 5838, 6116, 7869, 1383, 9285, 8096, 6131, 10820, 14362, 15230, 14372, 2]
 // Exports: default
 
 // Module 9223 (ForwardModal)
@@ -9,12 +9,12 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5837 */;
-import ChannelUtils from "ChannelUtils" /* 6013 */;
-import ToastUtils from "ToastUtils" /* 6115 */;
-import LinkIcon from "LinkIcon" /* 6130 */;
-import ClipboardUtils from "ClipboardUtils" /* 7868 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5838 */;
+import ChannelUtils from "ChannelUtils" /* 6014 */;
+import ToastUtils from "ToastUtils" /* 6116 */;
+import LinkIcon from "LinkIcon" /* 6131 */;
+import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 8096 */;
 import ForwardModalUtils from "ForwardModalUtils" /* 9220 */;
 import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 9221 */;
@@ -28,7 +28,7 @@ import react from "react" /* 19 */;
 import ConversationStore from "ConversationStore" /* 8615 */;
 import ICYMIStore from "ICYMIStore" /* 9178 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import MessageStore from "MessageStore" /* 6333 */;
+import MessageStore from "MessageStore" /* 6334 */;
 import MessagePreviewStore from "MessagePreviewStore" /* 9208 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

@@ -1,7 +1,7 @@
 // Module ID: 8748
 // Function ID: 8749
 // Name: MobileCodeHighlighter
-// Dependencies: [5, 19, 17, 8749, 1245, 8750, 1151, 2128, 8751, 8753, 7016, 2]
+// Dependencies: [5, 19, 17, 8749, 1245, 8750, 1151, 2128, 8751, 8753, 7017, 2]
 // Exports: getLinearHighlightState, highlightMessageCodeBlocks, highlightMobileCode, highlightMobileCodeAsync, loadMobileGrammars, toHighlightRuns, useLinearHighlightLanguage, useMobileGrammarsLoaded
 
 // Module 8748 (MobileCodeHighlighter)
@@ -506,7 +506,7 @@ export function highlightMessageCodeBlocks(content) {
   obj = enabled(8750);
   if (obj.hasCodeHighlighter()) {
     let c1 = false;
-    const tmpResult = tmp(7016);
+    const tmpResult = tmp(7017);
     tmpResult.walkAst(content, (type) => {
       if ("codeBlock" === type.type) {
         if (typeof type.content === "string") {

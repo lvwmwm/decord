@@ -1,7 +1,7 @@
 // Module ID: 8722
 // Function ID: 8723
 // Name: RoleSubscriptionPurchaseSystemMessage
-// Dependencies: [5250, 5262, 1071, 6711, 8647, 8681, 8682, 8676, 1421, 1419, 8649, 1114, 8651, 2]
+// Dependencies: [5250, 5262, 1071, 6712, 8647, 8681, 8682, 8676, 1421, 1419, 8649, 1114, 8651, 2]
 // Exports: createRoleSubscriptionPurchaseSystemMessage
 
 // Module 8722 (RoleSubscriptionPurchaseSystemMessage)
@@ -9,7 +9,7 @@ import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1421 */;
-import useMessageAuthor from "useMessageAuthor" /* 6711 */;
+import useMessageAuthor from "useMessageAuthor" /* 6712 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8647 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8649 */;
 import createCommonMessageDefault from "createCommonMessage" /* 8651 */;

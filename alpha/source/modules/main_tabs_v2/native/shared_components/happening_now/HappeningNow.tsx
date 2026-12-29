@@ -1,32 +1,32 @@
-// Module ID: 18815
-// Function ID: 18816
+// Module ID: 18829
+// Function ID: 18830
 // Name: HappeningNow
-// Dependencies: [32, 19, 17, 17933, 1071, 21, 7609, 5398, 575, 7189, 7510, 18816, 1259, 5934, 1510, 18817, 7834, 7861, 18824, 18825, 1662, 12123, 12, 7792, 1114, 18826, 18827, 18844, 18845, 18846, 18830, 18843, 18847, 18842, 18829, 1258, 2]
+// Dependencies: [32, 19, 17, 17947, 1071, 21, 7610, 5398, 575, 7190, 7511, 18830, 1259, 5935, 1510, 18831, 7835, 7862, 18838, 18839, 1662, 12122, 12, 7793, 1114, 18840, 18841, 18858, 18859, 18860, 18844, 18857, 18861, 18856, 18843, 1258, 2]
 
-// Module 18815 (HappeningNow)
+// Module 18829 (HappeningNow)
 import _mod12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
-import updateSharedValueIfChanged from "updateSharedValueIfChanged" /* 12123 */;
-import happeningNowRankingUtils from "happeningNowRankingUtils" /* 18824 */;
-import HappeningNowCardPlaceholder from "HappeningNowCardPlaceholder" /* 18826 */;
-import HappeningNowCardLiveStageDefault from "HappeningNowCardLiveStage" /* 18827 */;
-import HappeningNowCardUnifiedVCDefault from "HappeningNowCardUnifiedVC" /* 18829 */;
-import HappeningNowCardActivityDefault from "HappeningNowCardActivity" /* 18830 */;
-import HappeningNowCardEmbeddedActivityDefault from "HappeningNowCardEmbeddedActivity" /* 18842 */;
-import HappeningNowCardVoiceDefault from "HappeningNowCardVoice" /* 18843 */;
-import HappeningNowCardEventDefault from "HappeningNowCardEvent" /* 18844 */;
-import HappeningNowCardActiveChannelDefault from "HappeningNowCardActiveChannel" /* 18845 */;
-import HappeningNowCardUserDefault from "HappeningNowCardUser" /* 18846 */;
-import HappeningNowActions from "HappeningNowActions" /* 18847 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
+import updateSharedValueIfChanged from "updateSharedValueIfChanged" /* 12122 */;
+import happeningNowRankingUtils from "happeningNowRankingUtils" /* 18838 */;
+import HappeningNowCardPlaceholder from "HappeningNowCardPlaceholder" /* 18840 */;
+import HappeningNowCardLiveStageDefault from "HappeningNowCardLiveStage" /* 18841 */;
+import HappeningNowCardUnifiedVCDefault from "HappeningNowCardUnifiedVC" /* 18843 */;
+import HappeningNowCardActivityDefault from "HappeningNowCardActivity" /* 18844 */;
+import HappeningNowCardEmbeddedActivityDefault from "HappeningNowCardEmbeddedActivity" /* 18856 */;
+import HappeningNowCardVoiceDefault from "HappeningNowCardVoice" /* 18857 */;
+import HappeningNowCardEventDefault from "HappeningNowCardEvent" /* 18858 */;
+import HappeningNowCardActiveChannelDefault from "HappeningNowCardActiveChannel" /* 18859 */;
+import HappeningNowCardUserDefault from "HappeningNowCardUser" /* 18860 */;
+import HappeningNowActions from "HappeningNowActions" /* 18861 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17933 */;
-import ReanimatedHelperTypes from "ReanimatedHelperTypes" /* 7609 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17947 */;
+import ReanimatedHelperTypes from "ReanimatedHelperTypes" /* 7610 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
@@ -278,7 +278,7 @@ const memoResult = react.memo(function HappeningNow(listRef) {
   let tmp3 = data;
   let obj = listRef(data[14]);
   const isFocused1 = obj.useIsFocused();
-  let obj2 = { withoutUserCards: "JSON", guildId: "t", showMultipleActivitiesPerChannel: null, isFocused: isFocused1 };
+  let obj2 = { withoutUserCards: "JSON", guildId: "t", showMultipleActivitiesPerChannel: true, isFocused: isFocused1 };
   const tmp7 = _slicedToArray(isFocused1(data[15])(cards, obj2), 2);
   data = tmp7[0];
   const tmp6 = _slicedToArray;

@@ -1,12 +1,12 @@
 // Module ID: 10178
 // Function ID: 10179
 // Name: application_commands/ApplicationCommandBuiltIns
-// Dependencies: [5340, 1392, 6895, 2126, 8488, 1114, 6022, 10179, 8194, 6228, 2]
+// Dependencies: [5340, 1392, 6896, 2126, 8488, 1114, 6023, 10179, 8194, 6229, 2]
 
 // Module 10178 (application_commands/ApplicationCommandBuiltIns)
 import Server from "Server" /* 2126 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6895 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6896 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8488 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -33,7 +33,7 @@ let obj = {
     let intl4;
     channel = channel.channel;
     if (null != channel) {
-      const obj4 = channel(6022);
+      const obj4 = channel(6023);
       const channelName = obj4.computeChannelName(channel, UserStore, RelationshipStore);
       const intl5 = channel(1114).intl;
       const obj2 = { name: channelName };

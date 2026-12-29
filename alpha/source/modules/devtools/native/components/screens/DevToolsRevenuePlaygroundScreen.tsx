@@ -1,27 +1,27 @@
-// Module ID: 18347
-// Function ID: 18348
+// Module ID: 18361
+// Function ID: 18362
 // Name: DevToolsRevenuePlaygroundScreen
-// Dependencies: [5, 32, 19, 17, 8827, 8819, 1234, 5250, 5302, 1392, 5928, 1394, 21, 572, 563, 1289, 6116, 7022, 7035, 7113, 7874, 6228, 1189, 575, 10700, 5398, 6218, 5834, 18348, 2128, 7879, 18355, 10463, 11462, 5973, 18356, 6187, 7861, 18359, 18364, 18366, 18369, 2]
+// Dependencies: [5, 32, 19, 17, 8827, 8819, 1234, 5250, 5302, 1392, 5929, 1394, 21, 572, 563, 1289, 6117, 7023, 7036, 7114, 7875, 6229, 1189, 575, 10700, 5398, 6219, 5835, 18362, 2128, 7880, 18369, 10463, 11461, 5974, 18370, 6188, 7862, 18373, 18378, 18380, 18383, 2]
 // Exports: default
 
-// Module 18347 (DevToolsRevenuePlaygroundScreen)
+// Module 18361 (DevToolsRevenuePlaygroundScreen)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import DevSettingsStore2 from "DevSettingsStore" /* 5928 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6187 */;
-import TableRow6 from "TableRow" /* 7022 */;
-import TableRowArrow from "TableRowArrow" /* 7035 */;
-import TableRowGroup4 from "TableRowGroup" /* 7113 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7874 */;
-import TableSwitchRow2 from "TableSwitchRow" /* 7879 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import DevSettingsStore2 from "DevSettingsStore" /* 5929 */;
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6188 */;
+import TableRow6 from "TableRow" /* 7023 */;
+import TableRowArrow from "TableRowArrow" /* 7036 */;
+import TableRowGroup4 from "TableRowGroup" /* 7114 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
+import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7875 */;
+import TableSwitchRow2 from "TableSwitchRow" /* 7880 */;
 import IAPUtils from "IAPUtils" /* 10463 */;
-import BundleUpdaterDefault from "BundleUpdater" /* 11462 */;
-import DevSettingsActions from "DevSettingsActions" /* 18355 */;
+import BundleUpdaterDefault from "BundleUpdater" /* 11461 */;
+import DevSettingsActions from "DevSettingsActions" /* 18369 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -689,10 +689,10 @@ function TrialOfferSheetExample() {
   }
   const tmp = premiumTrialOffer;
   const tmp2 = dependencyMap;
-  let obj = premiumTrialOffer(6218);
+  let obj = premiumTrialOffer(6219);
   premiumTrialOffer = obj.usePremiumTrialOffer();
-  const TableRowGroup = premiumTrialOffer(7113).TableRowGroup;
-  const TableRow = premiumTrialOffer(7022).TableRow;
+  const TableRowGroup = premiumTrialOffer(7114).TableRowGroup;
+  const TableRow = premiumTrialOffer(7023).TableRow;
   let obj2 = {
     label: "Trial Offer Nitro Basic",
     subLabel: str2,
@@ -701,12 +701,12 @@ function TrialOfferSheetExample() {
       if (null != premiumTrialOffer) {
         const obj2 = { fallbackPremiumType: tmp, userTrialOffer: tmp2, markAsDismissed };
         const obj = ActionSheetActionCreatorsDefault;
-        obj.openLazy(asyncRequire(18348, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
+        obj.openLazy(asyncRequire(18362, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
       }
     }
   };
   items = [closure_17(TableRow, obj2), ];
-  const TableRow2 = tmp(7022).TableRow;
+  const TableRow2 = tmp(7023).TableRow;
   const obj3 = { title: "Trial Offers", hasIcons: false, children: items };
   const obj4 = {
     label: "Trial Offer Nitro",
@@ -716,7 +716,7 @@ function TrialOfferSheetExample() {
       if (null != premiumTrialOffer) {
         const obj2 = { fallbackPremiumType: tmp, userTrialOffer: tmp2, markAsDismissed };
         const obj = ActionSheetActionCreatorsDefault;
-        obj.openLazy(asyncRequire(18348, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
+        obj.openLazy(asyncRequire(18362, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
       }
     }
   };

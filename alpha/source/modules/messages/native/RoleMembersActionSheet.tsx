@@ -1,17 +1,17 @@
-// Module ID: 12632
-// Function ID: 12633
+// Module ID: 12708
+// Function ID: 12709
 // Name: RoleMembersActionSheet
-// Dependencies: [19, 17, 5399, 7972, 5305, 21, 5398, 575, 11, 7797, 504, 7795, 1189, 5925, 7818, 12633, 2]
+// Dependencies: [19, 17, 5399, 7973, 5305, 21, 5398, 575, 11, 7798, 504, 7796, 1189, 5926, 7819, 12709, 2]
 // Exports: default
 
-// Module 12632 (RoleMembersActionSheet)
+// Module 12708 (RoleMembersActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import GuildRoleMemberActionCreators from "GuildRoleMemberActionCreators" /* 7797 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 7972 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import GuildRoleMemberActionCreators from "GuildRoleMemberActionCreators" /* 7798 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7973 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
@@ -79,7 +79,7 @@ export default function RoleMembersActionSheet(guildId) {
   const tmp9 = roleId;
   let obj3 = roleId(11);
   const result = obj3.castGuildIdAsEveryoneGuildRoleId(guildId);
-  const tmp11 = roleId(7795)(guildId);
+  const tmp11 = roleId(7796)(guildId);
   let tmp12 = null;
   if (roleId !== result) {
     let tmp13;
@@ -96,9 +96,9 @@ export default function RoleMembersActionSheet(guildId) {
   let tmp16Result = null;
   if (null != stateFromStores) {
     let obj4 = { scrollable: true, header: tmp14, children: closure_8(tmp9Result, obj5) };
-    const BottomSheet = tmp3(7818).BottomSheet;
+    const BottomSheet = tmp3(7819).BottomSheet;
     obj5 = { guildId, channelId, roleId, headerShown: false, inActionSheet: true, disableStickySections: true, disableThemedGradient: true };
-    tmp9Result = tmp9(12633);
+    tmp9Result = tmp9(12709);
     if (channelId == null) {
       channelId = EVERYONE_CHANNEL_ID;
     }

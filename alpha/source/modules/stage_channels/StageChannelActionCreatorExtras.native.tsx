@@ -1,22 +1,22 @@
 // Module ID: 8181
 // Function ID: 8182
 // Name: StageChannelActionCreatorExtras
-// Dependencies: [8182, 8183, 6242, 1071, 5834, 8185, 2128, 8419, 8422, 15513, 12078, 1109, 9326, 5543, 5973, 10128, 5977, 8421, 2]
+// Dependencies: [8182, 8183, 6243, 1071, 5835, 8185, 2128, 8419, 8422, 15565, 12077, 1109, 9326, 5543, 5974, 10128, 5978, 8421, 2]
 // Exports: navigateToStage, openEndGuildEventConfirmationModal, openEndStageModal, openStageBlockedUsersSheet, openStageChannelSettings, openStageSettingsSheet, shouldShowBlockedUsers, showChannelChangeConfirmationAlert, showPlatformUserProfile
 
 // Module 8181 (StageChannelActionCreatorExtras)
 import Constants from "Constants" /* 1071 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import useIsOnStartStageScreenStore from "useIsOnStartStageScreenStore" /* 8183 */;
 import useStageBlockedUsersCount from "useStageBlockedUsersCount" /* 8421 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9326 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12078 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12077 */;
 import VoicePanelStore from "VoicePanelStore" /* 8182 */;
-import StageChannelsConstants from "StageChannelsConstants" /* 6242 */;
+import StageChannelsConstants from "StageChannelsConstants" /* 6243 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -73,7 +73,7 @@ export function openStageSettingsSheet(channelId, onOpenRTCDebugOverlay) {
 export function openEndStageModal(channel) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { channel };
-  obj.openLazy(asyncRequire(15513, dependencyMap.paths), metroImportAll, obj2);
+  obj.openLazy(asyncRequire(15565, dependencyMap.paths), metroImportAll, obj2);
 }
 export { openStageChannel };
 export function showPlatformUserProfile(arg0) {

@@ -1,13 +1,13 @@
-// Module ID: 19580
-// Function ID: 19581
+// Module ID: 19612
+// Function ID: 19613
 // Name: useConjureMobilePublishReview
-// Dependencies: [5, 32, 19, 19581, 11077, 6116, 19584, 19585, 2]
+// Dependencies: [5, 32, 19, 19613, 11077, 6117, 19616, 19617, 2]
 // Exports: default
 
-// Module 19580 (useConjureMobilePublishReview)
-import useConjurePublishReviewDefault from "useConjurePublishReview" /* 19581 */;
-import requestConjureAppIconDefault from "requestConjureAppIcon" /* 19584 */;
-import requestConjureAppCoverDefault from "requestConjureAppCover" /* 19585 */;
+// Module 19612 (useConjureMobilePublishReview)
+import useConjurePublishReviewDefault from "useConjurePublishReview" /* 19613 */;
+import requestConjureAppIconDefault from "requestConjureAppIcon" /* 19616 */;
+import requestConjureAppCoverDefault from "requestConjureAppCover" /* 19617 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

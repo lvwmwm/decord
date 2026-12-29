@@ -1,25 +1,30 @@
 // Module ID: 16773
 // Function ID: 16774
-// Dependencies: [16739, 16760, 16774, 16784, 16785]
+// Dependencies: [16686, 16774]
+// Exports: getSupportedTimeZones
 
 // Module 16773
-import _mod16739 from "module_16739" /* 16739 */;
-import _mod16760 from "module_16760" /* 16760 */;
-import f2 from "f" /* 16774 */;
-import _mod16784 from "module_16784" /* 16784 */;
-import _mod16785 from "module_16785" /* 16785 */;
+const require = globalThis.__r;
+let _require;
 
-function ownKeys(arg0) {
-  const obj = f2;
-  const fResult = obj.f(_mod16784(arg0));
-  const f = _mod16785.f;
-  let tmp2 = fResult;
-  if (f) {
-    tmp2 = closure_2(fResult, f(arg0));
-  }
-  return tmp2;
+
+export function getSupportedTimeZones(locale) {
+  _require = locale;
+  const timezones = require("module_16774").timezones;
+  return timezones.filter((item) => {
+    function isSupported(timeZone, arg1) {
+      let str = arg1;
+      if (undefined === arg1) {
+        str = "en";
+      }
+      try {
+        const obj = { timeZone };
+        const memoizedDateTimeFormat = locale(closure_1_1[0]).createMemoizedDateTimeFormat(str, obj);
+        return memoizedDateTimeFormat.resolvedOptions().timeZone === timeZone;
+      } catch (err) {
+        return false;
+      }
+    }
+    return isSupported(item, locale);
+  });
 }
-let closure_2 = _mod16739([].concat);
-_mod16760("Reflect", "ownKeys") || ownKeys;
-
-export default _mod16760("Reflect", "ownKeys") || ownKeys;

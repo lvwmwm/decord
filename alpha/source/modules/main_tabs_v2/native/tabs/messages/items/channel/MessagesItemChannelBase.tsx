@@ -1,21 +1,21 @@
-// Module ID: 18786
-// Function ID: 18787
+// Module ID: 18800
+// Function ID: 18801
 // Name: MessagesItemChannelBase
-// Dependencies: [19, 17, 5786, 5577, 5340, 5302, 6265, 1392, 21, 5398, 575, 504, 18787, 10854, 1383, 8194, 5965, 10881, 7031, 9459, 1114, 9039, 18788, 9309, 9035, 18789, 9095, 18790, 5787, 2]
+// Dependencies: [19, 17, 5787, 5577, 5340, 5302, 6266, 1392, 21, 5398, 575, 504, 18801, 10854, 1383, 8194, 5966, 10881, 7032, 9459, 1114, 9039, 18802, 9309, 9035, 18803, 9095, 18804, 5788, 2]
 
-// Module 18786 (MessagesItemChannelBase)
+// Module 18800 (MessagesItemChannelBase)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import transitionToChannel from "transitionToChannel" /* 5965 */;
+import transitionToChannel from "transitionToChannel" /* 5966 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10881 */;
 import react from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -99,7 +99,7 @@ const memoResult = react.memo(function MessagesItemChannelBase(channel) {
       obj3 = { status: PresenceStore.getStatus(channel.getRecipientId()), activities };
       const obj2 = { status: PresenceStore.getStatus(channel.getRecipientId()), activities };
     } else {
-      obj3 = { status: "t", activities: "formatToPlainString" };
+      obj3 = { status: "getCurrentUser", activities: "fileBytes" };
     }
     return obj3;
   });

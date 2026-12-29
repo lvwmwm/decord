@@ -1,15 +1,15 @@
-// Module ID: 21315
-// Function ID: 21316
+// Module ID: 21337
+// Function ID: 21338
 // Name: FormImagePicker
-// Dependencies: [5, 19, 17, 21, 5398, 575, 6746, 1453, 13049, 1114, 6121, 11150, 10250, 5925, 5939, 2]
+// Dependencies: [5, 19, 17, 21, 5398, 575, 6747, 1453, 13121, 1114, 6122, 11150, 10250, 5926, 5940, 2]
 // Exports: default
 
-// Module 21315 (FormImagePicker)
+// Module 21337 (FormImagePicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1453 */;
-import utils_UploadUtilsDefault from "utils/UploadUtils" /* 6746 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 13049 */;
+import utils_UploadUtilsDefault from "utils/UploadUtils" /* 6747 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 13121 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -26,7 +26,7 @@ let obj4;
 let obj5;
 let size;
 let tmp6;
-const FastImageDefault = tmp6(6121);
+const FastImageDefault = tmp6(6122);
 function pickImage() {
   return obj(...arguments);
 }
@@ -227,7 +227,7 @@ export default function FormImagePicker(imageUploadSize) {
   items = [, ];
   obj = { style: tmp2.imageSelectionRow, children: items1 };
   const obj3 = { style: tmp2.imageDescription, variant: "body-sm/medium", color: "text-default", children: description };
-  items[0] = closure_6(tmp6(5925).Text, obj3);
+  items[0] = closure_6(tmp6(5926).Text, obj3);
   const obj4 = {
     text: stringResult,
     variant: "secondary",
@@ -237,7 +237,7 @@ export default function FormImagePicker(imageUploadSize) {
     size: "md",
     disabled
   };
-  items[1] = closure_6(tmp6(5939).Button, obj4);
+  items[1] = closure_6(tmp6(5940).Button, obj4);
   items1 = [closure_7(View, obj2), ];
   const obj5 = { disabled, imageUploadSize, image, setImage };
   const merged1 = Object.assign(merged);

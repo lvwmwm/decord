@@ -1,15 +1,15 @@
-// Module ID: 20171
-// Function ID: 20172
+// Module ID: 20196
+// Function ID: 20197
 // Name: ChannelSettingsInstantInvites
-// Dependencies: [32, 19, 17, 8448, 5250, 1071, 21, 5398, 575, 1637, 504, 8447, 10910, 1189, 10997, 10998, 1114, 7574, 20172, 7591, 2]
+// Dependencies: [32, 19, 17, 8448, 5250, 1071, 21, 5398, 575, 1637, 504, 8447, 10910, 1189, 10997, 10998, 1114, 7575, 20197, 7592, 2]
 // Exports: default
 
-// Module 20171 (ChannelSettingsInstantInvites)
+// Module 20196 (ChannelSettingsInstantInvites)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import FastestListDefault from "FastestList" /* 7591 */;
+import FastestListDefault from "FastestList" /* 7592 */;
 import InstantInvite from "InstantInvite" /* 10910 */;
 import AssetRegistryDefault from "AssetRegistry" /* 10997 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 10998 */;
@@ -147,14 +147,14 @@ export default function ConnectedChannelSettingsInstantInvites() {
     tmp21 = tmp17Result;
   }
   const obj7 = { style: tmp.content, children: items8 };
-  items8 = [closure_9(tmp7(7574).SceneLoadingIndicator, {}), ];
+  items8 = [closure_9(tmp7(7575).SceneLoadingIndicator, {}), ];
   let tmp19Result = null;
   const tmp17 = closure_10;
   const tmp18 = stateFromStoresArray;
   const tmp19 = closure_9;
   if (memo1.length > 0) {
     const obj8 = { item: memo1[0], onMeasured: callback };
-    tmp19Result = tmp19(tmp2(20172), obj8);
+    tmp19Result = tmp19(tmp2(20197), obj8);
   }
   items8[1] = tmp19Result;
   tmp17Result = tmp17(tmp18, obj7);

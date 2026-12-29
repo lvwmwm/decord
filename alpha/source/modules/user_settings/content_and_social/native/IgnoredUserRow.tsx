@@ -1,12 +1,12 @@
-// Module ID: 17331
-// Function ID: 17332
+// Module ID: 17379
+// Function ID: 17380
 // Name: IgnoredUserRow
-// Dependencies: [5, 19, 1392, 21, 8197, 7834, 1114, 5977, 7022, 1189, 17328, 5939, 504, 8039, 2]
+// Dependencies: [5, 19, 1392, 21, 8197, 7835, 1114, 5978, 7023, 1189, 17376, 5940, 504, 8039, 2]
 // Exports: default
 
-// Module 17331 (IgnoredUserRow)
+// Module 17379 (IgnoredUserRow)
 import Fragment from "Fragment" /* 21 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8197 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -19,7 +19,7 @@ function IgnoredUserRow(userRecord) {
   let intl2;
   userRecord = userRecord.userRecord;
   let analyticsLocations;
-  analyticsLocations = analyticsLocations(7834)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7835)().analyticsLocations;
   const intl = userRecord(1114).intl;
   const formatToPlainString = intl.formatToPlainString;
   let username = userRecord.globalName;
@@ -32,7 +32,7 @@ function IgnoredUserRow(userRecord) {
     showUserProfileActionSheetDefault(obj);
   }
   const formatToPlainStringResult = formatToPlainString(e3qAIz, { name: username });
-  const TableRow = tmp2(7022).TableRow;
+  const TableRow = tmp2(7023).TableRow;
   let obj2 = { source: userRecord.getAvatarSource(undefined), size: tmp2(1189).AvatarSizes.REFRESH_MEDIUM_32 };
   const Avatar = tmp2(1189).Avatar;
   const items = [{ name: "activate" }, { name: "unignore", label: formatToPlainStringResult }];
@@ -47,7 +47,7 @@ function IgnoredUserRow(userRecord) {
       obj.unignoreUser(id, "ignored-users-list-mobile");
     }
   });
-  const Button = tmp2(5939).Button;
+  const Button = tmp2(5940).Button;
   intl2 = tmp2(1114).intl;
   return <TableRow accessible={false} icon={null} label={null} onPress={handleOpenProfile} trailing={null} />;
 }

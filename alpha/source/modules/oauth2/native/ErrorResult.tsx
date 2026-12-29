@@ -1,16 +1,16 @@
 // Module ID: 8087
 // Function ID: 8088
-// Dependencies: [19, 17, 21, 5398, 575, 7790, 6121, 8088, 5925, 1114, 5939, 5973, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 7791, 6122, 8088, 5926, 1114, 5940, 5974, 2]
 // Exports: default
 
 // Module 8087
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7791 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8088 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -63,7 +63,7 @@ export default function ErrorResult(error) {
           return arr.pop();
         }
     };
-    const Button = tmp3(5939).Button;
+    const Button = tmp3(5940).Button;
     intl2 = tmp3(1114).intl;
     tmp6Result = tmp6(Button, obj5);
   }

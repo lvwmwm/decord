@@ -1,27 +1,27 @@
-// Module ID: 14975
-// Function ID: 14976
+// Module ID: 15034
+// Function ID: 15035
 // Name: TouchableStreamPreview
-// Dependencies: [19, 17, 5588, 5986, 502, 5250, 5262, 5330, 5590, 1071, 21, 5398, 5395, 575, 14976, 6013, 504, 1114, 6239, 12519, 12522, 5969, 5987, 5934, 14980, 5939, 5925, 2]
+// Dependencies: [19, 17, 5589, 5987, 502, 5250, 5262, 5330, 5591, 1071, 21, 5398, 5395, 575, 15035, 6014, 504, 1114, 6240, 12595, 12598, 5970, 5988, 5935, 15039, 5940, 5926, 2]
 // Exports: default
 
-// Module 14975 (TouchableStreamPreview)
+// Module 15034 (TouchableStreamPreview)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5969 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6239 */;
-import StreamActionCreators from "StreamActionCreators" /* 12519 */;
-import transitionToStreamDefault from "transitionToStream" /* 12522 */;
-import ExperimentalJoinStreamAbstractUI from "ExperimentalJoinStreamAbstractUI" /* 14976 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5970 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6240 */;
+import StreamActionCreators from "StreamActionCreators" /* 12595 */;
+import transitionToStreamDefault from "transitionToStream" /* 12598 */;
+import ExperimentalJoinStreamAbstractUI from "ExperimentalJoinStreamAbstractUI" /* 15035 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GameConsoleStore from "GameConsoleStore" /* 5588 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
+import GameConsoleStore from "GameConsoleStore" /* 5589 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import ColorUtils_mod from "ColorUtils" /* 5395 */;
 import size from "module_2" /* 2 */;
@@ -37,7 +37,7 @@ let obj3;
 let obj4;
 let obj5;
 let tmp5;
-const StreamKeyUtils = tmp5(5987);
+const StreamKeyUtils = tmp5(5988);
 function JoinStreamIllustration() {
   return <React3 style={closure_14().illustration}>{jsx(ExperimentalJoinStreamAbstractUI.ExperimentalJoinStreamAbstractUI, { width: "100%", height: "100%", resizeMode: "cover" })}</React3>;
 }

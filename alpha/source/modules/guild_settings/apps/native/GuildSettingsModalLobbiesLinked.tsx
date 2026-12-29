@@ -1,10 +1,10 @@
-// Module ID: 21085
-// Function ID: 21086
+// Module ID: 21107
+// Function ID: 21108
 // Name: GuildSettingsModalLobbiesLinked
-// Dependencies: [19, 5340, 1392, 1071, 21, 1509, 7840, 7113, 7022, 6022, 1114, 6920, 5916, 575, 20909, 12, 8423, 5924, 7575, 2]
+// Dependencies: [19, 5340, 1392, 1071, 21, 1509, 7841, 7114, 7023, 6023, 1114, 6921, 5917, 575, 20932, 12, 8423, 5925, 7576, 2]
 // Exports: default
 
-// Module 21085 (GuildSettingsModalLobbiesLinked)
+// Module 21107 (GuildSettingsModalLobbiesLinked)
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -27,13 +27,13 @@ function SyncingToGamesItem(channels) {
   const tmp2 = dependencyMap;
   let obj = channels(1509);
   dependencyMap = obj.useNavigation();
-  let obj2 = channels(7840);
+  let obj2 = channels(7841);
   const getOrFetchApplication = obj2.useGetOrFetchApplication(applicationId);
   let tmp5Result = null;
   const tmp = channels;
   if (0 !== channels.length) {
     let name;
-    const TableRowGroup = tmp(7113).TableRowGroup;
+    const TableRowGroup = tmp(7114).TableRowGroup;
     const tmp5 = closure_6;
     if (getOrFetchApplication != null) {
       name = getOrFetchApplication.name;

@@ -1,7 +1,7 @@
 // Module ID: 11046
 // Function ID: 11047
 // Name: requestConjureDevicePermissions
-// Dependencies: [5, 2174, 5579, 11047, 5580, 1088, 11048, 5606, 11049, 572, 2]
+// Dependencies: [5, 2174, 5579, 11047, 5580, 1088, 11048, 5607, 11049, 572, 2]
 // Exports: default, getConjureDevicePermissionStatus
 
 // Module 11046 (requestConjureDevicePermissions)
@@ -162,7 +162,7 @@ let obj = function _requestConjureDevicePermissions() {
             };
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp4) {
           if (arg0 === 1) {

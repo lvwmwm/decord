@@ -1,13 +1,13 @@
 // Module ID: 8842
 // Function ID: 8843
 // Name: GuildSpaceLeaderboardSystemMessage
-// Dependencies: [5250, 1392, 5398, 575, 5319, 8639, 6021, 8647, 1114, 8649, 8623, 8843, 8651, 2]
+// Dependencies: [5250, 1392, 5398, 575, 5319, 8639, 6022, 8647, 1114, 8649, 8623, 8843, 8651, 2]
 // Exports: createGuildSpaceLeaderboardSystemMessage
 
 // Module 8842 (GuildSpaceLeaderboardSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5319 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8623 */;
 import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 8639 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8647 */;

@@ -1,15 +1,15 @@
-// Module ID: 16580
-// Function ID: 16581
+// Module ID: 16631
+// Function ID: 16632
 // Name: Ellipsis
-// Dependencies: [19, 17, 5399, 21, 5398, 575, 1662, 5951, 504, 2]
+// Dependencies: [19, 17, 5399, 21, 5398, 575, 1662, 5952, 504, 2]
 
-// Module 16580 (Ellipsis)
+// Module 16631 (Ellipsis)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import timing_timing from "timing/timing" /* 5951 */;
+import timing_timing from "timing/timing" /* 5952 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import createStyles from "createStyles" /* 5398 */;

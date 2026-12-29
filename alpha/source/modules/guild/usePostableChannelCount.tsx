@@ -1,10 +1,10 @@
-// Module ID: 20087
-// Function ID: 20088
+// Module ID: 20112
+// Function ID: 20113
 // Name: usePostableChannelCount
 // Dependencies: [5329, 5330, 1071, 504, 1083, 2]
 // Exports: default
 
-// Module 20087 (usePostableChannelCount)
+// Module 20112 (usePostableChannelCount)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import GuildChannelStore2 from "GuildChannelStore" /* 5329 */;

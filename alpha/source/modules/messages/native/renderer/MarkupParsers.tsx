@@ -1,15 +1,15 @@
 // Module ID: 8743
 // Function ID: 8744
 // Name: MarkupParsers
-// Dependencies: [1071, 1088, 1460, 6889, 7016, 8744, 8748, 8753, 8754, 8768, 8772, 1245, 2]
+// Dependencies: [1071, 1088, 1460, 6890, 7017, 8744, 8748, 8753, 8754, 8768, 8772, 1245, 2]
 // Exports: parseEmbedDescriptionMarkup, parseEmbedTitleMarkup, parseEmbedTitleMarkupWithoutLinks, parseMessageMarkup, parsePollMarkup
 
 // Module 8743 (MarkupParsers)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6889 */;
-import markup_MarkupParser from "markup/MarkupParser" /* 7016 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6890 */;
+import markup_MarkupParser from "markup/MarkupParser" /* 7017 */;
 import NativeMarkdownExperiment from "NativeMarkdownExperiment" /* 8744 */;
 import MobileCodeHighlighter from "MobileCodeHighlighter" /* 8748 */;
 import LinearSyntaxHighlightingExperiment2 from "LinearSyntaxHighlightingExperiment" /* 8753 */;

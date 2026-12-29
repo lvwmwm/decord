@@ -1,10 +1,10 @@
-// Module ID: 5916
-// Function ID: 5917
+// Module ID: 5917
+// Function ID: 5918
 // Name: useToken
 // Dependencies: [575, 5531, 12, 5431, 2]
 // Exports: useToken
 
-// Module 5916 (useToken)
+// Module 5917 (useToken)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5431 */;

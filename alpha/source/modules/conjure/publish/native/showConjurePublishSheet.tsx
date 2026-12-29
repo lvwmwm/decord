@@ -1,14 +1,14 @@
-// Module ID: 19578
-// Function ID: 19579
+// Module ID: 19610
+// Function ID: 19611
 // Name: showConjurePublishSheet
-// Dependencies: [5, 5552, 7999, 560, 19570, 11075, 5834, 19579, 2128, 19573, 12858, 8028, 5544, 11045, 19592, 1114, 4499, 2]
+// Dependencies: [5, 5552, 8000, 560, 19602, 11075, 5835, 19611, 2128, 19605, 12931, 8028, 5544, 11045, 19624, 1114, 4499, 2]
 // Exports: default, hasReviewableChanges
 
-// Module 19578 (showConjurePublishSheet)
-import publishConjureChanges from "publishConjureChanges" /* 19570 */;
+// Module 19610 (showConjurePublishSheet)
+import publishConjureChanges from "publishConjureChanges" /* 19602 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -77,7 +77,7 @@ let obj = function _showConjurePublishSheet() {
             key = undefined;
             c8 = 1;
             c9 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c8) {
           if (arg0 === 1) {

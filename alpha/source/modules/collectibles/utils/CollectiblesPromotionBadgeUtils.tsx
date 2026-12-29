@@ -1,11 +1,11 @@
 // Module ID: 8974
 // Function ID: 8975
 // Name: CollectiblesPromotionBadgeUtils
-// Dependencies: [8935, 7926, 2]
+// Dependencies: [8935, 7927, 2]
 // Exports: shouldShowPromotionBadge
 
 // Module 8974 (CollectiblesPromotionBadgeUtils)
-import StorefrontTypes from "StorefrontTypes" /* 7926 */;
+import StorefrontTypes from "StorefrontTypes" /* 7927 */;
 import StorefrontCollectiblesTypes from "StorefrontCollectiblesTypes" /* 8935 */;
 import size from "module_2" /* 2 */;
 

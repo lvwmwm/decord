@@ -1,12 +1,12 @@
-// Module ID: 8002
-// Function ID: 8003
+// Module ID: 8003
+// Function ID: 8004
 // Name: conjurePreviewSurface
-// Dependencies: [5579, 5580, 5581, 8003, 2]
-// Exports: getConjureBuilderPreviewFrame, getConjureBuilderPreviewFrames, getConjureBuilderPreviewOverlayFrame, getConjureBuilderPreviewShownFrameId, getConjurePreviewFrameCustomId, getConjurePreviewGuildId, getConjurePreviewSurface, isConjurePreviewOverlayFrame, isConjurePreviewSurface, setConjureBuilderPreviewShownFrame
+// Dependencies: [5579, 5580, 5581, 8004, 2]
+// Exports: getConjureBuilderPreviewFrame, getConjureBuilderPreviewFrames, getConjureBuilderPreviewOverlayFrame, getConjurePreviewActivityFrame, getConjurePreviewFrameCustomId, getConjurePreviewGuildId, getConjurePreviewSurface, isConjurePreviewOverlayFrame, isConjurePreviewSurface, setConjureBuilderPreviewShownFrame
 
-// Module 8002 (conjurePreviewSurface)
+// Module 8003 (conjurePreviewSurface)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 8003 */;
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 8004 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
 import size from "module_2" /* 2 */;
@@ -15,22 +15,6 @@ let set;
 
 let c3;
 let closure_4;
-const f95915 = (applicationId) => {
-  let tmp = applicationId.applicationId === prop;
-  if (tmp) {
-    const surface = applicationId.surface;
-    let tmp4 = surface.type === EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL;
-    const tmp2 = require;
-    if (!tmp4) {
-      tmp4 = surface.type === tmp2(5581).EmbeddedSurfaceType.VOICE_CHANNEL;
-    }
-    if (tmp4) {
-      tmp4 = surface.channelId === c5;
-    }
-    tmp = tmp4;
-  }
-  return tmp;
-};
 ({ isLaunched: c3, makeFrameId: closure_4 } = FramesConstants);
 let c5 = "0";
 const CONJURE_PREVIEW_SURFACE = { type: EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL, channelId: "0" };
@@ -107,7 +91,23 @@ export function getConjureBuilderPreviewFrames(prop) {
   if (arg1 === undefined) {
     allFrames = FramesStore.getAllFrames();
   }
-  return allFrames.filter(f95915);
+  return allFrames.filter((applicationId) => {
+    let tmp = applicationId.applicationId === closure_0;
+    if (tmp) {
+      const surface = applicationId.surface;
+      let tmp4 = surface.type === closure_0(dependencyMap[2]).EmbeddedSurfaceType.APP_CHANNEL;
+      const tmp2 = closure_0;
+      const tmp3 = dependencyMap;
+      if (!tmp4) {
+        tmp4 = surface.type === tmp2(tmp3[2]).EmbeddedSurfaceType.VOICE_CHANNEL;
+      }
+      if (tmp4) {
+        tmp4 = surface.channelId === channelId;
+      }
+      tmp = tmp4;
+    }
+    return tmp;
+  });
 }
 export function setConjureBuilderPreviewShownFrame(arg0, frameSurface, id1) {
   let APP_CHANNEL = frameSurface;
@@ -133,16 +133,28 @@ export function setConjureBuilderPreviewShownFrame(arg0, frameSurface, id1) {
   }
   const merged1 = Object.assign(tmp8);
 }
-export function getConjureBuilderPreviewShownFrameId(applicationId) {
-  return map.get(applicationId);
-}
 export function getConjureBuilderPreviewFrame(prop) {
   const allFrames = FramesStore.getAllFrames();
-  const found = allFrames.filter(f95915);
+  const found = allFrames.filter((applicationId) => {
+    let tmp = applicationId.applicationId === closure_0;
+    if (tmp) {
+      const surface = applicationId.surface;
+      let tmp4 = surface.type === closure_0(dependencyMap[2]).EmbeddedSurfaceType.APP_CHANNEL;
+      const tmp2 = closure_0;
+      const tmp3 = dependencyMap;
+      if (!tmp4) {
+        tmp4 = surface.type === tmp2(tmp3[2]).EmbeddedSurfaceType.VOICE_CHANNEL;
+      }
+      if (tmp4) {
+        tmp4 = surface.channelId === channelId;
+      }
+      tmp = tmp4;
+    }
+    return tmp;
+  });
   let closure_0 = map.get(prop);
-  let found1 = found.find((id) => id.id === publishedRevision);
+  let found1 = found.find((id) => id.id === closure_0);
   if (found1 == null) {
-    let tmp2 = closure_3;
     found1 = found.find(closure_3);
   }
   if (found1 == null) {
@@ -156,4 +168,48 @@ export function isConjurePreviewOverlayFrame(frameByIframeId) {
 }
 export function getConjureBuilderPreviewOverlayFrame(prop) {
   return FramesStore.getFrame(React3(prop, obj2));
+}
+export function getConjurePreviewActivityFrame(previewApplicationId) {
+  const allFrames = FramesStore.getAllFrames();
+  const found = allFrames.filter((applicationId) => {
+    let tmp = applicationId.applicationId === closure_0;
+    if (tmp) {
+      const surface = applicationId.surface;
+      let tmp4 = surface.type === closure_0(dependencyMap[2]).EmbeddedSurfaceType.APP_CHANNEL;
+      const tmp2 = closure_0;
+      const tmp3 = dependencyMap;
+      if (!tmp4) {
+        tmp4 = surface.type === tmp2(tmp3[2]).EmbeddedSurfaceType.VOICE_CHANNEL;
+      }
+      if (tmp4) {
+        tmp4 = surface.channelId === channelId;
+      }
+      tmp = tmp4;
+    }
+    return tmp;
+  });
+  let closure_0 = map.get(previewApplicationId);
+  let found1 = found.find((id) => id.id === closure_0);
+  if (found1 == null) {
+    let tmp2 = closure_3;
+    found1 = found.find(closure_3);
+  }
+  if (found1 == null) {
+    found1 = found[0];
+  }
+  let tmp3 = closure_3;
+  if (closure_3(found1)) {
+    return found1;
+  } else {
+    let tmp4 = closure_4;
+    let frame = obj.getFrame(closure_4(previewApplicationId, obj2));
+    if (!tmp3(frame)) {
+      const allFrames1 = obj.getAllFrames();
+      frame = allFrames1.find((applicationId) => {
+        const tmp = _false(applicationId) && applicationId.applicationId === previewApplicationId && applicationId.surface.type === EmbeddedSurfaceType.EmbeddedSurfaceType.MAIN;
+        return tmp;
+      });
+    }
+    return frame;
+  }
 }

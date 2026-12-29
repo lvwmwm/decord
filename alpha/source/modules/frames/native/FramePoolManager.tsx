@@ -1,19 +1,22 @@
-// Module ID: 12853
-// Function ID: 12854
+// Module ID: 12174
+// Function ID: 12175
 // Name: FramePoolManager
-// Dependencies: [12854, 12856, 12855, 8027, 2]
+// Dependencies: [12175, 12177, 12176, 8027, 2]
 
-// Module 12853 (FramePoolManager)
+// Module 12174 (FramePoolManager)
 import leaveFrame from "leaveFrame" /* 8027 */;
-import FrameStackLevel from "FrameStackLevel" /* 12855 */;
-import FramePoolActionCreators from "FramePoolActionCreators" /* 12856 */;
-import AbstractFramePoolManager from "AbstractFramePoolManager" /* 12854 */;
+import AbstractFramePoolManager2 from "AbstractFramePoolManager" /* 12175 */;
+import FrameStackLevel from "FrameStackLevel" /* 12176 */;
+import FramePoolActionCreators from "FramePoolActionCreators" /* 12177 */;
 import size from "module_2" /* 2 */;
+
+const AbstractFramePoolManager = AbstractFramePoolManager2;
 
 let tmp2;
 class FramePoolManager extends AbstractFramePoolManager {
   constructor() {
-    const tmp2 = new tmp({ maxBackgrounded: 1, timeoutMs: 90000 }, new.target, tmp);
+    const obj = { maxBackgrounded: 1, timeoutMs: AbstractFramePoolManager2.FRAME_POOL_BACKGROUND_TIMEOUT_MS };
+    const tmp2 = new tmp(obj, require, new.target, tmp);
     tmp2.poolNodeTag = 0;
     tmp2.loadedWebViewKeys = new Map();
     new Map();
@@ -50,13 +53,29 @@ class FramePoolManager extends AbstractFramePoolManager {
     const result = obj.updateFramePoolVisibility(frameId, "unpooled");
   }
   place(id, target, level) {
+    this.publishVisibility(id, level);
+  }
+  onWinningTargetStateChange(id, level) {
+    this.publishVisibility(id, level);
+  }
+  publishVisibility(id, level) {
+    let tmp3 = level === FrameStackLevel.FrameStackLevel.Backstage;
+    if (tmp3) {
+      const self = this;
+      const winningTargetState = this.getWinningTargetState(id);
+      let allowBackgroundAudio;
+      if (winningTargetState != null) {
+        allowBackgroundAudio = winningTargetState.allowBackgroundAudio;
+      }
+      tmp3 = true === allowBackgroundAudio;
+    }
     const updateFramePoolVisibility = FramePoolActionCreators.updateFramePoolVisibility;
     let str = "hidden";
     FramePoolActionCreators;
     if (level !== FrameStackLevel.FrameStackLevel.Backstage) {
       str = "visible";
     }
-    const result = updateFramePoolVisibility(id, str);
+    const result = updateFramePoolVisibility(id, str, tmp3);
   }
   unplace(id) {
     const obj = FramePoolActionCreators;
@@ -69,7 +88,8 @@ function destroyFrame(id) {
   obj.leaveFrame(id);
 }
 prototype["destroyFrame"] = destroyFrame;
-const destroyFrame1 = new destroyFrame({ maxBackgrounded: 1, timeoutMs: 90000 }, tmp2, tmp, "destroyFrame", FramePoolManager, destroyFrame, this, globalThis);
+let obj = { maxBackgrounded: 1, timeoutMs: AbstractFramePoolManager2.FRAME_POOL_BACKGROUND_TIMEOUT_MS };
+const destroyFrame1 = new destroyFrame(obj, tmp2, tmp, "destroyFrame", FramePoolManager, destroyFrame, this, globalThis);
 destroyFrame1.poolNodeTag = 0;
 const map = new Map();
 destroyFrame1.loadedWebViewKeys = map;

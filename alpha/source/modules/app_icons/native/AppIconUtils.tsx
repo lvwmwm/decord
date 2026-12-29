@@ -1,18 +1,18 @@
-// Module ID: 14500
-// Function ID: 14501
+// Module ID: 14564
+// Function ID: 14565
 // Name: AppIconUtils
-// Dependencies: [32, 5, 19, 10299, 1071, 1394, 3, 14501, 5424, 5934, 572, 1259, 6116, 1114, 1634, 2]
+// Dependencies: [32, 5, 19, 10299, 1071, 1394, 3, 14565, 5424, 5935, 572, 1259, 6117, 1114, 1634, 2]
 // Exports: isAppIconsSupported, setAppIcon, useAppIcons, useCurrentAppIcon
 
-// Module 14500 (AppIconUtils)
+// Module 14564 (AppIconUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
 import AppIconTypes from "AppIconTypes" /* 5424 */;
-import useMountEffectDefault from "useMountEffect" /* 5934 */;
-import react_nativeDefault from "react-native" /* 14501 */;
+import useMountEffectDefault from "useMountEffect" /* 5935 */;
+import react_nativeDefault from "react-native" /* 14565 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -143,7 +143,7 @@ obj = function _setAppIcon() {
               flag = obj5.showErrorToast ?? true;
               c7 = 1;
               c8 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {

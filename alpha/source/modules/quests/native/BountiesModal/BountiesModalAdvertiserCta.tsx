@@ -1,16 +1,16 @@
-// Module ID: 17595
-// Function ID: 17596
+// Module ID: 17643
+// Function ID: 17644
 // Name: BountiesModalAdvertiserCta
-// Dependencies: [19, 5399, 6271, 21, 5951, 6861, 17596, 10073, 10075, 6278, 9949, 6276, 17597, 17558, 504, 1662, 17559, 8954, 2]
+// Dependencies: [19, 5399, 6272, 21, 5952, 6862, 17644, 10073, 10075, 6279, 9949, 6277, 17645, 17606, 504, 1662, 17607, 8954, 2]
 // Exports: default
 
-// Module 17595 (BountiesModalAdvertiserCta)
+// Module 17643 (BountiesModalAdvertiserCta)
 import Fragment from "Fragment" /* 21 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import QuestConstants from "QuestConstants" /* 6271 */;
-import QuestContent from "QuestContent" /* 6276 */;
-import AdCreativeType from "AdCreativeType" /* 6278 */;
-import timingPresets from "timingPresets" /* 6861 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import QuestConstants from "QuestConstants" /* 6272 */;
+import QuestContent from "QuestContent" /* 6277 */;
+import AdCreativeType from "AdCreativeType" /* 6279 */;
+import timingPresets from "timingPresets" /* 6862 */;
 import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8954 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
 import QuestPlatformUtils from "QuestPlatformUtils" /* 10075 */;
@@ -103,7 +103,7 @@ export default function BountiesModalAdvertiserCta(visible) {
   visible = visible.visible;
   let merged = Object.assign(visible, Object.assign({ visible: 0 }));
   let animatedStyle;
-  let obj = animatedStyle(17558);
+  let obj = animatedStyle(17606);
   const isBountiesModalTransitionsRefactorEnabled = obj.useIsBountiesModalTransitionsRefactorEnabled(QuestsExperimentLocations.VIDEO_MODAL_MOBILE);
   const obj2 = animatedStyle(504);
   let items = [AccessibilityStore];
@@ -115,12 +115,12 @@ export default function BountiesModalAdvertiserCta(visible) {
   const items1 = [closure_10, , , , , , ];
   const useAnimatedStyle = animatedStyle(1662).useAnimatedStyle;
   animatedStyle(1662);
-  items1[1] = animatedStyle(5951).withTiming;
+  items1[1] = animatedStyle(5952).withTiming;
   items1[2] = animatedStyle(1662).interpolate;
   items1[3] = num;
   items1[4] = visible;
-  items1[5] = animatedStyle(6861).timingStandard;
-  items1[6] = animatedStyle(6861).timingFast;
+  items1[5] = animatedStyle(6862).timingStandard;
+  items1[6] = animatedStyle(6862).timingFast;
   let c0;
   let c1;
   let c2;
@@ -147,8 +147,8 @@ export default function BountiesModalAdvertiserCta(visible) {
     const merged = Object.assign(arg0);
     return <BountiesModalAdvertiserCtaContent opacityStyle={arg1} transformStyle={animatedStyle} />;
   }, items3);
-  const tmp2Result2 = animatedStyle(17559);
-  const obj3 = { visible, entranceTiming: animatedStyle(6861).timingStandard, exitTiming: animatedStyle(6861).timingFast };
+  const tmp2Result2 = animatedStyle(17607);
+  const obj3 = { visible, entranceTiming: animatedStyle(6862).timingStandard, exitTiming: animatedStyle(6862).timingFast };
   const visibilityTransition = tmp2Result2.useVisibilityTransition(obj3);
   let shouldRender = visibilityTransition.shouldRender;
   if (isBountiesModalTransitionsRefactorEnabled) {

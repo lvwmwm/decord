@@ -1,24 +1,24 @@
-// Module ID: 13578
-// Function ID: 13579
+// Module ID: 13647
+// Function ID: 13648
 // Name: NoPermsState
-// Dependencies: [19, 17, 21, 7122, 13579, 13580, 13581, 13582, 5398, 575, 5405, 6214, 13514, 11206, 6121, 5925, 1114, 2]
+// Dependencies: [19, 17, 21, 7123, 13648, 13649, 13650, 13651, 5398, 575, 5405, 6215, 13583, 11206, 6122, 5926, 1114, 2]
 // Exports: default
 
-// Module 13578 (NoPermsState)
+// Module 13647 (NoPermsState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import shared from "shared" /* 5405 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import useThemeDefault from "useTheme" /* 6214 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13514 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import useThemeDefault from "useTheme" /* 6215 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13583 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import "module_13579";
-import metadata_mod from "module_13580" /* 13580 */;
-import react_native2_mod from "react-native" /* 7122 */;
-import "module_13581";
-import metadata_mod2 from "module_13582" /* 13582 */;
+import "module_13648";
+import metadata_mod from "module_13649" /* 13649 */;
+import react_native2_mod from "react-native" /* 7123 */;
+import "module_13650";
+import metadata_mod2 from "module_13651" /* 13651 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
@@ -55,7 +55,7 @@ export default function EmptyState() {
   const obj3 = { style: tmp.image, resizeMode: "contain", source: tmp5 };
   items[0] = React3(FastImageDefault, obj3);
   const obj4 = { style: tmp.textContainer, variant: "body-sm/medium", color: "text-muted", children: intl.string(intl2.t.uDnXXj) };
-  const Text = tmp2(5925).Text;
+  const Text = tmp2(5926).Text;
   intl = tmp2(1114).intl;
   items[1] = React3(Text, obj4);
   return hasOwnProperty(View, obj2);

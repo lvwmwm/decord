@@ -1,7 +1,7 @@
 // Module ID: 10939
 // Function ID: 10940
 // Name: useMobileInviteSuggestions
-// Dependencies: [32, 19, 5311, 5262, 10940, 5595, 1071, 1082, 504, 1259, 6038, 10941, 10942, 2]
+// Dependencies: [32, 19, 5311, 5262, 10940, 5596, 1071, 1082, 504, 1259, 6039, 10941, 10942, 2]
 // Exports: default
 
 // Module 10939 (useMobileInviteSuggestions)
@@ -13,7 +13,7 @@ import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10940 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5595 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5596 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

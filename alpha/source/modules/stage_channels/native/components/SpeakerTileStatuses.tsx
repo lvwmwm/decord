@@ -1,20 +1,20 @@
-// Module ID: 14968
-// Function ID: 14969
+// Module ID: 15027
+// Function ID: 15028
 // Name: SpeakerTileStatuses
-// Dependencies: [19, 17, 2140, 5590, 6247, 21, 5398, 575, 504, 9515, 14912, 14731, 14732, 1189, 14969, 14970, 7150, 2]
+// Dependencies: [19, 17, 2140, 5591, 6248, 21, 5398, 575, 504, 9515, 14971, 14795, 14796, 1189, 15028, 15029, 7151, 2]
 // Exports: BlockedStatus, IgnoredStatus
 
-// Module 14968 (SpeakerTileStatuses)
+// Module 15027 (SpeakerTileStatuses)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7150 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14970 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7151 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 15029 */;
 import react from "react" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6247 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6248 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -64,15 +64,15 @@ const memoResult = react.memo(function VoiceStatus(userId) {
     flag2 = false;
   }
   if (stateFromStores) {
-    tmp7 = channelId(14912);
+    tmp7 = channelId(14971);
     flag3 = true;
   } else if (flag2) {
-    tmp7 = channelId(14731);
+    tmp7 = channelId(14795);
     flag3 = false;
   } else {
     flag3 = false;
     if (flag) {
-      tmp7 = channelId(14732);
+      tmp7 = channelId(14796);
       flag3 = false;
     }
   }
@@ -95,7 +95,7 @@ const memoResult1 = react.memo(function ModeratorStatus(userId) {
   const tmp = closure_8();
   const obj = userId(504);
   if (obj.useStateFromStores(items, () => StageChannelRoleStore.isModerator(userId, channelId), items1)) {
-    tmp4 = channelId(14969);
+    tmp4 = channelId(15028);
   }
   let tmp6 = null;
   if (null != tmp4) {

@@ -1,14 +1,14 @@
-// Module ID: 6202
-// Function ID: 6203
+// Module ID: 6203
+// Function ID: 6204
 // Name: OrderSigningErrors
-// Dependencies: [6196, 6151, 6080, 6198, 2]
+// Dependencies: [6197, 6152, 6081, 6199, 2]
 // Exports: getOrderSigningError
 
-// Module 6202 (OrderSigningErrors)
-import BillingErrorDefault from "BillingError" /* 6080 */;
-import PaymentConstants from "PaymentConstants" /* 6151 */;
-import OrderConstants from "OrderConstants" /* 6196 */;
-import OrderConstraintUtils from "OrderConstraintUtils" /* 6198 */;
+// Module 6203 (OrderSigningErrors)
+import BillingErrorDefault from "BillingError" /* 6081 */;
+import PaymentConstants from "PaymentConstants" /* 6152 */;
+import OrderConstants from "OrderConstants" /* 6197 */;
+import OrderConstraintUtils from "OrderConstraintUtils" /* 6199 */;
 import size from "module_2" /* 2 */;
 
 const ConstraintReasonCode = OrderConstants.ConstraintReasonCode;
@@ -32,7 +32,7 @@ export function getOrderSigningError(body2) {
     const obj = OrderConstraintUtils;
     let BILLING_PURCHASE_BLOCKED_BY_RESTRICTION = obj.getPurchaseRestrictionConsentErrorCode(found);
     if (BILLING_PURCHASE_BLOCKED_BY_RESTRICTION == null) {
-      BILLING_PURCHASE_BLOCKED_BY_RESTRICTION = tmp6(6080).ErrorCodes.BILLING_PURCHASE_BLOCKED_BY_RESTRICTION;
+      BILLING_PURCHASE_BLOCKED_BY_RESTRICTION = tmp6(6081).ErrorCodes.BILLING_PURCHASE_BLOCKED_BY_RESTRICTION;
     }
     const self3 = this;
     const self4 = this;

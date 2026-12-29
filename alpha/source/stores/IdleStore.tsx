@@ -1,9 +1,9 @@
-// Module ID: 6238
-// Function ID: 6239
+// Module ID: 6239
+// Function ID: 6240
 // Name: IdleStore
-// Dependencies: [502, 1071, 5602, 1383, 5226, 1088, 572, 5212, 6239, 551, 504, 2]
+// Dependencies: [502, 1071, 5603, 1383, 5226, 1088, 572, 5212, 6240, 551, 504, 2]
 
-// Module 6238 (IdleStore)
+// Module 6239 (IdleStore)
 import _mod2 from "module_2" /* 2 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import debounceDefault from "debounce" /* 551 */;
@@ -12,8 +12,8 @@ import DurationsDefault from "Durations" /* 1088 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import DiscordNativeDefault from "DiscordNative" /* 5212 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import Constants2 from "Constants" /* 5602 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6239 */;
+import Constants2 from "Constants" /* 5603 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6240 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
 

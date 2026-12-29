@@ -1,21 +1,21 @@
-// Module ID: 13418
-// Function ID: 13419
+// Module ID: 13488
+// Function ID: 13489
 // Name: TraitOptionItem
-// Dependencies: [17, 6338, 21, 575, 6706, 5398, 6339, 8919, 8279, 6385, 6121, 5432, 2]
+// Dependencies: [17, 6339, 21, 575, 6707, 5398, 6340, 8919, 8279, 6386, 6122, 5432, 2]
 // Exports: default
 
-// Module 13418 (TraitOptionItem)
+// Module 13488 (TraitOptionItem)
 import nativeDefault from "native" /* 575 */;
 import react_native from "react-native" /* 5432 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6339 */;
-import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6385 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6340 */;
+import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6386 */;
 import inlineStyles from "inlineStyles" /* 8279 */;
 import react_native2 from "react-native" /* 17 */;
-import CheckpointConstants from "CheckpointConstants" /* 6338 */;
+import CheckpointConstants from "CheckpointConstants" /* 6339 */;
 import Fragment from "Fragment" /* 21 */;
 import "CheckpointCustomizationUtils";
-import CheckpointCustomizationUtils_mod from "CheckpointCustomizationUtils" /* 6706 */;
+import CheckpointCustomizationUtils_mod from "CheckpointCustomizationUtils" /* 6707 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
@@ -120,7 +120,7 @@ function AssetShape(arg0) {
   num = 1;
   const Polygon = inlineStyles.Polygon;
   if (isSelected) {
-    num = tmp14(6706).TRAIT_OPTION_STROKE_WIDTH;
+    num = tmp14(6707).TRAIT_OPTION_STROKE_WIDTH;
   }
   items1[1] = metroImportAll(Polygon, obj5);
   let tmp13Result = !isNoneOption;

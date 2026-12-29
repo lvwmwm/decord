@@ -1,13 +1,13 @@
 // Module ID: 9440
 // Function ID: 9441
 // Name: NoResultsAlt
-// Dependencies: [19, 21, 9441, 9442, 9443, 7590, 5405, 6121, 2]
+// Dependencies: [19, 21, 9441, 9442, 9443, 7591, 5405, 6122, 2]
 // Exports: NoResultsAlt, getNoResultsAltSource, useNoResultsAltSource
 
 // Module 9440 (NoResultsAlt)
 import Fragment from "Fragment" /* 21 */;
 import shared from "shared" /* 5405 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import _mod9441 from "module_9441" /* 9441 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

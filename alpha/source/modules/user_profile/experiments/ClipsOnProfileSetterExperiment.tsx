@@ -1,9 +1,9 @@
-// Module ID: 16367
-// Function ID: 16368
+// Module ID: 16418
+// Function ID: 16419
 // Name: ClipsOnProfileSetterExperiment
 // Dependencies: [1456, 2]
 
-// Module 16367 (ClipsOnProfileSetterExperiment)
+// Module 16418 (ClipsOnProfileSetterExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

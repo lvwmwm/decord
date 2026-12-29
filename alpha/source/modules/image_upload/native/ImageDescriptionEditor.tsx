@@ -1,13 +1,13 @@
-// Module ID: 11955
-// Function ID: 11956
+// Module ID: 11954
+// Function ID: 11955
 // Name: ImageDescriptionEditor
-// Dependencies: [32, 19, 17, 11956, 21, 5398, 575, 1503, 1509, 7518, 11957, 9286, 1114, 7620, 10892, 2]
+// Dependencies: [32, 19, 17, 11955, 21, 5398, 575, 1503, 1509, 7519, 11956, 9286, 1114, 7621, 10892, 2]
 // Exports: ImageDescriptionModal
 
-// Module 11955 (ImageDescriptionEditor)
+// Module 11954 (ImageDescriptionEditor)
 import nativeDefault from "native" /* 575 */;
 import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10892 */;
-import AttachmentConstants from "AttachmentConstants" /* 11956 */;
+import AttachmentConstants from "AttachmentConstants" /* 11955 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -76,10 +76,10 @@ class ImageDescriptionEditor {
     const ref1 = obj.useRef(null);
     const obj2 = onSave(1509);
     navigation = obj2.useNavigation();
-    const insets = tmp2(7518)({ includeKeyboardHeight: true }).insets;
+    const insets = tmp2(7519)({ includeKeyboardHeight: true }).insets;
     const obj3 = { insets, inputs: items, scrollViewRef: ref1 };
     items = [{ ref, offset: { type: "toBottom" } }];
-    value(11957)(obj3);
+    value(11956)(obj3);
     const items1 = [value];
     const effect = obj.useEffect(() => {
       closure_2.current = current;
@@ -109,7 +109,7 @@ class ImageDescriptionEditor {
     items4 = [closure_9(closure_5, obj6), ];
     const obj8 = { ref, containerStyle: obj9, label: intl.string(onSave(1114).t.eOB2eR), placeholder: intl2.string(onSave(1114).t.RNH1jn), value, onChange: tmp7, placeholderTextColor: tmp.placeholderText.color, maxLength, autoFocus: true };
     obj9 = { paddingTop: value(575).space.PX_16 };
-    const TextArea = onSave(7620).TextArea;
+    const TextArea = onSave(7621).TextArea;
     intl = onSave(1114).intl;
     intl2 = onSave(1114).intl;
     items4[1] = closure_9(TextArea, obj8);

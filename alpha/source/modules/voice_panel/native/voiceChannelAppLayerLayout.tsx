@@ -1,13 +1,13 @@
-// Module ID: 20556
-// Function ID: 20557
+// Module ID: 20579
+// Function ID: 20580
 // Name: voiceChannelAppLayerLayout
-// Dependencies: [12122, 12117, 12125, 2]
+// Dependencies: [12121, 12116, 12124, 2]
 // Exports: getVoiceChannelAppLayerInsets, shouldRestoreVoiceChannelAppControls
 
-// Module 20556 (voiceChannelAppLayerLayout)
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12117 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 12122 */;
-import calculateVoicePanelHeaderSpecsDefault from "calculateVoicePanelHeaderSpecs" /* 12125 */;
+// Module 20579 (voiceChannelAppLayerLayout)
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12116 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 12121 */;
+import calculateVoicePanelHeaderSpecsDefault from "calculateVoicePanelHeaderSpecs" /* 12124 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;

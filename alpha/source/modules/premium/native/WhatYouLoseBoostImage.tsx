@@ -1,13 +1,13 @@
 // Module ID: 10538
 // Function ID: 10539
 // Name: WhatYouLoseBoostImage
-// Dependencies: [19, 21, 10539, 10540, 6121, 7122, 2]
+// Dependencies: [19, 21, 10539, 10540, 6122, 7123, 2]
 // Exports: WhatYouLoseBoostImage
 
 // Module 10538 (WhatYouLoseBoostImage)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import react_native from "react-native" /* 7122 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import react_native from "react-native" /* 7123 */;
 import _modDef10539 from "module_10539" /* 10539 */;
 import _modDef10540 from "module_10540" /* 10540 */;
 import react from "react" /* 19 */;

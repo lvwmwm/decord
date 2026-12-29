@@ -1,7 +1,7 @@
 // Module ID: 9075
 // Function ID: 9076
 // Name: useProfileTheme
-// Dependencies: [32, 5399, 9076, 1071, 6214, 504, 574, 8884, 1089, 8987, 5405, 2]
+// Dependencies: [32, 5399, 9076, 1071, 6215, 504, 574, 8884, 1089, 8987, 5405, 2]
 // Exports: default
 
 // Module 9075 (useProfileTheme)
@@ -10,7 +10,7 @@ import shims from "shims" /* 574 */;
 import Constants from "Constants" /* 1071 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import shared from "shared" /* 5405 */;
-import useThemeDefault from "useTheme" /* 6214 */;
+import useThemeDefault from "useTheme" /* 6215 */;
 import useAvatarColor from "useAvatarColor" /* 8884 */;
 import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8987 */;
 import useProfileThemeOverrideStore from "useProfileThemeOverrideStore" /* 9076 */;

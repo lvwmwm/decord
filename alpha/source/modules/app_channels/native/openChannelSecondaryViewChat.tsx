@@ -2,7 +2,7 @@
 // Function ID: 9312
 // Name: openChannelSecondaryViewChat
 // Dependencies: [19, 1071, 5544, 5543, 9248, 1510, 572, 2]
-// Exports: default, getChannelSecondaryViewChatIndex, presentChannelSecondaryViewChat, useDismissChannelSecondaryViewChatOnFrameDeepLink
+// Exports: default, dismissChannelSecondaryViewChat, getChannelSecondaryViewChatIndex, presentChannelSecondaryViewChat, useDismissChannelSecondaryViewChatOnFrameDeepLink
 
 // Module 9311 (openChannelSecondaryViewChat)
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -15,7 +15,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require, importDefault;
 
-const f98669 = () => {
+const f98838 = () => {
   const obj = RootNavigationRef;
   const rootNavigationRef = obj.getRootNavigationRef();
   if (rootNavigationRef != null) {
@@ -37,7 +37,7 @@ export default function openChannelSecondaryViewChat(guildId, channelId) {
   _require = guildId;
   importDefault = channelId;
   let obj2 = require("RootNavigationRef");
-  const result = obj2.runWhenRootNavigationReady(f98669);
+  const result = obj2.runWhenRootNavigationReady(f98838);
 };
 export function getChannelSecondaryViewChatIndex(channelId) {
   _require = channelId;
@@ -65,7 +65,41 @@ export function presentChannelSecondaryViewChat(guildId, channelId) {
   _require = guildId;
   let closure_1 = channelId;
   const obj = require("RootNavigationRef");
-  const result = obj.runWhenRootNavigationReady(f98669);
+  const result = obj.runWhenRootNavigationReady(f98838);
+}
+export function dismissChannelSecondaryViewChat(id) {
+  const obj = require("RootNavigationRef");
+  const rootNavigationRef = obj.getRootNavigationRef();
+  const tmp = _require;
+  _require = id;
+  const obj3 = require("RootNavigationRef");
+  const rootNavigationRef1 = obj3.getRootNavigationRef();
+  let num = -1;
+  if (null != rootNavigationRef1) {
+    num = -1;
+    if (rootNavigationRef1.isReady()) {
+      const routes = rootNavigationRef1.getRootState().routes;
+      num = routes.findIndex((item) => {
+        const obj = handleFrameDeepLinkQueued(closure_2_2[3]);
+        const result = obj.coerceChannelSecondaryViewChatRoute(item);
+        channelId = undefined;
+        if (result != null) {
+          channelId = result.params.channelId;
+        }
+        return channelId === closure_0;
+      });
+    }
+  }
+  if (null != rootNavigationRef) {
+    if (-1 !== num) {
+      const rootState = rootNavigationRef.getRootState();
+      const dispatch = rootNavigationRef.dispatch;
+      const obj2 = { target: rootState.key };
+      const StackActions = tmp(1510).StackActions;
+      const merged = Object.assign(StackActions.pop(rootState.routes.length - num));
+      dispatch(obj2);
+    }
+  }
 }
 export function useDismissChannelSecondaryViewChatOnFrameDeepLink(channelId) {
   let closure_0 = channelId;

@@ -1,10 +1,10 @@
-// Module ID: 6196
-// Function ID: 6197
+// Module ID: 6197
+// Function ID: 6198
 // Name: OrderConstants
-// Dependencies: [2, 6197]
+// Dependencies: [2, 6198]
 
-// Module 6196 (OrderConstants)
-import OrderConstraintReasonCode from "OrderConstraintReasonCode" /* 6197 */;
+// Module 6197 (OrderConstants)
+import OrderConstraintReasonCode from "OrderConstraintReasonCode" /* 6198 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/payments/OrderConstants.tsx");

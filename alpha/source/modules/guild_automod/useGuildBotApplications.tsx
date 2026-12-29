@@ -1,10 +1,10 @@
-// Module ID: 20950
-// Function ID: 20951
+// Module ID: 20973
+// Function ID: 20974
 // Name: useGuildBotApplications
-// Dependencies: [19, 9449, 504, 9454, 20951, 1258, 2]
+// Dependencies: [19, 9449, 504, 9454, 20974, 1258, 2]
 // Exports: useGuildBotApplications
 
-// Module 20950 (useGuildBotApplications)
+// Module 20973 (useGuildBotApplications)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import GuildSettingsFetchActionCreators from "GuildSettingsFetchActionCreators" /* 9454 */;
 import react from "react" /* 19 */;

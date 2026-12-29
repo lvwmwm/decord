@@ -1,9 +1,9 @@
-// Module ID: 16011
-// Function ID: 16012
+// Module ID: 16063
+// Function ID: 16064
 // Name: VoiceEngineStreamingManager
-// Dependencies: [5, 5986, 5250, 5302, 1071, 3, 5246, 5226, 572, 1289, 16012, 2130, 2142, 38, 1114, 12519, 5969, 5987, 1503, 1383, 12742, 13839, 2]
+// Dependencies: [5, 5987, 5250, 5302, 1071, 3, 5246, 5226, 572, 1289, 16064, 2130, 2142, 38, 1114, 12595, 5970, 5988, 1503, 1383, 12818, 13907, 2]
 
-// Module 16011 (VoiceEngineStreamingManager)
+// Module 16063 (VoiceEngineStreamingManager)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -13,12 +13,12 @@ import useWindowDimensions from "useWindowDimensions" /* 1503 */;
 import inject from "inject" /* 2142 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import Timers from "Timers" /* 5246 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;
-import StreamActionCreators from "StreamActionCreators" /* 12519 */;
-import PushNotificationDefault from "PushNotification" /* 13839 */;
-import AndroidStopAndPauseVideoExperimentDefault from "AndroidStopAndPauseVideoExperiment" /* 16012 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5988 */;
+import StreamActionCreators from "StreamActionCreators" /* 12595 */;
+import PushNotificationDefault from "PushNotification" /* 13907 */;
+import AndroidStopAndPauseVideoExperimentDefault from "AndroidStopAndPauseVideoExperiment" /* 16064 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import Constants from "Constants" /* 1071 */;
@@ -33,7 +33,7 @@ let c9;
 let metroImportAll;
 let metroImportDefault;
 let tmp2;
-const useScreenshareUtils = tmp2(12742);
+const useScreenshareUtils = tmp2(12818);
 function handleThumbnailUpload() {
   return obj(...arguments);
 }

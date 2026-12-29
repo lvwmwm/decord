@@ -1,7 +1,7 @@
 // Module ID: 10713
 // Function ID: 10714
 // Name: GiftingBadgeProgressBanner
-// Dependencies: [19, 17, 21, 575, 5398, 7834, 5932, 1267, 10705, 5925, 1114, 3031, 2]
+// Dependencies: [19, 17, 21, 575, 5398, 7835, 5933, 1267, 10705, 5926, 1114, 3031, 2]
 // Exports: default
 
 // Module 10713 (GiftingBadgeProgressBanner)
@@ -9,8 +9,8 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import _modDef3031 from "module_3031" /* 3031 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5932 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5933 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -65,7 +65,7 @@ export default function GiftingBadgeProgressBanner(arg0) {
   }
   items2 = [React3(View, obj3), ];
   const obj5 = { variant: "body-md/semibold", children: intl.formatToPlainString(_modDef3031["0+xfd9"], { giftsRemaining: giftsToNextTier, nextTier: nextTierName }) };
-  const Text = tmp6(5925).Text;
+  const Text = tmp6(5926).Text;
   intl = tmp6(1114).intl;
   items2[1] = React3(Text, obj5);
   return tmp8(View, obj2);

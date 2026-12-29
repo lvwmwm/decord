@@ -1,14 +1,14 @@
-// Module ID: 13817
-// Function ID: 13818
+// Module ID: 13885
+// Function ID: 13886
 // Name: TimestampSearchHeader
-// Dependencies: [19, 17, 21, 5963, 5398, 575, 6143, 5925, 1114, 8423, 2]
+// Dependencies: [19, 17, 21, 5964, 5398, 575, 6144, 5926, 1114, 8423, 2]
 // Exports: useTimestampSearchHeaderHeight
 
-// Module 13817 (TimestampSearchHeader)
+// Module 13885 (TimestampSearchHeader)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5963 */;
-import ClockIcon from "ClockIcon" /* 6143 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5964 */;
+import ClockIcon from "ClockIcon" /* 6144 */;
 import _mod8423 from "module_8423" /* 8423 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

@@ -1,13 +1,13 @@
 // Module ID: 10250
 // Function ID: 10251
 // Name: PencilIcon
-// Dependencies: [19, 21, 575, 6120, 8653, 2]
+// Dependencies: [19, 21, 575, 6121, 8653, 2]
 // Exports: PencilIcon
 
 // Module 10250 (PencilIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6120 */;
+import BaseIconImage2 from "BaseIconImage" /* 6121 */;
 import AssetRegistry from "AssetRegistry" /* 8653 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

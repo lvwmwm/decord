@@ -1,10 +1,10 @@
-// Module ID: 5924
-// Function ID: 5925
+// Module ID: 5925
+// Function ID: 5926
 // Name: Stack/Stack
 // Dependencies: [19, 17, 21, 5398, 2]
 // Exports: Stack
 
-// Module 5924 (Stack/Stack)
+// Module 5925 (Stack/Stack)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;

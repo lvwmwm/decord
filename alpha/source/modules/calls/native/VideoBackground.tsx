@@ -1,7 +1,7 @@
 // Module ID: 9086
 // Function ID: 9087
 // Name: VideoBackground
-// Dependencies: [32, 19, 17, 1071, 21, 5398, 12, 9087, 9088, 5395, 575, 2032, 9089, 1189, 5952, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 12, 9087, 9088, 5395, 575, 2032, 9089, 1189, 5953, 2]
 // Exports: useDominantColorFromImage
 
 // Module 9086 (VideoBackground)
@@ -26,7 +26,7 @@ let hasOwnProperty;
 let metroImportAll;
 let metroRequire;
 let tmp6;
-const LinearGradientDefault = tmp6(5952);
+const LinearGradientDefault = tmp6(5953);
 function useDominantRGBFromImage(arg0, arg1) {
   let closure_0;
   let closure_2;

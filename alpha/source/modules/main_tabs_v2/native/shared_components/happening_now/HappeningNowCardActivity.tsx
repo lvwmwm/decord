@@ -1,9 +1,9 @@
-// Module ID: 18830
-// Function ID: 18831
+// Module ID: 18844
+// Function ID: 18845
 // Name: HappeningNowCardActivity
-// Dependencies: [19, 17, 5254, 1392, 17933, 1071, 1082, 21, 18831, 18832, 5398, 575, 7834, 504, 7840, 5787, 1259, 11242, 2128, 5977, 18826, 6021, 18833, 17934, 18827, 1189, 18836, 10846, 18837, 10842, 16201, 9632, 6987, 8101, 1114, 5395, 1383, 14980, 6121, 14976, 18828, 18839, 14983, 7970, 18841, 9086, 2]
+// Dependencies: [19, 17, 5254, 1392, 17947, 1071, 1082, 21, 18845, 18846, 5398, 575, 7835, 504, 7841, 5788, 1259, 11241, 2128, 5978, 18840, 6022, 18847, 17948, 18841, 1189, 18850, 10846, 18851, 10842, 16251, 9632, 6988, 8101, 1114, 5395, 1383, 15039, 6122, 15035, 18842, 18853, 15042, 7971, 18855, 9086, 2]
 
-// Module 18830 (HappeningNowCardActivity)
+// Module 18844 (HappeningNowCardActivity)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
@@ -11,22 +11,22 @@ import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActivityTypes from "ActivityTypes" /* 5787 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import ActivityTypes from "ActivityTypes" /* 5788 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10846 */;
-import ExperimentalJoinStreamAbstractUI from "ExperimentalJoinStreamAbstractUI" /* 14976 */;
-import StreamPreviewDefault from "StreamPreview" /* 14980 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14983 */;
-import isOnXboxDefault from "isOnXbox" /* 16201 */;
-import useLiveStageData from "useLiveStageData" /* 18828 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18831 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18832 */;
-import HappeningNowAvatarStack2 from "HappeningNowAvatarStack" /* 18839 */;
+import ExperimentalJoinStreamAbstractUI from "ExperimentalJoinStreamAbstractUI" /* 15035 */;
+import StreamPreviewDefault from "StreamPreview" /* 15039 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 15042 */;
+import isOnXboxDefault from "isOnXbox" /* 16251 */;
+import useLiveStageData from "useLiveStageData" /* 18842 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18845 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18846 */;
+import HappeningNowAvatarStack2 from "HappeningNowAvatarStack" /* 18853 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import StageInstanceStore from "StageInstanceStore" /* 5254 */;
 import UserStore from "UserStore" /* 1392 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17933 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17947 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -159,7 +159,7 @@ function IconOrPreview(arg0) {
       const substr = userId.slice(-1);
       tmp2Result = items[substr.charCodeAt(substr, 0) % items.length];
     } else {
-      tmp2Result = tmp2(18841);
+      tmp2Result = tmp2(18855);
     }
     assetImage = tmp2Result;
   }
@@ -379,10 +379,10 @@ const memoResult = react.memo(function ActivityCard(userId) {
     }
     track(ACTIVITY_CARD_CLICKED, obj);
     if (null != stream) {
-      const promise2 = asyncRequire(11242, dependencyMap.paths);
+      const promise2 = asyncRequire(11241, dependencyMap.paths);
       promise2.then((result) => result.default(channelId.channelId, true));
     } else {
-      const promise = asyncRequire(5977, dependencyMap.paths);
+      const promise = asyncRequire(5978, dependencyMap.paths);
       promise.then((result) => {
         const obj = { userId, localUser, sourceAnalyticsLocations };
         return result.default(obj);

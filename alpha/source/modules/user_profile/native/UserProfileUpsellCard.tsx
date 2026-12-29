@@ -1,15 +1,15 @@
-// Module ID: 17100
-// Function ID: 17101
+// Module ID: 17148
+// Function ID: 17149
 // Name: UserProfileUpsellCard
-// Dependencies: [19, 17, 7887, 6207, 21, 5398, 575, 1189, 8919, 5925, 5952, 1091, 2]
+// Dependencies: [19, 17, 7888, 6208, 21, 5398, 575, 1189, 8919, 5926, 5953, 1091, 2]
 // Exports: default
 
-// Module 17100 (UserProfileUpsellCard)
+// Module 17148 (UserProfileUpsellCard)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import ColorConstants from "ColorConstants" /* 6207 */;
-import Constants from "Constants" /* 7887 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import ColorConstants from "ColorConstants" /* 6208 */;
+import Constants from "Constants" /* 7888 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,27 +1,27 @@
-// Module ID: 19096
-// Function ID: 19097
+// Module ID: 19119
+// Function ID: 19120
 // Name: useGuildsBarGesture
-// Dependencies: [5, 19, 17, 5262, 6262, 19097, 19094, 1662, 551, 5836, 5405, 12, 1245, 1114, 7608, 18777, 5916, 575, 5314, 13549, 1266, 6800, 5793, 10253, 1383, 1637, 5908, 19098, 19099, 10253, 17692, 7189, 1715, 2]
+// Dependencies: [5, 19, 17, 5262, 6263, 19120, 19117, 1662, 551, 5837, 5405, 12, 1245, 1114, 7609, 18791, 5917, 575, 5314, 13618, 1266, 6801, 5794, 10253, 1383, 1637, 5909, 19121, 19122, 10253, 12200, 7190, 1715, 2]
 // Exports: default
 
-// Module 19096 (useGuildsBarGesture)
+// Module 19119 (useGuildsBarGesture)
 import react_native from "react-native" /* 17 */;
 import intl15 from "intl" /* 1114 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import react_native2 from "react-native" /* 1266 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import shared from "shared" /* 5405 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5908 */;
-import SortedGuildStore2 from "SortedGuildStore" /* 6262 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
-import FastList from "FastList" /* 7608 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5909 */;
+import SortedGuildStore2 from "SortedGuildStore" /* 6263 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
+import FastList from "FastList" /* 7609 */;
 import ContextMenuState from "ContextMenuState" /* 10253 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 19097 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 19094 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 19120 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 19117 */;
 import "module_1662";
 import module_1662_mod from "module_1662" /* 1662 */;
 import debounce from "debounce" /* 551 */;
@@ -285,7 +285,7 @@ function getItemAndNodeFromTouchEvent(arg0, arg1, fastListRef, map) {
             if (null != element) {
               tmp7 = element;
             }
-          } else if (tmp10(7608).FastListItemTypes.ITEM === type) {
+          } else if (tmp10(7609).FastListItemTypes.ITEM === type) {
             if (element.type !== GuildsNodeType.ROOT) {
               let tmp13 = element;
               if (element.type !== GuildsNodeType.FOLDER) {
@@ -702,7 +702,7 @@ export default function useGuildsBarGesture() {
         const close = menu.requestClose(-1 === activeIndex.get());
       }
     }
-    setStateShallow({ dragSpecs: "t", overSpecs: "formatToPlainString" });
+    setStateShallow({ dragSpecs: "getCurrentUser", overSpecs: "fileBytes" });
     const value = gestureState.get();
     if (null != value.mode) {
       const obj10 = { mode: null };

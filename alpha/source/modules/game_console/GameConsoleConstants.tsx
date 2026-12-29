@@ -1,11 +1,11 @@
 // Module ID: 8112
 // Function ID: 8113
 // Name: GameConsoleConstants
-// Dependencies: [6042, 8113, 2]
+// Dependencies: [6043, 8113, 2]
 // Exports: XBOX_HANDOFF_SEARCH_PARAMS
 
 // Module 8112 (GameConsoleConstants)
-import OAuth2Scopes from "OAuth2Scopes" /* 6042 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 6043 */;
 import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8113 */;
 import size from "module_2" /* 2 */;
 

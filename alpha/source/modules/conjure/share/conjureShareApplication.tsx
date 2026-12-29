@@ -1,10 +1,10 @@
-// Module ID: 12364
-// Function ID: 12365
+// Module ID: 12440
+// Function ID: 12441
 // Name: conjureShareApplication
 // Dependencies: [2]
 // Exports: default
 
-// Module 12364 (conjureShareApplication)
+// Module 12440 (conjureShareApplication)
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/share/conjureShareApplication.tsx");

@@ -1,15 +1,15 @@
 // Module ID: 8985
 // Function ID: 8986
 // Name: WishlistItemCardBase
-// Dependencies: [19, 17, 21, 575, 5398, 6116, 8978, 5431, 8986, 5916, 8988, 1114, 9013, 1258, 9014, 9015, 6985, 9017, 2]
+// Dependencies: [19, 17, 21, 575, 5398, 6117, 8978, 5431, 8986, 5917, 8988, 1114, 9013, 1258, 9014, 9015, 6986, 9017, 2]
 // Exports: default
 
 // Module 8985 (WishlistItemCardBase)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import native from "native" /* 5431 */;
-import useToken from "useToken" /* 5916 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
+import useToken from "useToken" /* 5917 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import useUserProfileColors from "useUserProfileColors" /* 8986 */;
 import WishlistShopUnpublishUtils from "WishlistShopUnpublishUtils" /* 9013 */;
 import IndicatorDot from "IndicatorDot" /* 9017 */;
@@ -191,7 +191,7 @@ export default function WishlistItemCardBase(shopUnpublishCountdown) {
   if (tmp18Result5) {
     const obj12 = { style: tmp.lockBadge, pointerEvents: "none", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: hasOwnProperty(LockIcon, obj13) };
     obj13 = { color: nativeDefault.colors.CONTROL_OVERLAY_SECONDARY_TEXT_DEFAULT, size: "custom", style: { width: 18, height: 18 } };
-    LockIcon = tmp2(6985).LockIcon;
+    LockIcon = tmp2(6986).LockIcon;
     tmp18Result5 = tmp18(tmp19, obj12);
   }
   items3[3] = tmp18Result5;

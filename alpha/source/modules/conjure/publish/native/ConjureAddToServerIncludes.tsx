@@ -1,20 +1,20 @@
-// Module ID: 19588
-// Function ID: 19589
+// Module ID: 19620
+// Function ID: 19621
 // Name: ConjureAddToServerIncludes
-// Dependencies: [32, 19, 17, 7020, 5250, 21, 575, 5398, 5925, 1114, 4499, 9436, 8001, 7113, 6996, 7022, 504, 6022, 12859, 2]
+// Dependencies: [32, 19, 17, 7021, 5250, 21, 575, 5398, 5926, 1114, 4499, 9436, 8002, 7114, 6997, 7023, 504, 6023, 12932, 2]
 // Exports: default
 
-// Module 19588 (ConjureAddToServerIncludes)
+// Module 19620 (ConjureAddToServerIncludes)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useChannelNameDefault from "useChannelName" /* 6022 */;
-import AppsIcon2 from "AppsIcon" /* 6996 */;
-import TableRowConstants from "TableRowConstants" /* 7020 */;
-import TableRow2 from "TableRow" /* 7022 */;
-import ConjureViewsTypes from "ConjureViewsTypes" /* 8001 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useChannelNameDefault from "useChannelName" /* 6023 */;
+import AppsIcon2 from "AppsIcon" /* 6997 */;
+import TableRowConstants from "TableRowConstants" /* 7021 */;
+import TableRow2 from "TableRow" /* 7023 */;
+import ConjureViewsTypes from "ConjureViewsTypes" /* 8002 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -76,7 +76,7 @@ function ChannelName(placement) {
   const tmp9 = metroImportAll;
   if (null != channelErrorResult) {
     const obj2 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: channelErrorResult };
-    tmp10Result = tmp10(tmp4(5925).Text, obj2);
+    tmp10Result = tmp10(tmp4(5926).Text, obj2);
   }
   children[1] = tmp10Result;
   return tmp8(tmp9, { children });
@@ -198,7 +198,7 @@ export default function ConjureAddToServerIncludes(review) {
     let tmp5 = closure_7;
     let tmp6 = review;
     let obj2 = { variant: "body-sm/medium", color: "text-subtle", accessibilityRole: "header", children: intl.string(placement(4499).qXebuS) };
-    let Text = review(5925).Text;
+    let Text = review(5926).Text;
     intl = review(1114).intl;
     const tmp8 = placement;
     items = [closure_7(Text, obj2), , , ];
@@ -312,7 +312,7 @@ export default function ConjureAddToServerIncludes(review) {
     let tmp5Result = null;
     if (null != prop) {
       let obj4 = { variant: "body-sm/normal", color: "text-feedback-warning", children: placement.appChannelsLimitCaption };
-      tmp5Result = tmp5(tmp6(5925).Text, obj4);
+      tmp5Result = tmp5(tmp6(5926).Text, obj4);
     }
     items[2] = tmp5Result;
     let missingNotice;
@@ -322,7 +322,7 @@ export default function ConjureAddToServerIncludes(review) {
     let tmp5Result2 = null;
     if (null != missingNotice) {
       let obj5 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: formatToPlainString(Z36A4Q, obj6) };
-      const Text2 = tmp6(5925).Text;
+      const Text2 = tmp6(5926).Text;
       let intl2 = tmp6(1114).intl;
       formatToPlainString = intl2.formatToPlainString;
       obj6 = { views: mapped1.join(", ") };

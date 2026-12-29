@@ -1,21 +1,21 @@
 // Module ID: 8848
 // Function ID: 8849
 // Name: ObscuredMediaUtils
-// Dependencies: [32, 5928, 5250, 6333, 5340, 1392, 8849, 6728, 8851, 1258, 8853, 6729, 2126, 1410, 1198, 6793, 2]
+// Dependencies: [32, 5929, 5250, 6334, 5340, 1392, 8849, 6729, 8851, 1258, 8853, 6730, 2126, 1410, 1198, 6794, 2]
 // Exports: getEnabledHarmTypesBitmaskForChannelType, getMediaObscuredReasonFromBitmask, getUnscannedMediaIds, isEligibleForScanning, isMediaObscuredForHarmTypes, messageHasObscurableMedia, shouldRedactForSettingValue
 
 // Module 8848 (ObscuredMediaUtils)
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
-import ExplicitMediaRedactionConstants from "ExplicitMediaRedactionConstants" /* 6728 */;
-import findComponentMediaDefault from "findComponentMedia" /* 6729 */;
-import isForwardMessage from "isForwardMessage" /* 6793 */;
+import ExplicitMediaRedactionConstants from "ExplicitMediaRedactionConstants" /* 6729 */;
+import findComponentMediaDefault from "findComponentMedia" /* 6730 */;
+import isForwardMessage from "isForwardMessage" /* 6794 */;
 import HarmTypeConfiguration from "HarmTypeConfiguration" /* 8851 */;
 import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8853 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import DevSettingsStore from "DevSettingsStore" /* 5928 */;
+import DevSettingsStore from "DevSettingsStore" /* 5929 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import MessageStore from "MessageStore" /* 6333 */;
+import MessageStore from "MessageStore" /* 6334 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import ExplicitMediaStore from "ExplicitMediaStore" /* 8849 */;
@@ -25,7 +25,7 @@ const require = globalThis.__r;
 const isForwardMessageDefault = isForwardMessage;
 let _require;
 
-const f97516 = (isEligible) => {
+const f97685 = (isEligible) => {
   let tmp = null == isEligible.isEligible;
   if (!tmp) {
     isEligible = isEligible.isEligible;
@@ -37,7 +37,7 @@ const f97516 = (isEligible) => {
   }
   return tmp;
 };
-const f97517 = (harmType) => {
+const f97686 = (harmType) => {
   const tmp = harmType.getUserSettingsWithDefaults()[GUILD];
   let hasItem = null != tmp;
   if (hasItem) {
@@ -50,10 +50,10 @@ const f97517 = (harmType) => {
   }
   return harmType;
 };
-const f97522 = (item) => EXPLICIT(closure_1_2[8]).CONTENT_SCAN_TYPE_REGISTRY[item].obscureReason;
+const f97691 = (item) => EXPLICIT(closure_1_2[8]).CONTENT_SCAN_TYPE_REGISTRY[item].obscureReason;
 function getEligibleHarmTypesConfigsForContext() {
   const values = Object.values(HarmTypeConfiguration.CONTENT_SCAN_TYPE_REGISTRY);
-  return values.filter(f97516);
+  return values.filter(f97685);
 }
 function getEnabledHarmTypesForMessage(message) {
   const channelId = getChannelIdAndAuthorIdFromMessage(message).channelId;
@@ -81,11 +81,11 @@ function getEnabledHarmTypesForChannelAndAuthorId(channelId, id) {
         _require = tmp10;
         const _Object = Object;
         const values = Object.values(require("HarmTypeConfiguration").CONTENT_SCAN_TYPE_REGISTRY);
-        const found = values.filter(f97516);
+        const found = values.filter(f97685);
         if (null == tmp10) {
           NONE = tmp12(8851).ContentHarmTypeBitMask.NONE;
         } else {
-          const mapped = found.map(f97517);
+          const mapped = found.map(f97686);
           NONE = contentHarmTypesToFlags(mapped.filter(tmp12(1258).isNotNullish));
         }
       }
@@ -113,7 +113,7 @@ function messageHasObscurableMediaForBitmask(firstMessage, EXPLICIT) {
               items = [];
             } else {
               const found = arr.filter((item) => closure_2_17(item, obj));
-              items = found.map(f97522);
+              items = found.map(f97691);
             }
           }
           return items.length > 0;
@@ -137,7 +137,7 @@ function messageHasObscurableMediaForBitmask(firstMessage, EXPLICIT) {
                 items = [];
               } else {
                 const found = arr.filter((item) => closure_2_17(item, obj));
-                items = found.map(f97522);
+                items = found.map(f97691);
               }
             }
             return items.length > 0;
@@ -159,7 +159,7 @@ function messageHasObscurableMediaForBitmask(firstMessage, EXPLICIT) {
                 items = [];
               } else {
                 const found = arr.filter((item) => closure_2_17(item, obj));
-                items = found.map(f97522);
+                items = found.map(f97691);
               }
             }
             return items.length > 0;
@@ -642,11 +642,11 @@ export function getEnabledHarmTypesBitmaskForChannelType(GUILD) {
   _require = GUILD;
   let tmp = _require;
   const values = Object.values(require("HarmTypeConfiguration").CONTENT_SCAN_TYPE_REGISTRY);
-  const found = values.filter(f97516);
+  const found = values.filter(f97685);
   if (null == GUILD) {
     NONE = tmp(8851).ContentHarmTypeBitMask.NONE;
   } else {
-    const mapped = found.map(f97517);
+    const mapped = found.map(f97686);
     NONE = contentHarmTypesToFlags(mapped.filter(tmp(1258).isNotNullish));
   }
   return NONE;
@@ -735,7 +735,7 @@ export function getMediaObscuredReasonFromBitmask(arg0, enabledContentHarmTypeFl
       items = [];
     } else {
       const found = arr.filter((item) => closure_2_17(item, obj));
-      items = found.map(f97522);
+      items = found.map(f97691);
     }
     return items;
   }

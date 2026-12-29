@@ -1,7 +1,7 @@
 // Module ID: 8984
 // Function ID: 8985
 // Name: SKUPreview
-// Dependencies: [19, 17, 8529, 1071, 21, 5398, 8985, 575, 8909, 9019, 2121, 9031, 9021, 9043, 9059, 9060, 5916, 5527, 1258, 2]
+// Dependencies: [19, 17, 8529, 1071, 21, 5398, 8985, 575, 8909, 9019, 2121, 9031, 9021, 9043, 9059, 9060, 5917, 5527, 1258, 2]
 // Exports: default
 
 // Module 8984 (SKUPreview)
@@ -11,7 +11,7 @@ import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
-import useToken from "useToken" /* 5916 */;
+import useToken from "useToken" /* 5917 */;
 import CollectiblesItemRecord from "CollectiblesItemRecord" /* 8529 */;
 import useShopProductItems from "useShopProductItems" /* 8909 */;
 import WishlistItemCardBase from "WishlistItemCardBase" /* 8985 */;

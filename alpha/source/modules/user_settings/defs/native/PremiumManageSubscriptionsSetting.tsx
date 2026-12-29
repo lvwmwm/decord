@@ -1,16 +1,16 @@
-// Module ID: 17517
-// Function ID: 17518
+// Module ID: 17565
+// Function ID: 17566
 // Name: PremiumManageSubscriptionsSetting
-// Dependencies: [19, 1071, 10459, 10488, 12315, 1114, 17518, 2183, 17516, 2]
+// Dependencies: [19, 1071, 10459, 10488, 12393, 1114, 17566, 2183, 17564, 2]
 
-// Module 17517 (PremiumManageSubscriptionsSetting)
+// Module 17565 (PremiumManageSubscriptionsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
 import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 10459 */;
-import SubscriptionIcon from "SubscriptionIcon" /* 17518 */;
+import SubscriptionIcon from "SubscriptionIcon" /* 17566 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 12315 */;
+import SettingBuilders from "SettingBuilders" /* 12393 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

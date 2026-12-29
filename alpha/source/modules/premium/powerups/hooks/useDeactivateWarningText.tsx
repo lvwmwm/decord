@@ -1,14 +1,14 @@
-// Module ID: 13991
-// Function ID: 13992
+// Module ID: 14059
+// Function ID: 14060
 // Name: useDeactivateWarningText
-// Dependencies: [19, 5766, 5305, 5262, 504, 7795, 8620, 1114, 2967, 2]
+// Dependencies: [19, 5767, 5305, 5262, 504, 7796, 8620, 1114, 2967, 2]
 // Exports: default
 
-// Module 13991 (useDeactivateWarningText)
+// Module 14059 (useDeactivateWarningText)
 import _modDef2967 from "module_2967" /* 2967 */;
 import Powerups from "Powerups" /* 8620 */;
 import react_mod from "react" /* 19 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5766 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5767 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import size from "module_2" /* 2 */;

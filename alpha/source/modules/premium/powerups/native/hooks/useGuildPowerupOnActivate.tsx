@@ -1,10 +1,10 @@
-// Module ID: 13983
-// Function ID: 13984
+// Module ID: 14051
+// Function ID: 14052
 // Name: useGuildPowerupOnActivate
-// Dependencies: [19, 5262, 8691, 8701, 13984, 504, 13985, 7834, 13986, 8690, 5834, 13961, 6258, 13987, 5973, 10453, 2]
+// Dependencies: [19, 5262, 8691, 8701, 14052, 504, 14053, 7835, 14054, 8690, 5835, 14029, 6259, 14055, 5974, 10453, 2]
 // Exports: default
 
-// Module 13983 (useGuildPowerupOnActivate)
+// Module 14051 (useGuildPowerupOnActivate)
 import GuildBoostingUtils from "GuildBoostingUtils" /* 8690 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -18,7 +18,7 @@ let _require, closure_4, importDefault;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const BoostingActionCreators = tmp(6258);
+const BoostingActionCreators = tmp(6259);
 ({ BoostPurchaseIntent: metroRequire, GuildPowerupType: metroImportDefault } = GuildPowerupsConstants);
 let result = size.fileFinishedImporting("modules/premium/powerups/native/hooks/useGuildPowerupOnActivate.tsx");
 

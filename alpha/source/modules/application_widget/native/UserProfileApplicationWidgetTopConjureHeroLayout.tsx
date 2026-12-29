@@ -1,10 +1,10 @@
-// Module ID: 15470
-// Function ID: 15471
+// Module ID: 15524
+// Function ID: 15525
 // Name: UserProfileApplicationWidgetTopConjureHeroLayout
-// Dependencies: [19, 17, 21, 5398, 575, 15464, 11090, 15466, 6121, 15465, 5925, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 15518, 11090, 15520, 6122, 15519, 5926, 2]
 // Exports: default
 
-// Module 15470 (UserProfileApplicationWidgetTopConjureHeroLayout)
+// Module 15524 (UserProfileApplicationWidgetTopConjureHeroLayout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod11090 from "module_11090" /* 11090 */;
@@ -149,7 +149,7 @@ export default function UserProfileApplicationWidgetTopConjureHeroLayout(resolve
         } else {
           formatResult = iter.value;
         }
-        const tmp10Result = tmp10(15466);
+        const tmp10Result = tmp10(15520);
         if (disableInteraction) {
           let str2;
           const result = tmp10Result.parseApplicationWidgetTextToAST(formatResult);

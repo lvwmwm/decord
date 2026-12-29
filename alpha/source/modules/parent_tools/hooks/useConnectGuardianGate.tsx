@@ -1,12 +1,12 @@
-// Module ID: 15794
-// Function ID: 15795
+// Module ID: 15846
+// Function ID: 15847
 // Name: useConnectGuardianGate
-// Dependencies: [32, 19, 8519, 504, 8522, 5934, 2]
+// Dependencies: [32, 19, 8519, 504, 8522, 5935, 2]
 // Exports: useConnectGuardianGate
 
-// Module 15794 (useConnectGuardianGate)
+// Module 15846 (useConnectGuardianGate)
 import get_initialized from "get initialized" /* 504 */;
-import useMountEffectDefault from "useMountEffect" /* 5934 */;
+import useMountEffectDefault from "useMountEffect" /* 5935 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8519 */;

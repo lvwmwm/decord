@@ -1,24 +1,24 @@
-// Module ID: 11639
-// Function ID: 11640
+// Module ID: 11638
+// Function ID: 11639
 // Name: GIFPickerActionCreators
-// Dependencies: [2199, 11638, 1071, 1081, 5785, 11548, 11640, 11641, 1289, 572, 12, 1273, 1384, 9210, 5231, 1235, 11642, 5832, 1114, 1259, 2]
+// Dependencies: [2199, 11637, 1071, 1081, 5786, 11547, 11639, 11640, 1289, 572, 12, 1273, 1384, 9210, 5231, 1235, 11641, 5833, 1114, 1259, 2]
 // Exports: addFavoriteGIF, fetchSuggestions, fetchTrending, fetchTrendingGIFs, fetchTrendingSearchTerms, gifUrlKey, initializeSearch, removeFavoriteGIF, resetSearch, search, trackSearchOpened, trackSearchStart, trackSelectGIF
 
-// Module 11639 (GIFPickerActionCreators)
+// Module 11638 (GIFPickerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl3 from "intl" /* 1114 */;
 import frecency_user_settings from "frecency_user_settings" /* 1235 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import v1 from "v1" /* 1273 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
 import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9210 */;
-import ExpressionPickerSession from "ExpressionPickerSession" /* 11548 */;
-import GIFPickerUtils from "GIFPickerUtils" /* 11641 */;
-import FavoriteGIFCategoryUtils from "FavoriteGIFCategoryUtils" /* 11642 */;
+import ExpressionPickerSession from "ExpressionPickerSession" /* 11547 */;
+import GIFPickerUtils from "GIFPickerUtils" /* 11640 */;
+import FavoriteGIFCategoryUtils from "FavoriteGIFCategoryUtils" /* 11641 */;
 import LocaleStore_mod from "LocaleStore" /* 2199 */;
-import GIFPickerViewStore from "GIFPickerViewStore" /* 11638 */;
+import GIFPickerViewStore from "GIFPickerViewStore" /* 11637 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import module_12 from "module_12" /* 12 */;
@@ -36,7 +36,7 @@ let tmp;
 let tmp3;
 let unpackModuleId;
 const HTTPUtils = tmp(1289);
-const GifProvider = tmp3(11640);
+const GifProvider = tmp3(11639);
 function trackSearchResultViewed(totalResults, type) {
   let _location;
   let obj4;

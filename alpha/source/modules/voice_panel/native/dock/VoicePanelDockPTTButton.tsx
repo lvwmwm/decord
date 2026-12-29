@@ -1,20 +1,20 @@
-// Module ID: 19311
-// Function ID: 19312
+// Module ID: 19334
+// Function ID: 19335
 // Name: VoicePanelDockPTTButton
-// Dependencies: [19, 17, 5250, 2140, 12143, 21, 575, 5398, 12118, 1662, 16315, 504, 13874, 13875, 14940, 5951, 5936, 5836, 12106, 19312, 7510, 7189, 1715, 19314, 8276, 1114, 13141, 5998, 19315, 2]
+// Dependencies: [19, 17, 5250, 2140, 12142, 21, 575, 5398, 12117, 1662, 16365, 504, 13942, 13943, 14999, 5952, 5937, 5837, 12105, 19335, 7511, 7190, 1715, 19337, 8276, 1114, 13213, 5999, 19338, 2]
 
-// Module 19311 (VoicePanelDockPTTButton)
+// Module 19334 (VoicePanelDockPTTButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import spring_spring from "spring/spring" /* 5936 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
-import MediaEngineActionCreators from "MediaEngineActionCreators" /* 12106 */;
+import spring_spring from "spring/spring" /* 5937 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
+import MediaEngineActionCreators from "MediaEngineActionCreators" /* 12105 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12143 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12142 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -132,18 +132,18 @@ const memoResult = react.memo(function VoicePanelDockPTTButton(measureGlowOffset
   const tmp5Result4 = tmp5(dockPTTMeasureHostRef[9]);
   sharedValue4 = tmp5Result4.useSharedValue(0);
   let items2 = [sharedValue, sharedValue3, sharedValue4, useReducedMotion];
-  callback = obj.useCallback((channelDockHeight) => {
+  callback = obj.useCallback((point2) => {
     let withTimingResult;
     set = sharedValue.set;
     if (useReducedMotion.get()) {
       const tmp2Result = timing_timing;
-      withTimingResult = tmp2Result.withTiming(channelDockHeight, { duration: 150 });
+      withTimingResult = tmp2Result.withTiming(point2, { duration: 150 });
     } else {
       const tmp2Result2 = spring_spring;
-      withTimingResult = tmp2Result2.withSpring(channelDockHeight, closure_10);
+      withTimingResult = tmp2Result2.withSpring(point2, closure_10);
     }
     const result = set(withTimingResult);
-    if (0 === channelDockHeight) {
+    if (0 === point2) {
       let withTimingResult1;
       let withTimingResult2;
       set3 = sharedValue3.set;

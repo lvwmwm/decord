@@ -1,14 +1,14 @@
-// Module ID: 20957
-// Function ID: 20958
+// Module ID: 20980
+// Function ID: 20981
 // Name: RuleExemptionRows
-// Dependencies: [19, 5250, 5305, 5340, 1392, 13032, 21, 1114, 504, 6022, 7113, 7022, 9432, 5834, 20958, 2128, 20903, 20960, 2]
+// Dependencies: [19, 5250, 5305, 5340, 1392, 13104, 21, 1114, 504, 6023, 7114, 7023, 9432, 5835, 20981, 2128, 20926, 20983, 2]
 // Exports: default
 
-// Module 20957 (RuleExemptionRows)
+// Module 20980 (RuleExemptionRows)
 import intl5 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Constants from "Constants" /* 13032 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Constants from "Constants" /* 13104 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
@@ -106,7 +106,7 @@ export default function RuleExemptionRows(rule) {
           return onChangeRule(obj);
         }
       };
-      obj.openLazy(asyncRequire(20958, dependencyMap.paths), "AutomodExemptRoles", obj2);
+      obj.openLazy(asyncRequire(20981, dependencyMap.paths), "AutomodExemptRoles", obj2);
     }
   };
   const TableRow = tmp2(tmp3[11]).TableRow;
@@ -133,7 +133,7 @@ export default function RuleExemptionRows(rule) {
               return onChangeRule(obj);
             }
           };
-          obj.openLazy(asyncRequire(20960, dependencyMap.paths), "AutomodExemptChannels", obj2);
+          obj.openLazy(asyncRequire(20983, dependencyMap.paths), "AutomodExemptChannels", obj2);
         }
     };
     const TableRow2 = tmp2(tmp3[11]).TableRow;

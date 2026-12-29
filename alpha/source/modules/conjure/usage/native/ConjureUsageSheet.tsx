@@ -1,17 +1,17 @@
-// Module ID: 19826
-// Function ID: 19827
+// Module ID: 19863
+// Function ID: 19864
 // Name: ConjureUsageSheet
-// Dependencies: [19, 17, 7978, 21, 5398, 575, 5925, 8043, 504, 7876, 7817, 1114, 4499, 5924, 2]
+// Dependencies: [19, 17, 7979, 21, 5398, 575, 5926, 8043, 504, 7877, 7818, 1114, 4499, 5925, 2]
 // Exports: default
 
-// Module 19826 (ConjureUsageSheet)
+// Module 19863 (ConjureUsageSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import ConjureUsageTypes from "ConjureUsageTypes" /* 8043 */;
 import react from "react" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7978 */;
+import ConjureChatStore from "ConjureChatStore" /* 7979 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -87,15 +87,15 @@ export default function ConjureUsageSheet(projectId) {
     const tmp2Result9 = projectId(8043);
     const obj2 = { header: closure_5(BottomSheetTitleHeader, obj3), children: closure_5(View, obj4) };
     const sumTokenUsageResult1 = sumTokenUsage(sumTokenUsageResult, tmp2Result9.usageOrEmpty(stateFromStores.compaction));
-    const ActionSheet = tmp2(7876).ActionSheet;
+    const ActionSheet = tmp2(7877).ActionSheet;
     obj3 = { title: intl.string(_modDef4499.p5EGzq) };
-    BottomSheetTitleHeader = tmp2(7817).BottomSheetTitleHeader;
+    BottomSheetTitleHeader = tmp2(7818).BottomSheetTitleHeader;
     intl = tmp2(1114).intl;
     obj4 = { children: closure_6(Stack, obj5) };
     obj5 = { direction: "vertical", spacing: nativeDefault.space.PX_12, children: items2 };
-    Stack = tmp2(5924).Stack;
+    Stack = tmp2(5925).Stack;
     const obj6 = { variant: "body-md/semibold", color: "text-default", children: formatToPlainString(gMuw5d, obj7) };
-    const Text = tmp2(5925).Text;
+    const Text = tmp2(5926).Text;
     const intl2 = tmp2(1114).intl;
     formatToPlainString = intl2.formatToPlainString;
     obj7 = { mp: runesFromUsdResult.toLocaleString() };
@@ -104,7 +104,7 @@ export default function ConjureUsageSheet(projectId) {
     runesFromUsdResult = tmp2Result10.runesFromUsd(stateFromStores.cost_usd);
     items2 = [closure_5(Text, obj6), , ];
     const obj8 = { direction: "vertical", spacing: nativeDefault.space.PX_4, children: items3 };
-    const Stack2 = tmp2(5924).Stack;
+    const Stack2 = tmp2(5925).Stack;
     const obj9 = { label: intl3.string(_modDef4499.xtxP0e), usage: stateFromStores.orchestrator };
     intl3 = tmp2(1114).intl;
     items3 = [closure_5(RoleRow, obj9), , , , ];
@@ -127,12 +127,12 @@ export default function ConjureUsageSheet(projectId) {
     const obj14 = { style: tmp.row, children: items4 };
     const obj15 = { style: tmp.label, children: closure_5(Text2, obj16) };
     obj16 = { variant: "body-sm/normal", color: "text-muted", children: intl8.string(_modDef4499["8OUg09"]) };
-    Text2 = tmp2(5925).Text;
+    Text2 = tmp2(5926).Text;
     intl8 = tmp2(1114).intl;
     items4 = [closure_5(View, obj15), ];
     const _Math = Math;
     const obj17 = { variant: "body-sm/medium", color: "text-default", children: "" + round(100 * tmp2Result14.cacheHitRate(sumTokenUsageResult1)) + "%" };
-    const Text3 = tmp2(5925).Text;
+    const Text3 = tmp2(5926).Text;
     round = Math.round;
     const _HermesInternal = HermesInternal;
     tmp2Result14 = projectId(8043);

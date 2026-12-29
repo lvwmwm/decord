@@ -1,7 +1,7 @@
 // Module ID: 9783
 // Function ID: 9784
 // Name: GameProfileSimilarGames
-// Dependencies: [19, 17, 9640, 21, 575, 5398, 9602, 9610, 9605, 1114, 9645, 9709, 9708, 9718, 9784, 1503, 7792, 9656, 2]
+// Dependencies: [19, 17, 9640, 21, 575, 5398, 9602, 9610, 9605, 1114, 9645, 9709, 9708, 9718, 9784, 1503, 7793, 9656, 2]
 // Exports: default
 
 // Module 9783 (GameProfileSimilarGames)
@@ -151,7 +151,7 @@ export default function GameProfileSimilarGames(trackAction) {
         snapToInterval: result + tmp5,
         maintainVisibleContentPosition
       });
-      const FlashList = trackAction(7792).FlashList;
+      const FlashList = trackAction(7793).FlashList;
       tmp7 = <tmp2Result style={null} headerStyle={null} title={intl.string(trackAction(1114).t["6rLyQB"])}>{null}</tmp2Result>;
     }
   }

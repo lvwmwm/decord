@@ -1,13 +1,13 @@
 // Module ID: 9804
 // Function ID: 9805
 // Name: ItchNeutralIcon
-// Dependencies: [19, 21, 575, 6120, 9805, 2]
+// Dependencies: [19, 21, 575, 6121, 9805, 2]
 // Exports: ItchNeutralIcon
 
 // Module 9804 (ItchNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6120 */;
+import BaseIconImage2 from "BaseIconImage" /* 6121 */;
 import AssetRegistry from "AssetRegistry" /* 9805 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

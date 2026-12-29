@@ -1,21 +1,21 @@
-// Module ID: 18833
-// Function ID: 18834
+// Module ID: 18847
+// Function ID: 18848
 // Name: HappeningNowCustomStatus
-// Dependencies: [5, 32, 19, 17, 5786, 17933, 1082, 21, 5398, 575, 563, 6712, 9568, 18834, 18835, 10834, 9459, 17934, 1383, 6121, 10850, 1189, 5925, 2]
+// Dependencies: [5, 32, 19, 17, 5787, 17947, 1082, 21, 5398, 575, 563, 6713, 9568, 18848, 18849, 10834, 9459, 17948, 1383, 6122, 10850, 1189, 5926, 2]
 // Exports: CustomStatusActivityCard
 
-// Module 18833 (HappeningNowCustomStatus)
+// Module 18847 (HappeningNowCustomStatus)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import ActivityEmojiDefault from "ActivityEmoji" /* 10850 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17933 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17947 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -127,7 +127,7 @@ export function CustomStatusActivityCard(user) {
   });
   ({ status, isMobileOnline, isVROnline } = stateFromStoresObject);
   let obj2 = { userId: user.id, guildId };
-  let tmp10 = activity(6712)(obj2);
+  let tmp10 = activity(6713)(obj2);
   let obj3 = user(9568);
   const displayNameStylesFont = obj3.useDisplayNameStylesFont({ displayNameStyles: tmp10 });
   items1 = [activity.emoji];
@@ -236,7 +236,7 @@ export function CustomStatusActivityCard(user) {
   const joined = items2.join(", ");
   let obj4 = { onPress, width: str, style: tmp.cardContainer, accessibilityLabel: joined, panelVariant, children: tmp15(tmp17, obj5) };
   str = "stretchy";
-  const tmp9Result = activity(17934);
+  const tmp9Result = activity(17948);
   if (fullwidth) {
     str = "full";
   }
@@ -253,7 +253,7 @@ export function CustomStatusActivityCard(user) {
       let tmp15Result = null != source;
       if (tmp15Result) {
         let obj8 = { source, style: tmp.largeEmoji };
-        tmp15Result = tmp15(tmp9(6121), obj8);
+        tmp15Result = tmp15(tmp9(6122), obj8);
       }
       tmp15Result3 = tmp15Result;
     } else {
@@ -286,7 +286,7 @@ export function CustomStatusActivityCard(user) {
     const Avatar = tmp6(1189).Avatar;
     items6 = [tmp15(Avatar, obj11), , ];
     const obj12 = { noMargin: true, displayNameFont: displayNameStylesFont, children: userTitle };
-    items6[1] = closure_11(user(17934).HappeningNowCardHeader, obj12);
+    items6[1] = closure_11(user(17948).HappeningNowCardHeader, obj12);
     const state = activity.state;
     let num2;
     if (state != null) {
@@ -298,7 +298,7 @@ export function CustomStatusActivityCard(user) {
     let tmp15Result4 = num2 > 0;
     if (tmp15Result4) {
       const obj13 = { ellipsizeMode: "tail", variant: "body-xs/medium", color: "text-default", lineClamp: num, maxFontSizeMultiplier: 2, children: gameMentionsAsPlainText };
-      tmp15Result4 = tmp15(tmp6(5925).Text, obj13);
+      tmp15Result4 = tmp15(tmp6(5926).Text, obj13);
     }
     const obj14 = { children: items5 };
     items6[2] = tmp15Result4;
@@ -312,9 +312,9 @@ export function CustomStatusActivityCard(user) {
     items7 = [tmp15(Avatar2, obj16), ];
     const obj17 = { style: tmp.customStatusContextContainer, children: items8 };
     const obj18 = { noMargin: true, displayNameFont: displayNameStylesFont, children: userTitle };
-    items8 = [tmp15(tmp6(17934).HappeningNowCardHeader, obj18), ];
+    items8 = [tmp15(tmp6(17948).HappeningNowCardHeader, obj18), ];
     const obj19 = { ellipsizeMode: "tail", variant: "body-xs/medium", color: "text-default", lineClamp: num, maxFontSizeMultiplier: 2, children: gameMentionsAsPlainText };
-    items8[1] = closure_11(user(5925).Text, obj19);
+    items8[1] = closure_11(user(5926).Text, obj19);
     items7[1] = closure_12(View, obj17);
     tmp18Result = closure_12(closure_13, obj15);
   }

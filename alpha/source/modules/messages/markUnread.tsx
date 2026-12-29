@@ -1,10 +1,10 @@
-// Module ID: 11352
-// Function ID: 11353
+// Module ID: 11351
+// Function ID: 11352
 // Name: markUnread
-// Dependencies: [5, 5332, 5250, 6333, 5577, 1392, 1071, 3, 11, 8449, 1289, 2]
+// Dependencies: [5, 5332, 5250, 6334, 5577, 1392, 1071, 3, 11, 8449, 1289, 2]
 // Exports: default
 
-// Module 11352 (markUnread)
+// Module 11351 (markUnread)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,7 +14,7 @@ import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8449 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import MessageStore from "MessageStore" /* 6333 */;
+import MessageStore from "MessageStore" /* 6334 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 

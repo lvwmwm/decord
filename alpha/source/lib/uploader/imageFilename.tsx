@@ -1,10 +1,10 @@
-// Module ID: 6781
-// Function ID: 6782
+// Module ID: 6782
+// Function ID: 6783
 // Name: imageFilename
 // Dependencies: [2]
 // Exports: heicMimeType, isHeicFile, isJxrFile, jxrMimeType, renameToJpegExtension
 
-// Module 6781 (imageFilename)
+// Module 6782 (imageFilename)
 import size from "module_2" /* 2 */;
 
 const set = new Set(["image/heic", "image/heif", "image/heic-sequence", "image/heif-sequence"]);

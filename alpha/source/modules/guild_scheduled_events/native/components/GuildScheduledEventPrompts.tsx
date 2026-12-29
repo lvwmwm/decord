@@ -1,10 +1,10 @@
-// Module ID: 14818
-// Function ID: 14819
+// Module ID: 14877
+// Function ID: 14878
 // Name: GuildScheduledEventPrompts
 // Dependencies: [19, 21, 5398, 575, 9348, 8423, 9350, 9476, 1114, 9473, 5223, 2178, 2]
 // Exports: ScheduleEventPrompt, StartEventPrompt
 
-// Module 14818 (GuildScheduledEventPrompts)
+// Module 14877 (GuildScheduledEventPrompts)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;

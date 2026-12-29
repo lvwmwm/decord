@@ -1,10 +1,10 @@
-// Module ID: 14085
-// Function ID: 14086
+// Module ID: 14153
+// Function ID: 14154
 // Name: useProvisionalAccountApplication
-// Dependencies: [10019, 504, 7840, 2]
+// Dependencies: [10019, 504, 7841, 2]
 // Exports: default
 
-// Module 14085 (useProvisionalAccountApplication)
+// Module 14153 (useProvisionalAccountApplication)
 import GameRelationshipStore from "GameRelationshipStore" /* 10019 */;
 import size from "module_2" /* 2 */;
 

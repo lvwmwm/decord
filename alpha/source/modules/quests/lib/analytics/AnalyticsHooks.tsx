@@ -1,15 +1,15 @@
-// Module ID: 17634
-// Function ID: 17635
+// Module ID: 17682
+// Function ID: 17683
 // Name: AnalyticsHooks
-// Dependencies: [19, 1071, 10073, 9938, 9943, 9950, 9949, 9955, 1273, 1383, 10037, 6274, 6278, 1259, 2]
+// Dependencies: [19, 1071, 10073, 9938, 9943, 9950, 9949, 9955, 1273, 1383, 10037, 6275, 6279, 1259, 2]
 // Exports: useBountyCarouselEmptyStateAnalytics, useQuestHomeEntrypointAnalyticsEvents, useQuestsEmbedFallbackAnalytics, useTrackAdContentClickedWithImpression, useTrackAdContentEventWithImpression, useTrackQuestContentClickedWithImpression, useTrackQuestEventWithImpression
 
-// Module 17634 (AnalyticsHooks)
+// Module 17682 (AnalyticsHooks)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import v1 from "v1" /* 1273 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import AdCreativeType from "AdCreativeType" /* 6278 */;
+import AdCreativeType from "AdCreativeType" /* 6279 */;
 import AnalyticsActions from "AnalyticsActions" /* 9938 */;
 import QuestDataUtils from "QuestDataUtils" /* 9943 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
@@ -253,7 +253,7 @@ export function useQuestHomeEntrypointAnalyticsEvents(questHomeHero) {
   questHomeHero = questHomeHero.questHomeHero;
   const shouldShowQuestHomeHeroContent = questHomeHero.shouldShowQuestHomeHeroContent;
   let memo;
-  const QuestContent = questHomeHero(6274).QuestContent;
+  const QuestContent = questHomeHero(6275).QuestContent;
   const tmp = shouldShowQuestHomeHeroContent ? QuestContent.QUEST_HOME_ENTRYPOINT_THEMED : QuestContent.QUEST_HOME_ENTRYPOINT;
   dependencyMap = tmp;
   const items = [tmp];

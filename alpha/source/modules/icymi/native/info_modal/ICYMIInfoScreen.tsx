@@ -1,13 +1,13 @@
-// Module ID: 19384
-// Function ID: 19385
+// Module ID: 19407
+// Function ID: 19408
 // Name: ICYMIInfoScreen
-// Dependencies: [32, 5, 19, 17, 1082, 21, 5398, 575, 7108, 1637, 6214, 1509, 16835, 19385, 5973, 9286, 9301, 1114, 6121, 19387, 19388, 19389, 19390, 5925, 10999, 16286, 7850, 5834, 19391, 2128, 5939, 2]
+// Dependencies: [32, 5, 19, 17, 1082, 21, 5398, 575, 7109, 1637, 6215, 1509, 16886, 19408, 5974, 9286, 9301, 1114, 6122, 19410, 19411, 19412, 19413, 5926, 10999, 16336, 7851, 5835, 19414, 2128, 5940, 2]
 // Exports: default
 
-// Module 19384 (ICYMIInfoScreen)
+// Module 19407 (ICYMIInfoScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import NavigatorConstants from "NavigatorConstants" /* 7108 */;
+import NavigatorConstants from "NavigatorConstants" /* 7109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -86,7 +86,7 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   const tmp3 = dependencyMap;
   ({ top, bottom } = navigation(1637)());
   const tmp4 = navigation(1637)();
-  const tmp5 = navigation(6214)();
+  const tmp5 = navigation(6215)();
   let obj = extendedOnboarding(1509);
   navigation = obj.useNavigation();
   const items = [extendedOnboarding, navigation];
@@ -181,8 +181,8 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   let obj4 = { style: items4, children: items5 };
   items4 = [tmp.container, { marginBottom: bottom }];
   let obj5 = { source: obj6, style: tmp.bgImage };
-  obj6 = { uri: navigation(19387) };
-  const tmp17 = navigation(6121);
+  obj6 = { uri: navigation(19410) };
+  const tmp17 = navigation(6122);
   items5 = [closure_9(tmp17, obj5), ];
   const obj7 = { style: items6, children: items8 };
   items6 = [tmp.subContainer, { marginTop: top + navigation(575).space.PX_12 }];
@@ -190,24 +190,24 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   ({ marginTop: top + navigation(575).space.PX_12 });
   const tmp13 = closure_11;
   const tmp16 = closure_7;
-  const tmp18 = navigation(6121);
+  const tmp18 = navigation(6122);
   if (tmp5 === ThemeTypes.LIGHT) {
-    tmp2Result = tmp2(19388);
+    tmp2Result = tmp2(19411);
   } else {
-    tmp2Result = tmp2(19389);
+    tmp2Result = tmp2(19412);
   }
   items7 = [, , , ];
   const obj10 = { source: { uri: tmp2Result }, style: tmp.headerImg };
   items7[0] = closure_9(tmp18, obj10);
-  const obj11 = { source: navigation(19390), style: tmp.flashIcon };
-  const tmp2Result2 = navigation(6121);
+  const obj11 = { source: navigation(19413), style: tmp.flashIcon };
+  const tmp2Result2 = navigation(6122);
   items7[1] = closure_9(tmp2Result2, obj11);
   const obj12 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl2.string(extendedOnboarding(1114).t["jnXV/V"]) };
-  const Text = tmp6(5925).Text;
+  const Text = tmp6(5926).Text;
   intl2 = tmp6(1114).intl;
   items7[2] = closure_9(Text, obj12);
   const obj13 = { variant: "body-md/normal", color: "text-default", style: tmp.headerText, children: intl3.string(extendedOnboarding(1114).t["9SjvoK"]) };
-  const Text2 = tmp6(5925).Text;
+  const Text2 = tmp6(5926).Text;
   intl3 = tmp6(1114).intl;
   items7[3] = closure_9(Text2, obj13);
   items8 = [tmp12(tmp15, obj9), ];
@@ -218,7 +218,7 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   const obj17 = { style: tmp.infoIcon, children: closure_9(extendedOnboarding(10999).ServerIcon, { size: "sm", color: "interactive-text-active" }) };
   items9[0] = closure_9(closure_6, obj17);
   const obj18 = { variant: "body-md/medium", color: "mobile-text-heading-primary", style: tmp.infoText, children: intl4.string(extendedOnboarding(1114).t.knxfqR) };
-  const Text3 = tmp6(5925).Text;
+  const Text3 = tmp6(5926).Text;
   intl4 = tmp6(1114).intl;
   items9[1] = closure_9(Text3, obj18);
   items10 = [tmp12(tmp15, obj16), , , , ];
@@ -226,10 +226,10 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   items10[1] = closure_9(closure_6, obj19);
   const obj20 = { style: tmp.infoRow, children: items11 };
   items11 = [, ];
-  const obj21 = { style: tmp.infoIcon, children: closure_9(extendedOnboarding(16286).NewUserIcon, { size: "sm", color: "interactive-text-active" }) };
+  const obj21 = { style: tmp.infoIcon, children: closure_9(extendedOnboarding(16336).NewUserIcon, { size: "sm", color: "interactive-text-active" }) };
   items11[0] = closure_9(closure_6, obj21);
   const obj22 = { variant: "body-md/medium", color: "mobile-text-heading-primary", style: tmp.infoText, children: intl5.string(extendedOnboarding(1114).t.BnUXZi) };
-  const Text4 = tmp6(5925).Text;
+  const Text4 = tmp6(5926).Text;
   intl5 = tmp6(1114).intl;
   items11[1] = closure_9(Text4, obj22);
   items10[2] = closure_10(closure_6, obj20);
@@ -237,16 +237,16 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   items10[3] = closure_9(closure_6, obj23);
   const obj24 = { style: tmp.infoRow, children: items12 };
   items12 = [, ];
-  const obj25 = { style: tmp.infoIcon, children: closure_9(extendedOnboarding(7850).CircleCheckIcon, { size: "sm", color: "interactive-text-active" }) };
+  const obj25 = { style: tmp.infoIcon, children: closure_9(extendedOnboarding(7851).CircleCheckIcon, { size: "sm", color: "interactive-text-active" }) };
   items12[0] = closure_9(closure_6, obj25);
   const obj26 = { variant: "body-md/medium", color: "mobile-text-heading-primary", style: tmp.infoText, children: intl6.string(extendedOnboarding(1114).t.itb1rh) };
-  const Text5 = tmp6(5925).Text;
+  const Text5 = tmp6(5926).Text;
   intl6 = tmp6(1114).intl;
   items12[1] = closure_9(Text5, obj26);
   items10[4] = closure_10(closure_6, obj24);
   items13 = [tmp12(tmp15, obj15), ];
   const obj27 = { variant: "body-xs/medium", color: "text-muted", style: tmp.hint, children: intl7.format(extendedOnboarding(1114).t["jVS/hc"], obj28) };
-  const Text6 = tmp6(5925).Text;
+  const Text6 = tmp6(5926).Text;
   intl7 = tmp6(1114).intl;
   obj28 = {
     feedbackHook(children, arg1) {
@@ -269,7 +269,7 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   const obj29 = { style: items14, children: closure_9(Button, obj30) };
   items14 = [{ marginBottom: bottom }, tmp.footer];
   obj30 = { size: "lg", loading: first, text: stringResult, onPress: callback };
-  Button = tmp6(5939).Button;
+  Button = tmp6(5940).Button;
   const intl8 = tmp6(1114).intl;
   const string = intl8.string;
   const t = tmp6(1114).t;

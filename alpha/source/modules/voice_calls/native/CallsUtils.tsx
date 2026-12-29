@@ -1,7 +1,7 @@
 // Module ID: 9502
 // Function ID: 9503
 // Name: CallsUtils
-// Dependencies: [32, 5, 19, 17, 5986, 5250, 2140, 5302, 5590, 5618, 9503, 6747, 9505, 5833, 1114, 6754, 5752, 5811, 2027, 9326, 6239, 12, 9506, 9507, 9508, 1383, 504, 9509, 9504, 14869, 5619, 2]
+// Dependencies: [32, 5, 19, 17, 5987, 5250, 2140, 5302, 5591, 5619, 9503, 6748, 9505, 5834, 1114, 6755, 5753, 5812, 2027, 9326, 6240, 12, 9506, 9507, 9508, 1383, 504, 9509, 9504, 14928, 5620, 2]
 // Exports: getAudioDeviceToDisplayText, handleDisconnect, handleToggleSelfDeaf, handleToggleSelfMute, handleToggleVideo, showCameraDisabledAlert, showMinOSScreenshareRequirementAlert, showScreenshareDisabledAlert, showServerDeafenAlert, showServerMuteAlert, showSuppressedAlert, showTabletRequirementAlert, useImmediateMaskedSpeakerStates
 
 // Module 9502 (CallsUtils)
@@ -9,35 +9,37 @@ import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl7 from "intl" /* 1114 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2027 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5752 */;
-import AVError from "AVError" /* 5811 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6239 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6747 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5753 */;
+import AVError from "AVError" /* 5812 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6240 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6748 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9326 */;
 import AssetRegistryDefault from "AssetRegistry" /* 9506 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 9507 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 9508 */;
-import useIsVideoModeDefault from "useIsVideoMode" /* 14869 */;
+import useIsVideoModeDefault from "useIsVideoMode" /* 14928 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
-import AudioRouteStore from "AudioRouteStore" /* 5618 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
+import AudioRouteStore from "AudioRouteStore" /* 5619 */;
 import AudioManagerStore from "AudioManagerStore" /* 9503 */;
 import module_12_mod from "module_12" /* 12 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, activeAudioDevice, c4, c5, importDefault;
+let _require, activeAudioDevice, importDefault;
 
 let obj = function _handleToggleVideo() {
   obj = _asyncToGenerator(async (arg0, value) => {
+    let c3;
+    let flag3;
     let formatToPlainString;
     let intl;
     let obj6;
@@ -45,107 +47,62 @@ let obj = function _handleToggleVideo() {
     let x9mtl4;
     let closure_0 = arg0;
     let closure_1 = value;
-    if (c5 === 2) {
-      c5 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp3 === 3) {
+    if (1 === tmp4) {
       if (arg0 === 1) {
+        let c5 = 3;
         throw value;
       } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
-      } else {
-        return { value: "JSON", done: null };
-      }
-    } else {
-      try {
-        let closure_2;
-        let flag3;
-        let channelVideoLimit;
-        let reachedLimit;
-        let limit;
-        c5 = 2;
-        if (0 === c4) {
-          if (arg0 === 1) {
-            c5 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
-          } else {
-            let c3 = 0;
-            closure_2 = tmp;
-            flag3 = closure_1;
-            if (closure_1 === undefined) {
-              flag3 = true;
-            }
-            closure_2 = undefined;
-            channelVideoLimit = undefined;
-            reachedLimit = undefined;
-            limit = undefined;
-            c4 = 1;
-            c5 = 1;
-            return { value: "formatToPlainString", done: null };
-          }
-        } else {
-          if (1 === tmp4) {
-            if (arg0 === 1) {
-              c5 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c5 = 3;
-              const obj4 = { value, done: true };
-              return obj4;
-            } else {
-              closure_2 = closure_131_10.isVideoEnabled();
-              const obj11 = closure_131_0(closure_131_3[12]);
-              channelVideoLimit = obj11.getChannelVideoLimit(closure_0);
-              reachedLimit = channelVideoLimit.reachedLimit;
-              limit = channelVideoLimit.limit;
-              if (reachedLimit) {
-                const tmp15 = flag3;
-                if (tmp15) {
-                  const obj5 = { title: intl.string(closure_131_0(closure_131_3[14]).t["3ffmE+"]), body: formatToPlainString(x9mtl4, obj6) };
-                  const show = closure_131_1(closure_131_3[13]).show;
-                  const tmp19 = closure_131_1(closure_131_3[13]);
-                  intl = closure_131_0(closure_131_3[14]).intl;
-                  const intl2 = closure_131_0(closure_131_3[14]).intl;
-                  formatToPlainString = intl2.formatToPlainString;
-                  obj6 = { limit: limit.toString() };
-                  x9mtl4 = closure_131_0(closure_131_3[14]).t.x9mtl4;
-                  show(obj5);
-                }
-              } else if (closure_2) {
-                const tmp11Result = closure_131_1(closure_131_3[16]);
-                tmp11Result.setVideoEnabled(false);
-              } else {
-                c4 = 2;
-                c5 = 1;
-                const obj7 = { value: tmp11Result2.requestPermission(closure_131_15.CAMERA), done: false };
-                tmp11Result2 = closure_131_1(closure_131_3[15]);
-                return obj7;
-              }
-            }
-          } else if (arg0 === 1) {
-            c5 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 3;
-            const obj8 = { value, done: true };
-            return obj8;
-          } else if (value) {
-            obj = closure_131_1(closure_131_3[16]);
-            obj.setVideoEnabled(true);
-          }
-          c5 = 3;
-          return { value: "JSON", done: null };
-        }
-      } catch (tmp31) {
         c5 = 3;
-        throw tmp31;
+        const obj4 = { value, done: true };
+        return obj4;
+      } else {
+        let closure_2 = closure_131_10.isVideoEnabled();
+        const obj11 = closure_131_0(closure_131_3[12]);
+        const channelVideoLimit = obj11.getChannelVideoLimit(closure_0);
+        const reachedLimit = channelVideoLimit.reachedLimit;
+        const limit = channelVideoLimit.limit;
+        if (reachedLimit) {
+          const tmp15 = flag3;
+          if (tmp15) {
+            const obj5 = { title: intl.string(closure_131_0(closure_131_3[14]).t["3ffmE+"]), body: formatToPlainString(x9mtl4, obj6) };
+            const show = closure_131_1(closure_131_3[13]).show;
+            const tmp19 = closure_131_1(closure_131_3[13]);
+            intl = closure_131_0(closure_131_3[14]).intl;
+            const intl2 = closure_131_0(closure_131_3[14]).intl;
+            formatToPlainString = intl2.formatToPlainString;
+            obj6 = { limit: limit.toString() };
+            x9mtl4 = closure_131_0(closure_131_3[14]).t.x9mtl4;
+            show(obj5);
+          }
+        } else if (closure_2) {
+          const tmp11Result = closure_131_1(closure_131_3[16]);
+          tmp11Result.setVideoEnabled(false);
+        } else {
+          let c4 = 2;
+          c5 = 1;
+          const obj7 = { value: tmp11Result2.requestPermission(closure_131_15.CAMERA), done: false };
+          tmp11Result2 = closure_131_1(closure_131_3[15]);
+          return obj7;
+        }
       }
+    } else if (arg0 === 1) {
+      c5 = 3;
+      throw value;
+    } else if (arg0 === 2) {
+      c5 = 3;
+      const obj8 = { value, done: true };
+      return obj8;
+    } else if (value) {
+      obj = closure_131_1(closure_131_3[16]);
+      obj.setVideoEnabled(true);
     }
+    await "JSON";
+    closure_2 = tmp;
+    flag3 = closure_1;
+    if (closure_1 === undefined) {
+      flag3 = true;
+    }
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

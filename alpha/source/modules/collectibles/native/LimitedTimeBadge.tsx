@@ -1,7 +1,7 @@
 // Module ID: 8959
 // Function ID: 8960
 // Name: LimitedTimeBadge
-// Dependencies: [19, 17, 2199, 1194, 21, 5398, 575, 1114, 504, 5405, 6215, 5925, 2]
+// Dependencies: [19, 17, 2199, 1194, 21, 5398, 575, 1114, 504, 5405, 6216, 5926, 2]
 // Exports: default
 
 // Module 8959 (LimitedTimeBadge)
@@ -11,7 +11,7 @@ import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1114 */;
 import shared from "shared" /* 5405 */;
-import useCountdownDefault from "useCountdown" /* 6215 */;
+import useCountdownDefault from "useCountdown" /* 6216 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
@@ -90,7 +90,7 @@ export default function LimitedTimeBadge(unpublishedAt) {
   items3[1] = stateFromStores ? tmp.backgroundDarkMode : tmp.backgroundLightMode;
   items3[2] = style;
   let str2 = "text-overlay-light";
-  const Text = tmp2(5925).Text;
+  const Text = tmp2(5926).Text;
   if (stateFromStores) {
     str2 = "text-overlay-dark";
   }

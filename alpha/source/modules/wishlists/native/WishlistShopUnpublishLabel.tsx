@@ -1,7 +1,7 @@
 // Module ID: 9014
 // Function ID: 9015
 // Name: WishlistShopUnpublishLabel
-// Dependencies: [17, 21, 5398, 575, 9013, 7038, 2]
+// Dependencies: [17, 21, 5398, 575, 9013, 7039, 2]
 // Exports: default
 
 // Module 9014 (WishlistShopUnpublishLabel)

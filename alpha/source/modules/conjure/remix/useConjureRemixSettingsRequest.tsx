@@ -1,12 +1,12 @@
-// Module ID: 19672
-// Function ID: 19673
+// Module ID: 19705
+// Function ID: 19706
 // Name: useConjureRemixSettingsRequest
-// Dependencies: [19, 8054, 19645, 19644, 504, 19643, 2]
+// Dependencies: [19, 8054, 19679, 19678, 504, 19677, 2]
 // Exports: default
 
-// Module 19672 (useConjureRemixSettingsRequest)
-import conjureSetupAsk from "conjureSetupAsk" /* 19643 */;
-import conjureRemixSettingsRequest from "conjureRemixSettingsRequest" /* 19645 */;
+// Module 19705 (useConjureRemixSettingsRequest)
+import conjureSetupAsk from "conjureSetupAsk" /* 19677 */;
+import conjureRemixSettingsRequest from "conjureRemixSettingsRequest" /* 19679 */;
 import react_mod from "react" /* 19 */;
 import ConjureSettingsStore from "ConjureSettingsStore" /* 8054 */;
 import size from "module_2" /* 2 */;

@@ -1,22 +1,22 @@
-// Module ID: 12415
-// Function ID: 12416
+// Module ID: 12491
+// Function ID: 12492
 // Name: Tracking
-// Dependencies: [5250, 5767, 12408, 9307, 1071, 12416, 12401, 5785, 5601, 12421, 12422, 1273, 5226, 12423, 2]
+// Dependencies: [5250, 5768, 12484, 9307, 1071, 12492, 12477, 5786, 5602, 12497, 12498, 1273, 5226, 12499, 2]
 
-// Module 12415 (Tracking)
+// Module 12491 (Tracking)
 import v1 from "v1" /* 1273 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import FavoritesUtils from "FavoritesUtils" /* 5601 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
+import FavoritesUtils from "FavoritesUtils" /* 5602 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
 import TrackingConstants from "TrackingConstants" /* 9307 */;
-import SearchUtils from "SearchUtils" /* 12401 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12416 */;
-import getSearchQueryContentCounts from "getSearchQueryContentCounts" /* 12421 */;
-import getSearchFilterCountsFromTokens from "getSearchFilterCountsFromTokens" /* 12422 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12423 */;
+import SearchUtils from "SearchUtils" /* 12477 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12492 */;
+import getSearchQueryContentCounts from "getSearchQueryContentCounts" /* 12497 */;
+import getSearchFilterCountsFromTokens from "getSearchFilterCountsFromTokens" /* 12498 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12499 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
-import SearchQueryStore from "SearchQueryStore" /* 12408 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
+import SearchQueryStore from "SearchQueryStore" /* 12484 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

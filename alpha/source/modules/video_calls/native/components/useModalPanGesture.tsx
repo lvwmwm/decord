@@ -1,20 +1,20 @@
-// Module ID: 15008
-// Function ID: 15009
+// Module ID: 15067
+// Function ID: 15068
 // Name: useModalPanGesture
-// Dependencies: [1662, 5973, 7189, 1715, 5936, 2]
+// Dependencies: [1662, 5974, 7190, 1715, 5937, 2]
 // Exports: default
 
-// Module 15008 (useModalPanGesture)
+// Module 15067 (useModalPanGesture)
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
 import size from "module_2" /* 2 */;
 
 let _undefined;
 
 let tmp;
-const spring_spring = tmp(5936);
+const spring_spring = tmp(5937);
 let closure_3 = { code: "(function useModalPanGestureTsx1(){let[onStart,scheduleOnRN,start,translateY]=this.__closure;if(onStart!=null){scheduleOnRN(onStart);}start.set({y:translateY.get()});})" };
 let closure_4 = { code: "(function useModalPanGestureTsx2({translationY:translationY}){let[translateY,interpolate,start,maxTranslate,workletExtrapolateClamp]=this.__closure;translateY.set(interpolate(start.get().y+translationY,[0,maxTranslate],[0,maxTranslate],workletExtrapolateClamp));})" };
 let closure_5 = { code: "(function useModalPanGestureTsx3(){let[scheduleOnRN,workletModalActionCreatorsPop]=this.__closure;scheduleOnRN(workletModalActionCreatorsPop);})" };

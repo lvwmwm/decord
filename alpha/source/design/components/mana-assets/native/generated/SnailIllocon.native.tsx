@@ -1,15 +1,15 @@
-// Module ID: 19711
-// Function ID: 19712
+// Module ID: 19749
+// Function ID: 19750
 // Name: SnailIllocon
-// Dependencies: [19, 21, 19712, 19713, 19714, 7122, 6121, 2]
+// Dependencies: [19, 21, 19750, 19751, 19752, 7123, 6122, 2]
 
-// Module 19711 (SnailIllocon)
+// Module 19749 (SnailIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import react_native from "react-native" /* 7122 */;
-import _modDef19712 from "module_19712" /* 19712 */;
-import _modDef19713 from "module_19713" /* 19713 */;
-import _modDef19714 from "module_19714" /* 19714 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import react_native from "react-native" /* 7123 */;
+import _modDef19750 from "module_19750" /* 19750 */;
+import _modDef19751 from "module_19751" /* 19751 */;
+import _modDef19752 from "module_19752" /* 19752 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -32,19 +32,19 @@ class SnailIllocon {
     }, items);
     obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
     FastImageDefault;
-    obj2 = num(7122);
+    obj2 = num(7123);
     return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
   }
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19712 };
+let obj2 = { uri: _modDef19750 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef19713 };
-({ uri: _modDef19713 });
-obj[3] = { uri: _modDef19714 };
+obj[2] = { uri: _modDef19751 };
+({ uri: _modDef19751 });
+obj[3] = { uri: _modDef19752 };
 SnailIllocon.asset = { kind: "illocon", width: 64, height: 64 };
-({ uri: _modDef19714 });
+({ uri: _modDef19752 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/SnailIllocon.native.tsx");
 

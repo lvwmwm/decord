@@ -1,26 +1,21 @@
-// Module ID: 20078
-// Function ID: 20079
+// Module ID: 20103
+// Function ID: 20104
 // Name: useBackgroundConjureAppChannelIds
-// Dependencies: [19929, 8002, 5587, 504, 2]
+// Dependencies: [12171, 5588, 504, 2]
 // Exports: default
 
-// Module 20078 (useBackgroundConjureAppChannelIds)
+// Module 20103 (useBackgroundConjureAppChannelIds)
 import get_initialized from "get initialized" /* 504 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5587 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 8002 */;
-import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 19929 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5588 */;
+import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 12171 */;
 import size from "module_2" /* 2 */;
 
 function getChannelIds() {
-  let obj = conjureAppPictureInPictureFrames;
+  const obj = conjureAppPictureInPictureFrames;
   const floatableFrames = obj.getFloatableFrames();
-  const found = floatableFrames.filter((surface) => {
-    const obj = conjurePreviewSurface;
-    return !obj.isConjurePreviewSurface(surface.surface);
-  });
-  const mapped = found.map((surface) => getChannelIdForEmbeddedSurfaceDefault(surface.surface));
-  const found1 = mapped.filter((item) => null != item);
-  return found1.sort();
+  const mapped = floatableFrames.map((surface) => getChannelIdForEmbeddedSurfaceDefault(surface.surface));
+  const found = mapped.filter((item) => null != item);
+  return found.sort();
 }
 const result = size.fileFinishedImporting("modules/conjure/background_frames/native/useBackgroundConjureAppChannelIds.tsx");
 

@@ -1,7 +1,7 @@
 // Module ID: 10130
 // Function ID: 10131
 // Name: RevealProvider
-// Dependencies: [19, 5835, 5588, 10122, 21, 504, 10124, 10131, 1383, 6214, 5405, 10137, 10139, 2]
+// Dependencies: [19, 5836, 5589, 10122, 21, 504, 10124, 10131, 1383, 6215, 5405, 10137, 10139, 2]
 // Exports: default
 
 // Module 10130 (RevealProvider)
@@ -10,8 +10,8 @@ import useIsActivityFocusedDefault from "useIsActivityFocused" /* 10131 */;
 import StatusBarDefault from "StatusBar" /* 10137 */;
 import HomeIndicatorDefault from "HomeIndicator" /* 10139 */;
 import react from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5835 */;
-import GameConsoleStore from "GameConsoleStore" /* 5588 */;
+import ActionSheetStore from "ActionSheetStore" /* 5836 */;
+import GameConsoleStore from "GameConsoleStore" /* 5589 */;
 import ChannelCallStore from "ChannelCallStore" /* 10122 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

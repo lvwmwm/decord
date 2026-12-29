@@ -1,21 +1,21 @@
-// Module ID: 14105
-// Function ID: 14106
+// Module ID: 14173
+// Function ID: 14174
 // Name: VoiceMessageChat
-// Dependencies: [32, 19, 17, 5399, 13458, 13459, 21, 1662, 5398, 575, 1383, 5936, 5942, 5951, 5916, 6778, 5925, 2]
+// Dependencies: [32, 19, 17, 5399, 13528, 13529, 21, 1662, 5398, 575, 1383, 5937, 5943, 5952, 5917, 6779, 5926, 2]
 
-// Module 14105 (VoiceMessageChat)
+// Module 14173 (VoiceMessageChat)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import spring_spring from "spring/spring" /* 5936 */;
-import springPresets from "springPresets" /* 5942 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import utils_TimeUtils from "utils/TimeUtils" /* 6778 */;
-import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 13458 */;
+import spring_spring from "spring/spring" /* 5937 */;
+import springPresets from "springPresets" /* 5943 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import utils_TimeUtils from "utils/TimeUtils" /* 6779 */;
+import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 13528 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 13459 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 13529 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1383 */;
@@ -189,7 +189,7 @@ function VoiceMessageStoreDuration(animationValue) {
   const items1 = [first];
   const effect1 = react.useEffect(() => {
     let flash;
-    const f145840 = (arg0) => !arg0;
+    const f146182 = (arg0) => !arg0;
     if (null != flash) {
       if (flash !== constants.ENDED) {
         let num = 1000;
@@ -201,10 +201,10 @@ function VoiceMessageStoreDuration(animationValue) {
           num = num2;
         }
         flash = function flash() {
-          closure_5(f145840);
+          closure_5(f146182);
           const timeout = setTimeout(flash, num);
         };
-        closure_5(f145840);
+        closure_5(f146182);
         const _setTimeout = setTimeout;
         let timeout = setTimeout(flash, num);
         return () => {
@@ -239,7 +239,7 @@ function DurationLabel(durationMillis) {
   const isRecordingActive = durationMillis.isRecordingActive;
   ({ animationValue, isCritical } = durationMillis);
   let tmp = closure_17();
-  let obj = durationMillis(5916);
+  let obj = durationMillis(5917);
   const tmp4 = maxDurationMillis;
   const items = [durationMillis, maxDurationMillis];
   const token = obj.useToken(maxDurationMillis(575).modules.mobile.VOICE_MESSAGE_DURATION_TEXT_STYLE);
@@ -284,7 +284,7 @@ function DurationLabel(durationMillis) {
   items5 = [closure_13(tmp12, { style: items4 }), ];
   const obj4 = { style: tmp.duration, variant: token, color: str, tabularNumbers: true, children: memo };
   str = "text-default";
-  const Text = tmp2(5925).Text;
+  const Text = tmp2(5926).Text;
   if (isCritical) {
     str = "text-feedback-critical";
   }
@@ -350,7 +350,7 @@ const memoResult = react.memo(function VoiceMessageChat(isRecording) {
   let sharedValue;
   ({ initialAnimation, backgroundColor, leftAccessory, rightAccessory } = isRecording);
   let tmp = closure_17();
-  let obj = isRecording(5916);
+  let obj = isRecording(5917);
   const token = obj.useToken(sharedValue(575).colors.MOBILE_VOICE_MESSAGE_RECORDING_SPINNER_COLOR);
   let obj2 = isRecording(1662);
   const tmp4 = sharedValue;
@@ -391,7 +391,7 @@ const memoResult = react.memo(function VoiceMessageChat(isRecording) {
   VoiceMessageChatTsx3.__initData = tmp10;
   const items3 = [closure_27, sharedValue1, , , ];
   const useAnimatedReaction = tmp9.useAnimatedReaction;
-  items3[2] = isRecording(5951).withTiming;
+  items3[2] = isRecording(5952).withTiming;
   items3[3] = quad;
   items3[4] = sharedValue;
   c0 = undefined;

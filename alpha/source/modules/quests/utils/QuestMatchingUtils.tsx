@@ -1,7 +1,7 @@
 // Module ID: 10106
 // Function ID: 10107
 // Name: QuestMatchingUtils
-// Dependencies: [32, 2174, 7975, 6271, 2153, 8113, 9946, 9906, 9944, 10107, 2]
+// Dependencies: [32, 2174, 7976, 6272, 2153, 8113, 9946, 9906, 9944, 10107, 2]
 // Exports: getActivityQuestForApplicationId, getEligibleQuestsForApplicationId, getQuestApplicationIdsForRunningGame, getQuestByApplicationId, getQuestsFromActivities
 
 // Module 10106 (QuestMatchingUtils)
@@ -13,8 +13,8 @@ import QuestTaskUtils from "QuestTaskUtils" /* 9946 */;
 import getApplicationIdsForGameDefault from "getApplicationIdsForGame" /* 10107 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import SocialSdkApplicationStore from "SocialSdkApplicationStore" /* 7975 */;
-import QuestConstants from "QuestConstants" /* 6271 */;
+import SocialSdkApplicationStore from "SocialSdkApplicationStore" /* 7976 */;
+import QuestConstants from "QuestConstants" /* 6272 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;

@@ -1,9 +1,9 @@
-// Module ID: 6251
-// Function ID: 6252
+// Module ID: 6252
+// Function ID: 6253
 // Name: GuildMemberRequester
 // Dependencies: [5246, 12, 2]
 
-// Module 6251 (GuildMemberRequester)
+// Module 6252 (GuildMemberRequester)
 import _modDef12 from "module_12" /* 12 */;
 import Timers from "Timers" /* 5246 */;
 import size from "module_2" /* 2 */;

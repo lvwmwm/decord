@@ -1,23 +1,23 @@
-// Module ID: 12458
-// Function ID: 12459
+// Module ID: 12534
+// Function ID: 12535
 // Name: OptInChannelsUtils
-// Dependencies: [19, 5250, 7778, 5577, 5340, 1392, 1071, 5256, 10000, 6266, 7935, 6797, 6022, 7779, 9994, 12459, 7777, 1100, 7931, 5234, 504, 1114, 2178, 11, 2]
+// Dependencies: [19, 5250, 7779, 5577, 5340, 1392, 1071, 5256, 10000, 6267, 7936, 6798, 6023, 7780, 9994, 12535, 7778, 1100, 7932, 5234, 504, 1114, 2178, 11, 2]
 // Exports: clearRecentChannels, getActiveAgoTimestamp, getFirstRouteFor, useChannelBrowserChannelCount, useChannelBrowserSections, useFilterCategoriesByQuery
 
-// Module 12458 (OptInChannelsUtils)
+// Module 12534 (OptInChannelsUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef2178 from "module_2178" /* 2178 */;
-import useChannelName from "useChannelName" /* 6022 */;
-import ReadStateConstants from "ReadStateConstants" /* 6266 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6797 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7777 */;
+import useChannelName from "useChannelName" /* 6023 */;
+import ReadStateConstants from "ReadStateConstants" /* 6267 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6798 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7778 */;
 import ChannelListState from "ChannelListState" /* 9994 */;
 import GuildSidebarConstants from "GuildSidebarConstants" /* 10000 */;
-import RecentChannelsActionCreators from "RecentChannelsActionCreators" /* 12459 */;
+import RecentChannelsActionCreators from "RecentChannelsActionCreators" /* 12535 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7778 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7779 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;

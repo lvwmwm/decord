@@ -1,15 +1,15 @@
-// Module ID: 12943
-// Function ID: 12944
+// Module ID: 13015
+// Function ID: 13016
 // Name: ForumPostPinIcon
-// Dependencies: [19, 17, 21, 5398, 575, 1189, 12944, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 1189, 13016, 2]
 // Exports: default
 
-// Module 12943 (ForumPostPinIcon)
+// Module 13015 (ForumPostPinIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12944 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13016 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

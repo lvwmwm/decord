@@ -1,13 +1,13 @@
 // Module ID: 10535
 // Function ID: 10536
 // Name: WhatYouLoseUploadsImage
-// Dependencies: [19, 21, 10536, 10537, 6121, 7122, 2]
+// Dependencies: [19, 21, 10536, 10537, 6122, 7123, 2]
 // Exports: WhatYouLoseUploadsImage
 
 // Module 10535 (WhatYouLoseUploadsImage)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import react_native from "react-native" /* 7122 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import react_native from "react-native" /* 7123 */;
 import _modDef10536 from "module_10536" /* 10536 */;
 import _modDef10537 from "module_10537" /* 10537 */;
 import react from "react" /* 19 */;

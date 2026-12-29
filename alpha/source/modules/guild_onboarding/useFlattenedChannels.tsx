@@ -1,10 +1,10 @@
-// Module ID: 7776
-// Function ID: 7777
+// Module ID: 7777
+// Function ID: 7778
 // Name: useFlattenedChannels
 // Dependencies: [5250, 12, 1258, 504, 2]
 // Exports: useFlattenedChannels
 
-// Module 7776 (useFlattenedChannels)
+// Module 7777 (useFlattenedChannels)
 import _modDef12 from "module_12" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import ChannelStore_mod from "ChannelStore" /* 5250 */;

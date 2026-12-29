@@ -1,36 +1,36 @@
-// Module ID: 20375
-// Function ID: 20376
+// Module ID: 20400
+// Function ID: 20401
 // Name: LaunchPad
-// Dependencies: [32, 19, 17, 5835, 9992, 11375, 6329, 5253, 502, 5250, 9940, 9289, 5262, 16203, 5577, 6262, 6265, 5590, 1071, 21, 575, 5398, 7031, 5925, 504, 1662, 5991, 1715, 7586, 1114, 16288, 9466, 18230, 1383, 17014, 14281, 9240, 5543, 9241, 9228, 1503, 1637, 9229, 15004, 1259, 20376, 20383, 18419, 20396, 20397, 2]
+// Dependencies: [32, 19, 17, 5836, 9992, 11374, 6330, 5253, 502, 5250, 9940, 9289, 5262, 16253, 5577, 6263, 6266, 5591, 1071, 21, 575, 5398, 7032, 5926, 504, 1662, 5992, 1715, 7587, 1114, 16338, 9466, 18244, 1383, 17062, 14349, 9240, 5543, 9241, 9228, 1503, 1637, 9229, 15063, 1259, 20401, 20408, 18433, 20421, 20422, 2]
 
-// Module 20375 (LaunchPad)
+// Module 20400 (LaunchPad)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ChatInputUtils from "ChatInputUtils" /* 5991 */;
-import Pressables from "Pressables" /* 7031 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ChatInputUtils from "ChatInputUtils" /* 5992 */;
+import Pressables from "Pressables" /* 7032 */;
 import _mod9228 from "module_9228" /* 9228 */;
 import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 9240 */;
-import hideLaunchPadDefault from "hideLaunchPad" /* 14281 */;
+import hideLaunchPadDefault from "hideLaunchPad" /* 14349 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5835 */;
+import ActionSheetStore from "ActionSheetStore" /* 5836 */;
 import ChannelListStore from "ChannelListStore" /* 9992 */;
-import NavigationHistoryStore_mod from "NavigationHistoryStore" /* 11375 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6329 */;
+import NavigationHistoryStore_mod from "NavigationHistoryStore" /* 11374 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6330 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9940 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9289 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 16203 */;
+import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 16253 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
-import SortedGuildStore from "SortedGuildStore" /* 6262 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import SortedGuildStore from "SortedGuildStore" /* 6263 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -53,7 +53,7 @@ let obj3;
 let obj4;
 let size;
 let tmp;
-const DevToolsNavigator = tmp(17014);
+const DevToolsNavigator = tmp(17062);
 function TabButton(selected) {
   let accessibilityLabel;
   let colors;

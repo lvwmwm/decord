@@ -1,15 +1,15 @@
-// Module ID: 12936
-// Function ID: 12937
+// Module ID: 13008
+// Function ID: 13009
 // Name: ChatInputContentLength
-// Dependencies: [12934, 12933, 8831, 12937, 6915, 2]
+// Dependencies: [13006, 13005, 8831, 13009, 6916, 2]
 // Exports: getCharCounterWarningThreshold, getComposerContentLengthAndOverflow, parseComposerText, selectComposerOverflow
 
-// Module 12936 (ChatInputContentLength)
-import TimestampUtils from "TimestampUtils" /* 6915 */;
+// Module 13008 (ChatInputContentLength)
+import TimestampUtils from "TimestampUtils" /* 6916 */;
 import MessageParserDefault from "MessageParser" /* 8831 */;
-import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12933 */;
-import ChatInputParser from "ChatInputParser" /* 12934 */;
-import CharacterLimit from "CharacterLimit" /* 12937 */;
+import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 13005 */;
+import ChatInputParser from "ChatInputParser" /* 13006 */;
+import CharacterLimit from "CharacterLimit" /* 13009 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

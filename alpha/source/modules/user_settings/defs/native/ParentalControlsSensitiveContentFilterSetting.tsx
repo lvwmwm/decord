@@ -1,14 +1,14 @@
-// Module ID: 18632
-// Function ID: 18633
+// Module ID: 18646
+// Function ID: 18647
 // Name: ParentalControlsSensitiveContentFilterSetting
-// Dependencies: [8661, 1071, 12315, 1114, 6971, 18633, 2]
+// Dependencies: [8661, 1071, 12393, 1114, 6972, 18647, 2]
 
-// Module 18632 (ParentalControlsSensitiveContentFilterSetting)
+// Module 18646 (ParentalControlsSensitiveContentFilterSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import ImageWarningIcon from "ImageWarningIcon" /* 6971 */;
+import ImageWarningIcon from "ImageWarningIcon" /* 6972 */;
 import SettingsConstants from "SettingsConstants" /* 8661 */;
-import SettingBuilders from "SettingBuilders" /* 12315 */;
+import SettingBuilders from "SettingBuilders" /* 12393 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,7 +1,7 @@
 // Module ID: 8625
 // Function ID: 8626
 // Name: ForumPostActions
-// Dependencies: [1071, 8623, 7046, 8626, 1245, 6131, 1114, 2198, 8627, 7624, 1419, 8628, 5342, 5348, 2]
+// Dependencies: [1071, 8623, 7047, 8626, 1245, 6132, 1114, 2198, 8627, 7625, 1419, 8628, 5342, 5348, 2]
 // Exports: createDefaultReaction, createForumPostActions
 
 // Module 8625 (ForumPostActions)
@@ -102,7 +102,7 @@ export function createForumPostActions(arg0) {
   const getAssetUriForEmbed = renderer_EmbedUtils.getAssetUriForEmbed;
   renderer_EmbedUtils;
   if (isFollowing) {
-    assetUriForEmbed = getAssetUriForEmbed(tmp4(7046));
+    assetUriForEmbed = getAssetUriForEmbed(tmp4(7047));
     tmp6 = tmp4;
     tmp8 = tmp;
   } else {
@@ -113,11 +113,11 @@ export function createForumPostActions(arg0) {
   if (null == assetUriForEmbed) {
     const _HermesInternal = HermesInternal;
     const tmp6Result = tmp6(1245);
-    tmp6Result.captureMessage("Forum follow is null. isFollowing: " + isFollowing + " icon: " + tmp6(isFollowing ? 7046 : 8626));
+    tmp6Result.captureMessage("Forum follow is null. isFollowing: " + isFollowing + " icon: " + tmp6(isFollowing ? 7047 : 8626));
   }
   let stringResult;
   const tmp8Result = tmp8(8623);
-  const assetUriForEmbed1 = tmp8Result.getAssetUriForEmbed(tmp6(6131));
+  const assetUriForEmbed1 = tmp8Result.getAssetUriForEmbed(tmp6(6132));
   if (!hasReactions) {
     let emoji;
     if (defaultReaction != null) {
@@ -130,7 +130,7 @@ export function createForumPostActions(arg0) {
   }
   let tmp14;
   if (showMediaPostSharePrompt) {
-    const obj = { title: intl2.string(tmp8(1114).t["5uAO7d"]), subtitle: formatToParts(YtCu5p, obj2), cta: intl4.string(tmp8(1114).t.C5UQC9), icon: tmp8Result3.getAssetUriForEmbed(tmp6(8627)), closeIcon: tmp8Result4.getAssetUriForEmbed(tmp6(7624)) };
+    const obj = { title: intl2.string(tmp8(1114).t["5uAO7d"]), subtitle: formatToParts(YtCu5p, obj2), cta: intl4.string(tmp8(1114).t.C5UQC9), icon: tmp8Result3.getAssetUriForEmbed(tmp6(8627)), closeIcon: tmp8Result4.getAssetUriForEmbed(tmp6(7625)) };
     intl2 = tmp8(1114).intl;
     const intl3 = tmp8(1114).intl;
     formatToParts = intl3.formatToParts;

@@ -1,17 +1,17 @@
-// Module ID: 21120
-// Function ID: 21121
+// Module ID: 21142
+// Function ID: 21143
 // Name: InRolePromptNotice
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 1410, 21121, 1189, 12993, 5925, 1114, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 1410, 21143, 1189, 13065, 5926, 1114, 2]
 // Exports: default
 
-// Module 21120 (InRolePromptNotice)
+// Module 21142 (InRolePromptNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12993 */;
-import GuildSettingsUtils from "GuildSettingsUtils" /* 21121 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13065 */;
+import GuildSettingsUtils from "GuildSettingsUtils" /* 21143 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -49,7 +49,7 @@ export default function InRolePromptNotice(role) {
       const obj3 = { style: tmp.icon, source: AssetRegistryDefault, color: nativeDefault.unsafe_rawColors.YELLOW_300 };
       const items = [hasOwnProperty(Icon, obj3), ];
       const obj4 = { style: tmp.promptText, variant: "body-sm/medium", children: intl2.string(intl3.t.YRbgXz) };
-      const Text2 = tmp2(5925).Text;
+      const Text2 = tmp2(5926).Text;
       intl2 = tmp2(1114).intl;
       items[1] = hasOwnProperty(Text2, obj4);
       obj2.children = items;
@@ -58,7 +58,7 @@ export default function InRolePromptNotice(role) {
       const obj5 = { style: tmp.icon, source: AssetRegistryDefault };
       const items1 = [hasOwnProperty(Icon, obj5), ];
       const obj6 = { style: tmp.promptText, variant: "body-sm/medium", children: intl.string(intl3.t.mqeO2v) };
-      const Text = tmp2(5925).Text;
+      const Text = tmp2(5926).Text;
       intl = tmp2(1114).intl;
       items1[1] = hasOwnProperty(Text, obj6);
       obj2.children = items1;

@@ -1,25 +1,25 @@
-// Module ID: 15409
-// Function ID: 15410
+// Module ID: 15463
+// Function ID: 15464
 // Name: UserProfileAddGameActionSheet
-// Dependencies: [32, 19, 17, 502, 11032, 8982, 21, 5398, 575, 2161, 7022, 2162, 8393, 6121, 13812, 7518, 7585, 504, 15410, 8031, 15411, 9816, 15414, 15412, 15413, 11033, 5407, 1114, 5918, 9097, 9883, 5834, 15408, 7818, 7817, 7586, 6867, 5925, 7591, 2]
+// Dependencies: [32, 19, 17, 502, 11032, 8982, 21, 5398, 575, 2161, 7023, 2162, 8393, 6122, 13880, 7519, 7586, 504, 15464, 8031, 15465, 9816, 15468, 15466, 15467, 11033, 5407, 1114, 5919, 9097, 9883, 5835, 15462, 7819, 7818, 7587, 6868, 5926, 7592, 2]
 // Exports: default
 
-// Module 15409 (UserProfileAddGameActionSheet)
+// Module 15463 (UserProfileAddGameActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2161 */;
 import StringUtils from "StringUtils" /* 2162 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import TableRow2 from "TableRow" /* 7022 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import TableRow2 from "TableRow" /* 7023 */;
 import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8031 */;
 import Constants from "Constants" /* 8982 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9097 */;
 import _extends from "_extends" /* 9883 */;
 import WidgetUtils from "WidgetUtils" /* 11033 */;
-import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13812 */;
-import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 15408 */;
+import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13880 */;
+import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 15462 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -98,7 +98,7 @@ let closure_12 = react.memo(function AddGameRow(option) {
     items = [, ];
     ({ gameIcon: arr[0], gameIconBackground: arr[1] } = tmp);
     obj5 = { uri: tmp4Result };
-    tmp7Result = tmp7(tmp2(6121), obj4);
+    tmp7Result = tmp7(tmp2(6122), obj4);
   }
   platformAvailability = undefined;
   tmp2Result = GamePlatformBadgeRowDefault;

@@ -1,16 +1,16 @@
-// Module ID: 19069
-// Function ID: 19070
+// Module ID: 19092
+// Function ID: 19093
 // Name: WaterwheelsDiscoverHeader
-// Dependencies: [19, 17, 9191, 21, 575, 5398, 5836, 19070, 5537, 504, 15412, 8276, 1114, 2773, 8101, 6121, 5925, 2]
+// Dependencies: [19, 17, 9191, 21, 575, 5398, 5837, 19093, 5537, 504, 15466, 8276, 1114, 2773, 8101, 6122, 5926, 2]
 // Exports: default
 
-// Module 19069 (WaterwheelsDiscoverHeader)
+// Module 19092 (WaterwheelsDiscoverHeader)
 import nativeDefault from "native" /* 575 */;
-import HapticUtils from "HapticUtils" /* 5836 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import HapticUtils from "HapticUtils" /* 5837 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import GameControllerIcon2 from "GameControllerIcon" /* 8101 */;
-import useGameRecordsDefault from "useGameRecords" /* 15412 */;
-import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 19070 */;
+import useGameRecordsDefault from "useGameRecords" /* 15466 */;
+import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 19093 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import InterestPickerSessionStore from "InterestPickerSessionStore" /* 9191 */;
@@ -213,7 +213,7 @@ export default function WaterwheelsDiscoverHeader(status) {
       const obj14 = { style: tmp4.overflowFill };
       items6[2] = tmp14(closure_5, obj14);
       const obj15 = { variant: "body-sm/semibold", color: "text-default", lineClamp: 1, children: intl.formatToPlainString(_modDef2773["OxfP+s"], obj16) };
-      const Text = tmp2(5925).Text;
+      const Text = tmp2(5926).Text;
       intl = tmp2(1114).intl;
       obj16 = { count: diff };
       items6[3] = tmp14(Text, obj15);
@@ -226,7 +226,7 @@ export default function WaterwheelsDiscoverHeader(status) {
   }
   const obj17 = { style: tmp4.header, children: items7 };
   const obj18 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp4.title, lineClamp: 1, maxFontSizeMultiplier: 2, children: intl3.string(_modDef2773.v010oN) };
-  const Heading = tmp2(5925).Heading;
+  const Heading = tmp2(5926).Heading;
   intl3 = tmp2(1114).intl;
   items7 = [tmp9(Heading, obj18), tmp14Result];
   return closure_8(closure_5, obj17);

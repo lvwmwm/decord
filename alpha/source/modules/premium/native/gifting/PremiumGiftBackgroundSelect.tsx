@@ -1,7 +1,7 @@
 // Module ID: 10779
 // Function ID: 10780
 // Name: PremiumGiftBackgroundSelect
-// Dependencies: [32, 19, 17, 21, 1662, 5398, 575, 1503, 1189, 5951, 10780, 10681, 2]
+// Dependencies: [32, 19, 17, 21, 1662, 5398, 575, 1503, 1189, 5952, 10780, 10681, 2]
 // Exports: default
 
 // Module 10779 (PremiumGiftBackgroundSelect)
@@ -10,7 +10,7 @@ import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import timing_timing from "timing/timing" /* 5951 */;
+import timing_timing from "timing/timing" /* 5952 */;
 import NativeGiftContext from "NativeGiftContext" /* 10681 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

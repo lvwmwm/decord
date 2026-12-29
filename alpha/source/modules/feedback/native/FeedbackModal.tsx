@@ -1,11 +1,11 @@
-// Module ID: 12554
-// Function ID: 12555
+// Module ID: 12630
+// Function ID: 12631
 // Name: FeedbackModal
-// Dependencies: [32, 19, 17, 21, 5398, 8423, 1114, 5925, 2198, 5939, 5973, 7534, 7050, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 8423, 1114, 5926, 2198, 5940, 5974, 7535, 7051, 2]
 // Exports: default
 
-// Module 12554 (FeedbackModal)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+// Module 12630 (FeedbackModal)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Slider/native/images", width: 130, height: 130, scales: [1], hash: "7921e5de0110b886c8f0f2c298ac5582", name: "SliderThumbLight", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/stage_channels/native/images", width: 24, height: 24, scales: [2, 3], hash: "0da055915e0ea2576a36bbbb9b75aee9", name: "ic_stage_music", type: "png" });

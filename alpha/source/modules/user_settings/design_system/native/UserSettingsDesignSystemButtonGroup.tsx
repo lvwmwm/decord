@@ -1,14 +1,14 @@
-// Module ID: 18439
-// Function ID: 18440
+// Module ID: 18453
+// Function ID: 18454
 // Name: UserSettingsDesignSystemButtonGroup
-// Dependencies: [19, 17, 21, 5398, 5924, 5925, 6257, 5939, 8276, 10950, 2]
+// Dependencies: [19, 17, 21, 5398, 5925, 5926, 6258, 5940, 8276, 10950, 2]
 // Exports: default
 
-// Module 18439 (UserSettingsDesignSystemButtonGroup)
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import ButtonGroup4 from "ButtonGroup" /* 6257 */;
+// Module 18453 (UserSettingsDesignSystemButtonGroup)
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import ButtonGroup4 from "ButtonGroup" /* 6258 */;
 import IconButton4 from "IconButton" /* 8276 */;
 import AssetRegistryDefault from "AssetRegistry" /* 10950 */;
 import react from "react" /* 19 */;

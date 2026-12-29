@@ -1,12 +1,12 @@
 // Module ID: 10098
 // Function ID: 10099
 // Name: trackAppStoreOverlaySurfaceClicked
-// Dependencies: [9938, 9937, 10039, 9949, 6274, 6278, 2]
+// Dependencies: [9938, 9937, 10039, 9949, 6275, 6279, 2]
 // Exports: trackAppStoreOverlaySurfaceClickedForAdContent, trackAppStoreOverlaySurfaceClickedForQuest
 
 // Module 10098 (trackAppStoreOverlaySurfaceClicked)
-import QuestTypes from "QuestTypes" /* 6274 */;
-import AdCreativeType from "AdCreativeType" /* 6278 */;
+import QuestTypes from "QuestTypes" /* 6275 */;
+import AdCreativeType from "AdCreativeType" /* 6279 */;
 import captureAdUserAction4 from "captureAdUserAction" /* 9937 */;
 import AnalyticsActions from "AnalyticsActions" /* 9938 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;

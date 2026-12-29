@@ -1,31 +1,31 @@
-// Module ID: 13962
-// Function ID: 13963
+// Module ID: 14030
+// Function ID: 14031
 // Name: GuildPowerupsBottomSheet
-// Dependencies: [17, 5399, 8701, 8702, 21, 5398, 575, 13963, 13964, 13965, 13966, 504, 13967, 5517, 13969, 5925, 13970, 13972, 13973, 6138, 1114, 2967, 13957, 13981, 8620, 9451, 13982, 13983, 13988, 13993, 13994, 5939, 13992, 7834, 7818, 2]
+// Dependencies: [17, 5399, 8701, 8702, 21, 5398, 575, 14031, 14032, 14033, 14034, 504, 14035, 5517, 14037, 5926, 14038, 14040, 14041, 6139, 1114, 2967, 14025, 14049, 8620, 9451, 14050, 14051, 14056, 14061, 14062, 5940, 14060, 7835, 7819, 2]
 // Exports: default
 
-// Module 13962 (GuildPowerupsBottomSheet)
+// Module 14030 (GuildPowerupsBottomSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import _modDef2967 from "module_2967" /* 2967 */;
 import GameServerHostingRive from "GameServerHostingRive" /* 5517 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import Powerups from "Powerups" /* 8620 */;
 import GameServerConstants from "GameServerConstants" /* 8702 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13957 */;
-import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13963 */;
-import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 13964 */;
-import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13965 */;
-import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13966 */;
-import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13970 */;
-import useGuildPowerupLevelPerksDefault from "useGuildPowerupLevelPerks" /* 13972 */;
-import GuildBoostingMarketingUtils from "GuildBoostingMarketingUtils" /* 13973 */;
-import useGuildPowerupCardFooterConfigDefault from "useGuildPowerupCardFooterConfig" /* 13981 */;
-import GuildPowerupAnalytics from "GuildPowerupAnalytics" /* 13992 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 14025 */;
+import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 14031 */;
+import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 14032 */;
+import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 14033 */;
+import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 14034 */;
+import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 14038 */;
+import useGuildPowerupLevelPerksDefault from "useGuildPowerupLevelPerks" /* 14040 */;
+import GuildBoostingMarketingUtils from "GuildBoostingMarketingUtils" /* 14041 */;
+import useGuildPowerupCardFooterConfigDefault from "useGuildPowerupCardFooterConfig" /* 14049 */;
+import GuildPowerupAnalytics from "GuildPowerupAnalytics" /* 14060 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8701 */;
 import Fragment from "Fragment" /* 21 */;
@@ -47,10 +47,10 @@ let obj7;
 let obj8;
 let obj9;
 let tmp2;
-const useCanGuildPowerupBeToggledDefault = tmp2(13982);
-const useGuildPowerupOnActivateDefault = tmp2(13983);
-const useGuildPowerupOnShowDeactivateDefault = tmp2(13988);
-const GuildPowerupsDisabledWarningDefault = tmp2(13994);
+const useCanGuildPowerupBeToggledDefault = tmp2(14050);
+const useGuildPowerupOnActivateDefault = tmp2(14051);
+const useGuildPowerupOnShowDeactivateDefault = tmp2(14056);
+const GuildPowerupsDisabledWarningDefault = tmp2(14062);
 function GuildPowerupsBottomSheetHeader(arg0) {
   let guildId;
   let items1;
@@ -81,7 +81,7 @@ function GuildPowerupsBottomSheetHeader(arg0) {
   }
   if (powerup.type === hasOwnProperty.LEVEL) {
     const obj2 = { style: tmp.gemContainer };
-    tmp15 = metroImportAll(tmp2(13967), obj2);
+    tmp15 = metroImportAll(tmp2(14035), obj2);
     tmp14 = metroImportAll;
   } else if (tmp10 === tmp9) {
     const obj3 = { style: tmp.image, children: metroImportAll(GameServerHostingRive.GameServerHostingRive, obj4) };
@@ -92,7 +92,7 @@ function GuildPowerupsBottomSheetHeader(arg0) {
   } else {
     tmp14 = metroImportAll;
     const obj6 = { imageUrl: str, style: tmp.image, isAnimated: true };
-    tmp15 = metroImportAll(tmp2(13969), obj6);
+    tmp15 = metroImportAll(tmp2(14037), obj6);
   }
   const obj7 = { children: items1 };
   items1 = [tmp15, ];
@@ -145,10 +145,10 @@ function GuildPowerupsBottomSheetBody(powerup) {
     if (tmp5Result) {
       const obj3 = { style: tmp.cooldownInfo, children: items1 };
       const obj4 = { size: "xs", color: nativeDefault.colors.TEXT_MUTED };
-      const CircleInformationIcon = tmp8(6138).CircleInformationIcon;
+      const CircleInformationIcon = tmp8(6139).CircleInformationIcon;
       items1 = [metroImportAll(CircleInformationIcon, obj4), ];
       const obj5 = { variant: "body-sm/medium", color: "text-muted", children: intl.formatToPlainString(_modDef2967.GMhQcE, obj6) };
-      const Text = tmp8(5925).Text;
+      const Text = tmp8(5926).Text;
       intl = tmp8(1114).intl;
       obj6 = { cooldownDays: powerup.deactivationCooldownPeriodDays };
       items1[1] = metroImportAll(Text, obj5);
@@ -320,10 +320,10 @@ export default function GuildPowerupsBottomSheet(arg0) {
     items1 = [];
   }
   const obj2 = { value: tmp5(items1).analyticsLocations, children: metroImportAll(BottomSheet, obj3) };
-  const AnalyticsLocationProvider = tmp2(7834).AnalyticsLocationProvider;
+  const AnalyticsLocationProvider = tmp2(7835).AnalyticsLocationProvider;
   obj3 = { startExpanded: true, children: React4(View, obj4) };
   obj4 = { style: tmp.container, children: items2 };
-  BottomSheet = tmp2(7818).BottomSheet;
+  BottomSheet = tmp2(7819).BottomSheet;
   items2 = [metroImportAll(GuildPowerupsBottomSheetHeader, { guildId, powerup }), metroImportAll(GuildPowerupsBottomSheetBody, { guildId, powerup }), metroImportAll(GuildPowerupsBottomSheetFooter, { guildId, powerup })];
   return metroImportAll(AnalyticsLocationProvider, obj2);
 };

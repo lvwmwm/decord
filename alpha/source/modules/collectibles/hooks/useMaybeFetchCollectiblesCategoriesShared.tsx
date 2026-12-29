@@ -1,7 +1,7 @@
 // Module ID: 8916
 // Function ID: 8917
 // Name: useMaybeFetchCollectiblesCategoriesShared
-// Dependencies: [32, 19, 5823, 8525, 1073, 504, 8571, 8524, 2]
+// Dependencies: [32, 19, 5824, 8525, 1073, 504, 8571, 8524, 2]
 // Exports: useMaybeFetchCollectiblesCategoriesShared
 
 // Module 8916 (useMaybeFetchCollectiblesCategoriesShared)
@@ -9,7 +9,7 @@ import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8524 */;
 import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8571 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ExperimentStore from "ExperimentStore" /* 5823 */;
+import ExperimentStore from "ExperimentStore" /* 5824 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8525 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import size from "module_2" /* 2 */;

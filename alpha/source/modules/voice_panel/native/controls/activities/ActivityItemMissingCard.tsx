@@ -1,12 +1,12 @@
-// Module ID: 20537
-// Function ID: 20538
+// Module ID: 20560
+// Function ID: 20561
 // Name: ActivityItemMissingCard
-// Dependencies: [5, 19, 17, 21, 5398, 575, 12118, 7834, 14740, 13521, 7031, 20538, 20539, 6876, 2]
+// Dependencies: [5, 19, 17, 21, 5398, 575, 12117, 7835, 14803, 13590, 7032, 20561, 20562, 6877, 2]
 
-// Module 20537 (ActivityItemMissingCard)
+// Module 20560 (ActivityItemMissingCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import NativeViewDefault from "NativeView" /* 6876 */;
+import NativeViewDefault from "NativeView" /* 6877 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

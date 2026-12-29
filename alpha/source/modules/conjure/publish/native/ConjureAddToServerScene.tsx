@@ -1,13 +1,13 @@
-// Module ID: 19878
-// Function ID: 19879
+// Module ID: 19910
+// Function ID: 19911
 // Name: ConjureAddToServerScene
-// Dependencies: [19, 17, 5552, 21, 5398, 575, 19525, 2030, 1189, 1509, 504, 11075, 19535, 1510, 19580, 7056, 1637, 9069, 5916, 19586, 8276, 7054, 1114, 5925, 4499, 1383, 1651, 5952, 671, 5939, 2]
+// Dependencies: [19, 17, 5552, 21, 5398, 575, 19559, 2030, 1189, 1509, 504, 11075, 19567, 1510, 19612, 7057, 1637, 9069, 5917, 19618, 8276, 7055, 1114, 5926, 4499, 1383, 1651, 5953, 671, 5940, 2]
 // Exports: default
 
-// Module 19878 (ConjureAddToServerScene)
+// Module 19910 (ConjureAddToServerScene)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import ConjureChatHeader from "ConjureChatHeader" /* 19525 */;
+import ConjureChatHeader from "ConjureChatHeader" /* 19559 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -297,7 +297,7 @@ export default function ConjureAddToServerScene(projectId) {
   const items1 = [projectId];
   const obj2 = projectId(504);
   const stateFromStores = obj2.useStateFromStores(items, () => ConjureProjectStore.getProject(projectId), items1);
-  const obj3 = { guildId, platform: projectId(19535).CONJURE_NATIVE_PUBLISH_PLATFORM };
+  const obj3 = { guildId, platform: projectId(19567).CONJURE_NATIVE_PUBLISH_PLATFORM };
   const tmp3 = navigation(11075);
   const tmp3Result = tmp3(projectId, obj3);
   dependencyMap = tmp5;

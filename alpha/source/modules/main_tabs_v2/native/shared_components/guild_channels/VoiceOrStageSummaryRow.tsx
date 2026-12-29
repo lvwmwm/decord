@@ -1,13 +1,13 @@
-// Module ID: 19975
-// Function ID: 19976
+// Module ID: 20000
+// Function ID: 20001
 // Name: guild_channels/VoiceOrStageSummaryRow
-// Dependencies: [19, 17, 21, 5398, 575, 11408, 5925, 1189, 19976, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 11407, 5926, 1189, 20001, 2]
 
-// Module 19975 (guild_channels/VoiceOrStageSummaryRow)
+// Module 20000 (guild_channels/VoiceOrStageSummaryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

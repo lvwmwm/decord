@@ -1,18 +1,18 @@
-// Module ID: 18685
-// Function ID: 18686
+// Module ID: 18699
+// Function ID: 18700
 // Name: VEVOOPropTintColor
-// Dependencies: [32, 19, 17, 5912, 21, 5398, 575, 18682, 5395, 8423, 7880, 18684, 12983, 1089, 2]
+// Dependencies: [32, 19, 17, 5913, 21, 5398, 575, 18696, 5395, 8423, 7881, 18698, 13055, 1089, 2]
 
-// Module 18685 (VEVOOPropTintColor)
+// Module 18699 (VEVOOPropTintColor)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12983 */;
-import VEVOO from "VEVOO" /* 18682 */;
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 13055 */;
+import VEVOO from "VEVOO" /* 18696 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import VEVOOStore from "VEVOOStore" /* 5912 */;
+import VEVOOStore from "VEVOOStore" /* 5913 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -97,7 +97,7 @@ const memoResult = react.memo(function VEVOOPropTintColor() {
     style: visualEffectViewOverrideSharedStyles.zeroPaddingVertical,
     labelStyle: visualEffectViewOverrideSharedStyles.zeroHeight,
     leadingStyle: visualEffectViewOverrideSharedStyles.enabledSwitchStyle,
-    leading: closure_8(tmp2(7880).FormSwitch, obj4),
+    leading: closure_8(tmp2(7881).FormSwitch, obj4),
     subLabel: tmp14(tmp15, obj8),
     disabled: !tmp7,
     onPress() {
@@ -131,7 +131,7 @@ const memoResult = react.memo(function VEVOOPropTintColor() {
   items = [tmp.tintColor, { backgroundColor }];
   const FormRow2 = tmp2(8423).FormRow;
   const items1 = [closure_8(FormRow2, obj5), ];
-  const obj7 = { style: visualEffectViewOverrideSharedStyles.zeroPaddingHorizontal, disabled: !tmp7, label: "Blur Tint Opacity " + str2, subLabel: closure_8(backgroundColor(18684), obj9) };
+  const obj7 = { style: visualEffectViewOverrideSharedStyles.zeroPaddingHorizontal, disabled: !tmp7, label: "Blur Tint Opacity " + str2, subLabel: closure_8(backgroundColor(18698), obj9) };
   str2 = undefined;
   const FormRow3 = tmp2(8423).FormRow;
   tmp14 = closure_10;

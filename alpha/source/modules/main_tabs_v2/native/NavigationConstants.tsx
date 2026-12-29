@@ -1,9 +1,9 @@
-// Module ID: 18689
-// Function ID: 18690
+// Module ID: 18703
+// Function ID: 18704
 // Name: NavigationConstants
 // Dependencies: [2]
 
-// Module 18689 (NavigationConstants)
+// Module 18703 (NavigationConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/NavigationConstants.tsx");

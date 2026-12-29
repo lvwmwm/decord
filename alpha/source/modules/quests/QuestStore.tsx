@@ -1,14 +1,14 @@
 // Module ID: 9899
 // Function ID: 9900
 // Name: QuestStore
-// Dependencies: [32, 9900, 9901, 6271, 12, 6279, 9904, 9905, 9906, 1245, 6274, 9907, 9908, 9916, 504, 572, 2]
+// Dependencies: [32, 9900, 9901, 6272, 12, 6280, 9904, 9905, 9906, 1245, 6275, 9907, 9908, 9916, 504, 572, 2]
 
 // Module 9899 (QuestStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import QuestConstants from "QuestConstants" /* 6271 */;
+import QuestConstants from "QuestConstants" /* 6272 */;
 import QuestRewardTypes from "QuestRewardTypes" /* 9904 */;
 import QuestUserStatusUtils from "QuestUserStatusUtils" /* 9905 */;
 import getQuestLogger from "getQuestLogger" /* 9907 */;
@@ -94,7 +94,7 @@ function syncQuestProgressingOnDesktop(questId, userStatus) {
       let tmp5 = require;
       let obj2 = _mod12;
       if (!obj2.isNil(item10011)) {
-        let DESKTOP = tmp5(6279).FirstPartyQuestTaskTypesSets.DESKTOP;
+        let DESKTOP = tmp5(6280).FirstPartyQuestTaskTypesSets.DESKTOP;
         if (DESKTOP.has(tmp4.eventName)) {
           let heartbeat = tmp4.heartbeat;
           let lastBeatAt;
@@ -489,7 +489,7 @@ let obj = {
       let obj3 = mapped(9906);
       let result1 = set(id, obj3.isQuestExpired(nextResult));
       let targetedContent = nextResult.targetedContent;
-      if (targetedContent.includes(mapped(6274).QuestContent.QUEST_BAR)) {
+      if (targetedContent.includes(mapped(6275).QuestContent.QUEST_BAR)) {
         let tmp15Result = tmp15(9907);
         let obj4 = { location: QuestsExperimentLocations.QUESTS_STORE };
         let questLogger = tmp15Result.getQuestLogger(obj4);

@@ -1,9 +1,9 @@
-// Module ID: 6328
-// Function ID: 6329
+// Module ID: 6329
+// Function ID: 6330
 // Name: GuildStickers
 // Dependencies: [5, 3, 5277, 2]
 
-// Module 6328 (GuildStickers)
+// Module 6329 (GuildStickers)
 import LoggerDefault from "Logger" /* 3 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5277 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

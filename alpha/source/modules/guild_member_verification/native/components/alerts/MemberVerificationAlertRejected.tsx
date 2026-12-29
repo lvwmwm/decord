@@ -1,15 +1,15 @@
-// Module ID: 6822
-// Function ID: 6823
+// Module ID: 6823
+// Function ID: 6824
 // Name: MemberVerificationAlertRejected
-// Dependencies: [5, 19, 5311, 1392, 5768, 21, 6823, 504, 6824, 6820, 6850, 1114, 6816, 7106, 5939, 2]
+// Dependencies: [5, 19, 5311, 1392, 5769, 21, 6824, 504, 6825, 6821, 6851, 1114, 6817, 7107, 5940, 2]
 // Exports: default
 
-// Module 6822 (MemberVerificationAlertRejected)
+// Module 6823 (MemberVerificationAlertRejected)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import UserStore from "UserStore" /* 1392 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5768 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5769 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

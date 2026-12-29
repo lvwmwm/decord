@@ -1,22 +1,22 @@
-// Module ID: 18554
-// Function ID: 18555
+// Module ID: 18568
+// Function ID: 18569
 // Name: useCollectiblesShopHeader
-// Dependencies: [19, 17, 1392, 1073, 1071, 6271, 8982, 21, 5398, 575, 13606, 5925, 1114, 504, 18555, 9754, 9924, 17527, 8524, 7861, 7801, 1259, 5834, 9929, 6274, 5973, 5977, 18556, 10648, 8276, 7587, 8978, 10251, 18572, 1509, 2]
+// Dependencies: [19, 17, 1392, 1073, 1071, 6272, 8982, 21, 5398, 575, 13675, 5926, 1114, 504, 18569, 9754, 9924, 17575, 8524, 7862, 7802, 1259, 5835, 9929, 6275, 5974, 5978, 18570, 10648, 8276, 7588, 8978, 10251, 18586, 1509, 2]
 // Exports: default
 
-// Module 18554 (useCollectiblesShopHeader)
+// Module 18568 (useCollectiblesShopHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import QuestConstants from "QuestConstants" /* 6271 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
+import QuestConstants from "QuestConstants" /* 6272 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import Constants2 from "Constants" /* 8982 */;
-import ShopIcon from "ShopIcon" /* 13606 */;
-import CollectiblesShopSearchActionCreatorsDefault from "CollectiblesShopSearchActionCreators" /* 18556 */;
+import ShopIcon from "ShopIcon" /* 13675 */;
+import CollectiblesShopSearchActionCreatorsDefault from "CollectiblesShopSearchActionCreators" /* 18570 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
@@ -37,7 +37,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp;
-const CheckmarkSmallIcon3 = tmp(7801);
+const CheckmarkSmallIcon3 = tmp(7802);
 function CollectiblesShopHeaderTitle(currentScreen) {
   let items;
   let stringResult;

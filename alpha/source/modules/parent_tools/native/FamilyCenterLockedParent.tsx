@@ -1,18 +1,18 @@
-// Module ID: 17401
-// Function ID: 17402
+// Module ID: 17449
+// Function ID: 17450
 // Name: FamilyCenterLockedParent
-// Dependencies: [19, 17, 8520, 21, 5398, 575, 8210, 6062, 17396, 17402, 17397, 8274, 5925, 6257, 5939, 1114, 3751, 2935, 2]
+// Dependencies: [19, 17, 8520, 21, 5398, 575, 8210, 6063, 17444, 17450, 17445, 8274, 5926, 6258, 5940, 1114, 3751, 2935, 2]
 // Exports: default
 
-// Module 17401 (FamilyCenterLockedParent)
+// Module 17449 (FamilyCenterLockedParent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3751 from "module_3751" /* 3751 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6062 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6063 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8210 */;
 import FamilyCenterConstants from "FamilyCenterConstants" /* 8520 */;
-import useUserAgeGroupDefault from "useUserAgeGroup" /* 17396 */;
-import useSelectedTabDefault from "useSelectedTab" /* 17397 */;
+import useUserAgeGroupDefault from "useUserAgeGroup" /* 17444 */;
+import useSelectedTabDefault from "useSelectedTab" /* 17445 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -50,7 +50,7 @@ export default function FamilyCenterLockedParent(showDisconnect) {
   let handleTabChange;
   const tmp = closure_8();
   const tmp4 = useUserAgeGroupDefault();
-  const obj = handleTabChange(17402);
+  const obj = handleTabChange(17450);
   const parentAgeLockoutCopy = obj.getParentAgeLockoutCopy("teen" === tmp4);
   ({ title, description } = parentAgeLockoutCopy);
   handleTabChange = useSelectedTabDefault().handleTabChange;
@@ -63,20 +63,20 @@ export default function FamilyCenterLockedParent(showDisconnect) {
   const WarningIcon = handleTabChange(8274).WarningIcon;
   items1 = [closure_6(WarningIcon, obj3), , , ];
   const obj4 = { variant: "heading-xl/semibold", color: "text-strong", style: tmp.text, children: title };
-  items1[1] = closure_6(handleTabChange(5925).Heading, obj4);
+  items1[1] = closure_6(handleTabChange(5926).Heading, obj4);
   const obj5 = { variant: "body-md/normal", color: "text-default", style: tmp.text, children: description };
-  items1[2] = closure_6(handleTabChange(5925).Text, obj5);
+  items1[2] = closure_6(handleTabChange(5926).Text, obj5);
   const obj6 = { style: tmp.actions, children: items2 };
-  const ButtonGroup = handleTabChange(6257).ButtonGroup;
+  const ButtonGroup = handleTabChange(6258).ButtonGroup;
   const obj7 = { variant: "primary", size: "md", grow: true, text: intl.string(_modDef3751["cI+bc/"]), onPress: handleConfirmAge };
-  const Button = handleTabChange(5939).Button;
+  const Button = handleTabChange(5940).Button;
   intl = handleTabChange(1114).intl;
   items2 = [closure_6(Button, obj7), ];
   const tmp10 = closure_6;
   const tmp9 = View;
   if (flag) {
     const obj8 = { variant: "secondary", size: "md", grow: true, text: intl2.string(_modDef2935["c5L+sl"]), onPress: callback };
-    const Button2 = tmp5(5939).Button;
+    const Button2 = tmp5(5940).Button;
     intl2 = tmp5(1114).intl;
     flag = tmp10(Button2, obj8);
   }

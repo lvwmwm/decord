@@ -1,13 +1,13 @@
 // Module ID: 9435
 // Function ID: 9436
 // Name: TagListInput
-// Dependencies: [32, 19, 17, 21, 5398, 575, 5925, 1662, 5936, 5942, 7090, 5952, 7144, 5946, 7156, 7158, 5535, 7160, 6884, 7161, 9436, 9437, 1114, 9438, 5407, 7155, 7587, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 5926, 1662, 5937, 5943, 7091, 5953, 7145, 5947, 7157, 7159, 5535, 7161, 6885, 7162, 9436, 9437, 1114, 9438, 5407, 7156, 7588, 2]
 
 // Module 9435 (TagListInput)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -142,12 +142,12 @@ const memoResult = react.memo(function TagListInput(accessibilityHint) {
   let tmp = c10();
   let tmp2 = tags;
   const tmp3 = dependencyMap;
-  let obj = tags(5946);
+  let obj = tags(5947);
   const bound = Math.min(2, obj.useFontScale());
   let ref1;
   onChangeText = undefined;
   let obj2 = ref1;
-  let result = tags(7156).InputHeights.MD * bound;
+  let result = tags(7157).InputHeights.MD * bound;
   ref1 = ref1.useRef(null);
   const ref2 = ref1.useRef("");
   const ref3 = ref1.useRef(false);
@@ -240,22 +240,22 @@ const memoResult = react.memo(function TagListInput(accessibilityHint) {
     return obj;
   }, items1);
   ({ clearProps, clearState } = memo);
-  let obj3 = tags(7144);
+  let obj3 = tags(7145);
   const inputClearButton = obj3.useInputClearButton(clearProps, clearState);
   ref = ref1.useRef({ start: 0, end: 0 });
-  let obj4 = tags(7158);
+  let obj4 = tags(7159);
   const keyboardBlurring = obj4.useKeyboardBlurring(ref1);
   let obj5 = tags(5535);
   const focus = obj5.useFocus();
   ({ focusProps: c8, isFocused } = focus);
-  ({ onFocus: c9, onBlur: c10 } = focusOnAdd(7160)({ onFocus, onBlur }));
-  const tmp19 = focusOnAdd(7160)({ onFocus, onBlur });
+  ({ onFocus: c9, onBlur: c10 } = focusOnAdd(7161)({ onFocus, onBlur }));
+  const tmp19 = focusOnAdd(7161)({ onFocus, onBlur });
   const ref4 = ref1.useRef(null);
   [c12, c13] = autoClearInputOnTagAdd(ref1.useState(null), 2);
   const tmp21 = autoClearInputOnTagAdd(ref1.useState(null), 2);
   [tmp23, c14] = autoClearInputOnTagAdd(ref1.useState(false), 2);
   autoClearInputOnTagAdd(ref1.useState(false), 2);
-  const tmp24 = focusOnAdd(6884)(tags);
+  const tmp24 = focusOnAdd(6885)(tags);
   const length = tmp24;
   const ref5 = ref1.useRef(tags);
   let items2 = [focusOnAdd, onChangeText, ref5, tags, ref1, ref2, autoClearInputOnTagAdd];
@@ -312,7 +312,7 @@ const memoResult = react.memo(function TagListInput(accessibilityHint) {
   }, items3);
   const tmp18 = focusOnAdd;
   if (inActionSheet) {
-    BottomSheetScrollView = tmp2(7161).BottomSheetScrollView;
+    BottomSheetScrollView = tmp2(7162).BottomSheetScrollView;
   } else {
     BottomSheetScrollView = onChangeText;
   }
@@ -353,9 +353,9 @@ const memoResult = react.memo(function TagListInput(accessibilityHint) {
   const items5 = [length, , , ];
   const useAnimatedStyle = tmp2(1662).useAnimatedStyle;
   tmp2(1662);
-  items5[1] = tmp2(5936).withSpring;
+  items5[1] = tmp2(5937).withSpring;
   items5[2] = sharedValue;
-  items5[3] = tmp2(5942).springStandard;
+  items5[3] = tmp2(5943).springStandard;
   let c0;
   let c1;
   let c2;
@@ -584,10 +584,10 @@ const memoResult = react.memo(function TagListInput(accessibilityHint) {
   items13 = [{ minHeight: result, overflow: "hidden" }, style];
   obj13 = { size: "sm", disabled, isFocused, children: items14 };
   const tmp47Result = c8(BottomSheetScrollView, obj7);
-  InputFieldContainer = tmp2(7155).InputFieldContainer;
+  InputFieldContainer = tmp2(7156).InputFieldContainer;
   if (null == icon) {
     const obj14 = { style: tmp.iconLeft, size: "xs", color: "interactive-text-default" };
-    icon = tmp47(tmp2(7587).MagnifyingGlassIcon, obj14);
+    icon = tmp47(tmp2(7588).MagnifyingGlassIcon, obj14);
   }
   items14 = [icon, obj6.wrap(tmp47Result), ];
   if (null == footer) {

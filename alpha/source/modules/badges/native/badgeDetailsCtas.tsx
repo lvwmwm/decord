@@ -1,17 +1,17 @@
-// Module ID: 14423
-// Function ID: 14424
+// Module ID: 14487
+// Function ID: 14488
 // Name: badgeDetailsCtas
-// Dependencies: [1071, 1073, 5544, 1510, 8983, 1114, 6109, 8444, 8524, 7861, 9929, 6276, 9924, 10678, 2]
+// Dependencies: [1071, 1073, 5544, 1510, 8983, 1114, 6110, 8444, 8524, 7862, 9929, 6277, 9924, 10678, 2]
 // Exports: getBadgeDetailsCta
 
-// Module 14423 (badgeDetailsCtas)
+// Module 14487 (badgeDetailsCtas)
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl2 from "intl" /* 1114 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import openURLDefault from "openURL" /* 6109 */;
-import QuestContent from "QuestContent" /* 6276 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import openURLDefault from "openURL" /* 6110 */;
+import QuestContent from "QuestContent" /* 6277 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8524 */;
 import BadgeId from "BadgeId" /* 8983 */;
 import QuestsEligibility from "QuestsEligibility" /* 9924 */;

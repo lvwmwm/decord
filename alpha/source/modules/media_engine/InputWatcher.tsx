@@ -1,11 +1,11 @@
-// Module ID: 16564
-// Function ID: 16565
+// Module ID: 16615
+// Function ID: 16616
 // Name: InputWatcher
-// Dependencies: [32, 5, 5983, 4, 5246, 5623, 1363, 16504, 5212, 6838, 572, 2]
+// Dependencies: [32, 5, 5984, 4, 5246, 5624, 1363, 16555, 5212, 6839, 572, 2]
 
-// Module 16564 (InputWatcher)
+// Module 16615 (InputWatcher)
 import logger_Logger from "logger/Logger" /* 4 */;
-import Constants from "Constants" /* 5983 */;
+import Constants from "Constants" /* 5984 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -219,7 +219,7 @@ class InputWatcher {
     obj.mediaEngine = mediaEngine;
     obj.mediaEngineStore = mediaEngineStore;
     mediaEngine = obj.mediaEngine;
-    mediaEngine.on(obj(5623).MediaEngineEvent.Silence, obj.handleSilence);
+    mediaEngine.on(obj(5624).MediaEngineEvent.Silence, obj.handleSilence);
     return obj;
   }
   reset() {

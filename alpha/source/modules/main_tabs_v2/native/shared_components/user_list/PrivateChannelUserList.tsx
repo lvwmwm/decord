@@ -1,15 +1,15 @@
-// Module ID: 13661
-// Function ID: 13662
+// Module ID: 13729
+// Function ID: 13730
 // Name: PrivateChannelUserList
-// Dependencies: [32, 19, 17, 5250, 5340, 1392, 1071, 21, 7834, 504, 12, 1258, 12636, 12648, 12647, 5916, 575, 13662, 1114, 8919, 13663, 5977, 10817, 2]
+// Dependencies: [32, 19, 17, 5250, 5340, 1392, 1071, 21, 7835, 504, 12, 1258, 12712, 12724, 12723, 5917, 575, 13730, 1114, 8919, 13731, 5978, 10817, 2]
 
-// Module 13661 (PrivateChannelUserList)
+// Module 13729 (PrivateChannelUserList)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import openGroupDMNitroCapInfoActionSheetDefault from "openGroupDMNitroCapInfoActionSheet" /* 13663 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
+import openGroupDMNitroCapInfoActionSheetDefault from "openGroupDMNitroCapInfoActionSheet" /* 13731 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

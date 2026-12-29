@@ -1,25 +1,25 @@
-// Module ID: 15318
-// Function ID: 15319
+// Module ID: 15372
+// Function ID: 15373
 // Name: transformMessageAttachments
-// Dependencies: [8592, 1071, 1410, 12012, 6018, 8858, 6020, 1383, 8857, 1114, 12630, 8880, 9113, 6743, 8878, 2]
+// Dependencies: [8592, 1071, 1410, 12011, 6019, 8858, 6021, 1383, 8857, 1114, 12706, 8880, 9113, 6744, 8878, 2]
 // Exports: default
 
-// Module 15318 (transformMessageAttachments)
+// Module 15372 (transformMessageAttachments)
 import Constants from "Constants" /* 1071 */;
 import intl8 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 6018 */;
-import MediaFormatParamUtils from "MediaFormatParamUtils" /* 6020 */;
-import _modDef6743 from "module_6743" /* 6743 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 6019 */;
+import MediaFormatParamUtils from "MediaFormatParamUtils" /* 6021 */;
+import _modDef6744 from "module_6744" /* 6744 */;
 import RowGeneratorConstants from "RowGeneratorConstants" /* 8592 */;
 import sanitizeMediaDimension3 from "sanitizeMediaDimension" /* 8857 */;
 import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8858 */;
 import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8878 */;
 import SuspiciousDownloadUtils from "SuspiciousDownloadUtils" /* 8880 */;
 import getDisplayFilenameDefault from "getDisplayFilename" /* 9113 */;
-import MediaPlaybackFacts from "MediaPlaybackFacts" /* 12012 */;
-import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12630 */;
+import MediaPlaybackFacts from "MediaPlaybackFacts" /* 12011 */;
+import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12706 */;
 import size from "module_2" /* 2 */;
 
 const AttachmentType = RowGeneratorConstants.AttachmentType;
@@ -205,7 +205,7 @@ export default function transformMessageAttachments(arg0) {
           const intl3 = tmp(1114).intl;
           stringResult1 = intl3.string(tmp(1114).t["0PQYk3"]);
         }
-        obj13 = _modDef6743;
+        obj13 = _modDef6744;
         const intl4 = tmp(1114).intl;
         str6 = intl4.string(intl8.t.jCV1Tz);
         intl5 = tmp(1114).intl;

@@ -1,16 +1,16 @@
-// Module ID: 19950
-// Function ID: 19951
+// Module ID: 19975
+// Function ID: 19976
 // Name: SearchScreenLayout
-// Dependencies: [19, 17, 12408, 21, 5398, 19437, 504, 19951, 19953, 20066, 2]
+// Dependencies: [19, 17, 12484, 21, 5398, 19460, 504, 19976, 19978, 20091, 2]
 
-// Module 19950 (SearchScreenLayout)
+// Module 19975 (SearchScreenLayout)
 import react_native from "react-native" /* 17 */;
-import AppFreezerDefault from "AppFreezer" /* 19437 */;
-import useSearchMessageResultsVisibilityDefault from "useSearchMessageResultsVisibility" /* 19951 */;
-import SearchTabsLayoutDefault from "SearchTabsLayout" /* 19953 */;
-import AutocompleteScreenDefault from "AutocompleteScreen" /* 20066 */;
+import AppFreezerDefault from "AppFreezer" /* 19460 */;
+import useSearchMessageResultsVisibilityDefault from "useSearchMessageResultsVisibility" /* 19976 */;
+import SearchTabsLayoutDefault from "SearchTabsLayout" /* 19978 */;
+import AutocompleteScreenDefault from "AutocompleteScreen" /* 20091 */;
 import react from "react" /* 19 */;
-import SearchQueryStore from "SearchQueryStore" /* 12408 */;
+import SearchQueryStore from "SearchQueryStore" /* 12484 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

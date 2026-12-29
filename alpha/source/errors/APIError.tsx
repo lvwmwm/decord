@@ -1,9 +1,9 @@
-// Module ID: 6079
-// Function ID: 6080
+// Module ID: 6080
+// Function ID: 6081
 // Name: APIError
 // Dependencies: [1071, 1289, 1114, 2]
 
-// Module 6079 (APIError)
+// Module 6080 (APIError)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;

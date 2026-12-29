@@ -1,9 +1,9 @@
-// Module ID: 12976
-// Function ID: 12977
+// Module ID: 13048
+// Function ID: 13049
 // Name: CheckboxGroupActionComponent
-// Dependencies: [19, 21, 8865, 7113, 7021, 2]
+// Dependencies: [19, 21, 8865, 7114, 7022, 2]
 
-// Module 12976 (CheckboxGroupActionComponent)
+// Module 13048 (CheckboxGroupActionComponent)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

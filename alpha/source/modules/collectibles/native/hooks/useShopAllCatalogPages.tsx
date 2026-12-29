@@ -1,10 +1,10 @@
-// Module ID: 18518
-// Function ID: 18519
+// Module ID: 18532
+// Function ID: 18533
 // Name: useShopAllCatalogPages
 // Dependencies: [32, 19, 8971, 8526, 1071, 9778, 9782, 504, 559, 8524, 2]
 // Exports: default
 
-// Module 18518 (useShopAllCatalogPages)
+// Module 18532 (useShopAllCatalogPages)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 9782 */;

@@ -1,13 +1,13 @@
-// Module ID: 5936
-// Function ID: 5937
+// Module ID: 5937
+// Function ID: 5938
 // Name: spring/spring
-// Dependencies: [5937, 1662, 5938, 2]
+// Dependencies: [5938, 1662, 5939, 2]
 // Exports: withSpring
 
-// Module 5936 (spring/spring)
+// Module 5937 (spring/spring)
 import _mod1662 from "module_1662" /* 1662 */;
-import ReanimatedConstants from "ReanimatedConstants" /* 5937 */;
-import reanimated_AccessibilityPreferencesSharedValue from "reanimated/AccessibilityPreferencesSharedValue" /* 5938 */;
+import ReanimatedConstants from "ReanimatedConstants" /* 5938 */;
+import reanimated_AccessibilityPreferencesSharedValue from "reanimated/AccessibilityPreferencesSharedValue" /* 5939 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
@@ -27,7 +27,7 @@ let c1;
 let c2;
 let c3;
 [tmp2, tmp3, tmp4, tmp5, tmp6] = items;
-function withSpring(channelDockHeight, Reanimated3DefaultSpringConfig, arg2, BalanceCounterTsx1) {
+function withSpring(point2, Reanimated3DefaultSpringConfig, arg2, BalanceCounterTsx1) {
   let tmp3;
   let str = arg2;
   if (arg2 === undefined) {
@@ -48,7 +48,7 @@ function withSpring(channelDockHeight, Reanimated3DefaultSpringConfig, arg2, Bal
   } else {
     tmp3 = c1;
   }
-  return _undefined(channelDockHeight, tmp3, BalanceCounterTsx1);
+  return _undefined(point2, tmp3, BalanceCounterTsx1);
 }
 const items1 = [tmp3, tmp4, tmp5, tmp6];
 withSpring.__closure = items1;

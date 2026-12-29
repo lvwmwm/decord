@@ -1,23 +1,23 @@
-// Module ID: 13646
-// Function ID: 13647
+// Module ID: 13714
+// Function ID: 13715
 // Name: AppLauncherAutocompleteActionSheet
-// Dependencies: [32, 19, 17, 8479, 5262, 1071, 6895, 21, 12, 11208, 5398, 575, 563, 5834, 13641, 13642, 1114, 38, 7022, 6178, 5925, 1189, 13643, 2]
+// Dependencies: [32, 19, 17, 8479, 5262, 1071, 6896, 21, 12, 11208, 5398, 575, 563, 5835, 13709, 13710, 1114, 38, 7023, 6179, 5926, 1189, 13711, 2]
 // Exports: default
 
-// Module 13646 (AppLauncherAutocompleteActionSheet)
+// Module 13714 (AppLauncherAutocompleteActionSheet)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import merged5 from "merged5" /* 6178 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6895 */;
-import TableRow from "TableRow" /* 7022 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import merged5 from "merged5" /* 6179 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6896 */;
+import TableRow from "TableRow" /* 7023 */;
 import executeCommandDefault from "executeCommand" /* 11208 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13643 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13711 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8479 */;

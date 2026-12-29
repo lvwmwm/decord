@@ -1,17 +1,17 @@
-// Module ID: 12868
-// Function ID: 12869
+// Module ID: 12942
+// Function ID: 12943
 // Name: ConjureShareAccess
-// Dependencies: [19, 17, 21, 5398, 575, 12869, 5834, 11139, 2128, 11139, 1114, 4499, 7113, 7022, 12874, 5924, 5925, 5939, 7868, 6115, 9212, 7034, 6130, 12878, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 12943, 5835, 11139, 2128, 11139, 1114, 4499, 7114, 7023, 12948, 5925, 5926, 5940, 7869, 6116, 9212, 7035, 6131, 12952, 2]
 // Exports: default
 
-// Module 12868 (ConjureShareAccess)
+// Module 12942 (ConjureShareAccess)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import ToastUtils from "ToastUtils" /* 6115 */;
-import ClipboardUtils from "ClipboardUtils" /* 7868 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import ToastUtils from "ToastUtils" /* 6116 */;
+import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import showShareActionSheet from "showShareActionSheet" /* 9212 */;
 import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 11139 */;
 import react_mod from "react" /* 19 */;
@@ -48,18 +48,18 @@ function PublicLinkRows(link) {
     obj.showShareActionSheet(obj2, "ConjureShareAccess");
   }, items1);
   let obj = { description: intl.string(_modDef4499.KLSEDd), hasIcons: true, children: items2 };
-  const TableRowGroup = link(7113).TableRowGroup;
+  const TableRowGroup = link(7114).TableRowGroup;
   intl = link(1114).intl;
   let obj2 = { icon: closure_5(TableRowIcon, obj3), label: intl2.string(link(1114).t.WqhZss), subLabel: link, subLabelLineClamp: 1, disabled, onPress: callback };
-  const TableRow = link(7022).TableRow;
-  obj3 = { IconComponent: link(6130).LinkIcon };
-  TableRowIcon = link(7034).TableRowIcon;
+  const TableRow = link(7023).TableRow;
+  obj3 = { IconComponent: link(6131).LinkIcon };
+  TableRowIcon = link(7035).TableRowIcon;
   intl2 = link(1114).intl;
   items2 = [closure_5(TableRow, obj2), ];
   const obj4 = { icon: closure_5(TableRowIcon2, obj5), label: intl3.string(link(1114).t.RDE0Sc), disabled, onPress: callback1 };
-  const TableRow2 = link(7022).TableRow;
-  obj5 = { IconComponent: link(12878).ShareIcon };
-  TableRowIcon2 = link(7034).TableRowIcon;
+  const TableRow2 = link(7023).TableRow;
+  obj5 = { IconComponent: link(12952).ShareIcon };
+  TableRowIcon2 = link(7035).TableRowIcon;
   intl3 = link(1114).intl;
   items2[1] = closure_5(TableRow2, obj4);
   return closure_6(TableRowGroup, obj);

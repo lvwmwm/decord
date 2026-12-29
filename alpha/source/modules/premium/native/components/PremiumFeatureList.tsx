@@ -1,7 +1,7 @@
 // Module ID: 10450
 // Function ID: 10451
 // Name: PremiumFeatureList
-// Dependencies: [19, 17, 1071, 21, 5398, 6010, 575, 10451, 8423, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 6011, 575, 10451, 8423, 2]
 // Exports: default
 
 // Module 10450 (PremiumFeatureList)
@@ -13,7 +13,7 @@ import UploadLimitBetaBadge from "UploadLimitBetaBadge" /* 10451 */;
 import react from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
-import TextStyles from "TextStyles" /* 6010 */;
+import TextStyles from "TextStyles" /* 6011 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

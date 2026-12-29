@@ -1,16 +1,16 @@
-// Module ID: 15043
-// Function ID: 15044
+// Module ID: 15098
+// Function ID: 15099
 // Name: YouScreenNavIcon
-// Dependencies: [19, 17, 21, 15044, 575, 9034, 5398, 15045, 1114, 9365, 5534, 5925, 2]
+// Dependencies: [19, 17, 21, 15099, 575, 9034, 5398, 15100, 1114, 9365, 5534, 5926, 2]
 
-// Module 15043 (YouScreenNavIcon)
+// Module 15098 (YouScreenNavIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import mergeProps from "mergeProps" /* 5534 */;
 import ClipView from "ClipView" /* 9034 */;
-import getIconSize from "getIconSize" /* 15044 */;
-import YouScreenNavIconMeasurer from "YouScreenNavIconMeasurer" /* 15045 */;
+import getIconSize from "getIconSize" /* 15099 */;
+import YouScreenNavIconMeasurer from "YouScreenNavIconMeasurer" /* 15100 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -88,7 +88,7 @@ const memoResult = react.memo(function YouScreenNavIcon(arg0) {
   items2 = [tmp7, ];
   const obj8 = { style: tmp4.label, variant: "body-xs/semibold", color: "text-default", maxFontSizeMultiplier: 2, lineClamp: 1, children: label };
   tmpResult = mergeProps;
-  const Text = tmp(5925).Text;
+  const Text = tmp(5926).Text;
   const tmp14 = hasOwnProperty;
   const tmp15 = React3;
   if (label == null) {

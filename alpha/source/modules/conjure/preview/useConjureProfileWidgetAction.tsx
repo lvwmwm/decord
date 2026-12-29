@@ -1,16 +1,16 @@
-// Module ID: 19604
-// Function ID: 19605
+// Module ID: 19636
+// Function ID: 19637
 // Name: useConjureProfileWidgetAction
-// Dependencies: [19, 8029, 502, 7991, 5552, 11063, 504, 5553, 5490, 8039, 8033, 2]
+// Dependencies: [19, 8029, 502, 7992, 5552, 11063, 504, 5553, 5490, 8039, 8033, 2]
 // Exports: default
 
-// Module 19604 (useConjureProfileWidgetAction)
+// Module 19636 (useConjureProfileWidgetAction)
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
 import UserActionCreators from "UserActionCreators" /* 8039 */;
 import react from "react" /* 19 */;
 import UserProfileStore from "UserProfileStore" /* 8029 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7991 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7992 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import size from "module_2" /* 2 */;
 

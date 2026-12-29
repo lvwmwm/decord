@@ -1,21 +1,21 @@
-// Module ID: 18704
-// Function ID: 18705
+// Module ID: 18718
+// Function ID: 18719
 // Name: register
-// Dependencies: [5, 15718, 502, 1071, 1096, 2178, 1259, 5772, 1267, 6079, 6159, 572, 18705, 18706, 18707, 2]
+// Dependencies: [5, 15770, 502, 1071, 1096, 2178, 1259, 5773, 1267, 6080, 6160, 572, 18719, 18720, 18721, 2]
 // Exports: default, registerPhone, scorePassword
 
-// Module 18704 (register)
+// Module 18718 (register)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import _modDef2178 from "module_2178" /* 2178 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5772 */;
-import APIErrorDefault from "APIError" /* 6079 */;
-import SharedCaptchaUtils from "SharedCaptchaUtils" /* 6159 */;
-import trackAgeGateSubmittedDefault from "trackAgeGateSubmitted" /* 18705 */;
-import AgeGateActionCreatorsAll from "AgeGateActionCreators" /* 18707 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5773 */;
+import APIErrorDefault from "APIError" /* 6080 */;
+import SharedCaptchaUtils from "SharedCaptchaUtils" /* 6160 */;
+import trackAgeGateSubmittedDefault from "trackAgeGateSubmitted" /* 18719 */;
+import AgeGateActionCreatorsAll from "AgeGateActionCreators" /* 18721 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ParentalConsentStore from "ParentalConsentStore" /* 15718 */;
+import ParentalConsentStore from "ParentalConsentStore" /* 15770 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
@@ -142,7 +142,7 @@ obj = function _registerPhone() {
               phone = phone.phone;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {
@@ -273,7 +273,7 @@ function registerFull(giftCodeSKUId) {
   const post = tmp4Result4.post;
   tmp9 = undefined;
   if (null != birthday) {
-    tmp9 = tmp4(18706)(birthday);
+    tmp9 = tmp4(18720)(birthday);
   }
   checked = undefined;
   if (promoEmailConsent != null) {

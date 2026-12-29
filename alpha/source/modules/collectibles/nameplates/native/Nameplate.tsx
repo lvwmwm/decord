@@ -1,12 +1,12 @@
 // Module ID: 9039
 // Function ID: 9040
 // Name: Nameplate
-// Dependencies: [19, 5399, 21, 5398, 504, 6214, 1662, 5951, 2118, 9040, 5952, 6121, 2]
+// Dependencies: [19, 5399, 21, 5398, 504, 6215, 1662, 5952, 2118, 9040, 5953, 6122, 2]
 // Exports: default
 
 // Module 9039 (Nameplate)
 import _mod1662 from "module_1662" /* 1662 */;
-import timing_timing from "timing/timing" /* 5951 */;
+import timing_timing from "timing/timing" /* 5952 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import Fragment from "Fragment" /* 21 */;
@@ -68,7 +68,7 @@ function NameplateInner(isFocused) {
   const tmp4 = closure_7(flag3, isPressed, flag, flag2, flag5);
   const tmp5 = sharedValue;
   let num = 1;
-  const tmp6 = sharedValue(6214)();
+  const tmp6 = sharedValue(6215)();
   const useSharedValue = flag6(1662).useSharedValue;
   flag6(1662);
   if (flag6) {
@@ -131,7 +131,7 @@ function NameplateInner(isFocused) {
     let num2 = 0;
     const obj3 = { style: tmp4.gradient, start: point, end: { x: 1, y: 0 }, colors: items5 };
     const tmp18 = closure_5;
-    const tmp5Result = tmp5(5952);
+    const tmp5Result = tmp5(5953);
     if (flag4) {
       num2 = -2;
     }
@@ -142,7 +142,7 @@ function NameplateInner(isFocused) {
   }
   items6 = [tmp18Result, ];
   const obj4 = { source: { uri: str }, style: tmp4.img, accessibilityRole: "image", enableAnimation: tmp15 };
-  items6[1] = closure_5(tmp5(6121), obj4);
+  items6[1] = closure_5(tmp5(6122), obj4);
   return tmp16(View, obj2);
 }
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);

@@ -1,12 +1,12 @@
-// Module ID: 12361
-// Function ID: 12362
+// Module ID: 12437
+// Function ID: 12438
 // Name: useConjureProjectLinkEmbeds
-// Dependencies: [32, 19, 5399, 2174, 5250, 5311, 5262, 5330, 1392, 5552, 12362, 6027, 6048, 504, 5790, 1456, 12363, 12366, 12368, 12369, 2]
+// Dependencies: [32, 19, 5399, 2174, 5250, 5311, 5262, 5330, 1392, 5552, 12438, 6028, 6049, 504, 5791, 1456, 12439, 12442, 12444, 12445, 2]
 // Exports: default
 
-// Module 12361 (useConjureProjectLinkEmbeds)
-import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12363 */;
-import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12366 */;
+// Module 12437 (useConjureProjectLinkEmbeds)
+import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12439 */;
+import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12442 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -17,7 +17,7 @@ import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12362 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12438 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -138,8 +138,8 @@ export default function useConjureProjectLinkEmbeds(channelId) {
     let applicationId;
     let ticket;
     if (null != stateFromStores) {
-      const tmp18 = hasConjureGuild;
-      if (tmp18) {
+      const tmp22 = hasConjureGuild;
+      if (tmp22) {
         const iter = memo1[Symbol.iterator]();
         const nextResult = iter.next();
         while (iter !== undefined) {
@@ -153,13 +153,19 @@ export default function useConjureProjectLinkEmbeds(channelId) {
           if (conjureProjectLinkCard != null) {
             type = conjureProjectLinkCard.type;
           }
-          let tmp14 = "ready" === type;
-          if (tmp14) {
-            tmp14 = null == tmp12.creator;
-          }
-          if (tmp14) {
-            let tmp9Result = tmp9(12368);
-            let messageAuthor = tmp9Result.requestMessageAuthor(tmp12.ownerId);
+          if ("ready" === type) {
+            if (null == tmp12.creator) {
+              let tmp9Result = tmp9(12444);
+              let messageAuthor = tmp9Result.requestMessageAuthor(tmp12.ownerId);
+            }
+            let tmp18 = null != tmp12.originalOwnerId;
+            if (tmp18) {
+              tmp18 = null == tmp12.originalCreator;
+            }
+            if (tmp18) {
+              let tmp9Result2 = tmp9(12444);
+              let messageAuthor1 = tmp9Result2.requestMessageAuthor(tmp12.originalOwnerId);
+            }
           }
           continue;
         }

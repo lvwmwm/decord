@@ -1,7 +1,7 @@
 // Module ID: 9756
 // Function ID: 9757
 // Name: VirtualCurrencyActionCreators
-// Dependencies: [5, 1071, 572, 1289, 6078, 2]
+// Dependencies: [5, 1071, 572, 1289, 6079, 2]
 // Exports: dispatchVirtualCurrencyRedeemSuccess, fetchVirtualCurrencyBalance, fetchVirtualCurrencyTotalRedeemed, setBalancePillOverlay
 
 // Module 9756 (VirtualCurrencyActionCreators)

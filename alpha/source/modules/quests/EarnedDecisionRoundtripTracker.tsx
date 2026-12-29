@@ -1,14 +1,14 @@
 // Module ID: 10065
 // Function ID: 10066
 // Name: EarnedDecisionRoundtripTracker
-// Dependencies: [5739, 1071, 6235, 1259, 9955, 10043, 2]
+// Dependencies: [5740, 1071, 6236, 1259, 9955, 10043, 2]
 
 // Module 10065 (EarnedDecisionRoundtripTracker)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import NetStats from "NetStats" /* 6235 */;
+import NetStats from "NetStats" /* 6236 */;
 import getDeviceMetadataDefault from "getDeviceMetadata" /* 9955 */;
-import NetworkStore from "NetworkStore" /* 5739 */;
+import NetworkStore from "NetworkStore" /* 5740 */;
 import size from "module_2" /* 2 */;
 
 function trackRoundtrip(apiResponseTimestamp) {

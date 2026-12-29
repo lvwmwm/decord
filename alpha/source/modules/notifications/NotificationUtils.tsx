@@ -1,17 +1,17 @@
-// Module ID: 11436
-// Function ID: 11437
+// Module ID: 11435
+// Function ID: 11436
 // Name: notifications/NotificationUtils
-// Dependencies: [6265, 1071, 1081, 1114, 11, 1410, 5333, 504, 2]
+// Dependencies: [6266, 1071, 1081, 1114, 11, 1410, 5333, 504, 2]
 // Exports: filterOverrides, getMuteTimeOptions, useShouldUseNewNotificationSystem
 
-// Module 11436 (notifications/NotificationUtils)
+// Module 11435 (notifications/NotificationUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl7 from "intl" /* 1114 */;
 import FlagUtilsAll from "FlagUtils" /* 1410 */;
 import MuteTimers from "MuteTimers" /* 5333 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import size from "module_2" /* 2 */;
 

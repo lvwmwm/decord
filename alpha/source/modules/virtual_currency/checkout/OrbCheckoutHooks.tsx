@@ -1,15 +1,15 @@
-// Module ID: 15285
-// Function ID: 15286
+// Module ID: 15339
+// Function ID: 15340
 // Name: OrbCheckoutHooks
-// Dependencies: [19, 1392, 6794, 504, 2183, 7924, 10040, 12292, 8536, 5214, 9758, 2]
+// Dependencies: [19, 1392, 6795, 504, 2183, 7925, 10040, 12370, 8536, 5214, 9758, 2]
 // Exports: useOrbCheckoutRedemption, useOrbProductContext
 
-// Module 15285 (OrbCheckoutHooks)
+// Module 15339 (OrbCheckoutHooks)
 import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8536 */;
 import useRedeemVirtualCurrency from "useRedeemVirtualCurrency" /* 9758 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import SKUStore from "SKUStore" /* 6794 */;
+import SKUStore from "SKUStore" /* 6795 */;
 import size from "module_2" /* 2 */;
 
 let c3;

@@ -1,16 +1,16 @@
-// Module ID: 15178
-// Function ID: 15179
+// Module ID: 15232
+// Function ID: 15233
 // Name: ShareFooterLayout
-// Dependencies: [19, 17, 21, 5398, 575, 7518, 1662, 5936, 5942, 5925, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 7519, 1662, 5937, 5943, 5926, 2]
 // Exports: default
 
-// Module 15178 (ShareFooterLayout)
+// Module 15232 (ShareFooterLayout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import spring_spring from "spring/spring" /* 5936 */;
-import springPresets from "springPresets" /* 5942 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7518 */;
+import spring_spring from "spring/spring" /* 5937 */;
+import springPresets from "springPresets" /* 5943 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7519 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -25,7 +25,7 @@ let obj4;
 let tmp2;
 let tmp5;
 const _modDef1662 = tmp2(1662);
-const Text_Text = tmp5(5925);
+const Text_Text = tmp5(5926);
 let View = react_native.View;
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: metroRequire } = Fragment);
 let createStyles = createStyles_mod;

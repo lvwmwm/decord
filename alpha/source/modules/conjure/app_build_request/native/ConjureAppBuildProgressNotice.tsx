@@ -1,13 +1,13 @@
-// Module ID: 19831
-// Function ID: 19832
+// Module ID: 19868
+// Function ID: 19869
 // Name: ConjureAppBuildProgressNotice
-// Dependencies: [19, 17, 21, 5398, 575, 19657, 8273, 5925, 8276, 7106, 1114, 4499, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 19689, 8273, 5926, 8276, 7107, 1114, 4499, 2]
 // Exports: default
 
-// Module 19831 (ConjureAppBuildProgressNotice)
+// Module 19868 (ConjureAppBuildProgressNotice)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureAppBuildProgress2 from "conjureAppBuildProgress" /* 19657 */;
+import conjureAppBuildProgress2 from "conjureAppBuildProgress" /* 19689 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -31,13 +31,13 @@ export default function ConjureAppBuildProgressNotice(projectId) {
   let items;
   projectId = projectId.projectId;
   const tmp = closure_7();
-  let obj = projectId(19657);
+  let obj = projectId(19689);
   const conjureAppBuildProgress = obj.useConjureAppBuildProgress(projectId);
   if (null == conjureAppBuildProgress) {
     return null;
   } else {
     let tmp6;
-    const tmp2Result = projectId(19657);
+    const tmp2Result = projectId(19689);
     const result = tmp2Result.formatConjureAppBuildProgress(conjureAppBuildProgress);
     if ("publish_failed" === conjureAppBuildProgress.phase) {
       const obj2 = { type: "warning", role: "alert", message: result };
@@ -46,11 +46,11 @@ export default function ConjureAppBuildProgressNotice(projectId) {
       const obj3 = { style: tmp.pill, accessibilityLiveRegion: "polite", children: items };
       items = [closure_5(closure_3, { size: "small" }), , ];
       const obj4 = { variant: "body-sm/medium", color: "text-default", style: tmp.label, children: result };
-      items[1] = closure_5(projectId(5925).Text, obj4);
+      items[1] = closure_5(projectId(5926).Text, obj4);
       const obj5 = {
         variant: "tertiary",
         size: "sm",
-        icon: closure_5(projectId(7106).XSmallIcon, { size: "sm" }),
+        icon: closure_5(projectId(7107).XSmallIcon, { size: "sm" }),
         accessibilityLabel: intl.string(_modDef4499.KQUuAZ),
         onPress() {
               const obj = conjureAppBuildProgress2;

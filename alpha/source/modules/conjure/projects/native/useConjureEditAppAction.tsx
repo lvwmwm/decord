@@ -1,13 +1,13 @@
-// Module ID: 15170
-// Function ID: 15171
+// Module ID: 15224
+// Function ID: 15225
 // Name: useConjureEditAppAction
-// Dependencies: [19, 14055, 11270, 1114, 4499, 2]
+// Dependencies: [19, 14123, 11269, 1114, 4499, 2]
 // Exports: default
 
-// Module 15170 (useConjureEditAppAction)
+// Module 15224 (useConjureEditAppAction)
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11270 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11269 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ export default function useConjureEditAppAction(entryPoint) {
   let onEdit;
   const merged = Object.assign(entryPoint, Object.assign({ entryPoint: 0, onBeforeOpen: 0, shouldFetch: 0 }));
   let obj = { shouldFetch: flag };
-  let tmp2 = onBeforeOpen(14055);
+  let tmp2 = onBeforeOpen(14123);
   const merged1 = Object.assign(merged);
   const tmp2Result = tmp2(obj);
   dependencyMap = tmp2Result;

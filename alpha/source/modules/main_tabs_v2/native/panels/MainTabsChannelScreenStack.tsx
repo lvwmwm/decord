@@ -1,9 +1,9 @@
-// Module ID: 19444
-// Function ID: 19445
+// Module ID: 19467
+// Function ID: 19468
 // Name: MainTabsChannelScreenStack
-// Dependencies: [32, 19, 17, 19445, 9287, 1071, 5256, 1082, 21, 5398, 1662, 1715, 19446, 19448, 5934, 6214, 5547, 5549, 19449, 5431, 5876, 19450, 12351, 19451, 1510, 18753, 5991, 12151, 7189, 5539, 18750, 20078, 6066, 18752, 572, 5992, 2]
+// Dependencies: [32, 19, 17, 19468, 9287, 1071, 5256, 1082, 21, 5398, 1662, 1715, 19469, 19471, 5935, 6215, 5547, 5549, 19472, 5431, 5877, 19473, 12429, 19474, 1510, 18767, 5992, 12150, 7190, 5539, 18764, 20103, 6067, 18766, 572, 5993, 2]
 
-// Module 19444 (MainTabsChannelScreenStack)
+// Module 19467 (MainTabsChannelScreenStack)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants2 from "Constants" /* 1082 */;
 import Link from "Link" /* 1510 */;
@@ -12,19 +12,19 @@ import ChannelConstants from "ChannelConstants" /* 5256 */;
 import native from "native" /* 5431 */;
 import useChatLayoutDefault from "useChatLayout" /* 5547 */;
 import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5549 */;
-import ChatInputUtils from "ChatInputUtils" /* 5991 */;
-import useThemeDefault from "useTheme" /* 6214 */;
+import ChatInputUtils from "ChatInputUtils" /* 5992 */;
+import useThemeDefault from "useTheme" /* 6215 */;
 import react_native from "react-native" /* 9287 */;
-import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 12151 */;
-import reactDefault from "react" /* 12351 */;
-import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18750 */;
-import MainTabsBackgroundChat from "MainTabsBackgroundChat" /* 18752 */;
-import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18753 */;
-import VisibleChannelScreenStore from "VisibleChannelScreenStore" /* 19445 */;
-import navigationTTIEnabled from "navigationTTIEnabled" /* 19446 */;
-import HideCoveredChannelsExperimentDefault from "HideCoveredChannelsExperiment" /* 19448 */;
-import useMainTabsChannelScreenStyles from "useMainTabsChannelScreenStyles" /* 19449 */;
-import StandaloneChannelScreenDefault from "StandaloneChannelScreen" /* 19451 */;
+import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 12150 */;
+import reactDefault from "react" /* 12429 */;
+import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18764 */;
+import MainTabsBackgroundChat from "MainTabsBackgroundChat" /* 18766 */;
+import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18767 */;
+import VisibleChannelScreenStore from "VisibleChannelScreenStore" /* 19468 */;
+import navigationTTIEnabled from "navigationTTIEnabled" /* 19469 */;
+import HideCoveredChannelsExperimentDefault from "HideCoveredChannelsExperiment" /* 19471 */;
+import useMainTabsChannelScreenStyles from "useMainTabsChannelScreenStyles" /* 19472 */;
+import StandaloneChannelScreenDefault from "StandaloneChannelScreen" /* 19474 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
@@ -50,11 +50,11 @@ let tmp5;
 let tmp6;
 let unpackModuleId;
 const _mod1715 = tmp4(1715);
-const react2 = tmp6(5876);
-const LegacyBaseButton = tmp5(7189);
-const MainTabsNavigatorPanelContext = tmp5(12151);
-const ChannelScreenFrameContainer = tmp5(19450);
-const ChannelScreenFrameContainerDefault = tmp(19450);
+const react2 = tmp6(5877);
+const LegacyBaseButton = tmp5(7190);
+const MainTabsNavigatorPanelContext = tmp5(12150);
+const ChannelScreenFrameContainer = tmp5(19473);
+const ChannelScreenFrameContainerDefault = tmp(19473);
 function EnabledChannelScreenNavigationTTIVisibility(children) {
   let alwaysVisible;
   let highestFullyRenderedScreenIndex;
@@ -201,7 +201,7 @@ function useIsCompletelyCovered(index, highestFullyRenderedScreenIndex, translat
   MainTabsChannelScreenStackTsx4.__workletHash = 15152975546238;
   MainTabsChannelScreenStackTsx4.__initData = tmp5;
   const animatedReaction = obj2.useAnimatedReaction(MainTabsChannelScreenStackTsx3, MainTabsChannelScreenStackTsx4);
-  const tmp2Result = tmp2(5934);
+  const tmp2Result = tmp2(5935);
   const unmountEffect = tmp2Result.useUnmountEffect(() => {
     let tmp;
     let tmp2;

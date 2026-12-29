@@ -1,18 +1,18 @@
-// Module ID: 20826
-// Function ID: 20827
+// Module ID: 20849
+// Function ID: 20850
 // Name: NotificationReactivationActionSheet
-// Dependencies: [19, 13843, 1071, 21, 5398, 575, 1259, 13844, 5834, 11008, 6121, 20827, 1114, 6257, 5939, 2]
+// Dependencies: [19, 13911, 1071, 21, 5398, 575, 1259, 13912, 5835, 11008, 6122, 20850, 1114, 6258, 5940, 2]
 // Exports: default
 
-// Module 20826 (NotificationReactivationActionSheet)
+// Module 20849 (NotificationReactivationActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13843 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13844 */;
-import AssetRegistryDefault from "AssetRegistry" /* 20827 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13911 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13912 */;
+import AssetRegistryDefault from "AssetRegistry" /* 20850 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -65,13 +65,13 @@ export default function NotificationReactivationActionSheet(location) {
   intl = _location(1114).intl;
   intl2 = _location(1114).intl;
   obj3 = { style: tmp.buttons, children: items2 };
-  ButtonGroup = _location(6257).ButtonGroup;
+  ButtonGroup = _location(6258).ButtonGroup;
   const obj4 = { text: intl3.string(_location(1114).t.a4bgO0), onPress: callback };
-  const Button = _location(5939).Button;
+  const Button = _location(5940).Button;
   intl3 = _location(1114).intl;
   items2 = [closure_6(Button, obj4), ];
   const obj5 = { text: intl4.string(_location(1114).t["/L3kom"]), onPress: callback1, variant: "secondary" };
-  const Button2 = _location(5939).Button;
+  const Button2 = _location(5940).Button;
   intl4 = _location(1114).intl;
   items2[1] = closure_6(Button2, obj5);
   return closure_6(PromoSheet, obj);

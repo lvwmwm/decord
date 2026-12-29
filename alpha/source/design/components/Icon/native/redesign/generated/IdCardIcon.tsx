@@ -1,13 +1,13 @@
 // Module ID: 8255
 // Function ID: 8256
 // Name: IdCardIcon
-// Dependencies: [19, 21, 575, 6120, 8256, 2]
+// Dependencies: [19, 21, 575, 6121, 8256, 2]
 // Exports: IdCardIcon
 
 // Module 8255 (IdCardIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6120 */;
+import BaseIconImage2 from "BaseIconImage" /* 6121 */;
 import AssetRegistry from "AssetRegistry" /* 8256 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

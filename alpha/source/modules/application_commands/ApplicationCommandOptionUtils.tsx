@@ -1,14 +1,14 @@
 // Module ID: 11210
 // Function ID: 11211
 // Name: ApplicationCommandOptionUtils
-// Dependencies: [6895, 38, 11211, 5972, 2126, 2]
+// Dependencies: [6896, 38, 11211, 5973, 2126, 2]
 // Exports: filterEmpty, getBoolean, getChannelId, getInitialValuesFromInteractionOptions, getOptionalBoolean, getOptionalChannelId, getOptionalRoleId, getOptionalString, getOptionalUserId, getRoleId, getUserId, normalizeNumericString
 
 // Module 11210 (ApplicationCommandOptionUtils)
 import _modDef38 from "module_38" /* 38 */;
 import Server from "Server" /* 2126 */;
-import RegexUtilsDefault from "RegexUtils" /* 5972 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6895 */;
+import RegexUtilsDefault from "RegexUtils" /* 5973 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6896 */;
 import numberParts from "numberParts" /* 11211 */;
 import size from "module_2" /* 2 */;
 

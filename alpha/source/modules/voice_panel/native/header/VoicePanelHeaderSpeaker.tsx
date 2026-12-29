@@ -1,27 +1,27 @@
-// Module ID: 20504
-// Function ID: 20505
+// Module ID: 20527
+// Function ID: 20528
 // Name: VoicePanelHeaderSpeaker
-// Dependencies: [109, 19, 17, 20505, 5588, 5618, 20506, 5250, 5589, 1071, 21, 20507, 20489, 9502, 14869, 14805, 563, 15089, 14914, 19273, 1383, 9509, 5619, 1114, 9506, 9508, 20511, 15088, 7931, 5234, 6876, 20454, 15943, 2]
+// Dependencies: [109, 19, 17, 20528, 5589, 5619, 20529, 5250, 5590, 1071, 21, 20530, 20512, 9502, 14928, 14864, 563, 15144, 14973, 19296, 1383, 9509, 5620, 1114, 9506, 9508, 20534, 15143, 7932, 5234, 6877, 20478, 15995, 2]
 
-// Module 20504 (VoicePanelHeaderSpeaker)
+// Module 20527 (VoicePanelHeaderSpeaker)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
-import NativeViewDefault from "NativeView" /* 6876 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7931 */;
-import getConsoleIconDefault from "getConsoleIcon" /* 15089 */;
-import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20454 */;
-import ConsoleVoiceUpsellStore from "ConsoleVoiceUpsellStore" /* 20505 */;
-import useSpeakerTooltipsDefault from "useSpeakerTooltips" /* 20507 */;
+import NativeViewDefault from "NativeView" /* 6877 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7932 */;
+import getConsoleIconDefault from "getConsoleIcon" /* 15144 */;
+import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20478 */;
+import ConsoleVoiceUpsellStore from "ConsoleVoiceUpsellStore" /* 20528 */;
+import useSpeakerTooltipsDefault from "useSpeakerTooltips" /* 20530 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react_mod from "react" /* 19 */;
-import GameConsoleStore from "GameConsoleStore" /* 5588 */;
-import AudioRouteStore from "AudioRouteStore" /* 5618 */;
-import AudioRouteSwitchingStore from "AudioRouteSwitchingStore" /* 20506 */;
+import GameConsoleStore from "GameConsoleStore" /* 5589 */;
+import AudioRouteStore from "AudioRouteStore" /* 5619 */;
+import AudioRouteSwitchingStore from "AudioRouteSwitchingStore" /* 20529 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import SessionsStore from "SessionsStore" /* 5589 */;
+import SessionsStore from "SessionsStore" /* 5590 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

@@ -1,11 +1,11 @@
 // Module ID: 10269
 // Function ID: 10270
 // Name: ScheduleMessageSpotIllustration
-// Dependencies: [19, 21, 10270, 10271, 10272, 7122, 6121, 2]
+// Dependencies: [19, 21, 10270, 10271, 10272, 7123, 6122, 2]
 
 // Module 10269 (ScheduleMessageSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7122 */;
+import react_native from "react-native" /* 7123 */;
 import _modDef10270 from "module_10270" /* 10270 */;
 import _modDef10271 from "module_10271" /* 10271 */;
 import _modDef10272 from "module_10272" /* 10272 */;

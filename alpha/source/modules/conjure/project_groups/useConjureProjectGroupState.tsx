@@ -1,15 +1,15 @@
-// Module ID: 15058
-// Function ID: 15059
+// Module ID: 15113
+// Function ID: 15114
 // Name: useConjureProjectGroupState
-// Dependencies: [32, 19, 15059, 504, 15061, 15062, 2]
+// Dependencies: [32, 19, 15114, 504, 15116, 15117, 2]
 // Exports: useConjureProjectGroupActivity, useConjureProjectGroupCollapsed
 
-// Module 15058 (useConjureProjectGroupState)
-import conjureRailActivity2 from "conjureRailActivity" /* 15061 */;
-import ConjureProjectGroupsActionCreators from "ConjureProjectGroupsActionCreators" /* 15062 */;
+// Module 15113 (useConjureProjectGroupState)
+import conjureRailActivity2 from "conjureRailActivity" /* 15116 */;
+import ConjureProjectGroupsActionCreators from "ConjureProjectGroupsActionCreators" /* 15117 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureProjectGroupsCollapseStore from "ConjureProjectGroupsCollapseStore" /* 15059 */;
+import ConjureProjectGroupsCollapseStore from "ConjureProjectGroupsCollapseStore" /* 15114 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

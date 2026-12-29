@@ -1,14 +1,14 @@
-// Module ID: 21329
-// Function ID: 21330
+// Module ID: 21351
+// Function ID: 21352
 // Name: FormTrialIntervalPicker
-// Dependencies: [19, 21, 7022, 1114, 17860, 5834, 9375, 2128, 2]
+// Dependencies: [19, 21, 7023, 1114, 17874, 5835, 9375, 2128, 2]
 // Exports: default
 
-// Module 21329 (FormTrialIntervalPicker)
+// Module 21351 (FormTrialIntervalPicker)
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -62,15 +62,15 @@ export default function FormTrialIntervalPicker(interval) {
     },
     disabled
   };
-  const TableRow = interval(7022).TableRow;
+  const TableRow = interval(7023).TableRow;
   intl = interval(1114).intl;
   intl2 = interval(1114).intl;
-  TrailingText = interval(7022).TableRow.TrailingText;
+  TrailingText = interval(7023).TableRow.TrailingText;
   if (null == interval) {
     const intl3 = tmp2(1114).intl;
     stringResult = intl3.string(tmp2(1114).t.WZG1BU);
   } else {
-    const tmp2Result = tmp2(17860);
+    const tmp2Result = tmp2(17874);
     stringResult = tmp2Result.formatPlanIntervalDuration(interval);
   }
   return tmp(TableRow, obj);

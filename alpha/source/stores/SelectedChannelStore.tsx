@@ -1,7 +1,7 @@
 // Module ID: 5302
 // Function ID: 5303
 // Name: SelectedChannelStore
-// Dependencies: [5303, 5253, 502, 5250, 5329, 5262, 2140, 5330, 5767, 1071, 5256, 510, 12, 1258, 1083, 5543, 1100, 15582, 504, 572, 2]
+// Dependencies: [5303, 5253, 502, 5250, 5329, 5262, 2140, 5330, 5768, 1071, 5256, 510, 12, 1258, 1083, 5543, 1100, 15634, 504, 572, 2]
 // Exports: findFirstVoiceChannelId, handleConnectionOpen
 
 // Module 5302 (SelectedChannelStore)
@@ -14,7 +14,7 @@ import router_utils from "router_utils" /* 1100 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
-import isAccessibleNonStaticChannelPathDefault from "isAccessibleNonStaticChannelPath" /* 15582 */;
+import isAccessibleNonStaticChannelPathDefault from "isAccessibleNonStaticChannelPath" /* 15634 */;
 import GatedChannelStore from "GatedChannelStore" /* 5303 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -23,7 +23,7 @@ import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

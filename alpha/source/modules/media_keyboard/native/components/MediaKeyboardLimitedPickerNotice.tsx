@@ -1,14 +1,14 @@
-// Module ID: 11943
-// Function ID: 11944
+// Module ID: 11942
+// Function ID: 11943
 // Name: MediaKeyboardLimitedPickerNotice
-// Dependencies: [19, 17, 21, 5398, 5925, 1114, 5939, 2]
+// Dependencies: [19, 17, 21, 5398, 5926, 1114, 5940, 2]
 // Exports: default
 
-// Module 11943 (MediaKeyboardLimitedPickerNotice)
+// Module 11942 (MediaKeyboardLimitedPickerNotice)
 import react_native from "react-native" /* 17 */;
 import intl3 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

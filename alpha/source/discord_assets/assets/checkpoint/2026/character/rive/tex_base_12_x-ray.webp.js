@@ -1,8 +1,8 @@
-// Module ID: 13197
-// Function ID: 13198
+// Module ID: 13269
+// Function ID: 13270
 // Dependencies: [2]
 
-// Module 13197
+// Module 13269
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_base_12_x-ray.webp.js");

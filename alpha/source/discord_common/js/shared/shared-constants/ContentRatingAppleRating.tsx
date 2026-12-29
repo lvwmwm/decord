@@ -1,9 +1,9 @@
-// Module ID: 7011
-// Function ID: 7012
+// Module ID: 7012
+// Function ID: 7013
 // Name: ContentRatingAppleRating
 // Dependencies: [2]
 
-// Module 7011 (ContentRatingAppleRating)
+// Module 7012 (ContentRatingAppleRating)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set([1, 2, 3, 4, 5, 6, 7]), IS_ADULT_ONLY: new Set([]) };

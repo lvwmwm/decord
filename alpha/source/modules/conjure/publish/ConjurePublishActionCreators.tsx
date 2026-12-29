@@ -1,22 +1,22 @@
 // Module ID: 11057
 // Function ID: 11058
 // Name: ConjurePublishActionCreators
-// Dependencies: [5, 7987, 5579, 1392, 5552, 7999, 1071, 8058, 1289, 7986, 572, 8039, 5490, 11058, 5553, 8022, 8019, 11059, 8070, 8020, 2]
+// Dependencies: [5, 7988, 5579, 1392, 5552, 8000, 1071, 8058, 1289, 7987, 572, 8039, 5490, 11058, 5553, 8023, 8020, 11059, 8070, 8021, 2]
 // Exports: refreshPreviewApplication, refreshPublishedProject, trackPublishFailed, unpublishLiveApp
 
 // Module 11057 (ConjurePublishActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
-import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 8019 */;
-import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 8020 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7987 */;
+import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 8020 */;
+import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 8021 */;
 import ConjureAnalytics from "ConjureAnalytics" /* 8058 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7987 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7988 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
 import size from "module_2" /* 2 */;
 
 let also_remove_preview_bot, closure_4, delete_channels;
@@ -64,7 +64,7 @@ let obj = function _unpublishProject() {
               ({ guildId: c1, alsoRemovePreviewBot: c2, deleteChannels: c3 } = closure_1);
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c6) {
             if (arg0 === 1) {
@@ -281,7 +281,7 @@ obj = function _refreshPublishedProject() {
               someResult1 = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {

@@ -1,12 +1,12 @@
-// Module ID: 16492
-// Function ID: 16493
+// Module ID: 16543
+// Function ID: 16544
 // Name: BitRateStore
-// Dependencies: [5602, 504, 572, 2]
+// Dependencies: [5603, 504, 572, 2]
 
-// Module 16492 (BitRateStore)
+// Module 16543 (BitRateStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Constants from "Constants" /* 5602 */;
+import Constants from "Constants" /* 5603 */;
 import size from "module_2" /* 2 */;
 
 let bitrate = Constants.DEFAULT_VOICE_BITRATE;

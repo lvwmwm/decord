@@ -1,26 +1,26 @@
-// Module ID: 13374
-// Function ID: 13375
+// Module ID: 13446
+// Function ID: 13447
 // Name: CheckpointVoiceStatsScreen
-// Dependencies: [19, 17, 13115, 6338, 21, 5398, 575, 13358, 1503, 504, 6709, 1114, 3715, 13352, 13375, 13376, 13348, 13140, 13350, 13377, 13378, 13380, 2]
+// Dependencies: [19, 17, 13187, 6339, 21, 5398, 575, 13430, 1503, 504, 6710, 1114, 3715, 13424, 13447, 13448, 13420, 13212, 13422, 13449, 13450, 13452, 2]
 // Exports: default
 
-// Module 13374 (CheckpointVoiceStatsScreen)
+// Module 13446 (CheckpointVoiceStatsScreen)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import _modDef3715 from "module_3715" /* 3715 */;
-import CheckpointConstants from "CheckpointConstants" /* 6338 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6709 */;
-import CheckpointScreenDefault from "CheckpointScreen" /* 13348 */;
-import CheckpointTextDefault from "CheckpointText" /* 13350 */;
-import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 13352 */;
-import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 13358 */;
-import _modDef13375 from "module_13375" /* 13375 */;
-import _modDef13376 from "module_13376" /* 13376 */;
-import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 13378 */;
-import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 13380 */;
+import CheckpointConstants from "CheckpointConstants" /* 6339 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6710 */;
+import CheckpointScreenDefault from "CheckpointScreen" /* 13420 */;
+import CheckpointTextDefault from "CheckpointText" /* 13422 */;
+import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 13424 */;
+import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 13430 */;
+import _modDef13447 from "module_13447" /* 13447 */;
+import _modDef13448 from "module_13448" /* 13448 */;
+import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 13450 */;
+import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 13452 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CheckpointStore from "CheckpointStore" /* 13115 */;
+import CheckpointStore from "CheckpointStore" /* 13187 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -106,8 +106,8 @@ export default function CheckpointVoiceStatsScreen() {
     return obj.formatCheckpointPeakHour(stateFromStores1);
   }, items2);
   let prop;
-  const getCheckpointTopPercent = stateFromStores1(6709).getCheckpointTopPercent;
-  stateFromStores1(6709);
+  const getCheckpointTopPercent = stateFromStores1(6710).getCheckpointTopPercent;
+  stateFromStores1(6710);
   if (stateFromStores != null) {
     prop = stateFromStores.totalVoiceMinutesPercentile;
   }
@@ -128,7 +128,7 @@ export default function CheckpointVoiceStatsScreen() {
       formatToPlainStringResult = intl2.formatToPlainString(tmp2(3715)["5vpcvA"], obj3);
     }
   }
-  const obj4 = { animatedUri: _modDef13375, staticUri: _modDef13376, style: items3 };
+  const obj4 = { animatedUri: _modDef13447, staticUri: _modDef13448, style: items3 };
   items3 = [tmp.image, ];
   let tmp17 = wideText;
   const tmp2Result5 = CheckpointApngPlayerDefault;
@@ -163,7 +163,7 @@ export default function CheckpointVoiceStatsScreen() {
   items7[1] = tmp26;
   items8 = [, ];
   const obj12 = { size: "xs", color: CHECKPOINT_PRIMARY };
-  items8[0] = closure_7(stateFromStores1(13140).MicrophoneIcon, obj12);
+  items8[0] = closure_7(stateFromStores1(13212).MicrophoneIcon, obj12);
   const obj13 = { isStepHeading: true, variant: "heading-sm/semibold", style: tmp.titleText, children: stringResult.toLocaleUpperCase() };
   const tmp2Result7 = CheckpointTextDefault;
   items8[1] = closure_7(tmp2Result7, obj13);
@@ -172,7 +172,7 @@ export default function CheckpointVoiceStatsScreen() {
   if (tmp15Result7) {
     const obj14 = { value: null, accessibilityLabel: null };
     ({ value: obj15.value, label: obj15.accessibilityLabel } = memo);
-    tmp15Result7 = tmp15(tmp2(13377), obj14);
+    tmp15Result7 = tmp15(tmp2(13449), obj14);
   }
   items9[1] = tmp15Result7;
   let tmp15Result8 = !tmp8;

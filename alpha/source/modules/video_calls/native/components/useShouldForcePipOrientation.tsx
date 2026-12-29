@@ -1,7 +1,7 @@
 // Module ID: 10145
 // Function ID: 10146
 // Name: useShouldForcePipOrientation
-// Dependencies: [5249, 5578, 502, 5592, 10146, 504, 10132, 2154, 9175, 2]
+// Dependencies: [5249, 5578, 502, 5593, 10146, 504, 10132, 2154, 9175, 2]
 // Exports: useShouldForcePipOrientation
 
 // Module 10145 (useShouldForcePipOrientation)
@@ -10,7 +10,7 @@ import usePipVideoOrStreamDefault from "usePipVideoOrStream" /* 10146 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallConstants from "CallConstants" /* 5592 */;
+import CallConstants from "CallConstants" /* 5593 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

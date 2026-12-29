@@ -1,14 +1,14 @@
-// Module ID: 16376
-// Function ID: 16377
+// Module ID: 16427
+// Function ID: 16428
 // Name: UserProfileWidgetOptionAddButton
-// Dependencies: [19, 17, 21, 575, 5398, 15424, 6121, 16377, 16379, 12434, 5925, 2]
+// Dependencies: [19, 17, 21, 575, 5398, 15478, 6122, 16428, 16430, 12510, 5926, 2]
 // Exports: default
 
-// Module 16376 (UserProfileWidgetOptionAddButton)
+// Module 16427 (UserProfileWidgetOptionAddButton)
 import nativeDefault from "native" /* 575 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15424 */;
-import AddWidgetButtonConfig from "AddWidgetButtonConfig" /* 16377 */;
-import UserProfileApplicationWidgetPreviewDefault from "UserProfileApplicationWidgetPreview" /* 16379 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15478 */;
+import AddWidgetButtonConfig from "AddWidgetButtonConfig" /* 16428 */;
+import UserProfileApplicationWidgetPreviewDefault from "UserProfileApplicationWidgetPreview" /* 16430 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -26,7 +26,7 @@ let obj5;
 let obj6;
 let obj7;
 let tmp2;
-const FastImageDefault = tmp2(6121);
+const FastImageDefault = tmp2(6122);
 function PlaceholderCover(arg0) {
   let gameId;
   let items;
@@ -182,10 +182,10 @@ export default function UserProfileWidgetOptionAddButton(onPress) {
   items = [tmp9, ];
   const obj7 = { style: tmp3.overlay, children: items1 };
   const obj8 = { size: "md", color: nativeDefault.colors.TEXT_DEFAULT };
-  const CirclePlusIcon = tmp4(12434).CirclePlusIcon;
+  const CirclePlusIcon = tmp4(12510).CirclePlusIcon;
   items1 = [hasOwnProperty(CirclePlusIcon, obj8), ];
   const obj9 = { variant: "body-md/medium", color: "text-strong", children: tmp4Result.getAddWidgetTitle(widget) };
-  const Text = tmp4(5925).Text;
+  const Text = tmp4(5926).Text;
   tmp4Result = AddWidgetButtonConfig;
   items1[1] = hasOwnProperty(Text, obj9);
   items[1] = metroRequire(React3, obj7);

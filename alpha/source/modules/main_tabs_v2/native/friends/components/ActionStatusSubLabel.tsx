@@ -1,16 +1,16 @@
-// Module ID: 19354
-// Function ID: 19355
+// Module ID: 19377
+// Function ID: 19378
 // Name: ActionStatusSubLabel
-// Dependencies: [19, 21, 5398, 5407, 1662, 5925, 5946, 5951, 1715, 2]
+// Dependencies: [19, 21, 5398, 5407, 1662, 5926, 5947, 5952, 1715, 2]
 // Exports: ActionStatusSubLabel
 
-// Module 19354 (ActionStatusSubLabel)
+// Module 19377 (ActionStatusSubLabel)
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useFontScale from "useFontScale" /* 5946 */;
-import timing_timing from "timing/timing" /* 5951 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useFontScale from "useFontScale" /* 5947 */;
+import timing_timing from "timing/timing" /* 5952 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

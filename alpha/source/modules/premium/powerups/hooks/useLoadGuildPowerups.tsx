@@ -1,12 +1,12 @@
-// Module ID: 13931
-// Function ID: 13932
+// Module ID: 13999
+// Function ID: 14000
 // Name: useLoadGuildPowerups
-// Dependencies: [19, 7943, 13932, 13938, 2]
+// Dependencies: [19, 7944, 14000, 14006, 2]
 // Exports: default
 
-// Module 13931 (useLoadGuildPowerups)
-import GameServerActionCreators from "GameServerActionCreators" /* 13932 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13938 */;
+// Module 13999 (useLoadGuildPowerups)
+import GameServerActionCreators from "GameServerActionCreators" /* 14000 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 14006 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,27 +1,27 @@
-// Module ID: 17682
-// Function ID: 17683
+// Module ID: 12194
+// Function ID: 12195
 // Name: QuestHooks
-// Dependencies: [5, 19, 5835, 2174, 9934, 9899, 17683, 6271, 6167, 1082, 17685, 17714, 6274, 11374, 5543, 504, 6278, 17696, 7491, 9943, 9932, 9924, 10048, 9946, 7834, 13610, 9944, 14738, 7835, 11197, 2]
+// Dependencies: [5, 19, 5836, 2174, 9934, 9899, 12195, 6272, 6168, 1082, 12197, 12226, 6275, 11373, 5543, 504, 6279, 12204, 7492, 9943, 9932, 9924, 10048, 9946, 7835, 12230, 9944, 12231, 7836, 11197, 2]
 // Exports: useHasWatchVideoOnMobileTasks, useIsMobileQuestDockRendered, useIsMobileQuestDockVisibleToUser, useMobileActivityQuest, useMobileQuestDock, useMobileQuestDockHeight, useQuestDockHeroAsset, useQuestGameLogotypeAssetUrl
 
-// Module 17682 (QuestHooks)
+// Module 12194 (QuestHooks)
 import Constants from "Constants" /* 1082 */;
-import CaptchaConstants from "CaptchaConstants" /* 6167 */;
-import QuestTypes from "QuestTypes" /* 6274 */;
-import AdCreativeType from "AdCreativeType" /* 6278 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7835 */;
+import CaptchaConstants from "CaptchaConstants" /* 6168 */;
+import QuestTypes from "QuestTypes" /* 6275 */;
+import AdCreativeType from "AdCreativeType" /* 6279 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7836 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 9946 */;
 import AssetUtils from "AssetUtils" /* 10048 */;
-import QuestDockHooks from "QuestDockHooks" /* 17685 */;
-import useQuestForPlacement from "useQuestForPlacement" /* 17714 */;
+import QuestDockHooks from "QuestDockHooks" /* 12197 */;
+import useQuestForPlacement from "useQuestForPlacement" /* 12226 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5835 */;
+import ActionSheetStore from "ActionSheetStore" /* 5836 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import BountyStore from "BountyStore" /* 9934 */;
 import QuestStore from "QuestStore" /* 9899 */;
-import PlayableStore from "PlayableStore" /* 17683 */;
-import QuestConstants from "QuestConstants" /* 6271 */;
+import PlayableStore from "PlayableStore" /* 12195 */;
+import QuestConstants from "QuestConstants" /* 6272 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -36,7 +36,7 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
   let tmp = _require;
   const obj = require("AdCreativeUtils");
   const questDockQuest = obj.getQuestDockQuest(mobileQuestDock);
-  const tmp4 = questDockAdCreativeId(7491)();
+  const tmp4 = questDockAdCreativeId(7492)();
   const items = [QuestStore];
   let userStatus1;
   const obj2 = require("get initialized");
@@ -48,7 +48,7 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
   let isDismissedResult = null != userStatus1;
   if (isDismissedResult) {
     const tmpResult = tmp(9943);
-    isDismissedResult = tmpResult.isDismissed(questDockQuest.userStatus, tmp(6274).QuestContent.QUEST_BAR_MOBILE);
+    isDismissedResult = tmpResult.isDismissed(questDockQuest.userStatus, tmp(6275).QuestContent.QUEST_BAR_MOBILE);
   }
   let claimedAt;
   if (questDockQuest != null) {
@@ -61,7 +61,7 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
   const isQuestExpired = tmpResult7.useIsQuestExpired(questDockQuest);
   const tmpResult8 = tmp(9924);
   let isEligibleForQuests = tmpResult8.getIsEligibleForQuests();
-  const tmpResult9 = tmp(17696);
+  const tmpResult9 = tmp(12204);
   questDockAdCreativeId = tmpResult9.getQuestDockAdCreativeId(mobileQuestDock);
   const items1 = [tmp5];
   const items2 = [questDockAdCreativeId];
@@ -93,9 +93,9 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
     }
     return isPlayableCompletedResult;
   }, items6);
-  if (tmp(6278).AdCreativeType.NO_FILL === type) {
+  if (tmp(6279).AdCreativeType.NO_FILL === type) {
     return false;
-  } else if (tmp(6278).AdCreativeType.BOUNTY === type) {
+  } else if (tmp(6279).AdCreativeType.BOUNTY === type) {
     if (isEligibleForQuests) {
       isEligibleForQuests = !stateFromStores1;
     }
@@ -106,9 +106,9 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
       isEligibleForQuests = !tmp4;
     }
     return isEligibleForQuests;
-  } else if (tmp(6278).AdCreativeType.PLAYABLE === type) {
+  } else if (tmp(6279).AdCreativeType.PLAYABLE === type) {
     return isEligibleForQuests && !stateFromStores1 && !stateFromStores3 && !tmp4;
-  } else if (tmp(6278).AdCreativeType.QUEST === type) {
+  } else if (tmp(6279).AdCreativeType.QUEST === type) {
     if (stateFromStores) {
       let tmp17;
       if (null == claimedAt) {

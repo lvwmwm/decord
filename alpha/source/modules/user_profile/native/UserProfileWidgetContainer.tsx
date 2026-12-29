@@ -1,14 +1,14 @@
-// Module ID: 15458
-// Function ID: 15459
+// Module ID: 15512
+// Function ID: 15513
 // Name: UserProfileWidgetContainer
-// Dependencies: [19, 17, 502, 21, 5398, 575, 504, 7886, 11033, 15459, 2]
+// Dependencies: [19, 17, 502, 21, 5398, 575, 504, 7887, 11033, 15513, 2]
 // Exports: default
 
-// Module 15458 (UserProfileWidgetContainer)
+// Module 15512 (UserProfileWidgetContainer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import UserProfileCardDefault from "UserProfileCard" /* 7886 */;
+import UserProfileCardDefault from "UserProfileCard" /* 7887 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -16,7 +16,7 @@ import size from "module_2" /* 2 */;
 
 let obj2;
 let tmp6;
-const UserProfileWidgetReportButtonDefault = tmp6(15459);
+const UserProfileWidgetReportButtonDefault = tmp6(15513);
 const View = react_native.View;
 const jsx = Fragment.jsx;
 let obj = { actions: obj2 };

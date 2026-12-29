@@ -1,7 +1,7 @@
 // Module ID: 9364
 // Function ID: 9365
 // Name: GuildEventModalComponents
-// Dependencies: [19, 17, 5255, 1071, 21, 5398, 7135, 1114, 9343, 5925, 9365, 2027, 5834, 9375, 2128, 9376, 9377, 9378, 6991, 9379, 9380, 8442, 6987, 7111, 7114, 7620, 2178, 9382, 5924, 2]
+// Dependencies: [19, 17, 5255, 1071, 21, 5398, 7136, 1114, 9343, 5926, 9365, 2027, 5835, 9375, 2128, 9376, 9377, 9378, 6992, 9379, 9380, 8442, 6988, 7112, 7115, 7621, 2178, 9382, 5925, 2]
 // Exports: GuildEventDatetime, GuildEventDescription, GuildEventEntityTypeSelection, GuildEventLocation, GuildEventRecurrence, GuildEventTopic
 
 // Module 9364 (GuildEventModalComponents)
@@ -10,12 +10,12 @@ import Constants from "Constants" /* 1071 */;
 import intl7 from "intl" /* 1114 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2027 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import StageIcon from "StageIcon" /* 6987 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 6991 */;
-import TableRadioRow2 from "TableRadioRow" /* 7114 */;
-import TextInput_TextInput from "TextInput/TextInput" /* 7135 */;
-import TextArea2 from "TextArea" /* 7620 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import StageIcon from "StageIcon" /* 6988 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 6992 */;
+import TableRadioRow2 from "TableRadioRow" /* 7115 */;
+import TextInput_TextInput from "TextInput/TextInput" /* 7136 */;
+import TextArea2 from "TextArea" /* 7621 */;
 import ScheduleUtils from "ScheduleUtils" /* 9343 */;
 import useGuildsUserCanStartStageIn from "useGuildsUserCanStartStageIn" /* 9377 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 9378 */;
@@ -105,7 +105,7 @@ export function GuildEventRecurrence(startDate) {
   let obj2 = { style: tmp.formGroup, children: items1 };
   const obj3 = { style: tmp.header, children: closure_11(Text, obj4) };
   obj4 = { variant: "body-sm/semibold", color: "text-subtle", children: intl.string(tmp2(1114).t["59TVxL"]) };
-  Text = tmp2(5925).Text;
+  Text = tmp2(5926).Text;
   intl = tmp2(1114).intl;
   items1 = [closure_11(View, obj3), ];
   const obj5 = {
@@ -191,7 +191,7 @@ export function GuildEventEntityTypeSelection(arg0) {
       return closure_1_11(TableRadioRow, obj, name);
     })
   };
-  const TableRadioGroup = tmp(7111).TableRadioGroup;
+  const TableRadioGroup = tmp(7112).TableRadioGroup;
   return unpackModuleId(TableRadioGroup, obj5);
 }
 export function GuildEventDescription(onFocus) {
@@ -294,10 +294,10 @@ export function GuildEventDatetime(dateLabel) {
   let obj2 = { style: tmp5.formGroup, children: closure_12(Stack, obj3) };
   obj3 = { direction: "horizontal", spacing: 16, children: items1 };
   let obj4 = { style: tmp5.dateInput, children: items };
-  Stack = dateLabel(5924).Stack;
+  Stack = dateLabel(5925).Stack;
   items = [, ];
   const obj5 = { style: tmp5.formHeader, variant: "body-sm/semibold", color: "text-subtle", children: dateLabel };
-  items[0] = closure_11(dateLabel(5925).Text, obj5);
+  items[0] = closure_11(dateLabel(5926).Text, obj5);
   const obj6 = { text: dateLabel, value: date.format("MMM Do YYYY"), onPress, disabled };
   const InputButton = dateLabel(9365).InputButton;
   date = "date";
@@ -306,7 +306,7 @@ export function GuildEventDatetime(dateLabel) {
   const obj7 = { style: tmp5.timeInput, children: items2 };
   items2 = [, ];
   const obj8 = { style: tmp5.formHeader, variant: "body-sm/semibold", color: "text-subtle", children: timeLabel };
-  items2[0] = closure_11(dateLabel(5925).Text, obj8);
+  items2[0] = closure_11(dateLabel(5926).Text, obj8);
   const obj9 = { text: timeLabel, value: date.format("LT"), onPress, disabled };
   const InputButton2 = dateLabel(9365).InputButton;
   const time = "time";

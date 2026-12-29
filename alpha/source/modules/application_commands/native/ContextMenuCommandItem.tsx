@@ -1,18 +1,18 @@
-// Module ID: 20224
-// Function ID: 20225
+// Module ID: 20249
+// Function ID: 20250
 // Name: ContextMenuCommandItem
-// Dependencies: [19, 17, 21, 5398, 575, 7022, 12, 1114, 13691, 6121, 2126, 6132, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 7023, 12, 1114, 13759, 6122, 2126, 6133, 2]
 // Exports: ContextMenuCommandAppItem, ContextMenuCommandEmptyItem, ContextMenuCommandLoadingItem, default
 
-// Module 20224 (ContextMenuCommandItem)
+// Module 20249 (ContextMenuCommandItem)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import TableRow2 from "TableRow" /* 7022 */;
-import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13691 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import TableRow2 from "TableRow" /* 7023 */;
+import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13759 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -61,13 +61,13 @@ export default function ContextMenuCommandItem(item) {
     const obj = { applicationName: name, commandName: tmp.displayName };
     return formatToPlainString(Pk4Mz3, obj);
   }, items);
-  let obj = item(13691);
+  let obj = item(13759);
   const applicationCommandsIconSource = obj.getApplicationCommandsIconSource(section);
   let tmp8Result = null != applicationCommandsIconSource;
-  const TableRow = item(7022).TableRow;
+  const TableRow = item(7023).TableRow;
   if (tmp8Result) {
     const obj3 = { style: tmp.commandIcon, source: applicationCommandsIconSource };
-    tmp8Result = tmp8(section(6121), obj3);
+    tmp8Result = tmp8(section(6122), obj3);
   }
   return <TableRow accessibilityLabel={memo} onPress={onPress} label={item.displayName} icon={tmp8Result} trailing={null} start={start} end={end} />;
 };

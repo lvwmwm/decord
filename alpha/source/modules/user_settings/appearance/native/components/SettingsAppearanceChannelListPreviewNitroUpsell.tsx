@@ -1,16 +1,16 @@
-// Module ID: 17940
-// Function ID: 17941
+// Module ID: 17954
+// Function ID: 17955
 // Name: SettingsAppearanceChannelListPreviewNitroUpsell
-// Dependencies: [19, 17, 5399, 1071, 21, 1662, 5952, 5936, 5942, 5398, 575, 7834, 7861, 10452, 10328, 5939, 1114, 1189, 504, 8954, 2]
+// Dependencies: [19, 17, 5399, 1071, 21, 1662, 5953, 5937, 5943, 5398, 575, 7835, 7862, 10452, 10328, 5940, 1114, 1189, 504, 8954, 2]
 
-// Module 17940 (SettingsAppearanceChannelListPreviewNitroUpsell)
+// Module 17954 (SettingsAppearanceChannelListPreviewNitroUpsell)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import spring_spring from "spring/spring" /* 5936 */;
-import springPresets from "springPresets" /* 5942 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import spring_spring from "spring/spring" /* 5937 */;
+import springPresets from "springPresets" /* 5943 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8954 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10328 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10452 */;
@@ -56,8 +56,8 @@ function SettingsAppearanceChannelListPreviewNitroUpsellComponent(theme) {
   const items = [closure_17, theme2, LIGHT, absoluteFillObject, , ];
   const useAnimatedStyle = analyticsLocations(1662).useAnimatedStyle;
   analyticsLocations(1662);
-  items[4] = analyticsLocations(5936).withSpring;
-  items[5] = analyticsLocations(5942).springStandard;
+  items[4] = analyticsLocations(5937).withSpring;
+  items[5] = analyticsLocations(5943).springStandard;
   let c0;
   let c1;
   let c2;
@@ -94,7 +94,7 @@ function SettingsAppearanceChannelListPreviewNitroUpsellComponent(theme) {
   }, items2);
   items3 = [closure_10(LinearGradient, obj2), ];
   const obj3 = { text: intl.string(analyticsLocations(1114).t.pj0XBN), icon: closure_10(analyticsLocations(1189).NitroWheel, obj4), variant: "active", onPress: callback, size: "md" };
-  const Button = tmp2(5939).Button;
+  const Button = tmp2(5940).Button;
   intl = tmp2(1114).intl;
   obj4 = { style: tmp.nitroWheelIcon };
   items3[1] = closure_10(Button, obj3);

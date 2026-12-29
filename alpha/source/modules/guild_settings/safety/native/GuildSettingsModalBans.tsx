@@ -1,16 +1,16 @@
-// Module ID: 21181
-// Function ID: 21182
+// Module ID: 21203
+// Function ID: 21204
 // Name: GuildSettingsModalBans
-// Dependencies: [32, 19, 17, 5262, 5330, 1392, 9449, 1071, 21, 5398, 575, 504, 5226, 5916, 5963, 6797, 6800, 9448, 7022, 1189, 7035, 1114, 7868, 6115, 7873, 7574, 21182, 7586, 11995, 7591, 7575, 2]
+// Dependencies: [32, 19, 17, 5262, 5330, 1392, 9449, 1071, 21, 5398, 575, 504, 5226, 5917, 5964, 6798, 6801, 9448, 7023, 1189, 7036, 1114, 7869, 6116, 7874, 7575, 21204, 7587, 11994, 7592, 7576, 2]
 // Exports: default
 
-// Module 21181 (GuildSettingsModalBans)
+// Module 21203 (GuildSettingsModalBans)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6797 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
-import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7873 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6798 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
+import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7874 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

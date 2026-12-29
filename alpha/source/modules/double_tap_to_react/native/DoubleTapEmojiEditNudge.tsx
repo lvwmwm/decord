@@ -1,10 +1,10 @@
-// Module ID: 12600
-// Function ID: 12601
+// Module ID: 12676
+// Function ID: 12677
 // Name: DoubleTapEmojiEditNudge
-// Dependencies: [5, 19, 17, 5399, 1504, 1071, 1395, 21, 5398, 575, 5226, 8655, 1506, 504, 1419, 11979, 1259, 11982, 5925, 1114, 7798, 7031, 2]
+// Dependencies: [5, 19, 17, 5399, 1504, 1071, 1395, 21, 5398, 575, 5226, 8655, 1506, 504, 1419, 11978, 1259, 11981, 5926, 1114, 7799, 7032, 2]
 // Exports: DoubleTapEmojiEditNudge
 
-// Module 12600 (DoubleTapEmojiEditNudge)
+// Module 12676 (DoubleTapEmojiEditNudge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -136,12 +136,12 @@ function DoubleTapEmojiEditNudgeInner(location) {
     let result = openEmojiPickerActionSheet(obj, "stack");
   }, items2);
   let obj4 = { color: "text-subtle", variant: "body-sm/normal", children: intl.string(_location(1114).t["1EUr/W"]) };
-  const Text = _location(5925).Text;
+  const Text = _location(5926).Text;
   intl = _location(1114).intl;
   items3 = [closure_11(Text, obj4), , ];
   let obj5 = { style: tmp5.doubleTapEmojiContainer, fastImageStyle: tmp5.doubleTapCustomEmoji, textEmojiStyle: tmp5.doubleTapTextEmoji, src: memo, name: str };
   str = "";
-  const tmp11 = emoji(7798);
+  const tmp11 = emoji(7799);
   const tmp8 = closure_12;
   const tmp9 = View;
   if (null == emoji.id) {
@@ -149,9 +149,9 @@ function DoubleTapEmojiEditNudgeInner(location) {
   }
   items3[1] = closure_11(tmp11, obj5);
   let obj6 = { accessibilityRole: "button", onPress: callback, hitSlop, style: tmp5.editButton, children: closure_11(Text2, obj7) };
-  const PressableOpacity = tmp(7031).PressableOpacity;
+  const PressableOpacity = tmp(7032).PressableOpacity;
   obj7 = { color: "text-brand", variant: "body-sm/normal", children: intl2.string(tmp(1114).t.bt75uw) };
-  Text2 = tmp(5925).Text;
+  Text2 = tmp(5926).Text;
   intl2 = tmp(1114).intl;
   items3[2] = closure_11(PressableOpacity, obj6);
   return tmp8(tmp9, obj3);

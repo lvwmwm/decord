@@ -1,14 +1,14 @@
-// Module ID: 17186
-// Function ID: 17187
+// Module ID: 17234
+// Function ID: 17235
 // Name: UserProfileAnimatedFloatingUpsell
-// Dependencies: [19, 21, 5398, 1637, 1662, 5936, 2]
+// Dependencies: [19, 21, 5398, 1637, 1662, 5937, 2]
 // Exports: default
 
-// Module 17186 (UserProfileAnimatedFloatingUpsell)
+// Module 17234 (UserProfileAnimatedFloatingUpsell)
 import Fragment from "Fragment" /* 21 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import spring_spring from "spring/spring" /* 5936 */;
+import spring_spring from "spring/spring" /* 5937 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

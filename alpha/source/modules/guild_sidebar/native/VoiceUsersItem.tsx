@@ -1,10 +1,10 @@
-// Module ID: 18881
-// Function ID: 18882
+// Module ID: 18895
+// Function ID: 18896
 // Name: VoiceUsersItem
 // Dependencies: [19, 17, 21, 5398, 2]
 // Exports: default
 
-// Module 18881 (VoiceUsersItem)
+// Module 18895 (VoiceUsersItem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;

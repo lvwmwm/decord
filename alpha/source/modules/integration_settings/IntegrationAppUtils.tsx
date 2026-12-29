@@ -1,17 +1,17 @@
-// Module ID: 20991
-// Function ID: 20992
+// Module ID: 21014
+// Function ID: 21015
 // Name: IntegrationAppUtils
-// Dependencies: [6042, 11, 1114, 5598, 2]
+// Dependencies: [6043, 11, 1114, 5599, 2]
 // Exports: getIntegrationAddedLabel, integrationHasBot, integrationHasCommands, integrationHasCommandsScope
 
-// Module 20991 (IntegrationAppUtils)
+// Module 21014 (IntegrationAppUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl3 from "intl" /* 1114 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 6042 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 6043 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const UserUtilsDefault = tmp(5598);
+const UserUtilsDefault = tmp(5599);
 const result = size.fileFinishedImporting("modules/integration_settings/IntegrationAppUtils.tsx");
 
 export function integrationHasBot(application, integration) {

@@ -1,16 +1,16 @@
-// Module ID: 19833
-// Function ID: 19834
+// Module ID: 19870
+// Function ID: 19871
 // Name: ConjureCopyBar
-// Dependencies: [19, 17, 21, 5398, 575, 8273, 11162, 12849, 5925, 5939, 1114, 4499, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 8273, 11162, 12926, 5926, 5940, 1114, 4499, 2]
 // Exports: default
 
-// Module 19833 (ConjureCopyBar)
+// Module 19870 (ConjureCopyBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import InlineNotice2 from "InlineNotice" /* 8273 */;
 import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11162 */;
-import RefreshIcon2 from "RefreshIcon" /* 12849 */;
+import RefreshIcon2 from "RefreshIcon" /* 12926 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -61,14 +61,14 @@ export default function ConjureCopyBar(arg0) {
       const tmp8 = importDefault;
       if (null != bar.subtitle) {
         const obj = { variant: "body-xs/normal", color: "text-muted", children: bar.subtitle };
-        tmp11Result = tmp11(tmp13(5925).Text, obj);
+        tmp11Result = tmp11(tmp13(5926).Text, obj);
       }
       items1[1] = tmp11Result;
       items[1] = hasOwnProperty(tmp12, obj5);
       let tmp11Result2 = null;
       if (null != bar.onCheckNow) {
         const obj7 = { size: "sm", variant: "secondary", text: intl.string(tmp8(4499).LcB5xx), loading: bar.checking, disabled: checking, onPress: bar.onCheckNow };
-        const Button = tmp13(5939).Button;
+        const Button = tmp13(5940).Button;
         intl = tmp13(1114).intl;
         checking = !canSend;
         if (canSend) {

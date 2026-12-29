@@ -1,7 +1,7 @@
 // Module ID: 8089
 // Function ID: 8090
 // Name: ConnectAccountStep
-// Dependencies: [19, 17, 2174, 502, 1392, 21, 5398, 575, 6214, 504, 7643, 1419, 5405, 7835, 1189, 8090, 5925, 1114, 5939, 8092, 6138, 7045, 2]
+// Dependencies: [19, 17, 2174, 502, 1392, 21, 5398, 575, 6215, 504, 7644, 1419, 5405, 7836, 1189, 8090, 5926, 1114, 5940, 8092, 6139, 7046, 2]
 // Exports: ConnectedAccountCard, default
 
 // Module 8089 (ConnectAccountStep)
@@ -10,10 +10,10 @@ import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import shared from "shared" /* 5405 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useThemeDefault from "useTheme" /* 6214 */;
-import PlatformsDefault from "Platforms" /* 7643 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useThemeDefault from "useTheme" /* 6215 */;
+import PlatformsDefault from "Platforms" /* 7644 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7836 */;
 import authorizeConnectionDefault from "authorizeConnection" /* 8092 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
@@ -61,7 +61,7 @@ export default function ConnectAccountStep(clientId) {
   const platformType = clientId.platformType;
   const platformName = clientId.platformName;
   const tmp = closure_10();
-  const tmp4 = platformType(6214)();
+  const tmp4 = platformType(6215)();
   let obj = clientId(504);
   const items = [ApplicationStore];
   const items1 = [clientId];
@@ -75,7 +75,7 @@ export default function ConnectAccountStep(clientId) {
     }
     return currentUser;
   });
-  const obj3 = platformType(7643);
+  const obj3 = platformType(7644);
   const value = obj3.get(platformType);
   let source = null;
   if (null != value) {
@@ -123,13 +123,13 @@ export default function ConnectAccountStep(clientId) {
   items4[2] = closure_8(Avatar2, obj11);
   items5 = [closure_9(View, obj8), , ];
   const obj12 = { variant: "body-lg/normal", color: "text-default", children: intl.string(clientId(1114).t.uT1CPa) };
-  const Text = tmp5(5925).Text;
+  const Text = tmp5(5926).Text;
   intl = tmp5(1114).intl;
   items5[1] = closure_8(Text, obj12);
-  items5[2] = closure_8(clientId(5925).Text, { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: str });
+  items5[2] = closure_8(clientId(5926).Text, { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: str });
   items6 = [closure_9(View, obj7), , , ];
   const obj13 = { variant: "body-sm/normal", color: "text-default", children: intl2.format(clientId(1114).t["aJRE/Q"], { applicationName: str, platformName }) };
-  const Text2 = tmp5(5925).Text;
+  const Text2 = tmp5(5926).Text;
   intl2 = tmp5(1114).intl;
   items6[1] = closure_8(Text2, obj13);
   let tmp16Result = null;
@@ -140,7 +140,7 @@ export default function ConnectAccountStep(clientId) {
   }
   items7 = [tmp16Result, , ];
   const obj16 = { variant: "body-md/medium", style: tmp.cardName, color: "text-default", children: platformName };
-  items7[1] = closure_8(clientId(5925).Text, obj16);
+  items7[1] = closure_8(clientId(5926).Text, obj16);
   const obj17 = {
     variant: "primary",
     size: "sm",
@@ -150,16 +150,16 @@ export default function ConnectAccountStep(clientId) {
     },
     text: intl3.string(clientId(1114).t.S0W8Z5)
   };
-  const Button = tmp5(5939).Button;
+  const Button = tmp5(5940).Button;
   intl3 = tmp5(1114).intl;
   items7[2] = closure_8(Button, obj17);
   items6[2] = closure_9(View, obj14);
   const obj18 = { style: tmp.infoNotice, children: items8 };
   const obj19 = { color: platformType(575).colors.ICON_FEEDBACK_INFO, size: "sm" };
-  const CircleInformationIcon = tmp5(6138).CircleInformationIcon;
+  const CircleInformationIcon = tmp5(6139).CircleInformationIcon;
   items8 = [closure_8(CircleInformationIcon, obj19), ];
   const obj20 = { variant: "body-sm/normal", color: "text-default", style: tmp.infoText, children: intl4.format(clientId(1114).t["8psEFX"], { platformName, applicationName: str }) };
-  const Text3 = tmp5(5925).Text;
+  const Text3 = tmp5(5926).Text;
   intl4 = tmp5(1114).intl;
   items8[1] = closure_8(Text3, obj20);
   items6[3] = closure_9(View, obj18);
@@ -208,17 +208,17 @@ export function ConnectedAccountCard(arg0) {
   const obj8 = { variant: "body-md/medium", color: "mobile-text-heading-primary", children: connectedAccount.name };
   items2[0] = metroImportAll(Text_Text.Text, obj8);
   const obj9 = { variant: "body-xs/normal", color: "text-muted", children: intl2.format(intl5.t.Dkd7sE, obj10) };
-  const Text2 = tmp12(5925).Text;
+  const Text2 = tmp12(5926).Text;
   intl2 = tmp12(1114).intl;
   obj10 = { platformName, connectedAccountId: connectedAccount.id };
   items2[1] = metroImportAll(Text2, obj9);
   items1[1] = React4(View, obj7);
   const obj11 = { color: nativeDefault.colors.TEXT_FEEDBACK_POSITIVE, size: "sm" };
-  const CheckmarkLargeIcon = tmp12(7045).CheckmarkLargeIcon;
+  const CheckmarkLargeIcon = tmp12(7046).CheckmarkLargeIcon;
   items1[2] = metroImportAll(CheckmarkLargeIcon, obj11);
   items[1] = React4(View, obj5);
   const obj12 = { variant: "body-sm/normal", color: "text-default", children: intl3.format(intl5.t.pyRNXJ, { applicationName }) };
-  const Text3 = tmp12(5925).Text;
+  const Text3 = tmp12(5926).Text;
   intl3 = tmp12(1114).intl;
   items[2] = metroImportAll(Text3, obj12);
   const obj13 = { style: tmp.divider };

@@ -1,10 +1,10 @@
-// Module ID: 16308
-// Function ID: 16309
+// Module ID: 16358
+// Function ID: 16359
 // Name: UserProfileActivityButtons
-// Dependencies: [5, 19, 5249, 5250, 7641, 5766, 5262, 7974, 5330, 5340, 5302, 7973, 5590, 1071, 7950, 21, 5398, 575, 7834, 5320, 563, 16309, 6068, 16310, 9571, 5939, 1114, 6996, 5834, 5973, 11197, 10846, 1189, 8891, 12724, 6113, 16311, 9095, 5544, 8180, 9326, 7643, 1419, 8092, 8444, 9009, 11245, 1384, 8157, 2]
+// Dependencies: [5, 19, 5249, 5250, 7642, 5767, 5262, 7975, 5330, 5340, 5302, 7974, 5591, 1071, 7951, 21, 5398, 575, 7835, 5320, 563, 16359, 6069, 16360, 9571, 5940, 1114, 6997, 5835, 5974, 11197, 10846, 1189, 8891, 12800, 6114, 16361, 9095, 5544, 8180, 9326, 7644, 1419, 8092, 8444, 9009, 11244, 1384, 8157, 2]
 // Exports: ConnectPlatformButton, CustomActivityButton, JoinActivityButton, JoinGameActivityButton, PlayOnSpotifyButton, VoiceChannelButtons, WatchActivityButton
 
-// Module 16308 (UserProfileActivityButtons)
+// Module 16358 (UserProfileActivityButtons)
 import Fragment from "Fragment" /* 21 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,34 +12,34 @@ import intl5 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5320 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import LinkingDefault from "Linking" /* 6113 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import LinkingDefault from "Linking" /* 6114 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import authorizeConnectionDefault from "authorizeConnection" /* 8092 */;
 import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8180 */;
 import isStreamingDefault from "isStreaming" /* 9095 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9326 */;
 import GamesActionCreatorsDefault from "GamesActionCreators" /* 11197 */;
-import getActivityChannelIdDefault from "getActivityChannelId" /* 16309 */;
-import getActivityJoinability from "getActivityJoinability" /* 16310 */;
-import getStreamURLDefault from "getStreamURL" /* 16311 */;
+import getActivityChannelIdDefault from "getActivityChannelId" /* 16359 */;
+import getActivityJoinability from "getActivityJoinability" /* 16360 */;
+import getStreamURLDefault from "getStreamURL" /* 16361 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5766 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5767 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import LocalActivityStore from "LocalActivityStore" /* 7974 */;
+import LocalActivityStore from "LocalActivityStore" /* 7975 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7973 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7974 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import Constants from "Constants" /* 1071 */;
-import SpotifyConstants from "SpotifyConstants" /* 7950 */;
+import SpotifyConstants from "SpotifyConstants" /* 7951 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
@@ -174,7 +174,7 @@ export function JoinGameActivityButton(onAction) {
     tmp6Result = null;
     if (stateFromStores !== getActivityJoinability.ActivityJoinability.CANNOT_JOIN) {
       let stringResult;
-      const Button = tmp2(5939).Button;
+      const Button = tmp2(5940).Button;
       const tmp6 = jsx;
       if (stateFromStores === getActivityJoinability.ActivityJoinability.JOINED) {
         const intl2 = tmp2(1114).intl;

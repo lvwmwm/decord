@@ -1,10 +1,10 @@
-// Module ID: 14378
-// Function ID: 14379
+// Module ID: 14442
+// Function ID: 14443
 // Name: PremiumGiftSuccess
-// Dependencies: [19, 17, 9831, 5245, 21, 5398, 575, 1637, 10681, 38, 14379, 14381, 10708, 8913, 504, 5235, 5234, 14382, 2183, 14396, 14397, 14398, 2]
+// Dependencies: [19, 17, 9831, 5245, 21, 5398, 575, 1637, 10681, 38, 14443, 14445, 10708, 8913, 504, 5235, 5234, 14446, 2183, 14460, 14461, 14462, 2]
 // Exports: default
 
-// Module 14378 (PremiumGiftSuccess)
+// Module 14442 (PremiumGiftSuccess)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
@@ -25,11 +25,11 @@ let metroImportAll;
 let metroImportDefault;
 let tmp;
 const useShouldShowGiftingPromotionDecoDefault = tmp(10708);
-const useGiftingPromotionConfigDefault = tmp(14381);
-const GiftingPostPurchaseStepDefault = tmp(14382);
-const PremiumGiftPurchaseSuccessDefault = tmp(14396);
-const PremiumGiftDMPurchaseSuccessDefault = tmp(14397);
-const PremiumGiftingPromotionSuccessActionsDefault = tmp(14398);
+const useGiftingPromotionConfigDefault = tmp(14445);
+const GiftingPostPurchaseStepDefault = tmp(14446);
+const PremiumGiftPurchaseSuccessDefault = tmp(14460);
+const PremiumGiftDMPurchaseSuccessDefault = tmp(14461);
+const PremiumGiftingPromotionSuccessActionsDefault = tmp(14462);
 const View = react_native.View;
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;
 ({ jsx: metroImportDefault, Fragment: metroImportAll, jsxs: c9 } = Fragment);
@@ -79,8 +79,8 @@ export default function PremiumGiftSuccess() {
   }, items);
   const obj3 = { location: "PremiumGiftSuccess", isDMGift: null != recipientUserId, hasOrbsReward: someResult };
   someResult = undefined;
-  const useIsEligibleForGiftingPostPurchaseStep = selectedGiftingPromotionReward(14379).useIsEligibleForGiftingPostPurchaseStep;
-  selectedGiftingPromotionReward(14379);
+  const useIsEligibleForGiftingPostPurchaseStep = selectedGiftingPromotionReward(14443).useIsEligibleForGiftingPostPurchaseStep;
+  selectedGiftingPromotionReward(14443);
   if (order != null) {
     const billing_facet = order.billing_facet;
     if (billing_facet != null) {
@@ -139,9 +139,9 @@ export default function PremiumGiftSuccess() {
       tmp17Result = tmp17(PremiumGiftingPromotionSuccessActionsDefault, obj6);
     } else if (null == recipientUser) {
       const obj7 = { giftCodeRecord };
-      tmp17Result = tmp17(tmp4(14396).PremiumGiftSuccessActions, obj7);
+      tmp17Result = tmp17(tmp4(14460).PremiumGiftSuccessActions, obj7);
     } else {
-      tmp17Result = tmp17(tmp4(14397).PremiumGiftDMSuccessActions, {});
+      tmp17Result = tmp17(tmp4(14461).PremiumGiftDMSuccessActions, {});
     }
     const obj8 = { children: items3 };
     const obj9 = { style: tmp3.bodyContainer, children: tmp18 };

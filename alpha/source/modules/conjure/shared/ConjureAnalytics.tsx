@@ -1,16 +1,16 @@
 // Module ID: 8058
 // Function ID: 8059
 // Name: ConjureAnalytics
-// Dependencies: [5552, 1071, 7905, 5785, 1383, 1259, 2]
-// Exports: trackConjureBuilderOpened, trackConjureErrored, trackConjurePublishActionClicked, trackConjureTurnResulted
+// Dependencies: [5552, 1071, 7906, 5786, 1383, 1259, 2]
+// Exports: clientPlatform, trackConjureBuilderOpened, trackConjureBuilderSessionEnded, trackConjureErrored, trackConjurePublishActionClicked, trackConjureTurnResulted
 
 // Module 8058 (ConjureAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5552 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
-import ConjureUtils from "ConjureUtils" /* 7905 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
+import ConjureUtils from "ConjureUtils" /* 7906 */;
 import size from "module_2" /* 2 */;
 
 const ConjureProjectStore = ConjureProjectStore2;
@@ -239,16 +239,34 @@ export function trackConjurePublishActionClicked(project_id, arg1) {
   }
   trackWithMetadata(CONJURE_PUBLISH_ACTION_CLICKED, obj);
 }
-export function trackConjureBuilderOpened(project_id, entry_point) {
+export function clientPlatform() {
+  let str = "android";
+  const obj = PlatformUtils;
+  if (!obj.isAndroid()) {
+    let str2 = "ios";
+    const tmpResult = PlatformUtils;
+    if (!tmpResult.isIOS()) {
+      let str3 = "web";
+      const tmpResult2 = PlatformUtils;
+      if (tmpResult2.isDesktop()) {
+        str3 = "desktop";
+      }
+      str2 = str3;
+    }
+    str = str2;
+  }
+  return str;
+}
+export function trackConjureBuilderOpened(project_id, project_switch, v4Result) {
   let install_scope;
   let str;
   let tmp4;
-  const project = ConjureProjectStore.getProject(project_id);
-  const obj = { project_id, entry_point, is_owner: tmp4, install_scope, client_platform: str };
-  tmp4 = null;
   const track = AnalyticsUtilsDefault.track;
   const CONJURE_BUILDER_OPENED = AnalyticEvents.CONJURE_BUILDER_OPENED;
   AnalyticsUtilsDefault;
+  const project = ConjureProjectStore.getProject(project_id);
+  const obj = { project_id, session_id: v4Result, entry_point: project_switch, is_owner: tmp4, install_scope, client_platform: str };
+  tmp4 = null;
   if (null != project) {
     tmp4 = isProjectOwner(project);
   }
@@ -275,4 +293,45 @@ export function trackConjureBuilderOpened(project_id, entry_point) {
     str = str2;
   }
   track(CONJURE_BUILDER_OPENED, obj);
+}
+export function trackConjureBuilderSessionEnded(project_id, entry_point, v4Result, close_reason) {
+  let install_scope;
+  let str;
+  let tmp4;
+  const track = AnalyticsUtilsDefault.track;
+  const CONJURE_BUILDER_SESSION_ENDED = AnalyticEvents.CONJURE_BUILDER_SESSION_ENDED;
+  AnalyticsUtilsDefault;
+  const project = ConjureProjectStore.getProject(project_id);
+  const obj = { project_id, session_id: v4Result, entry_point, is_owner: tmp4, install_scope, client_platform: str };
+  tmp4 = null;
+  if (null != project) {
+    tmp4 = isProjectOwner(project);
+  }
+  install_scope = undefined;
+  if (project != null) {
+    install_scope = project.install_scope;
+  }
+  if (install_scope == null) {
+    install_scope = null;
+  }
+  str = "android";
+  const obj2 = PlatformUtils;
+  if (!obj2.isAndroid()) {
+    let str2 = "ios";
+    const tmp7Result = PlatformUtils;
+    if (!tmp7Result.isIOS()) {
+      let str3 = "web";
+      const tmp7Result2 = PlatformUtils;
+      if (tmp7Result2.isDesktop()) {
+        str3 = "desktop";
+      }
+      str2 = str3;
+    }
+    str = str2;
+  }
+  const obj3 = {};
+  const merged = Object.assign(obj);
+  const merged1 = Object.assign(close_reason);
+  const tmp10 = "background" === close_reason.close_reason || "pagehide" === close_reason.close_reason;
+  track(CONJURE_BUILDER_SESSION_ENDED, obj3, { flush: tmp10 });
 }

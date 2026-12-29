@@ -1,14 +1,14 @@
-// Module ID: 19210
-// Function ID: 19211
+// Module ID: 19233
+// Function ID: 19234
 // Name: YouBarButton
-// Dependencies: [19, 17, 17691, 21, 5398, 575, 9034, 9299, 8276, 2]
+// Dependencies: [19, 17, 12189, 21, 5398, 575, 9034, 9299, 8276, 2]
 
-// Module 19210 (YouBarButton)
+// Module 19233 (YouBarButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import IconButton2 from "IconButton" /* 8276 */;
 import react from "react" /* 19 */;
-import YouBarConstants from "YouBarConstants" /* 17691 */;
+import YouBarConstants from "YouBarConstants" /* 12189 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -70,7 +70,7 @@ class YouBarButtonIcon {
     let items1 = [size2, badgeSize, num4, num3];
     const items2 = [memo, hasBadge];
     const memo1 = obj2.useMemo(() => {
-      const rect = { position: "absolute", left: size2 - badgeSize + num3, top: size2 - badgeSize + num4, right: "backgroundColor", bottom: "uint32", padding: "__workletHash", minWidth: "isArray" };
+      const rect = { position: "absolute", left: size2 - badgeSize + num3, top: size2 - badgeSize + num4, right: "backgroundColor", bottom: "category", padding: "flags", minWidth: "t" };
       return rect;
     }, items1);
     const obj4 = { style: { position: "relative", height: tmp, width: tmp }, children: items3 };

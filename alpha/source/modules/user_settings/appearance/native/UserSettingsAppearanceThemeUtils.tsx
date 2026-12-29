@@ -1,10 +1,10 @@
-// Module ID: 17783
-// Function ID: 17784
+// Module ID: 17797
+// Function ID: 17798
 // Name: UserSettingsAppearanceThemeUtils
-// Dependencies: [1241, 1194, 1197, 1071, 1394, 1244, 1198, 17784, 13445, 5793, 1242, 5430, 17785, 1259, 2]
+// Dependencies: [1241, 1194, 1197, 1071, 1394, 1244, 1198, 17798, 13515, 5794, 1242, 5430, 17799, 1259, 2]
 // Exports: disableSameAsDeviceTheme, enableSameAsDeviceTheme, getSyncedModeThemeIndex, getUserThemeIndex, handleSaveSyncedModeTheme, handleSaveTheme, trackClientThemeUpdated
 
-// Module 17783 (UserSettingsAppearanceThemeUtils)
+// Module 17797 (UserSettingsAppearanceThemeUtils)
 import Constants from "Constants" /* 1071 */;
 import ThemeConstants from "ThemeConstants" /* 1197 */;
 import ClientThemesUtils from "ClientThemesUtils" /* 1242 */;
@@ -12,10 +12,10 @@ import ClientThemesTypes from "ClientThemesTypes" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import ThemeActionCreators from "ThemeActionCreators" /* 5430 */;
-import UserSettingsActionCreators from "UserSettingsActionCreators" /* 5793 */;
-import CustomThemeMobileActionCreators from "CustomThemeMobileActionCreators" /* 13445 */;
-import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 17784 */;
-import SameAsDeviceThemeUtils from "SameAsDeviceThemeUtils" /* 17785 */;
+import UserSettingsActionCreators from "UserSettingsActionCreators" /* 5794 */;
+import CustomThemeMobileActionCreators from "CustomThemeMobileActionCreators" /* 13515 */;
+import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 17798 */;
+import SameAsDeviceThemeUtils from "SameAsDeviceThemeUtils" /* 17799 */;
 import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1241 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import size from "module_2" /* 2 */;

@@ -1,11 +1,11 @@
-// Module ID: 14321
-// Function ID: 14322
+// Module ID: 14385
+// Function ID: 14386
 // Name: useConjureAppCreator
-// Dependencies: [19, 14322, 14324, 14325, 2]
+// Dependencies: [19, 14386, 14388, 14389, 2]
 // Exports: default
 
-// Module 14321 (useConjureAppCreator)
-import react_native from "react-native" /* 14325 */;
+// Module 14385 (useConjureAppCreator)
+import react_native from "react-native" /* 14389 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -36,6 +36,12 @@ export default function useConjureAppCreator(conjureProjectId, arg1, arg2) {
   const isSettled = tmp3Result.isSettled;
   const tmp6 = tmp(tmp2[2])(project, arg2);
   const owner = tmp6.owner;
+  let originalOwner = tmp6.originalOwner;
+  let tmp7 = null;
+  if (undefined !== originalOwner) {
+    tmp7 = originalOwner;
+  }
+  originalOwner = tmp7;
   const isSettled2 = tmp6.isSettled;
   let avatarURL;
   if (owner != null) {
@@ -49,6 +55,6 @@ export default function useConjureAppCreator(conjureProjectId, arg1, arg2) {
       obj.preloadImage(avatarURL);
     }
   }, items);
-  const items1 = [owner, project, remixProject, editProject, conjureProjectId, isSettled, isSettled2];
-  return remixProject.useMemo(() => ({ creator: owner, project, remixProject, editProject, isSettled: null != conjureProjectId && isSettled && isSettled2 }), items1);
+  const items1 = [owner, tmp7, project, remixProject, editProject, conjureProjectId, isSettled, isSettled2];
+  return remixProject.useMemo(() => ({ creator: owner, originalCreator: originalOwner, project, remixProject, editProject, isSettled: null != conjureProjectId && isSettled && isSettled2 }), items1);
 };

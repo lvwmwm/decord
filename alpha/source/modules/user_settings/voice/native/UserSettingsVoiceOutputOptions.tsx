@@ -1,17 +1,17 @@
-// Module ID: 14879
-// Function ID: 14880
+// Module ID: 14938
+// Function ID: 14939
 // Name: UserSettingsVoiceOutputOptions
-// Dependencies: [19, 17, 5986, 502, 2140, 5602, 21, 5398, 504, 38, 5752, 14871, 1114, 7022, 14880, 2]
+// Dependencies: [19, 17, 5987, 502, 2140, 5603, 21, 5398, 504, 38, 5753, 14930, 1114, 7023, 14939, 2]
 // Exports: default
 
-// Module 14879 (UserSettingsVoiceOutputOptions)
+// Module 14938 (UserSettingsVoiceOutputOptions)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
-import Constants from "Constants" /* 5602 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5752 */;
-import VolumeSliderDefault from "VolumeSlider" /* 14880 */;
+import Constants from "Constants" /* 5603 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5753 */;
+import VolumeSliderDefault from "VolumeSlider" /* 14939 */;
 import react from "react" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import Fragment from "Fragment" /* 21 */;
@@ -78,10 +78,10 @@ export default function UserSettingsVoiceOutputOptions() {
     obj.setLocalVolume(stateFromStores1.ownerId, arg0, MediaEngineContextTypes.STREAM);
   }, items3);
   const obj4 = { title: intl.string(stateFromStores1(1114).t.UXxPGB), hasIcons: false, children: items4 };
-  const UserSettingsTableRowGroup = stateFromStores1(14871).UserSettingsTableRowGroup;
+  const UserSettingsTableRowGroup = stateFromStores1(14930).UserSettingsTableRowGroup;
   intl = stateFromStores1(1114).intl;
   const obj5 = { label: intl2.string(stateFromStores1(1114).t.xPHVBs), subLabel: closure_9(View, obj6) };
-  const TableRow = stateFromStores1(7022).TableRow;
+  const TableRow = stateFromStores1(7023).TableRow;
   intl2 = stateFromStores1(1114).intl;
   obj6 = { style: tmp.slider, children: closure_9(tmp12, obj7) };
   obj7 = {
@@ -100,7 +100,7 @@ export default function UserSettingsVoiceOutputOptions() {
   const tmp8 = closure_10;
   if (tmp9Result) {
     const obj8 = { label: intl4.string(tmp2(1114).t.pEAl4b), subLabel: closure_9(tmp10, obj9) };
-    const TableRow2 = tmp2(7022).TableRow;
+    const TableRow2 = tmp2(7023).TableRow;
     intl4 = tmp2(1114).intl;
     obj9 = { style: tmp.slider, children: closure_9(tmp11Result, obj10) };
     obj10 = { value: stateFromStores2, onValueChange: callback, accessibilityLabel: intl5.string(tmp2(1114).t.pEAl4b) };

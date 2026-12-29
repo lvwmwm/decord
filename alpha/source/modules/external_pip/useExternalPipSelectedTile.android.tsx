@@ -1,15 +1,15 @@
-// Module ID: 20485
-// Function ID: 20486
+// Module ID: 20508
+// Function ID: 20509
 // Name: useExternalPipSelectedTile
-// Dependencies: [19, 5578, 16190, 5594, 20419, 20417, 5710, 504, 2]
+// Dependencies: [19, 5578, 16240, 5595, 20444, 20442, 5711, 504, 2]
 // Exports: default
 
-// Module 20485 (useExternalPipSelectedTile)
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20419 */;
+// Module 20508 (useExternalPipSelectedTile)
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20444 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
-import PIPSpeakerStore from "PIPSpeakerStore" /* 16190 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
+import PIPSpeakerStore from "PIPSpeakerStore" /* 16240 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import size_mod from "module_2" /* 2 */;
 
 let speakerId;

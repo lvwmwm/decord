@@ -1,7 +1,7 @@
 // Module ID: 10349
 // Function ID: 10350
 // Name: useDiscountedPremiumProductInfo
-// Dependencies: [19, 1082, 10350, 8804, 6193, 2]
+// Dependencies: [19, 1082, 10350, 8804, 6194, 2]
 // Exports: useDiscountedPremiumProductInfo
 
 // Module 10349 (useDiscountedPremiumProductInfo)
@@ -55,7 +55,7 @@ export function useDiscountedPremiumProductInfo(premiumDiscountOffer, items3) {
                 if (null != found.pricingPhases) {
                   if (found.pricingPhases.length > 0) {
                     const result = found.pricingPhases[0].price / 100;
-                    const tmp6Result = tmp6(6193);
+                    const tmp6Result = tmp6(6194);
                     return tmp6Result.formatPrice(result, USD, { convertToMajorUnits: false });
                   }
                 }

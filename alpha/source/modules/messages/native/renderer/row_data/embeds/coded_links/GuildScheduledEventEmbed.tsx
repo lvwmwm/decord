@@ -1,17 +1,17 @@
-// Module ID: 15352
-// Function ID: 15353
+// Module ID: 15406
+// Function ID: 15407
 // Name: GuildScheduledEventEmbed
-// Dependencies: [5, 32, 17, 6036, 5268, 5250, 5262, 5340, 1392, 13436, 5255, 6037, 6889, 8621, 8623, 9462, 9346, 9343, 9472, 1114, 8626, 10953, 8595, 575, 15353, 9357, 6022, 9458, 9471, 15354, 9355, 5271, 9358, 9359, 2]
+// Dependencies: [5, 32, 17, 6037, 5268, 5250, 5262, 5340, 1392, 13506, 5255, 6038, 6890, 8621, 8623, 9462, 9346, 9343, 9472, 1114, 8626, 10953, 8595, 575, 15407, 9357, 6023, 9458, 9471, 15408, 9355, 5271, 9358, 9359, 2]
 // Exports: createGuildScheduledEventInviteEmbed, createGuildScheduledEventLinkEmbed
 
-// Module 15352 (GuildScheduledEventEmbed)
+// Module 15406 (GuildScheduledEventEmbed)
 import react_native from "react-native" /* 17 */;
 import intl5 from "intl" /* 1114 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5255 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
-import useChannelName from "useChannelName" /* 6022 */;
-import Constants from "Constants" /* 6037 */;
+import useChannelName from "useChannelName" /* 6023 */;
+import Constants from "Constants" /* 6038 */;
 import react_native2 from "react-native" /* 8595 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8621 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8623 */;
@@ -23,16 +23,16 @@ import GuildEventUtils from "GuildEventUtils" /* 9458 */;
 import useCanInviteForGuildEvent from "useCanInviteForGuildEvent" /* 9462 */;
 import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9471 */;
 import GuildScheduledEventHeaderUtils from "GuildScheduledEventHeaderUtils" /* 9472 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 13436 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15354 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 13506 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15408 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 6036 */;
+import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 6037 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import MarkupUtils from "MarkupUtils" /* 6889 */;
+import MarkupUtils from "MarkupUtils" /* 6890 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, closure_1, importDefault;
@@ -135,7 +135,7 @@ function createGuildScheduledEventEmbed(type) {
     } else if (result1) {
       acceptLabelActiveBackgroundColor = colors.backgroundColor;
       const tmp7Result14 = renderer_EmbedUtils;
-      assetUriForEmbed3 = tmp7Result14.getAssetUriForEmbed(tmp(15353));
+      assetUriForEmbed3 = tmp7Result14.getAssetUriForEmbed(tmp(15407));
       acceptLabelGreenColor = colors.acceptLabelDisabledTextColor;
       tmp22 = assetUriForEmbed2;
       stringResult2 = stringResult;

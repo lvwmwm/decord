@@ -1,7 +1,7 @@
 // Module ID: 11152
 // Function ID: 11153
 // Name: ConjureDownstreamUpdatesSwitch
-// Dependencies: [32, 19, 17, 21, 5398, 575, 11138, 8067, 7113, 7879, 1114, 4499, 5925, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 11138, 8067, 7114, 7880, 1114, 4499, 5926, 2]
 // Exports: default
 
 // Module 11152 (ConjureDownstreamUpdatesSwitch)
@@ -50,9 +50,9 @@ export default function ConjureDownstreamUpdatesSwitch(projectId) {
     let tmp11Result;
     const obj2 = { style: tmp.container, children: items };
     const obj3 = { hasIcons: false, children: closure_6(TableSwitchRow, obj5) };
-    const TableRowGroup = tmp2(7113).TableRowGroup;
+    const TableRowGroup = tmp2(7114).TableRowGroup;
     obj5 = { label: intl.string(_modDef4499["Nf+zrD"]), subLabel: intl2.string(_modDef4499.heoCNf), value: null, disabled: null, onValueChange: tmp7 };
-    TableSwitchRow = tmp2(7879).TableSwitchRow;
+    TableSwitchRow = tmp2(7880).TableSwitchRow;
     intl = tmp2(1114).intl;
     intl2 = tmp2(1114).intl;
     ({ enabled: obj4.value, pending: obj4.disabled } = conjureDownstreamUpdates);
@@ -62,7 +62,7 @@ export default function ConjureDownstreamUpdatesSwitch(projectId) {
     if (first) {
       const obj6 = { accessibilityRole: "alert", children: closure_6(Text, obj11) };
       obj11 = { variant: "body-sm/normal", color: "text-feedback-critical", children: intl3.string(tmp12(4499)["UU+oef"]) };
-      Text = tmp2(5925).Text;
+      Text = tmp2(5926).Text;
       intl3 = tmp2(1114).intl;
       tmp11Result = tmp11(tmp10, obj6);
     } else {

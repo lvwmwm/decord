@@ -1,14 +1,14 @@
 // Module ID: 10112
 // Function ID: 10113
 // Name: launchFrame
-// Dependencies: [32, 5, 5579, 5580, 5582, 8006, 8017, 10113, 572, 5587, 5581, 8018, 8007, 10115, 10120, 8027, 2]
+// Dependencies: [32, 5, 5579, 5580, 5582, 8007, 8018, 10113, 572, 5588, 5581, 8019, 8008, 10115, 10120, 8027, 2]
 // Exports: attachFrameHostWindow, attachFrameIframe, detachFrameHostWindow, detachFrameIframe, getPendingExplicitRefresh, launchFrame, refreshProxyTicket, resetFrameGuestClaims, resetFrameLayoutModes, setFramePictureInPictureInteractive, setFrameRunsInBackground, setFrameUserMuted, updateFramePanelMode
 
 // Module 10112 (launchFrame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
-import getChannelIdForEmbeddedSurface from "getChannelIdForEmbeddedSurface" /* 5587 */;
-import createProxyTicket2 from "createProxyTicket" /* 8018 */;
+import getChannelIdForEmbeddedSurface from "getChannelIdForEmbeddedSurface" /* 5588 */;
+import createProxyTicket2 from "createProxyTicket" /* 8019 */;
 import leaveFrame from "leaveFrame" /* 8027 */;
 import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 10113 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -98,7 +98,7 @@ let obj = function _launchFrame() {
               message = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === tmp4) {
             if (arg0 === 1) {
@@ -422,7 +422,7 @@ obj = function _refreshProxyTicket() {
             value = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c6) {
           if (arg0 === 1) {

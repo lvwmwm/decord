@@ -1,10 +1,10 @@
-// Module ID: 20833
-// Function ID: 20834
+// Module ID: 20856
+// Function ID: 20857
 // Name: ParentalConsentWarningModal
-// Dependencies: [19, 17, 8519, 8520, 1071, 5245, 21, 5234, 8522, 5544, 8444, 5976, 5398, 575, 1637, 1114, 2935, 1259, 572, 5235, 5834, 5973, 20834, 2128, 7818, 5924, 20835, 5925, 5939, 2]
+// Dependencies: [19, 17, 8519, 8520, 1071, 5245, 21, 5234, 8522, 5544, 8444, 5977, 5398, 575, 1637, 1114, 2935, 1259, 572, 5235, 5835, 5974, 20857, 2128, 7819, 5925, 20858, 5926, 5940, 2]
 // Exports: default
 
-// Module 20833 (ParentalConsentWarningModal)
+// Module 20856 (ParentalConsentWarningModal)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,9 +14,9 @@ import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentUtils from "DismissibleContentUtils" /* 5235 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import ModalDispatchQueueDefault from "ModalDispatchQueue" /* 5976 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import ModalDispatchQueueDefault from "ModalDispatchQueue" /* 5977 */;
 import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8522 */;
 import react from "react" /* 19 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8519 */;
@@ -137,7 +137,7 @@ export default function ParentalConsentWarningModal(daysRemaining) {
       });
     } else {
       const tmp2Result4 = ModalActionCreatorsDefault;
-      tmp2Result4.pushLazy(asyncRequire(20834, tmp3.paths));
+      tmp2Result4.pushLazy(asyncRequire(20857, tmp3.paths));
     }
   }, items2);
   const intl = daysRemaining(callback[15]).intl;

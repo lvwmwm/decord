@@ -1,12 +1,12 @@
-// Module ID: 13981
-// Function ID: 13982
+// Module ID: 14049
+// Function ID: 14050
 // Name: useGuildPowerupCardFooterConfig
-// Dependencies: [5262, 8701, 1071, 13963, 504, 8620, 13964, 2]
+// Dependencies: [5262, 8701, 1071, 14031, 504, 8620, 14032, 2]
 // Exports: default
 
-// Module 13981 (useGuildPowerupCardFooterConfig)
+// Module 14049 (useGuildPowerupCardFooterConfig)
 import Constants from "Constants" /* 1071 */;
-import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13963 */;
+import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 14031 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8701 */;
 import size from "module_2" /* 2 */;
@@ -18,7 +18,7 @@ let GUILD_POWERUP_CONFIGURABLE_SKUS_DESKTOP;
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const useGuildPowerupRollbackEnabledDefault = tmp(13964);
+const useGuildPowerupRollbackEnabledDefault = tmp(14032);
 ({ GUILD_POWERUP_CONFIGURABLE_SKUS_DESKTOP, GUILD_POWERUP_CONFIGURABLE_SKUS_MOBILE: closure_4, PowerupActiveStatusType: hasOwnProperty } = GuildPowerupsConstants);
 const GuildFeatures = Constants.GuildFeatures;
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useGuildPowerupCardFooterConfig.tsx");

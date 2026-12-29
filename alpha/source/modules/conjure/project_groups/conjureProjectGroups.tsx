@@ -1,10 +1,10 @@
-// Module ID: 15050
-// Function ID: 15051
+// Module ID: 15105
+// Function ID: 15106
 // Name: conjureProjectGroups
 // Dependencies: [5554, 2]
 // Exports: groupConjureProjects
 
-// Module 15050 (conjureProjectGroups)
+// Module 15105 (conjureProjectGroups)
 import conjureServerProject from "conjureServerProject" /* 5554 */;
 import size from "module_2" /* 2 */;
 

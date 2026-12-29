@@ -1,7 +1,7 @@
 // Module ID: 8487
 // Function ID: 8488
 // Name: IntegrationPermissionUtils
-// Dependencies: [32, 2126, 8488, 7990, 1083, 2]
+// Dependencies: [32, 2126, 8488, 7991, 1083, 2]
 // Exports: commandName, commandPermissionChannels, commandPermissionMembersRoles, getRequiredPermissions, keyPermissions, toPermissionKey
 
 // Module 8487 (IntegrationPermissionUtils)

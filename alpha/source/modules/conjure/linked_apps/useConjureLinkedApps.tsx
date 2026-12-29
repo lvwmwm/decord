@@ -1,11 +1,11 @@
-// Module ID: 11264
-// Function ID: 11265
+// Module ID: 11263
+// Function ID: 11264
 // Name: useConjureLinkedApps
-// Dependencies: [5, 32, 19, 5552, 504, 7986, 11265, 1114, 4499, 2]
+// Dependencies: [5, 32, 19, 5552, 504, 7987, 11264, 1114, 4499, 2]
 // Exports: default
 
-// Module 11264 (useConjureLinkedApps)
-import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
+// Module 11263 (useConjureLinkedApps)
+import ConjureActionCreators from "ConjureActionCreators" /* 7987 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -50,6 +50,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
   ConjureProjectStore = tmp15;
   const tmp13 = first1(react.useState(stateFromStores), 2);
   const tmp16 = first1(react.useState(false), 2);
+  const tmp18 = tmp16[1];
   closure_7 = tmp18;
   const first2 = tmp16[0];
   const tmp19 = first1(react.useState(false), 2);
@@ -62,7 +63,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
     tmp7(tmp4);
     tmp9[1](tmp8);
     tmp15(tmp12);
-    tmp16[1](false);
+    tmp18(false);
     tmp19[1](false);
   }
   const tmp28 = _require;
@@ -97,10 +98,10 @@ export default function useConjureLinkedApps(projectId, arg1) {
   const items4 = [ConjureProjectStore];
   const items5 = [projectId];
   const stateFromStoresArray = obj3.useStateFromStoresArray(items4, () => {
-    const f133843 = (id) => id.id;
+    const f134145 = (id) => id.id;
     const items = [...ConjureProjectStore.getOwnedProjects(), ...ConjureProjectStore.getSharedWithMeProjects(), ...ConjureProjectStore.getRailProjects()];
-    const items1 = [...new Set(items.map(f133843))];
-    new Set(items.map(f133843));
+    const items1 = [...new Set(items.map(f134145))];
+    new Set(items.map(f134145));
     const found = items1.filter((item) => item !== current);
     return found.sort();
   }, items5);
@@ -162,8 +163,8 @@ export default function useConjureLinkedApps(projectId, arg1) {
                 return obj6;
               } else {
                 closure_0 = value;
-                const tmp22 = closure_129_0;
-                if (tmp22) {
+                const tmp7 = closure_129_0;
+                if (tmp7) {
                   c3(closure_0.callers);
                   obj = { live: true === closure_0.live, hasPreview: closure_0.has_preview };
                   closure_1_6(obj);
@@ -177,10 +178,10 @@ export default function useConjureLinkedApps(projectId, arg1) {
               c4 = 3;
               return { value: "JSON", done: null };
             }
-          } catch (tmp15) {
+          } catch (tmp18) {
             if (0 === c2) {
               c4 = 3;
-              throw tmp15;
+              throw tmp18;
             } else {
               c3 = 1;
             }

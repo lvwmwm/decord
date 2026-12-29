@@ -1,7 +1,7 @@
 // Module ID: 9023
 // Function ID: 9024
 // Name: ProfileEffect
-// Dependencies: [32, 19, 17, 5399, 2127, 21, 5398, 1503, 9024, 9025, 9026, 9028, 504, 1091, 9029, 9027, 6121, 9030, 2]
+// Dependencies: [32, 19, 17, 5399, 2127, 21, 5398, 1503, 9024, 9025, 9026, 9028, 504, 1091, 9029, 9027, 6122, 9030, 2]
 // Exports: default, usePreloadProfileEffect
 
 // Module 9023 (ProfileEffect)
@@ -78,7 +78,7 @@ function StaticEffect(useThumbnail) {
     const obj2 = { style: tmp.profileEffects, pointerEvents: "none", onLayout: callback };
   } else {
     obj3 = { style: tmp.profileEffects, pointerEvents: "none", onLayout: callback, children: null };
-    tmp4(6121);
+    tmp4(6122);
     if (useThumbnail) {
       reducedMotionSrc = thumbnailUrlOverride;
     }

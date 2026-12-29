@@ -1,30 +1,30 @@
-// Module ID: 15367
-// Function ID: 15368
+// Module ID: 15421
+// Function ID: 15422
 // Name: QuestEmbed
-// Dependencies: [1194, 9899, 6271, 1071, 6037, 15368, 15369, 1383, 1114, 9946, 15019, 6274, 5405, 10048, 1634, 7122, 9943, 9938, 9944, 8621, 2]
+// Dependencies: [1194, 9899, 6272, 1071, 6038, 15422, 15423, 1383, 1114, 9946, 15074, 6275, 5405, 10048, 1634, 7123, 9943, 9938, 9944, 8621, 2]
 // Exports: createQuestsEmbed
 
-// Module 15367 (QuestEmbed)
+// Module 15421 (QuestEmbed)
 import Constants from "Constants" /* 1071 */;
 import intl14 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
 import shared from "shared" /* 5405 */;
-import Constants2 from "Constants" /* 6037 */;
-import QuestTypes from "QuestTypes" /* 6274 */;
-import react_native from "react-native" /* 7122 */;
+import Constants2 from "Constants" /* 6038 */;
+import QuestTypes from "QuestTypes" /* 6275 */;
+import react_native from "react-native" /* 7123 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8621 */;
 import AnalyticsActions from "AnalyticsActions" /* 9938 */;
 import QuestDataUtils from "QuestDataUtils" /* 9943 */;
 import utils_QuestUtils from "utils/QuestUtils" /* 9944 */;
 import QuestTaskUtils from "QuestTaskUtils" /* 9946 */;
 import AssetUtils from "AssetUtils" /* 10048 */;
-import QuestCopyHooks from "QuestCopyHooks" /* 15019 */;
-import _modDef15368 from "module_15368" /* 15368 */;
-import _modDef15369 from "module_15369" /* 15369 */;
+import QuestCopyHooks from "QuestCopyHooks" /* 15074 */;
+import _modDef15422 from "module_15422" /* 15422 */;
+import _modDef15423 from "module_15423" /* 15423 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import QuestStore from "QuestStore" /* 9899 */;
-import QuestConstants from "QuestConstants" /* 6271 */;
+import QuestConstants from "QuestConstants" /* 6272 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -33,11 +33,11 @@ let metroRequire;
 const ThemeTypes = Constants.ThemeTypes;
 const InviteTypes = Constants2.InviteTypes;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef15368 };
+let obj2 = { uri: _modDef15422 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef15368 };
+let obj3 = { uri: _modDef15422 };
 obj[2] = obj3;
-let obj4 = { uri: _modDef15369 };
+let obj4 = { uri: _modDef15423 };
 obj[3] = obj4;
 let result = size.fileFinishedImporting("modules/quests/native/QuestEmbed.native.tsx");
 

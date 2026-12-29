@@ -1,17 +1,17 @@
-// Module ID: 18362
-// Function ID: 18363
+// Module ID: 18376
+// Function ID: 18377
 // Name: OrbWalletEntryRow
-// Dependencies: [19, 17, 16187, 21, 5398, 575, 7038, 1114, 2503, 7024, 8960, 5925, 7888, 2]
+// Dependencies: [19, 17, 16237, 21, 5398, 575, 7039, 1114, 2503, 7025, 8960, 5926, 7889, 2]
 // Exports: OrbWalletEntryRow
 
-// Module 18362 (OrbWalletEntryRow)
+// Module 18376 (OrbWalletEntryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef2503 from "module_2503" /* 2503 */;
-import Card_Card from "Card/Card" /* 7024 */;
-import Badge_Badge from "Badge/Badge" /* 7038 */;
-import OrbChallengesStore from "OrbChallengesStore" /* 16187 */;
+import Card_Card from "Card/Card" /* 7025 */;
+import Badge_Badge from "Badge/Badge" /* 7039 */;
+import OrbChallengesStore from "OrbChallengesStore" /* 16237 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -85,14 +85,14 @@ export function OrbWalletEntryRow(onPress) {
   const OrbsIcon = tmp3(8960).OrbsIcon;
   items = [hasOwnProperty(OrbsIcon, obj4), ];
   const obj5 = { variant: "body-sm/medium", color: "text-subtle", lineClamp: 1, style: tmp.balanceText, children: intl2.formatToPlainString(intl3.t["8xDISf"], { balance: str }) };
-  const Text = tmp3(5925).Text;
+  const Text = tmp3(5926).Text;
   intl2 = tmp3(1114).intl;
   items[1] = hasOwnProperty(Text, obj5);
   items1 = [metroRequire(View, obj3), ];
   const obj6 = { style: tmp.trailing, children: items2 };
   items2 = [hasOwnProperty(OrbWalletEntryBadge, { notificationType }), ];
   const obj7 = { size: "refresh_sm", color: nativeDefault.colors.ICON_SUBTLE, accessible: false };
-  const ChevronSmallRightIcon = tmp3(7888).ChevronSmallRightIcon;
+  const ChevronSmallRightIcon = tmp3(7889).ChevronSmallRightIcon;
   items2[1] = hasOwnProperty(ChevronSmallRightIcon, obj7);
   items1[1] = metroRequire(View, obj6);
   return hasOwnProperty(Card, obj);

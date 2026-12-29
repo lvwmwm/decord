@@ -1,10 +1,10 @@
-// Module ID: 6821
-// Function ID: 6822
+// Module ID: 6822
+// Function ID: 6823
 // Name: GuildJoinRequestAnalyticUtils
 // Dependencies: [502, 5311, 1071, 1259, 2]
 // Exports: trackMemberApplicationAction, trackMemberApplicationInterviewMessage, trackMemberApplicationViewed, trackMemberVerificationApplicationViewed
 
-// Module 6821 (GuildJoinRequestAnalyticUtils)
+// Module 6822 (GuildJoinRequestAnalyticUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

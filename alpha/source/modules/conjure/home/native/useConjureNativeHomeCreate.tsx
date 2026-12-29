@@ -1,249 +1,160 @@
-// Module ID: 19858
-// Function ID: 19859
+// Module ID: 19894
+// Function ID: 19895
 // Name: useConjureNativeHomeCreate
-// Dependencies: [32, 5, 19, 7978, 19798, 19836, 19859, 19860, 6116, 2]
+// Dependencies: [32, 19, 1509, 19538, 19541, 19540, 2]
 // Exports: default
 
-// Module 19858 (useConjureNativeHomeCreate)
-import _slicedToArray_mod from "_slicedToArray" /* 32 */;
-import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import react_mod from "react" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7978 */;
+// Module 19894 (useConjureNativeHomeCreate)
+import conjurePendingNativeCreate from "conjurePendingNativeCreate" /* 19538 */;
+import ConjureHomeTypes from "ConjureHomeTypes" /* 19540 */;
+import ConjureChatActionCreators from "ConjureChatActionCreators" /* 19541 */;
+import _slicedToArray from "_slicedToArray" /* 32 */;
+import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-let describeConjurePromptCreateFailure, ref, ref2, text;
+let navigation;
 
-let obj = function _uploadPickedFiles() {
-  obj = _asyncToGenerator(async (arg0, arg1) => {
-    let c3;
-    let c4;
-    let closure_0;
-    let closure_2;
-    let closure_1 = arg1;
-    await Promise.all(closure_1.map((item) => {
-      obj = closure_2_0(closure_2_2[4]);
-      return obj.uploadConjurePickedFile(closure_1_0, item);
-    }));
-    return arg1.map(function(errorText) {
-      if ("errorText" in errorText) {
-        const _Error = Error;
-        const self = this;
-        const self2 = this;
-        const error = new Error(errorText.errorText);
-        throw error;
-      } else {
-        return errorText;
-      }
-    });
-  });
-  return obj(...arguments);
-};
-let _slicedToArray = _slicedToArray_mod;
-let _asyncToGenerator = _asyncToGenerator_mod;
-let react = react_mod;
-const result = size.fileFinishedImporting("modules/conjure/home/native/useConjureNativeHomeCreate.tsx");
+let result = size.fileFinishedImporting("modules/conjure/home/native/useConjureNativeHomeCreate.tsx");
 
 export default function useConjureNativeHomeCreate(guildId) {
-  let c4;
-  let closure_3;
-  let closure_5;
-  let first;
-  let tmp5;
+  let _undefined;
+  let c7;
+  let items3;
+  let tmp4;
   guildId = guildId.guildId;
   let modelSettings = guildId.modelSettings;
   if (modelSettings === undefined) {
     modelSettings = null;
   }
   const onCreated = guildId.onCreated;
-  _slicedToArray = undefined;
-  _asyncToGenerator = undefined;
-  react = undefined;
-  [first, _slicedToArray] = react.useState(false);
-  const tmp4 = _slicedToArray(react.useState(null), 2);
-  [tmp5, c4] = tmp4;
-  react = react.useRef(false);
-  const effect = react.useEffect(() => {
-    closure_5.current = true;
+  const onResetComposer = guildId.onResetComposer;
+  const onRestoreComposer = guildId.onRestoreComposer;
+  let flag = guildId.composerReady;
+  if (flag === undefined) {
+    flag = true;
+  }
+  c7 = undefined;
+  let obj = guildId(modelSettings[2]);
+  navigation = obj.useNavigation();
+  let tmp3 = onCreated(onResetComposer.useState(false), 2);
+  [tmp4, c7] = tmp3;
+  const ref = onResetComposer.useRef(false);
+  const ref2 = onResetComposer.useRef(false);
+  const ref3 = onResetComposer.useRef(false);
+  const ref4 = onResetComposer.useRef(null);
+  const ref5 = onResetComposer.useRef(onResetComposer);
+  const ref6 = onResetComposer.useRef(onRestoreComposer);
+  const items = [onResetComposer, onRestoreComposer];
+  const layoutEffect = onResetComposer.useLayoutEffect(() => {
+    ref5.current = onResetComposer;
+    ref6.current = onRestoreComposer;
+  }, items);
+  const items1 = [flag, navigation];
+  const callback = onResetComposer.useCallback(() => {
+    if (ref.current) {
+      const tmp = flag;
+      if (tmp) {
+        if (navigation.isFocused()) {
+          const obj = conjurePendingNativeCreate;
+          const result = obj.peekRestoredNativeHomeDraft();
+          let tmp7 = null != result;
+          const tmp3 = require;
+          if (tmp7) {
+            const current = ref6.current;
+            let currentResult;
+            if (current != null) {
+              currentResult = current(result.prompt, result.files, result.onlyIfEmpty);
+            }
+            tmp7 = currentResult;
+          }
+          if (tmp7) {
+            const tmp3Result = tmp3(19538);
+            const result1 = tmp3Result.clearRestoredNativeHomeDraft(result);
+          }
+        }
+      }
+    }
+  }, items1);
+  const callback1 = onResetComposer.useCallback(() => {
+    if (ref3.current) {
+      tmp.current = false;
+      if (null != ref4.current) {
+        const _clearTimeout = clearTimeout;
+        clearTimeout(ref4.current);
+        ref4.current = null;
+      }
+      ref2.current = false;
+      if (ref.current) {
+        _undefined(false);
+        const current = ref5.current;
+        if (current != null) {
+          current();
+        }
+      }
+    }
+  }, []);
+  const effect = onResetComposer.useEffect(() => {
+    ref.current = true;
     return () => {
-      closure_1_5.current = false;
+      closure_1_8.current = false;
+      if (null != ref.current) {
+        const _clearTimeout = clearTimeout;
+        clearTimeout(ref.current);
+        ref.current = null;
+      }
     };
   }, []);
-  let closure_6 = react.useRef(false);
-  const useCallback = react.useCallback;
-  let closure_0 = _asyncToGenerator(async (guildId, modelSettings) => {
-    let closure_4;
-    let c6 = 0;
-    let c7 = 0;
-    let c5 = 0;
-    return (async (arg0, value) => {
-      let fn;
-      function whenFirstPromptShown(value) {
-        closure_0 = value;
-        const promise = new Promise((fn) => {
-          const f150146 = (role) => "user" === role.role;
-          closure_0 = fn;
-          function check() {
-            const messages = ref2.getMessages(closure_0);
-            obj = ref2;
-            if (messages.some(f150146)) {
-              obj.removeChangeListener(check);
-              const _clearTimeout = clearTimeout;
-              clearTimeout(timerId);
-              closure_0();
-            }
-          }
-          const timerId = setTimeout(function finish() {
-            ref2.removeChangeListener(check);
-            clearTimeout(timerId);
-            fn();
-          }, 10000);
-          obj = closure_1_6;
-          closure_1_6.addChangeListener(check);
-          let messages = closure_1_6.getMessages(closure_0);
-          if (messages.some(f150146)) {
-            obj.removeChangeListener(check);
-            let _clearTimeout = clearTimeout;
-            clearTimeout(timerId);
-            fn();
-          }
-        });
-        return promise;
+  const items2 = [navigation, callback1, callback];
+  const effect1 = onResetComposer.useEffect(() => {
+    let focused;
+    callback();
+    const obj = guildId(modelSettings[3]);
+    let closure_0 = obj.subscribePendingNativeCreates(callback);
+    let closure_1 = navigation.addListener("transitionEnd", () => {
+      const current = ref.current && !focused.isFocused();
+      if (current) {
+        callback1();
       }
-      if (c7 === 2) {
-        c7 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
-        if (arg0 === 1) {
-          throw value;
-        } else if (arg0 === 2) {
-          return { value, done: true };
-        } else {
-          return { value: "JSON", done: null };
-        }
+    });
+    let closure_2 = navigation.addListener("focus", () => {
+      if (ref.current) {
+        callback1();
+      }
+      callback();
+    });
+    return () => {
+      closure_0();
+      closure_1();
+      closure_2();
+    };
+  }, items2);
+  const obj2 = {
+    sending: tmp4,
+    handleSend: onResetComposer.useCallback((str, files) => {
+      if (ref2.current) {
+        return Promise.resolve(false);
       } else {
-        try {
-          let closure_2;
-          c7 = 2;
-          if (0 === ref2) {
-            if (arg0 === 1) {
-              c7 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c7 = 3;
-              return { value, done: true };
-            } else {
-              closure_2 = undefined;
-              text = undefined;
-              const str4 = guildId;
-              if (ref2.current) {
-                c7 = 3;
-                return { value: false, done: true };
-              } else {
-                ref2.current = true;
-                text(true);
-                tmp77(null);
-                const obj8 = guildId(onCreated[5]);
-                obj8.setComposerDraft(guildId(onCreated[6]).CONJURE_HOME_DRAFT_KEY, "");
-                ref = 2;
-                const obj4 = { guildId, modelSettings, prompt: str4.trim(), upload: fn };
-                fn = undefined;
-                const tmp74 = closure_2_1(onCreated[7]);
-                if (arr.length > 0) {
-                  fn = (arg0) => {
-                    function uploadPickedFiles() {
-                      return closure_1_7(...arguments);
-                    }
-                    return uploadPickedFiles(arg0, closure_1_1);
-                  };
-                }
-                ref2 = 3;
-                c7 = 1;
-                const obj7 = { value: tmp74(obj4), done: false };
-                return obj7;
-              }
-            }
-          } else if (1 === ref2) {
-            ref = 0;
-            ref2.current = false;
-            text(false);
-            throw tmp77;
-          } else if (2 === ref2) {
-            ref = 1;
-            const obj5 = guildId(onCreated[5]);
-            obj5.setComposerDraft(guildId(onCreated[6]).CONJURE_HOME_DRAFT_KEY, guildId);
-            describeConjurePromptCreateFailure = guildId(onCreated[7]).describeConjurePromptCreateFailure;
-            guildId(onCreated[7]);
-            text = describeConjurePromptCreateFailure(tmp77);
-            if (ref.current) {
-              tmp77(text);
-            } else {
-              const obj9 = { text, variant: "critical" };
-              const obj6 = closure_2_1(onCreated[8]);
-              obj6.open("CONJURE_HOME_CREATE_FAILED", obj9);
-            }
-            ref = 0;
-            ref2.current = false;
-            text(false);
-            c7 = 3;
-            return { value: false, done: true };
-          } else if (3 === ref2) {
-            if (arg0 === 1) {
-              c7 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              ref = 0;
-              ref2.current = false;
-              text(false);
-              c7 = 3;
-              return { value, done: true };
-            } else {
-              closure_2 = value;
-              ref2 = 4;
-              c7 = 1;
-              const obj11 = { value: whenFirstPromptShown(closure_2), done: false };
-              return obj11;
-            }
-          } else if (arg0 === 1) {
-            c7 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            ref = 0;
-            ref2.current = false;
-            text(false);
-            c7 = 3;
-            return { value, done: true };
-          } else {
-            if (ref.current) {
-              describeConjurePromptCreateFailure(closure_2);
-            }
-            ref = 0;
-            ref2.current = false;
-            const current = ref.current;
-            text(false);
-            c7 = 3;
-            obj = { value: current, done: true };
-            return obj;
-          }
-        } catch (tmp77) {
-          if (0 === ref) {
-            c7 = 3;
-            throw tmp77;
-          } else if (1 === tmp79) {
-            ref2 = 1;
-          } else {
-            ref2 = 2;
-          }
+        ref2.current = true;
+        _undefined(true);
+        const obj = ConjureChatActionCreators;
+        obj.setComposerDraft(ConjureHomeTypes.CONJURE_HOME_DRAFT_KEY, "");
+        ({ guildId, modelSettings, prompt: str.trim(), files });
+        const startPendingNativeCreate = conjurePendingNativeCreate.startPendingNativeCreate;
+        conjurePendingNativeCreate;
+        const tmp4 = _undefined;
+        if (ref.current) {
+          ref3.current = true;
+          onCreated(tmp12);
+          const _setTimeout = setTimeout;
+          ref4.current = setTimeout(callback1, 8000);
+        } else {
+          ref2.current = false;
+          tmp4(false);
         }
+        return Promise.resolve(false);
       }
-    })();
-  });
-  const items = [guildId, modelSettings, onCreated];
-  obj = {
-    sending: first,
-    createError: tmp5,
-    handleSend: useCallback(function() {
-      return closure_0(...arguments);
-    }, items)
+    }, items3)
   };
-  return obj;
+  items3 = [guildId, modelSettings, onCreated, callback1];
+  return obj2;
 };

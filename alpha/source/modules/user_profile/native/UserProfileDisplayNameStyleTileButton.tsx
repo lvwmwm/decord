@@ -1,10 +1,10 @@
-// Module ID: 17140
-// Function ID: 17141
+// Module ID: 17188
+// Function ID: 17189
 // Name: UserProfileDisplayNameStyleTileButton
-// Dependencies: [19, 17, 5399, 8902, 21, 5398, 575, 504, 8910, 5226, 7031, 1114, 17070, 10670, 10671, 7035, 2]
+// Dependencies: [19, 17, 5399, 8902, 21, 5398, 575, 504, 8910, 5226, 7032, 1114, 17118, 10670, 10671, 7036, 2]
 // Exports: default
 
-// Module 17140 (UserProfileDisplayNameStyleTileButton)
+// Module 17188 (UserProfileDisplayNameStyleTileButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8910 */;
@@ -57,10 +57,10 @@ export default function UserProfileDisplayNameStyleTileButton(user) {
   const GifAutoPlay = user(5226).GifAutoPlay;
   const setting = GifAutoPlay.useSetting();
   const obj3 = { accessibilityRole: "button", accessibilityLabel: intl.string(user(1114).t.lsjENp), accessibilityValue: obj4, accessibilityHint: intl2.string(user(1114).t["4lAcxv"]), onPress, style: tmp.button, children: null };
-  const PressableHighlight = user(7031).PressableHighlight;
+  const PressableHighlight = user(7032).PressableHighlight;
   intl = user(1114).intl;
   obj4 = { text: obj5.getDisplayNameStyleAccessibleValue(displayNameStyles) };
-  obj5 = user(17070);
+  obj5 = user(17118);
   intl2 = user(1114).intl;
   const obj6 = { style: tmp.previewContainer, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
   const obj7 = { userId: user.id, userName: displayName, pendingDisplayNameStyles: displayNameStyles, ignoreDisabledStylesSetting: true, effectDisplayType: null, variant: "heading-xl/semibold", defaultColor: "text-muted", lineClamp: 1 };
@@ -73,7 +73,7 @@ export default function UserProfileDisplayNameStyleTileButton(user) {
     }
     obj7.effectDisplayType = STATIC;
     obj6.children = closure_6(tmp10, obj7);
-    const items2 = [closure_6(tmp9, obj6), closure_6(user(7035).TableRowArrow, {})];
+    const items2 = [closure_6(tmp9, obj6), closure_6(user(7036).TableRowArrow, {})];
     obj3.children = items2;
     return tmp7(PressableHighlight, obj3);
   }

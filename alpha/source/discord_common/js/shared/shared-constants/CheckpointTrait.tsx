@@ -1,9 +1,9 @@
-// Module ID: 6384
-// Function ID: 6385
+// Module ID: 6385
+// Function ID: 6386
 // Name: CheckpointTrait
 // Dependencies: [2]
 
-// Module 6384 (CheckpointTrait)
+// Module 6385 (CheckpointTrait)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CheckpointTrait.tsx");

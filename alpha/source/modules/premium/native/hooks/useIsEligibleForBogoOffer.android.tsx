@@ -1,7 +1,7 @@
 // Module ID: 10688
 // Function ID: 10689
 // Name: useIsEligibleForBogoOffer
-// Dependencies: [19, 2188, 9831, 1394, 504, 6218, 10455, 10459, 10689, 2]
+// Dependencies: [19, 2188, 9831, 1394, 504, 6219, 10455, 10459, 10689, 2]
 // Exports: useIsEligibleForBogoOffer
 
 // Module 10688 (useIsEligibleForBogoOffer)
@@ -26,7 +26,7 @@ export function useIsEligibleForBogoOffer() {
   const items1 = [SubscriptionStore];
   const obj2 = forceUpdate(504);
   const stateFromStores1 = obj2.useStateFromStores(items1, () => premiumTypeSubscription.getPremiumTypeSubscription());
-  const obj4 = forceUpdate(6218);
+  const obj4 = forceUpdate(6219);
   const premiumTrialOffer = obj4.usePremiumTrialOffer();
   const obj5 = forceUpdate(10455);
   const premiumDiscountOffer = obj5.usePremiumDiscountOffer();

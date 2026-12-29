@@ -1,13 +1,13 @@
 // Module ID: 9295
 // Function ID: 9296
 // Name: isOptInEnabled
-// Dependencies: [5262, 5330, 6265, 1392, 1071, 504, 2]
+// Dependencies: [5262, 5330, 6266, 1392, 1071, 504, 2]
 // Exports: isOptInEnabledForGuild, useOptInEnabledForGuild, useShouldShowOnboardingAdminUpsellForGuild
 
 // Module 9295 (isOptInEnabled)
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

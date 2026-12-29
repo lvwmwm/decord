@@ -1,19 +1,19 @@
-// Module ID: 19310
-// Function ID: 19311
+// Module ID: 19333
+// Function ID: 19334
 // Name: SoundboardSoundPickerCategories
-// Dependencies: [19, 17, 1392, 1071, 21, 9034, 5398, 575, 6912, 6873, 1114, 11668, 6143, 19308, 9648, 7031, 1189, 6985, 9017, 7189, 504, 2183, 10294, 1637, 5998, 10976, 7792, 2]
+// Dependencies: [19, 17, 1392, 1071, 21, 9034, 5398, 575, 6913, 6874, 1114, 11667, 6144, 19331, 9648, 7032, 1189, 6986, 9017, 7190, 504, 2183, 10294, 1637, 5999, 10976, 7793, 2]
 
-// Module 19310 (SoundboardSoundPickerCategories)
+// Module 19333 (SoundboardSoundPickerCategories)
 import nativeDefault from "native" /* 575 */;
-import GuildIconDefault from "GuildIcon" /* 6873 */;
-import SoundboardTypes from "SoundboardTypes" /* 6912 */;
-import LockIcon from "LockIcon" /* 6985 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
+import GuildIconDefault from "GuildIcon" /* 6874 */;
+import SoundboardTypes from "SoundboardTypes" /* 6913 */;
+import LockIcon from "LockIcon" /* 6986 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
 import IndicatorDot from "IndicatorDot" /* 9017 */;
 import ClipView from "ClipView" /* 9034 */;
 import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10294 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11668 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 19308 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11667 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 19331 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -89,7 +89,7 @@ function SoundCategoryItem(style) {
     const intl4 = tmp2(1114).intl;
     stringResult = intl4.string(tmp2(1114).t["+cGVV6"]);
     const obj4 = { style: tmp.keyboardItem };
-    tmp6 = React4(tmp2(6143).ClockIcon, obj4);
+    tmp6 = React4(tmp2(6144).ClockIcon, obj4);
     tmp5 = null;
     tmp18Result = null;
   } else if (SoundboardTypes.SoundboardSoundGridSectionType.DEFAULTS === type) {
@@ -130,7 +130,7 @@ function SoundCategoryItem(style) {
     children: tmp21(View, obj7)
   };
   combined = stringResult;
-  const PressableOpacity = tmp2(7031).PressableOpacity;
+  const PressableOpacity = tmp2(7032).PressableOpacity;
   if (flag) {
     const intl6 = tmp2(1114).intl;
     const _HermesInternal = HermesInternal;

@@ -1,13 +1,13 @@
-// Module ID: 20799
-// Function ID: 20800
+// Module ID: 20822
+// Function ID: 20823
 // Name: JankNavigationReporter
-// Dependencies: [5544, 18759, 18763, 18764, 5547, 2]
+// Dependencies: [5544, 18773, 18777, 18778, 5547, 2]
 
-// Module 20799 (JankNavigationReporter)
+// Module 20822 (JankNavigationReporter)
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import getJankScreenName from "getJankScreenName" /* 18759 */;
-import react_nativeDefault from "react-native" /* 18763 */;
-import getJankSurfaceName from "getJankSurfaceName" /* 18764 */;
+import getJankScreenName from "getJankScreenName" /* 18773 */;
+import react_nativeDefault from "react-native" /* 18777 */;
+import getJankSurfaceName from "getJankSurfaceName" /* 18778 */;
 import size from "module_2" /* 2 */;
 
 const getJankScreenNameDefault = getJankScreenName;

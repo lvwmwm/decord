@@ -1,22 +1,22 @@
-// Module ID: 14803
-// Function ID: 14804
+// Module ID: 14862
+// Function ID: 14863
 // Name: useGlobalStatusIndicatorState
-// Dependencies: [5250, 5594, 14804, 1071, 10146, 14805, 504, 12076, 14801, 5543, 9326, 12077, 14806, 2]
+// Dependencies: [5250, 5595, 14863, 1071, 10146, 14864, 504, 12075, 14860, 5543, 9326, 12076, 14865, 2]
 // Exports: useGlobalStatusIndicatorState
 
-// Module 14803 (useGlobalStatusIndicatorState)
+// Module 14862 (useGlobalStatusIndicatorState)
 import Constants from "Constants" /* 1071 */;
-import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 12076 */;
-import ConnectivityConstants from "ConnectivityConstants" /* 14804 */;
-import useVoiceStateForRemoteSessionDefault from "useVoiceStateForRemoteSession" /* 14805 */;
+import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 12075 */;
+import ConnectivityConstants from "ConnectivityConstants" /* 14863 */;
+import useVoiceStateForRemoteSessionDefault from "useVoiceStateForRemoteSession" /* 14864 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
 
 let tmp4;
-const useMyCurrentStageChannelDefault = tmp4(14806);
+const useMyCurrentStageChannelDefault = tmp4(14865);
 const RTC_PANEL_HEIGHT = ConnectivityConstants.RTC_PANEL_HEIGHT;
 const EMPTY_STRING_SNOWFLAKE_ID = Constants.EMPTY_STRING_SNOWFLAKE_ID;
 const result = size.fileFinishedImporting("modules/connectivity/native/useGlobalStatusIndicatorState.tsx");
@@ -50,7 +50,7 @@ export function useGlobalStatusIndicatorState(flag) {
     }
     return isGuildStageVoiceResult;
   }, items2);
-  const obj4 = stateFromStores(14801);
+  const obj4 = stateFromStores(14860);
   let num = obj4.useGetStageRTCPanelHeight(stateFromStores);
   stateFromStores(5543);
   let tmp12 = null != tmp5;
@@ -63,7 +63,7 @@ export function useGlobalStatusIndicatorState(flag) {
     }
     tmp12 = getVoiceChannelKey(channelId) !== tmp11;
   }
-  const tmpResult2 = stateFromStores(12077);
+  const tmpResult2 = stateFromStores(12076);
   let isVoicePanelShowing = tmpResult2.useIsVoicePanelShowing();
   const tmp15 = null != useMyCurrentStageChannelDefault();
   if (!isVoicePanelShowing) {

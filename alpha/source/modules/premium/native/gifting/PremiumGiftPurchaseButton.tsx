@@ -1,14 +1,14 @@
-// Module ID: 14377
-// Function ID: 14378
+// Module ID: 14441
+// Function ID: 14442
 // Name: PremiumGiftPurchaseButton
-// Dependencies: [19, 17, 9098, 9831, 1071, 21, 5398, 575, 7518, 1509, 10681, 10463, 504, 9835, 10708, 8983, 10493, 10679, 12292, 1114, 10709, 10711, 2999, 10250, 10713, 10704, 7861, 5925, 5939, 5991, 2]
+// Dependencies: [19, 17, 9098, 9831, 1071, 21, 5398, 575, 7519, 1509, 10681, 10463, 504, 9835, 10708, 8983, 10493, 10679, 12370, 1114, 10709, 10711, 2999, 10250, 10713, 10704, 7862, 5926, 5940, 5992, 2]
 // Exports: default
 
-// Module 14377 (PremiumGiftPurchaseButton)
+// Module 14441 (PremiumGiftPurchaseButton)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ChatInputUtils from "ChatInputUtils" /* 5991 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7518 */;
+import ChatInputUtils from "ChatInputUtils" /* 5992 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7519 */;
 import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10493 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -26,7 +26,7 @@ let closure_4;
 let hasOwnProperty;
 let tmp;
 const _modDef2999 = tmp(2999);
-const AnalyticsLocationDefault = tmp(7861);
+const AnalyticsLocationDefault = tmp(7862);
 const useShouldShowGiftingPromotionDecoDefault = tmp(10708);
 const PremiumGiftPromotionDetailsDefault = tmp(10711);
 const GiftingBadgeProgressBannerDefault = tmp(10713);
@@ -125,7 +125,7 @@ export default function PremiumGiftPurchaseButton(defaultSelection) {
       setSelectedGiftingPromotionReward(claimableRewards[0]);
     }
   }, items2);
-  const tmp4Result4 = tmp4(12292);
+  const tmp4Result4 = tmp4(12370);
   const product = tmp4Result4.useFetchCollectiblesProduct(selectedGiftingPromotionReward).product;
   const tmp14 = null != product && product.items.length > 0;
   const intl = tmp4(1114).intl;
@@ -157,7 +157,7 @@ export default function PremiumGiftPurchaseButton(defaultSelection) {
     let tmp30 = !tmp11;
     if (tmp30) {
       const obj7 = { variant: "body-sm/normal", children: intl6.format(tmp4(1114).t.hYoGUM, obj8) };
-      const Text = tmp4(5925).Text;
+      const Text = tmp4(5926).Text;
       intl6 = tmp4(1114).intl;
       obj8 = { paidURL: MarketingURLs.PAID_TERMS };
       tmp30 = closure_9(Text, obj7);
@@ -165,7 +165,7 @@ export default function PremiumGiftPurchaseButton(defaultSelection) {
     items3[1] = tmp30;
     const obj9 = { loading: isPurchasing, variant: str, text: stringResult, disabled: tmp34, onPress };
     tmp34 = !canPurchaseIAP;
-    const Button = tmp4(5939).Button;
+    const Button = tmp4(5940).Button;
     const tmp33 = closure_9;
     if (canPurchaseIAP) {
       tmp34 = isPurchasing;

@@ -1,15 +1,15 @@
-// Module ID: 18437
-// Function ID: 18438
+// Module ID: 18451
+// Function ID: 18452
 // Name: UserSettingsDesignSystemLegacyButton
-// Dependencies: [19, 17, 21, 1189, 5925, 5939, 5398, 575, 5924, 8423, 2]
+// Dependencies: [19, 17, 21, 1189, 5926, 5940, 5398, 575, 5925, 8423, 2]
 // Exports: default
 
-// Module 18437 (UserSettingsDesignSystemLegacyButton)
+// Module 18451 (UserSettingsDesignSystemLegacyButton)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
 import _mod8423 from "module_8423" /* 8423 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -43,7 +43,7 @@ function ComparisonRow(entry) {
   const tmp9 = hasItem && tmp.darkBg;
   items[1] = tmp9;
   let str = "text-muted";
-  const Text = tmp4(5925).Text;
+  const Text = tmp4(5926).Text;
   if (hasItem) {
     str = "text-default";
   }

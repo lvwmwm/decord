@@ -1,10 +1,10 @@
-// Module ID: 16371
-// Function ID: 16372
+// Module ID: 16422
+// Function ID: 16423
 // Name: conjureServerWidgetConsent
-// Dependencies: [5, 8029, 11032, 1392, 11039, 16372, 8033, 11033, 11036, 8072, 1114, 11035, 4499, 1245, 15480, 6042, 8073, 1384, 2]
+// Dependencies: [5, 8029, 11032, 1392, 11039, 16423, 8033, 11033, 11036, 8072, 1114, 11035, 4499, 1245, 15534, 6043, 8073, 1384, 2]
 // Exports: addOwnConjureWidgetToProfile, getConjureServerWidgetConsentRequest, isLoadedProfile, isTurningOnConjureServerWidget
 
-// Module 16371 (conjureServerWidgetConsent)
+// Module 16422 (conjureServerWidgetConsent)
 import intl2 from "intl" /* 1114 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8072 */;

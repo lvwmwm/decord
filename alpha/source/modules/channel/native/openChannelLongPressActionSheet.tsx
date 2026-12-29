@@ -1,11 +1,11 @@
 // Module ID: 10881
 // Function ID: 10882
 // Name: openChannelLongPressActionSheet
-// Dependencies: [5834, 10882, 2128, 2]
+// Dependencies: [5835, 10882, 2128, 2]
 // Exports: openChannelLongPressActionSheet
 
 // Module 10881 (openChannelLongPressActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/channel/native/openChannelLongPressActionSheet.tsx");

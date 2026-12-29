@@ -1,28 +1,28 @@
-// Module ID: 17674
-// Function ID: 17675
+// Module ID: 17722
+// Function ID: 17723
 // Name: OrbsArcadeRewardShelf
-// Dependencies: [19, 17, 2199, 17639, 21, 575, 5398, 5944, 504, 14071, 9034, 5925, 1114, 17640, 17654, 17657, 17641, 9740, 6215, 17675, 17663, 17656, 671, 17648, 17649, 5952, 12432, 2]
+// Dependencies: [19, 17, 2199, 17687, 21, 575, 5398, 5945, 504, 14139, 9034, 5926, 1114, 17688, 17702, 17705, 17689, 9740, 6216, 17723, 17711, 17704, 671, 17696, 17697, 5953, 12508, 2]
 // Exports: default
 
-// Module 17674 (OrbsArcadeRewardShelf)
+// Module 17722 (OrbsArcadeRewardShelf)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import intl4 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ButtonConstants from "ButtonConstants" /* 5944 */;
-import useCountdownDefault from "useCountdown" /* 6215 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17640 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17641 */;
-import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17648 */;
-import openOrbsArcadeSheets from "openOrbsArcadeSheets" /* 17649 */;
-import OrbsArcadeRewardPreviewDefault from "OrbsArcadeRewardPreview" /* 17654 */;
-import OrbsArcadeRewardStatusLabelDefault from "OrbsArcadeRewardStatusLabel" /* 17657 */;
-import OrbsArcadeWindowUtils from "OrbsArcadeWindowUtils" /* 17663 */;
-import ChestLogoSpotIllustration from "ChestLogoSpotIllustration" /* 17675 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ButtonConstants from "ButtonConstants" /* 5945 */;
+import useCountdownDefault from "useCountdown" /* 6216 */;
+import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17688 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17689 */;
+import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17696 */;
+import openOrbsArcadeSheets from "openOrbsArcadeSheets" /* 17697 */;
+import OrbsArcadeRewardPreviewDefault from "OrbsArcadeRewardPreview" /* 17702 */;
+import OrbsArcadeRewardStatusLabelDefault from "OrbsArcadeRewardStatusLabel" /* 17705 */;
+import OrbsArcadeWindowUtils from "OrbsArcadeWindowUtils" /* 17711 */;
+import ChestLogoSpotIllustration from "ChestLogoSpotIllustration" /* 17723 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17639 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17687 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -68,13 +68,13 @@ function OrbsArcadeClaimableRewardsShelfContent(rewards) {
       return closure_1_9(OrbsArcadePileReward, obj, reward.id);
     })
   };
-  const Pile = rewards(14071).Pile;
+  const Pile = rewards(14139).Pile;
   items2 = [closure_9(Pile, obj3), ];
   const obj4 = { style: tmp.rewardShelfCopy, children: items3 };
   const obj5 = { variant: "heading-xs/semibold", color: "text-default", children: intl.string(rewards(1114).t.DCCcdz) };
-  const Text = rewards(5925).Text;
+  const Text = rewards(5926).Text;
   intl = rewards(1114).intl;
-  items3 = [closure_9(Text, obj5), closure_9(rewards(5925).Text, { variant: "heading-xs/semibold", color: "text-subtle", lineClamp: 2, children: memo })];
+  items3 = [closure_9(Text, obj5), closure_9(rewards(5926).Text, { variant: "heading-xs/semibold", color: "text-subtle", lineClamp: 2, children: memo })];
   items2[1] = closure_10(closure_6, obj4);
   return closure_10(closure_11, obj2);
 }
@@ -154,7 +154,7 @@ function OrbsArcadeAllRewardsClaimedShelfContent(windowEndsAt) {
   const tmp9 = React4;
   if (null != windowEndsAt) {
     const obj6 = { variant: "body-xs/medium", color: "text-muted", children: formatToPlainString(fkzORZ, obj7) };
-    const Text2 = tmp11(5925).Text;
+    const Text2 = tmp11(5926).Text;
     const intl2 = tmp11(1114).intl;
     formatToPlainString = intl2.formatToPlainString;
     obj7 = { duration: tmp11Result.formatOrbsArcadeTimeUntil(tmp3Result) };

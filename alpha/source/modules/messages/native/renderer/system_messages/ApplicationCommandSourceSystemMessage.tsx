@@ -1,12 +1,12 @@
 // Module ID: 8708
 // Function ID: 8709
 // Name: ApplicationCommandSourceSystemMessage
-// Dependencies: [1071, 6896, 8709, 8647, 1114, 8649, 8651, 2]
+// Dependencies: [1071, 6897, 8709, 8647, 1114, 8649, 8651, 2]
 // Exports: createApplicationCommandSourceSystemMessage
 
 // Module 8708 (ApplicationCommandSourceSystemMessage)
 import Constants from "Constants" /* 1071 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6896 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6897 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8647 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8649 */;
 import _slicedToArray from "_slicedToArray" /* 8709 */;

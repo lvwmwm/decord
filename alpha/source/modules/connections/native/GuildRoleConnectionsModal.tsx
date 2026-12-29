@@ -1,9 +1,9 @@
-// Module ID: 12470
-// Function ID: 12471
+// Module ID: 12546
+// Function ID: 12547
 // Name: GuildRoleConnectionsModal
-// Dependencies: [19, 21, 1114, 8096, 8097, 12471, 7534, 2]
+// Dependencies: [19, 21, 1114, 8096, 8097, 12547, 7535, 2]
 
-// Module 12470 (GuildRoleConnectionsModal)
+// Module 12546 (GuildRoleConnectionsModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import react from "react" /* 19 */;
@@ -39,7 +39,7 @@ const memoResult = react.memo(function GuildRoleConnectionsModal(guildId) {
     obj[GUILD_ROLE_CONNECTIONS_SCREEN] = obj2;
     return obj;
   }, items);
-  return jsx(guildId(7534).Navigator, { screens: memo, initialRouteName: GUILD_ROLE_CONNECTIONS_SCREEN });
+  return jsx(guildId(7535).Navigator, { screens: memo, initialRouteName: GUILD_ROLE_CONNECTIONS_SCREEN });
 });
 const result = size.fileFinishedImporting("modules/connections/native/GuildRoleConnectionsModal.tsx");
 

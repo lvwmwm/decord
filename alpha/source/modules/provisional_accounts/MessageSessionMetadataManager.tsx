@@ -1,12 +1,12 @@
-// Module ID: 20777
-// Function ID: 20778
+// Module ID: 20800
+// Function ID: 20801
 // Name: MessageSessionMetadataManager
-// Dependencies: [1071, 7785, 1259, 2]
+// Dependencies: [1071, 7786, 1259, 2]
 
-// Module 20777 (MessageSessionMetadataManager)
+// Module 20800 (MessageSessionMetadataManager)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

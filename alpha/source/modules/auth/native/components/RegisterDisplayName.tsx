@@ -1,18 +1,18 @@
-// Module ID: 18713
-// Function ID: 18714
+// Module ID: 18727
+// Function ID: 18728
 // Name: RegisterDisplayName
-// Dependencies: [5, 32, 19, 17, 17225, 18694, 18695, 21, 5398, 575, 1114, 7490, 1509, 18691, 18709, 18693, 1091, 18708, 16002, 17226, 8096, 7503, 7512, 7135, 5939, 6868, 2]
+// Dependencies: [5, 32, 19, 17, 17273, 18708, 18709, 21, 5398, 575, 1114, 7491, 1509, 18705, 18723, 18707, 1091, 18722, 16054, 17274, 8096, 7504, 7513, 7136, 5940, 6869, 2]
 // Exports: default
 
-// Module 18713 (RegisterDisplayName)
+// Module 18727 (RegisterDisplayName)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UniqueUsernamesStore from "UniqueUsernamesStore" /* 17225 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18694 */;
-import RegistrationConstants from "RegistrationConstants" /* 18695 */;
+import UniqueUsernamesStore from "UniqueUsernamesStore" /* 17273 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18708 */;
+import RegistrationConstants from "RegistrationConstants" /* 18709 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

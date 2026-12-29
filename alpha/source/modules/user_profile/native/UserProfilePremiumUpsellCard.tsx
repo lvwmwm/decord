@@ -1,18 +1,18 @@
-// Module ID: 17187
-// Function ID: 17188
+// Module ID: 17235
+// Function ID: 17236
 // Name: UserProfilePremiumUpsellCard
-// Dependencies: [19, 1071, 21, 7861, 17100, 5925, 1509, 7526, 1114, 6217, 7834, 10452, 10328, 17186, 2]
+// Dependencies: [19, 1071, 21, 7862, 17148, 5926, 1509, 7527, 1114, 6218, 7835, 10452, 10328, 17234, 2]
 // Exports: UserProfilePremiumUpsellCard
 
-// Module 17187 (UserProfilePremiumUpsellCard)
+// Module 17235 (UserProfilePremiumUpsellCard)
 import Fragment from "Fragment" /* 21 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7526 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7527 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10328 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10452 */;
-import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 17100 */;
-import UserProfileAnimatedFloatingUpsellDefault from "UserProfileAnimatedFloatingUpsell" /* 17186 */;
+import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 17148 */;
+import UserProfileAnimatedFloatingUpsellDefault from "UserProfileAnimatedFloatingUpsell" /* 17234 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -48,7 +48,7 @@ function GetNitroCard() {
   let analyticsLocations;
   let intl2;
   let tmp = analyticsLocations;
-  let obj = analyticsLocations(6217);
+  let obj = analyticsLocations(6218);
   const nitroTrialCtaOverride = obj.useNitroTrialCtaOverride();
   analyticsLocations = useAnalyticsLocationsDefault(items).analyticsLocations;
   items = [analyticsLocations];

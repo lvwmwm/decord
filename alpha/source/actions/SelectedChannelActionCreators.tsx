@@ -1,14 +1,14 @@
-// Module ID: 6239
-// Function ID: 6240
+// Module ID: 6240
+// Function ID: 6241
 // Name: SelectedChannelActionCreators
-// Dependencies: [5588, 5250, 2140, 1071, 6240, 572, 1100, 14917, 2]
+// Dependencies: [5589, 5250, 2140, 1071, 6241, 572, 1100, 14976, 2]
 
-// Module 6239 (SelectedChannelActionCreators)
+// Module 6240 (SelectedChannelActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
-import SelectedChannelActionCreatorsAdditional from "SelectedChannelActionCreatorsAdditional" /* 6240 */;
-import GameConsoleActionCreatorsAll from "GameConsoleActionCreators" /* 14917 */;
-import GameConsoleStore from "GameConsoleStore" /* 5588 */;
+import SelectedChannelActionCreatorsAdditional from "SelectedChannelActionCreatorsAdditional" /* 6241 */;
+import GameConsoleActionCreatorsAll from "GameConsoleActionCreators" /* 14976 */;
+import GameConsoleStore from "GameConsoleStore" /* 5589 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import Constants from "Constants" /* 1071 */;

@@ -1,22 +1,22 @@
-// Module ID: 15753
-// Function ID: 15754
+// Module ID: 15805
+// Function ID: 15806
 // Name: useSteamContactSync
-// Dependencies: [5, 32, 19, 17, 502, 7641, 5340, 1071, 3, 504, 15752, 559, 15710, 15711, 7857, 1289, 6145, 1384, 7858, 8197, 2]
+// Dependencies: [5, 32, 19, 17, 502, 7642, 5340, 1071, 3, 504, 15804, 559, 15762, 15763, 7858, 1289, 6146, 1384, 7859, 8197, 2]
 // Exports: default
 
-// Module 15753 (useSteamContactSync)
+// Module 15805 (useSteamContactSync)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import BackoffDefault from "Backoff" /* 559 */;
-import BrowserManager from "BrowserManager" /* 6145 */;
-import SteamContactSyncConnection from "SteamContactSyncConnection" /* 15710 */;
-import SteamContactSyncSettings from "SteamContactSyncSettings" /* 15711 */;
-import SteamContactSyncUtils from "SteamContactSyncUtils" /* 15752 */;
+import BrowserManager from "BrowserManager" /* 6146 */;
+import SteamContactSyncConnection from "SteamContactSyncConnection" /* 15762 */;
+import SteamContactSyncSettings from "SteamContactSyncSettings" /* 15763 */;
+import SteamContactSyncUtils from "SteamContactSyncUtils" /* 15804 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -26,10 +26,10 @@ let c13, c7, c8, closure_1, closure_2, closure_4, closure_6, constants, set, set
 let c10;
 let closure_12;
 let unpackModuleId;
-const f112349 = (type) => type.type === constants.STEAM && !type.revoked;
+const f112620 = (type) => type.type === constants.STEAM && !type.revoked;
 function getSteamConnection() {
   const accounts = ConnectedAccountsStore.getAccounts();
-  return accounts.find(f112349);
+  return accounts.find(f112620);
 }
 const AppState = react_native.AppState;
 ({ PlatformTypes: c10, RelationshipTypes: unpackModuleId, WebBrowserType: closure_12 } = Constants);
@@ -1278,7 +1278,7 @@ export default function useSteamContactSync(current) {
             };
             c7 = 1;
             c8 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp4) {
           if (arg0 === 1) {
@@ -2084,7 +2084,7 @@ export default function useSteamContactSync(current) {
                       callback12();
                     } else {
                       const accounts = ConnectedAccountsStore.getAccounts();
-                      if (null != accounts.find(f112349)) {
+                      if (null != accounts.find(f112620)) {
                         callback21();
                       } else {
                         callback12();

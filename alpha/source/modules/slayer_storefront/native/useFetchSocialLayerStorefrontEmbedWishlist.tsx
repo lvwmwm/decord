@@ -1,10 +1,10 @@
-// Module ID: 12360
-// Function ID: 12361
+// Module ID: 12436
+// Function ID: 12437
 // Name: useFetchSocialLayerStorefrontEmbedWishlist
 // Dependencies: [19, 8029, 8989, 502, 1392, 504, 8998, 8996, 8995, 2]
 // Exports: useFetchSocialLayerStorefrontEmbedWishlist
 
-// Module 12360 (useFetchSocialLayerStorefrontEmbedWishlist)
+// Module 12436 (useFetchSocialLayerStorefrontEmbedWishlist)
 import WishlistFetchSource from "WishlistFetchSource" /* 8995 */;
 import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8996 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8998 */;

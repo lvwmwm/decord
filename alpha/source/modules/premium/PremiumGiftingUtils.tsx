@@ -1,7 +1,7 @@
 // Module ID: 8830
 // Function ID: 8831
 // Name: PremiumGiftingUtils
-// Dependencies: [5, 5250, 5403, 8194, 38, 6153, 6228, 8831, 2]
+// Dependencies: [5, 5250, 5403, 8194, 38, 6154, 6229, 8831, 2]
 // Exports: sendGiftMessage, unhandledGiftIntent
 
 // Module 8830 (PremiumGiftingUtils)

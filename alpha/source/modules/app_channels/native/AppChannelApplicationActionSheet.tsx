@@ -1,13 +1,13 @@
 // Module ID: 9414
 // Function ID: 9415
 // Name: AppChannelApplicationActionSheet
-// Dependencies: [19, 21, 5581, 1114, 9411, 5834, 7114, 9415, 9413, 4597, 7876, 7817, 7111, 2]
+// Dependencies: [19, 21, 5581, 1114, 9411, 5835, 7115, 9415, 9413, 4597, 7877, 7818, 7112, 2]
 // Exports: default
 
 // Module 9414 (AppChannelApplicationActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import TableRadioRow2 from "TableRadioRow" /* 7114 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import TableRadioRow2 from "TableRadioRow" /* 7115 */;
 import getAppChannelApplicationUnsupportedTextDefault from "getAppChannelApplicationUnsupportedText" /* 9415 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -55,12 +55,12 @@ export default function AppChannelApplicationActionSheet(surface) {
   });
   if (APP_CHANNEL === VOICE_CHANNEL) {
     const push = mapped.push;
-    let TableRadioRow = tmp5(7114).TableRadioRow;
+    let TableRadioRow = tmp5(7115).TableRadioRow;
     const intl2 = tmp5(1114).intl;
     push(<TableRadioRow key="none" value="" label={intl2.string(onChange(4597).KEB4Rm)} />);
   }
-  const ActionSheet = tmp5(7876).ActionSheet;
-  const TableRadioGroup = tmp5(7111).TableRadioGroup;
+  const ActionSheet = tmp5(7877).ActionSheet;
+  const TableRadioGroup = tmp5(7112).TableRadioGroup;
   if (selectedApplicationId == null) {
     selectedApplicationId = "";
   }

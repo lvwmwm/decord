@@ -1,7 +1,7 @@
 // Module ID: 10176
 // Function ID: 10177
 // Name: ApplicationCommandBuiltIns
-// Dependencies: [5, 5250, 5330, 1392, 6895, 1071, 10177, 5313, 5403, 8488, 1114, 10178, 2126, 5226, 10180, 10181, 7946, 10182, 1092, 10184, 6228, 8831, 6800, 5598, 1088, 12999, 2178, 8194, 38, 7903, 14673, 2]
+// Dependencies: [5, 5250, 5330, 1392, 6896, 1071, 10177, 5313, 5403, 8488, 1114, 10178, 2126, 5226, 10180, 10181, 7947, 10182, 1092, 10184, 6229, 8831, 6801, 5599, 1088, 13071, 2178, 8194, 38, 7904, 14737, 2]
 // Exports: getBuiltInCommands
 
 // Module 10176 (ApplicationCommandBuiltIns)
@@ -9,10 +9,10 @@ import Server from "Server" /* 2126 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5313 */;
 import MessageConstants from "MessageConstants" /* 5403 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6895 */;
-import DiceRollActionCreators from "DiceRollActionCreators" /* 7903 */;
-import ThreadHooks from "ThreadHooks" /* 7946 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6896 */;
+import DiceRollActionCreators from "DiceRollActionCreators" /* 7904 */;
+import ThreadHooks from "ThreadHooks" /* 7947 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8488 */;
 import application_commands_ApplicationCommandBuiltIns from "application_commands/ApplicationCommandBuiltIns" /* 10178 */;
 import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 10180 */;
@@ -615,7 +615,7 @@ let closure_14 = _asyncToGenerator(async (arg0, arg1) => {
             id = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c6) {
           if (arg0 === 1) {

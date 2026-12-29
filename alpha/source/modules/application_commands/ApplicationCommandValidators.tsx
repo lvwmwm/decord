@@ -1,9 +1,9 @@
-// Module ID: 13633
-// Function ID: 13634
+// Module ID: 13701
+// Function ID: 13702
 // Name: ApplicationCommandValidators
 // Dependencies: [2199, 8459, 2126, 11212, 38, 1114, 11210, 8486, 11213, 2]
 
-// Module 13633 (ApplicationCommandValidators)
+// Module 13701 (ApplicationCommandValidators)
 import _modDef38 from "module_38" /* 38 */;
 import intl5 from "intl" /* 1114 */;
 import Server from "Server" /* 2126 */;

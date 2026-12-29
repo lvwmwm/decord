@@ -1,14 +1,14 @@
 // Module ID: 9814
 // Function ID: 9815
 // Name: GameProfileReportButton
-// Dependencies: [19, 21, 5834, 9610, 5973, 9815, 2128, 9815, 5939, 1114, 2]
+// Dependencies: [19, 21, 5835, 9610, 5974, 9815, 2128, 9815, 5940, 1114, 2]
 // Exports: default
 
 // Module 9814 (GameProfileReportButton)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
 import GameDetectionReportModal from "GameDetectionReportModal" /* 9815 */;
 import react from "react" /* 19 */;
@@ -31,7 +31,7 @@ export default function GameProfileReportButton(applicationId) {
     const tmp4 = asyncRequire(9815, dependencyMap.paths);
     pushLazy(tmp4, obj2, GameDetectionReportModal.MODAL_KEY);
   }, items);
-  const Button = applicationId(5939).Button;
+  const Button = applicationId(5940).Button;
   const intl = applicationId(1114).intl;
   return <Button variant="secondary" size="md" text={intl.string(applicationId(1114).t.qP2cXd)} onPress={callback} />;
 };

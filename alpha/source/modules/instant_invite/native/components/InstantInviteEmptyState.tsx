@@ -1,13 +1,13 @@
 // Module ID: 10947
 // Function ID: 10948
 // Name: InstantInviteEmptyState
-// Dependencies: [19, 17, 10928, 21, 5398, 575, 504, 1189, 10948, 1114, 7485, 7031, 10949, 5925, 10929, 5939, 2]
+// Dependencies: [19, 17, 10928, 21, 5398, 575, 504, 1189, 10948, 1114, 7486, 7032, 10949, 5926, 10929, 5940, 2]
 // Exports: default
 
 // Module 10947 (InstantInviteEmptyState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import FreeFormTextInputDefault from "FreeFormTextInput" /* 7485 */;
+import FreeFormTextInputDefault from "FreeFormTextInput" /* 7486 */;
 import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10929 */;
 import AssetRegistryDefault from "AssetRegistry" /* 10948 */;
 import react from "react" /* 19 */;
@@ -60,13 +60,13 @@ export default function InstantInviteEmptyState(link) {
   }
   items2 = [closure_5(tmp9, obj5), ];
   const obj6 = { accessibilityLabel: intl3.string(stateFromStores(1114).t["3D5yo/"]), accessibilityRole: "button", onPress: onPressSettings, style: tmp.settingsButton, children: closure_5(stateFromStores(10949).SettingsIcon, {}) };
-  const PressableOpacity = tmp2(7031).PressableOpacity;
+  const PressableOpacity = tmp2(7032).PressableOpacity;
   intl3 = tmp2(1114).intl;
   items2[1] = closure_5(PressableOpacity, obj6);
   items1[1] = closure_6(View, obj4);
   const obj7 = { style: tmp.expireCaption, variant: "body-xs/medium", color: "text-muted", children: formatResult };
   formatResult = null;
-  const Text = tmp2(5925).Text;
+  const Text = tmp2(5926).Text;
   if (null != stateFromStores) {
     let dqPWMN;
     const tmp8Result = InstantInviteUtilsDefault;
@@ -100,7 +100,7 @@ export default function InstantInviteEmptyState(link) {
   }
   items1[2] = closure_5(Text, obj7);
   const obj9 = { text: intl5.string(stateFromStores(1114).t.Ej3B3Y), onPress: onShare };
-  const Button = tmp2(5939).Button;
+  const Button = tmp2(5940).Button;
   intl5 = tmp2(1114).intl;
   items1[3] = closure_5(Button, obj9);
   return closure_6(View, obj2);

@@ -1,14 +1,14 @@
 // Module ID: 9637
 // Function ID: 9638
 // Name: ObscuredSurface
-// Dependencies: [19, 17, 21, 5398, 575, 9638, 6971, 5925, 1114, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 9638, 6972, 5926, 1114, 2]
 // Exports: default
 
 // Module 9637 (ObscuredSurface)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ImageWarningIcon2 from "ImageWarningIcon" /* 6971 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ImageWarningIcon2 from "ImageWarningIcon" /* 6972 */;
 import ObscuredSurfaceContext from "ObscuredSurfaceContext" /* 9638 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -59,7 +59,7 @@ export default function ObscuredSurface(obscured) {
     }
     const obj7 = { variant: "heading-sm/semibold", color: "text-strong", children: heading };
     items1[1] = React3(Text, obj7);
-    const Text2 = tmp4(5925).Text;
+    const Text2 = tmp4(5926).Text;
     if (description == null) {
       const intl2 = tmp4(1114).intl;
       description = intl2.string(tmp4(1114).t["0fc/DG"]);

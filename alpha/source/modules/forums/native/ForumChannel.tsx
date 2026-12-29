@@ -1,40 +1,40 @@
-// Module ID: 14260
-// Function ID: 14261
+// Module ID: 14328
+// Function ID: 14329
 // Name: ForumChannel
-// Dependencies: [19, 17, 5331, 6330, 5250, 8452, 6241, 12941, 1071, 12143, 1082, 21, 5398, 575, 6010, 9302, 5925, 1114, 9317, 12027, 504, 14261, 12966, 9, 9602, 9610, 7031, 9605, 7844, 5834, 14263, 2128, 5939, 13622, 14264, 9066, 9322, 14265, 6022, 12972, 12940, 14266, 7792, 8451, 10820, 6116, 6138, 7946, 7834, 7861, 6949, 12267, 12230, 12256, 9320, 14269, 8477, 11502, 11536, 5836, 5837, 11534, 6850, 7518, 12142, 12265, 5944, 14257, 9372, 14272, 13742, 2]
+// Dependencies: [19, 17, 5331, 6331, 5250, 8452, 6242, 13013, 1071, 12142, 1082, 21, 5398, 575, 6011, 9302, 5926, 1114, 9317, 12026, 504, 14329, 13038, 9, 9602, 9610, 7032, 9605, 7845, 5835, 14331, 2128, 5940, 13690, 14332, 9066, 9322, 14333, 6023, 13044, 13012, 14334, 7793, 8451, 10820, 6117, 6139, 7947, 7835, 7862, 6950, 12345, 12308, 12334, 9320, 14337, 8477, 11501, 11535, 5837, 5838, 11533, 6851, 7519, 12141, 12151, 12343, 5945, 14325, 9372, 14340, 13810, 2]
 // Exports: default
 
-// Module 14260 (ForumChannel)
+// Module 14328 (ForumChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1082 */;
 import intl3 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6139 */;
 import Tracking from "Tracking" /* 8451 */;
 import DraftActionCreatorsDefault from "DraftActionCreators" /* 8477 */;
 import ClientThemesOverrides from "ClientThemesOverrides" /* 9302 */;
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9605 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
-import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 11502 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12143 */;
-import ForumPostDefault from "ForumPost" /* 12940 */;
-import ForumChannelStore from "ForumChannelStore" /* 12941 */;
-import ForumPostPlaceholderDefault from "ForumPostPlaceholder" /* 12972 */;
-import CreateGameInvitePostModalActionCreators from "CreateGameInvitePostModalActionCreators" /* 14269 */;
+import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 11501 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12142 */;
+import ForumPostDefault from "ForumPost" /* 13012 */;
+import ForumChannelStore from "ForumChannelStore" /* 13013 */;
+import ForumPostPlaceholderDefault from "ForumPostPlaceholder" /* 13044 */;
+import CreateGameInvitePostModalActionCreators from "CreateGameInvitePostModalActionCreators" /* 14337 */;
 import react from "react" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5331 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6330 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6331 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import DraftStore from "DraftStore" /* 8452 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6241 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6242 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
-import TextStyles_mod from "TextStyles" /* 6010 */;
+import TextStyles_mod from "TextStyles" /* 6011 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -52,7 +52,7 @@ let obj5;
 let size;
 let tmp;
 let unpackModuleId;
-const MemberVerificationModalActionCreators = tmp(6850);
+const MemberVerificationModalActionCreators = tmp(6851);
 function forumKeyExtractor(arg0, arg1) {
   let combined = arg0;
   if (arg0 === loading_section) {
@@ -187,10 +187,10 @@ function SortAndViewOptions(channel) {
         obj.hideActionSheet(combined);
       }
     };
-    obj.openLazy(asyncRequire(14263, dependencyMap.paths), combined, obj2);
+    obj.openLazy(asyncRequire(14331, dependencyMap.paths), combined, obj2);
   }, items);
   const isMediaChannelResult = channel.isMediaChannel();
-  const Button = id(5939).Button;
+  const Button = id(5940).Button;
   const intl = id(1114).intl;
   const string = intl.string;
   const t = id(1114).t;
@@ -200,7 +200,7 @@ function SortAndViewOptions(channel) {
   } else {
     stringResult = string(t.xyYt8A);
   }
-  let obj = { variant: "secondary", text: stringResult, onPress: callback, size: "sm", icon: tmp3(tmp4(13622).ArrowsUpDownIcon, { size: "xxs" }) };
+  let obj = { variant: "secondary", text: stringResult, onPress: callback, size: "sm", icon: tmp3(tmp4(13690).ArrowsUpDownIcon, { size: "xxs" }) };
   return closure_15(Button, obj);
 }
 function TagFilter(channel) {
@@ -212,12 +212,12 @@ function TagFilter(channel) {
     onPress: function handlePress() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { channel };
-      obj.openLazy(asyncRequire(14264, dependencyMap.paths), "ForumTagFilterActionSheet", obj2);
+      obj.openLazy(asyncRequire(14332, dependencyMap.paths), "ForumTagFilterActionSheet", obj2);
     },
     size: "sm",
     icon: closure_15(channel(9066).TagIcon, { size: "xxs" })
   };
-  const Button = channel(5939).Button;
+  const Button = channel(5940).Button;
   intl = channel(1114).intl;
   return closure_15(Button, obj);
 }
@@ -522,19 +522,15 @@ let result = size.fileFinishedImporting("modules/forums/native/ForumChannel.tsx"
 
 export default function ForumChannel(channel) {
   let bottom;
-  let bottom2;
   let closure_1;
   let constants;
   let constants2;
   let constants3;
   let intl;
-  let items6;
   let items7;
   let items8;
   let items9;
-  let obj13;
   let stringResult;
-  let tmp37;
   channel = channel.channel;
   importDefault = undefined;
   let analyticsLocations;
@@ -560,18 +556,18 @@ export default function ForumChannel(channel) {
   const tmp2Result = tmp2(tmp3[18]);
   let obj3 = { channelId: channel.id };
   searchQuery = tmp2Result.useForumSearchState(obj3).searchQuery;
-  const tmp2Result7 = tmp2(tmp3[50]);
-  showMemberVerificationGate = tmp2Result7.useShowMemberVerificationGate(channel.guild_id);
+  const tmp2Result8 = tmp2(tmp3[50]);
+  showMemberVerificationGate = tmp2Result8.useShowMemberVerificationGate(channel.guild_id);
   const items1 = [DraftStore];
   const items2 = [channel.id];
-  const tmp2Result8 = tmp2(tmp3[20]);
-  stateFromStores1 = tmp2Result8.useStateFromStores(items1, () => DraftStore.getThreadSettings(channel.id), items2);
+  const tmp2Result9 = tmp2(tmp3[20]);
+  stateFromStores1 = tmp2Result9.useStateFromStores(items1, () => DraftStore.getThreadSettings(channel.id), items2);
   const tmp11 = require("useShowChannelOptInNotice")(channel);
-  const tmp2Result9 = tmp2(tmp3[52]);
-  const pinotMemberNotice = tmp2Result9.usePinotMemberNotice(channel, "mobile_forum_channel");
+  const tmp2Result10 = tmp2(tmp3[52]);
+  const pinotMemberNotice = tmp2Result10.usePinotMemberNotice(channel, "mobile_forum_channel");
   const items3 = [channel.id];
-  const tmp2Result10 = tmp2(tmp3[53]);
-  const isForumChannelSearchActive = tmp2Result10.useIsForumChannelSearchActive(channel.id);
+  const tmp2Result11 = tmp2(tmp3[53]);
+  const isForumChannelSearchActive = tmp2Result11.useIsForumChannelSearchActive(channel.id);
   const effect = searchQuery.useEffect(() => {
     let id;
     return () => {
@@ -669,30 +665,33 @@ export default function ForumChannel(channel) {
     tmp17 = !canStartThread && !showMemberVerificationGate;
   }
   const insets = tmp7(tmp3[63])({ includeKeyboardHeight: true }).insets;
-  const tmp2Result11 = tmp2(tmp3[15]);
-  const clientThemesOverride = tmp2Result11.useClientThemesOverride(tmp.noHeight);
-  const tmp2Result12 = tmp2(tmp3[64]);
-  const chatDockHeight = tmp2Result12.useChatDockHeight();
+  const tmp2Result12 = tmp2(tmp3[15]);
+  const clientThemesOverride = tmp2Result12.useClientThemesOverride(tmp.noHeight);
+  const tmp2Result13 = tmp2(tmp3[64]);
+  const chatDockHeight = tmp2Result13.useChatDockHeight();
+  const tmp2Result14 = tmp2(tmp3[65]);
+  const connectedConjureAppsChatInset = tmp2Result14.useConnectedConjureAppsChatInset();
   if (chatDockHeight > 0) {
     const _Math = Math;
-    bottom = Math.max(tmp22, insets.bottom);
+    bottom = Math.max(tmp23, insets.bottom);
   } else {
     bottom = insets.bottom;
   }
-  const sum = bottom + tmp7(tmp3[13]).space.PX_16;
-  let obj4 = { style: tmp.background, children: items6 };
-  let tmp27 = pinotMemberNotice.visible && !isForumChannelSearchActive;
-  if (tmp27) {
-    let obj5 = { channel, onDismiss: pinotMemberNotice.dismiss };
-    tmp27 = closure_15(tmp2(tmp3[52]).PinotMemberNoticeBar, obj5);
-  }
-  items6 = [tmp27, , , , , , , ];
-  let tmp29 = !pinotMemberNotice.visible && tmp11;
+  const sum = bottom + connectedConjureAppsChatInset;
+  const sum1 = sum + tmp7(tmp3[13]).space.PX_16;
+  let obj4 = { style: tmp.background, children: null };
+  let tmp29 = pinotMemberNotice.visible && !isForumChannelSearchActive;
   if (tmp29) {
-    let obj6 = { channel, ctaProps: { variant: "secondary" }, topBorder: true };
-    tmp29 = closure_15(tmp2(tmp3[65]).OptInChannelBanner, obj6);
+    let obj5 = { channel, onDismiss: pinotMemberNotice.dismiss };
+    tmp29 = closure_15(tmp2(tmp3[52]).PinotMemberNoticeBar, obj5);
   }
-  items6[1] = tmp29;
+  const items6 = [tmp29, , , , , , , ];
+  let tmp31 = !pinotMemberNotice.visible && tmp11;
+  if (tmp31) {
+    let obj6 = { channel, ctaProps: { variant: "secondary" }, topBorder: true };
+    tmp31 = closure_15(tmp2(tmp3[66]).OptInChannelBanner, obj6);
+  }
+  items6[1] = tmp31;
   const obj7 = { style: tmp.headerRow, children: items8 };
   const obj8 = { style: tmp.headerLeftContainer, children: items7 };
   let isGameInvitesChannelResult = channel.isGameInvitesChannel();
@@ -702,40 +701,45 @@ export default function ForumChannel(channel) {
   }
   items7 = [isGameInvitesChannelResult, closure_15(SortAndViewOptions, { channel })];
   items8 = [closure_17(showMemberVerificationGate, obj8), ];
-  let tmp34Result = channel.availableTags.length > 0;
-  if (tmp34Result) {
+  let tmp36Result = channel.availableTags.length > 0;
+  if (tmp36Result) {
     const obj10 = { channel };
-    tmp34Result = tmp34(TagFilter, obj10);
+    tmp36Result = tmp36(TagFilter, obj10);
   }
-  items8[1] = tmp34Result;
+  items8[1] = tmp36Result;
   items6[2] = closure_17(showMemberVerificationGate, obj7);
   const obj11 = { style: items9 };
   items9 = [tmp.headerDivider, clientThemesOverride];
   items6[3] = closure_15(showMemberVerificationGate, obj11);
-  const obj12 = { style: tmp.container, children: closure_15(tmp37, obj13) };
-  obj13 = { channel, paddingBottom: bottom2 + require("native").space.PX_16, searchQuery };
-  tmp37 = ForumChannelContent;
-  if (chatDockHeight > 0) {
-    bottom2 = sum + tmp2(tmp3[66]).FAB_BUTTON_SIZE;
-  } else {
-    bottom2 = insets.bottom;
+  const obj12 = { style: tmp.container, children: null };
+  const obj13 = { channel, paddingBottom: null, searchQuery: null };
+  if (chatDockHeight <= 0) {
+    let bottom2;
+    if (connectedConjureAppsChatInset <= 0) {
+      bottom2 = insets.bottom;
+    }
+    obj13.paddingBottom = bottom2 + require("native").space.PX_16;
+    obj13.searchQuery = searchQuery;
+    obj12.children = closure_15(tmp39, obj13);
+    items6[4] = closure_15(showMemberVerificationGate, obj12);
+    items6[5] = closure_15(require("VoicePanelDockScrim"), {});
+    const obj14 = { accessibilityLabel: intl.string(tmp2(tmp3[17]).t.TyAuoT), icon: require("AssetRegistry"), disabled: tmp17, positionBottom: sum1, onPress: callback1, onPressDisabled: onCreatePostWithoutPermission, accessibilityHint: stringResult };
+    const FloatingActionButton = tmp2(tmp3[69]).FloatingActionButton;
+    intl = tmp2(tmp3[17]).intl;
+    stringResult = undefined;
+    if (tmp17) {
+      const intl2 = tmp2(tmp3[17]).intl;
+      stringResult = intl2.string(tmp2(tmp3[17]).t.iyzwnD);
+    }
+    items6[6] = closure_15(FloatingActionButton, obj14);
+    let tmp36Result2 = null;
+    if (null != channel.guild_id) {
+      const obj15 = { channel };
+      tmp36Result2 = tmp36(tmp2(tmp3[71]).MemberActionChatInputBannerGuarded, obj15);
+    }
+    items6[7] = tmp36Result2;
+    obj4.children = items6;
+    return closure_17(showMemberVerificationGate, obj4);
   }
-  items6[4] = closure_15(showMemberVerificationGate, obj12);
-  items6[5] = closure_15(require("VoicePanelDockScrim"), {});
-  const obj14 = { accessibilityLabel: intl.string(tmp2(tmp3[17]).t.TyAuoT), icon: require("AssetRegistry"), disabled: tmp17, positionBottom: sum, onPress: callback1, onPressDisabled: onCreatePostWithoutPermission, accessibilityHint: stringResult };
-  const FloatingActionButton = tmp2(tmp3[68]).FloatingActionButton;
-  intl = tmp2(tmp3[17]).intl;
-  stringResult = undefined;
-  if (tmp17) {
-    const intl2 = tmp2(tmp3[17]).intl;
-    stringResult = intl2.string(tmp2(tmp3[17]).t.iyzwnD);
-  }
-  items6[6] = closure_15(FloatingActionButton, obj14);
-  let tmp34Result2 = null;
-  if (null != channel.guild_id) {
-    const obj15 = { channel };
-    tmp34Result2 = tmp34(tmp2(tmp3[70]).MemberActionChatInputBannerGuarded, obj15);
-  }
-  items6[7] = tmp34Result2;
-  return closure_17(showMemberVerificationGate, obj4);
+  bottom2 = sum1 + tmp2(tmp3[67]).FAB_BUTTON_SIZE;
 };

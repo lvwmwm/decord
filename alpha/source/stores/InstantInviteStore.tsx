@@ -1,12 +1,12 @@
 // Module ID: 8166
 // Function ID: 8167
 // Name: InstantInviteStore
-// Dependencies: [8167, 6038, 8168, 8170, 8171, 504, 572, 2]
+// Dependencies: [8167, 6039, 8168, 8170, 8171, 504, 572, 2]
 
 // Module 8166 (InstantInviteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 6038 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 6039 */;
 import headDefault from "head" /* 8168 */;
 import reverseDefault from "reverse" /* 8170 */;
 import _modDef8171 from "module_8171" /* 8171 */;

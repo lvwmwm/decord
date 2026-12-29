@@ -1,7 +1,7 @@
 // Module ID: 9062
 // Function ID: 9063
 // Name: useWishlistButtonState
-// Dependencies: [5, 32, 19, 8029, 7834, 2162, 504, 8988, 8996, 5405, 1114, 2]
+// Dependencies: [5, 32, 19, 8029, 7835, 2162, 504, 8988, 8996, 5405, 1114, 2]
 // Exports: useWishlistButtonState
 
 // Module 9062 (useWishlistButtonState)

@@ -1,14 +1,14 @@
 // Module ID: 11215
 // Function ID: 11216
 // Name: ApplicationCommandQueryApi
-// Dependencies: [32, 19, 5262, 10168, 6895, 1071, 8486, 10174, 504, 10176, 1258, 2126, 10173, 11216, 8488, 2]
+// Dependencies: [32, 19, 5262, 10168, 6896, 1071, 8486, 10174, 504, 10176, 1258, 2126, 10173, 11216, 8488, 2]
 // Exports: executeQuery, getCachedApplicationSection, getCachedCommand, getCachedResults, getChangeKeys, useAccessibleCommandsForApplication, useCachedResults, useCommand, useDiscovery, useQuery
 
 // Module 11215 (ApplicationCommandQueryApi)
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import Server from "Server" /* 2126 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6895 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6896 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8486 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8488 */;
 import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10174 */;
@@ -199,7 +199,7 @@ let result = size.fileFinishedImporting("modules/application_commands/Applicatio
 export function getCachedCommand(type, commandId, applicationId) {
   let closure_0 = applicationId;
   if (null == commandId) {
-    return { application: "tag", command: "code", section: "default" };
+    return { application: "t", command: "code", section: "constructor" };
   } else {
     const userState = ApplicationCommandIndexStore.getUserState();
     const result2 = userState.result;
@@ -250,7 +250,7 @@ export function getCachedCommand(type, commandId, applicationId) {
         }
       }
     }
-    return { application: "tag", command: "code", section: "default" };
+    return { application: "t", command: "code", section: "constructor" };
   }
 }
 export function getCachedApplicationSection(type, CHAT, applicationId) {
@@ -568,7 +568,7 @@ export function useCommand(arg0, commandId) {
         }
       }
     }
-    return { command: "t", application: "formatToPlainString" };
+    return { command: "getCurrentUser", application: "fileBytes" };
   }, items);
 }
 export { useCommandsForApplication };

@@ -1,17 +1,17 @@
 // Module ID: 8768
 // Function ID: 8769
 // Name: renderMessageMarkup
-// Dependencies: [8769, 6889, 2]
+// Dependencies: [8769, 6890, 2]
 // Exports: default, getInitialParserStateFromMessage, renderAutomodMessageMarkup, renderAutomodMessageMarkupToAST, renderMessageContentMarkup, renderMessageMarkupToAST, renderMessageMarkupToASTWithParser, renderMessageMarkupWithParser
 
 // Module 8768 (renderMessageMarkup)
-import MarkupUtilsDefault from "MarkupUtils" /* 6889 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6890 */;
 import MarkupPostProcessors from "MarkupPostProcessors" /* 8769 */;
 import size from "module_2" /* 2 */;
 
 let hasSpoilerEmbeds;
 
-const f97424 = (arg0) => {
+const f97593 = (arg0) => {
   let tmp = arg0;
   if (!Array.isArray(arg0)) {
     const items = [arg0];
@@ -157,9 +157,9 @@ export function renderMessageContentMarkup(notifCenterV2MessagePreviewParser, gu
 }
 export function renderAutomodMessageMarkup(arg0, highlightWord, channelId) {
   const obj = { allowLinks: false, allowDevLinks: false, allowEmojiLinks: false, allowGameMentions: false, mentionChannels: [], soundboardSounds: [], formatInline: false, noStyleAndInteraction: false, allowHeading: false, allowList: false, disableAutoBlockNewlines: true, highlightWord, disableAnimatedEmoji: false, channelId, muted: false };
-  return MarkupUtilsDefault.parseAutoModerationSystemMessage(arg0, true, obj, f97424);
+  return MarkupUtilsDefault.parseAutoModerationSystemMessage(arg0, true, obj, f97593);
 }
 export function renderAutomodMessageMarkupToAST(arg0, highlightWord, channelId) {
   const obj = { allowLinks: false, allowDevLinks: false, allowEmojiLinks: false, allowGameMentions: false, mentionChannels: [], soundboardSounds: [], formatInline: false, noStyleAndInteraction: false, allowHeading: false, allowList: false, disableAutoBlockNewlines: true, highlightWord, disableAnimatedEmoji: false, channelId, muted: false };
-  return MarkupUtilsDefault.parseAutoModerationSystemMessageToAST(arg0, true, obj, f97424);
+  return MarkupUtilsDefault.parseAutoModerationSystemMessageToAST(arg0, true, obj, f97593);
 }

@@ -1,18 +1,18 @@
-// Module ID: 11322
-// Function ID: 11323
+// Module ID: 11321
+// Function ID: 11322
 // Name: conjureCopyPlan
-// Dependencies: [8040, 1114, 4499, 11323, 11024, 11063, 11324, 11325, 2]
+// Dependencies: [8040, 1114, 4499, 11322, 11024, 11063, 11323, 11324, 2]
 // Exports: conjureCopyAutoPublishes, conjureCopyChangesMaxLength, conjureCopyConversionMessage, conjureCopyKeepsUpdates, conjureCopySubmitLabel, sendConjureCopyFirstMessage
 
-// Module 11322 (conjureCopyPlan)
+// Module 11321 (conjureCopyPlan)
 import intl3 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 8040 */;
 import ConjureRemix from "ConjureRemix" /* 11024 */;
 import useIsConjureProjectLive from "useIsConjureProjectLive" /* 11063 */;
-import conjureUserMessageLimit from "conjureUserMessageLimit" /* 11323 */;
-import conjureMoveSettling from "conjureMoveSettling" /* 11324 */;
-import startConjureScopeMigration from "startConjureScopeMigration" /* 11325 */;
+import conjureUserMessageLimit from "conjureUserMessageLimit" /* 11322 */;
+import conjureMoveSettling from "conjureMoveSettling" /* 11323 */;
+import startConjureScopeMigration from "startConjureScopeMigration" /* 11324 */;
 import size from "module_2" /* 2 */;
 
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;

@@ -1,19 +1,19 @@
-// Module ID: 21457
-// Function ID: 21458
+// Module ID: 21479
+// Function ID: 21480
 // Name: ParentalConsentConnectionHeader
-// Dependencies: [19, 17, 1392, 21, 5398, 7108, 575, 1637, 504, 5925, 6074, 1114, 3363, 2]
+// Dependencies: [19, 17, 1392, 21, 5398, 7109, 575, 1637, 504, 5926, 6075, 1114, 3363, 2]
 // Exports: ParentalConsentConnectionNavbar
 
-// Module 21457 (ParentalConsentConnectionHeader)
+// Module 21479 (ParentalConsentConnectionHeader)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _modDef3363 from "module_3363" /* 3363 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6074 */;
-import NavigatorConstants from "NavigatorConstants" /* 7108 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6075 */;
+import NavigatorConstants from "NavigatorConstants" /* 7109 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;

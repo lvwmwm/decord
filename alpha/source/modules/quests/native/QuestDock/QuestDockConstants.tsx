@@ -1,9 +1,9 @@
-// Module ID: 17688
-// Function ID: 17689
+// Module ID: 12154
+// Function ID: 12155
 // Name: QuestDockConstants
 // Dependencies: [575, 2]
 
-// Module 17688 (QuestDockConstants)
+// Module 12154 (QuestDockConstants)
 import nativeDefault from "native" /* 575 */;
 import size from "module_2" /* 2 */;
 

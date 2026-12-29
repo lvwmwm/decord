@@ -1,7 +1,7 @@
 // Module ID: 9584
 // Function ID: 9585
 // Name: GuildProfileView
-// Dependencies: [19, 17, 5262, 1071, 21, 5420, 5431, 5398, 575, 504, 5271, 1503, 1419, 9585, 6121, 6214, 5916, 9586, 5952, 9587, 5925, 9600, 15075, 2]
+// Dependencies: [19, 17, 5262, 1071, 21, 5420, 5431, 5398, 575, 504, 5271, 1503, 1419, 9585, 6122, 6215, 5917, 9586, 5953, 9587, 5926, 9600, 15130, 2]
 // Exports: default, getBackgroundForProfile
 
 // Module 9584 (GuildProfileView)
@@ -13,15 +13,15 @@ import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
 import themes from "themes" /* 5420 */;
 import native from "native" /* 5431 */;
-import useToken from "useToken" /* 5916 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import useThemeDefault from "useTheme" /* 6214 */;
+import useToken from "useToken" /* 5917 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import useThemeDefault from "useTheme" /* 6215 */;
 import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 9585 */;
 import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9586 */;
 import GuildProfileHeaderDefault from "GuildProfileHeader" /* 9587 */;
 import GuildProfileGamesDefault from "GuildProfileGames" /* 9600 */;
-import GuildProfileTraitsDefault from "GuildProfileTraits" /* 15075 */;
+import GuildProfileTraitsDefault from "GuildProfileTraits" /* 15130 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import Fragment from "Fragment" /* 21 */;
@@ -133,7 +133,7 @@ export default function GuildProfileView(guildProfile) {
   let tmp7Result = null != guildProfile.description && guildProfile.description.length > 0;
   if (tmp7Result) {
     const obj4 = { variant: "body-md/medium", color: "text-subtle", children: guildProfile.description };
-    tmp7Result = tmp7(guildProfile(5925).Text, obj4);
+    tmp7Result = tmp7(guildProfile(5926).Text, obj4);
   }
   items2 = [tmp7Result, closure_7(GuildProfileGamesDefault, { profile: guildProfile }), closure_7(GuildProfileTraitsDefault, { profile: guildProfile })];
   items1[2] = closure_8(View, obj3);

@@ -1,11 +1,11 @@
 // Module ID: 8710
 // Function ID: 8711
 // Name: NewThreadSystemMessage
-// Dependencies: [5250, 5340, 1392, 8647, 1114, 8649, 6022, 8651, 2]
+// Dependencies: [5250, 5340, 1392, 8647, 1114, 8649, 6023, 8651, 2]
 // Exports: createNewThreadSystemMessage
 
 // Module 8710 (NewThreadSystemMessage)
-import useChannelName from "useChannelName" /* 6022 */;
+import useChannelName from "useChannelName" /* 6023 */;
 import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8647 */;
 import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8649 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

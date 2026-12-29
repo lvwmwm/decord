@@ -1,10 +1,10 @@
-// Module ID: 15593
-// Function ID: 15594
+// Module ID: 15645
+// Function ID: 15646
 // Name: useMarketablePowerupPerks
 // Dependencies: [19, 8700, 8701, 8620, 504, 2]
 // Exports: default
 
-// Module 15593 (useMarketablePowerupPerks)
+// Module 15645 (useMarketablePowerupPerks)
 import Powerups from "Powerups" /* 8620 */;
 import react from "react" /* 19 */;
 import GuildPowerupsStore from "GuildPowerupsStore" /* 8700 */;

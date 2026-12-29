@@ -1,19 +1,19 @@
-// Module ID: 20842
-// Function ID: 20843
+// Module ID: 20865
+// Function ID: 20866
 // Name: MobileGiftIntentCardManager
-// Dependencies: [8819, 5250, 6333, 5302, 8827, 1394, 20843, 1092, 5226, 10700, 5932, 1267, 5246, 10812, 2]
+// Dependencies: [8819, 5250, 6334, 5302, 8827, 1394, 20866, 1092, 5226, 10700, 5933, 1267, 5246, 10812, 2]
 
-// Module 20842 (MobileGiftIntentCardManager)
+// Module 20865 (MobileGiftIntentCardManager)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import Timers from "Timers" /* 5246 */;
 import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10812 */;
 import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8819 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import MessageStore from "MessageStore" /* 6333 */;
+import MessageStore from "MessageStore" /* 6334 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8827 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
-import GiftIntentReconcilingManager from "GiftIntentReconcilingManager" /* 20843 */;
+import GiftIntentReconcilingManager from "GiftIntentReconcilingManager" /* 20866 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -45,8 +45,8 @@ class MobileGiftIntentCardManager extends GiftIntentReconcilingManager {
               const result = tmpResult.logMessageGiftIntentShown(found);
               const userAffinity = self.getUserAffinity(found);
               const obj = { name: tmp(1267).ImpressionNames.GIFT_INTENT_UNREAD_NOTIFICATION, type: tmp(1267).ImpressionTypes.VIEW, properties: obj2 };
-              const trackImpression = tmp(5932).trackImpression;
-              tmp(5932);
+              const trackImpression = tmp(5933).trackImpression;
+              tmp(5933);
               obj2 = { gift_intent_type: tmp6.FRIEND_ANNIVERSARY, dm_affinity: dmProbability, channel_id: id };
               dmProbability = undefined;
               if (userAffinity != null) {

@@ -1,9 +1,9 @@
-// Module ID: 13603
-// Function ID: 13604
+// Module ID: 13672
+// Function ID: 13673
 // Name: AppLauncherConstants
 // Dependencies: [2]
 
-// Module 13603 (AppLauncherConstants)
+// Module 13672 (AppLauncherConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_launcher/AppLauncherConstants.tsx");

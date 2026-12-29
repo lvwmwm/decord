@@ -1,30 +1,30 @@
-// Module ID: 13414
-// Function ID: 13415
+// Module ID: 13484
+// Function ID: 13485
 // Name: CheckpointCustomizationStat
-// Dependencies: [19, 17, 13115, 6338, 21, 5398, 575, 6706, 13140, 1114, 3715, 6961, 3683, 10999, 13132, 8101, 9475, 504, 13379, 6709, 13388, 13349, 13350, 2]
+// Dependencies: [19, 17, 13187, 6339, 21, 5398, 575, 6707, 13212, 1114, 3715, 6962, 3683, 10999, 13204, 8101, 9475, 504, 13451, 6710, 13460, 13421, 13422, 2]
 // Exports: default
 
-// Module 13414 (CheckpointCustomizationStat)
+// Module 13484 (CheckpointCustomizationStat)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3683 from "module_3683" /* 3683 */;
 import _modDef3715 from "module_3715" /* 3715 */;
-import CheckpointConstants from "CheckpointConstants" /* 6338 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6706 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6709 */;
-import ChatIcon from "ChatIcon" /* 6961 */;
+import CheckpointConstants from "CheckpointConstants" /* 6339 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6707 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6710 */;
+import ChatIcon from "ChatIcon" /* 6962 */;
 import GameControllerIcon from "GameControllerIcon" /* 8101 */;
 import CalendarIcon from "CalendarIcon" /* 9475 */;
 import ServerIcon from "ServerIcon" /* 10999 */;
-import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 13132 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 13140 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 13349 */;
-import CheckpointTextDefault from "CheckpointText" /* 13350 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13379 */;
-import CheckpointTagDefault from "CheckpointTag" /* 13388 */;
+import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 13204 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 13212 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 13421 */;
+import CheckpointTextDefault from "CheckpointText" /* 13422 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13451 */;
+import CheckpointTagDefault from "CheckpointTag" /* 13460 */;
 import react from "react" /* 19 */;
-import CheckpointStore from "CheckpointStore" /* 13115 */;
+import CheckpointStore from "CheckpointStore" /* 13187 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

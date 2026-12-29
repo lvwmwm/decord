@@ -1,7 +1,7 @@
 // Module ID: 9431
 // Function ID: 9432
 // Name: ChannelOverwritesItem
-// Dependencies: [19, 17, 1392, 8189, 21, 5398, 5851, 1114, 8194, 6115, 7031, 7145, 7022, 9432, 9402, 5925, 1189, 9433, 9434, 5432, 7041, 2]
+// Dependencies: [19, 17, 1392, 8189, 21, 5398, 5852, 1114, 8194, 6116, 7032, 7146, 7023, 9432, 9402, 5926, 1189, 9433, 9434, 5432, 7042, 2]
 // Exports: ChannelOverwritesCheckboxItem
 
 // Module 9431 (ChannelOverwritesItem)
@@ -9,10 +9,10 @@ import react_native from "react-native" /* 17 */;
 import intl4 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import react_native2 from "react-native" /* 5432 */;
-import AlertModal from "AlertModal" /* 5851 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import TableRow2 from "TableRow" /* 7022 */;
-import FormCheckbox from "FormCheckbox" /* 7041 */;
+import AlertModal from "AlertModal" /* 5852 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import TableRow2 from "TableRow" /* 7023 */;
+import FormCheckbox from "FormCheckbox" /* 7042 */;
 import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8189 */;
 import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9402 */;
 import ShieldUserIcon from "ShieldUserIcon" /* 9432 */;
@@ -77,10 +77,10 @@ function RemoveIcon(item) {
         },
       children: tmp3(CircleXIcon, obj2)
     };
-    const PressableOpacity = item(7031).PressableOpacity;
+    const PressableOpacity = item(7032).PressableOpacity;
     intl = item(1114).intl;
     let prop;
-    CircleXIcon = item(7145).CircleXIcon;
+    CircleXIcon = item(7146).CircleXIcon;
     if (item.disabled) {
       prop = tmp.rowRemoveIconDisabled;
     }
@@ -154,7 +154,7 @@ function MemberItem(arg0) {
   }
   items1[1] = tmp4Result;
   const tmp2Result = tmp2(tmp3, obj);
-  const TableRow = tmp5(7022).TableRow;
+  const TableRow = tmp5(7023).TableRow;
   const Avatar = tmp5(1189).Avatar;
   const user = UserStore.getUser(item.id);
   let avatarSource;

@@ -1,12 +1,12 @@
-// Module ID: 19970
-// Function ID: 19971
+// Module ID: 19995
+// Function ID: 19996
 // Name: SearchListRow
-// Dependencies: [19, 17, 9308, 21, 5398, 575, 7031, 5925, 2]
+// Dependencies: [19, 17, 9308, 21, 5398, 575, 7032, 5926, 2]
 
-// Module 19970 (SearchListRow)
+// Module 19995 (SearchListRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Pressables from "Pressables" /* 7031 */;
+import Pressables from "Pressables" /* 7032 */;
 import SearchConstants from "SearchConstants" /* 9308 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -16,7 +16,7 @@ import size from "module_2" /* 2 */;
 let hasOwnProperty;
 let metroRequire;
 let tmp4;
-const Text_Text = tmp4(5925);
+const Text_Text = tmp4(5926);
 const View = react_native.View;
 const paddingVertical = SearchConstants.SEARCH_ROW_TAP_STATE_PADDING;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);

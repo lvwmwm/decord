@@ -1,29 +1,29 @@
-// Module ID: 7986
-// Function ID: 7987
+// Module ID: 7987
+// Function ID: 7988
 // Name: ConjureActionCreators
-// Dependencies: [109, 5, 7987, 5262, 5577, 1392, 7988, 7991, 5552, 1071, 6266, 4, 572, 1289, 7992, 5606, 7994, 559, 7995, 7996, 7998, 5553, 7835, 8019, 8020, 8022, 5490, 8023, 8028, 1083, 8039, 2]
+// Dependencies: [109, 5, 7988, 5262, 5577, 1392, 7989, 7992, 5552, 1071, 6267, 4, 572, 1289, 7993, 5607, 7995, 559, 7996, 7997, 7999, 5553, 7836, 8020, 8021, 8023, 5490, 8024, 8028, 1083, 8039, 2]
 // Exports: applyPublishedPreview, applyRemixPreview, approveConjureBotPermissions, clearGlobalChatProject, createProject, createRemix, deleteProjectInBackground, fetchApplicationChannels, fetchMissingConjureProjectNow, fetchProjectLimit, grantConjureDiscordAccess, installConjureProjectForCollaborator, isConjureProjectReadDone, isConjureProjectUnavailable, listGuildProjects, loadMissingConjureProjects, makeConjureProjectPersonal, prefetchProject, refetchProjectsAfterReconnect, refreshPreviewApplication, selectGlobalChatProject, setConjureProjectServer, setSelectedProjectForGuild, takePrefetchedRead
 
-// Module 7986 (ConjureActionCreators)
+// Module 7987 (ConjureActionCreators)
 import logger_Logger from "logger/Logger" /* 4 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import ReadStateConstants from "ReadStateConstants" /* 6266 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7995 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7996 */;
-import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7998 */;
-import releaseConjurePreviewFrameDefault from "releaseConjurePreviewFrame" /* 8023 */;
+import ReadStateConstants from "ReadStateConstants" /* 6267 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7996 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7997 */;
+import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7999 */;
+import releaseConjurePreviewFrameDefault from "releaseConjurePreviewFrame" /* 8024 */;
 import conjureAppInServer from "conjureAppInServer" /* 8028 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7987 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7988 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjureTurnedOffBotPermissionsStore from "ConjureTurnedOffBotPermissionsStore" /* 7988 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7991 */;
+import ConjureTurnedOffBotPermissionsStore from "ConjureTurnedOffBotPermissionsStore" /* 7989 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7992 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import size from "module_2" /* 2 */;
 
@@ -1913,8 +1913,8 @@ export function refetchProjectsAfterReconnect() {
 }
 export { currentSession };
 export { isCurrentSession };
-export function isConjureProjectUnavailable(projectId) {
-  const hasItem = set1.has(projectId) && null == ConjureProjectStore.getProject(projectId);
+export function isConjureProjectUnavailable(projectId1) {
+  const hasItem = set1.has(projectId1) && null == ConjureProjectStore.getProject(projectId1);
   return hasItem;
 }
 export function isConjureProjectReadDone(arg0) {
@@ -2122,14 +2122,14 @@ export function approveConjureBotPermissions(id, c4) {
 }
 export { updateConjureBotPermissions };
 export { refreshConjureInstallState };
-export function setSelectedProjectForGuild(guildId, projectId) {
+export function setSelectedProjectForGuild(guildId, projectId1) {
   obj = DispatcherDefault;
-  const obj2 = { type: "CONJURE_PROJECT_SELECT", guildId, projectId };
+  const obj2 = { type: "CONJURE_PROJECT_SELECT", guildId, projectId: projectId1 };
   obj.dispatch(obj2);
 }
-export function selectGlobalChatProject(projectId) {
+export function selectGlobalChatProject(projectId1) {
   obj = DispatcherDefault;
-  const obj2 = { type: "CONJURE_PROJECT_GLOBAL_SELECT", projectId };
+  const obj2 = { type: "CONJURE_PROJECT_GLOBAL_SELECT", projectId: projectId1 };
   obj.dispatch(obj2);
 }
 export function clearGlobalChatProject(projectId) {

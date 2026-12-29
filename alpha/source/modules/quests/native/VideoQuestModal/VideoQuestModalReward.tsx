@@ -1,12 +1,12 @@
-// Module ID: 17749
-// Function ID: 17750
+// Module ID: 17763
+// Function ID: 17764
 // Name: VideoQuestModalReward
-// Dependencies: [19, 21, 5398, 17727, 9932, 9929, 5924, 575, 17732, 5925, 1114, 2]
+// Dependencies: [19, 21, 5398, 17741, 9932, 9929, 5925, 575, 17746, 5926, 1114, 2]
 
-// Module 17749 (VideoQuestModalReward)
+// Module 17763 (VideoQuestModalReward)
 import nativeDefault from "native" /* 575 */;
 import QuestUtils from "QuestUtils" /* 9929 */;
-import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 17732 */;
+import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 17746 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -39,7 +39,7 @@ const memoResult = react.memo(function VideoQuestModalReward(withQuestName) {
     str = size;
   }
   ({ withRewardTileAnimation, onTextBlockLayout } = withQuestName);
-  let obj = quest(17727);
+  let obj = quest(17741);
   quest = obj.useVideoQuestModalContext().quest;
   let obj2 = quest(9932);
   const items = [quest.id];
@@ -51,15 +51,15 @@ const memoResult = react.memo(function VideoQuestModalReward(withQuestName) {
   }, items);
   const obj3 = { justify: "center", align: "center", spacing: nativeDefault.space.PX_24, style, children: items1 };
   const tmp7 = closure_6();
-  const Stack = quest(5924).Stack;
+  const Stack = quest(5925).Stack;
   items1 = [, ];
   const obj4 = { hasConfetti: true, quest, size: str, progress: questTaskDetails.percentComplete, onPress: callback, withAnimation: withRewardTileAnimation };
   items1[0] = closure_4(QuestProgressIndicatorDefault, obj4);
   const obj5 = { align: "center", spacing: nativeDefault.space.PX_4, onLayout: onTextBlockLayout, children: items2 };
-  const Stack2 = quest(5924).Stack;
+  const Stack2 = quest(5925).Stack;
   if (tmp) {
     const obj6 = { variant: "heading-lg/semibold", color: "text-strong", style: tmp7.questName, children: intl.formatToPlainString(quest(1114).t.EAYZAr, obj7) };
-    const Text = tmp3(5925).Text;
+    const Text = tmp3(5926).Text;
     intl = tmp3(1114).intl;
     obj7 = { questName: quest.config.messages.questName };
     tmp = tmp9(Text, obj6);
@@ -67,7 +67,7 @@ const memoResult = react.memo(function VideoQuestModalReward(withQuestName) {
   items2 = [tmp, ];
   if (tmp9Result) {
     const obj8 = { variant: "heading-xs/medium", color: "text-subtle", children: intl2.string(quest(1114).t["1Wvve2"]) };
-    const Text2 = tmp3(5925).Text;
+    const Text2 = tmp3(5926).Text;
     intl2 = tmp3(1114).intl;
     tmp9Result = tmp9(Text2, obj8);
   }

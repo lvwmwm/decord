@@ -1,10 +1,10 @@
-// Module ID: 11633
-// Function ID: 11634
+// Module ID: 11632
+// Function ID: 11633
 // Name: EmojiPickerCategoriesUnicodeShortcutItem
-// Dependencies: [32, 19, 17, 1071, 21, 5398, 1662, 10151, 1715, 7031, 1114, 11618, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 1662, 10151, 1715, 7032, 1114, 11617, 2]
 // Exports: default
 
-// Module 11633 (EmojiPickerCategoriesUnicodeShortcutItem)
+// Module 11632 (EmojiPickerCategoriesUnicodeShortcutItem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
@@ -111,7 +111,7 @@ export default function EmojiPickerCategoriesUnicodeShortcutItem(category) {
   let tmp19 = null;
   const tmp17 = closure_8();
   if (first) {
-    const PressableOpacity = tmp4(7031).PressableOpacity;
+    const PressableOpacity = tmp4(7032).PressableOpacity;
     const intl = tmp4(1114).intl;
     const items5 = [, ];
     ({ itemInner: arr6[0], fadedItemOpacity: arr6[1] } = tmp17);

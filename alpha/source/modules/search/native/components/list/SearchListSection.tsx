@@ -1,11 +1,11 @@
-// Module ID: 20003
-// Function ID: 20004
+// Module ID: 20028
+// Function ID: 20029
 // Name: SearchListSection
-// Dependencies: [19, 17, 9308, 21, 5398, 5925, 7888, 13430, 7031, 2]
+// Dependencies: [19, 17, 9308, 21, 5398, 5926, 7889, 13500, 7032, 2]
 
-// Module 20003 (SearchListSection)
+// Module 20028 (SearchListSection)
 import react_native from "react-native" /* 17 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import SearchConstants from "SearchConstants" /* 9308 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -38,14 +38,14 @@ const memoResult = react.memo(function SearchListSection(trailing) {
   } else {
     let ChevronSmallDownIcon;
     if (true === collapsed) {
-      ChevronSmallDownIcon = tmp3(7888).ChevronSmallRightIcon;
+      ChevronSmallDownIcon = tmp3(7889).ChevronSmallRightIcon;
     } else {
-      ChevronSmallDownIcon = tmp3(13430).ChevronSmallDownIcon;
+      ChevronSmallDownIcon = tmp3(13500).ChevronSmallDownIcon;
     }
     const obj = { accessibilityRole: "button", accessibilityLabel: title, accessibilityState: obj3, activeOpacity: 0.4, onPress: onToggle, style: tmp.section, children: items1 };
     items1 = [tmp5, ];
     obj3 = { expanded: true !== collapsed };
-    const PressableOpacity = tmp3(7031).PressableOpacity;
+    const PressableOpacity = tmp3(7032).PressableOpacity;
     items1[1] = tmp2(ChevronSmallDownIcon, { size: "sm" });
     return React3(PressableOpacity, obj);
   }

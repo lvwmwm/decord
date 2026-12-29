@@ -1,9 +1,9 @@
-// Module ID: 12403
-// Function ID: 12404
+// Module ID: 12479
+// Function ID: 12480
 // Name: SearchRecentMessageStore
-// Dependencies: [6335, 504, 572, 2]
+// Dependencies: [6336, 504, 572, 2]
 
-// Module 12403 (SearchRecentMessageStore)
+// Module 12479 (SearchRecentMessageStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

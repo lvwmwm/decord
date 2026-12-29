@@ -1,14 +1,14 @@
 // Module ID: 10830
 // Function ID: 10831
 // Name: ActivityStatus
-// Dependencies: [19, 17, 5786, 5340, 1392, 10831, 21, 5398, 504, 10832, 10833, 5787, 10834, 10835, 10840, 10841, 10848, 10850, 10839, 2]
+// Dependencies: [19, 17, 5787, 5340, 1392, 10831, 21, 5398, 504, 10832, 10833, 5788, 10834, 10835, 10840, 10841, 10848, 10850, 10839, 2]
 // Exports: default
 
 // Module 10830 (ActivityStatus)
 import react_native from "react-native" /* 17 */;
 import ActivityStatusConstants from "ActivityStatusConstants" /* 10831 */;
 import react from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;

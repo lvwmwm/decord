@@ -1,24 +1,24 @@
-// Module ID: 11403
-// Function ID: 11404
+// Module ID: 11402
+// Function ID: 11403
 // Name: ChannelRowPreview
-// Dependencies: [19, 17, 5340, 21, 6977, 11404, 10842, 10263, 6130, 11406, 9312, 9314, 5946, 11382, 11408, 5963, 11413, 11421, 6214, 5398, 575, 5916, 5226, 8591, 10259, 8879, 8595, 504, 2]
+// Dependencies: [19, 17, 5340, 21, 6978, 11403, 10842, 10263, 6131, 11405, 9312, 9314, 5947, 11381, 11407, 5964, 11412, 11420, 6215, 5398, 575, 5917, 5226, 8591, 10259, 8879, 8595, 504, 2]
 
-// Module 11403 (ChannelRowPreview)
+// Module 11402 (ChannelRowPreview)
 import react_native from "react-native" /* 17 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import createStyles from "createStyles" /* 5398 */;
-import useToken from "useToken" /* 5916 */;
-import LinkIcon2 from "LinkIcon" /* 6130 */;
-import ImageIcon2 from "ImageIcon" /* 6977 */;
+import useToken from "useToken" /* 5917 */;
+import LinkIcon2 from "LinkIcon" /* 6131 */;
+import ImageIcon2 from "ImageIcon" /* 6978 */;
 import RowGeneratorDefault from "RowGenerator" /* 8591 */;
 import RowGeneratorTypes from "RowGeneratorTypes" /* 8879 */;
 import PhoneCallIcon2 from "PhoneCallIcon" /* 9312 */;
 import PhoneHangUpIcon2 from "PhoneHangUpIcon" /* 9314 */;
 import AttachmentIcon2 from "AttachmentIcon" /* 10263 */;
 import MusicIcon2 from "MusicIcon" /* 10842 */;
-import VideoIcon2 from "VideoIcon" /* 11404 */;
-import StickerIcon2 from "StickerIcon" /* 11406 */;
-import MessagePreviewMarkup from "MessagePreviewMarkup" /* 11413 */;
+import VideoIcon2 from "VideoIcon" /* 11403 */;
+import StickerIcon2 from "StickerIcon" /* 11405 */;
+import MessagePreviewMarkup from "MessagePreviewMarkup" /* 11412 */;
 import react_mod from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import Fragment from "Fragment" /* 21 */;
@@ -195,7 +195,7 @@ class NativeChannelRowPreview {
       gifAutoPlay = false;
     }
     ({ textColor, gradientStyles, gradientColors } = arg0);
-    const tmp = gifAutoPlay(6214)();
+    const tmp = gifAutoPlay(6215)();
     let obj = createStyles;
     let obj2 = { seeMoreLabelColor: gifAutoPlay(575).colors.TEXT_DEFAULT };
     dependencyMap = obj.createNativeStyleProperties(obj2)(tmp);

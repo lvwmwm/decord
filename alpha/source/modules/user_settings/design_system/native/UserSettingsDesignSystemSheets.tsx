@@ -1,25 +1,25 @@
-// Module ID: 18484
-// Function ID: 18485
+// Module ID: 18498
+// Function ID: 18499
 // Name: UserSettingsDesignSystemSheets
-// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 5834, 7876, 1114, 5149, 7817, 7790, 5939, 7828, 7111, 7114, 9383, 7877, 5924, 7135, 7878, 11008, 18485, 7024, 5925, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 5835, 7877, 1114, 5149, 7818, 7791, 5940, 7829, 7112, 7115, 9383, 7878, 5925, 7136, 7879, 11008, 18499, 7025, 5926, 2]
 // Exports: default
 
-// Module 18484 (UserSettingsDesignSystemSheets)
+// Module 18498 (UserSettingsDesignSystemSheets)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef5149 from "module_5149" /* 5149 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import Card_Card from "Card/Card" /* 7024 */;
-import TextInput_TextInput from "TextInput/TextInput" /* 7135 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7817 */;
-import ActionSheet2 from "ActionSheet" /* 7876 */;
-import ActionSheetRow from "ActionSheetRow" /* 7878 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import Card_Card from "Card/Card" /* 7025 */;
+import TextInput_TextInput from "TextInput/TextInput" /* 7136 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7818 */;
+import ActionSheet2 from "ActionSheet" /* 7877 */;
+import ActionSheetRow from "ActionSheetRow" /* 7879 */;
 import PromoSheet2 from "PromoSheet" /* 11008 */;
-import _modDef18485 from "module_18485" /* 18485 */;
+import _modDef18499 from "module_18499" /* 18499 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -135,13 +135,13 @@ function DemoActionSheet() {
   tmp16Result2 = tmp2;
   if (tmp16Result2) {
     const obj3 = { onPress: NOOP };
-    tmp16Result2 = tmp16(tmp17(7877).ActionSheetCloseButton, obj3);
+    tmp16Result2 = tmp16(tmp17(7878).ActionSheetCloseButton, obj3);
   }
   const obj4 = { header: metroImportAll(BottomSheetTitleHeader, obj), children: React4(Stack, obj5) };
   obj5 = { spacing: 24, children: items1 };
-  Stack = tmp17(5924).Stack;
+  Stack = tmp17(5925).Stack;
   const obj6 = { children: items };
-  const Stack2 = tmp17(5924).Stack;
+  const Stack2 = tmp17(5925).Stack;
   items = [metroImportAll(TextInput_TextInput.TextInput, { value: first1, onChange: tmp9, label: "Title" }), ];
   const obj7 = {
     value: tmp11,
@@ -156,7 +156,7 @@ function DemoActionSheet() {
   items[1] = metroImportAll(TextInput_TextInput.TextInput, obj7);
   items1 = [React4(Stack2, obj6), , ];
   const obj8 = { hasIcons: false, children: items2 };
-  const Group = tmp17(7878).ActionSheetRow.Group;
+  const Group = tmp17(7879).ActionSheetRow.Group;
   items2 = [metroImportAll(ActionSheetRow.ActionSheetSwitchRow, { value: first, onValueChange: tmp6, label: "Show Leading" }), metroImportAll(ActionSheetRow.ActionSheetSwitchRow, { value: tmp2, onValueChange: tmp3, label: "Show Trailing" })];
   items1[1] = React4(Group, obj8);
   const obj9 = {
@@ -193,7 +193,7 @@ function DemoPromoSheet() {
   intl = intl2.intl;
   const obj2 = { graphic: obj3, gradientColor: "purple", title: "Here's a Promo Sheet", description: "You can use this to promote new features, products, or anything else you'd like!", actions: tmp };
   obj3 = { type: "image", src: obj4, aspectRatio: "16/9" };
-  obj4 = { uri: _modDef18485 };
+  obj4 = { uri: _modDef18499 };
   tmp = metroImportAll(Button, obj);
   const PromoSheet = PromoSheet2.PromoSheet;
   return metroImportAll(PromoSheet, obj2);

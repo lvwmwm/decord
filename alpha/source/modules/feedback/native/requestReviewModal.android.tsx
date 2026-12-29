@@ -1,12 +1,12 @@
-// Module ID: 16129
-// Function ID: 16130
+// Module ID: 16179
+// Function ID: 16180
 // Name: requestReviewModal
-// Dependencies: [5, 3, 16130, 2]
+// Dependencies: [5, 3, 16180, 2]
 // Exports: default
 
-// Module 16129 (requestReviewModal)
+// Module 16179 (requestReviewModal)
 import LoggerDefault from "Logger" /* 3 */;
-import react_nativeDefault from "react-native" /* 16130 */;
+import react_nativeDefault from "react-native" /* 16180 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

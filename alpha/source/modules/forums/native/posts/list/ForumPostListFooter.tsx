@@ -1,17 +1,17 @@
-// Module ID: 12970
-// Function ID: 12971
+// Module ID: 13042
+// Function ID: 13043
 // Name: ForumPostListFooter
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 12958, 12966, 12960, 12971, 12961, 12259, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 13030, 13038, 13032, 13043, 13033, 12337, 2]
 // Exports: default
 
-// Module 12970 (ForumPostListFooter)
+// Module 13042 (ForumPostListFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import useTypingUsersIds from "useTypingUsersIds" /* 12958 */;
-import ForumPostMessageCountDefault from "ForumPostMessageCount" /* 12960 */;
-import ForumPostTypingUsersDefault from "ForumPostTypingUsers" /* 12961 */;
-import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12966 */;
+import useTypingUsersIds from "useTypingUsersIds" /* 13030 */;
+import ForumPostMessageCountDefault from "ForumPostMessageCount" /* 13032 */;
+import ForumPostTypingUsersDefault from "ForumPostTypingUsers" /* 13033 */;
+import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 13038 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -22,7 +22,7 @@ let metroImportDefault;
 let metroRequire;
 let size;
 let tmp2;
-const ForumPostReactions = tmp2(12259);
+const ForumPostReactions = tmp2(12337);
 const View = react_native.View;
 const AnalyticsObjects = Constants.AnalyticsObjects;
 ({ jsx: hasOwnProperty, Fragment: metroRequire, jsxs: metroImportDefault } = Fragment);
@@ -50,7 +50,7 @@ export default function ForumPostListFooter(parentChannel) {
   items = [hasOwnProperty(ForumPostMessageCountDefault, { thread, hasUnreads }), , , ];
   if (isGameInvitesPost) {
     const obj4 = { channel: thread };
-    isGameInvitesPost = tmp8(tmp9(12971), obj4);
+    isGameInvitesPost = tmp8(tmp9(13043), obj4);
   }
   items[1] = isGameInvitesPost;
   if (tmp6Result) {

@@ -1,20 +1,20 @@
-// Module ID: 7864
-// Function ID: 7865
+// Module ID: 7865
+// Function ID: 7866
 // Name: UserProfileRolesCard
-// Dependencies: [19, 17, 5311, 5305, 1071, 21, 5398, 575, 7865, 1258, 5952, 7866, 5226, 7868, 6115, 1114, 7867, 7873, 7882, 5925, 7885, 7031, 504, 5309, 7886, 2]
+// Dependencies: [19, 17, 5311, 5305, 1071, 21, 5398, 575, 7866, 1258, 5953, 7867, 5226, 7869, 6116, 1114, 7868, 7874, 7883, 5926, 7886, 7032, 504, 5309, 7887, 2]
 // Exports: default
 
-// Module 7864 (UserProfileRolesCard)
+// Module 7865 (UserProfileRolesCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import GuildRoleUtils from "GuildRoleUtils" /* 5309 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import ToastUtils from "ToastUtils" /* 6115 */;
-import useRoleGradient from "useRoleGradient" /* 7865 */;
-import ClipboardUtils from "ClipboardUtils" /* 7868 */;
-import VerifiedRoleIconDefault from "VerifiedRoleIcon" /* 7882 */;
-import RoleIconDefault from "RoleIcon" /* 7885 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import ToastUtils from "ToastUtils" /* 6116 */;
+import useRoleGradient from "useRoleGradient" /* 7866 */;
+import ClipboardUtils from "ClipboardUtils" /* 7869 */;
+import VerifiedRoleIconDefault from "VerifiedRoleIcon" /* 7883 */;
+import RoleIconDefault from "RoleIcon" /* 7886 */;
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
@@ -222,7 +222,7 @@ export default function UserProfileRolesCard(userId) {
   let tmp4 = null;
   if (0 !== roles.length) {
     const obj2 = { title: intl.string(userId(1114).t["LPJmL/"]), style, children: closure_9(RolesList, obj3) };
-    const tmp7 = guildId(7886);
+    const tmp7 = guildId(7887);
     intl = tmp(1114).intl;
     obj3 = { guildId, guildMemberRoleIds: roles, variant: constants.OUTLINED };
     tmp4 = closure_9(tmp7, obj2);

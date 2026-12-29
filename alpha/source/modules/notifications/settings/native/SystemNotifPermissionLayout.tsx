@@ -1,22 +1,22 @@
-// Module ID: 18665
-// Function ID: 18666
+// Module ID: 18679
+// Function ID: 18680
 // Name: SystemNotifPermissionLayout
-// Dependencies: [5, 32, 19, 13838, 18666, 1071, 6747, 13843, 21, 3395, 5398, 575, 13852, 18125, 504, 1383, 1259, 13844, 13842, 5924, 7024, 11353, 5925, 1114, 5939, 18669, 6761, 13845, 18670, 2]
+// Dependencies: [5, 32, 19, 13906, 18680, 1071, 6748, 13911, 21, 3395, 5398, 575, 13920, 18139, 504, 1383, 1259, 13912, 13910, 5925, 7025, 11352, 5926, 1114, 5940, 18683, 6762, 13913, 18684, 2]
 // Exports: default
 
-// Module 18665 (SystemNotifPermissionLayout)
+// Module 18679 (SystemNotifPermissionLayout)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _modDef3395 from "module_3395" /* 3395 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6747 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13844 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6748 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13912 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13838 */;
-import DeclarativeSystemNotifPermissionStore from "DeclarativeSystemNotifPermissionStore" /* 18666 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13906 */;
+import DeclarativeSystemNotifPermissionStore from "DeclarativeSystemNotifPermissionStore" /* 18680 */;
 import Constants from "Constants" /* 1071 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13843 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13911 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -37,7 +37,7 @@ let obj6;
 let size;
 let tmp;
 let unpackModuleId;
-const react_nativeDefault = tmp(13842);
+const react_nativeDefault = tmp(13910);
 function SystemNotifPermissionHeader() {
   let BellSlashIcon;
   let Button;

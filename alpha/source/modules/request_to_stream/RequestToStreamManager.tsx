@@ -1,18 +1,18 @@
-// Module ID: 21437
-// Function ID: 21438
+// Module ID: 21459
+// Function ID: 21460
 // Name: RequestToStreamManager
-// Dependencies: [5986, 6333, 16272, 16303, 1071, 7785, 11, 16300, 12519, 2]
+// Dependencies: [5987, 6334, 16322, 16353, 1071, 7786, 11, 16350, 12595, 2]
 
-// Module 21437 (RequestToStreamManager)
+// Module 21459 (RequestToStreamManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
-import StreamActionCreatorsAll from "StreamActionCreators" /* 12519 */;
-import useStreamRequestActivities from "useStreamRequestActivities" /* 16300 */;
-import RequestToStreamConstants from "RequestToStreamConstants" /* 16303 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
-import MessageStore from "MessageStore" /* 6333 */;
-import RequestToStreamStore from "RequestToStreamStore" /* 16272 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import StreamActionCreatorsAll from "StreamActionCreators" /* 12595 */;
+import useStreamRequestActivities from "useStreamRequestActivities" /* 16350 */;
+import RequestToStreamConstants from "RequestToStreamConstants" /* 16353 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
+import MessageStore from "MessageStore" /* 6334 */;
+import RequestToStreamStore from "RequestToStreamStore" /* 16322 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 
 let closure_7 = RequestToStreamConstants.STREAM_REQUEST_AUTO_WATCH_MAX_AGE;

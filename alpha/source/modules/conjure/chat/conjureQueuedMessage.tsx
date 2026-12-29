@@ -1,22 +1,22 @@
-// Module ID: 19637
-// Function ID: 19638
+// Module ID: 19671
+// Function ID: 19672
 // Name: conjureQueuedMessage
-// Dependencies: [19, 7978, 8057, 504, 5405, 1114, 4499, 2]
+// Dependencies: [19, 7979, 8057, 504, 5405, 1114, 4499, 2]
 // Exports: queuedMessageActionHandler, queuedPreview, queuedUserMessages, useAnnounceQueuedMessages, useConjureQueuedMessages, useConjureQueuedSteerable
 
-// Module 19637 (conjureQueuedMessage)
+// Module 19671 (conjureQueuedMessage)
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import shared from "shared" /* 5405 */;
 import conjureChatConnection from "conjureChatConnection" /* 8057 */;
 import react from "react" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7978 */;
+import ConjureChatStore from "ConjureChatStore" /* 7979 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f121532 = (role) => "user" === role.role && "queued" === role.disposition;
+const f121816 = (role) => "user" === role.role && "queued" === role.disposition;
 const result = size.fileFinishedImporting("modules/conjure/chat/conjureQueuedMessage.tsx");
 
 export function queuedMessageActionHandler(projectId, message, stateFromStores) {
@@ -39,7 +39,7 @@ export function queuedUserMessages(arr) {
   if (arg1 === undefined) {
     items = [];
   }
-  const found = arr.filter(f121532);
+  const found = arr.filter(f121816);
   let tmp3 = found;
   if (0 !== items.length) {
     const items1 = [];
@@ -66,7 +66,7 @@ export function useConjureQueuedMessages(projectId) {
     if (stateFromStores1 === undefined) {
       items = [];
     }
-    const found = arr.filter(f121532);
+    const found = arr.filter(f121816);
     let tmp3 = found;
     if (0 !== items.length) {
       const items1 = [];

@@ -1,7 +1,7 @@
 // Module ID: 8456
 // Function ID: 8457
 // Name: TrackingUtils
-// Dependencies: [6330, 5332, 8457, 8458, 5250, 8452, 5330, 8459, 8454, 1071, 5256, 1113, 8460, 5258, 8461, 11, 8464, 2]
+// Dependencies: [6331, 5332, 8457, 8458, 5250, 8452, 5330, 8459, 8454, 1071, 5256, 1113, 8460, 5258, 8461, 11, 8464, 2]
 // Exports: collectForumPostAnalyticsMetadata, convertSortOrderToReadableString, getForumChannelSessionId, getForumPostAttachmentMimetypes, getForumPostDraftAppliedTagIds, getForumPostDraftNumAttachments, getNumActiveThreads
 
 // Module 8456 (TrackingUtils)
@@ -14,7 +14,7 @@ import DraftStore2 from "DraftStore" /* 8452 */;
 import ForumSessionAnalyticsManagerDefault from "ForumSessionAnalyticsManager" /* 8460 */;
 import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8461 */;
 import ForumPostAnalyticsManagerDefault from "ForumPostAnalyticsManager" /* 8464 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6330 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6331 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
 import ThreadMembersStore from "ThreadMembersStore" /* 8457 */;
 import ThreadMessageStore from "ThreadMessageStore" /* 8458 */;
@@ -27,7 +27,7 @@ import size from "module_2" /* 2 */;
 const DraftStore = DraftStore2;
 let set;
 
-const f96906 = (content_type) => {
+const f97075 = (content_type) => {
   let str = content_type.content_type;
   if (str == null) {
     str = "unknown";
@@ -163,7 +163,7 @@ export function getForumPostAttachmentMimetypes(arg0) {
     items = [];
   } else {
     const attachments = firstMessage.attachments;
-    items = attachments.map(f96906);
+    items = attachments.map(f97075);
   }
   return items;
 }
@@ -284,7 +284,7 @@ export function collectForumPostAnalyticsMetadata(channelId) {
             items1 = [];
           } else {
             const attachments = firstMessage2.attachments;
-            items1 = attachments.map(f96906);
+            items1 = attachments.map(f97075);
           }
           tmp = obj2;
         }

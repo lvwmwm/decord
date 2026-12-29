@@ -1,10 +1,10 @@
-// Module ID: 13610
-// Function ID: 13611
+// Module ID: 12230
+// Function ID: 12231
 // Name: canLaunchContextlessFrame
 // Dependencies: [11203, 5581, 2]
 // Exports: canLaunchContextlessFrame
 
-// Module 13610 (canLaunchContextlessFrame)
+// Module 12230 (canLaunchContextlessFrame)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import getFrameSurfaces from "getFrameSurfaces" /* 11203 */;
 import size from "module_2" /* 2 */;

@@ -1,12 +1,12 @@
-// Module ID: 14320
-// Function ID: 14321
+// Module ID: 14384
+// Function ID: 14385
 // Name: useConjureAppChannelSheet
-// Dependencies: [19, 21, 7906, 14321, 12865, 12839, 14326, 2]
+// Dependencies: [19, 21, 7907, 14385, 12939, 12915, 14390, 2]
 // Exports: default
 
-// Module 14320 (useConjureAppChannelSheet)
+// Module 14384 (useConjureAppChannelSheet)
 import Fragment from "Fragment" /* 21 */;
-import ConjureAppChannelSheetHeaderDefault from "ConjureAppChannelSheetHeader" /* 14326 */;
+import ConjureAppChannelSheetHeaderDefault from "ConjureAppChannelSheetHeader" /* 14390 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -45,6 +45,7 @@ export default function useConjureAppChannelSheet(guild_id, arg1, onClose) {
   appChannelApplication = tmp6;
   const tmp9 = guild_id(tmp2[3])(tmp6, guild_id, null != tmp6);
   const creator = tmp9.creator;
+  const originalCreator = tmp9.originalCreator;
   const remixProject = tmp9.remixProject;
   const editProject = tmp9.editProject;
   const tmp10 = guild_id(tmp2[4])(remixProject, editProject, undefined);
@@ -57,20 +58,20 @@ export default function useConjureAppChannelSheet(guild_id, arg1, onClose) {
   }
   const hasEditButton = tmp11;
   const hasCopyButton = tmp12;
-  let tmp13 = tmp8(tmp2[5])(tmp6);
+  const tmp13 = tmp8(tmp2[5])(tmp6);
   const coverURL = tmp13.coverURL;
   const onCoverError = tmp13.onCoverError;
-  const items = [tmp6, coverURL, onCoverError, creator, guild_id, remixProject, editProject, onClose, tmp12, tmp11];
+  const items = [tmp6, coverURL, onCoverError, creator, originalCreator, guild_id, remixProject, editProject, onClose, tmp12, tmp11];
   return creator.useMemo(() => {
-    let tmp13;
+    let tmp14;
     let tmp2 = null;
     if (null != appChannelApplication) {
-      tmp2 = jsx(ConjureAppChannelSheetHeaderDefault, { application: appChannelApplication, coverURL, onCoverError, creator, remixProject, editProject, guildId: guild_id, onClose });
+      tmp2 = jsx(ConjureAppChannelSheetHeaderDefault, { application: appChannelApplication, coverURL, onCoverError, creator, originalCreator, remixProject, editProject, guildId: guild_id, onClose });
     }
-    const obj2 = { header: tmp2, remixProject: tmp13, hasCopyButton, hasEditButton, hasCover: null != coverURL };
-    tmp13 = null;
+    const obj2 = { header: tmp2, remixProject: tmp14, hasCopyButton, hasEditButton, hasCover: null != coverURL };
+    tmp14 = null;
     if (null != appChannelApplication) {
-      tmp13 = remixProject;
+      tmp14 = remixProject;
     }
     return obj2;
   }, items);

@@ -1,23 +1,23 @@
-// Module ID: 20368
-// Function ID: 20369
+// Module ID: 20393
+// Function ID: 20394
 // Name: LaunchPadContainer
-// Dependencies: [19, 17, 12311, 21, 5398, 20369, 5852, 7189, 20370, 12312, 20398, 9114, 13496, 1662, 5936, 18755, 2]
+// Dependencies: [19, 17, 12389, 21, 5398, 20394, 5853, 7190, 20395, 12390, 20423, 9114, 13566, 1662, 5937, 18769, 2]
 // Exports: default
 
-// Module 20368 (LaunchPadContainer)
+// Module 20393 (LaunchPadContainer)
 import _mod1662 from "module_1662" /* 1662 */;
-import OverlayViewDefault from "OverlayView" /* 5852 */;
-import spring_spring from "spring/spring" /* 5936 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
+import OverlayViewDefault from "OverlayView" /* 5853 */;
+import spring_spring from "spring/spring" /* 5937 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
 import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9114 */;
-import useLaunchPadTypeDefault from "useLaunchPadType" /* 12312 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13496 */;
-import useLaunchPadGestureDefault from "useLaunchPadGesture" /* 20369 */;
-import LaunchPadWrapperDefault from "LaunchPadWrapper" /* 20370 */;
-import useLaunchPadStateDefault from "useLaunchPadState" /* 20398 */;
+import useLaunchPadTypeDefault from "useLaunchPadType" /* 12390 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13566 */;
+import useLaunchPadGestureDefault from "useLaunchPadGesture" /* 20394 */;
+import LaunchPadWrapperDefault from "LaunchPadWrapper" /* 20395 */;
+import useLaunchPadStateDefault from "useLaunchPadState" /* 20423 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 12311 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 12389 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -171,10 +171,10 @@ export default function LaunchPadContainer(children) {
   LaunchPadContainerTsx3.__initData = tmp16;
   const animatedStyle = useAnimatedStyle(LaunchPadContainerTsx3);
   let obj2 = { value: gestureRef, children: items7 };
-  const Provider = tmp2(18755).Provider;
+  const Provider = tmp2(18769).Provider;
   const obj3 = { gesture, children: metroImportDefault(tmp25, obj4) };
   obj4 = { style: tmp.wrapper, children: metroImportDefault(View, obj5) };
-  const GestureDetector = tmp9(7189).GestureDetector;
+  const GestureDetector = tmp9(7190).GestureDetector;
   obj5 = { style: items6, pointerEvents: str2, accessibilityElementsHidden: tmp6, importantForAccessibility: str, children };
   items6 = [tmp.container, animatedStyle];
   str = "auto";

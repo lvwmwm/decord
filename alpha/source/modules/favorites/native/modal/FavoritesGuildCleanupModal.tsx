@@ -1,18 +1,18 @@
-// Module ID: 18892
-// Function ID: 18893
+// Module ID: 18906
+// Function ID: 18907
 // Name: FavoritesGuildCleanupModal
-// Dependencies: [19, 17, 5597, 21, 5398, 575, 5973, 1637, 18893, 5924, 7111, 1114, 4077, 7114, 5925, 5939, 7050, 12631, 2]
+// Dependencies: [19, 17, 5598, 21, 5398, 575, 5974, 1637, 18907, 5925, 7112, 1114, 4077, 7115, 5926, 5940, 7051, 12707, 2]
 // Exports: default
 
-// Module 18892 (FavoritesGuildCleanupModal)
+// Module 18906 (FavoritesGuildCleanupModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4077 from "module_4077" /* 4077 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import TableRadioRow7 from "TableRadioRow" /* 7114 */;
-import Modal from "Modal" /* 12631 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import TableRadioRow7 from "TableRadioRow" /* 7115 */;
+import Modal from "Modal" /* 12707 */;
 import react from "react" /* 19 */;
-import FavoritesConstants from "FavoritesConstants" /* 5597 */;
+import FavoritesConstants from "FavoritesConstants" /* 5598 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -62,7 +62,7 @@ function CleanupScreen() {
   let tmp = loading;
   const tmp2 = dependencyMap;
   const tmp3 = closure_14(loading(1637)().bottom);
-  const tmp4 = loading(18893)(closeCleanup);
+  const tmp4 = loading(18907)(closeCleanup);
   _require = tmp4;
   loading = tmp4.loading;
   let obj = { style: tmp3.container, spacing: 0, children: items4 };
@@ -140,7 +140,7 @@ function CleanupScreen() {
   intl11 = require("intl").intl;
   items3 = [closure_12(TableRadioRow5, obj12), ];
   const obj13 = { label: intl12.string(tmp(4077)["gOUr+P"]), value: value4, disabled: loading || !tmp4.prune };
-  const TableRadioRow6 = tmp6(7114).TableRadioRow;
+  const TableRadioRow6 = tmp6(7115).TableRadioRow;
   intl12 = tmp6(1114).intl;
   items3[1] = closure_12(TableRadioRow6, obj13);
   items1[2] = closure_13(TableRadioGroup3, obj11);
@@ -148,16 +148,16 @@ function CleanupScreen() {
   const tmp8 = ScrollView;
   if (tmp4.error) {
     const obj14 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: intl13.string(tmp(4077).toOYQw) };
-    const Text = tmp6(5925).Text;
+    const Text = tmp6(5926).Text;
     intl13 = tmp6(1114).intl;
     tmp7Result = tmp7(Text, obj14);
   }
   items1[3] = tmp7Result;
   items4 = [closure_12(tmp8, obj2), ];
   const obj15 = { style: tmp3.actions, spacing: tmp(575).space.PX_8, children: closure_12(Button, obj29) };
-  const Stack3 = tmp6(5924).Stack;
+  const Stack3 = tmp6(5925).Stack;
   obj29 = { text: intl14.string(require("intl").t["R3BPH+"]), disabled: loading || !tmp4.canSave, loading, onPress: tmp4.save };
-  Button = tmp6(5939).Button;
+  Button = tmp6(5940).Button;
   intl14 = tmp6(1114).intl;
   items4[1] = closure_12(Stack3, obj15);
   return closure_13(Stack, obj);

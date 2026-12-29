@@ -1,12 +1,12 @@
-// Module ID: 12757
-// Function ID: 12758
+// Module ID: 12833
+// Function ID: 12834
 // Name: guild_templates/GuildTemplateActionCreators
-// Dependencies: [8207, 5973, 12758, 2128, 572, 2]
+// Dependencies: [8207, 5974, 12834, 2128, 572, 2]
 
-// Module 12757 (guild_templates/GuildTemplateActionCreators)
+// Module 12833 (guild_templates/GuildTemplateActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import GuildTemplateActionCreatorsDefault from "GuildTemplateActionCreators" /* 8207 */;
 import size from "module_2" /* 2 */;
 
@@ -19,7 +19,7 @@ let obj = {
     }
     const obj = ModalActionCreatorsDefault;
     const obj2 = { code };
-    obj.pushLazy(asyncRequire(12758, dependencyMap.paths), obj2, GUILD_TEMPLATE_MODAL_KEY);
+    obj.pushLazy(asyncRequire(12834, dependencyMap.paths), obj2, GUILD_TEMPLATE_MODAL_KEY);
     const obj3 = DispatcherDefault;
     const obj4 = { type: "GUILD_TEMPLATE_MODAL_SHOW", code };
     obj3.dispatch(obj4);

@@ -1,30 +1,30 @@
-// Module ID: 14115
-// Function ID: 14116
+// Module ID: 14183
+// Function ID: 14184
 // Name: GuildWelcomeActionSheet
-// Dependencies: [19, 17, 6283, 5250, 5262, 5330, 14112, 14116, 1071, 1395, 1082, 21, 5398, 575, 6010, 504, 6022, 1100, 5834, 6121, 1419, 5344, 5925, 1189, 12769, 8423, 14114, 1259, 7876, 14117, 1114, 2]
+// Dependencies: [19, 17, 6284, 5250, 5262, 5330, 14180, 14184, 1071, 1395, 1082, 21, 5398, 575, 6011, 504, 6023, 1100, 5835, 6122, 1419, 5344, 5926, 1189, 12845, 8423, 14182, 1259, 7877, 14185, 1114, 2]
 // Exports: default
 
-// Module 14115 (GuildWelcomeActionSheet)
+// Module 14183 (GuildWelcomeActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1082 */;
 import router_utils from "router_utils" /* 1100 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import EmojiConstants from "EmojiConstants" /* 1395 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import WelcomeScreenStore2 from "WelcomeScreenStore" /* 14112 */;
-import WelcomeScreenActionCreators from "WelcomeScreenActionCreators" /* 14114 */;
-import WelcomeScreenConstants from "WelcomeScreenConstants" /* 14116 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import WelcomeScreenStore2 from "WelcomeScreenStore" /* 14180 */;
+import WelcomeScreenActionCreators from "WelcomeScreenActionCreators" /* 14182 */;
+import WelcomeScreenConstants from "WelcomeScreenConstants" /* 14184 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import EmojiStore from "EmojiStore" /* 6283 */;
+import EmojiStore from "EmojiStore" /* 6284 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
-import TextStyles_mod from "TextStyles" /* 6010 */;
+import TextStyles_mod from "TextStyles" /* 6011 */;
 import size_mod from "module_2" /* 2 */;
 
 const WelcomeScreenStore = WelcomeScreenStore2;
@@ -235,12 +235,12 @@ export default function GuildWelcomeActionSheet(guildId) {
     if (null != welcomeScreen) {
       const obj3 = { startExpanded: true, children: closure_18(hasError, obj4) };
       obj4 = { contentContainerStyle: tmp.container, children: items9 };
-      const ActionSheet = tmp2(7876).ActionSheet;
-      const obj5 = { style: tmp.guildIcon, guild: stateFromStores, size: onHide(14117).Sizes.MEDIUM, textScale: 2 };
-      const tmp17 = onHide(14117);
+      const ActionSheet = tmp2(7877).ActionSheet;
+      const obj5 = { style: tmp.guildIcon, guild: stateFromStores, size: onHide(14185).Sizes.MEDIUM, textScale: 2 };
+      const tmp17 = onHide(14185);
       items9 = [closure_17(tmp17, obj5), , , , ];
       const obj6 = { style: tmp.header, variant: "heading-xl/semibold", color: "text-default", children: intl.format(guildId(1114).t["0aydCN"], obj7) };
-      const Text = tmp2(5925).Text;
+      const Text = tmp2(5926).Text;
       intl = tmp2(1114).intl;
       obj7 = {
         guildName: stateFromStores.name,
@@ -251,9 +251,9 @@ export default function GuildWelcomeActionSheet(guildId) {
       };
       items9[1] = closure_17(Text, obj6);
       const obj8 = { style: tmp.guildDescription, variant: "body-sm/medium", color: "text-default", children: welcomeScreen.description };
-      items9[2] = closure_17(guildId(5925).Text, obj8);
+      items9[2] = closure_17(guildId(5926).Text, obj8);
       const obj9 = { style: tmp.channelsTitle, variant: "body-sm/medium", color: "text-default", children: str.toUpperCase() };
-      const Text2 = tmp2(5925).Text;
+      const Text2 = tmp2(5926).Text;
       const intl2 = tmp2(1114).intl;
       str = intl2.string(guildId(1114).t["haj5+i"]);
       items9[3] = closure_17(Text2, obj9);

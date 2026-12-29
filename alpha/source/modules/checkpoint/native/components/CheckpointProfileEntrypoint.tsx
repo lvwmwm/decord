@@ -1,15 +1,15 @@
-// Module ID: 16419
-// Function ID: 16420
+// Module ID: 16470
+// Function ID: 16471
 // Name: CheckpointProfileEntrypoint
-// Dependencies: [21, 5834, 16420, 2128, 6710, 7022, 1114, 3715, 15187, 13120, 2]
+// Dependencies: [21, 5835, 16471, 2128, 6711, 7023, 1114, 3715, 15241, 13192, 2]
 // Exports: default
 
-// Module 16419 (CheckpointProfileEntrypoint)
+// Module 16470 (CheckpointProfileEntrypoint)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import CheckpointExperiments from "CheckpointExperiments" /* 6710 */;
-import openCheckpoint from "openCheckpoint" /* 13120 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import CheckpointExperiments from "CheckpointExperiments" /* 6711 */;
+import openCheckpoint from "openCheckpoint" /* 13192 */;
 import size from "module_2" /* 2 */;
 
 function CheckpointProfileEntrypointRow(source) {
@@ -17,7 +17,7 @@ function CheckpointProfileEntrypointRow(source) {
   let intl;
   let intl2;
   source = source.source;
-  let obj = source(6710);
+  let obj = source(6711);
   const checkpointQAMode = obj.useCheckpointQAMode("CheckpointProfileEntrypoint");
   let obj2 = {
     label: intl.string(checkpointQAMode(3715)["8hclXY"]),
@@ -32,18 +32,18 @@ function CheckpointProfileEntrypointRow(source) {
     start: true,
     end: true
   };
-  const TableRow = source(7022).TableRow;
+  const TableRow = source(7023).TableRow;
   intl = source(1114).intl;
   intl2 = source(1114).intl;
-  ({ IconComponent: source(15187).ExperimentalCheckpointIcon });
-  const Icon = source(7022).TableRow.Icon;
+  ({ IconComponent: source(15241).ExperimentalCheckpointIcon });
+  const Icon = source(7023).TableRow.Icon;
   fn = undefined;
   const tmp2 = jsx;
   if ("off" !== checkpointQAMode) {
     fn = () => {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { mode: checkpointQAMode };
-      obj.openLazy(asyncRequire(16420, dependencyMap.paths), "CheckpointTestingActionSheet", obj2);
+      obj.openLazy(asyncRequire(16471, dependencyMap.paths), "CheckpointTestingActionSheet", obj2);
     };
   }
   return tmp2(TableRow, obj2);

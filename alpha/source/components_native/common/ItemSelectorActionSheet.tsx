@@ -1,7 +1,7 @@
 // Module ID: 9375
 // Function ID: 9376
 // Name: ItemSelectorActionSheet
-// Dependencies: [19, 21, 5916, 575, 1637, 7818, 7817, 7877, 7161, 7111, 7114, 2]
+// Dependencies: [19, 21, 5917, 575, 1637, 7819, 7818, 7878, 7162, 7112, 7115, 2]
 // Exports: default
 
 // Module 9375 (ItemSelectorActionSheet)
@@ -31,25 +31,25 @@ export default function ItemSelectorActionSheet(arg0) {
   ({ title, items } = arg0);
   ({ selectedItem: importDefault, onItemSelect: dependencyMap, onClose } = arg0);
   ({ body, hasIcons } = arg0);
-  let obj = items(5916);
+  let obj = items(5917);
   const token = obj.useToken(nativeDefault.modules.mobile.TABLE_ROW_PADDING);
   const bottom = useSafeAreaInsetsDefault().bottom;
   const findIndexResult = items.findIndex((value) => value.value === importDefault);
-  const BottomSheet = items(7818).BottomSheet;
+  const BottomSheet = items(7819).BottomSheet;
   const obj2 = { title, trailing: tmp6Result };
   tmp6Result = null;
-  const BottomSheetTitleHeader = items(7817).BottomSheetTitleHeader;
+  const BottomSheetTitleHeader = items(7818).BottomSheetTitleHeader;
   if (null != onClose) {
     const obj3 = { onPress: onClose };
-    tmp6Result = tmp6(tmp(7877).ActionSheetCloseButton, obj3);
+    tmp6Result = tmp6(tmp(7878).ActionSheetCloseButton, obj3);
   }
   const obj4 = { scrollable: true, header: closure_3(BottomSheetTitleHeader, obj2), children: tmp8(BottomSheetScrollView, obj5) };
   obj5 = { contentContainerStyle: obj6, children: items1 };
   obj6 = { paddingHorizontal: token, paddingBottom: bottom + nativeDefault.space.PX_16 };
-  BottomSheetScrollView = tmp(7161).BottomSheetScrollView;
+  BottomSheetScrollView = tmp(7162).BottomSheetScrollView;
   items1 = [body, ];
   let num = -1;
-  const TableRadioGroup = tmp(7111).TableRadioGroup;
+  const TableRadioGroup = tmp(7112).TableRadioGroup;
   tmp8 = closure_4;
   if (findIndexResult >= 0) {
     num = findIndexResult;

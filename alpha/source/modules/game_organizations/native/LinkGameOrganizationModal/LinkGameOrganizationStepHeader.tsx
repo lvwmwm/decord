@@ -1,13 +1,13 @@
-// Module ID: 21142
-// Function ID: 21143
+// Module ID: 21164
+// Function ID: 21165
 // Name: LinkGameOrganizationStepHeader
-// Dependencies: [19, 21, 5398, 5924, 575, 5925, 2]
+// Dependencies: [19, 21, 5398, 5925, 575, 5926, 2]
 // Exports: default
 
-// Module 21142 (LinkGameOrganizationStepHeader)
+// Module 21164 (LinkGameOrganizationStepHeader)
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

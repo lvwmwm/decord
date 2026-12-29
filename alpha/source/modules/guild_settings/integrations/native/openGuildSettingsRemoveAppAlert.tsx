@@ -1,11 +1,11 @@
-// Module ID: 21082
-// Function ID: 21083
+// Module ID: 21104
+// Function ID: 21105
 // Name: openGuildSettingsRemoveAppAlert
-// Dependencies: [5, 32, 19, 2174, 21, 504, 7835, 13014, 9448, 1114, 19560, 5851, 5925, 5847, 2]
+// Dependencies: [5, 32, 19, 2174, 21, 504, 7836, 13086, 9448, 1114, 19590, 5852, 5926, 5848, 2]
 // Exports: default
 
-// Module 21082 (openGuildSettingsRemoveAppAlert)
-import useAlertStore from "useAlertStore" /* 5847 */;
+// Module 21104 (openGuildSettingsRemoveAppAlert)
+import useAlertStore from "useAlertStore" /* 5848 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

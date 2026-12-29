@@ -1,15 +1,15 @@
-// Module ID: 15189
-// Function ID: 15190
+// Module ID: 15243
+// Function ID: 15244
 // Name: ShareChatInput
-// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 1383, 10181, 8431, 1114, 7031, 9725, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 1383, 10181, 8431, 1114, 7032, 9725, 2]
 // Exports: default
 
-// Module 15189 (ShareChatInput)
+// Module 15243 (ShareChatInput)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
-import Pressables from "Pressables" /* 7031 */;
+import Pressables from "Pressables" /* 7032 */;
 import ReactionIcon from "ReactionIcon" /* 9725 */;
 import useMessageMaxLengthDefault from "useMessageMaxLength" /* 10181 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

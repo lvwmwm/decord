@@ -1,7 +1,7 @@
 // Module ID: 10778
 // Function ID: 10779
 // Name: UnifiedGiftModalDetailsScreen
-// Dependencies: [32, 19, 17, 21, 5398, 575, 1509, 10777, 10684, 10779, 5925, 1114, 10806, 10807, 10808, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 1509, 10777, 10684, 10779, 5926, 1114, 10806, 10807, 10808, 2]
 
 // Module 10778 (UnifiedGiftModalDetailsScreen)
 import nativeDefault from "native" /* 575 */;

@@ -1,14 +1,14 @@
 // Module ID: 10958
 // Function ID: 10959
 // Name: InstantInviteQRCodeActionSheet
-// Dependencies: [19, 17, 5262, 1392, 1071, 21, 575, 5398, 6873, 504, 1114, 572, 9069, 12, 6115, 7876, 7817, 10959, 10960, 5925, 2]
+// Dependencies: [19, 17, 5262, 1392, 1071, 21, 575, 5398, 6874, 504, 1114, 572, 9069, 12, 6116, 7877, 7818, 10959, 10960, 5926, 2]
 // Exports: default
 
 // Module 10958 (InstantInviteQRCodeActionSheet)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
-import GuildIconDefault from "GuildIcon" /* 6873 */;
+import GuildIconDefault from "GuildIcon" /* 6874 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9069 */;
 import StackOrSideBySideDefault from "StackOrSideBySide" /* 10959 */;
 import components_native_QRCodeDefault from "components_native/QRCode" /* 10960 */;
@@ -95,7 +95,7 @@ export default function InstantInviteQRCodeActionSheet(link) {
       tmp13 = null;
       const obj8 = GuildStore;
       if (null != GuildStore.getGuild(channel2.guild_id)) {
-        const obj4 = { guild: obj8.getGuild(channel2.guild_id), size: tmp6(6873).GuildIconSizes.LARGE };
+        const obj4 = { guild: obj8.getGuild(channel2.guild_id), size: tmp6(6874).GuildIconSizes.LARGE };
         const tmp16 = GuildIconDefault;
         tmp13 = closure_9(tmp16, obj4);
       }
@@ -108,7 +108,7 @@ export default function InstantInviteQRCodeActionSheet(link) {
       const tmp6Result2 = tmp6(12);
       num2 = tmp6Result2.clamp(width - 2 * PX_8, 0, 240);
     }
-    presentFriendRequestAcceptedToast = tmp6(6115).presentFriendRequestAcceptedToast;
+    presentFriendRequestAcceptedToast = tmp6(6116).presentFriendRequestAcceptedToast;
     const items1 = [presentFriendRequestAcceptedToast];
     const effect = react.useEffect(() => {
       function handleRelationshipAdd(relationship) {
@@ -124,8 +124,8 @@ export default function InstantInviteQRCodeActionSheet(link) {
         obj.unsubscribe("RELATIONSHIP_ADD", handleRelationshipAdd);
       };
     }, items1);
-    const obj5 = { header: closure_9(tmp6(7817).BottomSheetTitleHeader, obj6), children: closure_10(tmp17Result, obj7) };
-    const ActionSheet = tmp6(7876).ActionSheet;
+    const obj5 = { header: closure_9(tmp6(7818).BottomSheetTitleHeader, obj6), children: closure_10(tmp17Result, obj7) };
+    const ActionSheet = tmp6(7877).ActionSheet;
     obj6 = { title: stringResult };
     obj7 = { style: tmp.container, children: items3 };
     const obj10 = { text: link, size: num2, style: tmp.code, accessibilityLabel: plainText };
@@ -149,7 +149,7 @@ export default function InstantInviteQRCodeActionSheet(link) {
     let tmp22Result2 = null != tmp12;
     if (tmp22Result2) {
       const obj14 = { variant: "body-md/normal", style: tmp.description, children: tmp12.visible };
-      tmp22Result2 = tmp22(tmp6(5925).Text, obj14);
+      tmp22Result2 = tmp22(tmp6(5926).Text, obj14);
     }
     items3[1] = tmp22Result2;
     return closure_9(ActionSheet, obj5);

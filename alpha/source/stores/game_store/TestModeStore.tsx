@@ -1,9 +1,9 @@
-// Module ID: 5584
-// Function ID: 5585
+// Module ID: 5585
+// Function ID: 5586
 // Name: TestModeStore
 // Dependencies: [1195, 1234, 2172, 504, 5226, 572, 2]
 
-// Module 5584 (TestModeStore)
+// Module 5585 (TestModeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettings from "UserSettings" /* 5226 */;

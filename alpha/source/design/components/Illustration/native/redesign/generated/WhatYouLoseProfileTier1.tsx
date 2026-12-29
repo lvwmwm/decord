@@ -1,13 +1,13 @@
 // Module ID: 10528
 // Function ID: 10529
 // Name: WhatYouLoseProfileTier1
-// Dependencies: [19, 21, 9441, 10529, 10530, 10531, 5405, 6121, 2]
+// Dependencies: [19, 21, 9441, 10529, 10530, 10531, 5405, 6122, 2]
 // Exports: WhatYouLoseProfileTier1, getWhatYouLoseProfileTier1Source, useWhatYouLoseProfileTier1Source
 
 // Module 10528 (WhatYouLoseProfileTier1)
 import Fragment from "Fragment" /* 21 */;
 import shared from "shared" /* 5405 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import _mod9441 from "module_9441" /* 9441 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

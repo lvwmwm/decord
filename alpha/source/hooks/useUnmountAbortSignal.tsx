@@ -1,12 +1,12 @@
-// Module ID: 7911
-// Function ID: 7912
+// Module ID: 7912
+// Function ID: 7913
 // Name: useUnmountAbortSignal
-// Dependencies: [6884, 5934, 2]
+// Dependencies: [6885, 5935, 2]
 // Exports: default, useUnmountAbortSignalWithDelay
 
-// Module 7911 (useUnmountAbortSignal)
-import useMountEffect from "useMountEffect" /* 5934 */;
-import reactDefault from "react" /* 6884 */;
+// Module 7912 (useUnmountAbortSignal)
+import useMountEffect from "useMountEffect" /* 5935 */;
+import reactDefault from "react" /* 6885 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("hooks/useUnmountAbortSignal.tsx");

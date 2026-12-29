@@ -1,10 +1,10 @@
-// Module ID: 15909
-// Function ID: 15910
+// Module ID: 15961
+// Function ID: 15962
 // Name: LeaveServerAlert
-// Dependencies: [1071, 21, 5851, 1114, 5851, 9448, 2]
+// Dependencies: [1071, 21, 5852, 1114, 5852, 9448, 2]
 // Exports: default
 
-// Module 15909 (LeaveServerAlert)
+// Module 15961 (LeaveServerAlert)
 import Constants from "Constants" /* 1071 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
 import Fragment from "Fragment" /* 21 */;
@@ -27,7 +27,7 @@ export default function LeaveServerAlert(guild) {
   let stringResult;
   guild = guild.guild;
   const features = guild.features;
-  const AlertModal = guild(5851).AlertModal;
+  const AlertModal = guild(5852).AlertModal;
   const hasItem = features.has(GuildFeatures.HUB);
   const intl = guild(1114).intl;
   const string = intl.string;
@@ -41,7 +41,7 @@ export default function LeaveServerAlert(guild) {
   intl2 = tmp2(1114).intl;
   obj2 = { name: guild.name };
   obj3 = { children: items };
-  AlertActions = tmp2(5851).AlertActions;
+  AlertActions = tmp2(5852).AlertActions;
   const obj4 = {
     variant: "destructive",
     onPress() {
@@ -50,11 +50,11 @@ export default function LeaveServerAlert(guild) {
     },
     text: intl3.string(guild(1114).t.p89ACt)
   };
-  const AlertActionButton = tmp2(5851).AlertActionButton;
+  const AlertActionButton = tmp2(5852).AlertActionButton;
   intl3 = tmp2(1114).intl;
   items = [closure_4(AlertActionButton, obj4, "confirm"), ];
   const obj5 = { variant: "secondary", text: intl4.string(guild(1114).t.gm1Vej) };
-  const AlertActionButton2 = tmp2(5851).AlertActionButton;
+  const AlertActionButton2 = tmp2(5852).AlertActionButton;
   intl4 = tmp2(1114).intl;
   items[1] = closure_4(AlertActionButton2, obj5, "cancel");
   return closure_4(AlertModal, obj);

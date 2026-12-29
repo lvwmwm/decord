@@ -1,7 +1,7 @@
 // Module ID: 8121
 // Function ID: 8122
 // Name: XboxLinkEducation
-// Dependencies: [19, 17, 1071, 21, 5398, 8105, 2198, 8122, 6121, 5925, 1114, 7790, 5939, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 8105, 2198, 8122, 6122, 5926, 1114, 7791, 5940, 2]
 // Exports: default
 
 // Module 8121 (XboxLinkEducation)
@@ -9,10 +9,10 @@ import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import FastImageDefault from "FastImage" /* 6121 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import FastImageDefault from "FastImage" /* 6122 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7791 */;
 import TwoWayLinkStyles from "TwoWayLinkStyles" /* 8105 */;
 import _modDef8122 from "module_8122" /* 8122 */;
 import react from "react" /* 19 */;

@@ -1,11 +1,11 @@
 // Module ID: 9604
 // Function ID: 9605
 // Name: useResolveGame
-// Dependencies: [19, 7840, 9576, 2]
+// Dependencies: [19, 7841, 9576, 2]
 // Exports: default
 
 // Module 9604 (useResolveGame)
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7840 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7841 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

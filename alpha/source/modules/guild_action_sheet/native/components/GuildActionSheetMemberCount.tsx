@@ -1,10 +1,10 @@
-// Module ID: 12250
-// Function ID: 12251
+// Module ID: 12328
+// Function ID: 12329
 // Name: GuildActionSheetMemberCount
-// Dependencies: [19, 17, 21, 5398, 575, 1363, 1114, 5925, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 1363, 1114, 5926, 2]
 // Exports: useMemberCountTextStyle
 
-// Module 12250 (GuildActionSheetMemberCount)
+// Module 12328 (GuildActionSheetMemberCount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -81,7 +81,7 @@ const memoResult = react.memo(function MemberCount(arg0) {
   const obj4 = { style: items, children: _false(View, { style: items1 }) };
   items1 = [tmp8.dot, "online" === type ? tmp8.onlineDot : tmp8.offlineDot];
   items2 = [_false(View, obj4), ];
-  const Text = tmp4(5925).Text;
+  const Text = tmp4(5926).Text;
   if (textVariant == null) {
     textVariant = "body-sm/normal";
   }

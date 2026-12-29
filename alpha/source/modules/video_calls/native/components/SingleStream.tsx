@@ -1,13 +1,13 @@
-// Module ID: 14947
-// Function ID: 14948
+// Module ID: 15006
+// Function ID: 15007
 // Name: SingleStream
-// Dependencies: [19, 10122, 21, 14683, 14691, 5969, 2]
+// Dependencies: [19, 10122, 21, 14747, 14755, 5970, 2]
 // Exports: default
 
-// Module 14947 (SingleStream)
+// Module 15006 (SingleStream)
 import Fragment from "Fragment" /* 21 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5969 */;
-import StreamTileDefault from "StreamTile" /* 14683 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5970 */;
+import StreamTileDefault from "StreamTile" /* 14747 */;
 import react from "react" /* 19 */;
 import ChannelCallStore from "ChannelCallStore" /* 10122 */;
 import size from "module_2" /* 2 */;
@@ -22,7 +22,7 @@ export default function SingleStream(channel) {
   channel = channel.channel;
   let participant = channel.participant;
   StreamTileDefault;
-  return <tmp gestureEnabled resizeMode={channel(14691).ResizeMode.CONTAIN} onSingleTap={function onSingleTap() {
+  return <tmp gestureEnabled resizeMode={channel(14755).ResizeMode.CONTAIN} onSingleTap={function onSingleTap() {
     closure_1_3();
   }} onDoubleTap={function onDoubleTap() {
     React3();

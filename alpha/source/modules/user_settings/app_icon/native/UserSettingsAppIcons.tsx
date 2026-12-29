@@ -1,16 +1,16 @@
-// Module ID: 18176
-// Function ID: 18177
+// Module ID: 18190
+// Function ID: 18191
 // Name: UserSettingsAppIcons
-// Dependencies: [5, 32, 19, 17, 1392, 1071, 10299, 5423, 21, 5398, 504, 14500, 2117, 7834, 17047, 6116, 1114, 17048, 6274, 5424, 5426, 5427, 10452, 10328, 10194, 8423, 18177, 10278, 2]
+// Dependencies: [5, 32, 19, 17, 1392, 1071, 10299, 5423, 21, 5398, 504, 14564, 2117, 7835, 17095, 6117, 1114, 17096, 6275, 5424, 5426, 5427, 10452, 10328, 10194, 8423, 18191, 10278, 2]
 
-// Module 18176 (UserSettingsAppIcons)
+// Module 18190 (UserSettingsAppIcons)
 import react_native from "react-native" /* 17 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5423 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import AppIconConstants from "AppIconConstants" /* 10299 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10328 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10452 */;
-import AppIconRowsDefault from "AppIconRows" /* 18177 */;
+import AppIconRowsDefault from "AppIconRows" /* 18191 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -320,7 +320,7 @@ const memoResult = react.memo(function UserSettingsAppIcons() {
   obj = stateFromStores(504);
   let items = [setPending];
   stateFromStores = obj.useStateFromStores(items, () => setPending.getCurrentUser());
-  let obj2 = stateFromStores(14500);
+  let obj2 = stateFromStores(14564);
   importDefault = obj2.useCurrentAppIcon();
   let obj3 = stateFromStores(2117);
   const isPremiumResult = obj3.isPremium(stateFromStores);

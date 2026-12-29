@@ -1,9 +1,9 @@
-// Module ID: 6800
-// Function ID: 6801
+// Module ID: 6801
+// Function ID: 6802
 // Name: GuildActionCreators
-// Dependencies: [109, 5, 6801, 502, 6263, 5329, 5262, 5302, 5767, 1392, 1071, 1096, 5832, 1114, 572, 6802, 6804, 1289, 6805, 7630, 2128, 6073, 7891, 7896, 5550, 7902, 15514, 5772, 1267, 5335, 1083, 8206, 5222, 1259, 15583, 1100, 6068, 6096, 2]
+// Dependencies: [109, 5, 6802, 502, 6264, 5329, 5262, 5302, 5768, 1392, 1071, 1096, 5833, 1114, 572, 6803, 6805, 1289, 6806, 7631, 2128, 6074, 7892, 7897, 5550, 7903, 15566, 5773, 1267, 5335, 1083, 8206, 5222, 1259, 15635, 1100, 6069, 6097, 2]
 
-// Module 6800 (GuildActionCreators)
+// Module 6801 (GuildActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
 import router_utils from "router_utils" /* 1100 */;
@@ -11,22 +11,22 @@ import intl3 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5772 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
-import AgeGateUtils from "AgeGateUtils" /* 6068 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6096 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5773 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
+import AgeGateUtils from "AgeGateUtils" /* 6069 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6097 */;
 import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8206 */;
-import LurkerActionCreators from "LurkerActionCreators" /* 15514 */;
-import getPreviousSafeRouteForNsfwReturnDefault from "getPreviousSafeRouteForNsfwReturn" /* 15583 */;
+import LurkerActionCreators from "LurkerActionCreators" /* 15566 */;
+import getPreviousSafeRouteForNsfwReturnDefault from "getPreviousSafeRouteForNsfwReturn" /* 15635 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import BulkBanStore from "BulkBanStore" /* 6801 */;
+import BulkBanStore from "BulkBanStore" /* 6802 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6263 */;
+import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6264 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -133,7 +133,7 @@ let obj = function _joinGuild() {
               closure_11 = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {

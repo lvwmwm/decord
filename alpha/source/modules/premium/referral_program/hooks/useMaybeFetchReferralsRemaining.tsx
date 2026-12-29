@@ -1,13 +1,13 @@
 // Module ID: 8800
 // Function ID: 8801
 // Name: useMaybeFetchReferralsRemaining
-// Dependencies: [19, 1392, 6223, 504, 8801, 8802, 2]
+// Dependencies: [19, 1392, 6224, 504, 8801, 8802, 2]
 // Exports: useMaybeFetchReferralsRemaining
 
 // Module 8800 (useMaybeFetchReferralsRemaining)
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6223 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6224 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;

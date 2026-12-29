@@ -1,16 +1,16 @@
-// Module ID: 19820
-// Function ID: 19821
+// Module ID: 19857
+// Function ID: 19858
 // Name: ConjureDiscordAccessCard
-// Dependencies: [19, 21, 19821, 1114, 4499, 11162, 5924, 5925, 5939, 2]
+// Dependencies: [19, 21, 19858, 1114, 4499, 11162, 5925, 5926, 5940, 2]
 // Exports: default
 
-// Module 19820 (ConjureDiscordAccessCard)
+// Module 19857 (ConjureDiscordAccessCard)
 import intl9 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11162 */;
-import useConjureDiscordAccessCardDefault from "useConjureDiscordAccessCard" /* 19821 */;
+import useConjureDiscordAccessCardDefault from "useConjureDiscordAccessCard" /* 19858 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -63,29 +63,29 @@ export default function ConjureDiscordAccessCard(arg0) {
     tmp9Result = null;
     if ("" !== request.note) {
       const obj2 = { variant: "body-md/medium", color: "text-default", children: request.note };
-      tmp9Result = tmp9(tmp12(5925).Text, obj2);
+      tmp9Result = tmp9(tmp12(5926).Text, obj2);
     }
   }
   items[1] = tmp9Result;
   const obj3 = { variant: "body-sm/normal", color: "text-default", children: intl5.string(_modDef4499.VKVKOD) };
-  const Text2 = tmp12(5925).Text;
+  const Text2 = tmp12(5926).Text;
   intl5 = tmp12(1114).intl;
   items[2] = _false(Text2, obj3);
   const obj4 = { variant: "body-sm/normal", color: "text-muted", children: intl6.string(_modDef4499["/dd3Tc"]) };
-  const Text3 = tmp12(5925).Text;
+  const Text3 = tmp12(5926).Text;
   intl6 = tmp12(1114).intl;
   items[3] = _false(Text3, obj4);
   let tmp11Result = null;
   if (null != actions) {
     const obj5 = { direction: "vertical", spacing: 8, children: items1 };
-    const Stack2 = tmp12(5924).Stack;
+    const Stack2 = tmp12(5925).Stack;
     const obj8 = { text: intl7.string(_modDef4499.O3neW5), variant: "primary", loading: null, disabled: null, onPress: null };
-    const Button = tmp12(5939).Button;
+    const Button = tmp12(5940).Button;
     intl7 = tmp12(1114).intl;
     ({ pending: obj6.loading, pending: obj6.disabled, allow: obj6.onPress } = actions);
     items1 = [_false(Button, obj8), ];
     const obj9 = { text: intl8.string(_modDef4499["2z/MBc"]), variant: "secondary", disabled: null, onPress: null };
-    const Button2 = tmp12(5939).Button;
+    const Button2 = tmp12(5940).Button;
     intl8 = tmp12(1114).intl;
     ({ pending: obj7.disabled, decline: obj7.onPress } = actions);
     items1[1] = _false(Button2, obj9);
@@ -95,13 +95,13 @@ export default function ConjureDiscordAccessCard(arg0) {
   let tmp9Result3 = null;
   if (null != error) {
     const obj10 = { variant: "body-sm/normal", color: "text-feedback-critical", children: error };
-    tmp9Result3 = tmp9(tmp12(5925).Text, obj10);
+    tmp9Result3 = tmp9(tmp12(5926).Text, obj10);
   }
   items[5] = tmp9Result3;
   let tmp9Result4 = null;
   if (null != stringResult) {
     const obj19 = { variant: "body-sm/normal", color: "text-muted", children: stringResult };
-    tmp9Result4 = tmp9(tmp12(5925).Text, obj19);
+    tmp9Result4 = tmp9(tmp12(5926).Text, obj19);
   }
   items[6] = tmp9Result4;
   const obj20 = { children: React3(Stack, { direction: "vertical", spacing: 8, children: items }) };

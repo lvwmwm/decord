@@ -1,12 +1,12 @@
 // Module ID: 10639
 // Function ID: 10640
 // Name: ProfileUpdateRequestUtils
-// Dependencies: [7525, 10640, 2121, 2]
+// Dependencies: [7526, 10640, 2121, 2]
 // Exports: getAccountUpdateForUpdateRequest, getGuildMemberChangesForUpdateRequest, getPrimaryGuildChangesForUpdateRequest, getProfileChangesForUpdateRequest
 
 // Module 10639 (ProfileUpdateRequestUtils)
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7525 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7526 */;
 import getCurrentUserProfileDefault from "getCurrentUserProfile" /* 10640 */;
 import size from "module_2" /* 2 */;
 

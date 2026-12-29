@@ -1,18 +1,18 @@
-// Module ID: 12225
-// Function ID: 12226
+// Module ID: 12303
+// Function ID: 12304
 // Name: SafetyToolsAboutActionSheet
-// Dependencies: [32, 19, 17, 12164, 1071, 21, 5398, 575, 12209, 5834, 12177, 12178, 12226, 1114, 6115, 12214, 5925, 2198, 5939, 2]
+// Dependencies: [32, 19, 17, 12242, 1071, 21, 5398, 575, 12287, 5835, 12255, 12256, 12304, 1114, 6116, 12292, 5926, 2198, 5940, 2]
 // Exports: default
 
-// Module 12225 (SafetyToolsAboutActionSheet)
+// Module 12303 (SafetyToolsAboutActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import Constants2 from "Constants" /* 12164 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 12177 */;
-import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 12178 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import Constants2 from "Constants" /* 12242 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 12255 */;
+import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 12256 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

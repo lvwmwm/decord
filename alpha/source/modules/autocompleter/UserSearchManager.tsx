@@ -1,7 +1,7 @@
 // Module ID: 9231
 // Function ID: 9232
 // Name: UserSearchManager
-// Dependencies: [5253, 1411, 5250, 5311, 5340, 1392, 1071, 5598, 1410, 1273, 7785, 9232, 1258, 1245, 12, 11, 2]
+// Dependencies: [5253, 1411, 5250, 5311, 5340, 1392, 1071, 5599, 1410, 1273, 7786, 9232, 1258, 1245, 12, 11, 2]
 
 // Module 9231 (UserSearchManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
@@ -11,14 +11,14 @@ import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import FlagUtilsAll from "FlagUtils" /* 1410 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
 import _mod9232 from "module_9232" /* 9232 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 
 let currentUser, map, member, mutableAllGuildsAndMembers, participants;
@@ -454,7 +454,7 @@ class UserSearchManager extends AutomaticLifecycleManager {
     applyArgumentsResult._handleConnectionOpenSupplemental = function _handleConnectionOpenSupplemental(guilds) {
       guilds = guilds.guilds;
       const timerId = setTimeout(() => {
-        const f144561 = (activity_instances) => {
+        const f144900 = (activity_instances) => {
           let closure_0 = activity_instances;
           const items = [];
           activity_instances = activity_instances.activity_instances;
@@ -513,8 +513,8 @@ class UserSearchManager extends AutomaticLifecycleManager {
           return items;
         });
         const obj2 = _modDef12;
-        let items = [...obj2.flatMap(guilds, f144561)];
-        obj2.flatMap(guilds, f144561);
+        let items = [...obj2.flatMap(guilds, f144900)];
+        obj2.flatMap(guilds, f144900);
         require.updateUsers(items, "connection_open_supplemental");
       }, 3000);
     };

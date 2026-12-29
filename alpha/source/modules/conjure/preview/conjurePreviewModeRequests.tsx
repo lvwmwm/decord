@@ -1,10 +1,10 @@
-// Module ID: 15565
-// Function ID: 15566
+// Module ID: 15616
+// Function ID: 15617
 // Name: conjurePreviewModeRequests
 // Dependencies: [19, 2]
 // Exports: requestConjurePreviewMode, useConjurePreviewModeRequests
 
-// Module 15565 (conjurePreviewModeRequests)
+// Module 15616 (conjurePreviewModeRequests)
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -18,14 +18,14 @@ export function requestConjurePreviewMode(arg0, widget) {
     continue;
   }
 }
-export function useConjurePreviewModeRequests(projectId, set) {
-  react = projectId;
+export function useConjurePreviewModeRequests(projectId1, set) {
+  react = projectId1;
   const current = set;
   let closure_2 = react.useRef(set);
   const layoutEffect = react.useLayoutEffect(() => {
     closure_2.current = current;
   });
-  const items = [projectId];
+  const items = [projectId1];
   const effect = react.useEffect(() => {
     let listener;
     let ref;

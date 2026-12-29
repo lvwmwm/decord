@@ -1,7 +1,7 @@
 // Module ID: 9487
 // Function ID: 9488
 // Name: GuildEventRecurrences
-// Dependencies: [19, 17, 21, 5398, 575, 9488, 5925, 1114, 11, 9490, 5939, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 9488, 5926, 1114, 11, 9490, 5940, 2]
 // Exports: default
 
 // Module 9487 (GuildEventRecurrences)
@@ -50,7 +50,7 @@ export default function GuildEventRecurrences(guildEventId) {
   let obj = { style: tmp2.container, children: items };
   let obj2 = { variant: "heading-sm/semibold", children: intl.string(guildEventId(1114).t["D/jjoa"]) };
   useGuildEventRecurrencesDefault(guildEventId, guildId, recurrenceRule);
-  const Text = guildEventId(5925).Text;
+  const Text = guildEventId(5926).Text;
   intl = guildEventId(1114).intl;
   items = [closure_6(Text, obj2), , ];
   const obj3 = {
@@ -83,7 +83,7 @@ export default function GuildEventRecurrences(guildEventId) {
         },
       size: "sm"
     };
-    const Button = tmp8(5939).Button;
+    const Button = tmp8(5940).Button;
     intl2 = tmp8(1114).intl;
     canViewMoreRecurrences = tmp7(Button, obj4);
   }

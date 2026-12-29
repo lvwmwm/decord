@@ -1,7 +1,7 @@
 // Module ID: 9488
 // Function ID: 9489
 // Name: useGuildEventRecurrences
-// Dependencies: [32, 19, 6036, 504, 9489, 9343, 12, 11, 1088, 9471, 2]
+// Dependencies: [32, 19, 6037, 504, 9489, 9343, 12, 11, 1088, 9471, 2]
 // Exports: default
 
 // Module 9488 (useGuildEventRecurrences)
@@ -11,7 +11,7 @@ import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 94
 import reactDefault from "react" /* 9489 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6036 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6037 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

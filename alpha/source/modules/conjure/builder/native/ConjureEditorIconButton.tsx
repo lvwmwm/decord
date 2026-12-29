@@ -1,65 +1,49 @@
-// Module ID: 19619
-// Function ID: 19620
+// Module ID: 19653
+// Function ID: 19654
 // Name: ConjureEditorIconButton
-// Dependencies: [19, 21, 575, 7027, 2]
+// Dependencies: [19, 21, 575, 5398, 7028, 2]
 // Exports: default
 
-// Module 19619 (ConjureEditorIconButton)
+// Module 19653 (ConjureEditorIconButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconButton2 from "BaseIconButton" /* 7027 */;
+import BaseIconButton2 from "BaseIconButton" /* 7028 */;
 import react from "react" /* 19 */;
-import size from "module_2" /* 2 */;
+import createStyles from "createStyles" /* 5398 */;
+import size_mod from "module_2" /* 2 */;
 
+let size;
 const jsx = Fragment.jsx;
-const CONJURE_EDITOR_BUTTON_SIZES = { sm: { size: nativeDefault.space.PX_32, radius: nativeDefault.radii.sm }, md: { size: nativeDefault.space.PX_40 - nativeDefault.space.PX_4, radius: nativeDefault.radii.md }, lg: { size: nativeDefault.space.PX_48 - nativeDefault.space.PX_4, radius: nativeDefault.radii.lg } };
-({ size: nativeDefault.space.PX_32, radius: nativeDefault.radii.sm });
-({ size: nativeDefault.space.PX_40 - nativeDefault.space.PX_4, radius: nativeDefault.radii.md });
-({ size: nativeDefault.space.PX_48 - nativeDefault.space.PX_4, radius: nativeDefault.radii.lg });
+const obj = { lg: nativeDefault.space.PX_48 - nativeDefault.space.PX_4 };
+const obj2 = { pill: size };
+size = { borderRadius: nativeDefault.radii.round, width: obj.lg, height: obj.lg };
+let closure_4 = createStyles.createStyles(obj2);
+size = size_mod;
 const result = size.fileFinishedImporting("modules/conjure/builder/native/ConjureEditorIconButton.tsx");
 
-export default function ConjureEditorIconButton(size) {
+export default function ConjureEditorIconButton(arg0) {
   let IconComponent;
-  let accessibilityHint;
   let accessibilityLabel;
-  let obj;
+  let active;
+  let disabled;
   let onPress;
-  let str = size.size;
-  ({ IconComponent, onPress, accessibilityLabel, accessibilityHint } = size);
-  if (str === undefined) {
-    str = "md";
+  ({ active, disabled } = arg0);
+  ({ IconComponent, onPress, accessibilityLabel } = arg0);
+  if (disabled === undefined) {
+    disabled = false;
   }
-  let flag = size.primary;
-  if (flag === undefined) {
-    flag = false;
-  }
-  let flag2 = size.loading;
-  if (flag2 === undefined) {
-    flag2 = false;
-  }
-  let flag3 = size.disabled;
-  if (flag3 === undefined) {
-    flag3 = false;
-  }
-  let flag4 = size.muted;
-  if (flag4 === undefined) {
-    flag4 = false;
-  }
-  let str2 = "secondary";
+  let str = "secondary";
+  const tmp = closure_4();
   const BaseIconButton = BaseIconButton2.BaseIconButton;
-  if (flag) {
-    str2 = "primary";
+  if (true === active) {
+    str = "primary";
   }
-  obj = { variant: str2, size: "sm", pillStyle: { width: obj[str].size, height: obj[str].size, borderRadius: obj[str].radius }, icon: null, onPress, loading: flag2, disabled: flag2, accessibilityLabel, accessibilityHint };
   const colors = nativeDefault.colors;
-  if (flag) {
-    let CONTROL_PRIMARY_TEXT_DEFAULT = colors.CONTROL_PRIMARY_TEXT_DEFAULT;
-  } else {
-    CONTROL_PRIMARY_TEXT_DEFAULT = flag4 ? colors.ICON_MUTED : colors.CONTROL_SECONDARY_TEXT_DEFAULT;
+  let tmp5;
+  if (null != active) {
+    tmp5 = { selected: true === active, disabled };
+    const obj3 = { selected: true === active, disabled };
   }
-  if (!flag2) {
-    flag2 = flag3;
-  }
-  return <BaseIconButton variant={str2} size="sm" pillStyle={{ width: obj[str].size, height: obj[str].size, borderRadius: obj[str].radius }} icon={null} onPress={onPress} loading={flag2} disabled={flag2} accessibilityLabel={accessibilityLabel} accessibilityHint={accessibilityHint} />;
+  return <BaseIconButton variant={str} size="sm" pillStyle={tmp.pill} icon={null} onPress={onPress} disabled={disabled} accessibilityLabel={accessibilityLabel} accessibilityState={tmp5} />;
 };
-export { CONJURE_EDITOR_BUTTON_SIZES };
+export const CONJURE_EDITOR_BUTTON_SIZES = obj;

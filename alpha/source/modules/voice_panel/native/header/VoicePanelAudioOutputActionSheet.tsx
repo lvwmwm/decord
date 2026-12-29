@@ -1,7 +1,7 @@
 // Module ID: 9511
 // Function ID: 9512
 // Name: VoicePanelAudioOutputActionSheet
-// Dependencies: [19, 17, 5588, 9503, 5250, 5589, 9510, 1071, 21, 5398, 5834, 563, 9512, 9513, 1114, 7111, 7114, 7034, 9502, 14914, 14805, 15088, 7931, 5234, 15089, 7818, 7817, 6876, 2]
+// Dependencies: [19, 17, 5589, 9503, 5250, 5590, 9510, 1071, 21, 5398, 5835, 563, 9512, 9513, 1114, 7112, 7115, 7035, 9502, 14973, 14864, 15143, 7932, 5234, 15144, 7819, 7818, 6877, 2]
 
 // Module 9511 (VoicePanelAudioOutputActionSheet)
 import react_native from "react-native" /* 17 */;
@@ -9,16 +9,16 @@ import useStateFromStores from "useStateFromStores" /* 563 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import NativeViewDefault from "NativeView" /* 6876 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7931 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import NativeViewDefault from "NativeView" /* 6877 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7932 */;
 import VoicePanelHeaderConstants from "VoicePanelHeaderConstants" /* 9510 */;
-import useOnConnectToConsole from "useOnConnectToConsole" /* 15088 */;
+import useOnConnectToConsole from "useOnConnectToConsole" /* 15143 */;
 import react from "react" /* 19 */;
-import GameConsoleStore from "GameConsoleStore" /* 5588 */;
+import GameConsoleStore from "GameConsoleStore" /* 5589 */;
 import AudioManagerStore from "AudioManagerStore" /* 9503 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import SessionsStore from "SessionsStore" /* 5589 */;
+import SessionsStore from "SessionsStore" /* 5590 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -85,7 +85,7 @@ function VoicePanelAudioPhoneOutputSection() {
           return tmp(TableRadioRow, obj, deviceId.deviceId);
         })
     };
-    TableRadioGroup = tmp2(7111).TableRadioGroup;
+    TableRadioGroup = tmp2(7112).TableRadioGroup;
     tmp5 = closure_11(VoicePanelFormSection, obj2);
   }
   return tmp5;
@@ -103,8 +103,8 @@ function VoicePanelAudioConsoleSection(channel) {
   let awaitingRemoteSessionInfo;
   let tmp2 = dependencyMap;
   let tmp = closure_13();
-  arr = arr(14914)();
-  dependencyMap = arr(14805)();
+  arr = arr(14973)();
+  dependencyMap = arr(14864)();
   let obj = channel(563);
   const items = [awaitingRemoteSessionInfo];
   const stateFromStores = obj.useStateFromStores(items, () => awaitingRemoteSessionInfo.getAwaitingRemoteSessionInfo());
@@ -156,7 +156,7 @@ function VoicePanelAudioConsoleSection(channel) {
       obj.hideActionSheet(closure_9);
     }
   }, items3);
-  let obj3 = channel(7931);
+  let obj3 = channel(7932);
   const tmp8 = !obj3.useIsDismissibleContentDismissed_UNSAFE(channel(5234).DismissibleContent.DONUT_MOBILE_NUX);
   awaitingRemoteSessionInfo = tmp8;
   const items4 = [arr, tmp8];
@@ -173,7 +173,7 @@ function VoicePanelAudioConsoleSection(channel) {
     const VoicePanelFormSection = tmp3(9513).VoicePanelFormSection;
     intl = tmp3(1114).intl;
     obj5 = { defaultValue: memo, onChange: callback, hasIcons: true, children: mapped.filter((item) => Boolean(item)) };
-    TableRadioGroup = tmp3(7111).TableRadioGroup;
+    TableRadioGroup = tmp3(7112).TableRadioGroup;
     mapped = arr.map((type) => {
       let TableRowIcon;
       let intl;
@@ -227,9 +227,9 @@ const memoResult = react.memo(function VoicePanelAudioOutputActionSheet(arg0) {
   let tmp4Result2 = null;
   if (null != stateFromStores) {
     const obj2 = { header: closure_11(BottomSheetTitleHeader, obj3), children: closure_11(tmp5, obj5) };
-    const BottomSheet = tmp(7818).BottomSheet;
+    const BottomSheet = tmp(7819).BottomSheet;
     obj3 = { title: intl.string(intl3.t.iwxPM3) };
-    BottomSheetTitleHeader = tmp(7817).BottomSheetTitleHeader;
+    BottomSheetTitleHeader = tmp(7818).BottomSheetTitleHeader;
     intl = tmp(1114).intl;
     tmp5 = ScrollView;
     const tmp6 = closure_12;

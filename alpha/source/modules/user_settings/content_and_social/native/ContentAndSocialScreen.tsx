@@ -1,20 +1,20 @@
-// Module ID: 18607
-// Function ID: 18608
+// Module ID: 18621
+// Function ID: 18622
 // Name: ContentAndSocialScreen
-// Dependencies: [32, 19, 17, 8661, 1071, 21, 5398, 575, 1114, 2198, 18608, 17340, 14132, 18613, 8516, 12315, 17338, 17204, 18614, 5925, 2]
+// Dependencies: [32, 19, 17, 8661, 1071, 21, 5398, 575, 1114, 2198, 18622, 17388, 14200, 18627, 8516, 12393, 17386, 17252, 18628, 5926, 2]
 // Exports: ConnectedGamesPage, DiscordPermissionsPage, default
 
-// Module 18607 (ContentAndSocialScreen)
+// Module 18621 (ContentAndSocialScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl16 from "intl" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import SettingsConstants from "SettingsConstants" /* 8661 */;
-import SettingBuilders from "SettingBuilders" /* 12315 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 14132 */;
-import SafetyGuildSettingGuildSelect from "SafetyGuildSettingGuildSelect" /* 18608 */;
-import useAuthorizedSlayerApplicationsDefault from "useAuthorizedSlayerApplications" /* 18614 */;
+import SettingBuilders from "SettingBuilders" /* 12393 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 14200 */;
+import SafetyGuildSettingGuildSelect from "SafetyGuildSettingGuildSelect" /* 18622 */;
+import useAuthorizedSlayerApplicationsDefault from "useAuthorizedSlayerApplications" /* 18628 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -42,7 +42,7 @@ let closure_12 = createStyles(obj);
 const result = size.fileFinishedImporting("modules/user_settings/content_and_social/native/ContentAndSocialScreen.tsx");
 
 export default function ContentAndSocialSettings(route) {
-  const f118493 = () => {
+  const f118698 = () => {
     let tab;
     if (route != null) {
       const params = route.params;
@@ -62,9 +62,9 @@ export default function ContentAndSocialSettings(route) {
     ({ CONTENT_AND_SOCIAL_DISCORD: arr[0], CONNECTED_GAMES: arr[1] } = MobileUserSettings);
     return items;
   }, []);
-  const defaultIndex = _slicedToArray(react.useState(f118493), 2)[0];
+  const defaultIndex = _slicedToArray(react.useState(f118698), 2)[0];
   let items = [defaultIndex, memo];
-  _slicedToArray(react.useState(f118493), 2);
+  _slicedToArray(react.useState(f118698), 2);
   const node = react.useMemo(() => {
     const obj = SettingBuilders;
     const obj2 = { defaultIndex, settings: memo };
@@ -193,7 +193,7 @@ export function DiscordPermissionsPage() {
     tmp16 = undefined;
     if (allServersOptionSelected) {
       if (tmp9) {
-        tmp16 = React4(tmp3(17340).MessageRequestsNotice, {});
+        tmp16 = React4(tmp3(17388).MessageRequestsNotice, {});
       }
     }
     items8[5] = obj16;
@@ -283,7 +283,7 @@ export function ConnectedGamesPage() {
     tmp7 = unpackModuleId(metroRequire, obj3);
   } else {
     let obj = { node: tmp5 };
-    tmp7 = React4(tmp2(17204), obj);
+    tmp7 = React4(tmp2(17252), obj);
   }
   return tmp7;
 }

@@ -7,7 +7,7 @@
 // Module 11214 (SlateUtils)
 import size from "module_2" /* 2 */;
 
-const f102866 = (text) => {
+const f103039 = (text) => {
   let items;
   const element = { type: "line", children: items };
   items = [];
@@ -28,13 +28,13 @@ export function createEmptyState() {
 }
 export function createState(textValue) {
   let parts;
-  let obj = { textValue, richValue: parts.map(f102866) };
+  let obj = { textValue, richValue: parts.map(f103039) };
   parts = textValue.split("\n");
   return obj;
 }
 export function toRichValue(content) {
   const parts = content.split("\n");
-  return parts.map(f102866);
+  return parts.map(f103039);
 }
 export function voidToOptionValue(type) {
   type = type.type;

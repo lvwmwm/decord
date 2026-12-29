@@ -1,7 +1,7 @@
 // Module ID: 10780
 // Function ID: 10781
 // Name: PremiumGiftBackgroundAnimation
-// Dependencies: [32, 19, 17, 5399, 21, 5398, 504, 8830, 10781, 6808, 2]
+// Dependencies: [32, 19, 17, 5399, 21, 5398, 504, 8830, 10781, 6809, 2]
 // Exports: default
 
 // Module 10780 (PremiumGiftBackgroundAnimation)

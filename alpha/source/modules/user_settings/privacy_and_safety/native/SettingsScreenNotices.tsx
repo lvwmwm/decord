@@ -1,20 +1,20 @@
-// Module ID: 17338
-// Function ID: 17339
+// Module ID: 17386
+// Function ID: 17387
 // Name: SettingsScreenNotices
-// Dependencies: [19, 17, 1392, 21, 5398, 575, 8586, 17339, 17340, 6065, 6064, 6052, 17349, 17350, 2]
+// Dependencies: [19, 17, 1392, 21, 5398, 575, 8586, 17387, 17388, 6066, 6065, 6053, 17397, 17398, 2]
 // Exports: default
 
-// Module 17338 (SettingsScreenNotices)
+// Module 17386 (SettingsScreenNotices)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import AgeGatedFeature from "AgeGatedFeature" /* 6064 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6065 */;
+import AgeGatedFeature from "AgeGatedFeature" /* 6065 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6066 */;
 import FamilyCenterUtils from "FamilyCenterUtils" /* 8586 */;
-import FamilyCenterSettingsNoticeDefault from "FamilyCenterSettingsNotice" /* 17339 */;
-import AgeNoticeSettingsNoticesLazy from "AgeNoticeSettingsNoticesLazy" /* 17340 */;
-import AgeConfirmationNoticeDefault from "AgeConfirmationNotice" /* 17349 */;
-import SensitiveContentFiltersNotices from "SensitiveContentFiltersNotices" /* 17350 */;
+import FamilyCenterSettingsNoticeDefault from "FamilyCenterSettingsNotice" /* 17387 */;
+import AgeNoticeSettingsNoticesLazy from "AgeNoticeSettingsNoticesLazy" /* 17388 */;
+import AgeConfirmationNoticeDefault from "AgeConfirmationNotice" /* 17397 */;
+import SensitiveContentFiltersNotices from "SensitiveContentFiltersNotices" /* 17398 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -24,7 +24,7 @@ let items;
 let items1;
 let items2;
 let tmp;
-const AgeVerificationUtils = tmp(6052);
+const AgeVerificationUtils = tmp(6053);
 function predicate() {
   const obj = RegionalFeatureConfigUtils;
   let isFeatureAgeGatedResult = obj.isFeatureAgeGated(AgeGatedFeature.AgeGatedFeature.REACTIVE_CHECK);

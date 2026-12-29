@@ -1,7 +1,7 @@
 // Module ID: 8489
 // Function ID: 8490
 // Name: ThreadUtils
-// Dependencies: [109, 5577, 6265, 5332, 1113, 1071, 1114, 8490, 5785, 1259, 8467, 7781, 1410, 504, 11, 2178, 2]
+// Dependencies: [109, 5577, 6266, 5332, 1113, 1071, 1114, 8490, 5786, 1259, 8467, 7782, 1410, 504, 11, 2178, 2]
 // Exports: getTimestampAccessibilityLabel, trackActiveThreadsPopoutOpened, trackThreadBrowserOpened, trackThreadBrowserTab, trackThreadNotificationSettingsUpdated, useLastMessageTimestamp
 
 // Module 8489 (ThreadUtils)
@@ -10,12 +10,12 @@ import ThreadConstants from "ThreadConstants" /* 1113 */;
 import intl2 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _modDef2178 from "module_2178" /* 2178 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
 import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8467 */;
 import getTimestampStringDefault from "getTimestampString" /* 8490 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -26,7 +26,7 @@ let _require;
 let c10;
 let c9;
 let tmp;
-const NotificationSettingsUtils = tmp(7781);
+const NotificationSettingsUtils = tmp(7782);
 function getAccessibilityLabelFormatter() {
   let intl;
   const time = { minutes: intl2.t["1Rcf/h"], hours: intl2.t.vgnx51, days: intl2.t.fNvE50, month: intl.string(intl2.t.P7Gygz) };

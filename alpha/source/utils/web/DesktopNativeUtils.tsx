@@ -1,17 +1,17 @@
-// Module ID: 6838
-// Function ID: 6839
+// Module ID: 6839
+// Function ID: 6840
 // Name: DesktopNativeUtils
-// Dependencies: [32, 5, 1071, 38, 1383, 510, 6839, 6840, 6841, 4, 6842, 6843, 1384, 1289, 6724, 5603, 2]
+// Dependencies: [32, 5, 1071, 38, 1383, 510, 6840, 6841, 6842, 4, 6843, 6844, 1384, 1289, 6725, 5604, 2]
 
-// Module 6838 (DesktopNativeUtils)
+// Module 6839 (DesktopNativeUtils)
 import logger_Logger from "logger/Logger" /* 4 */;
 import Storage3 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
-import discord_common_DiscordNative from "discord_common/DiscordNative" /* 5603 */;
-import flow_Client from "flow/Client" /* 6724 */;
-import DomainMigrationUtils from "DomainMigrationUtils" /* 6839 */;
-import GameDetectionDebugLevel from "GameDetectionDebugLevel" /* 6841 */;
-import IPCEvents from "IPCEvents" /* 6842 */;
+import discord_common_DiscordNative from "discord_common/DiscordNative" /* 5604 */;
+import flow_Client from "flow/Client" /* 6725 */;
+import DomainMigrationUtils from "DomainMigrationUtils" /* 6840 */;
+import GameDetectionDebugLevel from "GameDetectionDebugLevel" /* 6842 */;
+import IPCEvents from "IPCEvents" /* 6843 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -20,7 +20,7 @@ const require = globalThis.__r;
 let _require, c10, c9, closeResult;
 
 let tmp2;
-const FileExtensionUtils = tmp2(6843);
+const FileExtensionUtils = tmp2(6844);
 function sanitizeFilename(str) {
   try {
     const _decodeURIComponent = decodeURIComponent;
@@ -981,7 +981,7 @@ let obj2 = {
     if (null != uri) {
       const tmp = require;
       if (require("PlatformUtils").isPlatformEmbedded) {
-        const tmpResult = tmp(6843);
+        const tmpResult = tmp(6844);
         const decideFileExtensionResult = tmpResult.decideFileExtension(uri, contentType);
         const hasItem = null == decideFileExtensionResult || set2.has(decideFileExtensionResult);
         return hasItem;

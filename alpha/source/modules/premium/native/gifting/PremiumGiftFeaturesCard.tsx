@@ -1,7 +1,7 @@
 // Module ID: 10706
 // Function ID: 10707
 // Name: PremiumGiftFeaturesCard
-// Dependencies: [19, 17, 9831, 1394, 1082, 21, 575, 5398, 6010, 504, 9835, 10338, 10707, 10708, 10351, 10355, 10353, 5925, 1114, 10450, 5939, 10709, 10699, 10710, 5431, 5952, 10711, 10712, 6143, 2162, 2]
+// Dependencies: [19, 17, 9831, 1394, 1082, 21, 575, 5398, 6011, 504, 9835, 10338, 10707, 10708, 10351, 10355, 10353, 5926, 1114, 10450, 5940, 10709, 10699, 10710, 5431, 5953, 10711, 10712, 6144, 2162, 2]
 
 // Module 10706 (PremiumGiftFeaturesCard)
 import react_native from "react-native" /* 17 */;
@@ -9,8 +9,8 @@ import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import StringUtils from "StringUtils" /* 2162 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import TextStylesDefault from "TextStyles" /* 6010 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import TextStylesDefault from "TextStyles" /* 6011 */;
 import MarketingSurfaceType from "MarketingSurfaceType" /* 9835 */;
 import usePremiumFeaturesDefault from "usePremiumFeatures" /* 10338 */;
 import PremiumFeaturesBackgroundDefault from "PremiumFeaturesBackground" /* 10351 */;
@@ -90,7 +90,7 @@ function PremiumGiftPlanSelectPromotionDetails(config) {
     const obj6 = { text: tickingFormattedLimitedOfferTimeLeft, icon: React4(ClockIcon, obj7), style: tmp.countdownBadge };
     obj7 = { size: "xxs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT };
     const tmp11Result = PremiumGiftCountdownBadgeDefault;
-    ClockIcon = tmp2(6143).ClockIcon;
+    ClockIcon = tmp2(6144).ClockIcon;
     tmp9Result = tmp9(tmp11Result, obj6);
   }
   const tmp2Result = StringUtils;
@@ -110,7 +110,7 @@ function PremiumGiftPlanSelectPromotionDetails(config) {
   }
   items1 = [React4(tmp13, obj5), ];
   const obj9 = { variant: "primary-overlay", text: intl3.string(intl5.t.Ve9Ge6), onPress };
-  const Button = tmp2(5939).Button;
+  const Button = tmp2(5940).Button;
   intl3 = tmp2(1114).intl;
   items1[1] = React4(Button, obj9);
   return React4(ThemeContextProvider, obj3);
@@ -204,12 +204,12 @@ const memoResult = react.memo(function PremiumGiftFeaturesCard(variant) {
   items3[1] = React4(PremiumFeaturesLogoDefault, obj4);
   const obj5 = { style: items4, variant: "body-sm/medium", color: "text-overlay-light", children: intl.format(intl5.t.Ob6fwp, { monthlyPrice: tmp9, yearlyPrice: tmp10 }) };
   items4 = [tmp6.pricing, obj8[str]];
-  const Text = tmp2(5925).Text;
+  const Text = tmp2(5926).Text;
   intl = tmp2(1114).intl;
   items3[2] = React4(Text, obj5);
   const obj6 = { style: items5, variant: "heading-xs/semibold", color: "text-overlay-light", children: intl2.string(intl5.t.JgsVht) };
   items5 = [tmp6.featureTitle, obj4[str]];
-  const Text2 = tmp2(5925).Text;
+  const Text2 = tmp2(5926).Text;
   intl2 = tmp2(1114).intl;
   items3[3] = React4(Text2, obj6);
   const obj7 = { style: tmp6.features, features: tmp8, iconStyle: tmp6.featureIcon, labelStyle: tmp6.featureText, rowStyle: obj[str] };
@@ -231,7 +231,7 @@ const memoResult = react.memo(function PremiumGiftFeaturesCard(variant) {
   }
   const obj9 = { style: items6, children: React4(Button, { variant: "primary-overlay", text: stringResult, onPress }) };
   items6 = [tmp6.button, obj12[str]];
-  Button = tmp2(5939).Button;
+  Button = tmp2(5940).Button;
   if (premiumType === hasOwnProperty.TIER_0) {
     const intl4 = tmp2(1114).intl;
     stringResult = intl4.string(tmp2(1114).t.rk4Uu8);

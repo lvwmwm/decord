@@ -1,13 +1,13 @@
-// Module ID: 14973
-// Function ID: 14974
+// Module ID: 15032
+// Function ID: 15033
 // Name: MediaTile
-// Dependencies: [19, 17, 5578, 5592, 21, 5398, 575, 14964, 1503, 10163, 504, 14974, 1189, 2]
+// Dependencies: [19, 17, 5578, 5593, 21, 5398, 575, 15023, 1503, 10163, 504, 15033, 1189, 2]
 
-// Module 14973 (MediaTile)
+// Module 15032 (MediaTile)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import CallConstants from "CallConstants" /* 5592 */;
+import CallConstants from "CallConstants" /* 5593 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -25,7 +25,7 @@ const memoResult = react.memo(function MediaTile(channel) {
   const participant = channel.participant;
   size = channel.size;
   const tmp = closure_7();
-  const obj = channel(14964);
+  const obj = channel(15023);
   const speakerTileStyles = obj.useSpeakerTileStyles();
   const width = participant(1503)().width;
   const obj2 = channel(10163);
@@ -40,12 +40,12 @@ const memoResult = react.memo(function MediaTile(channel) {
     tmp8 = null;
     if (stateFromStores.type !== ParticipantTypes.ACTIVITY) {
       const items2 = [tmp.container, , ];
-      const tmp2Result = channel(14964);
+      const tmp2Result = channel(15023);
       items2[1] = tmp2Result.getSizeStyle(size, speakerTileStyles);
-      const tmp2Result2 = channel(14964);
+      const tmp2Result2 = channel(15023);
       items2[2] = tmp2Result2.getTileWidthStyle(size, width, isScreenLandscape);
       ({ hasBottomSafeArea: false, hasLeftSafeArea: false, hasRightSafeArea: false, hasTopSafeArea: false, participant: stateFromStores, avatarSize: channel(1189).AvatarSizes.XLARGE, channel, shrinkStreamEmptyState: false, contentStyle: tmp.media });
-      tmp5(14974);
+      tmp5(15033);
       tmp8 = <View style={items2}>{null}</View>;
     }
   }

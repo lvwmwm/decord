@@ -1,10 +1,10 @@
-// Module ID: 13060
-// Function ID: 13061
+// Module ID: 13132
+// Function ID: 13133
 // Name: ClassificationMessageEvidence
-// Dependencies: [32, 19, 17, 1194, 1392, 8242, 8216, 1071, 21, 8591, 5398, 504, 5405, 13061, 13062, 8215, 6018, 9106, 9146, 12696, 10259, 6335, 11, 2]
+// Dependencies: [32, 19, 17, 1194, 1392, 8242, 8216, 1071, 21, 8591, 5398, 504, 5405, 13133, 13134, 8215, 6019, 9106, 9146, 12772, 10259, 6336, 11, 2]
 // Exports: default
 
-// Module 13060 (ClassificationMessageEvidence)
+// Module 13132 (ClassificationMessageEvidence)
 import Constants from "Constants" /* 1071 */;
 import RowGeneratorDefault from "RowGenerator" /* 8591 */;
 import openMediaModal from "openMediaModal" /* 9106 */;
@@ -85,10 +85,10 @@ export default function ClassificationEvidence(flaggedContent) {
     const obj = ref(closure_2[12]);
     return obj.isThemeLight(id.theme);
   })) {
-    assetSource = resolveAssetSource(tmp12(13061));
+    assetSource = resolveAssetSource(tmp12(13133));
     tmp14 = tmp12;
   } else {
-    assetSource = resolveAssetSource(tmp12(13062));
+    assetSource = resolveAssetSource(tmp12(13134));
     tmp14 = tmp12;
   }
   const first2 = flaggedContent[0];
@@ -273,13 +273,13 @@ export default function ClassificationEvidence(flaggedContent) {
       obj10 = obj4;
     } else {
       const obj6 = { ref, onTapImage: callback, inverted: false };
-      const items9 = [closure_18(tmp14(12696), obj6), ];
+      const items9 = [closure_18(tmp14(12772), obj6), ];
       const obj7 = { rowGenerator, message: createMessageRecord(obj8), modifyRow: callback1, pointerEvents: "none" };
       const tmp14Result = tmp14(10259);
       const _Date = Date;
       obj8 = { id: first2.id, timestamp: date.toUTCString(), channel_id: "1", type: MessageTypes.DEFAULT, author: tmp27, content: first2.content, attachments: memo };
-      createMessageRecord = tmp2(6335).createMessageRecord;
-      tmp2(6335);
+      createMessageRecord = tmp2(6336).createMessageRecord;
+      tmp2(6336);
       const self = this;
       const self2 = this;
       const tmp14Result2 = tmp14(11);

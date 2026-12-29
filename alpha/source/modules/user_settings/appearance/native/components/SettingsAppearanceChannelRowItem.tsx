@@ -1,10 +1,10 @@
-// Module ID: 17929
-// Function ID: 17930
+// Module ID: 17943
+// Function ID: 17944
 // Name: SettingsAppearanceChannelRowItem
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 1189, 10257, 5925, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 1189, 10257, 5926, 2]
 // Exports: default
 
-// Module 17929 (SettingsAppearanceChannelRowItem)
+// Module 17943 (SettingsAppearanceChannelRowItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -95,14 +95,14 @@ export default function ChannelRowItem(isUnread) {
   items3 = [, ];
   const obj6 = { style: tmp2.channelItemContent, children: items4 };
   const obj8 = { animated: true, style: flag ? animatedStyles.textNormal : animatedStyles.textMuted, variant: "heading-sm/semibold", children: title };
-  items3[0] = React3(tmp6(5925).Text, obj8);
+  items3[0] = React3(tmp6(5926).Text, obj8);
   const obj9 = { animated: true, style: animatedStyles.textMuted, variant: "body-xs/medium", children: timestamp };
-  items3[1] = React3(tmp6(5925).Text, obj9);
+  items3[1] = React3(tmp6(5926).Text, obj9);
   items4 = [hasOwnProperty(View, obj7), ];
   let tmp5Result2 = null;
   if (null != preview) {
     const obj10 = { animated: true, style: flag ? animatedStyles.textNormal : animatedStyles.textMuted, variant: "heading-sm/medium", lineClamp: 1, children: preview };
-    tmp5Result2 = tmp5(tmp6(5925).Text, obj10);
+    tmp5Result2 = tmp5(tmp6(5926).Text, obj10);
   }
   items4[1] = tmp5Result2;
   items1[2] = hasOwnProperty(View, obj6);

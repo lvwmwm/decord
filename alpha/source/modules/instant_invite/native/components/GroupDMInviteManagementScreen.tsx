@@ -1,7 +1,7 @@
 // Module ID: 10909
 // Function ID: 10910
 // Name: GroupDMInviteManagementScreen
-// Dependencies: [5, 32, 19, 17, 8167, 8448, 1071, 21, 5398, 575, 5934, 1289, 12, 10910, 7574, 1189, 10997, 10998, 1114, 7792, 7050, 1267, 7534, 2]
+// Dependencies: [5, 32, 19, 17, 8167, 8448, 1071, 21, 5398, 575, 5935, 1289, 12, 10910, 7575, 1189, 10997, 10998, 1114, 7793, 7051, 1267, 7535, 2]
 
 // Module 10909 (GroupDMInviteManagementScreen)
 import _modDef12 from "module_12" /* 12 */;
@@ -9,7 +9,7 @@ import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import NavigatorHeader from "NavigatorHeader" /* 7050 */;
+import NavigatorHeader from "NavigatorHeader" /* 7051 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -40,7 +40,7 @@ function GroupDMInviteManagement(channelId) {
   const tmp = closure_11();
   [first, dependencyMap] = react.useState([]);
   [first1, closure_3] = react.useState(true);
-  first(5934)(() => {
+  first(5935)(() => {
     function fetchInvites() {
       return obj(...arguments);
     }
@@ -136,7 +136,7 @@ function GroupDMInviteManagement(channelId) {
   }, items);
   const callback = react.useCallback((code) => code.code, []);
   if (first1) {
-    tmp13 = jsx(channelId(7574).SceneLoadingIndicator, {});
+    tmp13 = jsx(channelId(7575).SceneLoadingIndicator, {});
   } else if (0 === first.length) {
     const EmptyState = channelId(1189).EmptyState;
     const intl = channelId(1114).intl;
@@ -144,7 +144,7 @@ function GroupDMInviteManagement(channelId) {
     tmp13 = <EmptyState lightSource={tmp5(10997)} darkSource={tmp5(10998)} title={intl.string(channelId(1114).t["+nLJkZ"])} body={intl2.string(channelId(1114).t.F53CAc)} />;
   } else {
     const tmp12 = channelId;
-    tmp13 = jsx(channelId(7792).FlashList, { contentContainerStyle: tmp.listContent, data: memo, keyExtractor: callback, renderItem: tmp10 });
+    tmp13 = jsx(channelId(7793).FlashList, { contentContainerStyle: tmp.listContent, data: memo, keyExtractor: callback, renderItem: tmp10 });
   }
   return tmp13;
 }
@@ -178,7 +178,7 @@ const memoResult = react.memo(function GroupDMInviteManagementScreen(channelId) 
     obj3 = NavigatorHeader;
     return obj;
   }, items);
-  return jsx(channelId(7534).Navigator, { screens: memo, initialRouteName: constants.INSTANT_INVITES_MANAGEMENT });
+  return jsx(channelId(7535).Navigator, { screens: memo, initialRouteName: constants.INSTANT_INVITES_MANAGEMENT });
 });
 const result = size.fileFinishedImporting("modules/instant_invite/native/components/GroupDMInviteManagementScreen.tsx");
 

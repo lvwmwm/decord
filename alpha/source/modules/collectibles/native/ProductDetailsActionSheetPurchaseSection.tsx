@@ -1,10 +1,10 @@
-// Module ID: 15281
-// Function ID: 15282
+// Module ID: 15335
+// Function ID: 15336
 // Name: ProductDetailsActionSheetPurchaseSection
-// Dependencies: [32, 19, 17, 5399, 8541, 1073, 1071, 10637, 1394, 21, 5398, 575, 15282, 504, 5952, 8276, 13092, 5834, 14339, 1114, 6121, 9752, 9770, 9063, 5945, 1509, 7834, 5973, 15283, 2128, 8524, 15290, 1074, 15291, 10630, 8960, 5925, 5940, 2121, 8927, 15251, 2183, 8537, 8536, 9753, 10331, 8923, 15293, 9751, 10636, 15294, 15295, 1637, 5939, 15296, 1245, 1383, 6162, 5833, 2]
+// Dependencies: [32, 19, 17, 5399, 8541, 1073, 1071, 10637, 1394, 21, 5398, 575, 15336, 504, 5953, 8276, 13164, 5835, 14403, 1114, 6122, 9752, 9770, 9063, 5946, 1509, 7835, 5974, 15337, 2128, 8524, 15344, 1074, 15345, 10630, 8960, 5926, 5941, 2121, 8927, 15305, 2183, 8537, 8536, 9753, 10331, 8923, 15347, 9751, 10636, 15348, 15349, 1637, 5940, 15350, 1245, 1383, 6163, 5834, 2]
 // Exports: default
 
-// Module 15281 (ProductDetailsActionSheetPurchaseSection)
+// Module 15335 (ProductDetailsActionSheetPurchaseSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1114 */;
@@ -13,16 +13,16 @@ import PlatformUtils from "PlatformUtils" /* 1383 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import ReleaseChannelUtils from "ReleaseChannelUtils" /* 6162 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import ReleaseChannelUtils from "ReleaseChannelUtils" /* 6163 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import OrbsIcon from "OrbsIcon" /* 8960 */;
 import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10630 */;
 import MainTabsConstants from "MainTabsConstants" /* 10637 */;
-import openGiftModal from "openGiftModal" /* 14339 */;
+import openGiftModal from "openGiftModal" /* 14403 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -177,7 +177,7 @@ function VCButton(balance) {
   } else {
     str = "primary";
   }
-  const tmp2Result = tmp2(5945);
+  const tmp2Result = tmp2(5946);
   color = tmp2Result.useButtonTextColorStyles(str);
   const tmp2Result2 = tmp2(1509);
   navigation = tmp2Result2.useNavigation();
@@ -246,7 +246,7 @@ function VCButton(balance) {
         }
       }
     };
-    obj2.pushLazy(asyncRequire(15283, dependencyMap.paths), obj3, ORB_CHECKOUT_MODAL);
+    obj2.pushLazy(asyncRequire(15337, dependencyMap.paths), obj3, ORB_CHECKOUT_MODAL);
   }, items);
   if (null == price) {
     return null;
@@ -285,7 +285,7 @@ function VCButton(balance) {
     };
     intl = tmp2(1114).intl;
     obj6 = { orbPrice: price.amount };
-    const obj7 = { style: tmp.buttonContainer, children: closure_14(tmp2(5940).BaseTextButton, obj8) };
+    const obj7 = { style: tmp.buttonContainer, children: closure_14(tmp2(5941).BaseTextButton, obj8) };
     obj8 = {
       loading: false,
       textElement: closure_14(color, obj5),

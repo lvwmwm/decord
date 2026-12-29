@@ -1,20 +1,20 @@
-// Module ID: 17088
-// Function ID: 17089
+// Module ID: 17136
+// Function ID: 17137
 // Name: UserProfileEditorV2MainPage
-// Dependencies: [19, 17, 10646, 8902, 8029, 5311, 5262, 1392, 1081, 1071, 21, 5398, 575, 7518, 11957, 8904, 17089, 17033, 17090, 1114, 8905, 17091, 17096, 504, 15898, 2183, 5598, 17102, 9001, 2]
+// Dependencies: [19, 17, 10646, 8902, 8029, 5311, 5262, 1392, 1081, 1071, 21, 5398, 575, 7519, 11956, 8904, 17137, 17081, 17138, 1114, 8905, 17139, 17144, 504, 15950, 2183, 5599, 17150, 9001, 2]
 // Exports: default
 
-// Module 17088 (UserProfileEditorV2MainPage)
+// Module 17136 (UserProfileEditorV2MainPage)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7518 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7519 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8905 */;
-import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11957 */;
-import useProfileEditorBadgesDefault from "useProfileEditorBadges" /* 17033 */;
-import useScrollToUserProfileEditFormSectionDefault from "useScrollToUserProfileEditFormSection" /* 17089 */;
-import UserProfileEditFormTextFieldDefault from "UserProfileEditFormTextField" /* 17090 */;
-import UserProfilePrimaryGuildEditButtonDefault from "UserProfilePrimaryGuildEditButton" /* 17091 */;
-import UserProfileBadgesEditButtonDefault from "UserProfileBadgesEditButton" /* 17096 */;
+import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11956 */;
+import useProfileEditorBadgesDefault from "useProfileEditorBadges" /* 17081 */;
+import useScrollToUserProfileEditFormSectionDefault from "useScrollToUserProfileEditFormSection" /* 17137 */;
+import UserProfileEditFormTextFieldDefault from "UserProfileEditFormTextField" /* 17138 */;
+import UserProfilePrimaryGuildEditButtonDefault from "UserProfilePrimaryGuildEditButton" /* 17139 */;
+import UserProfileBadgesEditButtonDefault from "UserProfileBadgesEditButton" /* 17144 */;
 import react from "react" /* 19 */;
 import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10646 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8902 */;
@@ -282,7 +282,7 @@ function GuildProfileFields(user) {
   const items1 = [UserProfileStore];
   const obj3 = user(504);
   const stateFromStores1 = obj3.useStateFromStores(items1, () => UserProfileStore.getGuildMemberProfile(user.id, id));
-  const obj4 = user(15898);
+  const obj4 = user(15950);
   const canEditNickname = obj4.useGuildActionSheetPermissions(guild).canEditNickname;
   const obj6 = { style: tmp.fields, children: items2 };
   const obj5 = id(2183);
@@ -302,7 +302,7 @@ function GuildProfileFields(user) {
     maxLength,
     disabled: tmp15
   };
-  const tmp13 = id(17090);
+  const tmp13 = id(17138);
   intl = user(1114).intl;
   const nick = errors.nick;
   first = undefined;
@@ -316,7 +316,7 @@ function GuildProfileFields(user) {
     pendingNickname = stateFromStores;
   }
   tmp15 = !canEditNickname;
-  tmp8Result = id(5598);
+  tmp8Result = id(5599);
   if (canEditNickname) {
     tmp15 = disabled;
   }
@@ -339,7 +339,7 @@ function GuildProfileFields(user) {
     autoCorrect: false,
     disabled
   };
-  const tmp8Result3 = id(17090);
+  const tmp8Result3 = id(17138);
   intl2 = tmp2(1114).intl;
   const pronouns = errors.pronouns;
   first1 = undefined;
@@ -385,7 +385,7 @@ function GuildProfileFields(user) {
       numberOfLines: 5,
       disabled
     };
-    const tmp8Result4 = id(17090);
+    const tmp8Result4 = id(17138);
     intl4 = tmp2(1114).intl;
     const bio = errors.bio;
     first2 = undefined;
@@ -461,7 +461,7 @@ export default function UserProfileEditorV2MainPage(arg0) {
   const items6 = [stateFromStores1];
   const obj4 = require("get initialized");
   const stateFromStores3 = obj4.useStateFromStores(items5, () => UserProfileSettingsStore.getPendingChanges(stateFromStores1), items6);
-  const tmp6 = stateFromStores1(17102)(stateFromStores1);
+  const tmp6 = stateFromStores1(17150)(stateFromStores1);
   stateFromStores1(9001);
   if (stateFromStores != null) {
     const id = stateFromStores.id;

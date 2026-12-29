@@ -1,15 +1,15 @@
-// Module ID: 15389
-// Function ID: 15390
+// Module ID: 15443
+// Function ID: 15444
 // Name: getRequestToStreamCTAAndIsDisabled
-// Dependencies: [32, 502, 12740, 11, 12726, 1114, 3587, 2]
+// Dependencies: [32, 502, 12816, 11, 12802, 1114, 3587, 2]
 // Exports: default
 
-// Module 15389 (getRequestToStreamCTAAndIsDisabled)
+// Module 15443 (getRequestToStreamCTAAndIsDisabled)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl8 from "intl" /* 1114 */;
 import _modDef3587 from "module_3587" /* 3587 */;
-import isInviteActive from "isInviteActive" /* 12726 */;
-import useCanFulfillStreamRequest from "useCanFulfillStreamRequest" /* 12740 */;
+import isInviteActive from "isInviteActive" /* 12802 */;
+import useCanFulfillStreamRequest from "useCanFulfillStreamRequest" /* 12816 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;

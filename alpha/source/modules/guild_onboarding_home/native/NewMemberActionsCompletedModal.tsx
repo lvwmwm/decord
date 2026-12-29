@@ -1,10 +1,10 @@
-// Module ID: 20772
-// Function ID: 20773
+// Module ID: 20795
+// Function ID: 20796
 // Name: NewMemberActionsCompletedModal
-// Dependencies: [19, 17, 21, 5398, 575, 1662, 5951, 5973, 7937, 5925, 1114, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 1662, 5952, 5974, 7938, 5926, 1114, 2]
 // Exports: default
 
-// Module 20772 (NewMemberActionsCompletedModal)
+// Module 20795 (NewMemberActionsCompletedModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
@@ -55,7 +55,7 @@ export default function NewMemberActionsCompleted(arg0) {
   const useAnimatedStyle = sharedValue(1662).useAnimatedStyle;
   sharedValue(1662);
   items1[1] = sharedValue(1662).withDelay;
-  items1[2] = sharedValue(5951).withTiming;
+  items1[2] = sharedValue(5952).withTiming;
   items1[3] = sharedValue;
   let c0;
   let c1;
@@ -81,7 +81,7 @@ export default function NewMemberActionsCompleted(arg0) {
   }, []);
   const obj3 = { style: tmp.screen, children: items3 };
   const obj4 = { style: tmp.text, variant: "heading-xl/semibold", color: "text-overlay-light", children: intl.format(sharedValue(1114).t.pGj5u2, { count: numActions }) };
-  const Text = tmp2(5925).Text;
+  const Text = tmp2(5926).Text;
   intl = tmp2(1114).intl;
   items3 = [closure_5(Text, obj4), ];
   const obj5 = { style: tmp.progressBackground, children: closure_5(_modDef1662.View, obj6) };

@@ -1,20 +1,20 @@
 // Module ID: 10880
 // Function ID: 10881
 // Name: ChannelRow
-// Dependencies: [19, 17, 5250, 5262, 5577, 5340, 1392, 9225, 6266, 21, 5398, 575, 504, 6022, 10881, 14291, 6978, 6970, 5925, 5223, 2178, 9459, 5533, 7021, 7022, 2]
+// Dependencies: [19, 17, 5250, 5262, 5577, 5340, 1392, 9225, 6267, 21, 5398, 575, 504, 6023, 10881, 14355, 6979, 6971, 5926, 5223, 2178, 9459, 5533, 7022, 7023, 2]
 
 // Module 10880 (ChannelRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DateUtils from "DateUtils" /* 5223 */;
 import getNodeText from "getNodeText" /* 5533 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useChannelName from "useChannelName" /* 6022 */;
-import ReadStateConstants from "ReadStateConstants" /* 6266 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useChannelName from "useChannelName" /* 6023 */;
+import ReadStateConstants from "ReadStateConstants" /* 6267 */;
 import UserRowConstants from "UserRowConstants" /* 9225 */;
 import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9459 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10881 */;
-import GuildIconWithChannelType2 from "GuildIconWithChannelType" /* 14291 */;
+import GuildIconWithChannelType2 from "GuildIconWithChannelType" /* 14355 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -147,9 +147,9 @@ const memoResult = react.memo(function ChannelRow(channel) {
         }
       }
       if (channel.isForumPost()) {
-        TextIcon = tmp3(6978).ForumIcon;
+        TextIcon = tmp3(6979).ForumIcon;
       } else {
-        TextIcon = tmp3(6970).TextIcon;
+        TextIcon = tmp3(6971).TextIcon;
       }
       const obj = { style: closure_8.subLabel, children: items };
       const obj2 = { color: nativeDefault.colors.TEXT_SUBTLE, style: closure_8.subLabelIcon };

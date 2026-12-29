@@ -1,27 +1,27 @@
 // Module ID: 9290
 // Function ID: 9291
 // Name: RecentMentionsStore
-// Dependencies: [5341, 502, 5250, 6333, 5577, 5340, 5767, 6265, 1392, 1071, 510, 6335, 6068, 6716, 12, 5606, 6792, 9291, 504, 572, 2]
+// Dependencies: [5341, 502, 5250, 6334, 5577, 5340, 5768, 6266, 1392, 1071, 510, 6336, 6069, 6717, 12, 5607, 6793, 9291, 504, 572, 2]
 
 // Module 9290 (RecentMentionsStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import TimeUtils from "TimeUtils" /* 5606 */;
-import AgeGateUtils from "AgeGateUtils" /* 6068 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6335 */;
-import isMessageMentioned from "isMessageMentioned" /* 6716 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6792 */;
+import TimeUtils from "TimeUtils" /* 5607 */;
+import AgeGateUtils from "AgeGateUtils" /* 6069 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6336 */;
+import isMessageMentioned from "isMessageMentioned" /* 6717 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6793 */;
 import shouldRemoveSelfMentionDefault from "shouldRemoveSelfMention" /* 9291 */;
 import MessageRecord from "MessageRecord" /* 5341 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import MessageStore from "MessageStore" /* 6333 */;
+import MessageStore from "MessageStore" /* 6334 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
@@ -32,14 +32,14 @@ let closure_14;
 let closure_15;
 let closure_16;
 let map1;
-const f98608 = (getChannelId) => {
+const f98777 = (getChannelId) => {
   if (null == closure_1_19[getChannelId.getChannelId(getChannelId)]) {
     closure_1_19[getChannelId.getChannelId()] = 0;
   }
   const channelId = getChannelId.getChannelId();
   closure_1_19[channelId] = closure_1_19[channelId] + 1;
 };
-const f98609 = (getChannelId) => {
+const f98778 = (getChannelId) => {
   if (null != closure_1_19[getChannelId.getChannelId(getChannelId)]) {
     const _Math = Math;
     const channelId = getChannelId.getChannelId();
@@ -169,10 +169,10 @@ function deleteMessage(arg0) {
     arr2 = _modDef12;
     const tmp5 = importDefault;
     if (null != addedMessages) {
-      const item = addedMessages.forEach(f98608);
+      const item = addedMessages.forEach(f98777);
     }
     if (null != deletedMessages) {
-      const item1 = deletedMessages.forEach(f98609);
+      const item1 = deletedMessages.forEach(f98778);
     }
     const tmp5Result = tmp5(12);
     substr = tmp5Result.filter(substr, (id) => id.id !== id);
@@ -190,10 +190,10 @@ function handleMessageDelete(id) {
     arr = _modDef12;
     const tmp = importDefault;
     if (null != addedMessages) {
-      const item = addedMessages.forEach(f98608);
+      const item = addedMessages.forEach(f98777);
     }
     if (null != deletedMessages) {
-      const item1 = deletedMessages.forEach(f98609);
+      const item1 = deletedMessages.forEach(f98778);
     }
     const tmpResult = tmp(12);
     substr = tmpResult.filter(substr, (id) => id.id !== id);
@@ -252,10 +252,10 @@ function handleRelationshipUpdate() {
   ({ addedMessages, deletedMessages } = obj);
   arr = _modDef12;
   if (null != addedMessages) {
-    const item = addedMessages.forEach(f98608);
+    const item = addedMessages.forEach(f98777);
   }
   if (null != deletedMessages) {
-    const item1 = deletedMessages.forEach(f98609);
+    const item1 = deletedMessages.forEach(f98778);
   }
   substr = substr.filter((item) => !RelationshipStore.isBlockedOrIgnoredForMessage(item));
 }
@@ -276,10 +276,10 @@ function handleDeleteChannel(channel) {
   });
   ({ addedMessages, deletedMessages } = { deletedMessages: items });
   if (null != addedMessages) {
-    const item = addedMessages.forEach(f98608);
+    const item = addedMessages.forEach(f98777);
   }
   if (null != deletedMessages) {
-    const item1 = deletedMessages.forEach(f98609);
+    const item1 = deletedMessages.forEach(f98778);
   }
 }
 const RecentMentionsFilters = Constants.RecentMentionsFilters;
@@ -407,10 +407,10 @@ let obj2 = {
     const mapped = arr.map(messages, findOrCreateMessageRecord);
     ({ addedMessages, deletedMessages } = { addedMessages: mapped });
     if (null != addedMessages) {
-      const item = addedMessages.forEach(f98608);
+      const item = addedMessages.forEach(f98777);
     }
     if (null != deletedMessages) {
-      const item1 = deletedMessages.forEach(f98609);
+      const item1 = deletedMessages.forEach(f98778);
     }
     if (isAfter) {
       substr = substr.concat(mapped);
@@ -446,10 +446,10 @@ let obj2 = {
     ({ addedMessages, deletedMessages } = { deletedMessages: substr.slice(size) });
     ({ deletedMessages: substr.slice(size) });
     if (null != addedMessages) {
-      const item = addedMessages.forEach(f98608);
+      const item = addedMessages.forEach(f98777);
     }
     if (null != deletedMessages) {
-      const item1 = deletedMessages.forEach(f98609);
+      const item1 = deletedMessages.forEach(f98778);
     }
     let sum = size;
     if (size < substr.length) {
@@ -497,10 +497,10 @@ let obj2 = {
     });
     ({ addedMessages, deletedMessages } = { deletedMessages: items });
     if (null != addedMessages) {
-      const item = addedMessages.forEach(f98608);
+      const item = addedMessages.forEach(f98777);
     }
     if (null != deletedMessages) {
-      const item1 = deletedMessages.forEach(f98609);
+      const item1 = deletedMessages.forEach(f98778);
     }
   },
   MESSAGE_CREATE: function handleIncomingMessage(message) {
@@ -525,10 +525,10 @@ let obj2 = {
           items = [tmp3];
           ({ addedMessages, deletedMessages } = obj);
           if (null != addedMessages) {
-            const item = addedMessages.forEach(f98608);
+            const item = addedMessages.forEach(f98777);
           }
           if (null != deletedMessages) {
-            const item1 = deletedMessages.forEach(f98609);
+            const item1 = deletedMessages.forEach(f98778);
           }
         }
       }

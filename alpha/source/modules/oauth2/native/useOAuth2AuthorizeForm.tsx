@@ -1,17 +1,17 @@
 // Module ID: 8076
 // Function ID: 8077
 // Name: useOAuth2AuthorizeForm
-// Dependencies: [5, 32, 19, 17, 5345, 5399, 2151, 7641, 1392, 8077, 1071, 21, 5398, 5335, 504, 5908, 1662, 5951, 7835, 6040, 6041, 1083, 8078, 1289, 1273, 8079, 8081, 8084, 8073, 7842, 1245, 8085, 8086, 5785, 7990, 5919, 8087, 5939, 1114, 6867, 7643, 8089, 15541, 6042, 8082, 15542, 15546, 15545, 15547, 15548, 15549, 15550, 15553, 7798, 2]
+// Dependencies: [5, 32, 19, 17, 5345, 5399, 2151, 7642, 1392, 8077, 1071, 21, 5398, 5335, 504, 5909, 1662, 5952, 7836, 6041, 6042, 1083, 8078, 1289, 1273, 8079, 8081, 8084, 8073, 7843, 1245, 8085, 8086, 5786, 7991, 5920, 8087, 5940, 1114, 6868, 7644, 8089, 15593, 6043, 8082, 15594, 15598, 15597, 15599, 15600, 15601, 15602, 15605, 7799, 2]
 // Exports: default
 
 // Module 8076 (useOAuth2AuthorizeForm)
 import react_native from "react-native" /* 17 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
-import Authorize from "Authorize" /* 6040 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6867 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7835 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
+import Authorize from "Authorize" /* 6041 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6868 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7836 */;
 import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8073 */;
 import react_nativeDefault from "react-native" /* 8078 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -20,7 +20,7 @@ import react from "react" /* 19 */;
 import module_5345 from "module_5345" /* 5345 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants_mod from "Constants" /* 8077 */;
 import Constants_mod2 from "Constants" /* 1071 */;
@@ -38,7 +38,7 @@ let closure_18;
 let closure_19;
 let map1;
 let tmp4;
-const scopes2 = tmp4(6041);
+const scopes2 = tmp4(6042);
 let View = react_native.View;
 let Constants = Constants_mod2;
 ({ EMOJI_POINTING_DOWN_CODE_POINT: map1, OAuth2Steps: closure_14 } = Constants);
@@ -570,6 +570,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
   const useCallback = obj.useCallback;
   _require = codeChallengeMethod(function*(arg0, value) {
     let application;
+    let authorize;
     let c0;
     let c1;
     let c2;
@@ -578,204 +579,155 @@ export default function useOAuth2AuthorizeForm(clientId) {
     let obj9;
     let tmp107;
     let tmp99;
-    if (nonce === 2) {
-      nonce = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp3 === 3) {
+    if (1 === state) {
       if (arg0 === 1) {
+        nonce = 3;
         throw value;
       } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
+        nonce = 3;
+        const obj6 = { value, done: true };
+        return obj6;
+      } else if (null != callbackWithoutPost) {
+        closure_1_24(true);
+        callbackWithoutPost(authorize);
+        if (dismissOAuthModal != null) {
+          dismissOAuthModal();
+        }
+        nonce = 3;
+        const obj7 = { value: undefined, done: true };
+        return obj7;
+      } else if (null != integrationType) {
+        codeChallengeMethod = 2;
+        closure_1_24(true);
+        const obj8 = { authorize, clientId, scopes, responseType, redirectUri: tmp, codeChallenge, codeChallengeMethod, state, nonce, permissions: obj9.remove(memo4, first6), guildId: tmp99, channelId: tmp107, integrationType, connectedAccountProvider };
+        authorize = clientId(codeChallenge[27]).authorize;
+        const tmp82 = clientId(codeChallenge[27]);
+        obj9 = redirectUri(codeChallenge[21]);
+        tmp99 = undefined;
+        if (integrationType === clientId(codeChallenge[28]).ApplicationIntegrationType.GUILD_INSTALL) {
+          if (null != first4) {
+            tmp99 = first4;
+          }
+        }
+        tmp107 = undefined;
+        if (integrationType === clientId(codeChallenge[28]).ApplicationIntegrationType.GUILD_INSTALL) {
+          if (null != first5) {
+            tmp107 = first5;
+          }
+        }
+        state = 4;
+        nonce = 1;
+        const obj10 = { value: authorize(obj8), done: false };
+        return obj10;
       } else {
-        return { value: "JSON", done: null };
+        const _Error2 = Error;
+        const self5 = this;
+        const self6 = this;
+        const error = new Error("No integration type was selected.");
+        closure_1_23(error);
       }
+    } else if (2 === state) {
+      codeChallengeMethod = 0;
+      closure_1_24(false);
+      throw codeChallenge;
     } else {
-      try {
-        let authorize;
-        let tmp;
-        let body;
-        nonce = 2;
-        if (0 === state) {
+      if (3 === state) {
+        codeChallengeMethod = 1;
+        const body = codeChallenge.body;
+        let message;
+        if (body != null) {
+          message = body.message;
+        }
+        if (null != message) {
+          if ("" !== body.message) {
+            const _Error = Error;
+            const self3 = this;
+            const self4 = this;
+            const error1 = new Error(body.message);
+            closure_1_23(error1);
+            closure_1_21(constants.AUTHORIZE_SCOPES);
+          }
+        }
+        closure_1_23(body);
+        closure_1_21(constants.AUTHORIZE_SCOPES);
+      } else {
+        if (4 === state) {
           if (arg0 === 1) {
             nonce = 3;
             throw value;
           } else if (arg0 === 2) {
+            codeChallengeMethod = 0;
+            closure_1_24(false);
             nonce = 3;
-            const obj3 = { value, done: true };
-            return obj3;
+            const obj11 = { value, done: true };
+            return obj11;
           } else {
-            authorize = undefined;
-            responseType = undefined;
-            tmp = undefined;
-            ({ isAuthorized: c0, overrideSuccessCallback: c1, canceled: c2 } = clientId);
-            codeChallenge = undefined;
-            body = undefined;
-            state = 1;
-            nonce = 1;
-            return { value: "formatToPlainString", done: null };
+            codeChallenge = value;
+            const tmp138 = authorize;
+            if (tmp138) {
+              const obj4 = responseType(codeChallenge[29]);
+              const response = obj4.fetch();
+              state = 5;
+              nonce = 1;
+              const obj12 = { value: obj5.ackDisclosures(clientId, first12), done: false };
+              obj5 = clientId(codeChallenge[25]);
+              return obj12;
+            }
           }
         } else {
-          if (1 === state) {
+          if (5 === state) {
             if (arg0 === 1) {
               nonce = 3;
               throw value;
             } else if (arg0 === 2) {
+              codeChallengeMethod = 0;
+              closure_1_24(false);
               nonce = 3;
-              const obj6 = { value, done: true };
-              return obj6;
-            } else if (null != callbackWithoutPost) {
-              closure_1_24(true);
-              callbackWithoutPost(authorize);
-              if (dismissOAuthModal != null) {
-                dismissOAuthModal();
-              }
-              nonce = 3;
-              const obj7 = { value: undefined, done: true };
-              return obj7;
-            } else if (null != integrationType) {
-              codeChallengeMethod = 2;
-              closure_1_24(true);
-              const obj8 = { authorize, clientId, scopes, responseType, redirectUri: tmp, codeChallenge, codeChallengeMethod, state, nonce, permissions: obj9.remove(memo4, first6), guildId: tmp99, channelId: tmp107, integrationType, connectedAccountProvider };
-              authorize = clientId(codeChallenge[27]).authorize;
-              const tmp82 = clientId(codeChallenge[27]);
-              obj9 = redirectUri(codeChallenge[21]);
-              tmp99 = undefined;
-              if (integrationType === clientId(codeChallenge[28]).ApplicationIntegrationType.GUILD_INSTALL) {
-                if (null != first4) {
-                  tmp99 = first4;
-                }
-              }
-              tmp107 = undefined;
-              if (integrationType === clientId(codeChallenge[28]).ApplicationIntegrationType.GUILD_INSTALL) {
-                if (null != first5) {
-                  tmp107 = first5;
-                }
-              }
-              state = 4;
-              nonce = 1;
-              const obj10 = { value: authorize(obj8), done: false };
-              return obj10;
-            } else {
-              const _Error2 = Error;
-              const self5 = this;
-              const self6 = this;
-              const error = new Error("No integration type was selected.");
-              closure_1_23(error);
+              const obj13 = { value, done: true };
+              return obj13;
             }
-          } else if (2 === state) {
+          } else if (arg0 === 1) {
+            nonce = 3;
+            throw value;
+          } else if (arg0 === 2) {
             codeChallengeMethod = 0;
             closure_1_24(false);
-            throw codeChallenge;
-          } else {
-            if (3 === state) {
-              codeChallengeMethod = 1;
-              body = codeChallenge.body;
-              let message;
-              if (body != null) {
-                message = body.message;
-              }
-              if (null != message) {
-                if ("" !== body.message) {
-                  const _Error = Error;
-                  const self3 = this;
-                  const self4 = this;
-                  const error1 = new Error(body.message);
-                  closure_1_23(error1);
-                  closure_1_21(constants.AUTHORIZE_SCOPES);
-                }
-              }
-              closure_1_23(body);
-              closure_1_21(constants.AUTHORIZE_SCOPES);
-            } else {
-              if (4 === state) {
-                if (arg0 === 1) {
-                  nonce = 3;
-                  throw value;
-                } else if (arg0 === 2) {
-                  codeChallengeMethod = 0;
-                  closure_1_24(false);
-                  nonce = 3;
-                  const obj11 = { value, done: true };
-                  return obj11;
-                } else {
-                  codeChallenge = value;
-                  const tmp138 = authorize;
-                  if (tmp138) {
-                    const obj4 = responseType(codeChallenge[29]);
-                    const response = obj4.fetch();
-                    state = 5;
-                    nonce = 1;
-                    const obj12 = { value: obj5.ackDisclosures(clientId, first12), done: false };
-                    obj5 = clientId(codeChallenge[25]);
-                    return obj12;
-                  }
-                }
-              } else {
-                if (5 === state) {
-                  if (arg0 === 1) {
-                    nonce = 3;
-                    throw value;
-                  } else if (arg0 === 2) {
-                    codeChallengeMethod = 0;
-                    closure_1_24(false);
-                    nonce = 3;
-                    const obj13 = { value, done: true };
-                    return obj13;
-                  }
-                } else if (arg0 === 1) {
-                  nonce = 3;
-                  throw value;
-                } else if (arg0 === 2) {
-                  codeChallengeMethod = 0;
-                  closure_1_24(false);
-                  nonce = 3;
-                  const obj = { value, done: true };
-                  return obj;
-                } else if (callback != null) {
-                  const obj14 = { canceled: tmp, application, guild, wasDeepLink };
-                  const merged = Object.assign(codeChallenge);
-                  application = undefined;
-                  if (application != null) {
-                    application = application.application;
-                  }
-                  tmp6(obj14);
-                }
-                codeChallengeMethod = 1;
-              }
-              if (null != responseType) {
-                responseType(codeChallenge.location);
-              } else {
-                if (dismissOAuthModal != null) {
-                  dismissOAuthModal();
-                }
-                const self = this;
-                const self2 = this;
-                const promise = new Promise((arg0) => setTimeout(arg0, 100));
-                state = 6;
-                nonce = 1;
-                const obj15 = { value: promise, done: false };
-                return obj15;
-              }
+            nonce = 3;
+            const obj = { value, done: true };
+            return obj;
+          } else if (callback != null) {
+            const obj14 = { canceled: tmp, application, guild, wasDeepLink };
+            const merged = Object.assign(codeChallenge);
+            application = undefined;
+            if (application != null) {
+              application = application.application;
             }
-            codeChallengeMethod = 0;
-            closure_1_24(false);
+            tmp6(obj14);
           }
-          nonce = 3;
-          return { value: "JSON", done: null };
+          codeChallengeMethod = 1;
         }
-      } catch (tmp123) {
-        codeChallenge = tmp123;
-        if (0 === codeChallengeMethod) {
-          nonce = 3;
-          throw tmp123;
-        } else if (1 === tmp125) {
-          state = 2;
+        if (null != responseType) {
+          responseType(codeChallenge.location);
         } else {
-          state = 3;
+          if (dismissOAuthModal != null) {
+            dismissOAuthModal();
+          }
+          const self = this;
+          const self2 = this;
+          const promise = new Promise((arg0) => setTimeout(arg0, 100));
+          state = 6;
+          nonce = 1;
+          const obj15 = { value: promise, done: false };
+          return obj15;
         }
       }
+      codeChallengeMethod = 0;
+      closure_1_24(false);
     }
+    yield "JSON";
+    responseType = tmp4;
+    ({ isAuthorized: c0, overrideSuccessCallback: c1, canceled: c2 } = clientId);
+    return "formatToPlainString";
   });
   const items15 = [first7, callbackWithoutPost, clientId, requestedScopes, responseType, redirectUri, codeChallenge, codeChallengeMethod, tmp59, nonce, memo4, first6, first4, first5, first12, dismissOAuthModal, callback, flag5, , , ];
   let application;
@@ -1081,7 +1033,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
             const error1 = new Error("Invalid scope: " + found[0]);
             closure_23(error1);
           } else {
-            const tmp27Result = tmp27(7990);
+            const tmp27Result = tmp27(7991);
             if (tmp27Result.containsDisallowedPermission(memo4)) {
               const _Error = Error;
               const self = this;

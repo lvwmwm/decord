@@ -1,20 +1,20 @@
-// Module ID: 6332
-// Function ID: 6333
+// Module ID: 6333
+// Function ID: 6334
 // Name: FrecencyStore
-// Dependencies: [1234, 5250, 5262, 5302, 5767, 1071, 1081, 5614, 12, 504, 572, 2]
+// Dependencies: [1234, 5250, 5262, 5302, 5768, 1071, 1081, 5615, 12, 504, 572, 2]
 
-// Module 6332 (FrecencyStore)
+// Module 6333 (FrecencyStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import FrecencyDefault from "Frecency" /* 5614 */;
+import FrecencyDefault from "Frecency" /* 5615 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import size from "module_2" /* 2 */;
 
 let closure_13, recentUses;

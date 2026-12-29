@@ -1,14 +1,14 @@
-// Module ID: 17462
-// Function ID: 17463
+// Module ID: 17510
+// Function ID: 17511
 // Name: FamilyCenterModalCancel
-// Dependencies: [19, 17, 21, 5398, 575, 13089, 5973, 6115, 1114, 13085, 38, 8218, 8220, 17457, 8097, 5925, 2935, 17422, 12795, 6257, 5939, 7050, 12631, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 13161, 5974, 6116, 1114, 13157, 38, 8218, 8220, 17505, 8097, 5926, 2935, 17470, 12871, 6258, 5940, 7051, 12707, 2]
 // Exports: default
 
-// Module 17462 (FamilyCenterModalCancel)
+// Module 17510 (FamilyCenterModalCancel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import NavigatorHeader from "NavigatorHeader" /* 7050 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
+import NavigatorHeader from "NavigatorHeader" /* 7051 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -31,7 +31,7 @@ function FamilyCenterModalCancelScreen(otherUser) {
   otherUser = otherUser.otherUser;
   let cancelLinkRequest;
   const tmp = closure_7();
-  const tmp2 = cancelLinkRequest(13089)();
+  const tmp2 = cancelLinkRequest(13161)();
   const callback = react.useCallback(() => {
     const arr = cancelLinkRequest(dependencyMap[6]);
     arr.pop();
@@ -42,7 +42,7 @@ function FamilyCenterModalCancelScreen(otherUser) {
     const intl = otherUser(dependencyMap[8]).intl;
     presentFailedToast(intl.string(otherUser(dependencyMap[8]).t.R0RpRX));
   }, []);
-  const obj = otherUser(13085);
+  const obj = otherUser(13157);
   const familyCenterActions = obj.useFamilyCenterActions({ onSuccess: callback, onError: callback1 });
   cancelLinkRequest = familyCenterActions.cancelLinkRequest;
   const isCancelLoading = familyCenterActions.isCancelLoading;
@@ -57,24 +57,24 @@ function FamilyCenterModalCancelScreen(otherUser) {
   obj4 = { style: tmp.header, children: items1 };
   const ModalContent = otherUser(8220).ModalContent;
   const obj5 = { otherUser, iconSrc: cancelLinkRequest(8097) };
-  const tmp8 = cancelLinkRequest(17457);
+  const tmp8 = cancelLinkRequest(17505);
   items1 = [closure_5(tmp8, obj5), , ];
   const obj6 = { style: tmp.headerText, variant: "body-lg/semibold", children: intl.string(cancelLinkRequest(2935).HynllX) };
-  const Text = otherUser(5925).Text;
+  const Text = otherUser(5926).Text;
   intl = otherUser(1114).intl;
   items1[1] = closure_5(Text, obj6);
-  items1[2] = closure_5(cancelLinkRequest(17422), { user: otherUser });
+  items1[2] = closure_5(cancelLinkRequest(17470), { user: otherUser });
   items2 = [closure_5(ModalContent, obj3), ];
   const obj7 = { children: closure_6(ButtonGroup, obj8) };
-  const ModalFooter = otherUser(12795).ModalFooter;
+  const ModalFooter = otherUser(12871).ModalFooter;
   obj8 = { children: items3 };
-  ButtonGroup = otherUser(6257).ButtonGroup;
+  ButtonGroup = otherUser(6258).ButtonGroup;
   const obj9 = { variant: "destructive", disabled: isCancelLoading, loading: isCancelLoading, text: intl2.string(cancelLinkRequest(2935).mK40bk), onPress: callback2 };
-  const Button = otherUser(5939).Button;
+  const Button = otherUser(5940).Button;
   intl2 = otherUser(1114).intl;
   items3 = [closure_5(Button, obj9), ];
-  const obj10 = { variant: "tertiary", text: intl3.string(cancelLinkRequest(2935).czincX), onPress: cancelLinkRequest(5973).pop };
-  const Button2 = otherUser(5939).Button;
+  const obj10 = { variant: "tertiary", text: intl3.string(cancelLinkRequest(2935).czincX), onPress: cancelLinkRequest(5974).pop };
+  const Button2 = otherUser(5940).Button;
   intl3 = otherUser(1114).intl;
   items3[1] = closure_5(Button2, obj10);
   items2[1] = closure_5(ModalFooter, obj7);
@@ -114,7 +114,7 @@ export default function FamilyCenterModalCancel(otherUser) {
     return obj;
   }, items);
   let obj = { initialRouteName: "CANCEL", screens: memo, headerBackTitle: intl.string(otherUser(1114).t["13/7kX"]) };
-  const Modal = otherUser(12631).Modal;
+  const Modal = otherUser(12707).Modal;
   intl = otherUser(1114).intl;
   return closure_5(Modal, obj);
 };

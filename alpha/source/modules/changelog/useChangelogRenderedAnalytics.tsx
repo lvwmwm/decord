@@ -1,10 +1,10 @@
-// Module ID: 13884
-// Function ID: 13885
+// Module ID: 13952
+// Function ID: 13953
 // Name: useChangelogRenderedAnalytics
-// Dependencies: [19, 2199, 5577, 8195, 1071, 13885, 504, 8161, 8756, 1259, 2]
+// Dependencies: [19, 2199, 5577, 8195, 1071, 13953, 504, 8161, 8756, 1259, 2]
 // Exports: default
 
-// Module 13884 (useChangelogRenderedAnalytics)
+// Module 13952 (useChangelogRenderedAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ChangeLogActionCreatorsDefault from "ChangeLogActionCreators" /* 8756 */;

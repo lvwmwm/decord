@@ -1,10 +1,10 @@
-// Module ID: 12168
-// Function ID: 12169
+// Module ID: 12246
+// Function ID: 12247
 // Name: useChannelSafetyWarning
 // Dependencies: [10883, 504, 2]
 // Exports: useChannelSafetyWarning
 
-// Module 12168 (useChannelSafetyWarning)
+// Module 12246 (useChannelSafetyWarning)
 import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10883 */;
 import size from "module_2" /* 2 */;
 

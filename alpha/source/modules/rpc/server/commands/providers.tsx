@@ -1,17 +1,17 @@
-// Module ID: 16913
-// Function ID: 16914
+// Module ID: 16961
+// Function ID: 16962
 // Name: providers
-// Dependencies: [5, 7641, 6083, 1071, 2153, 1082, 7857, 7962, 14760, 14763, 7643, 16892, 572, 1109, 8092, 2]
+// Dependencies: [5, 7642, 6084, 1071, 2153, 1082, 7858, 7963, 14823, 12162, 7644, 16940, 572, 1109, 8092, 2]
 
-// Module 16913 (providers)
+// Module 16961 (providers)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7857 */;
-import RPCErrorDefault from "RPCError" /* 7962 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14760 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7858 */;
+import RPCErrorDefault from "RPCError" /* 7963 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14823 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
-import Constants_mod from "Constants" /* 6083 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;
+import Constants_mod from "Constants" /* 6084 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Constants_mod3 from "Constants" /* 2153 */;
 import Constants_mod4 from "Constants" /* 1082 */;
@@ -298,7 +298,7 @@ let closure_11 = _asyncToGenerator(async function(arg0, value) {
           access_token = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === c3) {
         if (arg0 === 1) {

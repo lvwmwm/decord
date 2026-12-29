@@ -1,23 +1,23 @@
-// Module ID: 17994
-// Function ID: 17995
+// Module ID: 18008
+// Function ID: 18009
 // Name: DisplayNameStylesEditPreview
-// Dependencies: [19, 17, 5399, 8902, 21, 5398, 575, 8910, 2118, 504, 9082, 9074, 1114, 3491, 10668, 17995, 15249, 10136, 10669, 5223, 1189, 9085, 10670, 10671, 5925, 2]
+// Dependencies: [19, 17, 5399, 8902, 21, 5398, 575, 8910, 2118, 504, 9082, 9074, 1114, 3491, 10668, 18009, 15303, 10136, 10669, 5223, 1189, 9085, 10670, 10671, 5926, 2]
 // Exports: default
 
-// Module 17994 (DisplayNameStylesEditPreview)
+// Module 18008 (DisplayNameStylesEditPreview)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import DateUtils from "DateUtils" /* 5223 */;
-import Text_Text from "Text/Text" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import RecentAvatarUtils from "RecentAvatarUtils" /* 9082 */;
 import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 9085 */;
 import useAvatarDecoration from "useAvatarDecoration" /* 10136 */;
 import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 10669 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10670 */;
 import types from "types" /* 10671 */;
-import useMaxDisplayNameLineHeight from "useMaxDisplayNameLineHeight" /* 15249 */;
+import useMaxDisplayNameLineHeight from "useMaxDisplayNameLineHeight" /* 15303 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8902 */;
@@ -94,7 +94,7 @@ function ChatPreview(chatMessage) {
   items3[1] = metroImportDefault(Text_Text.Text, obj10);
   items4 = [metroImportAll(View, obj8), ];
   const obj11 = { variant: "body-md/normal", color: "text-default", style: tmp.chatMessageText, children: chatMessage };
-  const Text = tmp2(5925).Text;
+  const Text = tmp2(5926).Text;
   if (chatMessage == null) {
     const intl = tmp2(1114).intl;
     chatMessage = intl.string(tmp7(3491).h5Cuej);

@@ -1,10 +1,10 @@
-// Module ID: 20585
-// Function ID: 20586
+// Module ID: 20608
+// Function ID: 20609
 // Name: useShouldDisplayCancelConsoleTransfer
 // Dependencies: [32, 19, 2]
 // Exports: default
 
-// Module 20585 (useShouldDisplayCancelConsoleTransfer)
+// Module 20608 (useShouldDisplayCancelConsoleTransfer)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

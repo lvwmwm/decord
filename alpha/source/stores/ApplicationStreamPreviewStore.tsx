@@ -1,14 +1,14 @@
-// Module ID: 12521
-// Function ID: 12522
+// Module ID: 12597
+// Function ID: 12598
 // Name: ApplicationStreamPreviewStore
-// Dependencies: [5983, 12, 5987, 504, 572, 2]
+// Dependencies: [5984, 12, 5988, 504, 572, 2]
 
-// Module 12521 (ApplicationStreamPreviewStore)
+// Module 12597 (ApplicationStreamPreviewStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Constants from "Constants" /* 5983 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;
+import Constants from "Constants" /* 5984 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5988 */;
 import size from "module_2" /* 2 */;
 
 let closure_4, closure_5;

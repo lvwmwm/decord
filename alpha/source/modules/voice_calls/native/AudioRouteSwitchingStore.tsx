@@ -1,16 +1,16 @@
-// Module ID: 20506
-// Function ID: 20507
+// Module ID: 20529
+// Function ID: 20530
 // Name: AudioRouteSwitchingStore
-// Dependencies: [17, 5250, 5594, 5618, 5619, 504, 572, 2]
+// Dependencies: [17, 5250, 5595, 5619, 5620, 504, 572, 2]
 
-// Module 20506 (AudioRouteSwitchingStore)
+// Module 20529 (AudioRouteSwitchingStore)
 import react_native from "react-native" /* 17 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import VoiceCallTypes from "VoiceCallTypes" /* 5619 */;
+import VoiceCallTypes from "VoiceCallTypes" /* 5620 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
-import AudioRouteStore from "AudioRouteStore" /* 5618 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
+import AudioRouteStore from "AudioRouteStore" /* 5619 */;
 import size from "module_2" /* 2 */;
 
 function handleAudioRouteChanged() {

@@ -1,12 +1,12 @@
-// Module ID: 17684
-// Function ID: 17685
+// Module ID: 12196
+// Function ID: 12197
 // Name: PlayableAnalytics
-// Dependencies: [9938, 6278, 6276, 2]
+// Dependencies: [9938, 6279, 6277, 2]
 // Exports: trackPlayableEvent
 
-// Module 17684 (PlayableAnalytics)
-import QuestContent from "QuestContent" /* 6276 */;
-import AdCreativeType from "AdCreativeType" /* 6278 */;
+// Module 12196 (PlayableAnalytics)
+import QuestContent from "QuestContent" /* 6277 */;
+import AdCreativeType from "AdCreativeType" /* 6279 */;
 import AnalyticsActions from "AnalyticsActions" /* 9938 */;
 import size from "module_2" /* 2 */;
 

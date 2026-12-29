@@ -1,10 +1,10 @@
-// Module ID: 17260
-// Function ID: 17261
+// Module ID: 17308
+// Function ID: 17309
 // Name: useShouldShowInitialGoogleWalletBanner
 // Dependencies: [5, 32, 19, 8242, 8216, 504, 1383, 8215, 8247, 1405, 8250, 2]
 // Exports: useShouldShowInitialGoogleWalletBanner
 
-// Module 17260 (useShouldShowInitialGoogleWalletBanner)
+// Module 17308 (useShouldShowInitialGoogleWalletBanner)
 import SafetyHubConstants from "SafetyHubConstants" /* 8216 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

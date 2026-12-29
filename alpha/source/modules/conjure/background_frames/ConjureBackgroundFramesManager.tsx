@@ -1,26 +1,43 @@
-// Module ID: 20719
-// Function ID: 20720
+// Module ID: 20742
+// Function ID: 20743
 // Name: ConjureBackgroundFramesManager
-// Dependencies: [5, 7785, 5581, 16866, 19924, 2128, 2]
+// Dependencies: [5, 5579, 1196, 5580, 7786, 12167, 12178, 2128, 5581, 12161, 2]
 
-// Module 20719 (ConjureBackgroundFramesManager)
+// Module 20742 (ConjureBackgroundFramesManager)
+import FramesConstants from "FramesConstants" /* 5580 */;
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12167 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
+import FramesStore from "FramesStore" /* 5579 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 
-let c3, c4;
+const require = globalThis.__r;
+let c3, map;
 
-function handleFrameLaunchStart() {
+function demoteMainSlotFrame() {
   return obj(...arguments);
 }
-let actions = function _handleFrameLaunchStart() {
-  let obj = _asyncToGenerator(async (arg0, value) => {
-    let c0;
-    let c1;
-    let c2;
+function handleMainFrameBackgroundChange() {
+  const mainFrame = FramesStore.getMainFrame();
+  if (null != mainFrame) {
+    if (mainFrame.intent === FrameIntent.INLINE) {
+      let id;
+      if (frameRunsInBackgroundDefault(mainFrame, UnsyncedUserSettingsStore)) {
+        id = mainFrame.id;
+      } else if (id === mainFrame.id) {
+        demoteMainSlotFrame(mainFrame.id);
+      }
+    }
+  }
+  id = null;
+}
+let obj = function _demoteMainSlotFrame() {
+  let paths;
+  obj = _asyncToGenerator(async (arg0, value) => {
     let closure_0 = arg0;
-    if (c4 === 2) {
-      c4 = 3;
+    if (c3 === 2) {
+      c3 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
     } else if (tmp3 === 3) {
       if (arg0 === 1) {
@@ -33,74 +50,116 @@ let actions = function _handleFrameLaunchStart() {
       }
     } else {
       try {
-        let type;
-        c4 = 2;
-        if (0 === c3) {
+        c3 = 2;
+        if (0 === c2) {
           if (arg0 === 1) {
-            c4 = 3;
+            c3 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c4 = 3;
+            c3 = 3;
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            let closure_2 = tmp4;
             let closure_1 = tmp;
-            c0 = undefined;
-            c1 = undefined;
-            type = undefined;
-            ({ applicationId: c0, frameId: c1, surface: c2 } = closure_0);
+            c2 = 1;
             c3 = 1;
-            c4 = 1;
-            return { value: "formatToPlainString", done: null };
+            const obj4 = { value: require("asyncRequire")(paths[6], paths.paths), done: false };
+            return obj4;
           }
+        } else if (arg0 === 1) {
+          c3 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c3 = 3;
+          obj = { value, done: true };
+          return obj;
         } else {
-          if (1 === c3) {
-            if (arg0 === 1) {
-              c4 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c4 = 3;
-              const obj4 = { value, done: true };
-              return obj4;
-            } else {
-              const tmp14 = type.type !== closure_130_0(closure_130_2[2]).EmbeddedSurfaceType.MAIN || closure_130_1(closure_130_2[3])(type);
-              if (!tmp14) {
-                c3 = 2;
-                c4 = 1;
-                const obj5 = { value: closure_130_0(closure_130_2[5])(closure_130_2[4], closure_130_2.paths), done: false };
-                return obj5;
-              }
-            }
-          } else if (arg0 === 1) {
-            c4 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c4 = 3;
-            const obj = { value, done: true };
-            return obj;
-          } else {
-            const result = value.closeBackgroundedConjureAppFrames(c0, c1);
-          }
-          c4 = 3;
+          const result = value.demoteStoppedMainSlotConjureFrame(closure_0);
+          c3 = 3;
           return { value: "JSON", done: null };
         }
-      } catch (tmp21) {
-        c4 = 3;
-        throw tmp21;
+      } catch (tmp11) {
+        c3 = 3;
+        throw tmp11;
       }
     }
   });
   return obj(...arguments);
 };
+function handleFrameLaunchStart() {
+  return obj(...arguments);
+}
+obj = function _handleFrameLaunchStart() {
+  obj = _asyncToGenerator(async (arg0, value) => {
+    let c0;
+    let c1;
+    let c2;
+    let closure_1;
+    let closure_0 = arg0;
+    if (1 === c3) {
+      if (arg0 === 1) {
+        let c4 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c4 = 3;
+        const obj4 = { value, done: true };
+        return obj4;
+      } else {
+        const tmp14 = type.type !== closure_130_0(closure_130_2[8]).EmbeddedSurfaceType.MAIN || closure_130_1(closure_130_2[9])(type);
+        if (!tmp14) {
+          c3 = 2;
+          c4 = 1;
+          const obj5 = { value: closure_130_0(closure_130_2[7])(closure_130_2[6], closure_130_2.paths), done: false };
+          return obj5;
+        }
+      }
+    } else if (arg0 === 1) {
+      c4 = 3;
+      throw value;
+    } else if (arg0 === 2) {
+      c4 = 3;
+      obj = { value, done: true };
+      return obj;
+    } else {
+      const result = value.closeBackgroundedConjureAppFrames(c0, c1);
+    }
+    await "JSON";
+    ({ applicationId: c0, frameId: c1, surface: c2 } = closure_0);
+    return "formatToPlainString";
+  });
+  return obj(...arguments);
+};
+const FrameIntent = FramesConstants.FrameIntent;
+let c7 = null;
 class ConjureBackgroundFramesManager extends AutomaticLifecycleManager {
   constructor() {
     const applyArgumentsResult = HermesBuiltin.applyArguments(this, new.target);
-    actions = { FRAME_LAUNCH_START: handleFrameLaunchStart };
-    applyArgumentsResult.actions = actions;
+    obj = { FRAME_LAUNCH_START: handleFrameLaunchStart };
+    applyArgumentsResult.actions = obj;
+    map = new Map();
+    const result = map.set(FramesStore, handleMainFrameBackgroundChange);
+    applyArgumentsResult.stores = result.set(UnsyncedUserSettingsStore, handleMainFrameBackgroundChange);
     return applyArgumentsResult;
   }
+  _initialize() {
+    const mainFrame = FramesStore.getMainFrame();
+    if (null != mainFrame) {
+      if (mainFrame.intent === FrameIntent.INLINE) {
+        let id;
+        if (frameRunsInBackgroundDefault(mainFrame, UnsyncedUserSettingsStore)) {
+          id = mainFrame.id;
+        } else if (id === mainFrame.id) {
+          demoteMainSlotFrame(mainFrame.id);
+        }
+      }
+    }
+    id = null;
+  }
+  _terminate() {
+    c7 = null;
+  }
 }
+const prototype = ConjureBackgroundFramesManager.prototype;
 const conjureBackgroundFramesManager = new ConjureBackgroundFramesManager();
 let result = size.fileFinishedImporting("modules/conjure/background_frames/ConjureBackgroundFramesManager.tsx");
 

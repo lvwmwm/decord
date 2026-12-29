@@ -1,23 +1,23 @@
-// Module ID: 20634
-// Function ID: 20635
+// Module ID: 20657
+// Function ID: 20658
 // Name: StreamVolumeMovedNotice
-// Dependencies: [32, 19, 5986, 502, 16321, 12117, 5245, 21, 12118, 504, 9917, 5234, 5987, 7113, 1114, 7022, 2]
+// Dependencies: [32, 19, 5987, 502, 16371, 12116, 5245, 21, 12117, 504, 9917, 5234, 5988, 7114, 1114, 7023, 2]
 // Exports: default
 
-// Module 20634 (StreamVolumeMovedNotice)
+// Module 20657 (StreamVolumeMovedNotice)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl4 from "intl" /* 1114 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5988 */;
 import useSelectedDismissibleContent2 from "useSelectedDismissibleContent" /* 9917 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12117 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12118 */;
-import StreamVolumeMovedStore from "StreamVolumeMovedStore" /* 16321 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12116 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12117 */;
+import StreamVolumeMovedStore from "StreamVolumeMovedStore" /* 16371 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -67,7 +67,7 @@ export default function StreamVolumeMovedNotice() {
     if (tmp7 === dismissible_content.DismissibleContent.VOICE_PANEL_STREAM_VOLUME_MOVED_NOTICE) {
       const tmp3Result = StreamKeyUtils;
       _slicedToArray = tmp3Result.encodeStreamKey(stateFromStores);
-      const TableRowGroup = tmp3(7113).TableRowGroup;
+      const TableRowGroup = tmp3(7114).TableRowGroup;
       const intl = tmp3(1114).intl;
       ({
         label: intl2.string(intl4.t["49qRvZ"]),
@@ -81,10 +81,10 @@ export default function StreamVolumeMovedNotice() {
               require(obj);
             }
       });
-      const TableRow = tmp3(7022).TableRow;
+      const TableRow = tmp3(7023).TableRow;
       intl2 = tmp3(1114).intl;
       ({ text: intl3.string(intl4.t.YuNoIm) });
-      const TrailingText = tmp3(7022).TableRow.TrailingText;
+      const TrailingText = tmp3(7023).TableRow.TrailingText;
       intl3 = tmp3(1114).intl;
       return <TableRowGroup title={intl.string(intl4.t.pEAl4b)} hasIcons={false}>{null}</TableRowGroup>;
     }

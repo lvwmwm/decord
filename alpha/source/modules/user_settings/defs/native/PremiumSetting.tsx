@@ -1,20 +1,20 @@
-// Module ID: 17510
-// Function ID: 17511
+// Module ID: 17558
+// Function ID: 17559
 // Name: PremiumSetting
-// Dependencies: [19, 1392, 2188, 1071, 21, 2183, 1114, 10459, 10488, 17511, 12315, 8919, 17514, 2]
+// Dependencies: [19, 1392, 2188, 1071, 21, 2183, 1114, 10459, 10488, 17559, 12393, 8919, 17562, 2]
 
-// Module 17510 (PremiumSetting)
+// Module 17558 (PremiumSetting)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
 import NitroWheelIcon from "NitroWheelIcon" /* 8919 */;
 import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 10459 */;
-import PremiumTabBadgeDefault from "PremiumTabBadge" /* 17511 */;
+import PremiumTabBadgeDefault from "PremiumTabBadge" /* 17559 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
-import SettingBuilders from "SettingBuilders" /* 12315 */;
+import SettingBuilders from "SettingBuilders" /* 12393 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

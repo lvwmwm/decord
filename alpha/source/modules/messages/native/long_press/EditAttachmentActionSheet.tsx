@@ -1,19 +1,19 @@
-// Module ID: 12580
-// Function ID: 12581
+// Module ID: 12656
+// Function ID: 12657
 // Name: EditAttachmentActionSheet
-// Dependencies: [5, 32, 19, 6333, 5403, 1071, 11956, 21, 8912, 9113, 1410, 1114, 5407, 6228, 7876, 7817, 5924, 575, 5925, 7620, 7021, 5939, 2]
+// Dependencies: [5, 32, 19, 6334, 5403, 1071, 11955, 21, 8912, 9113, 1410, 1114, 5407, 6229, 7877, 7818, 5925, 575, 5926, 7621, 7022, 5940, 2]
 // Exports: default
 
-// Module 12580 (EditAttachmentActionSheet)
+// Module 12656 (EditAttachmentActionSheet)
 import Constants from "Constants" /* 1071 */;
 import MessageConstants from "MessageConstants" /* 5403 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import react2 from "react" /* 8912 */;
-import AttachmentConstants from "AttachmentConstants" /* 11956 */;
+import AttachmentConstants from "AttachmentConstants" /* 11955 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MessageStore from "MessageStore" /* 6333 */;
+import MessageStore from "MessageStore" /* 6334 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -24,13 +24,13 @@ let tmp;
 let unpackModuleId;
 const intl7 = tmp(1114);
 const FlagUtils = tmp(1410);
-const Stack_Stack = tmp(5924);
-const Text_Text = tmp(5925);
-const components_Button_Button = tmp(5939);
-const TableCheckboxRow2 = tmp(7021);
-const TextArea2 = tmp(7620);
-const BottomSheetTitleHeader = tmp(7817);
-const ActionSheet2 = tmp(7876);
+const Stack_Stack = tmp(5925);
+const Text_Text = tmp(5926);
+const components_Button_Button = tmp(5940);
+const TableCheckboxRow2 = tmp(7022);
+const TextArea2 = tmp(7621);
+const BottomSheetTitleHeader = tmp(7818);
+const ActionSheet2 = tmp(7877);
 let closure_7 = MessageConstants.LEGACY_SPOILER_ATTACHMENT_PREFIX;
 const MessageAttachmentFlags = Constants.MessageAttachmentFlags;
 let closure_9 = AttachmentConstants.MAX_ATTACHMENT_DESCRIPTION_LENGTH;

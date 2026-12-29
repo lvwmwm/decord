@@ -1,18 +1,18 @@
-// Module ID: 18221
-// Function ID: 18222
+// Module ID: 18235
+// Function ID: 18236
 // Name: CacheActionsDiskUsageSection
-// Dependencies: [5, 32, 19, 21, 5398, 575, 18222, 5277, 5407, 1114, 5924, 5925, 6084, 1383, 7024, 18224, 2]
+// Dependencies: [5, 32, 19, 21, 5398, 575, 18236, 5277, 5407, 1114, 5925, 5926, 6085, 1383, 7025, 18238, 2]
 // Exports: default, useDiskUsageMeasurement
 
-// Module 18221 (CacheActionsDiskUsageSection)
+// Module 18235 (CacheActionsDiskUsageSection)
 import nativeDefault from "native" /* 575 */;
 import intl24 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import FileSizeUtils from "FileSizeUtils" /* 6084 */;
-import Card_Card from "Card/Card" /* 7024 */;
-import CacheActionsStorageDiagnosticsDefault from "CacheActionsStorageDiagnostics" /* 18224 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import FileSizeUtils from "FileSizeUtils" /* 6085 */;
+import Card_Card from "Card/Card" /* 7025 */;
+import CacheActionsStorageDiagnosticsDefault from "CacheActionsStorageDiagnostics" /* 18238 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -44,7 +44,7 @@ function SizeRow(label) {
   const obj2 = { variant: "body-sm/normal", color: "text-subtle", style: indented ? iter.nestedLabel : iter.label, children: label };
   items[0] = metroRequire(Text_Text.Text, obj2);
   const obj3 = { variant: "body-sm/semibold", tabularNumbers: true, style: iter.value, children: formatKbSizeResult };
-  const Text = tmp2(5925).Text;
+  const Text = tmp2(5926).Text;
   const tmp = metroImportDefault;
   if (null != bytes) {
     const tmp2Result = FileSizeUtils;
@@ -211,7 +211,7 @@ export default function CacheActionsDiskUsageSection(state) {
   const Card = Card_Card.Card;
   if (tmp4Result) {
     const obj2 = { variant: "body-sm/normal", children: intl2.string(intl24.t.Ynmbie) };
-    const Text = tmp2(5925).Text;
+    const Text = tmp2(5926).Text;
     intl2 = tmp2(1114).intl;
     tmp4Result = tmp4(Text, obj2);
   }
@@ -219,7 +219,7 @@ export default function CacheActionsDiskUsageSection(state) {
   let tmp4Result3 = "error" === state.status;
   if (tmp4Result3) {
     const obj3 = { variant: "body-sm/normal", color: "text-feedback-critical", children: intl3.string(intl24.t["hj/3qI"]) };
-    const Text2 = tmp2(5925).Text;
+    const Text2 = tmp2(5926).Text;
     intl3 = tmp2(1114).intl;
     tmp4Result3 = tmp4(Text2, obj3);
   }

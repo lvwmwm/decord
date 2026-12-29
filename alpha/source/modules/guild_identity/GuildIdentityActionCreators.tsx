@@ -1,7 +1,7 @@
 // Module ID: 10647
 // Function ID: 10648
 // Name: GuildIdentityActionCreators
-// Dependencies: [5, 1071, 572, 1289, 6779, 7522, 2]
+// Dependencies: [5, 1071, 572, 1289, 6780, 7523, 2]
 // Exports: clearErrors, initGuildIdentitySettings, resetAllPending, resetPendingMemberChanges, resetPendingProfileChanges, saveGuildIdentityChanges, setCurrentGuild
 
 // Module 10647 (GuildIdentityActionCreators)
@@ -69,7 +69,7 @@ let obj = function _saveGuildIdentityChanges() {
               body = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {

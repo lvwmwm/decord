@@ -1,99 +1,148 @@
 // Module ID: 20666
 // Function ID: 20667
-// Dependencies: [19, 17, 21, 8226]
-// Exports: default
+// Dependencies: [109, 41, 42, 93, 95, 98, 19, 17, 21, 20665, 10971]
 
 // Module 20666
 import Fragment from "Fragment" /* 21 */;
-import react_mod from "react" /* 19 */;
+import _modDef10971 from "module_10971" /* 10971 */;
+import _modDef20665 from "module_20665" /* 20665 */;
+import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
+import _classCallCheck from "_classCallCheck" /* 41 */;
+import _createClass from "_createClass" /* 42 */;
+import c3 from "_possibleConstructorReturn" /* 93 */;
+import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
+import _inherits from "_inherits" /* 98 */;
+import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 
-let StyleSheet;
-let c2;
-let c3;
-let closure_4;
-let hasOwnProperty;
-let metroRequire;
-let react = react_mod;
-({ useMemo: c2, useCallback: c3 } = react);
-react = react_mod;
-({ Linking: closure_4, StyleSheet, View: hasOwnProperty, ActivityIndicator: metroRequire } = react_native);
-const jsx = Fragment.jsx;
-const injectedJavaScript = "(" + String(() => {
-  function patchedPostMessage(arg0, arg1, arg2) {
-    postMessage(arg0, arg1, arg2);
-  }
-  patchedPostMessage.toString = () => {
-    const str = String(Object.hasOwnProperty);
-    return str.replace("hasOwnProperty", "postMessage");
-  };
-  window.ReactNativeWebView.postMessage = patchedPostMessage;
-}) + ")();";
-const styles = StyleSheet.create({ loadingOverlay: { bottom: 0, justifyContent: "center", left: 0, position: "absolute", right: 0, top: 0 } });
+function _isNativeReflectConstruct() {
+  try {
+    const _Boolean = Boolean;
+    const _Reflect = Reflect;
+    const _Boolean2 = Boolean;
+    closure_0 = !valueOf.call(Reflect.construct(Boolean, [], () => {
 
-export default function _default(siteKey) {
-  let cancelButtonText;
-  let languageCode;
-  let loadingIndicatorColor;
-  let loadingOverlay;
-  let onMessage;
-  let showLoading;
-  let style;
-  let tmp2;
-  let url;
-  siteKey = siteKey.siteKey;
-  ({ languageCode, cancelButtonText, loadingIndicatorColor } = siteKey);
-  const backgroundColor = siteKey.backgroundColor;
-  let theme = siteKey.theme;
-  let rqdata = siteKey.rqdata;
-  let text2;
-  let str = siteKey;
-  ({ onMessage, style, url, showLoading } = siteKey);
-  if (!siteKey) {
-    str = "missing-sitekey";
+    }));
+    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
+      return closure_0;
+    };
+    return _isNativeReflectConstruct();
+  } catch (err) {
   }
-  const text = `https://hcaptcha.com/1/api.js?render=explicit&onload=onloadCallback${"&host=" + str + ".react-native.hcaptcha.com"}`;
-  let text1 = text;
-  if (languageCode) {
-    text1 = `https://hcaptcha.com/1/api.js?render=explicit&onload=onloadCallback${"&host=" + str + ".react-native.hcaptcha.com"}${"&hl=" + languageCode}`;
-  }
-  text2 = text1;
-  if (typeof theme === "object") {
-    text2 = `${tmp2}&custom=true`;
-  }
-  let tmp5 = theme;
-  const tmp4 = theme && typeof theme === "string";
-  if (tmp4) {
-    const _HermesInternal = HermesInternal;
-    const combined = "\"" + theme + "\"";
-    theme = combined;
-    tmp5 = combined;
-  }
-  const tmp7 = rqdata && typeof rqdata === "string";
-  if (tmp7) {
-    const _HermesInternal2 = HermesInternal;
-    rqdata = "\"" + rqdata + "\"";
-  }
-  let items = [siteKey, backgroundColor, tmp5];
-  const items1 = [loadingIndicatorColor];
-  const items2 = [{ backgroundColor: "transparent", width: "100%" }, style];
-  const tmp8 = backgroundColor(() => {
-    const tmp2 = siteKey || "";
-    return "<!DOCTYPE html>\n      <html>\n      <head>\n        <meta charset=\"UTF-8\">\n        <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n        <meta http-equiv=\"X-UA-Compatible\" content=\"ie=edge\">\n        <script src=\"" + text2 + "\" async defer></script>\n        <script type=\"text/javascript\">\n          var onloadCallback = function() {\n            try {\n              console.log(\"challenge onload starting\");\n              hcaptcha.render(\"submit\", getRenderConfig(\"" + tmp2 + "\", " + theme + "));\n              // have loaded by this point; render is sync.\n              console.log(\"challenge render complete\");\n            } catch (e) {\n              console.log(\"challenge failed to render\");\n              window.ReactNativeWebView.postMessage(\"error\");\n            }\n            try {\n              console.log(\"showing challenge\");\n              hcaptcha.execute(getExecuteOpts());\n            } catch (e) {\n              console.log(\"failed to show challenge\");\n              window.ReactNativeWebView.postMessage(\"error\");\n            }\n          };\n          var onDataCallback = function(response) {\n            window.ReactNativeWebView.postMessage(response);\n          };\n          var onCancel = function() {\n            window.ReactNativeWebView.postMessage(\"cancel\");\n          };\n          var onOpen = function() {\n            // NOTE: disabled for simplicity.\n            // window.ReactNativeWebView.postMessage(\"open\");\n            console.log(\"challenge opened\");\n          };\n          var onDataExpiredCallback = function(error) { window.ReactNativeWebView.postMessage(\"expired\"); };\n          var onChalExpiredCallback = function(error) { window.ReactNativeWebView.postMessage(\"cancel\"); };\n          var onDataErrorCallback = function(error) {\n            console.log(\"challenge error callback fired\");\n            window.ReactNativeWebView.postMessage(\"error\");\n          };\n          const getRenderConfig = function(siteKey, theme) {\n            var config = {\n              sitekey: siteKey,\n              size: \"invisible\",\n              callback: onDataCallback,\n              \"close-callback\": onCancel,\n              \"open-callback\": onOpen,\n              \"expired-callback\": onDataExpiredCallback,\n              \"chalexpired-callback\": onChalExpiredCallback,\n              \"error-callback\": onDataErrorCallback\n            };\n            if (theme) {\n              config.theme = theme;\n            }\n            return config;\n          };\n          const getExecuteOpts = function() {\n            var opts;\n            const rqdata = " + rqdata + ";\n            if (rqdata) {\n              opts = {\"rqdata\": rqdata};\n            }\n            return opts;\n          };\n        </script>\n      </head>\n      <body style=\"background-color: " + backgroundColor + ";\">\n        <div id=\"submit\"></div>\n      </body>\n      </html>";
-  }, items);
-  const obj2 = { html: tmp8, baseUrl: "" + url };
-  const tmp9 = theme(() => {
-    const items = [loadingOverlay.loadingOverlay];
-    return <hasOwnProperty style={items}>{null}</hasOwnProperty>;
-  }, items1);
-  siteKey(loadingIndicatorColor[3]);
-  return <tmp10 originWhitelist={["*"]} onShouldStartLoadWithRequest={function onShouldStartLoadWithRequest(url) {
-    url = url.url;
-    let flag = "https://www.hcaptcha.com" !== url.slice(0, 24);
-    if (!flag) {
-      rqdata.openURL(url.url);
-      flag = false;
+}
+let closure_0 = ["fill", "prefill"];
+const Animated = react_native.Animated;
+const Easing = react_native.Easing;
+const jsx = Fragment.jsx;
+const module_20665 = Animated.createAnimatedComponent(_modDef20665);
+class AnimatedCircularProgress {
+  constructor(prefill) {
+    let constructResult;
+    let value;
+    const self = this;
+    closure_0 = prefill;
+    _classCallCheck(this, AnimatedCircularProgress);
+    const items = [prefill];
+    const obj = _getPrototypeOf(AnimatedCircularProgress);
+    const tmp2 = _getPrototypeOf;
+    const tmp3 = c3;
+    if (_isNativeReflectConstruct()) {
+      const _Reflect = Reflect;
+      constructResult = Reflect.construct(obj, items, tmp2(self).constructor);
+    } else {
+      constructResult = obj.apply(self, items);
     }
-    return flag;
-  }} mixedContentMode="always" onMessage={onMessage} javaScriptEnabled injectedJavaScript={injectedJavaScript} automaticallyAdjustContentInsets style={items2} source={obj2} renderLoading={tmp9} startInLoadingState={showLoading} />;
+    const tmp3Result = tmp3(self, constructResult);
+    const obj2 = { fillAnimation: value };
+    value = new Animated.Value(prefill.prefill);
+    tmp3Result.state = obj2;
+    if (prefill.onFillChange) {
+      const fillAnimation = tmp3Result.state.fillAnimation;
+      fillAnimation.addListener((value) => closure_0.onFillChange(value.value));
+    }
+    return tmp3Result;
+  }
+}
+_inherits(AnimatedCircularProgress, react.PureComponent);
+const entry = {
+  key: "componentDidMount",
+  value: function componentDidMount() {
+    this.animate();
+  }
 };
+let items = [
+  entry,
+  {
+    key: "componentDidUpdate",
+    value: function componentDidUpdate(arg0) {
+      const self = this;
+      if (arg0.fill !== this.props.fill) {
+        self.animate();
+      }
+    }
+  },
+  {
+    key: "reAnimate",
+    value: function reAnimate(arg0, fill, arg2, easing) {
+      let value;
+      const self = this;
+      let closure_1 = fill;
+      let closure_2 = arg2;
+      closure_0 = easing;
+      const setState = this.setState;
+      const obj = { fillAnimation: value };
+      value = new Animated.Value(arg0);
+      setState(obj, () => self.animate(closure_1, closure_2, closure_0));
+    }
+  },
+  {
+    key: "animate",
+    value: function animate(arg0, arg1, arg2) {
+      const self = this;
+      let fill = arg0;
+      if (arg0 < 0) {
+        fill = self.props.fill;
+      }
+      const obj = { useNativeDriver: self.props.useNativeDriver, toValue: fill, easing: arg2 || self.props.easing, duration: arg1 || self.props.duration, delay: self.props.delay };
+      const timingResult = Animated.timing(self.state.fillAnimation, obj);
+      timingResult.start(self.props.onAnimationComplete);
+      return timingResult;
+    }
+  },
+  {
+    key: "animateColor",
+    value: function animateColor() {
+      let items;
+      let tintColor;
+      const self = this;
+      if (this.props.tintColorSecondary) {
+        const fillAnimation = self.state.fillAnimation;
+        const obj = { inputRange: [0, 100], outputRange: items };
+        items = [self.props.tintColor, self.props.tintColorSecondary];
+        tintColor = fillAnimation.interpolate(obj);
+      } else {
+        tintColor = self.props.tintColor;
+      }
+      return tintColor;
+    }
+  },
+  {
+    key: "render",
+    value: function render() {
+      let fill;
+      let prefill;
+      const props = this.props;
+      ({ fill, prefill } = props);
+      const merged = Object.assign(_objectWithoutProperties(props, closure_0));
+      return <module_20665 fill={this.state.fillAnimation} tintColor={this.animateColor()} />;
+    }
+  }
+];
+const importDefaultResultResult = _createClass(AnimatedCircularProgress, items);
+let obj = { prefill: _modDef10971.number, duration: _modDef10971.number, easing: _modDef10971.func, onAnimationComplete: _modDef10971.func, useNativeDriver: _modDef10971.bool, delay: _modDef10971.number };
+let merged = Object.assign(_modDef20665.propTypes);
+importDefaultResultResult.propTypes = obj;
+let obj2 = { duration: 500, easing: Easing.out(Easing.ease), prefill: 0, useNativeDriver: false, delay: 0 };
+importDefaultResultResult.defaultProps = obj2;
+
+export default importDefaultResultResult;

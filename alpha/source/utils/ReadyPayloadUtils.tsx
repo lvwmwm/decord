@@ -1,10 +1,10 @@
-// Module ID: 16075
-// Function ID: 16076
+// Module ID: 16127
+// Function ID: 16128
 // Name: ReadyPayloadUtils
 // Dependencies: [5253, 5277, 10010, 10014, 5298, 10015, 5294, 12, 38, 2]
 // Exports: hydrateInitialGuild, hydrateReadyPayloadPrioritized, hydrateReadySupplementalPayload, preloadReadyPayloadData
 
-// Module 16075 (ReadyPayloadUtils)
+// Module 16127 (ReadyPayloadUtils)
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5277 */;
 import isCacheEnabled from "isCacheEnabled" /* 10010 */;

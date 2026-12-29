@@ -1,9 +1,9 @@
-// Module ID: 6343
-// Function ID: 6344
+// Module ID: 6344
+// Function ID: 6345
 // Name: interactions/InteractionTypes
 // Dependencies: [2]
 
-// Module 6343 (interactions/InteractionTypes)
+// Module 6344 (interactions/InteractionTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/interactions/InteractionTypes.tsx");

@@ -1,24 +1,24 @@
-// Module ID: 19616
-// Function ID: 19617
+// Module ID: 19650
+// Function ID: 19651
 // Name: ConjureEditorReplyPreview
-// Dependencies: [32, 19, 17, 7978, 21, 671, 575, 5398, 11180, 7979, 19617, 1662, 1114, 4499, 5952, 5925, 8279, 504, 7992, 5405, 2]
+// Dependencies: [32, 19, 17, 7979, 21, 671, 575, 5398, 11180, 7980, 19651, 1662, 1114, 4499, 5953, 5926, 8279, 504, 7993, 5405, 2]
 // Exports: default
 
-// Module 19616 (ConjureEditorReplyPreview)
+// Module 19650 (ConjureEditorReplyPreview)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import shared from "shared" /* 5405 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import conjureChatTurns from "conjureChatTurns" /* 7979 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import LinearGradientDefault from "LinearGradient" /* 5953 */;
+import conjureChatTurns from "conjureChatTurns" /* 7980 */;
 import inlineStyles from "inlineStyles" /* 8279 */;
 import conjureFileMentions from "conjureFileMentions" /* 11180 */;
-import conjureMentions from "conjureMentions" /* 19617 */;
+import conjureMentions from "conjureMentions" /* 19651 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ConjureChatStore from "ConjureChatStore" /* 7978 */;
+import ConjureChatStore from "ConjureChatStore" /* 7979 */;
 import Fragment from "Fragment" /* 21 */;
 import module_671_mod from "module_671" /* 671 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -229,7 +229,7 @@ export default function ConjureEditorReplyPreview(projectId) {
       items4[5] = stateFromStores1;
       memo = obj5.useMemo(() => {
         let str10;
-        const f121395 = (role) => "user" === role.role;
+        const f121671 = (role) => "user" === role.role;
         const tmp = hidden;
         if (tmp) {
           items = [];
@@ -246,7 +246,7 @@ export default function ConjureEditorReplyPreview(projectId) {
             } else {
               found = items1;
               if (isConjureProjectUnread) {
-                const substr1 = arr.slice(arr.findLastIndex(f121395) + 1);
+                const substr1 = arr.slice(arr.findLastIndex(f121671) + 1);
                 let found1 = substr1.filter(isReadableAssistantMessage);
                 const tmp9 = isReadableAssistantMessage;
                 if (found1.length <= 0) {
@@ -266,7 +266,7 @@ export default function ConjureEditorReplyPreview(projectId) {
           } else {
             found = items1;
             if (isConjureProjectUnread) {
-              const substr2 = arr.slice(arr.findLastIndex(f121395) + 1);
+              const substr2 = arr.slice(arr.findLastIndex(f121671) + 1);
               let found2 = substr2.filter(isReadableAssistantMessage);
               const tmp6 = isReadableAssistantMessage;
               if (found2.length <= 0) {

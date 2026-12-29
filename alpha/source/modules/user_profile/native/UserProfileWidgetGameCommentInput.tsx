@@ -1,10 +1,10 @@
-// Module ID: 15429
-// Function ID: 15430
+// Module ID: 15483
+// Function ID: 15484
 // Name: UserProfileWidgetGameCommentInput
-// Dependencies: [32, 19, 502, 8982, 21, 9097, 15430, 7620, 11033, 1114, 7000, 2]
+// Dependencies: [32, 19, 502, 8982, 21, 9097, 15484, 7621, 11033, 1114, 7001, 2]
 // Exports: default
 
-// Module 15429 (UserProfileWidgetGameCommentInput)
+// Module 15483 (UserProfileWidgetGameCommentInput)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 8982 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9097 */;

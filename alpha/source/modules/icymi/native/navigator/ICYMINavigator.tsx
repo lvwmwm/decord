@@ -1,10 +1,10 @@
-// Module ID: 19365
-// Function ID: 19366
+// Module ID: 19388
+// Function ID: 19389
 // Name: ICYMINavigator
-// Dependencies: [21, 10893, 7534, 19366, 19317, 2]
+// Dependencies: [21, 10893, 7535, 19389, 19340, 2]
 // Exports: default
 
-// Module 19365 (ICYMINavigator)
+// Module 19388 (ICYMINavigator)
 import Fragment from "Fragment" /* 21 */;
 import NativeStackView from "NativeStackView" /* 10893 */;
 import size from "module_2" /* 2 */;

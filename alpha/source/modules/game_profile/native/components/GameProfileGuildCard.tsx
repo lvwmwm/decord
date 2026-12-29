@@ -1,7 +1,7 @@
 // Module ID: 9714
 // Function ID: 9715
 // Name: GameProfileGuildCard
-// Dependencies: [19, 17, 21, 575, 5398, 7491, 9709, 6873, 5925, 9591, 1189, 1114, 5939, 2]
+// Dependencies: [19, 17, 21, 575, 5398, 7492, 9709, 6874, 5926, 9591, 1189, 1114, 5940, 2]
 // Exports: GameProfileGuildCardSkeleton, default
 
 // Module 9714 (GameProfileGuildCard)
@@ -9,10 +9,10 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import components_Button_Button from "components/Button/Button" /* 5939 */;
-import GuildIcon from "GuildIcon" /* 6873 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7491 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import components_Button_Button from "components/Button/Button" /* 5940 */;
+import GuildIcon from "GuildIcon" /* 6874 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7492 */;
 import GuildBadgeV2Default from "GuildBadgeV2" /* 9591 */;
 import GameProfileSkeleton from "GameProfileSkeleton" /* 9709 */;
 import react from "react" /* 19 */;
@@ -125,7 +125,7 @@ export default function GameProfileGuildCard(arg0) {
     const obj15 = { style: tmp.onlineEllipse };
     items4 = [React3(View, obj15), ];
     const obj16 = { variant: "body-xs/normal", color: "text-default", children: intl.formatToPlainString(intl3.t["LC+S+m"], obj17) };
-    const Text = tmp7(5925).Text;
+    const Text = tmp7(5926).Text;
     intl = tmp7(1114).intl;
     obj17 = { membersOnline: presenceCount };
     items4[1] = React3(Text, obj16);
@@ -138,7 +138,7 @@ export default function GameProfileGuildCard(arg0) {
     const obj19 = { style: tmp.membersEllipse };
     items6 = [React3(View, obj19), ];
     const obj20 = { variant: "body-xs/normal", color: "text-default", children: intl2.formatToPlainString(intl3.t.zRl6XR, obj39) };
-    const Text2 = tmp7(5925).Text;
+    const Text2 = tmp7(5926).Text;
     intl2 = tmp7(1114).intl;
     obj39 = { count: memberCount };
     items6[1] = React3(Text2, obj20);

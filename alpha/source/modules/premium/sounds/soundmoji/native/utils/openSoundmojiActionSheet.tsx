@@ -1,12 +1,12 @@
-// Module ID: 13106
-// Function ID: 13107
+// Module ID: 13178
+// Function ID: 13179
 // Name: openSoundmojiActionSheet
-// Dependencies: [6908, 5834, 13107, 2128, 2]
+// Dependencies: [6909, 5835, 13179, 2128, 2]
 // Exports: default
 
-// Module 13106 (openSoundmojiActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import SoundmojiRenderingExperiment from "SoundmojiRenderingExperiment" /* 6908 */;
+// Module 13178 (openSoundmojiActionSheet)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import SoundmojiRenderingExperiment from "SoundmojiRenderingExperiment" /* 6909 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
@@ -18,6 +18,6 @@ export default function openSoundmojiActionSheet(arg0) {
   const tmp2 = dependencyMap;
   if (obj.getSoundmojiRenderingExperiment({ location: "openSoundmojiActionSheet" })) {
     const obj2 = ActionSheetActionCreatorsDefault;
-    obj2.openLazy(asyncRequire(13107, tmp2.paths), "soundmoji_actionsheet_key", arg0);
+    obj2.openLazy(asyncRequire(13179, tmp2.paths), "soundmoji_actionsheet_key", arg0);
   }
 };

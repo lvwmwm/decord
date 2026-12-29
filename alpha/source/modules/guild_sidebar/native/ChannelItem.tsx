@@ -1,23 +1,23 @@
-// Module ID: 18871
-// Function ID: 18872
+// Module ID: 18885
+// Function ID: 18886
 // Name: ChannelItem
-// Dependencies: [109, 19, 17, 5786, 5340, 1392, 1071, 5256, 6266, 21, 5398, 575, 6268, 13802, 1419, 6121, 18872, 6965, 6920, 504, 1189, 6903, 18873, 6022, 1100, 2]
+// Dependencies: [109, 19, 17, 5787, 5340, 1392, 1071, 5256, 6267, 21, 5398, 575, 6269, 13870, 1419, 6122, 18886, 6966, 6921, 504, 1189, 6904, 18887, 6023, 1100, 2]
 
-// Module 18871 (ChannelItem)
+// Module 18885 (ChannelItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
-import ReadStateConstants from "ReadStateConstants" /* 6266 */;
-import LegacyTokens from "LegacyTokens" /* 6268 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
-import BookCheckIcon2 from "BookCheckIcon" /* 6965 */;
-import BaseChannelItem from "BaseChannelItem" /* 13802 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18872 */;
+import ReadStateConstants from "ReadStateConstants" /* 6267 */;
+import LegacyTokens from "LegacyTokens" /* 6269 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6921 */;
+import BookCheckIcon2 from "BookCheckIcon" /* 6966 */;
+import BaseChannelItem from "BaseChannelItem" /* 13870 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18886 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
@@ -94,7 +94,7 @@ function ChannelIcon(arg0) {
       const tmp5 = importDefault;
       if (null != channelIconSource) {
         const obj5 = { style: tmp.groupDmAvatar, source: channelIconSource };
-        return map1(tmp5(6121), obj5);
+        return map1(tmp5(6122), obj5);
       }
     }
     if (tmp2) {
@@ -113,7 +113,7 @@ function ChannelIcon(arg0) {
     }
     const obj8 = { mode: tmp3, source: tmp13, isChannelLive, style: channelIconLive };
     channelIconLive = undefined;
-    const BaseChannelIcon = tmp10(13802).BaseChannelIcon;
+    const BaseChannelIcon = tmp10(13870).BaseChannelIcon;
     const tmp17 = map1;
     if (isChannelLive) {
       channelIconLive = tmp.channelIconLive;

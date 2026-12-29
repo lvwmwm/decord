@@ -1,7 +1,7 @@
 // Module ID: 8131
 // Function ID: 8132
 // Name: PlayStationLinkLanding
-// Dependencies: [19, 8130, 1071, 21, 5398, 1114, 6991, 8101, 1509, 2198, 8132, 8104, 2]
+// Dependencies: [19, 8130, 1071, 21, 5398, 1114, 6992, 8101, 1509, 2198, 8132, 8104, 2]
 // Exports: PlayStationLinkLanding
 
 // Module 8131 (PlayStationLinkLanding)

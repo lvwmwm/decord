@@ -1,15 +1,15 @@
-// Module ID: 12938
-// Function ID: 12939
+// Module ID: 13010
+// Function ID: 13011
 // Name: AddMediaToOriginalForumPostActionSheet
-// Dependencies: [32, 5, 19, 17, 5250, 8452, 5262, 6333, 1071, 21, 5398, 575, 11513, 6742, 6771, 5834, 10189, 10185, 11, 6736, 10188, 8449, 1289, 12939, 6228, 8854, 5833, 1114, 504, 7834, 8451, 6746, 7818, 12940, 5925, 5940, 2]
+// Dependencies: [32, 5, 19, 17, 5250, 8452, 5262, 6334, 1071, 21, 5398, 575, 11512, 6743, 6772, 5835, 10189, 10185, 11, 6737, 10188, 8449, 1289, 13011, 6229, 8854, 5834, 1114, 504, 7835, 8451, 6747, 7819, 13012, 5926, 5941, 2]
 // Exports: default
 
-// Module 12938 (AddMediaToOriginalForumPostActionSheet)
+// Module 13010 (AddMediaToOriginalForumPostActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6746 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6747 */;
 import Tracking from "Tracking" /* 8451 */;
 import DraftStore from "DraftStore" /* 8452 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
@@ -17,7 +17,7 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import MessageStore from "MessageStore" /* 6333 */;
+import MessageStore from "MessageStore" /* 6334 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -92,7 +92,7 @@ let obj = function _upload2() {
               anyErrorMessage = undefined;
               c8 = 1;
               c9 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c8) {
             if (arg0 === 1) {

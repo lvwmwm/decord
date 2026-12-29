@@ -1,21 +1,21 @@
-// Module ID: 16310
-// Function ID: 16311
+// Module ID: 16360
+// Function ID: 16361
 // Name: getActivityJoinability
-// Dependencies: [1071, 12735, 12731, 11203, 5581, 14737, 10158, 9572, 15381, 1383, 12728, 12729, 12730, 2]
+// Dependencies: [1071, 12811, 12807, 11203, 5581, 14801, 10158, 9572, 15435, 1383, 12804, 12805, 12806, 2]
 // Exports: default
 
-// Module 16310 (getActivityJoinability)
+// Module 16360 (getActivityJoinability)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import hasFlagDefault from "hasFlag" /* 9572 */;
 import useIsActivitiesEnabledForCurrentPlatform from "useIsActivitiesEnabledForCurrentPlatform" /* 10158 */;
 import getFrameSurfaces from "getFrameSurfaces" /* 11203 */;
-import _slicedToArray from "_slicedToArray" /* 12728 */;
-import hasPartySize from "hasPartySize" /* 12729 */;
-import getIsInParty from "getIsInParty" /* 12731 */;
-import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12735 */;
-import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14737 */;
-import isActivityJoinableOnCurrentPlatformDefault from "isActivityJoinableOnCurrentPlatform" /* 15381 */;
+import _slicedToArray from "_slicedToArray" /* 12804 */;
+import hasPartySize from "hasPartySize" /* 12805 */;
+import getIsInParty from "getIsInParty" /* 12807 */;
+import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12811 */;
+import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14801 */;
+import isActivityJoinableOnCurrentPlatformDefault from "isActivityJoinableOnCurrentPlatform" /* 15435 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -131,7 +131,7 @@ export default function getActivityJoinability(arg0) {
       const obj8 = hasPartySize;
       const tmp40 = require;
       if (obj8.hasPartySize(partySize)) {
-        const tmp40Result = tmp40(12730);
+        const tmp40Result = tmp40(12806);
         if (!tmp40Result.isPartyFull(partySize)) {
           const tmp43 = importDefault;
           const tmp44 = constants;

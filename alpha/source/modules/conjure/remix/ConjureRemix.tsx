@@ -1,14 +1,14 @@
 // Module ID: 11024
 // Function ID: 11025
 // Name: ConjureRemix
-// Dependencies: [5, 5262, 8040, 5553, 7905, 572, 1114, 4499, 11025, 7996, 11026, 7986, 7994, 2]
+// Dependencies: [5, 5262, 8040, 5553, 7906, 572, 1114, 4499, 11025, 7997, 11026, 7987, 7995, 2]
 // Exports: conjureCopyChangesType, createConjureRemix, isConjureRemixCreating, isValidCopyName
 
 // Module 11024 (ConjureRemix)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
-import ConjureCreateErrors from "ConjureCreateErrors" /* 7994 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7996 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7987 */;
+import ConjureCreateErrors from "ConjureCreateErrors" /* 7995 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7997 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 8040 */;
@@ -148,7 +148,7 @@ function startRemix(id, guildId, arg2, onReserved) {
     const guild = onReserved.getGuild(guildId);
     let tmp7 = null;
     if (null != guild) {
-      let tmpResult = tmp(7905);
+      let tmpResult = tmp(7906);
       tmp7 = null;
       if (tmpResult.canStartConjureProject(guild, "ConjureRemix")) {
         tmp7 = guildId;
@@ -180,8 +180,8 @@ function startRemix(id, guildId, arg2, onReserved) {
     }
   });
   value = { name, remix_source_project_id: id.id, remix_share_ticket: shareTicket, remix_copy: copy, nonce };
-  const createRemix = tmp(7986).createRemix;
-  tmp(7986);
+  const createRemix = tmp(7987).createRemix;
+  tmp(7987);
   if (null != tmp4) {
     let obj2 = { guild_id: tmp4 };
     obj3 = obj2;
@@ -280,8 +280,8 @@ export function conjureCopyChangesType(c0, c1) {
   return "guild" === c0.install_scope !== (null != c1);
 }
 export const CONJURE_REMIX_STARTING_MAX_MS = 30000;
-export function isConjureRemixCreating(projectId) {
-  return set.has(projectId);
+export function isConjureRemixCreating(projectId1) {
+  return set.has(projectId1);
 }
 export function createConjureRemix(project, arg1, shareTicket) {
   let closure_0 = project;
@@ -331,7 +331,7 @@ export function createConjureRemix(project, arg1, shareTicket) {
               value = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {

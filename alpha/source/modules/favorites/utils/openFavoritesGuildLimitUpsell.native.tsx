@@ -1,12 +1,12 @@
 // Module ID: 11005
 // Function ID: 11006
 // Name: openFavoritesGuildLimitUpsell
-// Dependencies: [5834, 11006, 2128, 2]
+// Dependencies: [5835, 11006, 2128, 2]
 // Exports: default
 
 // Module 11005 (openFavoritesGuildLimitUpsell)
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import size from "module_2" /* 2 */;
 
 const FavoritesGuildUpsellSheet = "FavoritesGuildUpsellSheet";

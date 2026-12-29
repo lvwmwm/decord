@@ -1,15 +1,15 @@
-// Module ID: 15074
-// Function ID: 15075
+// Module ID: 15129
+// Function ID: 15130
 // Name: GuildProfileGamesActionSheet
-// Dependencies: [19, 17, 21, 9601, 9610, 7022, 15069, 5398, 15073, 8912, 1114, 5834, 9580, 2128, 7818, 7161, 7113, 2]
+// Dependencies: [19, 17, 21, 9601, 9610, 7023, 15124, 5398, 15128, 8912, 1114, 5835, 9580, 2128, 7819, 7162, 7114, 2]
 // Exports: default
 
-// Module 15074 (GuildProfileGamesActionSheet)
+// Module 15129 (GuildProfileGamesActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import TableRow2 from "TableRow" /* 7022 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import TableRow2 from "TableRow" /* 7023 */;
 import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9601 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
 import react from "react" /* 19 */;
@@ -43,7 +43,7 @@ export default function GuildProfileGamesActionSheet(profile) {
   const id = profile.id;
   const gameActivity = profile.gameActivity;
   const tmp = closure_7();
-  let obj = id(15073);
+  let obj = id(15128);
   const allGuildProfileGames = obj.useAllGuildProfileGames(profile);
   const obj2 = id(8912);
   const bottomSheetRef = obj2.useBottomSheetRef().bottomSheetRef;
@@ -59,9 +59,9 @@ export default function GuildProfileGamesActionSheet(profile) {
     const tmp2 = asyncRequire(9580, dependencyMap.paths);
     openLazy(tmp2, "GuildProfileActionSheet:" + id, obj);
   }, items);
-  const BottomSheet = id(7818).BottomSheet;
-  const BottomSheetScrollView = id(7161).BottomSheetScrollView;
+  const BottomSheet = id(7819).BottomSheet;
+  const BottomSheetScrollView = id(7162).BottomSheetScrollView;
   ({ title: str1, hasIcons: true, children: allGuildProfileGames.map((game) => <GuildProfileGameRow key={arg0.id} game={arg0} activityLevel={gameActivity[arg0.id]} />) });
-  const TableRowGroup = id(7113).TableRowGroup;
+  const TableRowGroup = id(7114).TableRowGroup;
   return <BottomSheet ref={bottomSheetRef} scrollable onDismiss={callback} startHeight={300}>{null}</BottomSheet>;
 };

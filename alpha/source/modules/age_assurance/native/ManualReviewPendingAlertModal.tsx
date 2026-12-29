@@ -1,7 +1,7 @@
 // Module ID: 8416
 // Function ID: 8417
 // Name: ManualReviewPendingAlertModal
-// Dependencies: [19, 21, 5851, 1114, 3815, 5851, 1267, 2]
+// Dependencies: [19, 21, 5852, 1114, 3815, 5852, 1267, 2]
 // Exports: default
 
 // Module 8416 (ManualReviewPendingAlertModal)
@@ -9,7 +9,7 @@ import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1114 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import _modDef3815 from "module_3815" /* 3815 */;
-import AlertModal2 from "AlertModal" /* 5851 */;
+import AlertModal2 from "AlertModal" /* 5852 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

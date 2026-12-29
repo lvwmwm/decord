@@ -1,10 +1,10 @@
-// Module ID: 14437
-// Function ID: 14438
+// Module ID: 14501
+// Function ID: 14502
 // Name: useIsStaffOrDeveloperSettingPredicate
 // Dependencies: [9940, 504, 2]
 // Exports: useStaffOrDeveloperSettingPredicate
 
-// Module 14437 (useIsStaffOrDeveloperSettingPredicate)
+// Module 14501 (useIsStaffOrDeveloperSettingPredicate)
 import get_initialized from "get initialized" /* 504 */;
 import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9940 */;
 import size from "module_2" /* 2 */;

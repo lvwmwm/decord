@@ -1,7 +1,7 @@
 // Module ID: 8114
 // Function ID: 8115
 // Name: TwoWayLinkDiscordConsent
-// Dependencies: [5, 32, 19, 17, 1071, 21, 3, 5398, 8105, 1510, 7857, 1259, 8076, 38, 6868, 7790, 5939, 1114, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 21, 3, 5398, 8105, 1510, 7858, 1259, 8076, 38, 6869, 7791, 5940, 1114, 2]
 // Exports: TwoWayLinkDiscordConsent
 
 // Module 8114 (TwoWayLinkDiscordConsent)

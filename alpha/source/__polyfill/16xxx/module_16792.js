@@ -1,29 +1,11 @@
 // Module ID: 16792
 // Function ID: 16793
-// Dependencies: [16735, 16755]
+// Dependencies: [16790]
 
 // Module 16792
-import _mod16755 from "module_16755" /* 16755 */;
-import getOwnPropertyDescriptor_mod from "module_16735" /* 16735 */;
+import _mod16790 from "module_16790" /* 16790 */;
 
-let getOwnPropertyDescriptor = getOwnPropertyDescriptor_mod;
-if (getOwnPropertyDescriptor) {
-  const _Object = Object;
-  getOwnPropertyDescriptor = Object.getOwnPropertyDescriptor;
-}
-const tmp = _mod16755(prototype, "name");
-let tmp3 = tmp;
-const tmp2 = tmp && "something" === (function something() {
+let closure_0 = _mod16790({}.toString);
+let closure_1 = _mod16790("".slice);
 
-}).name;
-if (tmp3) {
-  const _module = getOwnPropertyDescriptor;
-  let tmp5 = !_module;
-  if (_module) {
-    tmp5 = getOwnPropertyDescriptor && getOwnPropertyDescriptor(prototype, "name").configurable;
-    getOwnPropertyDescriptor && getOwnPropertyDescriptor(prototype, "name").configurable;
-  }
-  tmp3 = tmp5;
-}
-
-export default { EXISTS: tmp, PROPER: tmp2, CONFIGURABLE: tmp3 };
+export default (arg0) => closure_1(closure_0(arg0), 8, -1);

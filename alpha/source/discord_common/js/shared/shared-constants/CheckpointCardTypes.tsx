@@ -1,9 +1,9 @@
-// Module ID: 6362
-// Function ID: 6363
+// Module ID: 6363
+// Function ID: 6364
 // Name: CheckpointCardTypes
 // Dependencies: [2]
 
-// Module 6362 (CheckpointCardTypes)
+// Module 6363 (CheckpointCardTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CheckpointCardTypes.tsx");

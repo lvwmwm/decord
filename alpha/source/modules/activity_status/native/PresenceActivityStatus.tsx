@@ -1,13 +1,13 @@
 // Module ID: 10841
 // Function ID: 10842
 // Name: PresenceActivityStatus
-// Dependencies: [19, 21, 9571, 5788, 8101, 6996, 5787, 10842, 10837, 10843, 10836, 10839, 2]
+// Dependencies: [19, 21, 9571, 5789, 8101, 6997, 5788, 10842, 10837, 10843, 10836, 10839, 2]
 // Exports: default
 
 // Module 10841 (PresenceActivityStatus)
-import ActivityTypes from "ActivityTypes" /* 5787 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 5788 */;
-import AppsIcon from "AppsIcon" /* 6996 */;
+import ActivityTypes from "ActivityTypes" /* 5788 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 5789 */;
+import AppsIcon from "AppsIcon" /* 6997 */;
 import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9571 */;
 import getActivityStatusTextDefault from "getActivityStatusText" /* 10843 */;
 import react from "react" /* 19 */;

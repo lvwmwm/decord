@@ -1,7 +1,7 @@
 // Module ID: 10994
 // Function ID: 10995
 // Name: InviteRolesDisplay
-// Dependencies: [19, 17, 5305, 21, 5398, 504, 5925, 1114, 10995, 2]
+// Dependencies: [19, 17, 5305, 21, 5398, 504, 5926, 1114, 10995, 2]
 // Exports: default
 
 // Module 10994 (InviteRolesDisplay)
@@ -38,7 +38,7 @@ export default function InviteRolesDisplay(roleIds) {
   if (0 !== stateFromStoresArray.length) {
     const obj2 = { style: tmp.container, children: items2 };
     const obj3 = { variant: "body-xs/semibold", color: "text-muted", style: tmp.label, children: intl.string(roleIds(1114).t.stcSfI) };
-    const Text = tmp2(5925).Text;
+    const Text = tmp2(5926).Text;
     intl = tmp2(1114).intl;
     items2 = [closure_5(Text, obj3), ];
     const obj4 = {

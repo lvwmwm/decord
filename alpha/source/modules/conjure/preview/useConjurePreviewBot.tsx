@@ -1,16 +1,16 @@
-// Module ID: 19522
-// Function ID: 19523
+// Module ID: 19556
+// Function ID: 19557
 // Name: useConjurePreviewBot
-// Dependencies: [32, 5, 19, 5262, 5330, 8040, 5552, 1071, 1114, 4499, 7989, 11075, 15569, 5553, 504, 2]
+// Dependencies: [32, 5, 19, 5262, 5330, 8040, 5552, 1071, 1114, 4499, 7990, 11075, 15621, 5553, 504, 2]
 // Exports: conjurePreviewBotInstallFailedMessage, default, retryConjurePreviewBot
 
-// Module 19522 (useConjurePreviewBot)
+// Module 19556 (useConjurePreviewBot)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7989 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7990 */;
 import useConjurePublishAction from "useConjurePublishAction" /* 11075 */;
-import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15569 */;
+import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15621 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -155,7 +155,7 @@ export default function useConjurePreviewBot(id, approvable_bot_permissions, arg
     usesPreviewAppResult = true === preview_ready;
   }
   if (usesPreviewAppResult) {
-    const obj2 = id(7989);
+    const obj2 = id(7990);
     usesPreviewAppResult = obj2.approvesConjureProjectPermissions(approvable_bot_permissions);
   }
   const items = [ConjureConnectionStore];

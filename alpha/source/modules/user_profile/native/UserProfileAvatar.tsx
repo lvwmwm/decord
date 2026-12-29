@@ -1,12 +1,12 @@
 // Module ID: 9093
 // Function ID: 9094
 // Name: UserProfileAvatar
-// Dependencies: [19, 17, 8982, 7887, 21, 9077, 9094, 9096, 9105, 1114, 2]
+// Dependencies: [19, 17, 8982, 7888, 21, 9077, 9094, 9096, 9105, 1114, 2]
 // Exports: OpenableUserProfileAvatar
 
 // Module 9093 (UserProfileAvatar)
 import react_native from "react-native" /* 17 */;
-import Constants from "Constants" /* 7887 */;
+import Constants from "Constants" /* 7888 */;
 import Constants2 from "Constants" /* 8982 */;
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9077 */;
 import HeaderAvatarDefault from "HeaderAvatar" /* 9094 */;

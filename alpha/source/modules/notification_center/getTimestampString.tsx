@@ -1,10 +1,10 @@
-// Module ID: 6349
-// Function ID: 6350
+// Module ID: 6350
+// Function ID: 6351
 // Name: getTimestampString
 // Dependencies: [1114, 2178, 2]
 // Exports: default, getAbbreviatedFormatter, getFullFormatter
 
-// Module 6349 (getTimestampString)
+// Module 6350 (getTimestampString)
 import intl8 from "intl" /* 1114 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import size from "module_2" /* 2 */;

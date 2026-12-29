@@ -1,11 +1,11 @@
-// Module ID: 20166
-// Function ID: 20167
+// Module ID: 20191
+// Function ID: 20192
 // Name: useVoiceChannelApp
-// Dependencies: [5330, 1071, 5790, 504, 2]
+// Dependencies: [5330, 1071, 5791, 504, 2]
 // Exports: useCanConfigureVoiceChannelApp, useIsVoiceChannelAppEnabled, useVoiceChannelApplicationId
 
-// Module 20166 (useVoiceChannelApp)
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5790 */;
+// Module 20191 (useVoiceChannelApp)
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5791 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

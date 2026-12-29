@@ -1,19 +1,19 @@
-// Module ID: 16005
-// Function ID: 16006
+// Module ID: 16057
+// Function ID: 16058
 // Name: CutoutableAvatarImage
-// Dependencies: [19, 17, 16006, 21, 3, 1419, 15350, 16007, 9034, 6121, 1662, 5936, 1273, 8279, 558, 2]
+// Dependencies: [19, 17, 16058, 21, 3, 1419, 15404, 16059, 9034, 6122, 1662, 5937, 1273, 8279, 558, 2]
 
-// Module 16005 (CutoutableAvatarImage)
+// Module 16057 (CutoutableAvatarImage)
 import LoggerDefault from "Logger" /* 3 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import v1 from "v1" /* 1273 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import inlineStyles from "inlineStyles" /* 8279 */;
 import ClipView from "ClipView" /* 9034 */;
-import getChannelIcon from "getChannelIcon" /* 15350 */;
-import ChannelAnimationConstants from "ChannelAnimationConstants" /* 16006 */;
-import getReactNativeSVGImageSourceDefault from "getReactNativeSVGImageSource" /* 16007 */;
+import getChannelIcon from "getChannelIcon" /* 15404 */;
+import ChannelAnimationConstants from "ChannelAnimationConstants" /* 16058 */;
+import getReactNativeSVGImageSourceDefault from "getReactNativeSVGImageSource" /* 16059 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -31,7 +31,7 @@ let obj4;
 let tmp;
 let tmp11;
 const _mod1662 = tmp(1662);
-const spring_spring = tmp(5936);
+const spring_spring = tmp(5937);
 const inlineStylesDefault = tmp11(8279);
 function StaticNativeCutoutAvatarImage(cutout) {
   let imageStyle;

@@ -1,7 +1,7 @@
 // Module ID: 10150
 // Function ID: 10151
 // Name: useDraggablePip
-// Dependencies: [32, 10122, 10129, 1662, 5951, 1189, 10151, 7189, 1715, 5936, 2]
+// Dependencies: [32, 10122, 10129, 1662, 5952, 1189, 10151, 7190, 1715, 5937, 2]
 // Exports: useDraggablePip
 
 // Module 10150 (useDraggablePip)
@@ -317,7 +317,7 @@ export function useDraggablePip(size1) {
   useDraggablePipTsx11.__workletHash = 14934070264554;
   useDraggablePipTsx11.__initData = tmp51;
   const animatedReaction2 = useAnimatedReaction2(useDraggablePipTsx10, useDraggablePipTsx11);
-  const Gesture = tmp2(7189).Gesture;
+  const Gesture = tmp2(7190).Gesture;
   const items22 = [-closure_5, closure_5];
   const items23 = [-closure_5, closure_5];
   const PanResult = Gesture.Pan();
@@ -345,7 +345,7 @@ export function useDraggablePip(size1) {
   const items26 = [closure_19, sharedValue1, derivedValue5, derivedValue3, clamp, sharedValue3, derivedValue6, derivedValue4, snapToCorners, , , , ];
   const onEnd = onUpdate(useDraggablePipTsx12).onEnd;
   onUpdate(useDraggablePipTsx12);
-  items26[9] = tmp2(5936).withSpring;
+  items26[9] = tmp2(5937).withSpring;
   items26[10] = closure_6;
   items26[11] = sharedValue;
   items26[12] = sharedValue2;
@@ -438,7 +438,7 @@ export function useDraggablePip(size1) {
   useDraggablePipTsx13.__workletHash = 12738554963651;
   useDraggablePipTsx13.__initData = tmp67;
   const onEndResult = onEnd(useDraggablePipTsx13);
-  const Gesture2 = tmp2(7189).Gesture;
+  const Gesture2 = tmp2(7190).Gesture;
   const items28 = [closure_20, onPress, ];
   const onStart = Gesture2.Tap().onStart;
   Gesture2.Tap();
@@ -454,7 +454,7 @@ export function useDraggablePip(size1) {
   useDraggablePipTsx14.__workletHash = 16181399743221;
   useDraggablePipTsx14.__initData = tmp82;
   const onStartResult = onStart(useDraggablePipTsx14);
-  const Gesture3 = tmp2(7189).Gesture;
+  const Gesture3 = tmp2(7190).Gesture;
   const items30 = [closure_21, sharedValue1, derivedValue3, derivedValue1, sharedValue3, derivedValue4, derivedValue2, derivedValue];
   _require = undefined;
   dependencyMap = undefined;

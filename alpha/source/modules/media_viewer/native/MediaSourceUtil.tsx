@@ -1,7 +1,7 @@
 // Module ID: 9112
 // Function ID: 9113
 // Name: MediaSourceUtil
-// Dependencies: [19, 5250, 1071, 1383, 5226, 6018, 1410, 8848, 8853, 1502, 9113, 6096, 1499, 8768, 6718, 8623, 6337, 2126, 8863, 8879, 6345, 1258, 9114, 1091, 6115, 9108, 5833, 1114, 1448, 9115, 1384, 2]
+// Dependencies: [19, 5250, 1071, 1383, 5226, 6019, 1410, 8848, 8853, 1502, 9113, 6097, 1499, 8768, 6719, 8623, 6338, 2126, 8863, 8879, 6346, 1258, 9114, 1091, 6116, 9108, 5834, 1114, 1448, 9115, 1384, 2]
 // Exports: downloadMediaAssetWithContentType, extractMediaFromMessageComponents, extractMediaSourcesFromComponent, extractMediaSourcesFromEmbed, extractMediaSourcesFromMessage, extractThumbnailMediaFromEmbed, flattenSource, getAttachmentUrl, getEmbedMedia, getEmbedUrl, getSelectedMediaSource, getVideoSourceType, getYoutubeClipVideoIdFromURI, getYoutubeVideoIdFromURI, isAnimatedImageSource, isGIFSource, isThumbnailAttachment, isValidImageEmbed, isValidVideoAttachment, isValidVideoEmbed, setMediaSourcePortal, supportOverlayVideoControls, useSelectedMediaSource
 
 // Module 9112 (MediaSourceUtil)
@@ -15,13 +15,13 @@ import react_nativeDefault from "react-native" /* 1448 */;
 import MediaAnimationUtils from "MediaAnimationUtils" /* 1499 */;
 import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1502 */;
 import Server from "Server" /* 2126 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 6018 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6096 */;
-import ToastUtils from "ToastUtils" /* 6115 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6337 */;
-import MediaTypes from "MediaTypes" /* 6345 */;
-import EmbedUtils from "EmbedUtils" /* 6718 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 6019 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6097 */;
+import ToastUtils from "ToastUtils" /* 6116 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6338 */;
+import MediaTypes from "MediaTypes" /* 6346 */;
+import EmbedUtils from "EmbedUtils" /* 6719 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8623 */;
 import renderMessageMarkupDefault from "renderMessageMarkup" /* 8768 */;
 import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8848 */;
@@ -633,11 +633,11 @@ export function extractMediaFromMessageComponents(getContentMessage, contentMess
       let tmp7 = require;
       if (Server.ComponentType.MEDIA_GALLERY === type) {
         let items = tmp5.items;
-        for (const item10029 of items) {
-          let tmp13 = item10029;
-          let tmp17 = toMediaSourceFromUnfurledMedia(getContentMessage, getContentMessage, item10029.media, item10029.description, item10029.spoiler);
-          if (null != tmp17) {
-            let obj = { sources: tmp18, unfurledMediaItem: tmp13.media };
+        for (const item10035 of items) {
+          let tmp15 = item10035;
+          let tmp19 = toMediaSourceFromUnfurledMedia(getContentMessage, getContentMessage, item10035.media, item10035.description, item10035.spoiler);
+          if (null != tmp19) {
+            let obj = { sources: tmp20, unfurledMediaItem: tmp15.media };
             let arr = items1.push(obj);
           }
           continue;

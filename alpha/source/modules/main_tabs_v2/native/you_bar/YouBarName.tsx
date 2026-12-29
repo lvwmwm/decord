@@ -1,25 +1,25 @@
-// Module ID: 19207
-// Function ID: 19208
+// Module ID: 19230
+// Function ID: 19231
 // Name: YouBarName
-// Dependencies: [19, 17, 5986, 5250, 5330, 5786, 5340, 7973, 5590, 21, 5398, 575, 10670, 9579, 13430, 504, 9078, 10834, 5787, 10832, 10833, 19208, 10830, 10850, 5925, 5598, 2]
+// Dependencies: [19, 17, 5987, 5250, 5330, 5787, 5340, 7974, 5591, 21, 5398, 575, 10670, 9579, 13500, 504, 9078, 10834, 5788, 10832, 10833, 19231, 10830, 10850, 5926, 5599, 2]
 
-// Module 19207 (YouBarName)
+// Module 19230 (YouBarName)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import GuildTagDefault from "GuildTag" /* 9579 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10670 */;
 import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10832 */;
 import useUserVoiceActivity from "useUserVoiceActivity" /* 10833 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13430 */;
-import shouldShowActivityStatusDefault from "shouldShowActivityStatus" /* 19208 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13500 */;
+import shouldShowActivityStatusDefault from "shouldShowActivityStatus" /* 19231 */;
 import react from "react" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import PresenceStore from "PresenceStore" /* 5786 */;
+import PresenceStore from "PresenceStore" /* 5787 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7973 */;
-import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7974 */;
+import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -101,9 +101,9 @@ const memoResult = react.memo(function YouName(userId) {
     const items3 = [tmp12Result2, ];
     const obj7 = { variant: "body-xs/medium", color: "text-muted", lineClamp: 1, ellipsizeMode: "tail", maxFontSizeMultiplier: 1.75, style: tmp.statusText, children: humanizeStatusResult };
     humanizeStatusResult = gameMentionsAsPlainText;
-    const Text = tmp2(5925).Text;
+    const Text = tmp2(5926).Text;
     if (gameMentionsAsPlainText == null) {
-      const tmp2Result2 = userId(5598);
+      const tmp2Result2 = userId(5599);
       humanizeStatusResult = tmp2Result2.humanizeStatus(stateFromStores);
     }
     const obj8 = { children: items3 };

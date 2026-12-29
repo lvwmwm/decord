@@ -1,7 +1,7 @@
 // Module ID: 11042
 // Function ID: 11043
 // Name: ConjurePublishNotesSheet
-// Dependencies: [5, 32, 19, 17, 5262, 5340, 1392, 21, 5398, 575, 11043, 5834, 11060, 1114, 4499, 7876, 7817, 7620, 5925, 6022, 5939, 2]
+// Dependencies: [5, 32, 19, 17, 5262, 5340, 1392, 21, 5398, 575, 11043, 5835, 11060, 1114, 4499, 7877, 7818, 7621, 5926, 6023, 5940, 2]
 // Exports: default
 
 // Module 11042 (ConjurePublishNotesSheet)
@@ -9,7 +9,7 @@ import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5834 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
 import useConjurePatchNotesComposerDefault from "useConjurePatchNotesComposer" /* 11043 */;
 import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11060 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -180,9 +180,9 @@ export default function ConjurePublishNotesSheet(guildId) {
     }
   }), items2);
   let obj = { startExpanded: true, header: closure_10(BottomSheetTitleHeader, obj2), children: tmp15(tmp16, obj3) };
-  const ActionSheet = guildId(7876).ActionSheet;
+  const ActionSheet = guildId(7877).ActionSheet;
   obj2 = { title: intl.formatToPlainString(_modDef4499.lsYQII, { projectName }) };
-  BottomSheetTitleHeader = guildId(7817).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = guildId(7818).BottomSheetTitleHeader;
   intl = guildId(1114).intl;
   obj3 = { style: tmp.container, children: items4 };
   let tmp15Result = null;
@@ -190,7 +190,7 @@ export default function ConjurePublishNotesSheet(guildId) {
     let combined;
     let obj4 = { style: tmp.notesSection, children: items3 };
     const obj5 = { label: intl2.string(_modDef4499.r4du8k), placeholder: string(drafting ? tmp6Result.aYQksU : tmp6Result["3hV1Gc"]), description: stringResult, errorMessage: stringResult1, maxLength: maxNotesLength, value: str, onChange: callback, disabled: sending };
-    const TextArea = tmp14(7620).TextArea;
+    const TextArea = tmp14(7621).TextArea;
     intl2 = tmp14(1114).intl;
     const intl3 = tmp14(1114).intl;
     string = intl3.string;
@@ -206,13 +206,13 @@ export default function ConjurePublishNotesSheet(guildId) {
       stringResult1 = intl5.string(tmp6(4499)["6oEjjD"]);
     }
     items3 = [tmp13(TextArea, obj5), ];
-    const Text = tmp14(5925).Text;
+    const Text = tmp14(5926).Text;
     const intl6 = tmp14(1114).intl;
     const format = intl6.format;
     const prop = tmp6(4499)["1lVhj/"];
     if (null != selectedChannel) {
       const _HermesInternal = HermesInternal;
-      const tmp14Result = guildId(6022);
+      const tmp14Result = guildId(6023);
       combined = "#" + tmp14Result.computeChannelName(selectedChannel, callback2, trimmed);
     } else {
       const intl7 = tmp14(1114).intl;
@@ -232,11 +232,11 @@ export default function ConjurePublishNotesSheet(guildId) {
   items4 = [tmp15Result, ];
   const obj8 = { style: tmp.actions, children: items5 };
   const obj9 = { variant: "tertiary", grow: true, text: intl8.string(guildId(1114).t["ETE/oC"]), onPress: callback2 };
-  const Button = tmp14(5939).Button;
+  const Button = tmp14(5940).Button;
   intl8 = tmp14(1114).intl;
   items5 = [tmp13(Button, obj9), ];
   const obj10 = { variant: "primary", grow: true, text: intl9.string(_modDef4499["69aIG4"]), loading: sending, disabled: "" === trimmed || trimmed.length > maxNotesLength || null == selectedChannel || sending, onPress: callback3 };
-  const Button2 = tmp14(5939).Button;
+  const Button2 = tmp14(5940).Button;
   intl9 = tmp14(1114).intl;
   items5[1] = tmp13(Button2, obj10);
   items4[1] = closure_11(markEdited, obj8);

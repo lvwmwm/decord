@@ -1,18 +1,18 @@
-// Module ID: 19984
-// Function ID: 19985
+// Module ID: 20009
+// Function ID: 20010
 // Name: renderChannelContent
-// Dependencies: [19, 17, 5962, 6266, 21, 5398, 1383, 19981, 6952, 19985, 5925, 6985, 8274, 18873, 2]
+// Dependencies: [19, 17, 5963, 6267, 21, 5398, 1383, 20006, 6953, 20010, 5926, 6986, 8274, 18887, 2]
 // Exports: default
 
-// Module 19984 (renderChannelContent)
+// Module 20009 (renderChannelContent)
 import react_native from "react-native" /* 17 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5962 */;
-import ReadStateConstants from "ReadStateConstants" /* 6266 */;
-import LockIcon from "LockIcon" /* 6985 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5963 */;
+import ReadStateConstants from "ReadStateConstants" /* 6267 */;
+import LockIcon from "LockIcon" /* 6986 */;
 import WarningIcon from "WarningIcon" /* 8274 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19981 */;
-import ChannelTitleDefault from "ChannelTitle" /* 19985 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 20006 */;
+import ChannelTitleDefault from "ChannelTitle" /* 20010 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -53,7 +53,7 @@ function ChannelContent(arg0) {
   const tmp4 = getLayoutStylesDefault();
   if (tmp9Result5) {
     if (!locked) {
-      locked = tmp2(6952)(channel);
+      locked = tmp2(6953)(channel);
     }
     tmp9Result5 = locked;
   }
@@ -115,7 +115,7 @@ function ChannelContent(arg0) {
     items3[1] = isNSFWResult;
     if (isSubscriptionGated) {
       const obj12 = { locked: needSubscriptionToAccess, isInMainTabsExperiment: true };
-      isSubscriptionGated = tmp9(tmp2(18873), obj12);
+      isSubscriptionGated = tmp9(tmp2(18887), obj12);
     }
     items3[2] = isSubscriptionGated;
     tmp11Result = tmp11(tmp10, obj8);

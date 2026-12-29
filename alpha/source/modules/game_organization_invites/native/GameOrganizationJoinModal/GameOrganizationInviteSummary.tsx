@@ -1,19 +1,19 @@
-// Module ID: 12792
-// Function ID: 12793
+// Module ID: 12868
+// Function ID: 12869
 // Name: GameOrganizationInviteSummary
-// Dependencies: [19, 21, 5398, 12785, 12676, 5924, 575, 12680, 5925, 1114, 2769, 12677, 6979, 2]
+// Dependencies: [19, 21, 5398, 12861, 12752, 5925, 575, 12756, 5926, 1114, 2769, 12753, 6980, 2]
 // Exports: default
 
-// Module 12792 (GameOrganizationInviteSummary)
+// Module 12868 (GameOrganizationInviteSummary)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import _modDef2769 from "module_2769" /* 2769 */;
-import Stack_Stack from "Stack/Stack" /* 5924 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import useGameOrganizationGameDefault from "useGameOrganizationGame" /* 12676 */;
-import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12677 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12680 */;
-import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12785 */;
+import Stack_Stack from "Stack/Stack" /* 5925 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import useGameOrganizationGameDefault from "useGameOrganizationGame" /* 12752 */;
+import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12753 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12756 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12861 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -76,12 +76,12 @@ export default function GameOrganizationInviteSummary(invite) {
   let tmp6Result = null != memberCount && null != maxMembers;
   if (tmp6Result) {
     const obj8 = { spacing: nativeDefault.space.PX_4, direction: "horizontal", align: "center", justify: "center", children: items2 };
-    const Stack3 = tmp7(5924).Stack;
+    const Stack3 = tmp7(5925).Stack;
     const obj9 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
-    const GroupIcon = tmp7(6979).GroupIcon;
+    const GroupIcon = tmp7(6980).GroupIcon;
     items2 = [_false(GroupIcon, obj9), ];
     const obj10 = { variant: "heading-sm/medium", color: "text-subtle", children: intl3.formatToPlainString(_modDef2769.VuENGl, obj11) };
-    const Text2 = tmp7(5925).Text;
+    const Text2 = tmp7(5926).Text;
     intl3 = tmp7(1114).intl;
     obj11 = { count: memberCount, max: maxMembers };
     items2[1] = _false(Text2, obj10);

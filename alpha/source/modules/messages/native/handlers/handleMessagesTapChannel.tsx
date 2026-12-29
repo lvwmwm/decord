@@ -1,10 +1,10 @@
-// Module ID: 12445
-// Function ID: 12446
+// Module ID: 12521
+// Function ID: 12522
 // Name: handleMessagesTapChannel
-// Dependencies: [5, 5253, 5268, 5250, 5262, 5330, 1071, 9206, 6804, 8162, 7015, 12446, 7902, 6149, 12484, 5970, 9326, 6239, 2]
+// Dependencies: [5, 5253, 5268, 5250, 5262, 5330, 1071, 9206, 6805, 8162, 7016, 12522, 7903, 6150, 12560, 5971, 9326, 6240, 2]
 // Exports: handleMessagesTapChannel
 
-// Module 12445 (handleMessagesTapChannel)
+// Module 12521 (handleMessagesTapChannel)
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
 import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 9206 */;
@@ -162,7 +162,7 @@ obj = function _handleMessagesTapChannel() {
             conversationId = undefined;
             v3 = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else {
           if (1 === v3) {

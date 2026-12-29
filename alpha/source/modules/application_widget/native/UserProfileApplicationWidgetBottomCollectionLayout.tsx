@@ -1,15 +1,15 @@
-// Module ID: 15473
-// Function ID: 15474
+// Module ID: 15527
+// Function ID: 15528
 // Name: UserProfileApplicationWidgetBottomCollectionLayout
-// Dependencies: [19, 17, 21, 5398, 575, 15464, 11090, 6121, 15465, 5925, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 15518, 11090, 6122, 15519, 5926, 2]
 // Exports: default
 
-// Module 15473 (UserProfileApplicationWidgetBottomCollectionLayout)
+// Module 15527 (UserProfileApplicationWidgetBottomCollectionLayout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 6121 */;
+import FastImageDefault from "FastImage" /* 6122 */;
 import _mod11090 from "module_11090" /* 11090 */;
-import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 15464 */;
+import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 15518 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -56,24 +56,24 @@ function CollectionItem(arg0) {
   } else {
     tmp12 = React3;
     const obj6 = { style: tmp.itemImage };
-    tmp13 = React3(tmp2(15465).ImageSkeleton, obj6);
+    tmp13 = React3(tmp2(15519).ImageSkeleton, obj6);
   }
   items1 = [tmp13, ];
   const obj7 = { style: tmp.itemContent, children: items2 };
   if ("value" === singleStringOrSkeleton.status) {
     const obj8 = { variant: "body-xs/medium", lineClamp: 2, style: emojiOverflowStyle, children: singleStringOrSkeleton.text };
-    tmp12Result = tmp12(tmp2(5925).Text, obj8);
+    tmp12Result = tmp12(tmp2(5926).Text, obj8);
   } else {
-    tmp12Result = tmp12(tmp2(15465).TextSkeleton, { variant: "body-xs/medium", widthChars: 6 });
+    tmp12Result = tmp12(tmp2(15519).TextSkeleton, { variant: "body-xs/medium", widthChars: 6 });
   }
   items2 = [tmp12Result, ];
   if ("value" === singleStringOrSkeleton1.status) {
     const obj9 = { variant: "footnote/medium", color: "text-subtle", lineClamp: 2, style: emojiOverflowStyle1, children: singleStringOrSkeleton1.text };
-    tmp12Result2 = tmp12(tmp2(5925).Text, obj9);
+    tmp12Result2 = tmp12(tmp2(5926).Text, obj9);
   } else {
     tmp12Result2 = null;
     if ("skeleton" === singleStringOrSkeleton1.status) {
-      tmp12Result2 = tmp12(tmp2(15465).TextSkeleton, { variant: "footnote/medium", widthChars: 10 });
+      tmp12Result2 = tmp12(tmp2(15519).TextSkeleton, { variant: "footnote/medium", widthChars: 10 });
     }
   }
   items2[1] = tmp12Result2;

@@ -1,20 +1,20 @@
-// Module ID: 20267
-// Function ID: 20268
+// Module ID: 20292
+// Function ID: 20293
 // Name: SuspendedUserPage
-// Dependencies: [19, 17, 8242, 8216, 21, 5398, 575, 504, 5973, 572, 7790, 8276, 1114, 6074, 8097, 5925, 6113, 17258, 2]
+// Dependencies: [19, 17, 8242, 8216, 21, 5398, 575, 504, 5974, 572, 7791, 8276, 1114, 6075, 8097, 5926, 6114, 17306, 2]
 // Exports: default
 
-// Module 20267 (SuspendedUserPage)
+// Module 20292 (SuspendedUserPage)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6074 */;
-import LinkingDefault from "Linking" /* 6113 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6075 */;
+import LinkingDefault from "Linking" /* 6114 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7791 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8097 */;
-import SafetyHubPageDefault from "SafetyHubPage" /* 17258 */;
+import SafetyHubPageDefault from "SafetyHubPage" /* 17306 */;
 import react from "react" /* 19 */;
 import SafetyHubStore from "SafetyHubStore" /* 8242 */;
 import SafetyHubConstants from "SafetyHubConstants" /* 8216 */;
@@ -90,11 +90,11 @@ export default function SuspendedUserSafetyHubPage() {
       color: "control-critical-primary-text-default",
       children: items2
     };
-    const Text = tmp2(5925).Text;
+    const Text = tmp2(5926).Text;
     const intl2 = tmp2(1114).intl;
     items2 = [intl2.string(intl4.t["MG+Bzb"]), " ", ];
     const obj6 = { style: tmp.link, variant: "body-xs/medium", color: "control-critical-primary-text-default", children: intl3.string(intl4.t["9JceHN"]) };
-    const Text2 = tmp2(5925).Text;
+    const Text2 = tmp2(5926).Text;
     intl3 = tmp2(1114).intl;
     items2[2] = metroImportAll(Text2, obj6);
     items1[1] = React4(Text, obj5);

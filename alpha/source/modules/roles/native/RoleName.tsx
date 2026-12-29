@@ -1,7 +1,7 @@
 // Module ID: 11142
 // Function ID: 11143
 // Name: RoleName
-// Dependencies: [19, 17, 5399, 21, 5398, 575, 504, 8648, 1189, 5925, 2]
+// Dependencies: [19, 17, 5399, 21, 5398, 575, 504, 8648, 1189, 5926, 2]
 // Exports: default
 
 // Module 11142 (RoleName)
@@ -68,7 +68,7 @@ export default function RoleName(children) {
   const obj6 = { variant: textVariant, style: items2, lineClamp: 1, gradientColors: tmp15, children };
   items2 = [tmp.name, ];
   let tmp13;
-  const Text = tmp2(5925).Text;
+  const Text = tmp2(5926).Text;
   const tmp12 = React3;
   if ("username" === stateFromStores) {
     if (null != colorString) {

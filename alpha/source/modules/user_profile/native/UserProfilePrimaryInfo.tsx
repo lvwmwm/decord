@@ -1,16 +1,16 @@
-// Module ID: 15248
-// Function ID: 15249
+// Module ID: 15302
+// Function ID: 15303
 // Name: UserProfilePrimaryInfo
-// Dependencies: [32, 19, 17, 9098, 1392, 8982, 7887, 1071, 8619, 9100, 21, 575, 5398, 1383, 15249, 10670, 10671, 9498, 7031, 13430, 5925, 15250, 5544, 15253, 1114, 15255, 8983, 6121, 14403, 8444, 6116, 9083, 9937, 10039, 6274, 9034, 504, 14363, 9096, 14424, 14400, 14405, 15256, 9017, 14252, 8906, 9579, 5598, 2]
+// Dependencies: [32, 19, 17, 9098, 1392, 8982, 7888, 1071, 8619, 9100, 21, 575, 5398, 1383, 15303, 10670, 10671, 9498, 7032, 13500, 5926, 15304, 5544, 15307, 1114, 15309, 8983, 6122, 14467, 8444, 6117, 9083, 9937, 10039, 6275, 9034, 504, 14427, 9096, 14488, 14464, 14469, 15310, 9017, 14320, 8906, 9579, 5599, 2]
 // Exports: default
 
-// Module 15248 (UserProfilePrimaryInfo)
+// Module 15302 (UserProfilePrimaryInfo)
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1071 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import QuestTypes from "QuestTypes" /* 6274 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
+import QuestTypes from "QuestTypes" /* 6275 */;
 import openUserSettings from "openUserSettings" /* 8444 */;
 import GuildTagConstants from "GuildTagConstants" /* 8619 */;
 import GuildTagUtils from "GuildTagUtils" /* 8906 */;
@@ -25,15 +25,15 @@ import captureAdUserAction2 from "captureAdUserAction" /* 9937 */;
 import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10039 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10670 */;
 import types from "types" /* 10671 */;
-import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14400 */;
-import BadgeUtils from "BadgeUtils" /* 14405 */;
-import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14424 */;
+import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14464 */;
+import BadgeUtils from "BadgeUtils" /* 14469 */;
+import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14488 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9098 */;
 import UserStore from "UserStore" /* 1392 */;
-import Constants from "Constants" /* 7887 */;
+import Constants from "Constants" /* 7888 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -189,7 +189,7 @@ class UserTagAndPronouns {
           const tmp6 = require;
           if (null != onPressUserTag) {
             const obj3 = { onPress: tmp11, accessibilityRole: "button", accessibilityLabel: userTag, accessibilityHint: userTagAccessibilityHint, children: tmp10 };
-            tmp5Result = tmp5(tmp6(7031).PressableOpacity, obj3);
+            tmp5Result = tmp5(tmp6(7032).PressableOpacity, obj3);
           } else {
             const obj = { children: tmp10 };
             tmp5Result = tmp5(metroRequire, obj);

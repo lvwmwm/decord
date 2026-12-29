@@ -1,15 +1,15 @@
-// Module ID: 13344
-// Function ID: 13345
+// Module ID: 13416
+// Function ID: 13417
 // Name: useCheckpointCharacterGradientFadeIn
-// Dependencies: [32, 19, 5399, 6338, 504, 6708, 13345, 2]
+// Dependencies: [32, 19, 5399, 6339, 504, 6709, 13417, 2]
 // Exports: useCheckpointCharacterGradientFadeIn
 
-// Module 13344 (useCheckpointCharacterGradientFadeIn)
-import _mod13345 from "module_13345" /* 13345 */;
+// Module 13416 (useCheckpointCharacterGradientFadeIn)
+import _mod13417 from "module_13417" /* 13417 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import CheckpointConstants from "CheckpointConstants" /* 6338 */;
+import CheckpointConstants from "CheckpointConstants" /* 6339 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, dependencyMap;
@@ -30,7 +30,7 @@ export function useCheckpointCharacterGradientFadeIn(dataBinding) {
   let obj = dataBinding(504);
   const items = [AccessibilityStore];
   const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
-  const tmp2 = stage === dataBinding(6708).CheckpointCharacterStage.INTRODUCTION && !stateFromStores;
+  const tmp2 = stage === dataBinding(6709).CheckpointCharacterStage.INTRODUCTION && !stateFromStores;
   dependencyMap = tmp2;
   let num = 1;
   let num2 = 1;
@@ -58,7 +58,7 @@ export function useCheckpointCharacterGradientFadeIn(dataBinding) {
       let _requestAnimationFrame = requestAnimationFrame;
       function handleAnimationFrame() {
         const bound = Math.max(Math.min(Date.now() - closure_0, hasOwnProperty), 0);
-        const obj = _mod13345;
+        const obj = _mod13417;
         closure_3(obj.easeOutCubic(bound, 0, 1, hasOwnProperty));
         if (bound < hasOwnProperty) {
           const _requestAnimationFrame = requestAnimationFrame;

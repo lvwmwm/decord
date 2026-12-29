@@ -1,15 +1,15 @@
-// Module ID: 15024
-// Function ID: 15025
+// Module ID: 15079
+// Function ID: 15080
 // Name: ContentImpressionTracker
-// Dependencies: [5, 19, 9899, 15023, 1071, 21, 1273, 6278, 9943, 10096, 10097, 10101, 10099, 9950, 9949, 9906, 9935, 10039, 9937, 9907, 9938, 6161, 6166, 10073, 504, 5934, 10074, 2]
+// Dependencies: [5, 19, 9899, 15078, 1071, 21, 1273, 6279, 9943, 10096, 10097, 10101, 10099, 9950, 9949, 9906, 9935, 10039, 9937, 9907, 9938, 6162, 6167, 10073, 504, 5935, 10074, 2]
 // Exports: QuestContentImpressionTracker
 
-// Module 15024 (ContentImpressionTracker)
+// Module 15079 (ContentImpressionTracker)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 6161 */;
-import MetricEvents from "MetricEvents" /* 6166 */;
-import AdCreativeType from "AdCreativeType" /* 6278 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 6162 */;
+import MetricEvents from "MetricEvents" /* 6167 */;
+import AdCreativeType from "AdCreativeType" /* 6279 */;
 import getQuestLogger from "getQuestLogger" /* 9907 */;
 import AnalyticsActions from "AnalyticsActions" /* 9938 */;
 import QuestDataUtils from "QuestDataUtils" /* 9943 */;
@@ -21,7 +21,7 @@ import IosAttributionMetrics from "IosAttributionMetrics" /* 10101 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import QuestStore from "QuestStore" /* 9899 */;
-import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 15023 */;
+import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 15078 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -388,7 +388,7 @@ class QuestContentImpression {
     obj2.isQuestEnrollmentBlocked = isQuestEnrollmentBlocked;
     obj2.onImpressionCallback = onImpression;
     obj2.sourceQuestContent = sourceQuestContent;
-    if (adCreativeType === obj2(6278).AdCreativeType.QUEST) {
+    if (adCreativeType === obj2(6279).AdCreativeType.QUEST) {
       let obj3 = { adContentIds, adCreativeType };
       obj2.entity = obj3;
     } else {

@@ -1,17 +1,17 @@
-// Module ID: 7608
-// Function ID: 7609
+// Module ID: 7609
+// Function ID: 7610
 // Name: FastList
-// Dependencies: [109, 32, 19, 17, 21, 12, 558, 6876, 5925, 1383, 1662, 7609, 7161, 7610, 2]
+// Dependencies: [109, 32, 19, 17, 21, 12, 558, 6877, 5926, 1383, 1662, 7610, 7162, 7611, 2]
 // Exports: getItemSizeOverrideKey
 
-// Module 7608 (FastList)
+// Module 7609 (FastList)
 import _modDef12 from "module_12" /* 12 */;
 import shallowEqual from "shallowEqual" /* 558 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import NativeViewDefault from "NativeView" /* 6876 */;
-import BottomSheetModal from "BottomSheetModal" /* 7161 */;
-import refObjectUnionAsPropDefault from "refObjectUnionAsProp" /* 7610 */;
+import NativeViewDefault from "NativeView" /* 6877 */;
+import BottomSheetModal from "BottomSheetModal" /* 7162 */;
+import refObjectUnionAsPropDefault from "refObjectUnionAsProp" /* 7611 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -913,7 +913,7 @@ class FastListComputer {
           iter.return();
         } else if (targetSection === tmp2.section) {
           obj = { startIndex: Math.floor(tmp2.layoutStart / self.chunkSize), endIndex: Math.floor((tmp2.layoutStart + tmp2.layoutSize + padBottom) / self.chunkSize) };
-          let tmp4 = globalThis;
+          let tmp5 = globalThis;
           let _Math = Math;
           let _Math2 = Math;
           iter.return();

@@ -1,12 +1,12 @@
-// Module ID: 15236
-// Function ID: 15237
+// Module ID: 15290
+// Function ID: 15291
 // Name: CustomStatusUtils
-// Dependencies: [5973, 15237, 2128, 2]
+// Dependencies: [5974, 15291, 2128, 2]
 // Exports: openEditCustomStatusModal
 
-// Module 15236 (CustomStatusUtils)
+// Module 15290 (CustomStatusUtils)
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/custom_status/native/CustomStatusUtils.tsx");
@@ -17,5 +17,5 @@ export function openEditCustomStatusModal(arg0) {
   ({ analyticsLocations, prompt: _prompt } = arg0);
   const obj = ModalActionCreatorsDefault;
   const obj2 = { analyticsLocations, prompt: _prompt };
-  obj.pushLazy(asyncRequire(15237, dependencyMap.paths), obj2, undefined, { presentation: "modal" });
+  obj.pushLazy(asyncRequire(15291, dependencyMap.paths), obj2, undefined, { presentation: "modal" });
 }

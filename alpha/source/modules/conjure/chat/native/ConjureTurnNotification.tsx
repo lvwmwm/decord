@@ -1,16 +1,16 @@
-// Module ID: 12082
-// Function ID: 12083
+// Module ID: 12081
+// Function ID: 12082
 // Name: ConjureTurnNotification
-// Dependencies: [19, 5302, 5767, 5552, 5256, 11384, 21, 504, 11427, 11437, 11304, 11270, 5925, 11383, 2]
+// Dependencies: [19, 5302, 5768, 5552, 5256, 11383, 21, 504, 11426, 11436, 11303, 11269, 5926, 11382, 2]
 
-// Module 12082 (ConjureTurnNotification)
+// Module 12081 (ConjureTurnNotification)
 import Fragment from "Fragment" /* 21 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11270 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 11384 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11269 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 11383 */;
 import react from "react" /* 19 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import size from "module_2" /* 2 */;
 

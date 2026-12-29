@@ -1,11 +1,11 @@
 // Module ID: 10290
 // Function ID: 10291
 // Name: ProfileEffectsAbstractUI
-// Dependencies: [19, 21, 10291, 10292, 10293, 7122, 6121, 2]
+// Dependencies: [19, 21, 10291, 10292, 10293, 7123, 6122, 2]
 
 // Module 10290 (ProfileEffectsAbstractUI)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7122 */;
+import react_native from "react-native" /* 7123 */;
 import _modDef10291 from "module_10291" /* 10291 */;
 import _modDef10292 from "module_10292" /* 10292 */;
 import _modDef10293 from "module_10293" /* 10293 */;

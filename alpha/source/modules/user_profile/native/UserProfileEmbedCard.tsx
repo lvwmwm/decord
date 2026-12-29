@@ -1,30 +1,30 @@
-// Module ID: 12325
-// Function ID: 12326
+// Module ID: 12403
+// Function ID: 12404
 // Name: UserProfileEmbedCard
-// Dependencies: [5399, 8819, 5268, 5311, 5340, 6262, 1392, 8029, 1089, 575, 5226, 8987, 12326, 12327, 12328, 8623, 12329, 12330, 12331, 9051, 9052, 2115, 8650, 5598, 9001, 6021, 8861, 2]
+// Dependencies: [5399, 8819, 5268, 5311, 5340, 6263, 1392, 8029, 1089, 575, 5226, 8987, 12404, 12405, 12406, 8623, 12407, 12408, 12409, 9051, 9052, 2115, 8650, 5599, 9001, 6022, 8861, 2]
 // Exports: isUserProfileEmbedRestricted, userProfileEmbedCardKey
 
-// Module 12325 (UserProfileEmbedCard)
+// Module 12403 (UserProfileEmbedCard)
 import nativeDefault from "native" /* 575 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8623 */;
 import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8650 */;
 import NativeChatCapabilities from "NativeChatCapabilities" /* 8861 */;
 import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8987 */;
 import useDisplayProfile from "useDisplayProfile" /* 9001 */;
 import ProfileFrameLayerType from "ProfileFrameLayerType" /* 9051 */;
-import useIsUserProfileObfuscated from "useIsUserProfileObfuscated" /* 12326 */;
-import useShouldShowMutualInfo from "useShouldShowMutualInfo" /* 12327 */;
-import useUserProfileMutuals from "useUserProfileMutuals" /* 12328 */;
-import getUserProfileEmbedProfileFrame from "getUserProfileEmbedProfileFrame" /* 12331 */;
+import useIsUserProfileObfuscated from "useIsUserProfileObfuscated" /* 12404 */;
+import useShouldShowMutualInfo from "useShouldShowMutualInfo" /* 12405 */;
+import useUserProfileMutuals from "useUserProfileMutuals" /* 12406 */;
+import getUserProfileEmbedProfileFrame from "getUserProfileEmbedProfileFrame" /* 12409 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8819 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
-import SortedGuildStore from "SortedGuildStore" /* 6262 */;
+import SortedGuildStore from "SortedGuildStore" /* 6263 */;
 import UserStore from "UserStore" /* 1392 */;
 import UserProfileStore from "UserProfileStore" /* 8029 */;
 import ColorUtils_mod from "utils/ColorUtils" /* 1089 */;
@@ -241,7 +241,7 @@ function readUserProfileEmbedCard(code, guild_id, id) {
                       }
                       let tmp27 = null;
                       if (items.length > 0) {
-                        tmp27 = tmp2(12329)(items.length);
+                        tmp27 = tmp2(12407)(items.length);
                       }
                       const obj6 = {
                         mutualFriendsLabel: tmp27,
@@ -258,7 +258,7 @@ function readUserProfileEmbedCard(code, guild_id, id) {
                       substr1 = sortMutualFriendsResult.slice(0, 3);
                       tmp29 = null;
                       if (mutualGuilds.length > 0) {
-                        tmp29 = tmp2(12330)(mutualGuilds.length);
+                        tmp29 = tmp2(12408)(mutualGuilds.length);
                       }
                       tmp21 = obj6;
                     } else {

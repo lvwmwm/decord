@@ -1,34 +1,34 @@
-// Module ID: 11913
-// Function ID: 11914
+// Module ID: 11912
+// Function ID: 11913
 // Name: ImageCarousel
-// Dependencies: [19, 17, 8452, 8459, 11914, 21, 5398, 575, 1662, 5951, 1189, 5936, 504, 11915, 11920, 38, 6735, 1114, 11959, 10976, 5925, 8143, 7151, 7031, 11475, 7486, 1503, 10185, 11921, 6734, 2]
+// Dependencies: [19, 17, 8452, 8459, 11913, 21, 5398, 575, 1662, 5952, 1189, 5937, 504, 11914, 11919, 38, 6736, 1114, 11958, 10976, 5926, 8143, 7152, 7032, 11474, 7487, 1503, 10185, 11920, 6735, 2]
 
-// Module 11913 (ImageCarousel)
+// Module 11912 (ImageCarousel)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import useWindowDimensions from "useWindowDimensions" /* 1503 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import spring_spring from "spring/spring" /* 5936 */;
-import timing_timing from "timing/timing" /* 5951 */;
-import Upload from "Upload" /* 6734 */;
-import UploadPlatform from "UploadPlatform" /* 6735 */;
-import Pressables from "Pressables" /* 7031 */;
-import EyeIcon from "EyeIcon" /* 7151 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7486 */;
+import spring_spring from "spring/spring" /* 5937 */;
+import timing_timing from "timing/timing" /* 5952 */;
+import Upload from "Upload" /* 6735 */;
+import UploadPlatform from "UploadPlatform" /* 6736 */;
+import Pressables from "Pressables" /* 7032 */;
+import EyeIcon from "EyeIcon" /* 7152 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7487 */;
 import PlayIcon from "PlayIcon" /* 8143 */;
 import DraftStore from "DraftStore" /* 8452 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10185 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 11475 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11915 */;
-import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11920 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11921 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11959 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 11474 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11914 */;
+import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11919 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11920 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11958 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8459 */;
-import ImageCarouselConstants from "ImageCarouselConstants" /* 11914 */;
+import ImageCarouselConstants from "ImageCarouselConstants" /* 11913 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -230,7 +230,7 @@ class UploadAttachmentTile {
       tmp15 = null;
       if (length > 0) {
         const obj6 = { variant: "body-xs/medium", color: "text-overlay-light", allowFontScaling: false, style: tmp.altTagText, children: intl4.string(intl5.t.QEW81z) };
-        const Text = tmp5(5925).Text;
+        const Text = tmp5(5926).Text;
         intl4 = tmp5(1114).intl;
         tmp15 = unpackModuleId(Text, obj6);
       }
@@ -343,7 +343,7 @@ class ImageCarouselTile {
     items4 = [unpackModuleId(tmp19, size), children];
     items5 = [unpackModuleId(PressableOpacity, obj2), ];
     const obj5 = { accessibilityRole: "button", accessibilityLabel: removeAccessibilityLabel, style: tmp.closeButton, onPress: onRemove, disabled: null == onRemove, accessibilityState: { disabled: null == onRemove }, hitSlop: { top: 4, bottom: 4, left: 4, right: 4 }, children: unpackModuleId(View2, obj6) };
-    const PressableOpacity2 = tmp11(7031).PressableOpacity;
+    const PressableOpacity2 = tmp11(7032).PressableOpacity;
     obj6 = { style: items6, children: unpackModuleId(Icon, obj7) };
     items6 = [tmp.closeContainer, tmp10];
     View2 = _modDef1662.View;

@@ -1,7 +1,7 @@
 // Module ID: 8892
 // Function ID: 8893
 // Name: createMessageFailedEmbed
-// Dependencies: [8592, 1071, 8623, 8893, 1114, 8894, 6742, 2]
+// Dependencies: [8592, 1071, 8623, 8893, 1114, 8894, 6743, 2]
 // Exports: createAutomodBlockedMessageEmbed, default
 
 // Module 8892 (createMessageFailedEmbed)
@@ -43,7 +43,7 @@ export default function createMessageFailedEmbed(useAttachmentUploadPreview) {
       const tmp6 = require;
       if (0 !== uploaderFile.currentSize) {
         const _HermesInternal = HermesInternal;
-        const tmp6Result = tmp6(6742);
+        const tmp6Result = tmp6(6743);
         str = " (" + tmp6Result.sizeString(uploaderFile.currentSize) + ")";
       }
     }

@@ -1,17 +1,17 @@
-// Module ID: 20025
-// Function ID: 20026
+// Module ID: 20050
+// Function ID: 20051
 // Name: PeopleScreen
-// Dependencies: [5, 32, 19, 12428, 12408, 9308, 9307, 21, 12401, 504, 19964, 19958, 8194, 12415, 20026, 20024, 19968, 2]
+// Dependencies: [5, 32, 19, 12504, 12484, 9308, 9307, 21, 12477, 504, 19989, 19983, 8194, 12491, 20051, 20049, 19993, 2]
 
-// Module 20025 (PeopleScreen)
+// Module 20050 (PeopleScreen)
 import Fragment from "Fragment" /* 21 */;
 import TrackingConstants from "TrackingConstants" /* 9307 */;
-import TrackingDefault from "Tracking" /* 12415 */;
+import TrackingDefault from "Tracking" /* 12491 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SearchPeopleTabStore from "SearchPeopleTabStore" /* 12428 */;
-import SearchQueryStore from "SearchQueryStore" /* 12408 */;
+import SearchPeopleTabStore from "SearchPeopleTabStore" /* 12504 */;
+import SearchQueryStore from "SearchQueryStore" /* 12484 */;
 import SearchConstants from "SearchConstants" /* 9308 */;
 import size from "module_2" /* 2 */;
 

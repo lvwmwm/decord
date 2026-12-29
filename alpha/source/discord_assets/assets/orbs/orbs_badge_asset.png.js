@@ -1,8 +1,8 @@
-// Module ID: 15254
-// Function ID: 15255
+// Module ID: 15308
+// Function ID: 15309
 // Dependencies: [2]
 
-// Module 15254
+// Module 15308
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/orbs/orbs_badge_asset.png.js");

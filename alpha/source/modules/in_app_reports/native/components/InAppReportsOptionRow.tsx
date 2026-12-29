@@ -1,14 +1,14 @@
 // Module ID: 8506
 // Function ID: 8507
 // Name: InAppReportsOptionRow
-// Dependencies: [19, 17, 21, 5398, 575, 7031, 5925, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 7032, 5926, 2]
 // Exports: default
 
 // Module 8506 (InAppReportsOptionRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import Pressables from "Pressables" /* 7031 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import Pressables from "Pressables" /* 7032 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

@@ -1,19 +1,19 @@
-// Module ID: 21064
-// Function ID: 21065
+// Module ID: 21086
+// Function ID: 21087
 // Name: useCommandPermissionEntryDisplay
-// Dependencies: [19, 1071, 21, 21065, 6920, 7022, 6970, 1114, 7866, 7885, 9432, 1189, 5598, 2]
+// Dependencies: [19, 1071, 21, 21087, 6921, 7023, 6971, 1114, 7867, 7886, 9432, 1189, 5599, 2]
 // Exports: useChannelEntryDisplay, useRoleEntryDisplay, useUserEntryDisplay
 
-// Module 21064 (useCommandPermissionEntryDisplay)
+// Module 21086 (useCommandPermissionEntryDisplay)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import UserUtilsDefault from "UserUtils" /* 5598 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
-import TextIcon from "TextIcon" /* 6970 */;
-import useRoleIconProps from "useRoleIconProps" /* 7866 */;
-import RoleIconDefault from "RoleIcon" /* 7885 */;
-import useCommandPermissionIdentifier from "useCommandPermissionIdentifier" /* 21065 */;
+import UserUtilsDefault from "UserUtils" /* 5599 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6921 */;
+import TextIcon from "TextIcon" /* 6971 */;
+import useRoleIconProps from "useRoleIconProps" /* 7867 */;
+import RoleIconDefault from "RoleIcon" /* 7886 */;
+import useCommandPermissionIdentifier from "useCommandPermissionIdentifier" /* 21087 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -34,7 +34,7 @@ export function useChannelEntryDisplay(guild, id) {
   if (commandPermissionChannel.isAllChannels) {
     const obj2 = { icon: null, label: intl.string(intl2.t["7YqSGx"]) };
     ({ IconComponent: TextIcon.TextIcon });
-    const Icon = tmp(7022).TableRow.Icon;
+    const Icon = tmp(7023).TableRow.Icon;
     intl = tmp(1114).intl;
     tmp6 = obj2;
   } else {

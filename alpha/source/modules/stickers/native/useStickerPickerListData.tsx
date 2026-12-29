@@ -1,17 +1,17 @@
-// Module ID: 11693
-// Function ID: 11694
+// Module ID: 11692
+// Function ID: 11693
 // Name: useStickerPickerListData
-// Dependencies: [19, 11666, 11540, 1230, 11571, 11665, 12, 1114, 6326, 11561, 2]
+// Dependencies: [19, 11665, 11539, 1230, 11570, 11664, 12, 1114, 6327, 11560, 2]
 // Exports: default
 
-// Module 11693 (useStickerPickerListData)
+// Module 11692 (useStickerPickerListData)
 import _modDef12 from "module_12" /* 12 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1230 */;
-import StickersTypes from "StickersTypes" /* 6326 */;
-import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 11571 */;
-import StickerPickerStore from "StickerPickerStore" /* 11666 */;
+import StickersTypes from "StickersTypes" /* 6327 */;
+import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 11570 */;
+import StickerPickerStore from "StickerPickerStore" /* 11665 */;
 import react from "react" /* 19 */;
-import StickerPickerConstants from "StickerPickerConstants" /* 11540 */;
+import StickerPickerConstants from "StickerPickerConstants" /* 11539 */;
 import size from "module_2" /* 2 */;
 
 let c5, packToScrollToIndex;
@@ -21,7 +21,7 @@ let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
 let tmp2;
-const age_gate_AgeGateUtils = tmp2(11561);
+const age_gate_AgeGateUtils = tmp2(11560);
 let useStickerPickerStore = StickerPickerStore.useStickerPickerStore;
 ({ MIN_MARGIN: hasOwnProperty, ROW_HEIGHT: metroRequire, STICKER_SIZE: metroImportDefault, LABEL_HEIGHT } = StickerPickerConstants);
 const StickerPickerSectionType = { STICKERS: 0, [0]: "STICKERS", NSFW: 1, [1]: "NSFW" };
@@ -56,13 +56,13 @@ export default function useStickerPickerListData(containerWidth) {
         flag = false;
       }
       if (true === arg2) {
-        obj = { type: obj.NSFW, stickersByRow: [] };
-        items3.push(obj);
+        const obj2 = { type: obj.NSFW, stickersByRow: [] };
+        items3.push(obj2);
         items.push(1);
       } else {
         const found = nitroLocked.filter((format_type) => items1.includes(format_type.format_type));
-        const obj2 = _modDef12;
-        const chunkResult = obj2.chunk(found, rounded);
+        obj = _modDef12;
+        const chunkResult = obj.chunk(found, rounded);
         const obj3 = { type: obj.STICKERS, stickersByRow: chunkResult };
         items3.push(obj3);
         items.push(chunkResult.length);

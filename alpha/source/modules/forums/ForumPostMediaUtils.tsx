@@ -1,7 +1,7 @@
 // Module ID: 9202
 // Function ID: 9203
 // Name: ForumPostMediaUtils
-// Dependencies: [19, 8458, 5250, 6333, 1392, 1071, 1089, 6018, 5226, 1410, 1384, 1258, 6337, 2126, 6345, 11, 1499, 2]
+// Dependencies: [19, 8458, 5250, 6334, 1392, 1071, 1089, 6019, 5226, 1410, 1384, 1258, 6338, 2126, 6346, 11, 1499, 2]
 // Exports: getEmbedColor, isValidImageAttachment, isValidVideoAttachment, messageContainsGifOrVideo, shouldShowAddMediaToOriginalPostModal, useFindFirstMediaProperties, useFirstMediaIsEmbed, useForumPostComponentsMedia, useForumPostMediaThumbnail
 
 // Module 9202 (ForumPostMediaUtils)
@@ -11,12 +11,12 @@ import GlobalUtils from "GlobalUtils" /* 1258 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 6018 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6337 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 6019 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6338 */;
 import react from "react" /* 19 */;
 import ThreadMessageStore from "ThreadMessageStore" /* 8458 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import MessageStore from "MessageStore" /* 6333 */;
+import MessageStore from "MessageStore" /* 6334 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;

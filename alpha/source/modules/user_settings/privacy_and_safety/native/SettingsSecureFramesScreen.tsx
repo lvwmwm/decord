@@ -1,16 +1,16 @@
-// Module ID: 18587
-// Function ID: 18588
+// Module ID: 18601
+// Function ID: 18602
 // Name: SettingsSecureFramesScreen
-// Dependencies: [19, 17, 1392, 1071, 21, 5398, 575, 504, 18588, 5598, 8039, 7834, 5977, 7022, 1189, 1114, 7035, 5916, 1509, 18586, 5925, 7792, 9546, 2]
+// Dependencies: [19, 17, 1392, 1071, 21, 5398, 575, 504, 18602, 5599, 8039, 7835, 5978, 7023, 1189, 1114, 7036, 5917, 1509, 18600, 5926, 7793, 9546, 2]
 // Exports: default
 
-// Module 18587 (SettingsSecureFramesScreen)
+// Module 18601 (SettingsSecureFramesScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5925 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
+import Text_Text from "Text/Text" /* 5926 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import UserActionCreators from "UserActionCreators" /* 8039 */;
 import SecureFramesUtils from "SecureFramesUtils" /* 9546 */;
 import react from "react" /* 19 */;

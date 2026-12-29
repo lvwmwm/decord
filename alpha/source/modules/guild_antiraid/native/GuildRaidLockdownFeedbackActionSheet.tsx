@@ -1,13 +1,13 @@
-// Module ID: 12995
-// Function ID: 12996
+// Module ID: 13067
+// Function ID: 13068
 // Name: GuildRaidLockdownFeedbackActionSheet
-// Dependencies: [32, 19, 1071, 21, 5398, 1114, 8609, 5834, 7876, 7817, 6868, 7113, 7021, 7620, 5939, 5785, 2]
+// Dependencies: [32, 19, 1071, 21, 5398, 1114, 8609, 5835, 7877, 7818, 6869, 7114, 7022, 7621, 5940, 5786, 2]
 // Exports: default
 
-// Module 12995 (GuildRaidLockdownFeedbackActionSheet)
+// Module 13067 (GuildRaidLockdownFeedbackActionSheet)
 import Constants from "Constants" /* 1071 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -71,9 +71,9 @@ export default function GuildRaidLockdownFeedbackActionSheet(guildId) {
   intl6 = guildId(1114).intl;
   items[5] = obj6;
   const obj7 = { startExpanded: true, header: closure_6(BottomSheetTitleHeader, obj8), children: tmp8(tmp9, obj9) };
-  const ActionSheet = guildId(7876).ActionSheet;
+  const ActionSheet = guildId(7877).ActionSheet;
   obj8 = { title: intl7.string(guildId(1114).t.f5hd9P) };
-  BottomSheetTitleHeader = guildId(7817).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = guildId(7818).BottomSheetTitleHeader;
   intl7 = guildId(1114).intl;
   obj9 = { style: tmp.container, children: items1 };
   const obj10 = {
@@ -98,8 +98,8 @@ export default function GuildRaidLockdownFeedbackActionSheet(guildId) {
       return closure_1_6(TableCheckboxRow, obj, value);
     })
   };
-  tmp9 = raid_lockdown_feedback_type(6868);
-  const TableRowGroup = guildId(7113).TableRowGroup;
+  tmp9 = raid_lockdown_feedback_type(6869);
+  const TableRowGroup = guildId(7114).TableRowGroup;
   items1 = [closure_6(TableRowGroup, obj10), , ];
   let hasItem = raid_lockdown_feedback_type.includes(guildId(8609).RaidLockdownFeedbackType.OTHER);
   tmp8 = closure_7;
@@ -112,7 +112,7 @@ export default function GuildRaidLockdownFeedbackActionSheet(guildId) {
           closure_4(arg0);
         }
     };
-    const TextArea = tmp5(7620).TextArea;
+    const TextArea = tmp5(7621).TextArea;
     intl8 = tmp5(1114).intl;
     hasItem = tmp7(TextArea, obj11);
   }
@@ -127,7 +127,7 @@ export default function GuildRaidLockdownFeedbackActionSheet(guildId) {
     },
     text: intl9.string(guildId(1114).t.nAt0rE)
   };
-  const Button = tmp5(5939).Button;
+  const Button = tmp5(5940).Button;
   intl9 = tmp5(1114).intl;
   items1[2] = closure_6(Button, obj12);
   return closure_6(ActionSheet, obj7);
