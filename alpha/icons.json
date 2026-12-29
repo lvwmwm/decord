@@ -1721,6 +1721,13 @@
         "width": 220,
         "height": 195
     },
+    "DoorEnterIcon": {
+        "file": "app/design/components/Icon/native/redesign/generated/images/DoorEnterIcon.png",
+        "hash": "d287ab85d54506fcfae6aa3f9742222f",
+        "scales": [],
+        "width": 24,
+        "height": 24
+    },
     "DoorExitIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/DoorExitIcon.png",
         "hash": "2deb3f64961131491b7db6bb10903f69",
