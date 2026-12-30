@@ -7188,6 +7188,13 @@
         "width": 24,
         "height": 24
     },
+    "PinUprightIcon": {
+        "file": "app/design/components/Icon/native/redesign/generated/images/PinUprightIcon.png",
+        "hash": "d3f63df3571f4af92ce4bdd9c91801d7",
+        "scales": [],
+        "width": 24,
+        "height": 24
+    },
     "PinUprightSlashIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/PinUprightSlashIcon.png",
         "hash": "cad1976e6067251c70a97ab450e89981",
