@@ -1,10 +1,10 @@
-// Module ID: 19266
-// Function ID: 19267
+// Module ID: 19321
+// Function ID: 19322
 // Name: VoicePanelSettingsActionCreators
-// Dependencies: [5835, 19267, 2128, 2]
+// Dependencies: [5835, 19322, 2128, 2]
 // Exports: closeVoicePanelSettingsActionSheet, openVoicePanelSettingsActionSheet
 
-// Module 19266 (VoicePanelSettingsActionCreators)
+// Module 19321 (VoicePanelSettingsActionCreators)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import size from "module_2" /* 2 */;
@@ -20,5 +20,5 @@ export function closeVoicePanelSettingsActionSheet() {
 export function openVoicePanelSettingsActionSheet(guildId, channelId) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { guildId, channelId };
-  obj.openLazy(asyncRequire(19267, dependencyMap.paths), VoicePanelSettingsActionSheet, obj2);
+  obj.openLazy(asyncRequire(19322, dependencyMap.paths), VoicePanelSettingsActionSheet, obj2);
 }

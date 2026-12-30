@@ -1,9 +1,9 @@
-// Module ID: 8059
-// Function ID: 8060
+// Module ID: 15690
+// Function ID: 15691
 // Name: conjureActiveUsersConnection
 // Dependencies: [572, 2]
 
-// Module 8059 (conjureActiveUsersConnection)
+// Module 15690 (conjureActiveUsersConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

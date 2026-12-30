@@ -1,10 +1,10 @@
-// Module ID: 17999
-// Function ID: 18000
+// Module ID: 18058
+// Function ID: 18059
 // Name: DisplayNameStylesGummyCustomColorSheet
-// Dependencies: [19, 17, 1401, 21, 5398, 575, 1662, 1400, 1089, 5837, 5835, 7819, 17992, 1114, 5940, 18000, 13061, 2]
+// Dependencies: [19, 17, 1401, 21, 5398, 575, 1662, 1400, 1089, 5837, 5835, 7819, 18051, 1114, 5940, 18059, 13079, 2]
 // Exports: default
 
-// Module 17999 (DisplayNameStylesGummyCustomColorSheet)
+// Module 18058 (DisplayNameStylesGummyCustomColorSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1400 */;
@@ -71,16 +71,16 @@ export default function DisplayNameStylesGummyCustomColorSheet(onSelect) {
   let obj2 = { header: closure_7(tmp7, obj3), children: closure_8(View, obj5) };
   const BottomSheet = onSelect(7819).BottomSheet;
   obj3 = { title: intl.string(onSelect(1114).t.WTqQ5e), trailing: closure_7(Button, obj4) };
-  tmp7 = sharedValue(17992);
+  tmp7 = sharedValue(18051);
   intl = onSelect(1114).intl;
   obj4 = { variant: "primary", size: "sm", text: intl2.string(onSelect(1114).t.XqMe3N), onPress: callback1 };
   Button = onSelect(5940).Button;
   intl2 = onSelect(1114).intl;
   obj5 = { style: tmp.body, children: items1 };
   const obj6 = { style: tmp.previewWrapper, children: closure_7(View, obj7) };
-  obj7 = { style: tmp.preview, children: closure_7(sharedValue(18000), { hue: sharedValue }) };
+  obj7 = { style: tmp.preview, children: closure_7(sharedValue(18059), { hue: sharedValue }) };
   items1 = [closure_7(View, obj6), ];
-  const obj8 = { style: tmp.huePickerInset, children: closure_7(sharedValue(13061), obj9) };
+  const obj8 = { style: tmp.huePickerInset, children: closure_7(sharedValue(13079), obj9) };
   obj9 = { hue: sharedValue, onPanFinalize: callback, saturation, lightness, fullWidth: true };
   items1[1] = closure_7(View, obj8);
   return closure_7(BottomSheet, obj2);

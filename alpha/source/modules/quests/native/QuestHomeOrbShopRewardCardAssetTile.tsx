@@ -1,9 +1,9 @@
-// Module ID: 17685
-// Function ID: 17686
+// Module ID: 17744
+// Function ID: 17745
 // Name: QuestHomeOrbShopRewardCardAssetTile
-// Dependencies: [32, 19, 17, 1073, 21, 9732, 575, 5398, 8909, 2121, 9019, 6122, 9738, 1074, 9739, 9031, 9021, 9043, 9059, 9733, 8536, 5395, 5917, 2]
+// Dependencies: [32, 19, 17, 1073, 21, 9730, 575, 5398, 8906, 2121, 9016, 6122, 9736, 1074, 9737, 9028, 9018, 9040, 9056, 9731, 8533, 5395, 5917, 2]
 
-// Module 17685 (QuestHomeOrbShopRewardCardAssetTile)
+// Module 17744 (QuestHomeOrbShopRewardCardAssetTile)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
@@ -11,16 +11,16 @@ import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
 import useToken from "useToken" /* 5917 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8536 */;
-import useShopProductItems from "useShopProductItems" /* 8909 */;
-import BundleSampleV2Default from "BundleSampleV2" /* 9019 */;
-import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 9031 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 9043 */;
-import NameplateCardPreviewDefault from "NameplateCardPreview" /* 9059 */;
-import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9732 */;
-import useDefaultVariantIndex from "useDefaultVariantIndex" /* 9733 */;
-import _modDef9738 from "module_9738" /* 9738 */;
-import FractionalNitroCoinIllustration2 from "FractionalNitroCoinIllustration" /* 9739 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8533 */;
+import useShopProductItems from "useShopProductItems" /* 8906 */;
+import BundleSampleV2Default from "BundleSampleV2" /* 9016 */;
+import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 9028 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 9040 */;
+import NameplateCardPreviewDefault from "NameplateCardPreview" /* 9056 */;
+import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9730 */;
+import useDefaultVariantIndex from "useDefaultVariantIndex" /* 9731 */;
+import _modDef9736 from "module_9736" /* 9736 */;
+import FractionalNitroCoinIllustration2 from "FractionalNitroCoinIllustration" /* 9737 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -52,13 +52,13 @@ function ProductPreviewInner(cardHeight) {
   if (product.type === CollectiblesItemType.CollectiblesItemType.BUNDLE) {
     return jsx(BundleSampleV2Default, { deco: firstAvatarDecoration, pfx: firstProfileEffect, nameplate: firstNameplate, size: "small", previewAssets: product.previewAssets, disableStaticBackground: true, targetSize: memo });
   } else if (product.skuId === EXTERNAL_PRODUCT_SKU_IDS.ORB_PROFILE_BADGE) {
-    const obj4 = { uri: _modDef9738 };
+    const obj4 = { uri: _modDef9736 };
     FastImageDefault;
     return <tmp26 source={obj4} style={tmp.externalProductImage} />;
   } else {
     const ALL = tmp2(1074).FractionalPremiumSKUsSets.ALL;
     if (ALL.has(product.skuId)) {
-      const FractionalNitroCoinIllustration = tmp2(9739).FractionalNitroCoinIllustration;
+      const FractionalNitroCoinIllustration = tmp2(9737).FractionalNitroCoinIllustration;
       return <FractionalNitroCoinIllustration skuId={product.skuId} width={FractionalNitroCoinIllustration2.FRACTIONAL_NITRO_COIN_SIZE.CARD} height={FractionalNitroCoinIllustration2.FRACTIONAL_NITRO_COIN_SIZE.CARD} />;
     } else {
       const first = _slicedToArray(product.items, 1)[0];

@@ -1,12 +1,12 @@
-// Module ID: 15244
-// Function ID: 15245
+// Module ID: 15320
+// Function ID: 15321
 // Name: ForwardFailedAlertModal
-// Dependencies: [19, 21, 9220, 15245, 1114, 2]
+// Dependencies: [19, 21, 9217, 15321, 1114, 2]
 // Exports: default
 
-// Module 15244 (ForwardFailedAlertModal)
+// Module 15320 (ForwardFailedAlertModal)
 import Fragment from "Fragment" /* 21 */;
-import ForwardModalUtils from "ForwardModalUtils" /* 9220 */;
+import ForwardModalUtils from "ForwardModalUtils" /* 9217 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 15245
-// Function ID: 15246
+// Module ID: 15321
+// Function ID: 15322
 // Name: DestinationFailedAlertModal
-// Dependencies: [19, 17, 5250, 5262, 5787, 5340, 1392, 1082, 21, 5398, 575, 6023, 10257, 1189, 5926, 504, 5599, 14355, 5852, 5852, 1114, 2]
+// Dependencies: [19, 17, 5250, 5262, 5787, 5340, 1392, 1082, 21, 5398, 575, 6023, 10255, 1189, 5926, 504, 5599, 14373, 5852, 5852, 1114, 2]
 // Exports: default
 
-// Module 15245 (DestinationFailedAlertModal)
+// Module 15321 (DestinationFailedAlertModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
@@ -14,7 +14,7 @@ import UserUtilsDefault from "UserUtils" /* 5599 */;
 import AlertModal2 from "AlertModal" /* 5852 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import useChannelNameDefault from "useChannelName" /* 6023 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10257 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10255 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -61,7 +61,7 @@ function FailedUserRow(user) {
   let tmp9Result = null;
   if (null != user) {
     const obj3 = { style: tmp.row, children: items2 };
-    const obj4 = { user, guildId: "Boolean", status: tmp13, isMobileOnline: tmp6, isVROnline: tmp7, size: user(1189).AvatarSizes.XSMALL, avatarDecoration: user.avatarDecoration, autoStatusCutout: "MediaEngineStore go live" };
+    const obj4 = { user, guildId: "Boolean", status: tmp13, isMobileOnline: tmp6, isVROnline: tmp7, size: user(1189).AvatarSizes.XSMALL, avatarDecoration: user.avatarDecoration, autoStatusCutout: null };
     tmp13 = null;
     const Avatar = tmp2(1189).Avatar;
     const tmp10 = View;
@@ -96,9 +96,9 @@ function FailedChannelRow(channel) {
     return getGuild(guild_id);
   });
   const obj2 = { style: tmp.row, children: items1 };
-  const obj3 = { "aria-label": "", guild: stateFromStores, channel, size: channel(14355).GuildIconWithChannelTypeSizes.SMALL_32 };
+  const obj3 = { "aria-label": "", guild: stateFromStores, channel, size: channel(14373).GuildIconWithChannelTypeSizes.SMALL_32 };
   const tmp3 = useChannelNameDefault(channel);
-  const GuildIconWithChannelType = channel(14355).GuildIconWithChannelType;
+  const GuildIconWithChannelType = channel(14373).GuildIconWithChannelType;
   items1 = [closure_10(GuildIconWithChannelType, obj3), ];
   const obj4 = { style: tmp.label, variant: "body-md/medium", lineClamp: 1, ellipsizeMode: "tail", children: tmp3 };
   items1[1] = closure_10(channel(5926).Text, obj4);

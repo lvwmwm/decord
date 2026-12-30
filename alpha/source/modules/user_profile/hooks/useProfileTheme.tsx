@@ -1,19 +1,19 @@
-// Module ID: 9075
-// Function ID: 9076
+// Module ID: 9072
+// Function ID: 9073
 // Name: useProfileTheme
-// Dependencies: [32, 5399, 9076, 1071, 6215, 504, 574, 8884, 1089, 8987, 5405, 2]
+// Dependencies: [32, 5399, 9073, 1071, 6215, 504, 574, 8881, 1089, 8984, 5405, 2]
 // Exports: default
 
-// Module 9075 (useProfileTheme)
+// Module 9072 (useProfileTheme)
 import get_initialized from "get initialized" /* 504 */;
 import shims from "shims" /* 574 */;
 import Constants from "Constants" /* 1071 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import shared from "shared" /* 5405 */;
 import useThemeDefault from "useTheme" /* 6215 */;
-import useAvatarColor from "useAvatarColor" /* 8884 */;
-import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8987 */;
-import useProfileThemeOverrideStore from "useProfileThemeOverrideStore" /* 9076 */;
+import useAvatarColor from "useAvatarColor" /* 8881 */;
+import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8984 */;
+import useProfileThemeOverrideStore from "useProfileThemeOverrideStore" /* 9073 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import size from "module_2" /* 2 */;

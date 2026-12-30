@@ -1,9 +1,9 @@
-// Module ID: 8053
-// Function ID: 8054
+// Module ID: 8065
+// Function ID: 8066
 // Name: ConjureRemixStore
 // Dependencies: [504, 572, 2]
 
-// Module 8053 (ConjureRemixStore)
+// Module 8065 (ConjureRemixStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

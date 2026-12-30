@@ -1,12 +1,12 @@
-// Module ID: 12863
-// Function ID: 12864
+// Module ID: 12881
+// Function ID: 12882
 // Name: useGameOrganizationCharacterModeName
-// Dependencies: [12017, 12014, 504, 2]
+// Dependencies: [12035, 12032, 504, 2]
 // Exports: default
 
-// Module 12863 (useGameOrganizationCharacterModeName)
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12014 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 12017 */;
+// Module 12881 (useGameOrganizationCharacterModeName)
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12032 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 12035 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

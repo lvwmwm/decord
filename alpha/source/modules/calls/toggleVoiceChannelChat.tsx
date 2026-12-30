@@ -1,10 +1,10 @@
-// Module ID: 16987
-// Function ID: 16988
+// Module ID: 17050
+// Function ID: 17051
 // Name: toggleVoiceChannelChat
 // Dependencies: [5250, 5595, 5578, 5970, 2]
 // Exports: toggleVoiceChannelChat
 
-// Module 16987 (toggleVoiceChannelChat)
+// Module 17050 (toggleVoiceChannelChat)
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5970 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;

@@ -1,10 +1,10 @@
-// Module ID: 8058
-// Function ID: 8059
+// Module ID: 11065
+// Function ID: 11066
 // Name: ConjureAnalytics
 // Dependencies: [5552, 1071, 7906, 5786, 1383, 1259, 2]
 // Exports: clientPlatform, trackConjureBuilderOpened, trackConjureBuilderSessionEnded, trackConjureErrored, trackConjurePublishActionClicked, trackConjureTurnResulted
 
-// Module 8058 (ConjureAnalytics)
+// Module 11065 (ConjureAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;

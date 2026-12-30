@@ -1,13 +1,13 @@
-// Module ID: 9091
-// Function ID: 9092
+// Module ID: 9088
+// Function ID: 9089
 // Name: useVideoTileGradientColors
-// Dependencies: [19, 1071, 8987, 1089, 2]
+// Dependencies: [19, 1071, 8984, 1089, 2]
 // Exports: useVideoTileGradientColors
 
-// Module 9091 (useVideoTileGradientColors)
+// Module 9088 (useVideoTileGradientColors)
 import Constants from "Constants" /* 1071 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8987 */;
+import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8984 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

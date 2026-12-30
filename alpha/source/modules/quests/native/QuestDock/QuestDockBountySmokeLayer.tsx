@@ -1,18 +1,18 @@
-// Module ID: 17832
-// Function ID: 17833
+// Module ID: 17891
+// Function ID: 17892
 // Name: QuestDockBountySmokeLayer
-// Dependencies: [32, 19, 17, 5399, 21, 1383, 17833, 17834, 1503, 1637, 12153, 6122, 504, 17814, 9145, 17835, 17802, 17836, 2]
+// Dependencies: [32, 19, 17, 5399, 21, 1383, 17892, 17893, 1503, 1637, 12171, 6122, 504, 17873, 9142, 17894, 17861, 17895, 2]
 // Exports: getQuestDockBountySmokeCollapsedPlaceholderUrl, useSmokeArtSize
 
-// Module 17832 (QuestDockBountySmokeLayer)
+// Module 17891 (QuestDockBountySmokeLayer)
 import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import QuestDockUtils from "QuestDockUtils" /* 12153 */;
-import reactDefault from "react" /* 17802 */;
-import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 17814 */;
-import _modDef17833 from "module_17833" /* 17833 */;
-import _modDef17834 from "module_17834" /* 17834 */;
+import QuestDockUtils from "QuestDockUtils" /* 12171 */;
+import reactDefault from "react" /* 17861 */;
+import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 17873 */;
+import _modDef17892 from "module_17892" /* 17892 */;
+import _modDef17893 from "module_17893" /* 17893 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -27,11 +27,11 @@ let metroImportAll;
 let metroImportDefault;
 let obj3;
 let tmp4;
-const _modDef17835 = tmp4(17835);
+const _modDef17894 = tmp4(17894);
 function QuestDockBountySmokePlaceholder() {
   let obj2;
   const obj = { source: obj2, style: StyleSheet.absoluteFillObject, resizeMode: "cover", accessible: false, importantForAccessibility: "no-hide-descendants" };
-  obj2 = { uri: _modDef17834 };
+  obj2 = { uri: _modDef17893 };
   const tmp = FastImageDefault;
   return metroImportDefault(tmp, obj);
 }
@@ -71,8 +71,8 @@ function QuestDockBountySmokeLayerIOS(paused) {
   const tmp16 = closure_8;
   if (!stateFromStores) {
     const obj3 = { style: tmp7 ? video.video : video.hiddenVideo, source: obj4, resizeMode: "cover", paused: flag, muted: true, disableFocus: true, preventsDisplaySleepDuringVideoPlayback: false, importantForAccessibility: "no-hide-descendants", onReadyForDisplay: callback, onError: tmp14 };
-    obj4 = { uri: _modDef17835 };
-    const VideoComponent = tmp(9145).VideoComponent;
+    obj4 = { uri: _modDef17894 };
+    const VideoComponent = tmp(9142).VideoComponent;
     const tmp18 = closure_7;
     if (!flag) {
       flag = !tmp5;
@@ -141,7 +141,7 @@ function QuestDockBountySmokeLayerAndroidAnimated(paused) {
   if (!stateFromStores) {
     tmp4Result = null;
     if (tmp11) {
-      tmp4Result = tmp4(17836);
+      tmp4Result = tmp4(17895);
     }
   }
   const tmp6Result = tmp6(react.useState(tmp4Result), 2);
@@ -175,7 +175,7 @@ function QuestDockBountySmokeLayerAndroidAnimated(paused) {
   if (tmp28Result) {
     const obj3 = { style: video.video, source: obj4, resizeMode: "cover", paused: flag, muted: true, disableFocus: true, preventsDisplaySleepDuringVideoPlayback: false, importantForAccessibility: "no-hide-descendants", onLoad: callback, onError: tmp24 };
     obj4 = { uri: tmp4Result };
-    const VideoComponent = tmp(9145).VideoComponent;
+    const VideoComponent = tmp(9142).VideoComponent;
     const tmp28 = closure_7;
     if (!flag) {
       flag = !tmp5;
@@ -186,7 +186,7 @@ function QuestDockBountySmokeLayerAndroidAnimated(paused) {
   let tmp30 = !tmp8;
   if (tmp30) {
     const obj5 = { source: obj6, style: StyleSheet.absoluteFillObject, resizeMode: "cover", accessible: false, importantForAccessibility: "no-hide-descendants" };
-    obj6 = { uri: _modDef17833 };
+    obj6 = { uri: _modDef17892 };
     const tmp4Result2 = FastImageDefault;
     tmp30 = closure_7(tmp4Result2, obj5);
   }
@@ -238,9 +238,9 @@ export function getQuestDockBountySmokeCollapsedPlaceholderUrl() {
   let tmp2Result;
   const obj = PlatformUtils;
   if (obj.isAndroid()) {
-    tmp2Result = tmp2(17833);
+    tmp2Result = tmp2(17892);
   } else {
-    tmp2Result = tmp2(17834);
+    tmp2Result = tmp2(17893);
   }
   return tmp2Result;
 }

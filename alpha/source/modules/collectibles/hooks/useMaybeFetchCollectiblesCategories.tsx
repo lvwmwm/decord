@@ -1,10 +1,10 @@
-// Module ID: 8914
-// Function ID: 8915
+// Module ID: 8911
+// Function ID: 8912
 // Name: useMaybeFetchCollectiblesCategories
-// Dependencies: [2, 8915]
+// Dependencies: [2, 8912]
 
-// Module 8914 (useMaybeFetchCollectiblesCategories)
-import useMaybeFetchCollectiblesCategoriesDefault from "useMaybeFetchCollectiblesCategories" /* 8915 */;
+// Module 8911 (useMaybeFetchCollectiblesCategories)
+import useMaybeFetchCollectiblesCategoriesDefault from "useMaybeFetchCollectiblesCategories" /* 8912 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/hooks/useMaybeFetchCollectiblesCategories.tsx");

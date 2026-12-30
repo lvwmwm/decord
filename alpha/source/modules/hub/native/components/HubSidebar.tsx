@@ -1,18 +1,18 @@
-// Module ID: 18975
-// Function ID: 18976
+// Module ID: 19030
+// Function ID: 19031
 // Name: HubSidebar
-// Dependencies: [19, 17, 5329, 5302, 1071, 5963, 21, 5398, 575, 13870, 1189, 504, 18976, 18977, 18260, 1114, 5966, 14320, 13830, 6125, 10927, 2]
+// Dependencies: [19, 17, 5329, 5302, 1071, 5963, 21, 5398, 575, 13888, 1189, 504, 19031, 19032, 18319, 1114, 5966, 14338, 13848, 6125, 10925, 2]
 // Exports: default
 
-// Module 18975 (HubSidebar)
+// Module 19030 (HubSidebar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5963 */;
 import transitionToChannel from "transitionToChannel" /* 5966 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10927 */;
-import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13830 */;
-import BaseChannelItem from "BaseChannelItem" /* 13870 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10925 */;
+import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13848 */;
+import BaseChannelItem from "BaseChannelItem" /* 13888 */;
 import react from "react" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
@@ -46,7 +46,7 @@ function HubItem(arg0) {
     DEFAULT = ChannelModes.DEFAULT;
     tmp5 = tmp2;
   }
-  const obj = { style: tmp.container, accessibilityLabel: label, accessibilityRole: "menuitem", onPress: handleItemClick, disableHighlightOnPress: true, mode: DEFAULT, name: metroImportDefault(tmp5(13870).BaseChannelName, { name: label, mode: DEFAULT }), icon: metroImportDefault(tmp5(13870).BaseChannelIcon, { mode: DEFAULT, IconComponent }), channelInfo: tmp6Result };
+  const obj = { style: tmp.container, accessibilityLabel: label, accessibilityRole: "menuitem", onPress: handleItemClick, disableHighlightOnPress: true, mode: DEFAULT, name: metroImportDefault(tmp5(13888).BaseChannelName, { name: label, mode: DEFAULT }), icon: metroImportDefault(tmp5(13888).BaseChannelIcon, { mode: DEFAULT, IconComponent }), channelInfo: tmp6Result };
   tmp6Result = null;
   const tmp7 = BaseChannelItemDefault;
   if (null != unreadCount) {
@@ -89,7 +89,7 @@ export default function HubSidebar(guild) {
     const tmp2 = null != stateFromStores && SelectedChannelStore.getChannelId() === tmp.id;
     return tmp2;
   });
-  guild(18976);
+  guild(19031);
   let tmp9Result = null;
   if (null != stateFromStores) {
     let row = null;
@@ -100,10 +100,10 @@ export default function HubSidebar(guild) {
     }
     const obj4 = { style: row, children: items4 };
     const obj5 = { guild };
-    items4 = [closure_7(stateFromStores(18977), obj5), , , ];
+    items4 = [closure_7(stateFromStores(19032), obj5), , , ];
     const obj6 = {
       active: stateFromStores1,
-      IconComponent: tmp(18260).CompassIcon,
+      IconComponent: tmp(18319).CompassIcon,
       label: intl.string(tmp(1114).t.K50GHd),
       handleItemClick() {
           const obj = transitionToChannel;
@@ -114,7 +114,7 @@ export default function HubSidebar(guild) {
     intl = tmp(1114).intl;
     items4[1] = closure_7(HubItem, obj6);
     const obj7 = {
-      IconComponent: tmp(14320).PlusMediumIcon,
+      IconComponent: tmp(14338).PlusMediumIcon,
       label: intl2.string(tmp(1114).t.emRpdS),
       handleItemClick() {
           const obj = GuildDirectoryAddModalActionCreatorsDefault;

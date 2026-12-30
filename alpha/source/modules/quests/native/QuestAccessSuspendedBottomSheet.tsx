@@ -1,20 +1,20 @@
-// Module ID: 17731
-// Function ID: 17732
+// Module ID: 17790
+// Function ID: 17791
 // Name: QuestAccessSuspendedBottomSheet
-// Dependencies: [19, 21, 5835, 17730, 13144, 11008, 1114, 5940, 2]
+// Dependencies: [19, 21, 5835, 17789, 13162, 11006, 1114, 5940, 2]
 // Exports: default
 
-// Module 17731 (QuestAccessSuspendedBottomSheet)
+// Module 17790 (QuestAccessSuspendedBottomSheet)
 import Fragment from "Fragment" /* 21 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import openQuestAccessSuspendedBottomSheet from "openQuestAccessSuspendedBottomSheet" /* 17730 */;
+import openQuestAccessSuspendedBottomSheet from "openQuestAccessSuspendedBottomSheet" /* 17789 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
 
 let tmp2;
-const openAccountStanding = tmp2(13144);
+const openAccountStanding = tmp2(13162);
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/quests/native/QuestAccessSuspendedBottomSheet.tsx");
 
@@ -46,7 +46,7 @@ export default function QuestAccessSuspendedBottomSheet(onClose) {
     const tmp2Result = openAccountStanding;
     tmp2Result.openAccountStanding();
   }, items1);
-  const PromoSheet = onClose(11008).PromoSheet;
+  const PromoSheet = onClose(11006).PromoSheet;
   const intl = onClose(1114).intl;
   const intl2 = onClose(1114).intl;
   ({ grow: true, size: "lg", variant: "primary", text: intl3.string(onClose(1114).t.hvVgAZ), onPress: callback });

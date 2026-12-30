@@ -1,10 +1,10 @@
-// Module ID: 9353
-// Function ID: 9354
+// Module ID: 9351
+// Function ID: 9352
 // Name: LazyAPIPromise
 // Dependencies: [5, 32, 19, 6079, 2]
 // Exports: default
 
-// Module 9353 (LazyAPIPromise)
+// Module 9351 (LazyAPIPromise)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

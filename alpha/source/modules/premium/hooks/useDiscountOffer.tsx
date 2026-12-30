@@ -1,10 +1,10 @@
-// Module ID: 8808
-// Function ID: 8809
+// Module ID: 8805
+// Function ID: 8806
 // Name: useDiscountOffer
 // Dependencies: [32, 19, 1392, 6222, 1394, 1071, 504, 2183, 5246, 2]
 // Exports: default
 
-// Module 8808 (useDiscountOffer)
+// Module 8805 (useDiscountOffer)
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
@@ -60,7 +60,7 @@ export default function useDiscountOffer(arg0, arg1) {
   }
   const items2 = [tmp6, stateFromStores];
   const effect = obj3.useEffect(function() {
-    const f144837 = () => {
+    const f145239 = () => {
       if (stateFromStores.hasExpired()) {
         closure_2(stateFromStores.discountId);
       } else {
@@ -79,7 +79,7 @@ export default function useDiscountOffer(arg0, arg1) {
           const obj2 = timeout;
           if (timeout != null) {
             const _Math = Math;
-            obj2.start(Math.min(num, MAX_TIMEOUT_MS), f144837);
+            obj2.start(Math.min(num, MAX_TIMEOUT_MS), f145239);
           }
         }
       }
@@ -108,7 +108,7 @@ export default function useDiscountOffer(arg0, arg1) {
             num = time - Date.now();
           }
           let _Math = Math;
-          timeout.start(Math.min(num, MAX_TIMEOUT_MS), f144837);
+          timeout.start(Math.min(num, MAX_TIMEOUT_MS), f145239);
         }
         return () => timeout.stop();
       }

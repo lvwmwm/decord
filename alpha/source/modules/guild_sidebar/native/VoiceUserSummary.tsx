@@ -1,12 +1,12 @@
-// Module ID: 18896
-// Function ID: 18897
+// Module ID: 18951
+// Function ID: 18952
 // Name: VoiceUserSummary
-// Dependencies: [19, 17, 21, 1189, 5398, 9303, 9302, 6988, 6992, 2]
+// Dependencies: [19, 17, 21, 1189, 5398, 9300, 9299, 6988, 6992, 2]
 
-// Module 18896 (VoiceUserSummary)
+// Module 18951 (VoiceUserSummary)
 import react_native from "react-native" /* 17 */;
 import native from "native" /* 1189 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9303 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9300 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -35,7 +35,7 @@ const memoResult = react.memo(function UserSummaryItem(guildId) {
   if (useIsUsingClientThemeDefault()) {
     transparentBorder = tmp.transparentBorder;
   }
-  let obj = guildId(9302);
+  let obj = guildId(9299);
   const obj2 = { style: items, children: null };
   items = [noPadding ? tmp.containerNoPadding : tmp.container, obj.useClientThemesOverride()];
   if (renderIcon) {

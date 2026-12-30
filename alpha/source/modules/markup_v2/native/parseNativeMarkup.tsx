@@ -1,12 +1,12 @@
-// Module ID: 8772
-// Function ID: 8773
+// Module ID: 8769
+// Function ID: 8770
 // Name: parseNativeMarkup
-// Dependencies: [12, 8773, 8777, 2]
+// Dependencies: [12, 8770, 8774, 2]
 // Exports: default
 
-// Module 8772 (parseNativeMarkup)
-import Syntax from "Syntax" /* 8773 */;
-import transformNativeMarkupNode from "transformNativeMarkupNode" /* 8777 */;
+// Module 8769 (parseNativeMarkup)
+import Syntax from "Syntax" /* 8770 */;
+import transformNativeMarkupNode from "transformNativeMarkupNode" /* 8774 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 

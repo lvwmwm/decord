@@ -1,16 +1,16 @@
-// Module ID: 12938
-// Function ID: 12939
+// Module ID: 12956
+// Function ID: 12957
 // Name: ConjureAppProfileActions
-// Dependencies: [19, 17, 21, 5398, 575, 12939, 5791, 9927, 5940, 1114, 11269, 12940, 4499, 12953, 12954, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 12957, 5791, 9925, 5940, 1114, 11043, 12958, 4499, 12971, 12972, 2]
 // Exports: default
 
-// Module 12938 (ConjureAppProfileActions)
+// Module 12956 (ConjureAppProfileActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11269 */;
-import openConjureShareSheetDefault from "openConjureShareSheet" /* 12940 */;
-import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12953 */;
-import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12954 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11043 */;
+import openConjureShareSheetDefault from "openConjureShareSheet" /* 12958 */;
+import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12971 */;
+import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12972 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

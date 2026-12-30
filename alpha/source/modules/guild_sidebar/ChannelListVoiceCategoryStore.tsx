@@ -1,9 +1,9 @@
-// Module ID: 9999
-// Function ID: 10000
+// Module ID: 9997
+// Function ID: 9998
 // Name: ChannelListVoiceCategoryStore
 // Dependencies: [504, 572, 2]
 
-// Module 9999 (ChannelListVoiceCategoryStore)
+// Module 9997 (ChannelListVoiceCategoryStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

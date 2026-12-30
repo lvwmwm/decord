@@ -1,11 +1,11 @@
-// Module ID: 11326
-// Function ID: 11327
+// Module ID: 11345
+// Function ID: 11346
 // Name: ConjureWebSocket
-// Dependencies: [1194, 5405, 8058, 2]
+// Dependencies: [1194, 5405, 11065, 2]
 
-// Module 11326 (ConjureWebSocket)
+// Module 11345 (ConjureWebSocket)
 import shared from "shared" /* 5405 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 8058 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 11065 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import size from "module_2" /* 2 */;
 
@@ -365,6 +365,20 @@ class ConjureWebSocket {
     const error = new Error("WebSocket not open");
     throw error;
   }
+  sendPreviewSurfaceOrder(order) {
+    const self = this;
+    if (null != this.socket) {
+      const _WebSocket = WebSocket;
+      if (self.socket.readyState === WebSocket.OPEN) {
+        const socket = self.socket;
+        const _JSON = JSON;
+        const obj = { type: "set_preview_surface_order", order };
+        socket.send(JSON.stringify(obj));
+      }
+    }
+    const error = new Error("WebSocket not open");
+    throw error;
+  }
   sendModelSettings(settings) {
     const self = this;
     if (null != this.socket) {
@@ -618,7 +632,7 @@ class ConjureWebSocket {
     if (null != this.socket) {
       const _WebSocket = WebSocket;
       if (self.socket.readyState === WebSocket.OPEN) {
-        const obj2 = { platform: obj3.clientPlatform(), build_number: "36120900000000" };
+        const obj2 = { platform: obj3.clientPlatform(), build_number: "36121000000000" };
         obj3 = ConjureAnalytics;
         try {
           const socket = self.socket;

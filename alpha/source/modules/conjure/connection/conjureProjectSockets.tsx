@@ -1,10 +1,10 @@
-// Module ID: 7996
-// Function ID: 7997
+// Module ID: 8001
+// Function ID: 8002
 // Name: conjureProjectSockets
 // Dependencies: [2]
 // Exports: deleteConjureSocket, getConjureSocket, sendOnConjureSocket, setConjureSocket
 
-// Module 7996 (conjureProjectSockets)
+// Module 8001 (conjureProjectSockets)
 import size from "module_2" /* 2 */;
 
 const map = new Map();

@@ -1,21 +1,21 @@
-// Module ID: 12243
-// Function ID: 12244
+// Module ID: 12261
+// Function ID: 12262
 // Name: useStrangerDangerWarning
-// Dependencies: [1392, 10883, 504, 12244, 12245, 12246, 8517, 12247, 2]
+// Dependencies: [1392, 10881, 504, 12262, 12263, 12264, 8514, 12265, 2]
 // Exports: useStrangerDangerWarning
 
-// Module 12243 (useStrangerDangerWarning)
+// Module 12261 (useStrangerDangerWarning)
 import get_initialized from "get initialized" /* 504 */;
-import useUserIsTeen from "useUserIsTeen" /* 8517 */;
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10883 */;
-import useIsSpamMessageRequest from "useIsSpamMessageRequest" /* 12244 */;
-import useIsMessageRequest from "useIsMessageRequest" /* 12245 */;
-import useChannelSafetyWarning from "useChannelSafetyWarning" /* 12246 */;
+import useUserIsTeen from "useUserIsTeen" /* 8514 */;
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10881 */;
+import useIsSpamMessageRequest from "useIsSpamMessageRequest" /* 12262 */;
+import useIsMessageRequest from "useIsMessageRequest" /* 12263 */;
+import useChannelSafetyWarning from "useChannelSafetyWarning" /* 12264 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const useInappropriateConversationWarningsForChannel = tmp(12247);
+const useInappropriateConversationWarningsForChannel = tmp(12265);
 const SafetyWarningTypes = ChannelSafetyWarningsStore.SafetyWarningTypes;
 const result = size.fileFinishedImporting("modules/self_mod/stranger_danger/hooks/useStrangerDangerWarning.tsx");
 

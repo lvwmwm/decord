@@ -1,9 +1,9 @@
-// Module ID: 19189
-// Function ID: 19190
+// Module ID: 19244
+// Function ID: 19245
 // Name: GuildsBarUnreadBars
-// Dependencies: [32, 19, 17, 9289, 5768, 6263, 19117, 12189, 21, 5398, 7609, 1637, 12194, 12188, 551, 558, 504, 1662, 1715, 19190, 2]
+// Dependencies: [32, 19, 17, 9286, 5768, 6263, 19170, 12207, 21, 5398, 7609, 1637, 12212, 12206, 551, 558, 504, 1662, 1715, 19245, 2]
 
-// Module 19189 (GuildsBarUnreadBars)
+// Module 19244 (GuildsBarUnreadBars)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
@@ -12,10 +12,10 @@ import SortedGuildStore2 from "SortedGuildStore" /* 6263 */;
 import FastList from "FastList" /* 7609 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9289 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9286 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 19117 */;
-import YouBarConstants from "YouBarConstants" /* 12189 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 19170 */;
+import YouBarConstants from "YouBarConstants" /* 12207 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
@@ -245,7 +245,7 @@ const GuildsNodeType = SortedGuildStore2.GuildsNodeType;
 const jsx = Fragment.jsx;
 let obj = { wrapper: { position: "absolute", top: 0, left: 0, bottom: 0, width: GUILD_LIST_WIDTH } };
 let closure_15 = createStyles.createStyles(obj);
-let closure_17 = { beforeItem: "getCurrentUser", afterItem: "fileBytes" };
+let closure_17 = { beforeItem: "channelId", afterItem: "guildId" };
 let closure_18 = { beforeItem: { section: 0, row: 0, mention: true }, afterItem: "isArray" };
 let closure_20 = { code: "(function GuildsBarUnreadBarsTsx1(){let[scrollPosValue]=this.__closure;return scrollPosValue.get();})" };
 let closure_21 = { code: "(function GuildsBarUnreadBarsTsx2(position,lastPosition){let[scheduleOnRN,debouncedUpdate]=this.__closure;if(position!==lastPosition){scheduleOnRN(debouncedUpdate);}})" };
@@ -354,11 +354,11 @@ const memoResult = react.memo(function GuildsBarUnreadBars(fastList) {
   const tmp16 = closure_15();
   _require = tmp16;
   const top2 = tmp(1637)().top;
-  const tmp8Result = fastList(12194);
+  const tmp8Result = fastList(12212);
   const mobileQuestDockHeight = tmp8Result.useMobileQuestDockHeight();
   let num = 8;
-  const useYouBarTotalHeight = fastList(12188).useYouBarTotalHeight;
-  fastList(12188);
+  const useYouBarTotalHeight = fastList(12206).useYouBarTotalHeight;
+  fastList(12206);
   if (mobileQuestDockHeight > 0) {
     num = 0;
   }

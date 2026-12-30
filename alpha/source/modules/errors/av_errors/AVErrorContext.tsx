@@ -1,10 +1,10 @@
-// Module ID: 21437
-// Function ID: 21438
+// Module ID: 21463
+// Function ID: 21464
 // Name: AVErrorContext
 // Dependencies: [2140, 5595, 5302, 5983, 5624, 5988, 5760, 2]
 // Exports: getStreamErrorContext, getVoiceChannelErrorContext
 
-// Module 21437 (AVErrorContext)
+// Module 21463 (AVErrorContext)
 import BaseConnectionEvent from "BaseConnectionEvent" /* 5624 */;
 import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5760 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5988 */;

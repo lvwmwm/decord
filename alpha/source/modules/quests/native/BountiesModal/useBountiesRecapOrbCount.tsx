@@ -1,13 +1,13 @@
-// Module ID: 17610
-// Function ID: 17611
+// Module ID: 17669
+// Function ID: 17670
 // Name: useBountiesRecapOrbCount
-// Dependencies: [32, 19, 1662, 17609, 1715, 2]
+// Dependencies: [32, 19, 1662, 17668, 1715, 2]
 // Exports: useBountiesRecapOrbCount
 
-// Module 17610 (useBountiesRecapOrbCount)
+// Module 17669 (useBountiesRecapOrbCount)
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import useBountiesRecapScroll from "useBountiesRecapScroll" /* 17609 */;
+import useBountiesRecapScroll from "useBountiesRecapScroll" /* 17668 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -15,14 +15,14 @@ import size from "module_2" /* 2 */;
 let tmp2;
 let items = [{ code: "(function getRecapOrbCountFromPullProgress_useBountiesRecapOrbCountTsx1(progress,targetOrbAmount){if(targetOrbAmount<=0||!Number.isFinite(targetOrbAmount)){return 0;}const clampedProgress=Math.min(1,Math.max(0,progress));return Math.round(clampedProgress*targetOrbAmount);})" }];
 [tmp2] = items;
-function getRecapOrbCountFromPullProgress(arg0, scrollLength) {
-  if (scrollLength > 0) {
+function getRecapOrbCountFromPullProgress(arg0, NumberResult) {
+  if (NumberResult > 0) {
     const _Number = Number;
-    if (Number.isFinite(scrollLength)) {
+    if (Number.isFinite(NumberResult)) {
       const _Math = Math;
       const _Math2 = Math;
       const _Math3 = Math;
-      return Math.round(Math.min(1, Math.max(0, arg0)) * scrollLength);
+      return Math.round(Math.min(1, Math.max(0, arg0)) * NumberResult);
     }
   }
   return 0;

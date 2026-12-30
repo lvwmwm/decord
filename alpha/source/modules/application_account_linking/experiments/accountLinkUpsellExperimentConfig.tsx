@@ -1,9 +1,9 @@
-// Module ID: 20369
-// Function ID: 20370
+// Module ID: 20394
+// Function ID: 20395
 // Name: accountLinkUpsellExperimentConfig
 // Dependencies: [2]
 
-// Module 20369 (accountLinkUpsellExperimentConfig)
+// Module 20394 (accountLinkUpsellExperimentConfig)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/application_account_linking/experiments/accountLinkUpsellExperimentConfig.tsx");

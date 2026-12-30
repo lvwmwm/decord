@@ -1,13 +1,13 @@
-// Module ID: 8414
-// Function ID: 8415
+// Module ID: 8411
+// Function ID: 8412
 // Name: AppStoreUserInitiatedAgeSignal
-// Dependencies: [32, 5, 8409, 8398, 8249, 8410, 8403, 8413, 2]
+// Dependencies: [32, 5, 8406, 8395, 8246, 8407, 8400, 8410, 2]
 // Exports: submitUserInitiatedAgeSignal
 
-// Module 8414 (AppStoreUserInitiatedAgeSignal)
-import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 8249 */;
-import AppStoreAgeAssuranceDefault from "AppStoreAgeAssurance" /* 8398 */;
-import AppStoreAgeSignalAttestation from "AppStoreAgeSignalAttestation" /* 8409 */;
+// Module 8411 (AppStoreUserInitiatedAgeSignal)
+import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 8246 */;
+import AppStoreAgeAssuranceDefault from "AppStoreAgeAssurance" /* 8395 */;
+import AppStoreAgeSignalAttestation from "AppStoreAgeSignalAttestation" /* 8406 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

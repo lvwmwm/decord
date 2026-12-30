@@ -1,10 +1,10 @@
-// Module ID: 19117
-// Function ID: 19118
+// Module ID: 19170
+// Function ID: 19171
 // Name: GuildsBarConstants
 // Dependencies: [5917, 575, 2]
 // Exports: useGuildWrapperSize
 
-// Module 19117 (GuildsBarConstants)
+// Module 19170 (GuildsBarConstants)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5917 */;
 import size from "module_2" /* 2 */;
@@ -23,6 +23,6 @@ export function useGuildWrapperSize() {
   const obj2 = useToken;
   return token + 2 * obj2.useToken(nativeDefault.modules.mobile.GUILD_BAR_ITEM_MARGIN);
 }
-export const FastListRenderSections = { MESSAGES: 0, [0]: "MESSAGES", FAVORITES: 1, [1]: "FAVORITES", PENDING_JOIN_REQUESTS: 2, [2]: "PENDING_JOIN_REQUESTS", LURKING_GUILDS: 3, [3]: "LURKING_GUILDS", GUEST_GUILDS: 4, [4]: "GUEST_GUILDS", UNREAD_PRIVATE_CHANNELS: 5, [5]: "UNREAD_PRIVATE_CHANNELS", CHECKPOINT_INTRO: 6, [6]: "CHECKPOINT_INTRO", SEPARATOR: 7, [7]: "SEPARATOR", GUILDS: 8, [8]: "GUILDS" };
+export const FastListRenderSections = { MESSAGES: 0, [0]: "MESSAGES", FAVORITES: 1, [1]: "FAVORITES", CONJURE_PINNED_APPS: 2, [2]: "CONJURE_PINNED_APPS", PENDING_JOIN_REQUESTS: 3, [3]: "PENDING_JOIN_REQUESTS", LURKING_GUILDS: 4, [4]: "LURKING_GUILDS", GUEST_GUILDS: 5, [5]: "GUEST_GUILDS", UNREAD_PRIVATE_CHANNELS: 6, [6]: "UNREAD_PRIVATE_CHANNELS", CHECKPOINT_INTRO: 7, [7]: "CHECKPOINT_INTRO", SEPARATOR: 8, [8]: "SEPARATOR", GUILDS: 9, [9]: "GUILDS" };
 export const FOLDER_SPRING_PHYSICS = { mass: 0.5, damping: 30, stiffness: 300 };
 export const TRANSITION_PHYSICS = { mass: 0.5, damping: 15, stiffness: 120 };

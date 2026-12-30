@@ -1,23 +1,23 @@
-// Module ID: 21088
-// Function ID: 21089
+// Module ID: 21114
+// Function ID: 21115
 // Name: useCommandPermissionSections
-// Dependencies: [32, 19, 5311, 5262, 5330, 21079, 1071, 6896, 504, 8486, 8488, 12, 21089, 21082, 1114, 1083, 2]
+// Dependencies: [32, 19, 5311, 5262, 5330, 21105, 1071, 6896, 504, 8483, 8485, 12, 21115, 21108, 1114, 1083, 2]
 // Exports: default
 
-// Module 21088 (useCommandPermissionSections)
+// Module 21114 (useCommandPermissionSections)
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6896 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8486 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8488 */;
-import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 21082 */;
-import CommandPermissionLockout from "CommandPermissionLockout" /* 21089 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8483 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8485 */;
+import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 21108 */;
+import CommandPermissionLockout from "CommandPermissionLockout" /* 21115 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 21079 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 21105 */;
 import size from "module_2" /* 2 */;
 
 const Permissions = Constants.Permissions;

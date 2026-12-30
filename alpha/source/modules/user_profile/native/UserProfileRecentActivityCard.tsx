@@ -1,10 +1,10 @@
-// Module ID: 16450
-// Function ID: 16451
+// Module ID: 16513
+// Function ID: 16514
 // Name: UserProfileRecentActivityCard
-// Dependencies: [19, 17, 21, 16335, 8887, 16340, 5398, 575, 9006, 5431, 8393, 5405, 6122, 1419, 2162, 5926, 8890, 16324, 7835, 7862, 16347, 16348, 9601, 9610, 7032, 1114, 2]
+// Dependencies: [19, 17, 21, 16398, 8884, 16403, 5398, 575, 9003, 5431, 8390, 5405, 6122, 1419, 2162, 5926, 8887, 16387, 7835, 7862, 16410, 16411, 9599, 9608, 7032, 1114, 2]
 // Exports: default
 
-// Module 16450 (UserProfileRecentActivityCard)
+// Module 16513 (UserProfileRecentActivityCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
@@ -14,14 +14,14 @@ import native from "native" /* 5431 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import utils from "utils" /* 8887 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 9006 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
-import ContentInventoryActivityImageUtils from "ContentInventoryActivityImageUtils" /* 16324 */;
-import BadgesAll from "Badges" /* 16335 */;
-import TrendingType from "TrendingType" /* 16340 */;
-import useTrackUserProfileActivityActionDefault from "useTrackUserProfileActivityAction" /* 16347 */;
-import useTrackUserProfileActivityViewDefault from "useTrackUserProfileActivityView" /* 16348 */;
+import utils from "utils" /* 8884 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 9003 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9608 */;
+import ContentInventoryActivityImageUtils from "ContentInventoryActivityImageUtils" /* 16387 */;
+import BadgesAll from "Badges" /* 16398 */;
+import TrendingType from "TrendingType" /* 16403 */;
+import useTrackUserProfileActivityActionDefault from "useTrackUserProfileActivityAction" /* 16410 */;
+import useTrackUserProfileActivityViewDefault from "useTrackUserProfileActivityView" /* 16411 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -35,7 +35,7 @@ let obj9;
 let rect;
 let size;
 let tmp4;
-const useOpenGameProfileModalDefault = tmp4(9601);
+const useOpenGameProfileModalDefault = tmp4(9599);
 function GamingEntryBadges(entry) {
   let mapped;
   let obj4;
@@ -45,7 +45,7 @@ function GamingEntryBadges(entry) {
   const found = items.filter((predicate) => predicate.predicate(entry));
   let obj = { location: "user-profile", style: tmp.badges, children: mapped };
   const BadgesContainer = BadgesAll.BadgesContainer;
-  let obj2 = entry(9006);
+  let obj2 = entry(9003);
   if (obj2.isTopGameEntry(entry)) {
     const obj3 = { style: tmp.badgeCell, children: closure_6(BadgesAll.TopGameBadge, obj4) };
     obj4 = { entry };
@@ -150,7 +150,7 @@ let closure_11 = react.memo(function EntryImage(poster) {
     items = [, ];
     ({ imageContainer: arr2[0], imageAspectRatio: arr2[1] } = tmp);
     obj3 = { size: "custom", style: tmp.largeImage, color: isThemeDarkResult ? colors.WHITE : colors.BLACK };
-    UnknownGameIcon = tmp2(8393).UnknownGameIcon;
+    UnknownGameIcon = tmp2(8390).UnknownGameIcon;
     const tmp2Result = shared;
     isThemeDarkResult = tmp2Result.isThemeDark(theme);
     colors = nativeDefault.colors;
@@ -292,7 +292,7 @@ export default function UserProfileRecentActivityCard(style) {
           media_type = media.media_type;
         }
         let title1;
-        const PODCAST = tmp(8890).ContentInventoryListenedMediaType.PODCAST;
+        const PODCAST = tmp(8887).ContentInventoryListenedMediaType.PODCAST;
         if (media != null) {
           title1 = media.title;
         }

@@ -1,27 +1,27 @@
-// Module ID: 8069
-// Function ID: 8070
+// Module ID: 11150
+// Function ID: 11151
 // Name: conjurePreviewConnection
-// Dependencies: [5, 1392, 5552, 8070, 8072, 15615, 8026, 572, 11057, 7999, 8057, 7987, 8021, 7996, 11172, 11171, 15616, 2]
-// Exports: getOverlayBackgroundUrl, getPreviewScreenshotUrl, requestConjureCoverCapture, resetOverlayBackground, sendOverlayBackgroundBlur, uploadOverlayBackground
+// Dependencies: [5, 1392, 5552, 11045, 8069, 11151, 8038, 572, 11064, 8004, 11152, 7989, 8030, 8001, 8035, 8034, 11153, 2]
+// Exports: getOverlayBackgroundUrl, getPreviewScreenshotUrl, requestConjureCoverCapture, resetOverlayBackground, savePreviewSurfaceOrder, sendOverlayBackgroundBlur, uploadOverlayBackground
 
-// Module 8069 (conjurePreviewConnection)
+// Module 11150 (conjurePreviewConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7987 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7996 */;
-import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 8021 */;
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 8026 */;
-import conjureChatConnection from "conjureChatConnection" /* 8057 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 8070 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8072 */;
-import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11057 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 15615 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7989 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 8001 */;
+import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 8030 */;
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 8038 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8069 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 11045 */;
+import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11064 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 11151 */;
+import conjureChatConnection from "conjureChatConnection" /* 11152 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c0, closure_3, currentUser;
+let _require, c0, closure_3, currentUser, set;
 
 let obj = function _refetchWidgetData() {
   obj = _asyncToGenerator(async (arg0, value) => {
@@ -92,9 +92,27 @@ let obj = function _refetchWidgetData() {
   });
   return obj(...arguments);
 };
+function sendPreviewSurfaceOrder(projectId, order) {
+  obj = conjureProjectSockets;
+  const conjureSocket = obj.getConjureSocket(projectId);
+  if (null == conjureSocket) {
+    return false;
+  } else {
+    try {
+      const result = conjureSocket.sendPreviewSurfaceOrder(order);
+      map.delete(projectId);
+      const obj2 = { type: "CONJURE_PREVIEW_SURFACE_ORDER_SET", projectId, order };
+      const obj3 = DispatcherDefault;
+      obj3.dispatch(obj2);
+      return true;
+    } catch (err) {
+      return false;
+    }
+  }
+}
 function settleCoverCapture(arg0, arg1) {
-  const value = map.get(arg0);
-  obj = map;
+  const value = map1.get(arg0);
+  obj = map1;
   if (null != value) {
     obj.delete(arg0);
     const _clearTimeout = clearTimeout;
@@ -453,7 +471,7 @@ obj = function _relayCaptureRequest() {
               });
               resolveUploadUrl = function resolveUploadUrl() {
                 function getClientCaptureUploadUrl() {
-                  return closure_1_15(...arguments);
+                  return closure_1_17(...arguments);
                 }
                 return getClientCaptureUploadUrl(closure_1_0);
               };
@@ -741,6 +759,27 @@ obj = {
     const obj2 = { type: "CONJURE_OVERLAY_BACKGROUND_SET", projectId, blur: blur.blur, imageEtag: blur.image_etag };
     obj.dispatch(obj2);
   },
+  preview_surface_order(order, arg1) {
+    let projectId;
+    let ws;
+    ({ projectId, ws } = arg1);
+    const value = map.get(projectId);
+    obj = map;
+    if (null == value) {
+      const obj3 = { type: "CONJURE_PREVIEW_SURFACE_ORDER_SET", projectId, order: order.order };
+      const obj4 = DispatcherDefault;
+      obj4.dispatch(obj3);
+    } else {
+      obj.delete(projectId);
+      try {
+        const result = ws.sendPreviewSurfaceOrder(value);
+        const obj5 = { type: "CONJURE_PREVIEW_SURFACE_ORDER_SET", projectId, order: value };
+        const obj2 = DispatcherDefault;
+        obj2.dispatch(obj5);
+      } catch (err) {
+      }
+    }
+  },
   game_captures(captures, projectId) {
     projectId = projectId.projectId;
     obj = DispatcherDefault;
@@ -751,7 +790,7 @@ obj = {
 let obj2 = {
   cover_capture(nonce, projectId) {
     projectId = projectId.projectId;
-    const value = map.get(projectId);
+    const value = map1.get(projectId);
     nonce = undefined;
     if (value != null) {
       nonce = value.nonce;
@@ -767,7 +806,7 @@ let obj2 = {
       }
       const value2 = obj.get(projectId);
       if (null != value2) {
-        map.delete(projectId);
+        map1.delete(projectId);
         const _clearTimeout = clearTimeout;
         clearTimeout(value2.timeout);
         value2.resolve(tmp3);
@@ -789,7 +828,7 @@ let obj2 = {
       });
       const tmp4 = require;
       if (true === has_activity.has_activity) {
-        const tmp4Result = tmp4(7999);
+        const tmp4Result = tmp4(8004);
         const result1 = tmp4Result.prefetchConjurePreviewFrame(projectId, { known: true });
       }
     }
@@ -813,6 +852,7 @@ let obj2 = {
   }
 };
 const map = new Map();
+const map1 = new Map();
 let result = size.fileFinishedImporting("modules/conjure/preview/conjurePreviewConnection.tsx");
 
 export const previewFrameHandlers = obj;
@@ -831,6 +871,18 @@ export function sendOverlayBackgroundBlur(projectId, arg1) {
     }
   }
 }
+export { sendPreviewSurfaceOrder };
+export function savePreviewSurfaceOrder(id, order) {
+  if (!sendPreviewSurfaceOrder(id, order)) {
+    const items = [];
+    set = map.set;
+    HermesBuiltin.arraySpread(items, order, 0);
+    const result = set(id, items);
+    const obj2 = { type: "CONJURE_PREVIEW_SURFACE_ORDER_SET", projectId: id, order };
+    obj = DispatcherDefault;
+    obj.dispatch(obj2);
+  }
+}
 export function requestConjureCoverCapture(projectId) {
   let resolved;
   _require = projectId;
@@ -839,8 +891,8 @@ export function requestConjureCoverCapture(projectId) {
   if (null == conjureSocket) {
     resolved = Promise.resolve(null);
   } else {
-    let value = map.get(projectId);
-    const obj2 = map;
+    let value = map1.get(projectId);
+    const obj2 = map1;
     if (null != value) {
       obj2.delete(projectId);
       let tmp3 = globalThis;
@@ -859,8 +911,8 @@ export function requestConjureCoverCapture(projectId) {
         nonce: combined,
         resolve,
         timeout: setTimeout(() => {
-          const value = map.get(projectId);
-          obj = map;
+          const value = map1.get(projectId);
+          obj = map1;
           const tmp = projectId;
           if (null != value) {
             obj.delete(tmp);
@@ -870,7 +922,7 @@ export function requestConjureCoverCapture(projectId) {
           }
         }, 45000)
       };
-      const result = map.set(projectId, obj);
+      const result = map1.set(projectId, obj);
       const tmp3 = projectId;
       try {
         conjureSocket.sendCaptureCover(combined);

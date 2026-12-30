@@ -1,10 +1,10 @@
-// Module ID: 11442
-// Function ID: 11443
+// Module ID: 11460
+// Function ID: 11461
 // Name: Sticker
-// Dependencies: [19, 17, 1194, 21, 6327, 6721, 1114, 8683, 6122, 5405, 7800, 7801, 2]
+// Dependencies: [19, 17, 1194, 21, 6327, 6721, 1114, 8680, 6122, 5405, 7800, 7801, 2]
 // Exports: default, getStickerAssetUrl
 
-// Module 11442 (Sticker)
+// Module 11460 (Sticker)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
@@ -12,7 +12,7 @@ import shared from "shared" /* 5405 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import StickersTypes from "StickersTypes" /* 6327 */;
 import StickersUtils from "StickersUtils" /* 6721 */;
-import NativeLottieViewDefault from "NativeLottieView" /* 8683 */;
+import NativeLottieViewDefault from "NativeLottieView" /* 8680 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import size from "module_2" /* 2 */;
@@ -70,7 +70,7 @@ export default function Sticker(opaque) {
     if (str2 == null) {
       str2 = "";
     }
-    NativeLottieRenderMode = tmp(8683).NativeLottieRenderMode;
+    NativeLottieRenderMode = tmp(8680).NativeLottieRenderMode;
     tmp11Result = tmp8(tmp10, size1);
   } else {
     const obj4 = { enableAnimation: animated, resizeMode: "contain", style: size2, placeholder: tmp12Result, source: obj5, accessible: true, accessibilityLabel: formatToPlainStringResult };

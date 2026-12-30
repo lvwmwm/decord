@@ -1,15 +1,15 @@
-// Module ID: 11930
-// Function ID: 11931
+// Module ID: 11948
+// Function ID: 11949
 // Name: getDeviceMediaPhotos
-// Dependencies: [17, 3, 1245, 1383, 11931, 2]
+// Dependencies: [17, 3, 1245, 1383, 11949, 2]
 // Exports: default
 
-// Module 11930 (getDeviceMediaPhotos)
+// Module 11948 (getDeviceMediaPhotos)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import react_nativeDefault from "react-native" /* 11931 */;
+import react_nativeDefault from "react-native" /* 11949 */;
 import size from "module_2" /* 2 */;
 
 const NativeModules = react_native.NativeModules;

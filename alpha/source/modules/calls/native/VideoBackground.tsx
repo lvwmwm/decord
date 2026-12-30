@@ -1,15 +1,15 @@
-// Module ID: 9086
-// Function ID: 9087
+// Module ID: 9083
+// Function ID: 9084
 // Name: VideoBackground
-// Dependencies: [32, 19, 17, 1071, 21, 5398, 12, 9087, 9088, 5395, 575, 2032, 9089, 1189, 5953, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 12, 9084, 9085, 5395, 575, 2032, 9086, 1189, 5953, 2]
 // Exports: useDominantColorFromImage
 
-// Module 9086 (VideoBackground)
+// Module 9083 (VideoBackground)
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1189 */;
 import react_nativeDefault from "react-native" /* 2032 */;
-import VideoBackgroundManagerDefault from "VideoBackgroundManager" /* 9088 */;
-import useProfileTileGradientDefault from "useProfileTileGradient" /* 9089 */;
+import VideoBackgroundManagerDefault from "VideoBackgroundManager" /* 9085 */;
+import useProfileTileGradientDefault from "useProfileTileGradient" /* 9086 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -40,13 +40,13 @@ function useDominantRGBFromImage(arg0, arg1) {
     tmp = first;
   }
   let tmp3 = first;
-  const tmp5 = first(9087)();
+  const tmp5 = first(9084)();
   dependencyMap = tmp5;
   let obj = react;
   let hexToRgbResult;
   const useState = react.useState;
   if (null != arg0) {
-    hexToRgbResult = tmp3(9088).cachedDominantColors[arg0];
+    hexToRgbResult = tmp3(9085).cachedDominantColors[arg0];
   }
   if (hexToRgbResult == null) {
     const obj2 = require("ColorUtils");

@@ -1,16 +1,16 @@
-// Module ID: 19685
-// Function ID: 19686
+// Module ID: 19718
+// Function ID: 19719
 // Name: useConjureCopyBarState
-// Dependencies: [32, 19, 8049, 1114, 4499, 504, 11138, 8067, 2]
+// Dependencies: [32, 19, 8061, 1114, 4499, 504, 11148, 11174, 2]
 // Exports: default
 
-// Module 19685 (useConjureCopyBarState)
+// Module 19718 (useConjureCopyBarState)
 import intl16 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 8067 */;
+import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 11174 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8049 */;
+import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8061 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

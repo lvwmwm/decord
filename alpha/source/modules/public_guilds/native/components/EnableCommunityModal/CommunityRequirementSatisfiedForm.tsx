@@ -1,10 +1,10 @@
-// Module ID: 21234
-// Function ID: 21235
+// Module ID: 21260
+// Function ID: 21261
 // Name: CommunityRequirementSatisfiedForm
-// Dependencies: [19, 17, 21, 6116, 21224, 7032, 2]
+// Dependencies: [19, 17, 21, 6116, 21250, 7032, 2]
 // Exports: default
 
-// Module 21234 (CommunityRequirementSatisfiedForm)
+// Module 21260 (CommunityRequirementSatisfiedForm)
 import react_native from "react-native" /* 17 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
 import react from "react" /* 19 */;
@@ -22,7 +22,7 @@ export default function CommunityRequirementSatisfiedForm(formSwitchDisabled) {
   formSwitchDisabled = formSwitchDisabled.formSwitchDisabled;
   const children = formSwitchDisabled.children;
   let tmp = formSwitchDisabled;
-  let obj = formSwitchDisabled(21224);
+  let obj = formSwitchDisabled(21250);
   const enableCommunitySharedStyles = obj.useEnableCommunitySharedStyles();
   const obj2 = { style: enableCommunitySharedStyles.communityRequirementSatisfiedFormWrapper, children: items };
   items = [children, ];

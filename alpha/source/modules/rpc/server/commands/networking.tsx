@@ -1,9 +1,9 @@
-// Module ID: 16960
-// Function ID: 16961
+// Module ID: 17023
+// Function ID: 17024
 // Name: networking
 // Dependencies: [6084, 1071, 1289, 1259, 2]
 
-// Module 16960 (networking)
+// Module 17023 (networking)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import Constants2 from "Constants" /* 6084 */;

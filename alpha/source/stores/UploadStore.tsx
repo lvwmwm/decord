@@ -1,9 +1,9 @@
-// Module ID: 8618
-// Function ID: 8619
+// Module ID: 8615
+// Function ID: 8616
 // Name: UploadStore
 // Dependencies: [6334, 504, 572, 2]
 
-// Module 8618 (UploadStore)
+// Module 8615 (UploadStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import MessageStore from "MessageStore" /* 6334 */;

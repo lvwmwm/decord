@@ -1,14 +1,14 @@
-// Module ID: 12065
-// Function ID: 12066
+// Module ID: 12083
+// Function ID: 12084
 // Name: BookmarksSpotIllustration
-// Dependencies: [19, 21, 12066, 12067, 12068, 7123, 6122, 2]
+// Dependencies: [19, 21, 12084, 12085, 12086, 7123, 6122, 2]
 
-// Module 12065 (BookmarksSpotIllustration)
+// Module 12083 (BookmarksSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7123 */;
-import _modDef12066 from "module_12066" /* 12066 */;
-import _modDef12067 from "module_12067" /* 12067 */;
-import _modDef12068 from "module_12068" /* 12068 */;
+import _modDef12084 from "module_12084" /* 12084 */;
+import _modDef12085 from "module_12085" /* 12085 */;
+import _modDef12086 from "module_12086" /* 12086 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class BookmarksSpotIllustration {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef12066 };
+let obj2 = { uri: _modDef12084 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef12067 };
+let obj3 = { uri: _modDef12085 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef12068 };
+obj[3] = { uri: _modDef12086 };
 BookmarksSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
-({ uri: _modDef12068 });
+({ uri: _modDef12086 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BookmarksSpotIllustration.native.tsx");
 

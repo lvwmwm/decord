@@ -191,12 +191,12 @@ const items = [
   },
   {
     key: "float",
-    value: function float(scrollLength) {
+    value: function float(NumberResult) {
       const obj = assert;
-      obj.assertFloat32(scrollLength);
+      obj.assertFloat32(NumberResult);
       const uint8Array = new Uint8Array(4);
       const dataView = new DataView(uint8Array.buffer);
-      dataView.setFloat32(0, scrollLength, true);
+      dataView.setFloat32(0, NumberResult, true);
       return this.raw(uint8Array);
     }
   },

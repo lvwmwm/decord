@@ -1,12 +1,12 @@
-// Module ID: 15970
-// Function ID: 15971
+// Module ID: 16047
+// Function ID: 16048
 // Name: GuildHeaderCountsStore
-// Dependencies: [7973, 5250, 5767, 1392, 5591, 504, 572, 2]
+// Dependencies: [7975, 5250, 5767, 1392, 5591, 504, 572, 2]
 
-// Module 15970 (GuildHeaderCountsStore)
+// Module 16047 (GuildHeaderCountsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 7973 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7975 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5767 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -63,7 +63,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "code", memberCount: "constructor" };
+      closure_6[guildId] = { activeChannelsCount: "exports", onlineCount: "AnalyticEvents", memberCount: "AnalyticEvents" };
     }
     closure_6[guildId].memberCount = count;
   },
@@ -71,7 +71,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "code", memberCount: "constructor" };
+      closure_6[guildId] = { activeChannelsCount: "exports", onlineCount: "AnalyticEvents", memberCount: "AnalyticEvents" };
     }
     closure_6[guildId].onlineCount = count;
   },
@@ -79,7 +79,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "code", memberCount: "constructor" };
+      closure_6[guildId] = { activeChannelsCount: "exports", onlineCount: "AnalyticEvents", memberCount: "AnalyticEvents" };
     }
     closure_6[guildId].activeChannelsCount = count;
   }

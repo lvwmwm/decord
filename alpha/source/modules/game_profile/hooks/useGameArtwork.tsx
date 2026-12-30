@@ -1,10 +1,10 @@
-// Module ID: 9646
-// Function ID: 9647
+// Module ID: 9644
+// Function ID: 9645
 // Name: useGameArtwork
 // Dependencies: [32, 19, 2161, 2]
 // Exports: default, getGameArtworkSource, hasGameArtwork
 
-// Module 9646 (useGameArtwork)
+// Module 9644 (useGameArtwork)
 import getGameMediaRefURL from "getGameMediaRefURL" /* 2161 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

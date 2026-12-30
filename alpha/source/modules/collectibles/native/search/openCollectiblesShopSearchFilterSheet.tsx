@@ -1,13 +1,13 @@
-// Module ID: 18576
-// Function ID: 18577
+// Module ID: 18631
+// Function ID: 18632
 // Name: openCollectiblesShopSearchFilterSheet
-// Dependencies: [18575, 5835, 18577, 2128, 2]
+// Dependencies: [18630, 5835, 18632, 2128, 2]
 // Exports: openCollectiblesShopSearchFilterSheet
 
-// Module 18576 (openCollectiblesShopSearchFilterSheet)
+// Module 18631 (openCollectiblesShopSearchFilterSheet)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import CollectiblesShopSearchFilterSheetUtils from "CollectiblesShopSearchFilterSheetUtils" /* 18575 */;
+import CollectiblesShopSearchFilterSheetUtils from "CollectiblesShopSearchFilterSheetUtils" /* 18630 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/collectibles/native/search/openCollectiblesShopSearchFilterSheet.tsx");
@@ -23,6 +23,6 @@ export function openCollectiblesShopSearchFilterSheet(arg0) {
   const result = obj2.trackCollectiblesShopSearchFilterAction(CollectiblesShopSearchFilterSheetUtils.CollectiblesShopSearchFilterCtaName.OPEN, analyticsContext);
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   ActionSheetActionCreatorsDefault;
-  const tmp3 = asyncRequire(18577, dependencyMap.paths);
+  const tmp3 = asyncRequire(18632, dependencyMap.paths);
   openLazy(tmp3, CollectiblesShopSearchFilterSheetUtils.COLLECTIBLES_SHOP_SEARCH_FILTER_SHEET_KEY, { analyticsContext, onClose });
 }

@@ -1,14 +1,14 @@
-// Module ID: 9076
-// Function ID: 9077
+// Module ID: 9073
+// Function ID: 9074
 // Name: useProfileThemeOverrideStore
-// Dependencies: [1071, 560, 6215, 8987, 5405, 2]
+// Dependencies: [1071, 560, 6215, 8984, 5405, 2]
 // Exports: useEffectiveThemeOverride, useHasNonNitroThemeOverride, useIsBannerDisabledByOverride
 
-// Module 9076 (useProfileThemeOverrideStore)
+// Module 9073 (useProfileThemeOverrideStore)
 import Constants from "Constants" /* 1071 */;
 import shared from "shared" /* 5405 */;
 import useThemeDefault from "useTheme" /* 6215 */;
-import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8987 */;
+import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8984 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

@@ -1,20 +1,20 @@
-// Module ID: 17160
-// Function ID: 17161
+// Module ID: 17221
+// Function ID: 17222
 // Name: usePremiumTryItOutPresetShuffle
-// Dependencies: [19, 8902, 1071, 6215, 5405, 17161, 10641, 15796, 7526, 1259, 1114, 2]
+// Dependencies: [19, 8899, 1071, 6215, 5405, 17222, 10639, 15873, 7526, 1259, 1114, 2]
 // Exports: default
 
-// Module 17160 (usePremiumTryItOutPresetShuffle)
+// Module 17221 (usePremiumTryItOutPresetShuffle)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import shared from "shared" /* 5405 */;
 import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7526 */;
-import UserProfileActionCreators from "UserProfileActionCreators" /* 10641 */;
-import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 15796 */;
-import TryItOutPresets from "TryItOutPresets" /* 17161 */;
+import UserProfileActionCreators from "UserProfileActionCreators" /* 10639 */;
+import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 15873 */;
+import TryItOutPresets from "TryItOutPresets" /* 17222 */;
 import react from "react" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8902 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -38,7 +38,7 @@ export default function usePremiumTryItOutPresetShuffle() {
     UserProfileActionCreators;
     obj4 = ProfilePendingImageUtils;
     themeColors = tryItOutPresetConfig.themeColors;
-    obj3 = { assetOrigin: ProfilePendingImageTypes.AssetOriginTypes.NEW_ASSET, imageUri: tryItOutPresetConfig.getBannerSrc(false), staticImageUri: tryItOutPresetConfig.getBannerSrc(true), description: tryItOutPresetConfig.getBannerAltText(), originalAsset: "getId" };
+    obj3 = { assetOrigin: ProfilePendingImageTypes.AssetOriginTypes.NEW_ASSET, imageUri: tryItOutPresetConfig.getBannerSrc(false), staticImageUri: tryItOutPresetConfig.getBannerSrc(true), description: tryItOutPresetConfig.getBannerAltText(), originalAsset: "getGuild" };
     setTryItOutPreset(obj2);
   }, items);
   const items1 = [callback];

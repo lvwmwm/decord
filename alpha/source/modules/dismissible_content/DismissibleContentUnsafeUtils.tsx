@@ -1,16 +1,16 @@
-// Module ID: 7932
-// Function ID: 7933
+// Module ID: 7934
+// Function ID: 7935
 // Name: DismissibleContentUnsafeUtils
-// Dependencies: [5, 1234, 5768, 1088, 7933, 5241, 5235, 11, 5233, 504, 5231, 2]
+// Dependencies: [5, 1234, 5768, 1088, 7935, 5241, 5235, 11, 5233, 504, 5231, 2]
 // Exports: UNSAFE_isSnowflakeBoundDismissibleContentDismissed, UNSAFE_markDismissibleContentAsDismissed, UNSAFE_markSingleUseGuildDismissibleContentAsDismissed, UNSAFE_markSnowflakeBoundGuildDismissibleContentAsDismissed, UNSAFE_markTimeRecurringGuildDismissibleContentAsDismissed, useIsDismissibleContentDismissed_UNSAFE
 
-// Module 7932 (DismissibleContentUnsafeUtils)
+// Module 7934 (DismissibleContentUnsafeUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5233 */;
 import DismissibleContentUtils from "DismissibleContentUtils" /* 5235 */;
 import DismissibleContentTypes from "DismissibleContentTypes" /* 5241 */;
-import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 7933 */;
+import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 7935 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;

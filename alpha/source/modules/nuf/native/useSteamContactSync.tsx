@@ -1,17 +1,17 @@
-// Module ID: 15805
-// Function ID: 15806
+// Module ID: 15882
+// Function ID: 15883
 // Name: useSteamContactSync
-// Dependencies: [5, 32, 19, 17, 502, 7642, 5340, 1071, 3, 504, 15804, 559, 15762, 15763, 7858, 1289, 6146, 1384, 7859, 8197, 2]
+// Dependencies: [5, 32, 19, 17, 502, 7642, 5340, 1071, 3, 504, 15881, 559, 15839, 15840, 7858, 1289, 6146, 1384, 7859, 8194, 2]
 // Exports: default
 
-// Module 15805 (useSteamContactSync)
+// Module 15882 (useSteamContactSync)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import BrowserManager from "BrowserManager" /* 6146 */;
-import SteamContactSyncConnection from "SteamContactSyncConnection" /* 15762 */;
-import SteamContactSyncSettings from "SteamContactSyncSettings" /* 15763 */;
-import SteamContactSyncUtils from "SteamContactSyncUtils" /* 15804 */;
+import SteamContactSyncConnection from "SteamContactSyncConnection" /* 15839 */;
+import SteamContactSyncSettings from "SteamContactSyncSettings" /* 15840 */;
+import SteamContactSyncUtils from "SteamContactSyncUtils" /* 15881 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -26,10 +26,10 @@ let c13, c7, c8, closure_1, closure_2, closure_4, closure_6, constants, set, set
 let c10;
 let closure_12;
 let unpackModuleId;
-const f112620 = (type) => type.type === constants.STEAM && !type.revoked;
+const f113100 = (type) => type.type === constants.STEAM && !type.revoked;
 function getSteamConnection() {
   const accounts = ConnectedAccountsStore.getAccounts();
-  return accounts.find(f112620);
+  return accounts.find(f113100);
 }
 const AppState = react_native.AppState;
 ({ PlatformTypes: c10, RelationshipTypes: unpackModuleId, WebBrowserType: closure_12 } = Constants);
@@ -2084,7 +2084,7 @@ export default function useSteamContactSync(current) {
                       callback12();
                     } else {
                       const accounts = ConnectedAccountsStore.getAccounts();
-                      if (null != accounts.find(f112620)) {
+                      if (null != accounts.find(f113100)) {
                         callback21();
                       } else {
                         callback12();

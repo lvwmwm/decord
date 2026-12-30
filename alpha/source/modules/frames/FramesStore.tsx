@@ -272,7 +272,7 @@ let obj = {
           }
           const obj2 = { id, applicationId, intent, surface, launchRequestId: value.launchRequestId, state: "launched", data: obj3 };
           const _Date = Date;
-          obj3 = { url: tmp6, connectedSince: Date.now(), layoutMode: metroImportAll.FOCUSED, activityPanelMode: ActivityPanelModes.PANEL, proxyTicket, proxyTicketRefreshing: false, proxyTicketRequestId: null, proxyTicketForRefresh: tmp16, orientationLock: null, pipOrientationLock: null, runsInBackground: false, audioRunsInBackground: false, pictureInPictureInteractive: false, poolVisibility: "unpooled", allowHiddenAudio: false, muted, userMuted: false, iframeId: null, pageLoaded: false, hostWindowKey, launch, invite };
+          obj3 = { url: tmp6, connectedSince: Date.now(), layoutMode: metroImportAll.FOCUSED, activityPanelMode: ActivityPanelModes.PANEL, proxyTicket, proxyTicketRefreshing: false, proxyTicketRequestId: null, proxyTicketForRefresh: tmp16, orientationLock: null, pipOrientationLock: null, runsInBackground: false, audioRunsInBackground: false, poolVisibility: "unpooled", allowHiddenAudio: false, muted, userMuted: false, iframeId: null, pageLoaded: false, hostWindowKey, launch, invite };
           set = map.set;
           const value4 = map1.get(applicationId);
           tmp16 = null != value4;
@@ -444,31 +444,6 @@ let obj = {
           set = tmp3.set;
           const merged = Object.assign(value);
           obj2 = { runsInBackground: tmp };
-          const merged1 = Object.assign(value.data);
-          const result = set(frameId, obj);
-          flag2 = true;
-        }
-        tmp6 = flag2;
-      }
-      flag = tmp6;
-    }
-    return flag;
-  },
-  FRAME_SET_PICTURE_IN_PICTURE_INTERACTIVE: function handleSetPictureInPictureInteractive(frameId) {
-    let obj2;
-    frameId = frameId.frameId;
-    let flag = false;
-    if (null != frameId) {
-      const value = map.get(frameId);
-      let tmp6 = authStore(value);
-      const tmp3 = map;
-      if (tmp6) {
-        let flag2 = tmp2(value.data);
-        if (flag2) {
-          const obj = { data: obj2 };
-          set = tmp3.set;
-          const merged = Object.assign(value);
-          obj2 = { pictureInPictureInteractive: tmp };
           const merged1 = Object.assign(value.data);
           const result = set(frameId, obj);
           flag2 = true;
@@ -778,7 +753,7 @@ let obj = {
           const obj = { data: obj2 };
           set = tmp.set;
           const merged = Object.assign(value);
-          obj2 = { iframeId, demoStatus: undefined, pageLoaded: false, pictureInPictureInteractive: false };
+          obj2 = { iframeId, demoStatus: undefined, pageLoaded: false };
           const merged1 = Object.assign(value.data);
           const merged2 = Object.assign(closure_15);
           const result = set(frameId, obj);
@@ -810,7 +785,7 @@ let obj = {
           const obj = { data: obj2 };
           set = tmp2.set;
           const merged = Object.assign(value);
-          obj2 = { iframeId: null, pictureInPictureInteractive: false };
+          obj2 = { iframeId: null };
           const merged1 = Object.assign(value.data);
           const merged2 = Object.assign(closure_15);
           const result = set(frameId, obj);

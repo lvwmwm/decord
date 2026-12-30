@@ -1,10 +1,10 @@
-// Module ID: 14948
-// Function ID: 14949
+// Module ID: 14968
+// Function ID: 14969
 // Name: isKnownNitroPremiumSound
 // Dependencies: [5594, 6911, 6914, 2]
 // Exports: default
 
-// Module 14948 (isKnownNitroPremiumSound)
+// Module 14968 (isKnownNitroPremiumSound)
 import SoundboardConstants from "SoundboardConstants" /* 6911 */;
 import NitroPremiumSoundUtils from "NitroPremiumSoundUtils" /* 6914 */;
 import SoundboardStore from "SoundboardStore" /* 5594 */;

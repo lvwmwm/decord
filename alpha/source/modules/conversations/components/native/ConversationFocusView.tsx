@@ -1,14 +1,14 @@
-// Module ID: 12584
-// Function ID: 12585
+// Module ID: 12602
+// Function ID: 12603
 // Name: ConversationFocusView
-// Dependencies: [19, 17, 21, 5398, 575, 5917, 12565, 12570, 1114, 5926, 5940, 12585, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5917, 12583, 12588, 1114, 5926, 5940, 12603, 2]
 // Exports: default
 
-// Module 12584 (ConversationFocusView)
+// Module 12602 (ConversationFocusView)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import ConversationsAnalytics2 from "ConversationsAnalytics" /* 12565 */;
-import ConversationNavigatorUtils from "ConversationNavigatorUtils" /* 12570 */;
+import ConversationsAnalytics2 from "ConversationsAnalytics" /* 12583 */;
+import ConversationNavigatorUtils from "ConversationNavigatorUtils" /* 12588 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

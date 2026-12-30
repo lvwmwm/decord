@@ -1,26 +1,26 @@
-// Module ID: 19254
-// Function ID: 19255
+// Module ID: 19309
+// Function ID: 19310
 // Name: VoicePanelDock
-// Dependencies: [19, 17, 5250, 12118, 12142, 12143, 21, 5398, 19255, 1662, 10251, 1114, 10252, 5837, 12117, 504, 12144, 1651, 1383, 13566, 1637, 12235, 1715, 5711, 12122, 7190, 5952, 19253, 19276, 19277, 19282, 19306, 2]
+// Dependencies: [19, 17, 5250, 12136, 12160, 12161, 21, 5398, 19310, 1662, 10249, 1114, 10250, 5837, 12135, 504, 12162, 1651, 1383, 13584, 1637, 12253, 1715, 5711, 12140, 7190, 5952, 19308, 19331, 19332, 19337, 19361, 2]
 
-// Module 19254 (VoicePanelDock)
+// Module 19309 (VoicePanelDock)
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import HapticUtils from "HapticUtils" /* 5837 */;
 import timing_timing from "timing/timing" /* 5952 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
-import ContextMenu from "ContextMenu" /* 10251 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 10252 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12117 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12118 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12122 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 12235 */;
-import useVoicePanelDockContextMenuItemsDefault from "useVoicePanelDockContextMenuItems" /* 19255 */;
+import ContextMenu from "ContextMenu" /* 10249 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 10250 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12135 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12136 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12140 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 12253 */;
+import useVoicePanelDockContextMenuItemsDefault from "useVoicePanelDockContextMenuItems" /* 19310 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12142 */;
-import GestureConstants from "GestureConstants" /* 12143 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12160 */;
+import GestureConstants from "GestureConstants" /* 12161 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -114,7 +114,7 @@ function DockPressTargetGuard(arg0) {
   const items1 = [channelId];
   const obj = channelId(504);
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
-  channelId(12144);
+  channelId(12162);
   if (null == stateFromStores) {
     return null;
   } else if (tmp5) {

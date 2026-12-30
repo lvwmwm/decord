@@ -1,12 +1,12 @@
-// Module ID: 8830
-// Function ID: 8831
+// Module ID: 8827
+// Function ID: 8828
 // Name: PremiumGiftingUtils
-// Dependencies: [5, 5250, 5403, 8194, 38, 6154, 6229, 8831, 2]
+// Dependencies: [5, 5250, 5403, 8191, 38, 6154, 6229, 8828, 2]
 // Exports: sendGiftMessage, unhandledGiftIntent
 
-// Module 8830 (PremiumGiftingUtils)
+// Module 8827 (PremiumGiftingUtils)
 import MessageConstants from "MessageConstants" /* 5403 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;

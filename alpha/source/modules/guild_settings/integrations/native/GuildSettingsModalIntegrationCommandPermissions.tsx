@@ -1,17 +1,17 @@
-// Module ID: 21078
-// Function ID: 21079
+// Module ID: 21104
+// Function ID: 21105
 // Name: GuildSettingsModalIntegrationCommandPermissions
-// Dependencies: [5, 32, 19, 21079, 1071, 21, 1509, 504, 21080, 21082, 21081, 6080, 7051, 21077, 8096, 1114, 5925, 575, 21083, 12784, 5926, 8273, 21084, 21098, 2]
+// Dependencies: [5, 32, 19, 21105, 1071, 21, 1509, 504, 21106, 21108, 21107, 6080, 7051, 21103, 8093, 1114, 5925, 575, 21109, 12802, 5926, 8270, 21110, 21124, 2]
 // Exports: default
 
-// Module 21078 (GuildSettingsModalIntegrationCommandPermissions)
+// Module 21104 (GuildSettingsModalIntegrationCommandPermissions)
 import Constants from "Constants" /* 1071 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
-import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 21082 */;
+import IntegrationPermissionActionCreatorsAll from "IntegrationPermissionActionCreators" /* 21108 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 21079 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 21105 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// Module ID: 9626
-// Function ID: 9627
+// Module ID: 9624
+// Function ID: 9625
 // Name: RiotGamesNeutralIcon
-// Dependencies: [19, 21, 575, 6121, 9627, 2]
+// Dependencies: [19, 21, 575, 6121, 9625, 2]
 // Exports: RiotGamesNeutralIcon
 
-// Module 9626 (RiotGamesNeutralIcon)
+// Module 9624 (RiotGamesNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 9627 */;
+import AssetRegistry from "AssetRegistry" /* 9625 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

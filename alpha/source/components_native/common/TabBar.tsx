@@ -1,10 +1,10 @@
-// Module ID: 11993
-// Function ID: 11994
+// Module ID: 12011
+// Function ID: 12012
 // Name: TabBar
 // Dependencies: [32, 19, 17, 21, 5398, 575, 7793, 7190, 1114, 2]
 // Exports: default
 
-// Module 11993 (TabBar)
+// Module 12011 (TabBar)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;

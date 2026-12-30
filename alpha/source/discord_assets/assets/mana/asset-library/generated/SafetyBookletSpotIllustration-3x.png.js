@@ -1,8 +1,8 @@
-// Module ID: 12265
-// Function ID: 12266
+// Module ID: 12283
+// Function ID: 12284
 // Dependencies: [2]
 
-// Module 12265
+// Module 12283
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/SafetyBookletSpotIllustration-3x.png.js");

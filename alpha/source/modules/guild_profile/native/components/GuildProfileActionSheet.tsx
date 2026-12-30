@@ -1,10 +1,10 @@
-// Module ID: 9580
-// Function ID: 9581
+// Module ID: 9578
+// Function ID: 9579
 // Name: GuildProfileActionSheet
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 6215, 5917, 8912, 671, 9581, 15139, 15132, 7819, 5953, 7162, 7824, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 6215, 5917, 8909, 671, 9579, 15212, 15205, 7819, 5953, 7162, 7824, 2]
 // Exports: default
 
-// Module 9580 (GuildProfileActionSheet)
+// Module 9578 (GuildProfileActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
@@ -14,8 +14,8 @@ import useThemeDefault from "useTheme" /* 6215 */;
 import BottomSheetModal from "BottomSheetModal" /* 7162 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7819 */;
 import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7824 */;
-import GuildProfileSheetBodyDefault from "GuildProfileSheetBody" /* 9581 */;
-import GuildProfileCTADefault from "GuildProfileCTA" /* 15139 */;
+import GuildProfileSheetBodyDefault from "GuildProfileSheetBody" /* 9579 */;
+import GuildProfileCTADefault from "GuildProfileCTA" /* 15212 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -25,7 +25,7 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp4;
-const GuildProfileCreateTagUpsellDefault = tmp4(15132);
+const GuildProfileCreateTagUpsellDefault = tmp4(15205);
 let react = react_mod;
 const View = react_native.View;
 const VerticalGradient = Constants.VerticalGradient;
@@ -51,7 +51,7 @@ export default function GuildProfileActionSheet(guildId) {
   let tmp = useThemeDefault();
   let obj = guildId(5917);
   const backgroundColor = obj.useToken(nativeDefault.colors.INTERACTIVE_TEXT_HOVER, tmp);
-  let obj2 = guildId(8912);
+  let obj2 = guildId(8909);
   const bottomSheetRef = obj2.useBottomSheetRef();
   ({ bottomSheetRef: c5, bottomSheetClose } = bottomSheetRef);
   let obj3 = guildId(5917);

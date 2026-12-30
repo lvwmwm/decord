@@ -1,12 +1,12 @@
-// Module ID: 20905
-// Function ID: 20906
+// Module ID: 20931
+// Function ID: 20932
 // Name: navigateToSystemDM
-// Dependencies: [5250, 20904, 6240, 2]
+// Dependencies: [5250, 20930, 6240, 2]
 // Exports: default
 
-// Module 20905 (navigateToSystemDM)
+// Module 20931 (navigateToSystemDM)
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6240 */;
-import Constants from "Constants" /* 20904 */;
+import Constants from "Constants" /* 20930 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
 

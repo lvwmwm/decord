@@ -1,10 +1,10 @@
-// Module ID: 19727
-// Function ID: 19728
+// Module ID: 19760
+// Function ID: 19761
 // Name: useConjureNativeMediaUrl
-// Dependencies: [5, 32, 19, 11187, 2]
+// Dependencies: [5, 32, 19, 11206, 2]
 // Exports: useConjureNativeMediaUrl
 
-// Module 19727 (useConjureNativeMediaUrl)
+// Module 19760 (useConjureNativeMediaUrl)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -56,16 +56,16 @@ export function useConjureNativeMediaUrl(projectId) {
       }
     }
   }, []);
-  const callback2 = react.useCallback((scrollLength) => {
+  const callback2 = react.useCallback((NumberResult) => {
     const current = ref3.current;
     ref3.current = null;
     let tmp = null;
     if (null != current) {
       tmp = null;
       if (current > 0) {
-        if (null != scrollLength) {
+        if (null != NumberResult) {
           const _Number = Number;
-          if (Number.isFinite(scrollLength)) {
+          if (Number.isFinite(NumberResult)) {
             tmp = null;
           }
         }

@@ -1,10 +1,10 @@
-// Module ID: 8415
-// Function ID: 8416
+// Module ID: 8412
+// Function ID: 8413
 // Name: ManualReviewDecidedTeenAlertModal
-// Dependencies: [19, 6062, 21, 5926, 8210, 2198, 1114, 3815, 5852, 5852, 1267, 2]
+// Dependencies: [19, 6062, 21, 5926, 8207, 2198, 1114, 3815, 5852, 5852, 1267, 2]
 // Exports: default
 
-// Module 8415 (ManualReviewDecidedTeenAlertModal)
+// Module 8412 (ManualReviewDecidedTeenAlertModal)
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1114 */;
 import _modDef3815 from "module_3815" /* 3815 */;

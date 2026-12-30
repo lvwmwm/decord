@@ -1,17 +1,17 @@
-// Module ID: 9084
-// Function ID: 9085
+// Module ID: 9081
+// Function ID: 9082
 // Name: UserProfileBanner
-// Dependencies: [32, 19, 17, 1071, 21, 5398, 5226, 9085, 1419, 9092, 7032, 1114, 8761, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 5226, 9082, 1419, 9089, 7032, 1114, 8758, 2]
 // Exports: default
 
-// Module 9084 (UserProfileBanner)
+// Module 9081 (UserProfileBanner)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 9085 */;
-import BannerDefault from "Banner" /* 9092 */;
+import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 9082 */;
+import BannerDefault from "Banner" /* 9089 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -104,7 +104,7 @@ export default function UserProfileBanner(user) {
         let tmp14Result = null;
         if (!(setting || first)) {
           const obj5 = { style: tmp.gifTag };
-          tmp14Result = tmp14(tmp17(8761), obj5);
+          tmp14Result = tmp14(tmp17(8758), obj5);
         }
         items[1] = tmp14Result;
         tmp14Result1 = tmp16(PressableOpacity, obj3);

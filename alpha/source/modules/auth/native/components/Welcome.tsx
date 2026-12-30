@@ -1,10 +1,10 @@
-// Module ID: 18710
-// Function ID: 18711
+// Module ID: 18765
+// Function ID: 18766
 // Name: Welcome
-// Dependencies: [19, 17, 18711, 5824, 6232, 1411, 6025, 9716, 1071, 6233, 6038, 21, 5398, 575, 14185, 1114, 38, 1189, 5599, 5926, 6122, 15413, 7492, 15747, 1509, 1637, 504, 18712, 5935, 9956, 1259, 510, 6075, 6885, 18713, 18707, 1510, 6258, 5940, 5431, 7109, 12780, 2]
+// Dependencies: [19, 17, 18766, 5824, 6232, 1411, 6025, 9714, 1071, 6233, 6038, 21, 5398, 575, 14203, 1114, 38, 1189, 5599, 5926, 6122, 15488, 7492, 15824, 1509, 1637, 504, 18767, 5935, 9954, 1259, 510, 6075, 6885, 18768, 18762, 1510, 6258, 5940, 5431, 7109, 12798, 2]
 // Exports: default
 
-// Module 18710 (Welcome)
+// Module 18765 (Welcome)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -17,19 +17,19 @@ import Constants2 from "Constants" /* 6038 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6233 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7492 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9956 */;
-import GuildInviteIconDefault from "GuildInviteIcon" /* 14185 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15413 */;
-import AssetRegistry from "AssetRegistry" /* 15747 */;
-import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18707 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9954 */;
+import GuildInviteIconDefault from "GuildInviteIcon" /* 14203 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15488 */;
+import AssetRegistry from "AssetRegistry" /* 15824 */;
+import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18762 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AgeGateStore from "AgeGateStore" /* 18711 */;
+import AgeGateStore from "AgeGateStore" /* 18766 */;
 import ExperimentStore from "ExperimentStore" /* 5824 */;
 import GuildTemplateStore from "GuildTemplateStore" /* 6232 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import InviteStore from "InviteStore" /* 6025 */;
-import DisplayedInviteStore from "DisplayedInviteStore" /* 9716 */;
+import DisplayedInviteStore from "DisplayedInviteStore" /* 9714 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

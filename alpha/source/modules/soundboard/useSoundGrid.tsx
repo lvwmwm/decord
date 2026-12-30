@@ -1,15 +1,15 @@
-// Module ID: 19318
-// Function ID: 19319
+// Module ID: 19373
+// Function ID: 19374
 // Name: useSoundGrid
-// Dependencies: [32, 19, 5250, 5262, 5330, 5302, 1392, 5594, 6911, 1394, 6913, 8690, 19319, 504, 2183, 19320, 9348, 5935, 19321, 2]
+// Dependencies: [32, 19, 5250, 5262, 5330, 5302, 1392, 5594, 6911, 1394, 6913, 8687, 19374, 504, 2183, 19375, 9346, 5935, 19376, 2]
 // Exports: addNitroPremiumSoundsSection, default, useSearchCategories
 
-// Module 19318 (useSoundGrid)
+// Module 19373 (useSoundGrid)
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import SoundboardTypes from "SoundboardTypes" /* 6913 */;
-import useManageResourcePermissions from "useManageResourcePermissions" /* 9348 */;
-import useSoundOrganizer from "useSoundOrganizer" /* 19319 */;
-import TopSoundboardSoundsActionCreators from "TopSoundboardSoundsActionCreators" /* 19321 */;
+import useManageResourcePermissions from "useManageResourcePermissions" /* 9346 */;
+import useSoundOrganizer from "useSoundOrganizer" /* 19374 */;
+import TopSoundboardSoundsActionCreators from "TopSoundboardSoundsActionCreators" /* 19376 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -241,7 +241,7 @@ export default function useSoundGrid(guild_id) {
       items[HermesBuiltin.arraySpread(items, guildIds, 0)] = stateFromStoresArray;
       const items1 = [];
       items1[HermesBuiltin.arraySpread(items1, items.map((item) => {
-        let items = closure_1_0.get(item);
+        let items = closure_0.get(item);
         if (items == null) {
           items = [];
         }
@@ -370,7 +370,7 @@ export default function useSoundGrid(guild_id) {
           return obj;
         });
         const length = value6.length;
-        const tmp10Result = tmp10(8690);
+        const tmp10Result = tmp10(8687);
         const tmp17 = !(length < tmp10Result.getMaxSoundboardSlots(stateFromStores1) && tmp45) && 0 !== mapped.length || tmp19;
         if (!tmp17) {
           let push = mapped.push;
@@ -402,7 +402,7 @@ export default function useSoundGrid(guild_id) {
               })
         };
         obj11 = { type: tmp10(6913).SoundboardSoundGridSectionType.DEFAULTS };
-        const sortSoundsOldestToNewestCreationDate = tmp10(19319).sortSoundsOldestToNewestCreationDate;
+        const sortSoundsOldestToNewestCreationDate = tmp10(19374).sortSoundsOldestToNewestCreationDate;
         result1 = value7;
         if (null != sortSoundsOldestToNewestCreationDate) {
           result1 = sortSoundsOldestToNewestCreationDate(value7);
@@ -430,7 +430,7 @@ export default function useSoundGrid(guild_id) {
               })
         };
         obj14 = { type: tmp10(6913).SoundboardSoundGridSectionType.DEFAULTS };
-        const sortSoundsOldestToNewestCreationDate2 = tmp10(19319).sortSoundsOldestToNewestCreationDate;
+        const sortSoundsOldestToNewestCreationDate2 = tmp10(19374).sortSoundsOldestToNewestCreationDate;
         result2 = value8;
         if (null != sortSoundsOldestToNewestCreationDate2) {
           result2 = sortSoundsOldestToNewestCreationDate2(value8);
@@ -456,7 +456,7 @@ export default function useSoundGrid(guild_id) {
 };
 export function addNitroPremiumSoundsSection(arr, arr2, arg2) {
   let obj2;
-  const f120443 = (categoryInfo) => categoryInfo.categoryInfo.type === FAVORITES;
+  const f120882 = (categoryInfo) => categoryInfo.categoryInfo.type === FAVORITES;
   if (0 === arr2.length) {
     return arr;
   } else {
@@ -474,15 +474,15 @@ export function addNitroPremiumSoundsSection(arr, arr2, arg2) {
     const tmp16 = require;
     if (arg2) {
       const FREQUENTLY_USED = SoundboardSoundGridSectionType.FREQUENTLY_USED;
-      let found = arr.find(f120443);
+      let found = arr.find(f120882);
       if (found == null) {
         const FAVORITES = tmp16(6913).SoundboardSoundGridSectionType.FAVORITES;
-        found = arr.find(f120443);
+        found = arr.find(f120882);
       }
       found1 = found;
     } else {
       const DEFAULTS = SoundboardSoundGridSectionType.DEFAULTS;
-      found1 = arr.find(f120443);
+      found1 = arr.find(f120882);
     }
     if (null == found1) {
       let tmp11 = arr;

@@ -1,25 +1,25 @@
-// Module ID: 13532
-// Function ID: 13533
+// Module ID: 13550
+// Function ID: 13551
 // Name: TypingIndicator
-// Dependencies: [19, 17, 10141, 5929, 6285, 10183, 13031, 1392, 1071, 21, 13030, 504, 5398, 575, 13034, 13533, 6022, 1259, 13534, 7835, 7862, 13536, 1662, 5917, 5431, 5937, 5943, 13546, 1189, 5926, 13550, 2]
+// Dependencies: [19, 17, 10139, 5929, 6285, 10181, 13049, 1392, 1071, 21, 13048, 504, 5398, 575, 13052, 13551, 6022, 1259, 13552, 7835, 7862, 13554, 1662, 5917, 5431, 5937, 5943, 13564, 1189, 5926, 13568, 2]
 // Exports: hasTypingIndicatorContent, useTypingUserIdsForDisplay
 
-// Module 13532 (TypingIndicator)
+// Module 13550 (TypingIndicator)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import native from "native" /* 5431 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
-import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10141 */;
-import SlowmodeStore from "SlowmodeStore" /* 10183 */;
-import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13533 */;
-import getViewedTypingIndicatorStyleAnalyticsDefault from "getViewedTypingIndicatorStyleAnalytics" /* 13534 */;
-import openCustomTypingIndicatorAnnounceActionSheet from "openCustomTypingIndicatorAnnounceActionSheet" /* 13536 */;
+import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10139 */;
+import SlowmodeStore from "SlowmodeStore" /* 10181 */;
+import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13551 */;
+import getViewedTypingIndicatorStyleAnalyticsDefault from "getViewedTypingIndicatorStyleAnalytics" /* 13552 */;
+import openCustomTypingIndicatorAnnounceActionSheet from "openCustomTypingIndicatorAnnounceActionSheet" /* 13554 */;
 import react from "react" /* 19 */;
 import DevSettingsStore from "DevSettingsStore" /* 5929 */;
 import RawGuildEmojiStore from "RawGuildEmojiStore" /* 6285 */;
-import TypingStore from "TypingStore" /* 13031 */;
+import TypingStore from "TypingStore" /* 13049 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -30,8 +30,8 @@ let currentUser;
 let closure_12;
 let closure_14;
 let map1;
-const f108098 = () => DevSettingsStore.get("preview_own_typing_indicator");
-const f108099 = () => {
+const f108312 = () => DevSettingsStore.get("preview_own_typing_indicator");
+const f108313 = () => {
   currentUser = currentUser.getCurrentUser();
   let id;
   if (currentUser != null) {
@@ -299,10 +299,10 @@ const memoResult = react.memo(function TypingIndicator(channel) {
   typingUserIds = obj.useTypingUserIds(id, 4);
   let items = [DevSettingsStore];
   const obj2 = typingUserIds(stateFromStores1[11]);
-  const stateFromStores = obj2.useStateFromStores(items, f108098);
+  const stateFromStores = obj2.useStateFromStores(items, f108312);
   const items1 = [UserStore];
   const obj3 = typingUserIds(stateFromStores1[11]);
-  stateFromStores1 = obj3.useStateFromStores(items1, f108099);
+  stateFromStores1 = obj3.useStateFromStores(items1, f108313);
   const items2 = [stateFromStores, stateFromStores1, typingUserIds];
   const memo = react.useMemo(() => {
     const tmp = stateFromStores;
@@ -350,10 +350,10 @@ export function useTypingUserIdsForDisplay(id, arg1) {
   typingUserIds = obj.useTypingUserIds(id, arg1);
   const items = [DevSettingsStore];
   const obj2 = typingUserIds(stateFromStores1[11]);
-  const stateFromStores = obj2.useStateFromStores(items, f108098);
+  const stateFromStores = obj2.useStateFromStores(items, f108312);
   const items1 = [UserStore];
   const obj3 = typingUserIds(stateFromStores1[11]);
-  stateFromStores1 = obj3.useStateFromStores(items1, f108099);
+  stateFromStores1 = obj3.useStateFromStores(items1, f108313);
   const items2 = [stateFromStores, stateFromStores1, typingUserIds];
   return react.useMemo(() => {
     const tmp = stateFromStores;

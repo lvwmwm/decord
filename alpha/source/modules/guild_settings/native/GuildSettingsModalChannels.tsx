@@ -1,10 +1,10 @@
-// Module ID: 18912
-// Function ID: 18913
+// Module ID: 18967
+// Function ID: 18968
 // Name: GuildSettingsModalChannels
-// Dependencies: [19, 17, 5250, 5262, 5330, 5340, 1392, 18910, 1071, 21, 5398, 6011, 575, 5602, 5431, 18913, 1114, 5405, 1089, 8423, 1189, 18915, 504, 6921, 6023, 7032, 1637, 5940, 7874, 9405, 9768, 5919, 5407, 5909, 14379, 5109, 8096, 5335, 18916, 7576, 8447, 18917, 18911, 12845, 17950, 14378, 11002, 12746, 6801, 6117, 1383, 5833, 1509, 38, 5947, 2]
+// Dependencies: [19, 17, 5250, 5262, 5330, 5340, 1392, 18965, 1071, 21, 5398, 6011, 575, 5602, 5431, 18968, 1114, 5405, 1089, 8420, 1189, 18970, 504, 6921, 6023, 7032, 1637, 5940, 7874, 9403, 9766, 5919, 5407, 5909, 14397, 5109, 8093, 5335, 18971, 7576, 8444, 18972, 18966, 12863, 18009, 14396, 11000, 12764, 6801, 6117, 1383, 5833, 1509, 38, 5947, 2]
 // Exports: default
 
-// Module 18912 (GuildSettingsModalChannels)
+// Module 18967 (GuildSettingsModalChannels)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
@@ -27,16 +27,16 @@ import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import Pressables from "Pressables" /* 7032 */;
 import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7874 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 8096 */;
-import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8447 */;
-import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12746 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12845 */;
-import canManageChannelListDefault from "canManageChannelList" /* 14378 */;
-import ChannelSortingUtils from "ChannelSortingUtils" /* 14379 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 17950 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18911 */;
-import ChannelReorderActions from "ChannelReorderActions" /* 18913 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 18917 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 8093 */;
+import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8444 */;
+import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12764 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12863 */;
+import canManageChannelListDefault from "canManageChannelList" /* 14396 */;
+import ChannelSortingUtils from "ChannelSortingUtils" /* 14397 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18009 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18966 */;
+import ChannelReorderActions from "ChannelReorderActions" /* 18968 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 18972 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -44,7 +44,7 @@ import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18910 */;
+import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18965 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -255,7 +255,7 @@ function CreateButton(guild) {
           items[1] = obj4;
           const result = showSimpleActionSheet(obj);
         },
-      icon: closure_16(tmp(9768).PlusSmallIcon, { color: "white" })
+      icon: closure_16(tmp(9766).PlusSmallIcon, { color: "white" })
     };
     Button = tmp(5940).Button;
     intl = tmp(1114).intl;
@@ -383,7 +383,7 @@ class Category extends PureComponent {
     obj5 = { title: category.name, numberOfLines: 1, textStyle: tmp.categoryText, viewStyle: items1, icon: tmp3Result };
     items1 = [tmp.categoryView, ];
     let sortingCategoryView = null;
-    FormTitle = tmp6(8423).FormTitle;
+    FormTitle = tmp6(8420).FormTitle;
     if (sortingEnabled) {
       sortingCategoryView = tmp.sortingCategoryView;
     }
@@ -399,7 +399,7 @@ class Category extends PureComponent {
     } else {
       tmp3Result = null;
       if (null != sortHandlers) {
-        const obj7 = { source: tmp12(18915), style: actionIconStyle };
+        const obj7 = { source: tmp12(18970), style: actionIconStyle };
         const Icon = tmp6(1189).Icon;
         tmp3Result = tmp3(Icon, obj7);
       }
@@ -555,13 +555,13 @@ class GuildSettingsModalChannels extends PureComponent3 {
         let _setTimeout = setTimeout;
         tmp.focusTimer = setTimeout(() => {
           let retry;
-          const f149528 = () => {
+          const f149959 = () => {
             if (typeof retry === "function") {
               const diff = tmp - 1;
               if (retry.pendingFocusId === retry) {
                 if (0 < diff) {
                   const _setTimeout = setTimeout;
-                  retry.focusTimer = setTimeout(f149528, 100);
+                  retry.focusTimer = setTimeout(f149959, 100);
                 }
                 retry.revealPendingRow();
               }
@@ -579,7 +579,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
             let c0 = 10;
             if (pendingFocusId.pendingFocusId === retry) {
               let _setTimeout = setTimeout;
-              pendingFocusId.focusTimer = setTimeout(f149528, 100);
+              pendingFocusId.focusTimer = setTimeout(f149959, 100);
               obj2.revealPendingRow();
             }
           }
@@ -948,7 +948,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
           }
           let tmp5 = null == parent_id || null != tmp2;
           if (tmp5) {
-            const tmp8Result = tmp8(14378);
+            const tmp8Result = tmp8(14396);
             tmp5 = tmp8Result.canViewChannelList(tmp2) && canManageChannelListDefault(tmp2, guild);
             const canViewChannelListResult = tmp8Result.canViewChannelList(tmp2) && canManageChannelListDefault(tmp2, guild);
           }

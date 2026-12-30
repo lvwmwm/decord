@@ -1,10 +1,10 @@
-// Module ID: 14277
-// Function ID: 14278
+// Module ID: 14295
+// Function ID: 14296
 // Name: AcceptInvite
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 1662, 7025, 1258, 5917, 14278, 14279, 14282, 1419, 1453, 1503, 6122, 14287, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 1662, 7025, 1258, 5917, 14296, 14297, 14300, 1419, 1453, 1503, 6122, 14305, 2]
 // Exports: default
 
-// Module 14277 (AcceptInvite)
+// Module 14295 (AcceptInvite)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
@@ -14,10 +14,10 @@ import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import useToken from "useToken" /* 5917 */;
 import Card_Card from "Card/Card" /* 7025 */;
-import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 14278 */;
-import InviteDetailsDefault from "InviteDetails" /* 14279 */;
-import InviteError from "InviteError" /* 14282 */;
-import InviteBackgroundImage from "InviteBackgroundImage" /* 14287 */;
+import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 14296 */;
+import InviteDetailsDefault from "InviteDetails" /* 14297 */;
+import InviteError from "InviteError" /* 14300 */;
+import InviteBackgroundImage from "InviteBackgroundImage" /* 14305 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -192,7 +192,7 @@ export default function AcceptInvite(invite) {
   const obj5 = { style: items1, children: items2 };
   items1 = [tmp2.parentContainer, { height, width }];
   const obj6 = { style: { height, width }, children: tmp13Result };
-  const layout = tmp3(14278)().layout;
+  const layout = tmp3(14296)().layout;
   const tmp11 = metroImportDefault;
   if (null != tmp7) {
     const obj7 = { source: tmp7, style: items };

@@ -1,13 +1,13 @@
-// Module ID: 12168
-// Function ID: 12169
+// Module ID: 12186
+// Function ID: 12187
 // Name: VoiceChannelAppActionCreators
-// Dependencies: [5579, 572, 11243, 8027, 2]
+// Dependencies: [5579, 572, 11262, 8039, 2]
 // Exports: closeVoiceChannelApp, toggleVoiceChannelAppSurface
 
-// Module 12168 (VoiceChannelAppActionCreators)
+// Module 12186 (VoiceChannelAppActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import leaveFrame from "leaveFrame" /* 8027 */;
-import voiceChannelAppSession from "voiceChannelAppSession" /* 11243 */;
+import leaveFrame from "leaveFrame" /* 8039 */;
+import voiceChannelAppSession from "voiceChannelAppSession" /* 11262 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 11918
-// Function ID: 11919
+// Module ID: 11936
+// Function ID: 11937
 // Name: UploadPreviewActionSheet
-// Dependencies: [32, 19, 17, 1071, 7820, 21, 5398, 575, 38, 6736, 1503, 1637, 5935, 11919, 5835, 6749, 11920, 1383, 1259, 10187, 6117, 6747, 7819, 7162, 5925, 5926, 9145, 11936, 7114, 7023, 11947, 1114, 7022, 11949, 6978, 11951, 5940, 6142, 2]
+// Dependencies: [32, 19, 17, 1071, 7820, 21, 5398, 575, 38, 6736, 1503, 1637, 5935, 11937, 5835, 6749, 11938, 1383, 1259, 10185, 6117, 6747, 7819, 7162, 5925, 5926, 9142, 11954, 7114, 7023, 11965, 1114, 7022, 11967, 6978, 11969, 5940, 6142, 2]
 // Exports: default
 
-// Module 11918 (UploadPreviewActionSheet)
+// Module 11936 (UploadPreviewActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -13,9 +13,9 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import utils_UploadUtils from "utils/UploadUtils" /* 6747 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7820 */;
-import MediaDraftAnalytics from "MediaDraftAnalytics" /* 10187 */;
-import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11919 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11920 */;
+import MediaDraftAnalytics from "MediaDraftAnalytics" /* 10185 */;
+import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11937 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11938 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

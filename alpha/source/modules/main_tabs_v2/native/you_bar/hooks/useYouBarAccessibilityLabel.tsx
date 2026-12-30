@@ -1,22 +1,22 @@
-// Module ID: 19210
-// Function ID: 19211
+// Module ID: 19265
+// Function ID: 19266
 // Name: useYouBarAccessibilityLabel
-// Dependencies: [5987, 5250, 5330, 5787, 5340, 7974, 5591, 1071, 5599, 5226, 10834, 8906, 504, 10832, 10833, 10840, 1114, 5788, 10843, 2]
+// Dependencies: [5987, 5250, 5330, 5787, 5340, 7976, 5591, 1071, 5599, 5226, 10832, 8903, 504, 10830, 10831, 10838, 1114, 5788, 10841, 2]
 // Exports: useYouBarAccessibilityLabel
 
-// Module 19210 (useYouBarAccessibilityLabel)
+// Module 19265 (useYouBarAccessibilityLabel)
 import Constants from "Constants" /* 1071 */;
 import UserUtils from "UserUtils" /* 5599 */;
-import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10832 */;
-import useUserVoiceActivity from "useUserVoiceActivity" /* 10833 */;
-import isGameActivityDefault from "isGameActivity" /* 10840 */;
-import getActivityStatusTextDefault from "getActivityStatusText" /* 10843 */;
+import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10830 */;
+import useUserVoiceActivity from "useUserVoiceActivity" /* 10831 */;
+import isGameActivityDefault from "isGameActivity" /* 10838 */;
+import getActivityStatusTextDefault from "getActivityStatusText" /* 10841 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import PresenceStore from "PresenceStore" /* 5787 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7974 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7976 */;
 import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import size from "module_2" /* 2 */;
 
@@ -45,15 +45,15 @@ export function useYouBarAccessibilityLabel(stateFromStores) {
     text = setting.text;
   }
   let tmp7 = null;
-  const useGameMentionsAsPlainText = tmp3(10834).useGameMentionsAsPlainText;
-  tmp3(10834);
+  const useGameMentionsAsPlainText = tmp3(10832).useGameMentionsAsPlainText;
+  tmp3(10832);
   if ("" !== text) {
     tmp7 = text;
   }
   dependencyMap = useGameMentionsAsPlainText(tmp7);
   let primaryGuild;
-  const getUserPrimaryGuild = tmp3(8906).getUserPrimaryGuild;
-  tmp3(8906);
+  const getUserPrimaryGuild = tmp3(8903).getUserPrimaryGuild;
+  tmp3(8903);
   if (stateFromStores != null) {
     primaryGuild = stateFromStores.primaryGuild;
   }

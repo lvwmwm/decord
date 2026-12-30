@@ -1,10 +1,10 @@
-// Module ID: 8084
-// Function ID: 8085
+// Module ID: 8081
+// Function ID: 8082
 // Name: oauth2/actions
 // Dependencies: [5, 5250, 5302, 1071, 1289, 6075, 1080, 2]
 // Exports: acceptWhitelist, authorize, fetchAuthorization, fetchChannels, finishUserCode, finishUserCodeTwoWayLinkError, logoutWithRedirect, startSamsungAuthorization, verifyUserCode
 
-// Module 8084 (oauth2/actions)
+// Module 8081 (oauth2/actions)
 import utils_PathUtils from "utils/PathUtils" /* 1080 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6075 */;

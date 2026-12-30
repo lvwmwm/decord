@@ -1,13 +1,13 @@
-// Module ID: 16237
-// Function ID: 16238
+// Module ID: 16300
+// Function ID: 16301
 // Name: OrbChallengesStore
-// Dependencies: [1392, 16238, 504, 572, 16239, 2]
+// Dependencies: [1392, 16301, 504, 572, 16302, 2]
 
-// Module 16237 (OrbChallengesStore)
+// Module 16300 (OrbChallengesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import OrbChallengeTypes from "OrbChallengeTypes" /* 16238 */;
-import OrbChallengeActionCreators from "OrbChallengeActionCreators" /* 16239 */;
+import OrbChallengeTypes from "OrbChallengeTypes" /* 16301 */;
+import OrbChallengeActionCreators from "OrbChallengeActionCreators" /* 16302 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
@@ -67,7 +67,7 @@ class OrbChallengesStore extends Store {
     };
     const tmp22 = new tmp2(DispatcherDefault, obj, new.target, tmp2, tmp, this);
     let closure_0 = tmp22;
-    tmp22.state = { challenges: [], isFetchingChallenges: false, hasFetchedChallenges: false, fetchChallengesError: null, isClaimingChallengeMap: {}, claimChallengeErrorMap: {}, orbRewardMultiplier: null, nitroGatedOrbMultiplier: null, achievementUnreadState: null, lastFetchedPremiumType: "formatToPlainString", userOpenedWalletViaProfileDCF: "M2 5H1v2h1V5ZM6 5H5v2h1V5Z" };
+    tmp22.state = { challenges: [], isFetchingChallenges: false, hasFetchedChallenges: false, fetchChallengesError: null, isClaimingChallengeMap: {}, claimChallengeErrorMap: {}, orbRewardMultiplier: null, nitroGatedOrbMultiplier: null, achievementUnreadState: null, lastFetchedPremiumType: "formatToPlainString", userOpenedWalletViaProfileDCF: "M4 2H3v1h1V2Z" };
     tmp22.challengesForOrbWalletCache = null;
     return tmp22;
   }
@@ -100,7 +100,7 @@ class OrbChallengesStore extends Store {
     }
   }
   handleReset() {
-    this.state = { challenges: [], isFetchingChallenges: false, hasFetchedChallenges: false, fetchChallengesError: null, isClaimingChallengeMap: {}, claimChallengeErrorMap: {}, orbRewardMultiplier: null, nitroGatedOrbMultiplier: null, achievementUnreadState: null, lastFetchedPremiumType: "formatToPlainString", userOpenedWalletViaProfileDCF: "M2 5H1v2h1V5ZM6 5H5v2h1V5Z" };
+    this.state = { challenges: [], isFetchingChallenges: false, hasFetchedChallenges: false, fetchChallengesError: null, isClaimingChallengeMap: {}, claimChallengeErrorMap: {}, orbRewardMultiplier: null, nitroGatedOrbMultiplier: null, achievementUnreadState: null, lastFetchedPremiumType: "formatToPlainString", userOpenedWalletViaProfileDCF: "M4 2H3v1h1V2Z" };
   }
   handleConnectionOpen() {
     const hasFetchedChallenges = this.state.hasFetchedChallenges;

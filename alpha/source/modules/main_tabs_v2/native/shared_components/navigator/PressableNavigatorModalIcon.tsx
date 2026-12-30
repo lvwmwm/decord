@@ -1,13 +1,13 @@
-// Module ID: 9300
-// Function ID: 9301
+// Module ID: 9297
+// Function ID: 9298
 // Name: PressableNavigatorModalIcon
-// Dependencies: [21, 9296, 9286, 9297, 9301, 1114, 2]
+// Dependencies: [21, 9293, 9283, 9294, 9298, 1114, 2]
 // Exports: default
 
-// Module 9300 (PressableNavigatorModalIcon)
+// Module 9297 (PressableNavigatorModalIcon)
 import Fragment from "Fragment" /* 21 */;
-import HeaderShared from "HeaderShared" /* 9286 */;
-import PressableNavigatorButtonWrapperDefault from "PressableNavigatorButtonWrapper" /* 9296 */;
+import HeaderShared from "HeaderShared" /* 9283 */;
+import PressableNavigatorButtonWrapperDefault from "PressableNavigatorButtonWrapper" /* 9293 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -33,5 +33,5 @@ export default function PressableNavigatorModalIcon(onPress) {
   } else {
     stringResult = string(t.cpT0Cq);
   }
-  return <tmp4 isModal><HeaderIconButton source={importDefault("back" === str ? 9297 : 9301)} onPress={goBack} accessibilityLabel={stringResult} /></tmp4>;
+  return <tmp4 isModal><HeaderIconButton source={importDefault("back" === str ? 9294 : 9298)} onPress={goBack} accessibilityLabel={stringResult} /></tmp4>;
 };

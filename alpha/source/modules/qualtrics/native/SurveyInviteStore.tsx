@@ -1,10 +1,10 @@
-// Module ID: 19200
-// Function ID: 19201
+// Module ID: 19255
+// Function ID: 19256
 // Name: SurveyInviteStore
 // Dependencies: [560, 2]
 // Exports: setSurveyInviteVisible, useIsSurveyInviteVisible
 
-// Module 19200 (SurveyInviteStore)
+// Module 19255 (SurveyInviteStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

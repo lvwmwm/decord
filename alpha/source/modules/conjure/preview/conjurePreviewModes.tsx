@@ -1,13 +1,13 @@
-// Module ID: 11086
-// Function ID: 11087
+// Module ID: 11097
+// Function ID: 11098
 // Name: conjurePreviewModes
-// Dependencies: [8004, 5553, 11087, 11088, 11089, 2]
+// Dependencies: [8010, 5553, 8012, 11098, 11099, 2]
 // Exports: previewBotInstallBlocksMode, previewCapabilitiesFromSurfaces, previewModeAvailability, profileSurfaceAvailability, profileWidgetState, requiresPermissionReview, resolvePreviewMode, showsFramePreview
 
-// Module 11086 (conjurePreviewModes)
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 8004 */;
-import applicationWidgetSurfaces from "applicationWidgetSurfaces" /* 11088 */;
-import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 11089 */;
+// Module 11097 (conjurePreviewModes)
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 8010 */;
+import applicationWidgetSurfaces from "applicationWidgetSurfaces" /* 11098 */;
+import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 11099 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -96,12 +96,12 @@ export function profileWidgetState(installScope) {
   }
   return str;
 }
-export function resolvePreviewMode(arg0, result2) {
+export function resolvePreviewMode(arg0, memo2) {
   let defaultMode = arg0;
   if (null == arg0) {
-    defaultMode = result2.defaultMode;
+    defaultMode = memo2.defaultMode;
   } else {
-    const modes = result2.modes;
+    const modes = memo2.modes;
   }
   return defaultMode;
 }

@@ -1,19 +1,19 @@
-// Module ID: 20002
-// Function ID: 20003
+// Module ID: 20027
+// Function ID: 20028
 // Name: GuildChannelRow
-// Dependencies: [19, 17, 9308, 21, 5398, 575, 6023, 20003, 6122, 6921, 20005, 19995, 2]
+// Dependencies: [19, 17, 9305, 21, 5398, 575, 6023, 20028, 6122, 6921, 20030, 20020, 2]
 
-// Module 20002 (GuildChannelRow)
+// Module 20027 (GuildChannelRow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useChannelNameDefault from "useChannelName" /* 6023 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6921 */;
-import SearchConstants from "SearchConstants" /* 9308 */;
-import SearchListRow2 from "SearchListRow" /* 19995 */;
-import ChannelContent from "ChannelContent" /* 20003 */;
-import renderChannelItem from "renderChannelItem" /* 20005 */;
+import SearchConstants from "SearchConstants" /* 9305 */;
+import SearchListRow2 from "SearchListRow" /* 20020 */;
+import ChannelContent from "ChannelContent" /* 20028 */;
+import renderChannelItem from "renderChannelItem" /* 20030 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

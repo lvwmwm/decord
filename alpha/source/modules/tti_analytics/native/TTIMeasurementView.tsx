@@ -1,10 +1,10 @@
-// Module ID: 12781
-// Function ID: 12782
+// Module ID: 12799
+// Function ID: 12800
 // Name: TTIMeasurementView
-// Dependencies: [5915, 12782, 2]
+// Dependencies: [5915, 12800, 2]
 
-// Module 12781 (TTIMeasurementView)
-import TTIMeasurementNativeComponentDefault from "TTIMeasurementNativeComponent" /* 12782 */;
+// Module 12799 (TTIMeasurementView)
+import TTIMeasurementNativeComponentDefault from "TTIMeasurementNativeComponent" /* 12800 */;
 import requireNativeComponentOrDefault from "requireNativeComponentOrDefault" /* 5915 */;
 import size from "module_2" /* 2 */;
 

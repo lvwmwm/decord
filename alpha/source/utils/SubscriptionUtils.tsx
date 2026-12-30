@@ -1,16 +1,16 @@
-// Module ID: 12366
-// Function ID: 12367
+// Module ID: 12384
+// Function ID: 12385
 // Name: SubscriptionUtils
-// Dependencies: [32, 19, 2187, 1071, 1394, 38, 12367, 2183, 7915, 504, 12369, 2178, 2]
+// Dependencies: [32, 19, 2187, 1071, 1394, 38, 12385, 2183, 7917, 504, 12387, 2178, 2]
 // Exports: didBeginPurchaseFlowOnFractionalPremium, getOrFetchSubscriptionPlan, getSubscriptionPauseDurations, getSubscriptionPlans, getSubscriptionSKUs, subscriptionCanDowngrade, subscriptionCanSwitchImmediately, useGetOrFetchSubscriptionPlan
 
-// Module 12366 (SubscriptionUtils)
+// Module 12384 (SubscriptionUtils)
 import _modDef38 from "module_38" /* 38 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
-import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7915 */;
-import CheckoutError from "CheckoutError" /* 12367 */;
-import PauseDuration from "PauseDuration" /* 12369 */;
+import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7917 */;
+import CheckoutError from "CheckoutError" /* 12385 */;
+import PauseDuration from "PauseDuration" /* 12387 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2187 */;
@@ -25,7 +25,7 @@ let c9;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-const f105780 = (planId) => {
+const f105994 = (planId) => {
   const value = SubscriptionPlanStore.get(planId.planId);
   _modDef38(null != value, "Unable to fetch plan");
   return value;
@@ -37,11 +37,11 @@ let result = size.fileFinishedImporting("utils/SubscriptionUtils.tsx");
 
 export function getSubscriptionPlans(items) {
   items = items.items;
-  return items.map(f105780);
+  return items.map(f105994);
 }
 export function getSubscriptionSKUs(items) {
   items = items.items;
-  const mapped = items.map(f105780);
+  const mapped = items.map(f105994);
   return mapped.map((skuId) => skuId.skuId);
 }
 export function subscriptionCanSwitchImmediately(getCurrentSubscriptionPlanIdForGroup, newPlanId, arr) {
@@ -113,7 +113,7 @@ export function getOrFetchSubscriptionPlan(subscriptionPlanId, arg1) {
     const result = obj3.castPremiumSubscriptionAsSkuId(tmp5.skuId);
     const tmp12 = require;
     if (!obj.isFetchingForSKU(result)) {
-      const tmp12Result = tmp12(7915);
+      const tmp12Result = tmp12(7917);
       const subscriptionPlansForSKU = tmp12Result.fetchSubscriptionPlansForSKU(result, arg1);
     }
   }

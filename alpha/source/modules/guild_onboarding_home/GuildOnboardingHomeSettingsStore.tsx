@@ -1,9 +1,9 @@
-// Module ID: 7937
-// Function ID: 7938
+// Module ID: 7939
+// Function ID: 7940
 // Name: GuildOnboardingHomeSettingsStore
 // Dependencies: [504, 572, 2]
 
-// Module 7937 (GuildOnboardingHomeSettingsStore)
+// Module 7939 (GuildOnboardingHomeSettingsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

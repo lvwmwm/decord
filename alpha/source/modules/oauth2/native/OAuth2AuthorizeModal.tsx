@@ -1,10 +1,10 @@
-// Module ID: 8075
-// Function ID: 8076
+// Module ID: 8073
+// Function ID: 8074
 // Name: OAuth2AuthorizeModal
-// Dependencies: [19, 17, 21, 5398, 575, 8076, 1637, 1662, 5937, 7032, 1114, 13437, 7107, 5926, 7791, 15606, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 8074, 1637, 1662, 5937, 7032, 1114, 13455, 7107, 5926, 7791, 15681, 2]
 // Exports: default
 
-// Module 8075 (OAuth2AuthorizeModal)
+// Module 8073 (OAuth2AuthorizeModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import spring_spring from "spring/spring" /* 5937 */;
@@ -51,7 +51,7 @@ export default function OAuth2AuthorizeModal(arg0) {
   let tmp8;
   const tmp = closure_8();
   const tmp2 = sharedValue;
-  const tmp4 = sharedValue(8076)(arg0);
+  const tmp4 = sharedValue(8074)(arg0);
   _require = tmp4;
   const top = sharedValue(1637)().top;
   const obj = require("module_1662");
@@ -113,7 +113,7 @@ export default function OAuth2AuthorizeModal(arg0) {
   };
   if (null != tmp4.backStep) {
     const obj7 = { color: tmp2(575).colors.INTERACTIVE_TEXT_DEFAULT };
-    const ArrowSmallLeftIcon = tmp5(13437).ArrowSmallLeftIcon;
+    const ArrowSmallLeftIcon = tmp5(13455).ArrowSmallLeftIcon;
     tmp13Result = tmp13(ArrowSmallLeftIcon, obj7);
   } else {
     const obj8 = { color: tmp2(575).colors.INTERACTIVE_TEXT_DEFAULT };
@@ -133,7 +133,7 @@ export default function OAuth2AuthorizeModal(arg0) {
   const obj12 = { bottom: true, style: tmp.contentContainer, children: closure_5(tmp2Result, obj13) };
   const SafeAreaPaddingView = tmp5(7791).SafeAreaPaddingView;
   obj13 = { onScroll: callback, centerContent: true };
-  tmp2Result = tmp2(15606);
+  tmp2Result = tmp2(15681);
   const merged = Object.assign(tmp4);
   items6[1] = closure_5(SafeAreaPaddingView, obj12);
   return closure_6(View, obj3);

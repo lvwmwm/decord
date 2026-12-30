@@ -1,13 +1,13 @@
-// Module ID: 13792
-// Function ID: 13793
+// Module ID: 13810
+// Function ID: 13811
 // Name: useChatInputFloatingWidth
-// Dependencies: [19, 13530, 1662, 5952, 2]
+// Dependencies: [19, 13548, 1662, 5952, 2]
 // Exports: default
 
-// Module 13792 (useChatInputFloatingWidth)
+// Module 13810 (useChatInputFloatingWidth)
 import _mod1662 from "module_1662" /* 1662 */;
 import timing_timing from "timing/timing" /* 5952 */;
-import ChatInputConstants from "ChatInputConstants" /* 13530 */;
+import ChatInputConstants from "ChatInputConstants" /* 13548 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

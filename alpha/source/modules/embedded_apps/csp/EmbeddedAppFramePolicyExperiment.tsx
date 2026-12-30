@@ -1,10 +1,10 @@
-// Module ID: 8011
-// Function ID: 8012
+// Module ID: 8020
+// Function ID: 8021
 // Name: EmbeddedAppFramePolicyExperiment
 // Dependencies: [1456, 2]
 // Exports: getIsEmbeddedAppFramePolicyEnabled, useIsEmbeddedAppFramePolicyEnabled
 
-// Module 8011 (EmbeddedAppFramePolicyExperiment)
+// Module 8020 (EmbeddedAppFramePolicyExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

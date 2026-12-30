@@ -1,16 +1,16 @@
-// Module ID: 19183
-// Function ID: 19184
+// Module ID: 19238
+// Function ID: 19239
 // Name: GuildsBarItemUnavailableGuilds
-// Dependencies: [19, 17, 6265, 21, 5398, 575, 5833, 1114, 504, 6122, 19172, 2]
+// Dependencies: [19, 17, 6265, 21, 5398, 575, 5833, 1114, 504, 6122, 19227, 2]
 
-// Module 19183 (GuildsBarItemUnavailableGuilds)
+// Module 19238 (GuildsBarItemUnavailableGuilds)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19172 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19227 */;
 import react from "react" /* 19 */;
 import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6265 */;
 import createStyles_mod from "createStyles" /* 5398 */;

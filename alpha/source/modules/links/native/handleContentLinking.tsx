@@ -1,10 +1,10 @@
-// Module ID: 12632
-// Function ID: 12633
+// Module ID: 12650
+// Function ID: 12651
 // Name: handleContentLinking
-// Dependencies: [5, 5979, 1071, 5974, 7903, 1100, 12132, 12560, 2]
+// Dependencies: [5, 5979, 1071, 5974, 7903, 1100, 12150, 12578, 2]
 // Exports: default
 
-// Module 12632 (handleContentLinking)
+// Module 12650 (handleContentLinking)
 import Constants from "Constants" /* 1071 */;
 import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5979 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

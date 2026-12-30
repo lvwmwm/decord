@@ -1,12 +1,12 @@
-// Module ID: 15724
-// Function ID: 15725
+// Module ID: 15801
+// Function ID: 15802
 // Name: uploadMessageAttachments
-// Dependencies: [5, 8618, 11512, 6336, 572, 2]
+// Dependencies: [5, 8615, 11530, 6336, 572, 2]
 // Exports: uploadMessageAttachments
 
-// Module 15724 (uploadMessageAttachments)
+// Module 15801 (uploadMessageAttachments)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UploadStore from "UploadStore" /* 8618 */;
+import UploadStore from "UploadStore" /* 8615 */;
 import size from "module_2" /* 2 */;
 
 let c5, id;

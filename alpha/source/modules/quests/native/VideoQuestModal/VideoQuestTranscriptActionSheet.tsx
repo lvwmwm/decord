@@ -1,16 +1,16 @@
-// Module ID: 17769
-// Function ID: 17770
+// Module ID: 17828
+// Function ID: 17829
 // Name: VideoQuestTranscriptActionSheet
-// Dependencies: [19, 17, 9901, 21, 5398, 575, 1637, 10048, 9935, 7877, 7818, 1114, 7162, 5925, 5926, 2]
+// Dependencies: [19, 17, 9899, 21, 5398, 575, 1637, 10046, 9933, 7877, 7818, 1114, 7162, 5925, 5926, 2]
 // Exports: default
 
-// Module 17769 (VideoQuestTranscriptActionSheet)
+// Module 17828 (VideoQuestTranscriptActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import AssetUtils from "AssetUtils" /* 10048 */;
+import AssetUtils from "AssetUtils" /* 10046 */;
 import react from "react" /* 19 */;
-import VideoQuestUIStore from "VideoQuestUIStore" /* 9901 */;
+import VideoQuestUIStore from "VideoQuestUIStore" /* 9899 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -23,7 +23,7 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp;
-const QuestActionCreators = tmp(9935);
+const QuestActionCreators = tmp(9933);
 const ActivityIndicator = react_native.ActivityIndicator;
 ({ FetchStatus: hasOwnProperty, useVideoQuestUIStore: metroRequire } = VideoQuestUIStore);
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
@@ -42,7 +42,7 @@ export default function VideoQuestTranscriptActionSheet(quest) {
   let obj3;
   let obj4;
   let tmp8;
-  const f117007 = (children, index) => {
+  const f117446 = (children, index) => {
     const obj = { variant: "heading-sm/medium", color: "text-muted", children };
     return closure_1_7(quest(dependencyMap[14]).Text, obj, index);
   };
@@ -117,7 +117,7 @@ export default function VideoQuestTranscriptActionSheet(quest) {
     const obj5 = { style: tmp.loadingSpinner, size: "large" };
     tmp7Result = tmp7(ActivityIndicator, obj5);
   }
-  items2 = [tmp7Result, memo.length > 0 && memo.map(f117007)];
-  memo.length > 0 && memo.map(f117007);
+  items2 = [tmp7Result, memo.length > 0 && memo.map(f117446)];
+  memo.length > 0 && memo.map(f117446);
   return closure_7(ActionSheet, obj);
 };

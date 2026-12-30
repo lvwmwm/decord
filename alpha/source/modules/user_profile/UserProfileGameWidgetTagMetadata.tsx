@@ -1,12 +1,12 @@
-// Module ID: 15459
-// Function ID: 15460
+// Module ID: 15534
+// Function ID: 15535
 // Name: UserProfileGameWidgetTagMetadata
-// Dependencies: [11037, 1114, 2]
+// Dependencies: [11035, 1114, 2]
 // Exports: buildWidgetGameTagMetadata, clearWidgetGameTagSection, toggleWidgetGameTag
 
-// Module 15459 (UserProfileGameWidgetTagMetadata)
+// Module 15534 (UserProfileGameWidgetTagMetadata)
 import intl2 from "intl" /* 1114 */;
-import WidgetGameTag from "WidgetGameTag" /* 11037 */;
+import WidgetGameTag from "WidgetGameTag" /* 11035 */;
 import size from "module_2" /* 2 */;
 
 let items;

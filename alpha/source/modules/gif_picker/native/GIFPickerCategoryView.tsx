@@ -1,16 +1,16 @@
-// Module ID: 11657
-// Function ID: 11658
+// Module ID: 11675
+// Function ID: 11676
 // Name: GIFPickerCategoryView
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 1114, 9439, 6122, 11658, 10088, 5926, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 1114, 9437, 6122, 11676, 10086, 5926, 2]
 // Exports: default
 
-// Module 11657 (GIFPickerCategoryView)
+// Module 11675 (GIFPickerCategoryView)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import reactDefault from "react" /* 9439 */;
+import reactDefault from "react" /* 9437 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -69,13 +69,13 @@ export default function GIFPickerCategoryView(onSelectCategory) {
   const tmp8 = hasOwnProperty;
   if (item.type === GIFPickerResultTypes.TRENDING_GIFS) {
     const obj6 = { size: "sm", style: tmp.categoryNameIcon, color: nativeDefault.colors.WHITE };
-    const AnalyticsIcon = tmp3(11658).AnalyticsIcon;
+    const AnalyticsIcon = tmp3(11676).AnalyticsIcon;
     tmp10Result = tmp10(AnalyticsIcon, obj6);
   } else {
     tmp10Result = null;
     if (item.type === tmp12.FAVORITES) {
       const obj7 = { size: "sm", style: tmp.categoryNameIcon, color: nativeDefault.colors.WHITE };
-      const StarIcon = tmp3(10088).StarIcon;
+      const StarIcon = tmp3(10086).StarIcon;
       tmp10Result = tmp10(StarIcon, obj7);
     }
   }

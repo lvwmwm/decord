@@ -1,11 +1,11 @@
-// Module ID: 19356
-// Function ID: 19357
+// Module ID: 19411
+// Function ID: 19412
 // Name: useNotificationCenterItemAcked
-// Dependencies: [19349, 504, 9294, 2]
+// Dependencies: [19404, 504, 9291, 2]
 // Exports: useNotificationCenterItemAcked
 
-// Module 19356 (useNotificationCenterItemAcked)
-import NotificationCenterStore from "NotificationCenterStore" /* 19349 */;
+// Module 19411 (useNotificationCenterItemAcked)
+import NotificationCenterStore from "NotificationCenterStore" /* 19404 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -22,7 +22,7 @@ export function useNotificationCenterItemAcked(forceUnacked, ackedBeforeId) {
   const tmp = _require;
   if (tmp4) {
     if (!stateFromStores) {
-      const tmpResult = tmp(9294);
+      const tmpResult = tmp(9291);
       stateFromStores = tmpResult.isRemoteAcked(forceUnacked, ackedBeforeId);
     }
     tmp4 = stateFromStores;

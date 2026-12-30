@@ -1,15 +1,15 @@
-// Module ID: 8527
-// Function ID: 8528
+// Module ID: 8524
+// Function ID: 8525
 // Name: CollectiblesProductRecord
-// Dependencies: [32, 8528, 8529, 8534, 1073, 1071, 2179, 2121, 2]
+// Dependencies: [32, 8525, 8526, 8531, 1073, 1071, 2179, 2121, 2]
 
-// Module 8527 (CollectiblesProductRecord)
+// Module 8524 (CollectiblesProductRecord)
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import getPricesFromServerDefault from "getPricesFromServer" /* 2179 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import CollectiblesBundledProductRecord from "CollectiblesBundledProductRecord" /* 8528 */;
-import CollectiblesItemRecord from "CollectiblesItemRecord" /* 8529 */;
-import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8534 */;
+import CollectiblesBundledProductRecord from "CollectiblesBundledProductRecord" /* 8525 */;
+import CollectiblesItemRecord from "CollectiblesItemRecord" /* 8526 */;
+import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8531 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

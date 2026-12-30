@@ -1,13 +1,13 @@
-// Module ID: 18423
-// Function ID: 18424
+// Module ID: 18482
+// Function ID: 18483
 // Name: BuildOverridesSetting
-// Dependencies: [8661, 12393, 12926, 14501, 18424, 2]
+// Dependencies: [8658, 12411, 12944, 14519, 18483, 2]
 
-// Module 18423 (BuildOverridesSetting)
-import SettingsConstants from "SettingsConstants" /* 8661 */;
-import RefreshIcon from "RefreshIcon" /* 12926 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14501 */;
-import SettingBuilders from "SettingBuilders" /* 12393 */;
+// Module 18482 (BuildOverridesSetting)
+import SettingsConstants from "SettingsConstants" /* 8658 */;
+import RefreshIcon from "RefreshIcon" /* 12944 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14519 */;
+import SettingBuilders from "SettingBuilders" /* 12411 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

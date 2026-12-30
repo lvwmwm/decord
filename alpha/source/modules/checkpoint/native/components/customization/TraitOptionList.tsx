@@ -1,16 +1,16 @@
-// Module ID: 13487
-// Function ID: 13488
+// Module ID: 13505
+// Function ID: 13506
 // Name: TraitOptionList
-// Dependencies: [32, 19, 17, 5399, 6339, 21, 575, 5398, 13488, 8279, 6707, 504, 13235, 13464, 5909, 6885, 1503, 5837, 2]
+// Dependencies: [32, 19, 17, 5399, 6339, 21, 575, 5398, 13506, 8276, 6707, 504, 13253, 13482, 5909, 6885, 1503, 5837, 2]
 // Exports: default
 
-// Module 13487 (TraitOptionList)
+// Module 13505 (TraitOptionList)
 import nativeDefault from "native" /* 575 */;
 import HapticUtils from "HapticUtils" /* 5837 */;
 import CheckpointConstants from "CheckpointConstants" /* 6339 */;
 import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6707 */;
-import inlineStyles from "inlineStyles" /* 8279 */;
-import TraitOptionItem from "TraitOptionItem" /* 13488 */;
+import inlineStyles from "inlineStyles" /* 8276 */;
+import TraitOptionItem from "TraitOptionItem" /* 13506 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -120,8 +120,8 @@ export default function TraitOptionList(size) {
   let obj = size(504);
   const items = [closure_7];
   let closure_6 = obj.useStateFromStores(items, () => closure_7.useReducedMotion);
-  const tmp4 = options(13235);
-  closure_7 = tmp4(options(13464));
+  const tmp4 = options(13253);
+  closure_7 = tmp4(options(13482));
   let obj2 = size(5909);
   const isScreenReaderEnabled = obj2.useIsScreenReaderEnabled();
   react.useRef(null);
@@ -131,7 +131,7 @@ export default function TraitOptionList(size) {
   const tmp8 = options(6885)(bound);
   const tmp9 = disabled(react.useState(options(1503)().width), 2);
   [tmp10, c13] = tmp9;
-  const width = size(13488).TRAIT_OPTION_SIZE_TO_DIMENSIONS[size].width;
+  const width = size(13506).TRAIT_OPTION_SIZE_TO_DIMENSIONS[size].width;
   const sum = width + closure_11;
   let c15 = sum;
   const ref1 = react.useRef(null);

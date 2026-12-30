@@ -1,16 +1,16 @@
-// Module ID: 8811
-// Function ID: 8812
+// Module ID: 8808
+// Function ID: 8809
 // Name: UserOfferActionCreators
-// Dependencies: [5, 8812, 6226, 6222, 1394, 1071, 1383, 572, 1259, 1289, 1245, 7932, 5234, 5231, 2]
+// Dependencies: [5, 8809, 6226, 6222, 1394, 1071, 1383, 572, 1259, 1289, 1245, 7934, 5234, 5231, 2]
 // Exports: acknowledgeUserOffer, fetchChurnDiscountOffer, fetchExistingChurnDiscountOffer, fetchUserOffer, triggerUserOffer
 
-// Module 8811 (UserOfferActionCreators)
+// Module 8808 (UserOfferActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8812 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8809 */;
 import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6226 */;
 import UserOfferStore from "UserOfferStore" /* 6222 */;
 import Constants from "Constants" /* 1071 */;

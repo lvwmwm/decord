@@ -1,15 +1,15 @@
-// Module ID: 14252
-// Function ID: 14253
+// Module ID: 14270
+// Function ID: 14271
 // Name: PaintIllocon
-// Dependencies: [19, 21, 14253, 14254, 14255, 7123, 6122, 2]
+// Dependencies: [19, 21, 14271, 14272, 14273, 7123, 6122, 2]
 
-// Module 14252 (PaintIllocon)
+// Module 14270 (PaintIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import react_native from "react-native" /* 7123 */;
-import _modDef14253 from "module_14253" /* 14253 */;
-import _modDef14254 from "module_14254" /* 14254 */;
-import _modDef14255 from "module_14255" /* 14255 */;
+import _modDef14271 from "module_14271" /* 14271 */;
+import _modDef14272 from "module_14272" /* 14272 */;
+import _modDef14273 from "module_14273" /* 14273 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -38,13 +38,13 @@ class PaintIllocon {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef14253 };
+let obj2 = { uri: _modDef14271 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef14254 };
-({ uri: _modDef14254 });
-obj[3] = { uri: _modDef14255 };
+obj[2] = { uri: _modDef14272 };
+({ uri: _modDef14272 });
+obj[3] = { uri: _modDef14273 };
 PaintIllocon.asset = { kind: "illocon", width: 64, height: 64 };
-({ uri: _modDef14255 });
+({ uri: _modDef14273 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/PaintIllocon.native.tsx");
 

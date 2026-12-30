@@ -1,14 +1,14 @@
-// Module ID: 10142
-// Function ID: 10143
+// Module ID: 10140
+// Function ID: 10141
 // Name: ChannelCallLifecycleStore
-// Dependencies: [5302, 10123, 9175, 1348, 504, 572, 2]
+// Dependencies: [5302, 10121, 9172, 1348, 504, 572, 2]
 
-// Module 10142 (ChannelCallLifecycleStore)
+// Module 10140 (ChannelCallLifecycleStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1348 from "module_1348" /* 1348 */;
-import DeviceOrientation from "DeviceOrientation" /* 9175 */;
-import ChannelCallConstants from "ChannelCallConstants" /* 10123 */;
+import DeviceOrientation from "DeviceOrientation" /* 9172 */;
+import ChannelCallConstants from "ChannelCallConstants" /* 10121 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import size_mod from "module_2" /* 2 */;
 

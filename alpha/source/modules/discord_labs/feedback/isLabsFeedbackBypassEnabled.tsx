@@ -1,13 +1,13 @@
-// Module ID: 16167
-// Function ID: 16168
+// Module ID: 16230
+// Function ID: 16231
 // Name: isLabsFeedbackBypassEnabled
-// Dependencies: [5929, 9940, 504, 2]
+// Dependencies: [5929, 9938, 504, 2]
 // Exports: default, useIsLabsFeedbackBypassEnabled
 
-// Module 16167 (isLabsFeedbackBypassEnabled)
+// Module 16230 (isLabsFeedbackBypassEnabled)
 import get_initialized from "get initialized" /* 504 */;
 import DevSettingsStore from "DevSettingsStore" /* 5929 */;
-import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9940 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9938 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/discord_labs/feedback/isLabsFeedbackBypassEnabled.tsx");

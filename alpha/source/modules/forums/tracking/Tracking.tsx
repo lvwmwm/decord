@@ -1,21 +1,21 @@
-// Module ID: 8451
-// Function ID: 8452
+// Module ID: 8448
+// Function ID: 8449
 // Name: Tracking
-// Dependencies: [5250, 8452, 8454, 8455, 1071, 5786, 8456, 1259, 8467, 8468, 1383, 8472, 2]
+// Dependencies: [5250, 8449, 8451, 8452, 1071, 5786, 8453, 1259, 8464, 8465, 1383, 8469, 2]
 // Exports: maybeTrackForumNewPostDraftCreated, trackForumAddMediaToOriginalPostClicked, trackForumChannelMediaUploaderClicked, trackForumChannelSeenBatch, trackForumCreateNewPostClick, trackForumCreateNewPostKeybindUsed, trackForumCreateNewPostStarted, trackForumEnableAutomodClicked, trackForumLayoutUpdated, trackForumMorePostsLoaded, trackForumNewPostCleared, trackForumOnboardingClicked, trackForumPostClicked, trackForumPostCreated, trackForumPostLinkCopied, trackForumPostSidebarViewed, trackForumPreviewPostClicked, trackForumScrolled, trackForumSearchCleared, trackForumSearched, trackForumSortOrderUpdated, trackForumTagFilterClicked, trackForumUpsellModalClicked, trackForumUpsellModalViewed, trackMobileForumComposerDismissed, trackMobileForumComposerOpened
 
-// Module 8451 (Tracking)
+// Module 8448 (Tracking)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
-import DraftStore2 from "DraftStore" /* 8452 */;
-import TrackingUtils from "TrackingUtils" /* 8456 */;
-import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8467 */;
-import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8468 */;
-import trackChannelOpenedClickstreamDefault from "trackChannelOpenedClickstream" /* 8472 */;
+import DraftStore2 from "DraftStore" /* 8449 */;
+import TrackingUtils from "TrackingUtils" /* 8453 */;
+import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8464 */;
+import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8465 */;
+import trackChannelOpenedClickstreamDefault from "trackChannelOpenedClickstream" /* 8469 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8454 */;
-import ForumSearchStore from "ForumSearchStore" /* 8455 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8451 */;
+import ForumSearchStore from "ForumSearchStore" /* 8452 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
 

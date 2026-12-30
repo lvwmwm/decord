@@ -1,17 +1,17 @@
-// Module ID: 12708
-// Function ID: 12709
+// Module ID: 12726
+// Function ID: 12727
 // Name: RoleMembersActionSheet
-// Dependencies: [19, 17, 5399, 7973, 5305, 21, 5398, 575, 11, 7798, 504, 7796, 1189, 5926, 7819, 12709, 2]
+// Dependencies: [19, 17, 5399, 7975, 5305, 21, 5398, 575, 11, 7798, 504, 7796, 1189, 5926, 7819, 12727, 2]
 // Exports: default
 
-// Module 12708 (RoleMembersActionSheet)
+// Module 12726 (RoleMembersActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import GuildRoleMemberActionCreators from "GuildRoleMemberActionCreators" /* 7798 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 7973 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7975 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
@@ -98,7 +98,7 @@ export default function RoleMembersActionSheet(guildId) {
     let obj4 = { scrollable: true, header: tmp14, children: closure_8(tmp9Result, obj5) };
     const BottomSheet = tmp3(7819).BottomSheet;
     obj5 = { guildId, channelId, roleId, headerShown: false, inActionSheet: true, disableStickySections: true, disableThemedGradient: true };
-    tmp9Result = tmp9(12709);
+    tmp9Result = tmp9(12727);
     if (channelId == null) {
       channelId = EVERYONE_CHANNEL_ID;
     }

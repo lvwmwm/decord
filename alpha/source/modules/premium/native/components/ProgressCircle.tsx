@@ -1,13 +1,13 @@
-// Module ID: 14111
-// Function ID: 14112
+// Module ID: 14129
+// Function ID: 14130
 // Name: ProgressCircle
-// Dependencies: [19, 17, 21, 5398, 5431, 575, 8279, 2]
+// Dependencies: [19, 17, 21, 5398, 5431, 575, 8276, 2]
 
-// Module 14111 (ProgressCircle)
+// Module 14129 (ProgressCircle)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5431 */;
-import inlineStyles from "inlineStyles" /* 8279 */;
+import inlineStyles from "inlineStyles" /* 8276 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

@@ -1,10 +1,10 @@
-// Module ID: 18229
-// Function ID: 18230
+// Module ID: 18288
+// Function ID: 18289
 // Name: UserSettingsDebugLogs
-// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 7157, 1637, 6117, 510, 7, 5926, 7587, 17597, 1114, 18230, 5835, 18231, 7793, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 7157, 1637, 6117, 510, 7, 5926, 7587, 15156, 1114, 18289, 5835, 18290, 7793, 2]
 // Exports: default
 
-// Module 18229 (UserSettingsDebugLogs)
+// Module 18288 (UserSettingsDebugLogs)
 import LogAggregator from "LogAggregator" /* 7 */;
 import Storage2 from "Storage" /* 510 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,7 +12,7 @@ import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import InputTypes from "InputTypes" /* 7157 */;
-import UserSettingsDebugLogsActionSheet from "UserSettingsDebugLogsActionSheet" /* 18230 */;
+import UserSettingsDebugLogsActionSheet from "UserSettingsDebugLogsActionSheet" /* 18289 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

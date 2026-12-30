@@ -1,17 +1,17 @@
-// Module ID: 18693
-// Function ID: 18694
+// Module ID: 18748
+// Function ID: 18749
 // Name: NotifSettingsActionCreators
-// Dependencies: [5, 16129, 1071, 3, 572, 1236, 16130, 1289, 16132, 1088, 16143, 16128, 2]
+// Dependencies: [5, 16193, 1071, 3, 572, 1236, 16194, 1289, 16196, 1088, 16207, 16192, 2]
 // Exports: schedulePersistPendingEditsIfNeeded, updateNotifSettingRadioValue, updateNotifSettingToggleValue
 
-// Module 18693 (NotifSettingsActionCreators)
+// Module 18748 (NotifSettingsActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import settings_NotifSettingsUtils from "settings/NotifSettingsUtils" /* 16128 */;
-import notification_settings from "notification_settings" /* 16130 */;
-import DeclarativeNotificationSettingsRedesignExperiment from "DeclarativeNotificationSettingsRedesignExperiment" /* 16143 */;
+import settings_NotifSettingsUtils from "settings/NotifSettingsUtils" /* 16192 */;
+import notification_settings from "notification_settings" /* 16194 */;
+import DeclarativeNotificationSettingsRedesignExperiment from "DeclarativeNotificationSettingsRedesignExperiment" /* 16207 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 16129 */;
+import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 16193 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -477,9 +477,9 @@ export function updateNotifSettingToggleValue(CALLS, toggle) {
   }
   tmp4(CALLS, obj2, effectiveDataVersion);
 }
-export function updateNotifSettingRadioValue(REACTIONS_CHOICE, scrollLength) {
-  let closure_0 = scrollLength;
-  if (Number.isFinite(scrollLength)) {
+export function updateNotifSettingRadioValue(REACTIONS_CHOICE, NumberResult) {
+  let closure_0 = NumberResult;
+  if (Number.isFinite(NumberResult)) {
     let tmp = require;
     let tmp2 = dependencyMap;
     obj = DeclarativeNotificationSettingsRedesignExperiment;

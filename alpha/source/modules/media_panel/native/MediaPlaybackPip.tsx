@@ -1,17 +1,17 @@
-// Module ID: 20663
-// Function ID: 20664
+// Module ID: 20688
+// Function ID: 20689
 // Name: MediaPlaybackPip
-// Dependencies: [32, 19, 17, 5250, 6334, 5340, 1392, 1071, 20444, 21, 20664, 5398, 575, 5917, 504, 6023, 9113, 5926, 20667, 5953, 6229, 7903, 1662, 5952, 1114, 9365, 7055, 10852, 1259, 17021, 5316, 12451, 20661, 9122, 8143, 2]
+// Dependencies: [32, 19, 17, 5250, 6334, 5340, 1392, 1071, 20469, 21, 20689, 5398, 575, 5917, 504, 6023, 9110, 5926, 20692, 5953, 6229, 7903, 1662, 5952, 1114, 9363, 7055, 10850, 1259, 17084, 5316, 12469, 20686, 9119, 8140, 2]
 // Exports: default
 
-// Module 20663 (MediaPlaybackPip)
+// Module 20688 (MediaPlaybackPip)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import useChannelName from "useChannelName" /* 6023 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
-import MediaPlayerManagerDefault from "MediaPlayerManager" /* 17021 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20444 */;
-import CircularProgress from "CircularProgress" /* 20664 */;
+import MediaPlayerManagerDefault from "MediaPlayerManager" /* 17084 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20469 */;
+import CircularProgress from "CircularProgress" /* 20689 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -125,7 +125,7 @@ function MediaInfo(message) {
           if (contentMessage.attachments.length > 0) {
             str2 = "";
             if (null != activeMediaPlayerSource.attachmentIndex) {
-              str2 = tmp4(9113)(contentMessage.attachments[activeMediaPlayerSource.attachmentIndex]);
+              str2 = tmp4(9110)(contentMessage.attachments[activeMediaPlayerSource.attachmentIndex]);
             }
           }
         }
@@ -152,7 +152,7 @@ function MediaInfo(message) {
         if (memo) {
           const obj6 = { style: { flex: 1 }, children: items3 };
           const obj7 = { spacing: 20, speed: 0.2, children: tmp14 };
-          items3 = [closure_15(message(20667).Marquee, obj7), ];
+          items3 = [closure_15(message(20692).Marquee, obj7), ];
           const obj8 = { start: { x: 0, y: 0 }, end: { x: 1, y: 0 }, locations: [0, 0.1, 0.2, 0.8, 0.9, 1], colors: items4, style: tmp.infoContainerGradient };
           items4 = [token, `${tmp5}CC`, `${tmp5}00`, `${tmp5}00`, `${tmp5}CC`, token];
           items3[1] = closure_15(first(5953), obj8);
@@ -249,12 +249,12 @@ function PiPControls(message) {
   let obj = { style: items3, children: items4 };
   items3 = [tmp.pipControls, animatedStyle];
   const View = _modDef1662.View;
-  items4 = [closure_15(message(9365).BackgroundBlurFill, { blurAmount: 0.05 }), , ];
+  items4 = [closure_15(message(9363).BackgroundBlurFill, { blurAmount: 0.05 }), , ];
   const obj2 = { disabled: !visible, style: items5, onPress: callback, accessible: true, accessibilityRole: "button", accessibilityLabel: stringResult, children: closure_15(message(7055).ArrowLargeLeftIcon, { size: "sm" }) };
   items5 = [, ];
   ({ pipButton: arr6[0], backButton: arr6[1] } = tmp);
   items4[1] = closure_15(closure_6, obj2);
-  const obj3 = { disabled: !visible, style: items6, onPress: handleClosePip, accessible: true, accessibilityRole: "button", accessibilityLabel: string2Result, children: closure_15(message(10852).XLargeIcon, { size: "sm" }) };
+  const obj3 = { disabled: !visible, style: items6, onPress: handleClosePip, accessible: true, accessibilityRole: "button", accessibilityLabel: string2Result, children: closure_15(message(10850).XLargeIcon, { size: "sm" }) };
   items6 = [, ];
   ({ pipButton: arr7[0], dismissButton: arr7[1] } = tmp);
   items4[2] = closure_15(closure_6, obj3);
@@ -515,9 +515,9 @@ export default function MediaPlaybackPip() {
     let PlayIcon;
     const tmp = closure_15;
     if (isPlaying) {
-      PlayIcon = tmp2(9122).PauseIcon;
+      PlayIcon = tmp2(9119).PauseIcon;
     } else {
-      PlayIcon = tmp2(8143).PlayIcon;
+      PlayIcon = tmp2(8140).PlayIcon;
     }
     const obj = { color: nativeDefault.colors.WHITE, size: "md" };
     return tmp(PlayIcon, obj);

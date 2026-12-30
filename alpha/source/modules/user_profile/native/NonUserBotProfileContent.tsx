@@ -1,22 +1,22 @@
-// Module ID: 16283
-// Function ID: 16284
+// Module ID: 16346
+// Function ID: 16347
 // Name: NonUserBotProfileContent
-// Dependencies: [19, 17, 7888, 7820, 21, 9077, 9096, 6022, 5599, 9083, 16278, 16284, 1637, 9075, 8986, 7869, 6116, 16285, 1662, 9093, 15302, 1114, 15314, 2]
+// Dependencies: [19, 17, 7888, 7820, 21, 9074, 9093, 6022, 5599, 9080, 16341, 16347, 1637, 9072, 8983, 7869, 6116, 16348, 1662, 9090, 15378, 1114, 15390, 2]
 
-// Module 16283 (NonUserBotProfileContent)
+// Module 16346 (NonUserBotProfileContent)
 import react_native from "react-native" /* 17 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7820 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
-import useProfileThemeDefault from "useProfileTheme" /* 9075 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9077 */;
-import useBadgesDefault from "useBadges" /* 9083 */;
-import UserProfilePrimaryInfoDefault from "UserProfilePrimaryInfo" /* 15302 */;
-import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 15314 */;
-import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 16278 */;
-import useUserProfileOverscrollStylesDefault from "useUserProfileOverscrollStyles" /* 16284 */;
+import useProfileThemeDefault from "useProfileTheme" /* 9072 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9074 */;
+import useBadgesDefault from "useBadges" /* 9080 */;
+import UserProfilePrimaryInfoDefault from "UserProfilePrimaryInfo" /* 15378 */;
+import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 15390 */;
+import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 16341 */;
+import useUserProfileOverscrollStylesDefault from "useUserProfileOverscrollStyles" /* 16347 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 7888 */;
 import Fragment from "Fragment" /* 21 */;
@@ -62,7 +62,7 @@ const memoResult = react.memo(function NonUserBotProfileContent(scrollPosition) 
   importDefault = undefined;
   scrollPosition = scrollPosition.scrollPosition;
   const tmp3 = UserProfileSharedStylesDefault();
-  let obj = trackUserProfileAction(9096);
+  let obj = trackUserProfileAction(9093);
   trackUserProfileAction = obj.useUserProfileAnalyticsContext().trackUserProfileAction;
   let guild_id;
   const useName = NicknameUtilsDefault.useName;
@@ -84,18 +84,18 @@ const memoResult = react.memo(function NonUserBotProfileContent(scrollPosition) 
   const bottom = tmp(1637)().bottom;
   ({ theme, primaryColor, secondaryColor } = useProfileThemeDefault({ user, displayProfile }));
   useProfileThemeDefault({ user, displayProfile });
-  const tmp4Result = trackUserProfileAction(8986);
+  const tmp4Result = trackUserProfileAction(8983);
   const userProfileColors = tmp4Result.useUserProfileColors({ theme, primaryColor, secondaryColor });
   if (null == user) {
     return null;
   } else {
     let obj2 = { user, displayProfile, bannerHeight: tmp10, bannerAnimatedStyle, bannerImageAnimatedStyle, blurAnimatedProps, showBlur };
-    const items = [closure_7(tmp(16285), obj2), ];
+    const items = [closure_7(tmp(16348), obj2), ];
     const obj3 = { style: contentAnimatedStyle, children: items1 };
     View = tmp(1662).View;
     const obj4 = { user, guildId, backgroundColor: tmp14, disableStatus: true };
     guildId = undefined;
-    const OpenableUserProfileAvatar = tmp4(9093).OpenableUserProfileAvatar;
+    const OpenableUserProfileAvatar = tmp4(9090).OpenableUserProfileAvatar;
     const tmp24 = closure_9;
     if (displayProfile != null) {
       guildId = displayProfile.guildId;

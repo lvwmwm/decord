@@ -1,10 +1,10 @@
-// Module ID: 14952
-// Function ID: 14953
+// Module ID: 14972
+// Function ID: 14973
 // Name: getSoundboardSectionKind
 // Dependencies: [6913, 2]
 // Exports: default
 
-// Module 14952 (getSoundboardSectionKind)
+// Module 14972 (getSoundboardSectionKind)
 import SoundboardTypes from "SoundboardTypes" /* 6913 */;
 import size from "module_2" /* 2 */;
 

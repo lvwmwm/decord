@@ -1,17 +1,17 @@
-// Module ID: 12966
-// Function ID: 12967
+// Module ID: 12984
+// Function ID: 12985
 // Name: SuccessResultModal
-// Dependencies: [19, 17, 5250, 5330, 5302, 1071, 1508, 21, 5398, 575, 9175, 1114, 5974, 9207, 1259, 504, 5835, 5992, 1635, 7791, 6122, 12967, 5926, 5940, 2]
+// Dependencies: [19, 17, 5250, 5330, 5302, 1071, 1508, 21, 5398, 575, 9172, 1114, 5974, 9204, 1259, 504, 5835, 5992, 1635, 7791, 6122, 12985, 5926, 5940, 2]
 // Exports: default
 
-// Module 12966 (SuccessResultModal)
+// Module 12984 (SuccessResultModal)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1508 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
-import transitionToGuild2 from "transitionToGuild" /* 9207 */;
+import transitionToGuild2 from "transitionToGuild" /* 9204 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

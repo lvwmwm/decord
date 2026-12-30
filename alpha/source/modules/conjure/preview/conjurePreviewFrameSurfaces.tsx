@@ -1,17 +1,17 @@
-// Module ID: 8004
-// Function ID: 8005
+// Module ID: 8010
+// Function ID: 8011
 // Name: conjurePreviewFrameSurfaces
 // Dependencies: [5581, 5553, 2]
 // Exports: builderPreviewFrameSurfaceOptions, declaresPreviewFrame, previewFrameLaunchType, previewFrameSurfaceOptions, resolvePreviewAppChannel, resolvePreviewFrameSurface, resolvePreviewFrameTarget
 
-// Module 8004 (conjurePreviewFrameSurfaces)
+// Module 8010 (conjurePreviewFrameSurfaces)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import size from "module_2" /* 2 */;
 
-let id, view;
+let id;
 
-const f96077 = (type) => type.type;
+const f96257 = (type) => type.type;
 let obj = { type: EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL, declaredBy: ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL };
 const items = [obj, , ];
 let obj2 = { type: EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL, declaredBy: ConjureProjectTypes.ConjureSupportedSurface.VOICE_CHANNEL };
@@ -43,7 +43,7 @@ export function previewFrameSurfaceOptions(arg0) {
     }
     return true === hasItem;
   });
-  let mapped = found.map(f96077);
+  let mapped = found.map(f96257);
   if (mapped.length <= 0) {
     mapped = items1;
   }
@@ -75,7 +75,7 @@ export function builderPreviewFrameSurfaceOptions(previewSupportedSurfaces, item
       }
       return true === hasItem;
     });
-    mapped = found.map(f96077);
+    mapped = found.map(f96257);
     if (mapped.length <= 0) {
       mapped = items1;
     }
@@ -96,27 +96,38 @@ export function resolvePreviewAppChannel(arg0, arg1, arr) {
   }
   return tmp;
 }
-export function resolvePreviewFrameTarget(previewSelection, memo, previewAppChannels, items) {
+export function resolvePreviewFrameTarget(previewSelection, memo, previewAppChannels, items, memo3) {
   let found;
-  let obj;
-  let tmp7;
+  let tmp12;
   let closure_0 = previewSelection;
+  let closure_1 = memo3;
   let frameSurface;
+  if (memo3 != null) {
+    frameSurface = memo3.frameSurface;
+  }
+  let frameSurface1 = null;
+  if (null != frameSurface) {
+    frameSurface1 = null;
+    if (memo.includes(memo3.frameSurface)) {
+      frameSurface1 = memo3.frameSurface;
+    }
+  }
+  let frameSurface2;
   if (previewSelection != null) {
-    frameSurface = previewSelection.frameSurface;
+    frameSurface2 = previewSelection.frameSurface;
   }
-  if (frameSurface == null) {
-    frameSurface = null;
+  if (frameSurface2 == null) {
+    frameSurface2 = frameSurface1;
   }
-  if (null == frameSurface) {
+  if (null == frameSurface2) {
     let APP_CHANNEL = memo[0];
     if (APP_CHANNEL == null) {
       APP_CHANNEL = EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL;
     }
-    frameSurface = APP_CHANNEL;
+    frameSurface2 = APP_CHANNEL;
   }
   if (items.length > 0) {
-    const obj2 = { frameSurface, view: found, appChannel: null };
+    const obj2 = { frameSurface: frameSurface2, view: found, appChannel: null };
     found = items.find((id) => {
       view = undefined;
       id = id.id;
@@ -126,28 +137,58 @@ export function resolvePreviewFrameTarget(previewSelection, memo, previewAppChan
       return id === view;
     });
     if (found == null) {
+      let view;
+      if (memo3 != null) {
+        view = memo3.view;
+      }
+      let found1;
+      if (null != view) {
+        found1 = items.find((id) => {
+          view = view2.view;
+          let id1;
+          id = id.id;
+          if (view != null) {
+            id1 = view.id;
+          }
+          return id === id1;
+        });
+      }
+      found = found1;
+    }
+    if (found == null) {
       found = items[0];
     }
-    obj = obj2;
+    return obj2;
   } else {
-    obj = { frameSurface, view: null, appChannel: tmp7 };
     let appChannel;
-    if (previewSelection != null) {
-      appChannel = previewSelection.appChannel;
+    if (memo3 != null) {
+      appChannel = memo3.appChannel;
     }
-    if (appChannel == null) {
-      appChannel = null;
-    }
-    tmp7 = null;
-    if (frameSurface === EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL) {
-      tmp7 = null;
-      if (previewAppChannels.length >= 2) {
-        if (null == appChannel) {
-          appChannel = previewAppChannels[0];
-        }
-        tmp7 = appChannel;
+    let appChannel1 = null;
+    if (null != appChannel) {
+      appChannel1 = null;
+      if (previewAppChannels.includes(memo3.appChannel)) {
+        appChannel1 = memo3.appChannel;
       }
     }
+    let appChannel2;
+    const obj = { frameSurface: frameSurface2, view: null, appChannel: tmp12 };
+    if (previewSelection != null) {
+      appChannel2 = previewSelection.appChannel;
+    }
+    if (appChannel2 == null) {
+      appChannel2 = appChannel1;
+    }
+    tmp12 = null;
+    if (frameSurface2 === EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL) {
+      tmp12 = null;
+      if (previewAppChannels.length >= 2) {
+        if (null == appChannel2) {
+          appChannel2 = previewAppChannels[0];
+        }
+        tmp12 = appChannel2;
+      }
+    }
+    return obj;
   }
-  return obj;
 }

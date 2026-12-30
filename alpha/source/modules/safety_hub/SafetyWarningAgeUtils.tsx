@@ -1,10 +1,10 @@
-// Module ID: 15449
-// Function ID: 15450
+// Module ID: 15524
+// Function ID: 15525
 // Name: SafetyWarningAgeUtils
 // Dependencies: [2178, 1114, 2]
 // Exports: formatSafetyWarningAge, getDaysAgo
 
-// Module 15449 (SafetyWarningAgeUtils)
+// Module 15524 (SafetyWarningAgeUtils)
 import intl3 from "intl" /* 1114 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import size from "module_2" /* 2 */;

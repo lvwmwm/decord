@@ -1,14 +1,14 @@
-// Module ID: 19937
-// Function ID: 19938
+// Module ID: 19960
+// Function ID: 19961
 // Name: useConjureDebugAgentState
-// Dependencies: [19, 7979, 8041, 504, 8061, 2]
+// Dependencies: [19, 7981, 8053, 504, 15692, 2]
 // Exports: default
 
-// Module 19937 (useConjureDebugAgentState)
-import conjureDebugConnection from "conjureDebugConnection" /* 8061 */;
+// Module 19960 (useConjureDebugAgentState)
+import conjureDebugConnection from "conjureDebugConnection" /* 15692 */;
 import react from "react" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7979 */;
-import ConjureDebugStore from "ConjureDebugStore" /* 8041 */;
+import ConjureChatStore from "ConjureChatStore" /* 7981 */;
+import ConjureDebugStore from "ConjureDebugStore" /* 8053 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

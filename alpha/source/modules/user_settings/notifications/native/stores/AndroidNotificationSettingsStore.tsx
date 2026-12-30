@@ -1,12 +1,12 @@
-// Module ID: 18138
-// Function ID: 18139
+// Module ID: 18197
+// Function ID: 18198
 // Name: AndroidNotificationSettingsStore
-// Dependencies: [5, 1261, 1383, 13907, 1266, 5314, 2]
+// Dependencies: [5, 1261, 1383, 13925, 1266, 5314, 2]
 // Exports: initializeAndroidNotificationSettingsStore, setAndroidMessageNotificationsEnabled, setAndroidNotificationLightsEnabled, setAndroidNotificationSoundsEnabled, setAndroidNotificationVibrationsEnabled, useAndroidMessageNotificationsEnabled, useAndroidNotificationLightsEnabled, useAndroidNotificationSoundsEnabled, useAndroidNotificationVibrationsEnabled
 
-// Module 18138 (AndroidNotificationSettingsStore)
+// Module 18197 (AndroidNotificationSettingsStore)
 import _slicedToArray from "_slicedToArray" /* 5314 */;
-import PushNotificationDefault from "PushNotification" /* 13907 */;
+import PushNotificationDefault from "PushNotification" /* 13925 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_1261 from "module_1261" /* 1261 */;
 import size from "module_2" /* 2 */;

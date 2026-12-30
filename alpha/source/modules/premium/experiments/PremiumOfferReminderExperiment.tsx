@@ -1,10 +1,10 @@
-// Module ID: 15727
-// Function ID: 15728
+// Module ID: 15804
+// Function ID: 15805
 // Name: PremiumOfferReminderExperiment
 // Dependencies: [1456, 2]
 // Exports: isPremiumOfferReminderExperimentEnabled
 
-// Module 15727 (PremiumOfferReminderExperiment)
+// Module 15804 (PremiumOfferReminderExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

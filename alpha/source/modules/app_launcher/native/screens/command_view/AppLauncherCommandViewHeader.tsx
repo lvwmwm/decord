@@ -1,17 +1,17 @@
-// Module ID: 13697
-// Function ID: 13698
+// Module ID: 13715
+// Function ID: 13716
 // Name: AppLauncherCommandViewHeader
-// Dependencies: [19, 17, 1508, 21, 13667, 5398, 575, 13583, 1662, 5917, 8884, 6122, 5926, 13698, 2]
+// Dependencies: [19, 17, 1508, 21, 13685, 5398, 575, 13601, 1662, 5917, 8881, 6122, 5926, 13716, 2]
 // Exports: AppLauncherCommandViewHeader
 
-// Module 13697 (AppLauncherCommandViewHeader)
+// Module 13715 (AppLauncherCommandViewHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
-import useAvatarColorDefault from "useAvatarColor" /* 8884 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13583 */;
-import AppLauncherBackButton from "AppLauncherBackButton" /* 13667 */;
-import CommandDetailsOverflowMenuDefault from "CommandDetailsOverflowMenu" /* 13698 */;
+import useAvatarColorDefault from "useAvatarColor" /* 8881 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13601 */;
+import AppLauncherBackButton from "AppLauncherBackButton" /* 13685 */;
+import CommandDetailsOverflowMenuDefault from "CommandDetailsOverflowMenu" /* 13716 */;
 import react from "react" /* 19 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1508 */;
 import Fragment from "Fragment" /* 21 */;

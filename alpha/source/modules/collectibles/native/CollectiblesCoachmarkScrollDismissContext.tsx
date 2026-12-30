@@ -1,10 +1,10 @@
-// Module ID: 18550
-// Function ID: 18551
+// Module ID: 18605
+// Function ID: 18606
 // Name: CollectiblesCoachmarkScrollDismissContext
 // Dependencies: [19, 1082, 21, 2]
 // Exports: CollectiblesCoachmarkScrollDismissProvider, useCollectiblesCoachmarkScrollDismissContext
 
-// Module 18550 (CollectiblesCoachmarkScrollDismissContext)
+// Module 18605 (CollectiblesCoachmarkScrollDismissContext)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1082 */;
 import react from "react" /* 19 */;

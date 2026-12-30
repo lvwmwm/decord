@@ -1,10 +1,10 @@
-// Module ID: 19626
-// Function ID: 19627
+// Module ID: 19665
+// Function ID: 19666
 // Name: ConjureNativePreview
-// Dependencies: [5, 32, 19, 17, 5579, 502, 5250, 5577, 2127, 19536, 5552, 8000, 1071, 5580, 21, 5398, 575, 7025, 5926, 19627, 8026, 504, 8003, 14353, 8072, 7836, 2160, 7987, 8027, 10110, 7519, 19628, 12924, 1114, 4499, 5940, 15189, 19629, 12928, 12176, 19631, 19634, 9077, 6215, 8986, 8033, 15529, 15516, 19635, 8070, 8194, 7778, 12106, 1383, 19637, 15614, 8143, 5553, 2]
+// Dependencies: [5, 32, 19, 17, 5579, 502, 5250, 5577, 2127, 19591, 5552, 8005, 1071, 5580, 21, 5398, 575, 7025, 5926, 19666, 8038, 504, 8009, 14371, 8069, 7836, 2160, 7989, 8039, 10108, 7519, 19667, 12942, 1114, 4499, 5940, 15262, 19668, 12946, 12194, 19670, 19672, 9074, 6215, 8983, 8045, 15604, 15591, 19673, 11045, 8191, 7778, 12124, 1383, 19675, 11047, 8140, 5553, 2]
 // Exports: default
 
-// Module 19626 (ConjureNativePreview)
+// Module 19665 (ConjureNativePreview)
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -15,20 +15,20 @@ import components_Button_Button from "components/Button/Button" /* 5940 */;
 import useThemeDefault from "useTheme" /* 6215 */;
 import Card_Card from "Card/Card" /* 7025 */;
 import ReadStateActionCreators from "ReadStateActionCreators" /* 7778 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 8003 */;
-import leaveFrame from "leaveFrame" /* 8027 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8033 */;
-import ConjurePlatformUtils from "ConjurePlatformUtils" /* 8072 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9077 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10110 */;
-import restartFrames from "restartFrames" /* 15189 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15516 */;
-import conjurePausedPreviewViews from "conjurePausedPreviewViews" /* 15614 */;
-import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19627 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19628 */;
-import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19634 */;
-import ConjureProfileWidgetActionButtonDefault from "ConjureProfileWidgetActionButton" /* 19635 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 8009 */;
+import leaveFrame from "leaveFrame" /* 8039 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8045 */;
+import ConjurePlatformUtils from "ConjurePlatformUtils" /* 8069 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9074 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10108 */;
+import conjurePausedPreviewViews from "conjurePausedPreviewViews" /* 11047 */;
+import restartFrames from "restartFrames" /* 15262 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15591 */;
+import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19666 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19667 */;
+import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19672 */;
+import ConjureProfileWidgetActionButtonDefault from "ConjureProfileWidgetActionButton" /* 19673 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -38,9 +38,9 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
-import conjureDesignFeedbackStore from "conjureDesignFeedbackStore" /* 19536 */;
+import conjureDesignFeedbackStore from "conjureDesignFeedbackStore" /* 19591 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -521,7 +521,7 @@ function PreviewWidget(applicationId) {
   const tmp = closure_26();
   const tmp4 = UserProfileSharedStylesDefault();
   const tmp5 = useThemeDefault();
-  let obj = applicationId(8986);
+  let obj = applicationId(8983);
   const containerBackground = obj.useUserProfileColors({ theme: tmp5, primaryColor: null, secondaryColor: null }).containerBackground;
   const items = [AuthenticationStore];
   const obj2 = applicationId(504);
@@ -680,14 +680,14 @@ function PreviewBot(projectId) {
   } else {
     const obj6 = { style: tmp.dm, children: items8 };
     const obj7 = { guildId, channelId: stateFromStores.id, chatInputRef: tmp19, screenIndex: "conjure-preview", alwaysRespectKeyboard: true, disableGradient: true, hideSafeAreaBottom: true };
-    items8 = [closure_24(previewApplicationId(12106), obj7, stateFromStores.id), ];
+    items8 = [closure_24(previewApplicationId(12124), obj7, stateFromStores.id), ];
     let tmp30Result = null;
     const tmp28 = closure_25;
     const tmp29 = stateFromStores1;
     const tmp30 = closure_24;
     const tmp7Result4 = projectId(1383);
     if (tmp7Result4.isAndroid()) {
-      tmp30Result = tmp30(tmp7(19637).PortalKeyboardRenderer, { portal: true });
+      tmp30Result = tmp30(tmp7(19675).PortalKeyboardRenderer, { portal: true });
     }
     items8[1] = tmp30Result;
     tmp28Result = tmp28(tmp29, obj6);
@@ -714,7 +714,7 @@ function PausedPreview(onResume) {
     const obj3 = { variant: "primary", size: "sm", icon: closure_24(PlayIcon, obj4), text: intl3.string(_modDef4499.ZKd2Cw), onPress: onResume };
     const Button = tmp(5940).Button;
     obj4 = { size: "xs", color: nativeDefault.colors.TEXT_OVERLAY_LIGHT };
-    PlayIcon = tmp(8143).PlayIcon;
+    PlayIcon = tmp(8140).PlayIcon;
     intl3 = tmp(1114).intl;
     tmp4Result = tmp4(Button, obj3);
   }

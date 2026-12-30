@@ -1,9 +1,9 @@
-// Module ID: 20054
-// Function ID: 20055
+// Module ID: 20079
+// Function ID: 20080
 // Name: ThreadChannelUserList
-// Dependencies: [19, 5250, 5311, 5262, 1392, 1071, 21, 7835, 504, 20055, 7586, 550, 12710, 5599, 5978, 10817, 2]
+// Dependencies: [19, 5250, 5311, 5262, 1392, 1071, 21, 7835, 504, 20080, 7586, 550, 12728, 5599, 5978, 10815, 2]
 
-// Module 20054 (ThreadChannelUserList)
+// Module 20079 (ThreadChannelUserList)
 import Fragment from "Fragment" /* 21 */;
 import throttleDefault from "throttle" /* 550 */;
 import Constants from "Constants" /* 1071 */;

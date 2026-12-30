@@ -1,15 +1,15 @@
-// Module ID: 16222
-// Function ID: 16223
+// Module ID: 16285
+// Function ID: 16286
 // Name: ProgramRewardsStore
-// Dependencies: [32, 1392, 16220, 1088, 504, 16223, 16225, 572, 2]
+// Dependencies: [32, 1392, 16283, 1088, 504, 16286, 16288, 572, 2]
 
-// Module 16222 (ProgramRewardsStore)
+// Module 16285 (ProgramRewardsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import NetworkTtlCache from "NetworkTtlCache" /* 16220 */;
-import ProgramRewardsUtils from "ProgramRewardsUtils" /* 16223 */;
-import ProgramRewardsTypes from "ProgramRewardsTypes" /* 16225 */;
+import NetworkTtlCache from "NetworkTtlCache" /* 16283 */;
+import ProgramRewardsUtils from "ProgramRewardsUtils" /* 16286 */;
+import ProgramRewardsTypes from "ProgramRewardsTypes" /* 16288 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
@@ -21,13 +21,13 @@ function getCacheTtlState() {
   if (null == value) {
     return { state: closure_1_8.MORE_THAN_24H_BEFORE_REWARD };
   } else {
-    const _Date4 = Date;
-    const self7 = this;
-    const self8 = this;
+    const _Date3 = Date;
+    const self5 = this;
+    const self6 = this;
     const date = new Date();
     const values = value.values();
-    const obj11 = values[Symbol.iterator]();
-    while (obj11 !== undefined) {
+    const obj10 = values[Symbol.iterator]();
+    while (obj10 !== undefined) {
       let _Date = Date;
       let self = this;
       let self2 = this;
@@ -44,23 +44,23 @@ function getCacheTtlState() {
         let obj4 = date2;
         if (date >= date2) {
           let obj2 = { state: closure_1_8.PAST_REWARD_DATE };
-          obj11.return();
+          obj10.return();
           return obj2;
         } else if (date >= obj3) {
           let time1 = obj4.getTime();
           let obj5 = { state: closure_1_8.LESS_THAN_24H_BEFORE_REWARD, msUntilReward: time1 - date.getTime() };
-          obj11.return();
+          obj10.return();
           return obj5;
         } else {
-          let _Date3 = Date;
-          let self5 = this;
-          let self6 = this;
+          let _Date4 = Date;
+          let self7 = this;
+          let self8 = this;
           let date3 = new Date(tmp4);
           let setDateResult = date3.setDate(obj3.getDate() - 1);
           if (date >= date3) {
             let time2 = obj4.getTime();
             let obj6 = { state: closure_1_8.LESS_THAN_24H_BEFORE_REWARD, msUntilReward: time2 - date.getTime() };
-            obj11.return();
+            obj10.return();
             return obj6;
           }
         }

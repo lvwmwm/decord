@@ -1,15 +1,15 @@
-// Module ID: 14006
-// Function ID: 14007
+// Module ID: 14024
+// Function ID: 14025
 // Name: GuildPowerupsActionCreators
-// Dependencies: [8701, 1071, 572, 14007, 6156, 1289, 14008, 1258, 2]
+// Dependencies: [8698, 1071, 572, 14025, 6156, 1289, 14026, 1258, 2]
 // Exports: disablePowerupForGuild, enablePowerupForGuild, fetchGuildBoostEntitlements, fetchPowerupCatalogForGuild, guildPowerupsAckNotification, guildPowerupsResetNotifications
 
-// Module 14006 (GuildPowerupsActionCreators)
+// Module 14024 (GuildPowerupsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8701 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8698 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -32,7 +32,7 @@ export function guildPowerupsResetNotifications() {
 }
 export function fetchPowerupCatalogForGuild(guildId, arg1) {
   let obj3;
-  let obj4;
+  let obj6;
   let sorted;
   _require = guildId;
   if (true === arg1) {
@@ -61,11 +61,11 @@ export function fetchPowerupCatalogForGuild(guildId, arg1) {
     });
     dispatch(obj2);
   } else {
-    const request = { url: Endpoints.STORE_PUBLISHED_LISTINGS_SKUS, query: obj4, oldFormErrors: true, rejectWithError: obj3.rejectWithMigratedError() };
-    obj4 = { application_id, guild_id: guildId };
+    const request = { url: Endpoints.STORE_PUBLISHED_LISTINGS_SKUS, query: obj3, oldFormErrors: true, rejectWithError: obj6.rejectWithMigratedError() };
+    obj3 = { application_id, guild_id: guildId };
     const httpGetWithCountryCodeQuery = require("StoreUtils").httpGetWithCountryCodeQuery;
     require("StoreUtils");
-    obj3 = require("HTTPUtils");
+    obj6 = require("HTTPUtils");
     const result = httpGetWithCountryCodeQuery(request);
     return result.then((body) => {
       let allPowerups;

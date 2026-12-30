@@ -1,31 +1,34 @@
-// Module ID: 19557
-// Function ID: 19558
+// Module ID: 8011
+// Function ID: 8012
 // Name: conjurePreviewTargets
-// Dependencies: [5581, 11087, 1114, 4499, 19558, 2]
-// Exports: activePreviewTarget, getPreviewTabLabel, previewTargetKey, previewTargets, selectPreviewTarget
+// Dependencies: [32, 5581, 8012, 1114, 4499, 8013, 2]
+// Exports: activePreviewTarget, firstFramePreviewTarget, getPreviewTabLabel, mergePreviewTargetOrder, movePreviewTarget, orderPreviewTargets, previewTargetKey, previewTargets, selectPreviewTarget
 
-// Module 19557 (conjurePreviewTargets)
+// Module 8011 (conjurePreviewTargets)
 import intl5 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import ConjurePreviewMode from "ConjurePreviewMode" /* 11087 */;
-import slugConjureChannelNameDefault from "slugConjureChannelName" /* 19558 */;
+import ConjurePreviewMode from "ConjurePreviewMode" /* 8012 */;
+import slugConjureChannelNameDefault from "slugConjureChannelName" /* 8013 */;
+import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
-function getPreviewTargetLabel(mode) {
+let map, set;
+
+function getPreviewTargetLabel(memo2) {
   let obj2;
-  mode = mode.mode;
+  const mode = memo2.mode;
   if ("frame" === mode) {
     let name;
-    if (null != mode.view) {
-      name = mode.view.name;
-    } else if (null == mode.appChannel) {
+    if (null != memo2.view) {
+      name = memo2.view.name;
+    } else if (null == memo2.appChannel) {
       const obj3 = ConjurePreviewMode;
-      name = obj3.getPreviewFrameSurfaceLabel(mode.surface);
+      name = obj3.getPreviewFrameSurfaceLabel(memo2.surface);
     } else {
       const intl4 = intl5.intl;
       const formatToPlainString = intl4.formatToPlainString;
-      const obj = { surface: obj2.getPreviewFrameSurfaceLabel(mode.surface), channel: mode.appChannel };
+      const obj = { surface: obj2.getPreviewFrameSurfaceLabel(memo2.surface), channel: memo2.appChannel };
       const prop = _modDef4499["6xVl+N"];
       obj2 = ConjurePreviewMode;
       name = formatToPlainString(prop, obj);
@@ -42,15 +45,15 @@ function getPreviewTargetLabel(mode) {
     return intl.string(_modDef4499.tjpaGN);
   }
 }
-const result = size.fileFinishedImporting("modules/conjure/preview/conjurePreviewTargets.tsx");
+let result = size.fileFinishedImporting("modules/conjure/preview/conjurePreviewTargets.tsx");
 
-export function previewTargets(modes, frameSurfaceOptions, previewAppChannels, views) {
-  let items = previewAppChannels;
+export function previewTargets(modes, frameSurfaceOptions, previewAppChannels, items) {
+  items = previewAppChannels;
   if (previewAppChannels === undefined) {
     items = [];
   }
-  let items1 = views;
-  if (views === undefined) {
+  let items1 = items;
+  if (items === undefined) {
     items1 = [];
   }
   return modes.flatMap((mode) => {
@@ -70,7 +73,7 @@ export function previewTargets(modes, frameSurfaceOptions, previewAppChannels, v
     if ("frame" === mode) {
       mapped = frameSurfaceOptions.flatMap((surface) => {
         mode = surface;
-        if (surface === mode(items1[0]).EmbeddedSurfaceType.APP_CHANNEL) {
+        if (surface === mode(items1[1]).EmbeddedSurfaceType.APP_CHANNEL) {
           let mapped;
           const arr = length;
           if (length.length > 1) {
@@ -87,21 +90,207 @@ export function previewTargets(modes, frameSurfaceOptions, previewAppChannels, v
     }
   });
 }
-export function previewTargetKey(activeTarget) {
+export function previewTargetKey(activeFrameTarget) {
   let mode;
-  if ("frame" !== activeTarget.mode) {
-    mode = activeTarget.mode;
-  } else if (null != activeTarget.view) {
+  if ("frame" !== activeFrameTarget.mode) {
+    mode = activeFrameTarget.mode;
+  } else if (null != activeFrameTarget.view) {
     const _HermesInternal3 = HermesInternal;
-    mode = "frame-view-" + activeTarget.view.id;
-  } else if (null == activeTarget.appChannel) {
+    mode = "frame-view-" + activeFrameTarget.view.id;
+  } else if (null == activeFrameTarget.appChannel) {
     const _HermesInternal2 = HermesInternal;
-    mode = "frame-" + activeTarget.surface;
+    mode = "frame-" + activeFrameTarget.surface;
   } else {
     const _HermesInternal = HermesInternal;
-    mode = "frame-" + activeTarget.surface + "-" + activeTarget.appChannel;
+    mode = "frame-" + activeFrameTarget.surface + "-" + activeFrameTarget.appChannel;
   }
   return mode;
+}
+export function orderPreviewTargets(found, order) {
+  if (null != order) {
+    if (0 !== order.length) {
+      if (found.length > 1) {
+        let num;
+        const _Map = Map;
+        const self2 = this;
+        const self = this;
+        map = new Map();
+        for (let num = 0; num < order.length; num = num + 1) {
+          let tmp = num;
+          if (!map.has(order[num])) {
+            let result = map.set(order[num], num);
+          }
+        }
+        const items = [];
+        let num2 = 0;
+        HermesBuiltin.arraySpread(items, found, 0);
+        return items.sort((mode, mode2) => {
+          let num;
+          const get = map.get;
+          const tmp = map;
+          if ("frame" !== mode.mode) {
+            mode = mode.mode;
+          } else if (null != mode.view) {
+            const _HermesInternal3 = HermesInternal;
+            mode = "frame-view-" + mode.view.id;
+          } else if (null == mode.appChannel) {
+            const _HermesInternal2 = HermesInternal;
+            mode = "frame-" + mode.surface;
+          } else {
+            const _HermesInternal = HermesInternal;
+            mode = "frame-" + mode.surface + "-" + mode.appChannel;
+          }
+          const value = get(mode);
+          const get2 = tmp.get;
+          if ("frame" !== mode2.mode) {
+            mode2 = mode2.mode;
+          } else if (null != mode2.view) {
+            const _HermesInternal6 = HermesInternal;
+            mode2 = "frame-view-" + mode2.view.id;
+          } else if (null == mode2.appChannel) {
+            const _HermesInternal5 = HermesInternal;
+            mode2 = "frame-" + mode2.surface;
+          } else {
+            const _HermesInternal4 = HermesInternal;
+            mode2 = "frame-" + mode2.surface + "-" + mode2.appChannel;
+          }
+          const get2Result = get2(mode2);
+          if (null != value) {
+            if (null != get2Result) {
+              num = value - get2Result;
+            }
+            return num;
+          }
+          num = -1;
+          if (null == value) {
+            let num2 = 0;
+            if (null != get2Result) {
+              num2 = 1;
+            }
+            num = num2;
+          }
+        });
+      }
+    }
+  }
+  const items1 = [...found];
+  return items1;
+}
+export function movePreviewTarget(memo2, arg1, arg2) {
+  if (arg1 !== arg2) {
+    if (arg1 >= 0) {
+      if (arg2 >= 0) {
+        if (arg1 < memo2.length) {
+          if (arg2 < memo2.length) {
+            const items = [];
+            HermesBuiltin.arraySpread(items, memo2, 0);
+            items.splice(arg2, 0, _slicedToArray(items.splice(arg1, 1), 1)[0]);
+            return items;
+          }
+        }
+      }
+    }
+  }
+  const items1 = [...memo2];
+  return items1;
+}
+export function mergePreviewTargetOrder(stateFromStores2, arr) {
+  let num = arg2;
+  if (arg2 === undefined) {
+    num = 32;
+  }
+  if (null != stateFromStores2) {
+    if (0 !== stateFromStores2.length) {
+      const _Set = Set;
+      const self = this;
+      const self2 = this;
+      set = new Set(arr);
+      const items = [];
+      const _Set2 = Set;
+      const self3 = this;
+      const self4 = this;
+      const set1 = new Set();
+      let num2 = 0;
+      const iter = stateFromStores2[Symbol.iterator]();
+      const nextResult = iter.next();
+      while (iter !== undefined) {
+        let tmp4 = nextResult;
+        if (set.has(nextResult)) {
+          if (num2 < arr.length) {
+            let tmp11 = +num2;
+            num2 = tmp11 + 1;
+            let tmp12 = arr[tmp11];
+            let tmp13 = tmp12;
+            if (!set1.has(tmp12)) {
+              let addResult = set1.add(tmp13);
+              arr = items.push(tmp13);
+            }
+          }
+        } else if (!set1.has(tmp4)) {
+          let addResult1 = set1.add(tmp4);
+          let arr2 = items.push(tmp4);
+        }
+        continue;
+      }
+      if (num2 < arr.length) {
+        do {
+          let tmp19 = +num2;
+          num2 = tmp19 + 1;
+          let tmp20 = arr[tmp19];
+          if (!set1.has(tmp20)) {
+            let addResult2 = set1.add(tmp20);
+            let arr6 = items.push(tmp20);
+          }
+        } while (num2 < arr.length);
+      }
+      if (items.length <= num) {
+        return items;
+      } else {
+        let diff = items.length - num;
+        const items1 = [];
+        let diff1 = items.length - 1;
+        if (0 <= diff1) {
+          while (true) {
+            if (diff > 0) {
+              let diff2;
+              if (!set.has(items[diff1])) {
+                diff2 = diff - 1;
+              }
+              diff1 = diff1 - 1;
+              diff = diff2;
+              if (0 > diff1) {
+                break;
+              }
+            }
+            let arr7 = items1.push(items[diff1]);
+            diff2 = diff;
+          }
+        }
+        const reversed = items1.reverse();
+        return items1.slice(0, num);
+      }
+    }
+  }
+  return arr.slice(0, num);
+}
+export function firstFramePreviewTarget(memo1) {
+  let appChannel;
+  let view;
+  const found = memo1.find((mode) => "frame" === mode.mode);
+  let tmp2 = null;
+  if (null != found) {
+    const obj = { frameSurface: null, view, appChannel };
+    ({ surface: obj.frameSurface, view } = found);
+    if (view == null) {
+      view = null;
+    }
+    appChannel = found.appChannel;
+    if (appChannel == null) {
+      appChannel = null;
+    }
+    tmp2 = obj;
+  }
+  return tmp2;
 }
 export function activePreviewTarget(activeMode, frameSurface, appChannel, view) {
   let tmp = appChannel;

@@ -336,15 +336,15 @@ const withEqualityFn = module_1261.createWithEqualityFn((arg0, arg1) => {
   obj = {
     isLoading: false,
     inProgressLocale: "y",
-    error: "backgroundColor",
-    localeData: "keys",
+    error: "unicodeVersion",
+    localeData: "AnalyticEvents",
     setLoadingStarted(inProgressLocale) {
       obj = { isLoading: true, inProgressLocale };
       return closure_0(obj);
     },
     setLoadingSucceeded(arg0) {
       if (closure_1().inProgressLocale === arg0) {
-        closure_0({ isLoading: false, inProgressLocale: "fileBytes", error: "AnalyticEvents" });
+        closure_0({ isLoading: false, inProgressLocale: "exports", error: "AnalyticEvents" });
       }
     },
     setLoadingFailed(error, arg1) {

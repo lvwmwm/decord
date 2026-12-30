@@ -1,17 +1,17 @@
-// Module ID: 11221
-// Function ID: 11222
+// Module ID: 11240
+// Function ID: 11241
 // Name: ApplicationInstallUtils
-// Dependencies: [10168, 6896, 5583, 8073, 2]
+// Dependencies: [10166, 6896, 5583, 8071, 2]
 // Exports: canInstallApplication, hasInstallConfiguration, isAppUserInstallable, isKnownConjureApplication, shouldInstallApplicationOnDemand
 
-// Module 11221 (ApplicationInstallUtils)
+// Module 11240 (ApplicationInstallUtils)
 import isConjureApplicationDefault from "isConjureApplication" /* 5583 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6896 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8073 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10168 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8071 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10166 */;
 import size from "module_2" /* 2 */;
 
-const f103053 = (oauth2_install_params) => {
+const f103270 = (oauth2_install_params) => {
   let prop;
   if (oauth2_install_params != null) {
     prop = oauth2_install_params.oauth2_install_params;
@@ -37,7 +37,7 @@ export function hasInstallConfiguration(application) {
     if (someResult) {
       const _Object = Object;
       const values = Object.values(integrationTypesConfig);
-      someResult = values.some(f103053);
+      someResult = values.some(f103270);
     }
     tmp = someResult;
   }
@@ -60,7 +60,7 @@ export function canInstallApplication(integrationTypesConfig) {
     if (someResult) {
       const _Object = Object;
       const values = Object.values(integrationTypesConfig);
-      someResult = values.some(f103053);
+      someResult = values.some(f103270);
     }
     tmp = someResult;
   }
@@ -83,7 +83,7 @@ export function isAppUserInstallable(integrationTypesConfig) {
     if (someResult) {
       const _Object = Object;
       const values = Object.values(integrationTypesConfig);
-      someResult = values.some(f103053);
+      someResult = values.some(f103270);
     }
     tmp = someResult;
   }

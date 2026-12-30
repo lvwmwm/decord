@@ -1,10 +1,10 @@
-// Module ID: 14294
-// Function ID: 14295
+// Module ID: 14312
+// Function ID: 14313
 // Name: HubEmailConnectionContent
-// Dependencies: [5, 32, 19, 17, 5250, 14280, 1071, 21, 5398, 575, 5412, 1509, 7519, 5835, 14295, 2128, 5919, 14296, 6079, 1114, 5926, 14290, 14297, 7136, 5940, 2]
+// Dependencies: [5, 32, 19, 17, 5250, 14298, 1071, 21, 5398, 575, 5412, 1509, 7519, 5835, 14313, 2128, 5919, 14314, 6079, 1114, 5926, 14308, 14315, 7136, 5940, 2]
 // Exports: default
 
-// Module 14294 (HubEmailConnectionContent)
+// Module 14312 (HubEmailConnectionContent)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl9 from "intl" /* 1114 */;
@@ -17,7 +17,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import HubConstants from "HubConstants" /* 14280 */;
+import HubConstants from "HubConstants" /* 14298 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -35,8 +35,8 @@ let tmp;
 const Text_Text = tmp(5926);
 const components_Button_Button = tmp(5940);
 const TextInput_TextInput = tmp(7136);
-const HubEmailConnectionModal = tmp(14290);
-const InkQuillSpotIllustration = tmp(14297);
+const HubEmailConnectionModal = tmp(14308);
+const InkQuillSpotIllustration = tmp(14315);
 let react = react_mod;
 ({ View: metroRequire, ScrollView: metroImportDefault } = react_native);
 ({ HubEmailConnectionSteps: c9, INVITE_ROUTING_HUB_GUILD_ID: c10 } = HubConstants);
@@ -89,7 +89,7 @@ export default function HubEmailConnectionContent(arg0) {
         return obj.setAccessibilityFocus(obj2);
       }
     };
-    obj.openLazy(asyncRequire(14295, dependencyMap.paths), "HubEmailConnectionDescriptionActionsheet", obj2);
+    obj.openLazy(asyncRequire(14313, dependencyMap.paths), "HubEmailConnectionDescriptionActionsheet", obj2);
   }
   let obj = function _signup() {
     obj = _asyncToGenerator(async function(arg0, value) {
@@ -332,7 +332,7 @@ export default function HubEmailConnectionContent(arg0) {
   let obj10 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp3.title, accessibilityRole: "header", children: formatToPlainStringResult };
   items2[1] = closure_12(Text_Text.Text, obj10);
   let obj11 = { style: tmp3.description, children: mapped };
-  const tmp22 = ref;
+  const tmp21 = ref;
   if (obj4.usesLearnMoreHook) {
     mapped = arr.map((item, index) => {
       let tmp = item;
@@ -345,9 +345,9 @@ export default function HubEmailConnectionContent(arg0) {
     });
   } else {
     let obj12 = { style: tmp3.descriptionText, variant: "body-sm/medium", color: "text-default", children: formatResult };
-    mapped = tmp20(Text_Text.Text, obj12);
+    mapped = tmp19(Text_Text.Text, obj12);
   }
-  const obj13 = { children: closure_13(tmp22, obj6) };
+  const obj13 = { children: closure_13(tmp21, obj6) };
   items2[2] = closure_12(c6, obj11);
   const obj14 = {
     label: intl5.string(intl9.t["K/7rLI"]),
@@ -385,7 +385,7 @@ export default function HubEmailConnectionContent(arg0) {
   intl7 = intl9.intl;
   obj15 = { termsURL: obj4.TERMS, privacyURL: obj4.PRIVACY };
   items2[3] = closure_12(TextInput, obj14);
-  items3 = [tmp21(tmp23, obj8), , ];
+  items3 = [tmp20(tmp22, obj8), , ];
   const obj16 = { style: tmp3.growSpacing };
   items3[1] = closure_12(c6, obj16);
   const obj17 = { style: tmp3.buttonContainer, children: closure_12(Button, obj18) };

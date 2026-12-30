@@ -1,17 +1,17 @@
-// Module ID: 17420
-// Function ID: 17421
+// Module ID: 17481
+// Function ID: 17482
 // Name: SyncContactsNameSetting
-// Dependencies: [8661, 1071, 1259, 5974, 17419, 2128, 14200, 12393, 1114, 2]
+// Dependencies: [8658, 1071, 1259, 5974, 17480, 2128, 14218, 12411, 1114, 2]
 
-// Module 17420 (SyncContactsNameSetting)
+// Module 17481 (SyncContactsNameSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
-import SettingsConstants from "SettingsConstants" /* 8661 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 14200 */;
-import SettingBuilders from "SettingBuilders" /* 12393 */;
+import SettingsConstants from "SettingsConstants" /* 8658 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 14218 */;
+import SettingBuilders from "SettingBuilders" /* 12411 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
@@ -26,7 +26,7 @@ let obj = {
     const obj = AnalyticsUtilsDefault;
     obj.track(AnalyticEvents.OPEN_MODAL, { type: "Change Name", location: { page: "User Settings" } });
     const obj2 = ModalActionCreatorsDefault;
-    obj2.pushLazy(asyncRequire(17419, dependencyMap.paths), "Contact Sync Name Update Modal");
+    obj2.pushLazy(asyncRequire(17480, dependencyMap.paths), "Contact Sync Name Update Modal");
   },
   withArrow: true,
   usePredicate: function useHasContactSyncAccount() {

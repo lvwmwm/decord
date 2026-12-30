@@ -1,10 +1,10 @@
-// Module ID: 13840
-// Function ID: 13841
+// Module ID: 13858
+// Function ID: 13859
 // Name: useAvailableAndAddedGuilds
-// Dependencies: [5, 32, 19, 5262, 5330, 6263, 13834, 1071, 504, 5935, 13838, 2]
+// Dependencies: [5, 32, 19, 5262, 5330, 6263, 13852, 1071, 504, 5935, 13856, 2]
 // Exports: default
 
-// Module 13840 (useAvailableAndAddedGuilds)
+// Module 13858 (useAvailableAndAddedGuilds)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -12,7 +12,7 @@ import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import SortedGuildStore from "SortedGuildStore" /* 6263 */;
-import GuildDirectoryStore from "GuildDirectoryStore" /* 13834 */;
+import GuildDirectoryStore from "GuildDirectoryStore" /* 13852 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

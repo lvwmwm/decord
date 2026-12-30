@@ -1,17 +1,17 @@
-// Module ID: 14866
-// Function ID: 14867
+// Module ID: 14886
+// Function ID: 14887
 // Name: GlobalStatusIndicator
-// Dependencies: [19, 17, 5836, 5578, 11398, 5250, 5595, 21, 14864, 504, 11360, 9326, 1114, 14867, 1662, 14862, 2]
+// Dependencies: [19, 17, 5836, 5578, 11416, 5250, 5595, 21, 14884, 504, 11379, 9324, 1114, 14887, 1662, 14882, 2]
 // Exports: default, useGlobalStatusIndicatorHeightSharedValue
 
-// Module 14866 (GlobalStatusIndicator)
+// Module 14886 (GlobalStatusIndicator)
 import _mod1662 from "module_1662" /* 1662 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9326 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9324 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ActionSheetStore from "ActionSheetStore" /* 5836 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
-import NativeMenuStore from "NativeMenuStore" /* 11398 */;
+import NativeMenuStore from "NativeMenuStore" /* 11416 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import Fragment from "Fragment" /* 21 */;

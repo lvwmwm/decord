@@ -1,17 +1,17 @@
-// Module ID: 18971
-// Function ID: 18972
+// Module ID: 19026
+// Function ID: 19027
 // Name: GuildHomeChannelRow
-// Dependencies: [19, 1071, 5256, 5963, 21, 5398, 575, 1100, 13870, 1114, 16507, 2]
+// Dependencies: [19, 1071, 5256, 5963, 21, 5398, 575, 1100, 13888, 1114, 16570, 2]
 // Exports: default
 
-// Module 18971 (GuildHomeChannelRow)
+// Module 19026 (GuildHomeChannelRow)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1100 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5963 */;
-import BaseChannelItemDefault from "BaseChannelItem" /* 13870 */;
+import BaseChannelItemDefault from "BaseChannelItem" /* 13888 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -38,7 +38,7 @@ export default function GuildHomeChannelRow(selected) {
     const obj = router_utils;
     obj.transitionTo(Routes.CHANNEL(id, StaticChannelRoute.GUILD_HOME));
   }, items);
-  const ChannelModes = id(13870).ChannelModes;
+  const ChannelModes = id(13888).ChannelModes;
   if (selected) {
     DEFAULT = ChannelModes.SELECTED;
     tmp5 = tmp3;
@@ -49,9 +49,9 @@ export default function GuildHomeChannelRow(selected) {
   BaseChannelItemDefault;
   const intl = tmp5(1114).intl;
   ({ name: intl2.string(tmp5(1114).t.VbpLyU), mode: DEFAULT });
-  const BaseChannelName = tmp5(13870).BaseChannelName;
+  const BaseChannelName = tmp5(13888).BaseChannelName;
   intl2 = tmp5(1114).intl;
-  ({ mode: DEFAULT, IconComponent: tmp5(16507).SignPostIcon });
-  const BaseChannelIcon = tmp5(13870).BaseChannelIcon;
+  ({ mode: DEFAULT, IconComponent: tmp5(16570).SignPostIcon });
+  const BaseChannelIcon = tmp5(13888).BaseChannelIcon;
   return <tmp7 onPress={callback} style={tmp.container} accessible accessibilityLabel={intl.string(tmp5(1114).t.VbpLyU)} accessibilityState={{ selected }} mode={DEFAULT} name={null} icon={null} />;
 };

@@ -1,17 +1,17 @@
-// Module ID: 17108
-// Function ID: 17109
+// Module ID: 17169
+// Function ID: 17170
 // Name: ProfileCustomizationProfileSelector
-// Dependencies: [19, 17, 17109, 21, 5398, 575, 7114, 7023, 1114, 6874, 10768, 13500, 5851, 5835, 17110, 2128, 2]
+// Dependencies: [19, 17, 17170, 21, 5398, 575, 7114, 7023, 1114, 6874, 10766, 13518, 5851, 5835, 17171, 2128, 2]
 // Exports: default
 
-// Module 17108 (ProfileCustomizationProfileSelector)
+// Module 17169 (ProfileCustomizationProfileSelector)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import react_nativeDefault from "react-native" /* 5851 */;
 import GuildIconDefault from "GuildIcon" /* 6874 */;
-import ProfileSelectorActionSheetConstants from "ProfileSelectorActionSheetConstants" /* 17109 */;
+import ProfileSelectorActionSheetConstants from "ProfileSelectorActionSheetConstants" /* 17170 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -85,12 +85,12 @@ export default function ProfileCustomizationProfileSelector(guild) {
     tmp8 = importDefault;
   } else {
     const obj4 = { size: "md", color: nativeDefault.colors.ICON_DEFAULT };
-    const ClydeIcon = tmp3(10768).ClydeIcon;
+    const ClydeIcon = tmp3(10766).ClydeIcon;
     tmpResult = tmp(ClydeIcon, obj4);
     tmp8 = importDefault;
   }
   obj5 = { size: "sm", color: tmp8(575).colors.ICON_SUBTLE };
-  ChevronSmallDownIcon = tmp3(13500).ChevronSmallDownIcon;
+  ChevronSmallDownIcon = tmp3(13518).ChevronSmallDownIcon;
   const intl2 = tmp3(1114).intl;
   formatToPlainString = intl2.formatToPlainString;
   name1 = undefined;

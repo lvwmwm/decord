@@ -1,14 +1,14 @@
-// Module ID: 19658
-// Function ID: 19659
+// Module ID: 19692
+// Function ID: 19693
 // Name: ConjureNativeStatusLine
-// Dependencies: [19, 17, 21, 575, 5398, 5917, 13500, 7889, 11147, 5926, 19659, 7032, 1114, 4499, 2]
+// Dependencies: [19, 17, 21, 575, 5398, 5917, 13518, 7889, 11168, 5926, 19693, 7032, 1114, 4499, 2]
 // Exports: default, laneTintIndexFor
 
-// Module 19658 (ConjureNativeStatusLine)
+// Module 19692 (ConjureNativeStatusLine)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import MagicWandIcon from "MagicWandIcon" /* 11147 */;
+import MagicWandIcon from "MagicWandIcon" /* 11168 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

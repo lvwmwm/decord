@@ -1,10 +1,10 @@
-// Module ID: 8065
-// Function ID: 8066
+// Module ID: 11080
+// Function ID: 11081
 // Name: useToggleDraft
 // Dependencies: [32, 19, 2]
 // Exports: useToggleDraft
 
-// Module 8065 (useToggleDraft)
+// Module 11080 (useToggleDraft)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

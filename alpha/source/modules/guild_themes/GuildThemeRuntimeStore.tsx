@@ -1,16 +1,16 @@
-// Module ID: 10003
-// Function ID: 10004
+// Module ID: 10001
+// Function ID: 10002
 // Name: GuildThemeRuntimeStore
-// Dependencies: [8700, 5262, 5768, 1071, 8620, 5273, 12, 504, 572, 2]
+// Dependencies: [8697, 5262, 5768, 1071, 8617, 5273, 12, 504, 572, 2]
 
-// Module 10003 (GuildThemeRuntimeStore)
+// Module 10001 (GuildThemeRuntimeStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import guildThemeSerialization from "guildThemeSerialization" /* 5273 */;
-import Powerups from "Powerups" /* 8620 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8700 */;
+import Powerups from "Powerups" /* 8617 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8697 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import size from "module_2" /* 2 */;

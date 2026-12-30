@@ -1,8 +1,8 @@
-// Module ID: 14602
-// Function ID: 14603
+// Module ID: 14620
+// Function ID: 14621
 // Dependencies: [2]
 
-// Module 14602
+// Module 14620
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/illustrations/img_marketing_uploads_light_border-3x.png.js");

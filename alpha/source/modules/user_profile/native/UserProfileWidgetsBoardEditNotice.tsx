@@ -1,18 +1,18 @@
-// Module ID: 16443
-// Function ID: 16444
+// Module ID: 16506
+// Function ID: 16507
 // Name: UserProfileWidgetsBoardEditNotice
-// Dependencies: [19, 17, 5245, 21, 5398, 575, 9077, 11906, 5234, 6139, 5926, 1114, 7032, 7107, 2]
+// Dependencies: [19, 17, 5245, 21, 5398, 575, 9074, 11924, 5234, 6139, 5926, 1114, 7032, 7107, 2]
 // Exports: default
 
-// Module 16443 (UserProfileWidgetsBoardEditNotice)
+// Module 16506 (UserProfileWidgetsBoardEditNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
 import XSmallIcon from "XSmallIcon" /* 7107 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9077 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11906 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9074 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11924 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

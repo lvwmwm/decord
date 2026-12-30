@@ -1,13 +1,13 @@
-// Module ID: 20531
-// Function ID: 20532
+// Module ID: 20556
+// Function ID: 20557
 // Name: useConsoleConnectedAccountForVoiceUpsell
-// Dependencies: [7642, 7974, 5589, 8112, 504, 5788, 20532, 2]
+// Dependencies: [7642, 7976, 5589, 8109, 504, 5788, 20557, 2]
 // Exports: default
 
-// Module 20531 (useConsoleConnectedAccountForVoiceUpsell)
-import GameConsoleConstants from "GameConsoleConstants" /* 8112 */;
+// Module 20556 (useConsoleConnectedAccountForVoiceUpsell)
+import GameConsoleConstants from "GameConsoleConstants" /* 8109 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7974 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7976 */;
 import GameConsoleStore from "GameConsoleStore" /* 5589 */;
 import size from "module_2" /* 2 */;
 

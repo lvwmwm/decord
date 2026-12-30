@@ -1,10 +1,10 @@
-// Module ID: 18807
-// Function ID: 18808
+// Module ID: 18862
+// Function ID: 18863
 // Name: usePrivateChannelWaveEligible
-// Dependencies: [6334, 5340, 5256, 1071, 504, 11, 5223, 2178, 12243, 2]
+// Dependencies: [6334, 5340, 5256, 1071, 504, 11, 5223, 2178, 12261, 2]
 // Exports: usePrivateChannelWaveEligible
 
-// Module 18807 (usePrivateChannelWaveEligible)
+// Module 18862 (usePrivateChannelWaveEligible)
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import MessageStore from "MessageStore" /* 6334 */;

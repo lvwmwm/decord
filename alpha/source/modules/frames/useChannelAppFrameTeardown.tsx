@@ -1,13 +1,13 @@
-// Module ID: 19960
-// Function ID: 19961
+// Module ID: 19985
+// Function ID: 19986
 // Name: useChannelAppFrameTeardown
-// Dependencies: [19, 5250, 5330, 5579, 5580, 1071, 504, 8027, 2]
+// Dependencies: [19, 5250, 5330, 5579, 5580, 1071, 504, 8039, 2]
 // Exports: default
 
-// Module 19960 (useChannelAppFrameTeardown)
+// Module 19985 (useChannelAppFrameTeardown)
 import Constants from "Constants" /* 1071 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
-import leaveFrame from "leaveFrame" /* 8027 */;
+import leaveFrame from "leaveFrame" /* 8039 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

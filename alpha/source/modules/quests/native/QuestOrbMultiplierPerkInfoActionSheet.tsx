@@ -1,10 +1,10 @@
-// Module ID: 17785
-// Function ID: 17786
+// Module ID: 17844
+// Function ID: 17845
 // Name: QuestOrbMultiplierPerkInfoActionSheet
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 5835, 8444, 10275, 6114, 2198, 5940, 1114, 1637, 7824, 5521, 5926, 10056, 4273, 7819, 17782, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 5835, 8441, 10273, 6114, 2198, 5940, 1114, 1637, 7824, 5521, 5926, 10054, 4273, 7819, 17841, 2]
 // Exports: default
 
-// Module 17785 (QuestOrbMultiplierPerkInfoActionSheet)
+// Module 17844 (QuestOrbMultiplierPerkInfoActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
@@ -17,9 +17,9 @@ import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import LinkingDefault from "Linking" /* 6114 */;
 import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7824 */;
-import openUserSettings from "openUserSettings" /* 8444 */;
-import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 10056 */;
-import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10275 */;
+import openUserSettings from "openUserSettings" /* 8441 */;
+import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 10054 */;
+import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10273 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -148,12 +148,12 @@ export default function QuestOrbMultiplierPerkInfoActionSheet(multiplier) {
   multiplier = multiplier.multiplier;
   const orbMultiplierEligibility = multiplier.orbMultiplierEligibility;
   const tmp = multiplier;
-  let obj = multiplier(10056);
+  let obj = multiplier(10054);
   const result = obj.shouldReceiveQuestOrbMultiplier(orbMultiplierEligibility);
   dependencyMap = result;
   const items = [orbMultiplierEligibility];
   const items1 = [result, orbMultiplierEligibility, multiplier];
-  const tmp4 = orbMultiplierEligibility === multiplier(10056).QuestOrbMultiplierEligibilityType.NITRO || orbMultiplierEligibility === tmp(10056).QuestOrbMultiplierEligibilityType.UPSELL;
+  const tmp4 = orbMultiplierEligibility === multiplier(10054).QuestOrbMultiplierEligibilityType.NITRO || orbMultiplierEligibility === tmp(10054).QuestOrbMultiplierEligibilityType.UPSELL;
   const memo = react.useMemo(() => {
     let stringResult;
     if (orbMultiplierEligibility === QuestOrbMultiplierUtils.QuestOrbMultiplierEligibilityType.XBOX_GAME_PASS) {
@@ -188,6 +188,6 @@ export default function QuestOrbMultiplierPerkInfoActionSheet(multiplier) {
   let obj2 = { scrollable: false, handleDisabled: true, startExpanded: true, contentStyles, children: closure_8(tmp7, obj3) };
   const BottomSheet = tmp(7819).BottomSheet;
   obj3 = { visible: tmp4, children: closure_8(SheetContent, { title: memo, body: memo1, eligibleToReceivePremiumRewards: result }) };
-  tmp7 = orbMultiplierEligibility(17782);
+  tmp7 = orbMultiplierEligibility(17841);
   return closure_8(BottomSheet, obj2);
 };

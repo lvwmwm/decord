@@ -533,7 +533,7 @@ let closure_5 = {
     let obj;
     data = data.data;
     if (null == data) {
-      obj = { message_identity: "unknown", socket_kind: "fileBytes" };
+      obj = { message_identity: "unknown", socket_kind: "unicodeVersion" };
     } else {
       const url = data.url;
       let tmp58 = null;

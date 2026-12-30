@@ -1,18 +1,18 @@
-// Module ID: 11161
-// Function ID: 11162
+// Module ID: 11183
+// Function ID: 11184
 // Name: host_approval/ConjureHostApproval
-// Dependencies: [19, 17, 21, 5398, 575, 11162, 11163, 5926, 1114, 4499, 5925, 5940, 8064, 7114, 7023, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 11184, 11185, 5926, 1114, 4499, 5925, 5940, 11079, 7114, 7023, 2]
 // Exports: ConjureAllowedHostsSetting, ConjureHostApprovalCards
 
-// Module 11161 (host_approval/ConjureHostApproval)
+// Module 11183 (host_approval/ConjureHostApproval)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import ConjureHostApproval from "ConjureHostApproval" /* 8064 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11162 */;
-import ConjureAwaitingUser from "ConjureAwaitingUser" /* 11163 */;
+import ConjureHostApproval from "ConjureHostApproval" /* 11079 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11184 */;
+import ConjureAwaitingUser from "ConjureAwaitingUser" /* 11185 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -117,7 +117,7 @@ const result = size.fileFinishedImporting("modules/conjure/host_approval/native/
 export function ConjureHostApprovalCards(projectId) {
   projectId = projectId.projectId;
   const tmp = closure_6();
-  let obj = projectId(8064);
+  let obj = projectId(11079);
   const conjureHostApprovals = obj.useConjureHostApprovals(projectId);
   let tmp2 = null;
   if (0 !== conjureHostApprovals.length) {
@@ -138,7 +138,7 @@ export function ConjureAllowedHostsSetting(projectId) {
   let intl3;
   let mapped;
   projectId = projectId.projectId;
-  let obj = projectId(8064);
+  let obj = projectId(11079);
   const conjureAllowedHosts = obj.useConjureAllowedHosts(projectId);
   let tmp4Result2 = null;
   if (null != conjureAllowedHosts) {

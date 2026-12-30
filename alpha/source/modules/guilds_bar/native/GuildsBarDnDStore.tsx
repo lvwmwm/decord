@@ -1,10 +1,10 @@
-// Module ID: 19120
-// Function ID: 19121
+// Module ID: 19173
+// Function ID: 19174
 // Name: GuildsBarDnDStore
 // Dependencies: [6263, 1261, 1662, 1266, 1245, 5314, 2]
 // Exports: useFolderBGHeightOffset, useItemDragState
 
-// Module 19120 (GuildsBarDnDStore)
+// Module 19173 (GuildsBarDnDStore)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import react_native from "react-native" /* 1266 */;
 import _slicedToArray from "_slicedToArray" /* 5314 */;
@@ -30,14 +30,14 @@ const withEqualityFn = module_1261.createWithEqualityFn((arg0, arg1) => {
   let closure_1 = arg1;
   obj = {
     dragSpecs: "Boolean",
-    overSpecs: "fileBytes",
+    overSpecs: "exports",
     dropSpecs: "AnalyticEvents",
     dragRegion: obj2.makeMutable({ min: 0, max: 0 }),
     gestureState: obj3.makeMutable(obj),
     dragDropInProgress: obj4.makeMutable(false),
     listInsets: obj5.makeMutable({ start: 0, end: 0 }),
     scrollPosition: obj6.makeMutable(0),
-    windowSize: "<string:3173187585>",
+    windowSize: "context-not-initialized",
     setStateShallow(obj) {
       closure_0 = obj;
       const tmp = closure_1();
@@ -149,7 +149,7 @@ export function useItemDragState(guildId, flag) {
     ({ dragSpecs, overSpecs, dropSpecs, dragDropInProgress } = arg0);
     if (null == dragSpecs) {
       if (null == dropSpecs) {
-        return { isDragTarget: false, dragState: "fileBytes", overState: "AnalyticEvents", itemSize: null, dragDropInProgress };
+        return { isDragTarget: false, dragState: "exports", overState: "AnalyticEvents", itemSize: null, dragDropInProgress };
       }
     }
     let tmp2 = !closure_1;

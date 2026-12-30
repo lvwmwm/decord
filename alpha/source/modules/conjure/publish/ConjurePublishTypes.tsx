@@ -1,10 +1,10 @@
-// Module ID: 11050
-// Function ID: 11051
+// Module ID: 11057
+// Function ID: 11058
 // Name: ConjurePublishTypes
 // Dependencies: [2]
 // Exports: conjureProjectHasBuild, isConjureLive, isConjurePublishAdding, resolveFallbackConjurePublishStatus
 
-// Module 11050 (ConjurePublishTypes)
+// Module 11057 (ConjurePublishTypes)
 import size from "module_2" /* 2 */;
 
 function inferConjurePublishStatus(supported_surfaces, preview_ready) {

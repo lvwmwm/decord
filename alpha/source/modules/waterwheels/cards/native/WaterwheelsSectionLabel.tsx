@@ -1,10 +1,10 @@
-// Module ID: 19076
-// Function ID: 19077
+// Module ID: 19129
+// Function ID: 19130
 // Name: WaterwheelsSectionLabel
 // Dependencies: [19, 17, 21, 5398, 575, 5926, 2]
 // Exports: default
 
-// Module 19076 (WaterwheelsSectionLabel)
+// Module 19129 (WaterwheelsSectionLabel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;

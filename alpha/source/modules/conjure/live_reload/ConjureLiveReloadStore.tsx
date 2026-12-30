@@ -1,9 +1,9 @@
-// Module ID: 8048
-// Function ID: 8049
+// Module ID: 8060
+// Function ID: 8061
 // Name: ConjureLiveReloadStore
 // Dependencies: [504, 572, 2]
 
-// Module 8048 (ConjureLiveReloadStore)
+// Module 8060 (ConjureLiveReloadStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

@@ -1,16 +1,16 @@
-// Module ID: 13902
-// Function ID: 13903
+// Module ID: 13920
+// Function ID: 13921
 // Name: ChatInputAppCommandManager
-// Dependencies: [32, 19, 8479, 8480, 2149, 6999, 1392, 6897, 5398, 575, 13006, 12, 9576, 504, 7002, 13007, 13005, 11215, 2126, 13903, 2]
+// Dependencies: [32, 19, 8476, 8477, 2149, 6999, 1392, 6897, 5398, 575, 13024, 12, 9574, 504, 7002, 13025, 13023, 11234, 2126, 13921, 2]
 
-// Module 13902 (ChatInputAppCommandManager)
+// Module 13920 (ChatInputAppCommandManager)
 import nativeDefault from "native" /* 575 */;
-import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 13005 */;
-import ApplicationCommandManagerDefault from "ApplicationCommandManager" /* 13903 */;
+import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 13023 */;
+import ApplicationCommandManagerDefault from "ApplicationCommandManager" /* 13921 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8479 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8480 */;
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8476 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8477 */;
 import GameStore from "GameStore" /* 2149 */;
 import GameAutocompleteStore from "GameAutocompleteStore" /* 6999 */;
 import UserStore from "UserStore" /* 1392 */;

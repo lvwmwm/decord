@@ -1,15 +1,15 @@
-// Module ID: 12995
-// Function ID: 12996
+// Module ID: 13013
+// Function ID: 13014
 // Name: TextDisplayComponent
-// Dependencies: [32, 19, 5399, 5250, 5302, 8864, 21, 8865, 38, 6890, 8768, 504, 5226, 9118, 12996, 12587, 12690, 2]
+// Dependencies: [32, 19, 5399, 5250, 5302, 8861, 21, 8862, 38, 6890, 8765, 504, 5226, 9115, 13014, 12605, 12708, 2]
 // Exports: default
 
-// Module 12995 (TextDisplayComponent)
+// Module 13013 (TextDisplayComponent)
 import Fragment from "Fragment" /* 21 */;
 import MarkupUtilsDefault from "MarkupUtils" /* 6890 */;
-import renderMessageMarkup from "renderMessageMarkup" /* 8768 */;
-import InteractionComponentConstants from "InteractionComponentConstants" /* 8864 */;
-import handleMessagesTapLink from "handleMessagesTapLink" /* 12587 */;
+import renderMessageMarkup from "renderMessageMarkup" /* 8765 */;
+import InteractionComponentConstants from "InteractionComponentConstants" /* 8861 */;
+import handleMessagesTapLink from "handleMessagesTapLink" /* 12605 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -25,7 +25,7 @@ export default function TextDisplayComponent(type) {
   let renderOptions;
   let tmp6;
   let tmp7;
-  const f107313 = () => {
+  const f107527 = () => {
     const items = [, ];
     ({ roleStyle: arr[0], alwaysShowLinkDecorations: arr[1] } = AccessibilityStore);
     return items;
@@ -51,8 +51,8 @@ export default function TextDisplayComponent(type) {
   }, items);
   let obj2 = type(content[11]);
   const items1 = [AccessibilityStore];
-  [tmp6, tmp7] = channelId(obj2.useStateFromStoresArray(items1, f107313), 2);
-  channelId(obj2.useStateFromStoresArray(items1, f107313), 2);
+  [tmp6, tmp7] = channelId(obj2.useStateFromStoresArray(items1, f107527), 2);
+  channelId(obj2.useStateFromStoresArray(items1, f107527), 2);
   const AnimateEmoji = type(content[12]).AnimateEmoji;
   const setting = AnimateEmoji.useSetting();
   let obj3 = type(content[11]);

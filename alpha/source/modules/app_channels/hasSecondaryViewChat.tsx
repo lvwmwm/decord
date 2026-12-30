@@ -1,13 +1,14 @@
-// Module ID: 11376
-// Function ID: 11377
+// Module ID: 11395
+// Function ID: 11396
 // Name: hasSecondaryViewChat
-// Dependencies: [5253, 5250, 1071, 11377, 2]
+// Dependencies: [5253, 5250, 1071, 1383, 7908, 2]
 // Exports: default
 
-// Module 11376 (hasSecondaryViewChat)
+// Module 11395 (hasSecondaryViewChat)
 import Constants from "Constants" /* 1071 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
-import conjureDMAppChannel from "conjureDMAppChannel" /* 11377 */;
+import conjureDMAppChannel from "conjureDMAppChannel" /* 7908 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
 
@@ -25,11 +26,18 @@ export default function hasSecondaryViewChat(arg0) {
       return false;
     }
   }
+  const obj2 = PlatformUtils;
+  if (!obj2.isAndroid()) {
+    const tmp4Result = PlatformUtils;
+    if (!tmp4Result.isIOS()) {
+      return false;
+    }
+  }
   const channel = obj.getChannel(arg0);
   let isDMAppChannelResult = null != channel;
   if (isDMAppChannelResult) {
-    const obj2 = conjureDMAppChannel;
-    isDMAppChannelResult = obj2.isDMAppChannel(channel);
+    const tmp4Result2 = conjureDMAppChannel;
+    isDMAppChannelResult = tmp4Result2.isDMAppChannel(channel);
   }
   return isDMAppChannelResult;
 };

@@ -1,9 +1,9 @@
-// Module ID: 11935
-// Function ID: 11936
+// Module ID: 11953
+// Function ID: 11954
 // Name: NativeMenuActionCreators
 // Dependencies: [5837, 5838, 572, 2]
 
-// Module 11935 (NativeMenuActionCreators)
+// Module 11953 (NativeMenuActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HapticUtils from "HapticUtils" /* 5837 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5838 */;

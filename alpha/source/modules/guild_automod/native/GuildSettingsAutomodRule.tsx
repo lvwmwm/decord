@@ -1,22 +1,22 @@
-// Module ID: 20965
-// Function ID: 20966
+// Module ID: 20991
+// Function ID: 20992
 // Name: GuildSettingsAutomodRule
-// Dependencies: [5, 32, 19, 20947, 20949, 13104, 21, 5398, 575, 1509, 20950, 9448, 15224, 19822, 5226, 5852, 1114, 7051, 8096, 8423, 5925, 5926, 7136, 7880, 20966, 20977, 20980, 7114, 7023, 7035, 11147, 7036, 13109, 6116, 6079, 7869, 7576, 2]
+// Dependencies: [5, 32, 19, 20973, 20975, 13122, 21, 5398, 575, 1509, 20976, 9446, 15300, 19855, 5226, 5852, 1114, 7051, 8093, 8420, 5925, 5926, 7136, 7880, 20992, 21003, 21006, 7114, 7023, 7035, 11168, 7036, 13127, 6116, 6079, 7869, 7576, 2]
 // Exports: default
 
-// Module 20965 (GuildSettingsAutomodRule)
+// Module 20991 (GuildSettingsAutomodRule)
 import nativeDefault from "native" /* 575 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
 import NavigatorHeader2 from "NavigatorHeader" /* 7051 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
-import Constants from "Constants" /* 13104 */;
-import AutomodStore from "AutomodStore" /* 20947 */;
-import AutomodRuleUtils from "AutomodRuleUtils" /* 20950 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9446 */;
+import Constants from "Constants" /* 13122 */;
+import AutomodStore from "AutomodStore" /* 20973 */;
+import AutomodRuleUtils from "AutomodRuleUtils" /* 20976 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildSettingsAutomodRuleStore from "GuildSettingsAutomodRuleStore" /* 20949 */;
+import GuildSettingsAutomodRuleStore from "GuildSettingsAutomodRuleStore" /* 20975 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

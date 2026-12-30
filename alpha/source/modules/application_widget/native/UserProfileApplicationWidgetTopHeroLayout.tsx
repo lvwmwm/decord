@@ -1,17 +1,17 @@
-// Module ID: 15517
-// Function ID: 15518
+// Module ID: 15592
+// Function ID: 15593
 // Name: UserProfileApplicationWidgetTopHeroLayout
-// Dependencies: [32, 19, 17, 7888, 21, 5398, 575, 11090, 9077, 15518, 15519, 15522, 2]
+// Dependencies: [32, 19, 17, 7888, 21, 5398, 575, 11100, 9074, 15593, 15594, 15597, 2]
 // Exports: default
 
-// Module 15517 (UserProfileApplicationWidgetTopHeroLayout)
+// Module 15592 (UserProfileApplicationWidgetTopHeroLayout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 7888 */;
-import UserProfileSharedStyles from "UserProfileSharedStyles" /* 9077 */;
-import _mod11090 from "module_11090" /* 11090 */;
-import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 15518 */;
-import UserProfileApplicationWidgetHeroImageDefault from "UserProfileApplicationWidgetHeroImage" /* 15522 */;
+import UserProfileSharedStyles from "UserProfileSharedStyles" /* 9074 */;
+import _mod11100 from "module_11100" /* 11100 */;
+import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 15593 */;
+import UserProfileApplicationWidgetHeroImageDefault from "UserProfileApplicationWidgetHeroImage" /* 15597 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -74,20 +74,20 @@ export default function UserProfileApplicationWidgetTopHeroLayout(disableInterac
   if (tmp19Result3) {
     tmp19Result3 = null != tmp5;
   }
-  const obj = _mod11090;
+  const obj = _mod11100;
   const textComponentValues = obj.resolveTextComponentValues(topConfig.components.title, resolveFieldValue, numberFormat, true);
-  const obj2 = _mod11090;
+  const obj2 = _mod11100;
   const textComponentValues1 = obj2.resolveTextComponentValues(topConfig.components.subtitle_1, resolveFieldValue, numberFormat);
-  const obj3 = _mod11090;
+  const obj3 = _mod11100;
   const textComponentValues2 = obj3.resolveTextComponentValues(topConfig.components.subtitle_2, resolveFieldValue, numberFormat);
   const hero_image = topConfig.components.hero_image;
   let image;
-  const obj4 = _mod11090;
+  const obj4 = _mod11100;
   const textComponentValues3 = obj4.resolveTextComponentValues(topConfig.components.subtitle_3, resolveFieldValue, numberFormat);
   if (hero_image != null) {
     image = hero_image.fields.image;
   }
-  const items = [_mod11090.ResolvedValueType.MEDIA];
+  const items = [_mod11100.ResolvedValueType.MEDIA];
   const fieldValue = resolveFieldValue(image, items);
   const obj5 = { style: tmp.root, children: items1 };
   items1 = [header, , ];
@@ -108,7 +108,7 @@ export default function UserProfileApplicationWidgetTopHeroLayout(disableInterac
   if (tmp19Result) {
     const items5 = [tmp.heroImageSkeleton, ];
     let compactHeroImageSkeleton = compact;
-    const ImageSkeleton = tmp8(15519).ImageSkeleton;
+    const ImageSkeleton = tmp8(15594).ImageSkeleton;
     if (compact) {
       compactHeroImageSkeleton = tmp.compactHeroImageSkeleton;
     }

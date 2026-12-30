@@ -1,10 +1,10 @@
-// Module ID: 14347
-// Function ID: 14348
+// Module ID: 14365
+// Function ID: 14366
 // Name: ActivitiesPrivateChannelCallTooltip
 // Dependencies: [19, 17, 5399, 2153, 21, 5398, 504, 1662, 5952, 1189, 1114, 5940, 2]
 // Exports: default
 
-// Module 14347 (ActivitiesPrivateChannelCallTooltip)
+// Module 14365 (ActivitiesPrivateChannelCallTooltip)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;

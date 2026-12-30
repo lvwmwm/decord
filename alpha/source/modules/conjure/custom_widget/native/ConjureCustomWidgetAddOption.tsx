@@ -1,19 +1,19 @@
-// Module ID: 16444
-// Function ID: 16445
+// Module ID: 16507
+// Function ID: 16508
 // Name: ConjureCustomWidgetAddOption
-// Dependencies: [19, 17, 21, 5398, 575, 16437, 9927, 5835, 16439, 8425, 11147, 1114, 4499, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 16500, 9925, 5835, 16502, 8422, 11168, 1114, 4499, 2]
 // Exports: default
 
-// Module 16444 (ConjureCustomWidgetAddOption)
+// Module 16507 (ConjureCustomWidgetAddOption)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9927 */;
-import MagicWandIcon from "MagicWandIcon" /* 11147 */;
-import ConjureCustomWidget from "ConjureCustomWidget" /* 16437 */;
-import ConjureCustomWidgetSheet from "ConjureCustomWidgetSheet" /* 16439 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9925 */;
+import MagicWandIcon from "MagicWandIcon" /* 11168 */;
+import ConjureCustomWidget from "ConjureCustomWidget" /* 16500 */;
+import ConjureCustomWidgetSheet from "ConjureCustomWidgetSheet" /* 16502 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -38,9 +38,9 @@ export default function ConjureCustomWidgetAddOption() {
   let tmp7 = null;
   if (isConjureMobileEnabled) {
     ({ icon: null, label: intl.string(_modDef4499["5WHmVU"]), subLabel: intl2.string(_modDef4499.yI85oV), onPress: tmp6 });
-    const RowButton = tmp2(8425).RowButton;
+    const RowButton = tmp2(8422).RowButton;
     ({ IconComponent: MagicWandIcon.MagicWandIcon, variant: "default" });
-    const Icon = tmp2(8425).RowButton.Icon;
+    const Icon = tmp2(8422).RowButton.Icon;
     intl = tmp2(1114).intl;
     intl2 = tmp2(1114).intl;
     tmp7 = <View style={tmp.container}>{null}</View>;

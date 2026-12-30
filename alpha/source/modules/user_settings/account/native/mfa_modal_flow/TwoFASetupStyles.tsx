@@ -1,9 +1,9 @@
-// Module ID: 17326
-// Function ID: 17327
+// Module ID: 17387
+// Function ID: 17388
 // Name: TwoFASetupStyles
 // Dependencies: [1071, 5398, 6011, 575, 2]
 
-// Module 17326 (TwoFASetupStyles)
+// Module 17387 (TwoFASetupStyles)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import createStyles_mod from "createStyles" /* 5398 */;

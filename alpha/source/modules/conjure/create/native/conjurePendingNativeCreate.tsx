@@ -1,19 +1,19 @@
-// Module ID: 19538
-// Function ID: 19539
+// Module ID: 15140
+// Function ID: 15141
 // Name: conjurePendingNativeCreate
-// Dependencies: [5, 19, 1392, 19539, 8040, 572, 19540, 19541, 19542, 19544, 6117, 11026, 2]
+// Dependencies: [5, 19, 1392, 15141, 8052, 572, 15142, 15143, 15144, 15146, 6117, 11024, 2]
 // Exports: abandonPendingNativeCreate, clearRestoredNativeHomeDraft, isPendingNativeCreateId, isResolvedPendingNativeCreate, peekRestoredNativeHomeDraft, queuePendingNativeCreateFollowUp, startPendingNativeCreate, subscribePendingNativeCreates, usePendingNativeCreate
 
-// Module 19538 (conjurePendingNativeCreate)
-import createNonce from "createNonce" /* 11026 */;
-import ConjureHomeTypes from "ConjureHomeTypes" /* 19540 */;
-import ConjureChatActionCreators from "ConjureChatActionCreators" /* 19541 */;
-import createConjureProjectFromPromptDefault from "createConjureProjectFromPrompt" /* 19544 */;
+// Module 15140 (conjurePendingNativeCreate)
+import createNonce from "createNonce" /* 11024 */;
+import ConjureHomeTypes from "ConjureHomeTypes" /* 15142 */;
+import ConjureChatActionCreators from "ConjureChatActionCreators" /* 15143 */;
+import createConjureProjectFromPromptDefault from "createConjureProjectFromPrompt" /* 15146 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 19539 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8040 */;
+import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 15141 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8052 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ let c7, c8, closure_14;
 
 let metroImportAll;
 let metroImportDefault;
-const f121229 = () => {
+const f111709 = () => {
   set.delete(callback);
 };
 function notify() {
@@ -33,7 +33,7 @@ function notify() {
 function subscribe(arg0) {
   let closure_0 = arg0;
   set.add(arg0);
-  return f121229;
+  return f111709;
 }
 function restoreHomeDraft(snapshot) {
   const str = ConjureComposerDraftStore.getDraft(ConjureHomeTypes.CONJURE_HOME_DRAFT_KEY);
@@ -288,7 +288,7 @@ export function startPendingNativeCreate(prompt) {
   let obj2;
   const str = prompt.prompt;
   ({ guildId, modelSettings, files } = prompt);
-  obj = obj2(11026);
+  obj = obj2(11024);
   const nonce = obj.createNonce();
   const combined = "" + c9 + nonce;
   const timestamp = Date.now();
@@ -416,7 +416,7 @@ export function clearRestoredNativeHomeDraft(result) {
 export function subscribePendingNativeCreates(callback) {
   let closure_0 = callback;
   set.add(callback);
-  return f121229;
+  return f111709;
 }
 export function usePendingNativeCreate(projectId) {
   let closure_0 = projectId;

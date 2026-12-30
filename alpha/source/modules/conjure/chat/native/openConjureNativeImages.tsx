@@ -1,12 +1,12 @@
-// Module ID: 11192
-// Function ID: 11193
+// Module ID: 11211
+// Function ID: 11212
 // Name: openConjureNativeImages
-// Dependencies: [5, 17, 9106, 11187, 6114, 2]
+// Dependencies: [5, 17, 9103, 11206, 6114, 2]
 // Exports: openConjureNativeAttachment, openConjureNativeImages, openConjureNativeVideo
 
-// Module 11192 (openConjureNativeImages)
+// Module 11211 (openConjureNativeImages)
 import react_native from "react-native" /* 17 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11187 */;
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11206 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size_mod from "module_2" /* 2 */;
 

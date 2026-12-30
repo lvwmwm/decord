@@ -1,10 +1,10 @@
-// Module ID: 12123
-// Function ID: 12124
+// Module ID: 12141
+// Function ID: 12142
 // Name: participantHasVideo
 // Dependencies: [502, 2140, 5593, 5603, 504, 2]
 // Exports: default, useCanRenderParticipantVideo
 
-// Module 12123 (participantHasVideo)
+// Module 12141 (participantHasVideo)
 import Constants from "Constants" /* 5603 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;

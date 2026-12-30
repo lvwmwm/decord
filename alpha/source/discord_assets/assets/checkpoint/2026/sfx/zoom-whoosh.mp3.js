@@ -1,8 +1,8 @@
-// Module ID: 13231
-// Function ID: 13232
+// Module ID: 13249
+// Function ID: 13250
 // Dependencies: [2]
 
-// Module 13231
+// Module 13249
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/sfx/zoom-whoosh.mp3.js");

@@ -1,14 +1,14 @@
-// Module ID: 9967
-// Function ID: 9968
+// Module ID: 9965
+// Function ID: 9966
 // Name: withFallbacks
-// Dependencies: [32, 5250, 6263, 1071, 9961, 9965, 9966, 2]
+// Dependencies: [32, 5250, 6263, 1071, 9959, 9963, 9964, 2]
 // Exports: withFallbacks
 
-// Module 9967 (withFallbacks)
+// Module 9965 (withFallbacks)
 import Constants from "Constants" /* 1071 */;
-import ExtendedMemoryLru from "ExtendedMemoryLru" /* 9961 */;
-import isReadableChannel from "isReadableChannel" /* 9965 */;
-import isLimitedChannel from "isLimitedChannel" /* 9966 */;
+import ExtendedMemoryLru from "ExtendedMemoryLru" /* 9959 */;
+import isReadableChannel from "isReadableChannel" /* 9963 */;
+import isLimitedChannel from "isLimitedChannel" /* 9964 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import SortedGuildStore from "SortedGuildStore" /* 6263 */;

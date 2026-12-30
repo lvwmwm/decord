@@ -1,10 +1,10 @@
-// Module ID: 15607
-// Function ID: 15608
+// Module ID: 15682
+// Function ID: 15683
 // Name: conjurePreviewCall
 // Dependencies: [2]
 // Exports: controlAnswerTimeoutMs, isResultEnvelope, previewCallTypes
 
-// Module 15607 (conjurePreviewCall)
+// Module 15682 (conjurePreviewCall)
 import size from "module_2" /* 2 */;
 
 let closure_0 = ["conjure-", "vibegrations-"];
@@ -48,8 +48,8 @@ export function isResultEnvelope(parsed, acks, id) {
 }
 export { PreviewFrameCallTimeout };
 export { PreviewFrameCallStopped };
-export function controlAnswerTimeoutMs(timeoutMs) {
-  timeoutMs = timeoutMs.timeoutMs;
+export function controlAnswerTimeoutMs(STOPPED_CONTROL_ACK1) {
+  const timeoutMs = STOPPED_CONTROL_ACK1.timeoutMs;
   let num = 20000;
   if (typeof timeoutMs === "number") {
     const _isFinite = isFinite;

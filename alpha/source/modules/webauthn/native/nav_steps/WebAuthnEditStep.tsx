@@ -1,10 +1,10 @@
-// Module ID: 17363
-// Function ID: 17364
+// Module ID: 17424
+// Function ID: 17425
 // Name: WebAuthnEditStep
-// Dependencies: [32, 19, 1071, 21, 5398, 575, 7530, 1509, 8423, 1114, 1189, 5940, 6089, 6117, 2]
+// Dependencies: [32, 19, 1071, 21, 5398, 575, 7530, 1509, 8420, 1114, 1189, 5940, 6089, 6117, 2]
 // Exports: default
 
-// Module 17363 (WebAuthnEditStep)
+// Module 17424 (WebAuthnEditStep)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import WebAuthnActionCreators from "WebAuthnActionCreators" /* 6089 */;
@@ -52,11 +52,11 @@ export default function WebAuthnEditStep() {
   const tmp9 = value(react.useState(null), 2);
   [tmp10, react] = tmp9;
   const obj3 = { style: tmp3.form, children: items };
-  const Form = credential(8423).Form;
+  const Form = credential(8420).Form;
   const obj4 = { showTopContainer: false, value, onChange: tmp8, style: tmp3.inputField, error: tmp10, title: intl.string(credential(1114).t["Jzd+z/"]), placeholder: credential.name, disabled: tmp5, clearButtonVisibility: credential(1189).ClearButtonVisibility.WITH_CONTENT, autoFocus: true, showBorder: true, required: true, large: true };
-  const FormInput = credential(8423).FormInput;
+  const FormInput = credential(8420).FormInput;
   intl = credential(1114).intl;
-  items = [closure_6(FormInput, obj4), closure_6(credential(8423).FormDivider, {}), ];
+  items = [closure_6(FormInput, obj4), closure_6(credential(8420).FormDivider, {}), ];
   const obj5 = {
     onPress() {
       const tmp = dependencyMap(true);

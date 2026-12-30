@@ -1,19 +1,19 @@
-// Module ID: 21434
-// Function ID: 21435
+// Module ID: 21460
+// Function ID: 21461
 // Name: AVErrorManager
-// Dependencies: [109, 5987, 5302, 5591, 14749, 3, 21435, 7786, 5812, 572, 21455, 2]
+// Dependencies: [109, 5987, 5302, 5591, 14767, 3, 21461, 7786, 5812, 572, 21481, 2]
 
-// Module 21434 (AVErrorManager)
+// Module 21460 (AVErrorManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AVError from "AVError" /* 5812 */;
-import ErrorDefinitions from "ErrorDefinitions" /* 21435 */;
-import AVErrorAnalytics from "AVErrorAnalytics" /* 21455 */;
+import ErrorDefinitions from "ErrorDefinitions" /* 21461 */;
+import AVErrorAnalytics from "AVErrorAnalytics" /* 21481 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import VoiceStateStore from "VoiceStateStore" /* 5591 */;
-import AVErrorStore from "AVErrorStore" /* 14749 */;
+import AVErrorStore from "AVErrorStore" /* 14767 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 

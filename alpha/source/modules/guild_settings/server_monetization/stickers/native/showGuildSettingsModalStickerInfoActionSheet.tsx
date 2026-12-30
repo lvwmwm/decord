@@ -1,10 +1,10 @@
-// Module ID: 21042
-// Function ID: 21043
+// Module ID: 21068
+// Function ID: 21069
 // Name: showGuildSettingsModalStickerInfoActionSheet
-// Dependencies: [5835, 21043, 2128, 2]
+// Dependencies: [5835, 21069, 2128, 2]
 // Exports: showGuildSettingsModalStickerInfoActionSheet
 
-// Module 21042 (showGuildSettingsModalStickerInfoActionSheet)
+// Module 21068 (showGuildSettingsModalStickerInfoActionSheet)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import size from "module_2" /* 2 */;
@@ -25,5 +25,5 @@ export function showGuildSettingsModalStickerInfoActionSheet(arg0) {
       obj.hideActionSheet(GuildSettingsModalStickerInfoActionSheet);
     }
   };
-  obj.openLazy(asyncRequire(21043, dependencyMap.paths), GuildSettingsModalStickerInfoActionSheet, obj2);
+  obj.openLazy(asyncRequire(21069, dependencyMap.paths), GuildSettingsModalStickerInfoActionSheet, obj2);
 }

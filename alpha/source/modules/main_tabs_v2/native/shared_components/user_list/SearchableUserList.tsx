@@ -1,17 +1,17 @@
-// Module ID: 10810
-// Function ID: 10811
+// Module ID: 10808
+// Function ID: 10809
 // Name: SearchableUserList
-// Dependencies: [32, 19, 17, 1392, 9225, 21, 5398, 575, 10811, 1258, 10814, 5405, 1114, 10815, 10817, 12506, 10820, 9435, 2]
+// Dependencies: [32, 19, 17, 1392, 9222, 21, 5398, 575, 10809, 1258, 10812, 5405, 1114, 10813, 10815, 12524, 10818, 9433, 2]
 // Exports: default
 
-// Module 10810 (SearchableUserList)
+// Module 10808 (SearchableUserList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import shared from "shared" /* 5405 */;
-import UserRowConstants from "UserRowConstants" /* 9225 */;
-import makeUserListPillDataDefault from "makeUserListPillData" /* 10814 */;
+import UserRowConstants from "UserRowConstants" /* 9222 */;
+import makeUserListPillDataDefault from "makeUserListPillData" /* 10812 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -29,7 +29,7 @@ const View = react_native.View;
 const UserRowModes = UserRowConstants.UserRowModes;
 ({ jsx: metroImportAll, Fragment: c9, jsxs: c10 } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { searchBarContainer: obj2, searchBar: { height: "fileBytes", minHeight: false }, searchBarRowContainer: obj3, noResults: obj4 };
+let obj = { searchBarContainer: obj2, searchBar: { height: "exports", minHeight: false }, searchBarRowContainer: obj3, noResults: obj4 };
 obj2 = { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_8, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };
 createStyles = createStyles.createStyles;
 obj3 = { paddingTop: nativeDefault.space.PX_8 };

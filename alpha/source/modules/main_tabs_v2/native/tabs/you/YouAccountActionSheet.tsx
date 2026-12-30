@@ -1,9 +1,9 @@
-// Module ID: 19213
-// Function ID: 19214
+// Module ID: 19268
+// Function ID: 19269
 // Name: YouAccountActionSheet
-// Dependencies: [19, 17, 13914, 1194, 1411, 9940, 5600, 1392, 1071, 1395, 13915, 21, 5398, 575, 5926, 7035, 16652, 16649, 16650, 16651, 5226, 11379, 5835, 1114, 7112, 7115, 9459, 504, 17798, 13515, 5794, 17915, 1242, 19214, 12071, 17917, 5599, 1189, 15883, 19216, 1259, 7862, 13918, 7032, 11378, 7114, 7880, 11352, 19221, 2128, 19211, 9078, 1419, 10834, 5917, 7025, 15290, 7799, 9725, 15297, 6122, 7625, 7053, 7877, 7818, 5925, 19222, 18433, 2]
+// Dependencies: [19, 17, 13932, 1194, 1411, 9938, 5600, 1392, 1071, 1395, 13933, 21, 5398, 575, 5926, 7035, 16715, 16712, 16713, 16714, 5226, 11397, 5835, 1114, 7112, 7115, 9457, 504, 17857, 13533, 5794, 17974, 1242, 19269, 12089, 17976, 5599, 1189, 15960, 19271, 1259, 7862, 13936, 7032, 11396, 7114, 7880, 11371, 19276, 2128, 19266, 9075, 1419, 10832, 5917, 7025, 15366, 7799, 9723, 15373, 6122, 7625, 7053, 7877, 7818, 5925, 19277, 18492, 2]
 
-// Module 19213 (YouAccountActionSheet)
+// Module 19268 (YouAccountActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -24,28 +24,28 @@ import AssetRegistryDefault from "AssetRegistry" /* 7625 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7818 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import ActionSheet2 from "ActionSheet" /* 7877 */;
-import userSettingToActivity from "userSettingToActivity" /* 9078 */;
-import getChannelA11yLabel from "getChannelA11yLabel" /* 9459 */;
-import FocusModeUtils from "FocusModeUtils" /* 11378 */;
-import setUserStatusDefault from "setUserStatus" /* 11379 */;
-import ThemeDarkIcon from "ThemeDarkIcon" /* 12071 */;
-import CustomThemeMobileActionCreators from "CustomThemeMobileActionCreators" /* 13515 */;
-import MultiAccountStore2 from "MultiAccountStore" /* 13914 */;
-import Constants2 from "Constants" /* 13915 */;
-import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13918 */;
-import CustomStatusUtils from "CustomStatusUtils" /* 15290 */;
-import removeCustomStatusDefault from "removeCustomStatus" /* 15297 */;
-import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 17798 */;
-import ThemeLightIcon from "ThemeLightIcon" /* 17915 */;
-import ThemeMidnightIcon from "ThemeMidnightIcon" /* 17917 */;
-import DevToolsContentDefault from "DevToolsContent" /* 18433 */;
-import ThemeGrayIcon from "ThemeGrayIcon" /* 19214 */;
-import openManageAccountsModalDefault from "openManageAccountsModal" /* 19216 */;
-import YouSwitchClientsRadioGroupDefault from "YouSwitchClientsRadioGroup" /* 19222 */;
+import userSettingToActivity from "userSettingToActivity" /* 9075 */;
+import getChannelA11yLabel from "getChannelA11yLabel" /* 9457 */;
+import FocusModeUtils from "FocusModeUtils" /* 11396 */;
+import setUserStatusDefault from "setUserStatus" /* 11397 */;
+import ThemeDarkIcon from "ThemeDarkIcon" /* 12089 */;
+import CustomThemeMobileActionCreators from "CustomThemeMobileActionCreators" /* 13533 */;
+import MultiAccountStore2 from "MultiAccountStore" /* 13932 */;
+import Constants2 from "Constants" /* 13933 */;
+import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13936 */;
+import CustomStatusUtils from "CustomStatusUtils" /* 15366 */;
+import removeCustomStatusDefault from "removeCustomStatus" /* 15373 */;
+import ClientThemesBackgroundActionCreators from "ClientThemesBackgroundActionCreators" /* 17857 */;
+import ThemeLightIcon from "ThemeLightIcon" /* 17974 */;
+import ThemeMidnightIcon from "ThemeMidnightIcon" /* 17976 */;
+import DevToolsContentDefault from "DevToolsContent" /* 18492 */;
+import ThemeGrayIcon from "ThemeGrayIcon" /* 19269 */;
+import openManageAccountsModalDefault from "openManageAccountsModal" /* 19271 */;
+import YouSwitchClientsRadioGroupDefault from "YouSwitchClientsRadioGroup" /* 19277 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import UserRecord from "UserRecord" /* 1411 */;
-import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9940 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9938 */;
 import StreamerModeStore from "StreamerModeStore" /* 5600 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
@@ -75,8 +75,8 @@ const Stack_Stack = tmp(5925);
 const Card_Card = tmp2(7025);
 const Pressables = tmp2(7032);
 const TableRowGroup2 = tmp2(7114);
-const ReactionIcon = tmp2(9725);
-const useGameMentionsAsPlainText2 = tmp2(10834);
+const ReactionIcon = tmp2(9723);
+const useGameMentionsAsPlainText2 = tmp2(10832);
 function AccountSectionHeading(children) {
   children = children.children;
   const obj = { accessibilityRole: "header", variant: "body-sm/medium", color: "text-subtle", style: closure_21().sectionHeading, children };
@@ -224,7 +224,7 @@ function YouAccountRadioGroup() {
   let obj = stateFromStores(504);
   const items = [UserStore];
   stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
-  let obj2 = stateFromStores(15883);
+  let obj2 = stateFromStores(15960);
   const multiAccountUsers = obj2.useMultiAccountUsers().multiAccountUsers;
   let obj3 = stateFromStores(504);
   const items1 = [StreamerModeStore];
@@ -314,7 +314,7 @@ function FocusModeSetting() {
     let obj2 = {
       accessibilityLabel: intl.string(tmp2(1114).t.wCxBOc),
       accessibilityHint: intl2.string(tmp2(1114).t.wCxBOc),
-      icon: closure_19(tmp2(11352).BellSlashIcon, obj3),
+      icon: closure_19(tmp2(11371).BellSlashIcon, obj3),
       onValueChange(arg0) {
           const tmp = arg0;
           if (tmp) {

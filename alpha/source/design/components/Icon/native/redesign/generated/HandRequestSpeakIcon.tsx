@@ -1,14 +1,14 @@
-// Module ID: 12078
-// Function ID: 12079
+// Module ID: 12096
+// Function ID: 12097
 // Name: HandRequestSpeakIcon
-// Dependencies: [19, 21, 575, 6121, 12079, 2]
+// Dependencies: [19, 21, 575, 6121, 12097, 2]
 // Exports: HandRequestSpeakIcon
 
-// Module 12078 (HandRequestSpeakIcon)
+// Module 12096 (HandRequestSpeakIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 12079 */;
+import AssetRegistry from "AssetRegistry" /* 12097 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

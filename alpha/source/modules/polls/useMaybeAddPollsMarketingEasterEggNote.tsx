@@ -1,10 +1,10 @@
-// Module ID: 11604
-// Function ID: 11605
+// Module ID: 11622
+// Function ID: 11623
 // Name: useMaybeAddPollsMarketingEasterEggNote
 // Dependencies: [2199, 504, 1114, 2]
 // Exports: default
 
-// Module 11604 (useMaybeAddPollsMarketingEasterEggNote)
+// Module 11622 (useMaybeAddPollsMarketingEasterEggNote)
 import get_initialized from "get initialized" /* 504 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import size from "module_2" /* 2 */;

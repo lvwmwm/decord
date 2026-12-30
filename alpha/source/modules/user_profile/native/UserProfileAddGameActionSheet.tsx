@@ -1,10 +1,10 @@
-// Module ID: 15463
-// Function ID: 15464
+// Module ID: 15538
+// Function ID: 15539
 // Name: UserProfileAddGameActionSheet
-// Dependencies: [32, 19, 17, 502, 11032, 8982, 21, 5398, 575, 2161, 7023, 2162, 8393, 6122, 13880, 7519, 7586, 504, 15464, 8031, 15465, 9816, 15468, 15466, 15467, 11033, 5407, 1114, 5919, 9097, 9883, 5835, 15462, 7819, 7818, 7587, 6868, 5926, 7592, 2]
+// Dependencies: [32, 19, 17, 502, 11030, 8979, 21, 5398, 575, 2161, 7023, 2162, 8390, 6122, 13898, 7519, 7586, 504, 15539, 8043, 15540, 9814, 15543, 15541, 15542, 11031, 5407, 1114, 5919, 9094, 9881, 5835, 15537, 7819, 7818, 7587, 6868, 5926, 7592, 2]
 // Exports: default
 
-// Module 15463 (UserProfileAddGameActionSheet)
+// Module 15538 (UserProfileAddGameActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -13,17 +13,17 @@ import StringUtils from "StringUtils" /* 2162 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import TableRow2 from "TableRow" /* 7023 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8031 */;
-import Constants from "Constants" /* 8982 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9097 */;
-import _extends from "_extends" /* 9883 */;
-import WidgetUtils from "WidgetUtils" /* 11033 */;
-import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13880 */;
-import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 15462 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8043 */;
+import Constants from "Constants" /* 8979 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9094 */;
+import _extends from "_extends" /* 9881 */;
+import WidgetUtils from "WidgetUtils" /* 11031 */;
+import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13898 */;
+import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 15537 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import WidgetStore from "WidgetStore" /* 11032 */;
+import WidgetStore from "WidgetStore" /* 11030 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -39,7 +39,7 @@ let obj5;
 let obj6;
 let size;
 let tmp8;
-const UnknownGameIcon = tmp8(8393);
+const UnknownGameIcon = tmp8(8390);
 let _slicedToArray = _slicedToArray_mod;
 let react = react_mod;
 const View = react_native.View;

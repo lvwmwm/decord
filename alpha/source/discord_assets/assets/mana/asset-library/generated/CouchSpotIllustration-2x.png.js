@@ -1,8 +1,8 @@
-// Module ID: 14753
-// Function ID: 14754
+// Module ID: 14771
+// Function ID: 14772
 // Dependencies: [2]
 
-// Module 14753
+// Module 14771
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/CouchSpotIllustration-2x.png.js");

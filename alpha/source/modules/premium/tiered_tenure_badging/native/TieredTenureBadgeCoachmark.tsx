@@ -1,17 +1,17 @@
-// Module ID: 15309
-// Function ID: 15310
+// Module ID: 15385
+// Function ID: 15386
 // Name: TieredTenureBadgeCoachmark
-// Dependencies: [32, 19, 17, 1071, 5245, 21, 5398, 14513, 6122, 8035, 5234, 9917, 1114, 8444, 11984, 2]
+// Dependencies: [32, 19, 17, 1071, 5245, 21, 5398, 14531, 6122, 8047, 5234, 9915, 1114, 8441, 12002, 2]
 // Exports: default
 
-// Module 15309 (TieredTenureBadgeCoachmark)
+// Module 15385 (TieredTenureBadgeCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
-import useMobileTenureBadgeImages2 from "useMobileTenureBadgeImages" /* 14513 */;
+import useMobileTenureBadgeImages2 from "useMobileTenureBadgeImages" /* 14531 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -58,11 +58,11 @@ export default function TieredTenureBadgeCoachmark(arg0) {
   let first;
   dependencyMap = undefined;
   ({ targetRef, badgeId } = arg0);
-  let obj = tieredTenureBadgeData(8035);
+  let obj = tieredTenureBadgeData(8047);
   const tieredTenureBadge = obj.getTieredTenureBadge(badgeId);
   tieredTenureBadgeData = null;
   if (null != tieredTenureBadge) {
-    const tmpResult = tieredTenureBadgeData(8035);
+    const tmpResult = tieredTenureBadgeData(8047);
     tieredTenureBadgeData = tmpResult.getTieredTenureBadgeData(tieredTenureBadge);
   }
   if (null != tieredTenureBadgeData) {
@@ -71,7 +71,7 @@ export default function TieredTenureBadgeCoachmark(arg0) {
   } else {
     items1 = [];
   }
-  const tmpResult3 = tieredTenureBadgeData(9917);
+  const tmpResult3 = tieredTenureBadgeData(9915);
   const tmp5 = _slicedToArray(tmpResult3.useSelectedDismissibleContent(items1), 2);
   first = tmp5[0];
   dependencyMap = tmp7;
@@ -107,7 +107,7 @@ export default function TieredTenureBadgeCoachmark(arg0) {
     intl3 = intl4.intl;
     return obj;
   }, items2);
-  const tmpResult4 = tieredTenureBadgeData(11984);
+  const tmpResult4 = tieredTenureBadgeData(12002);
   const coachmark = tmpResult4.useCoachmark(targetRef, memo);
   return null;
 };

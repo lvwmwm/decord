@@ -1,17 +1,17 @@
-// Module ID: 13900
-// Function ID: 13901
+// Module ID: 13918
+// Function ID: 13919
 // Name: ApplicationCommandBar
-// Dependencies: [32, 19, 17, 5311, 21, 5398, 575, 6269, 7032, 1114, 1189, 504, 13759, 6122, 5926, 8423, 6067, 13901, 2]
+// Dependencies: [32, 19, 17, 5311, 21, 5398, 575, 6269, 7032, 1114, 1189, 504, 13777, 6122, 5926, 8420, 6067, 13919, 2]
 // Exports: default
 
-// Module 13900 (ApplicationCommandBar)
+// Module 13918 (ApplicationCommandBar)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import usePreviousDefault from "usePrevious" /* 6067 */;
 import LegacyTokens from "LegacyTokens" /* 6269 */;
 import Pressables from "Pressables" /* 7032 */;
-import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13759 */;
+import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13777 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -41,7 +41,7 @@ let size1;
 let tmp2;
 let tmp4;
 const native = tmp4(1189);
-const DescriptionEllipsisDefault = tmp2(13901);
+const DescriptionEllipsisDefault = tmp2(13919);
 function ApplicationCommandOptionItem(arg0) {
   let LegacyText;
   let intl;
@@ -417,9 +417,9 @@ export default function _default(command) {
   items5[3] = tmp19Result;
   items8 = [c10(tmp21, obj3), , , ];
   const obj9 = { style: tmp.applicationDescriptionDivider };
-  items8[1] = ref(command(8423).FormDivider, obj9);
+  items8[1] = ref(command(8420).FormDivider, obj9);
   items8[2] = ref(stateFromStores, { command, option: currentOption, optionState: tmp17 });
   const obj10 = { style: tmp.applicationDescriptionDivider };
-  items8[3] = ref(command(8423).FormDivider, obj10);
+  items8[3] = ref(command(8420).FormDivider, obj10);
   return c10(onPressOption, obj2);
 };

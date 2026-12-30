@@ -1,29 +1,32 @@
-// Module ID: 11145
-// Function ID: 11146
+// Module ID: 11166
+// Function ID: 11167
 // Name: ConjureAppIdentity
-// Dependencies: [32, 5, 19, 17, 21, 5398, 575, 6737, 6749, 11146, 1114, 4499, 1500, 11069, 10340, 11147, 6142, 10251, 11149, 7025, 11150, 6122, 5926, 7136, 5553, 7621, 2]
-// Exports: ConjureAppIdentitySection, useConjureAppImagePicker
+// Dependencies: [32, 5, 19, 17, 21, 5398, 575, 6737, 6749, 11167, 1114, 4499, 1500, 11078, 10338, 11168, 6978, 6142, 10249, 11170, 7025, 11171, 6122, 6868, 5926, 7136, 5553, 7621, 2]
+// Exports: ConjureAppIdentitySection
 
-// Module 11145 (ConjureAppIdentity)
+// Module 11166 (ConjureAppIdentity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl6 from "intl" /* 1114 */;
+import intl7 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import TrashIcon from "TrashIcon" /* 6142 */;
 import ImagePickerDefault from "ImagePicker" /* 6749 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6868 */;
+import ImageIcon from "ImageIcon" /* 6978 */;
 import Card_Card from "Card/Card" /* 7025 */;
-import UploadIcon from "UploadIcon" /* 10340 */;
-import _slicedToArray_mod from "_slicedToArray" /* 32 */;
-import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import react from "react" /* 19 */;
+import UploadIcon from "UploadIcon" /* 10338 */;
+import MagicWandIcon from "MagicWandIcon" /* 11168 */;
+import _slicedToArray from "_slicedToArray" /* 32 */;
+import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
+import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
-let c4;
+let c3, c4;
 
 let c9;
 let metroImportAll;
@@ -33,6 +36,7 @@ let obj3;
 let obj4;
 let obj5;
 let obj6;
+let obj7;
 let rect;
 let value = function _pickConjureAppImage() {
   let obj = _asyncToGenerator(async (arg0, value) => {
@@ -177,14 +181,149 @@ let value = function _pickConjureAppImage() {
   });
   return obj(...arguments);
 };
+function useConjureAppImagePicker(onChange) {
+  let callback;
+  onChange = onChange.onChange;
+  const onError = onChange.onError;
+  const onConjure = onChange.onConjure;
+  const onScreenshot = onChange.onScreenshot;
+  const onRemove = onChange.onRemove;
+  let stringResult = arg1;
+  if (arg1 === undefined) {
+    const tmp3 = onConjure;
+    let intl = onChange(onConjure[10]).intl;
+    const tmp4 = onError;
+    stringResult = intl.string(onError(onConjure[11]).vrKnie);
+  }
+  react = stringResult;
+  let items = [onChange, onError];
+  const pick = react.useCallback(onRemove(function*(arg0, value) {
+    let closure_0;
+    function pickConjureAppImage() {
+      return closure_1_11(...arguments);
+    }
+    if (c4 === 2) {
+      c4 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: null };
+      }
+    } else {
+      let c2;
+      try {
+        c4 = 2;
+        if (0 === c3) {
+          if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            let closure_1 = tmp;
+            onChange = undefined;
+            c2 = 1;
+            c3 = 2;
+            c4 = 1;
+            const obj4 = { value: pickConjureAppImage(), done: false };
+            return obj4;
+          }
+        } else if (1 === c3) {
+          c2 = 0;
+          c4 = 3;
+          return { value: "JSON", done: null };
+        } else if (arg0 === 1) {
+          c4 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c2 = 0;
+          c4 = 3;
+          const obj = { value, done: true };
+          return obj;
+        } else {
+          onChange = value;
+          c2 = 0;
+          if (null != onChange) {
+            if ("error" in onChange) {
+              closure_129_1(onChange.error);
+            } else {
+              closure_129_1(null);
+              closure_129_0(onChange.image);
+            }
+          }
+          c4 = 3;
+          return { value: "JSON", done: null };
+        }
+      } catch (tmp18) {
+        if (0 === c2) {
+          c4 = 3;
+          throw tmp18;
+        } else {
+          c3 = 1;
+        }
+      }
+    }
+  }), items);
+  const items1 = [onError, onRemove];
+  const callback1 = react.useCallback(() => {
+    onError(null);
+    if (onRemove != null) {
+      onRemove();
+    }
+  }, items1);
+  const items2 = [stringResult, callback1, onConjure, onRemove, onScreenshot, pick];
+  let obj = {
+    pick,
+    menuItems: react.useMemo(() => {
+      let intl;
+      let intl2;
+      let intl3;
+      if (null == onConjure) {
+        if (null == onScreenshot) {
+          if (null == onRemove) {
+            return [];
+          }
+        }
+      }
+      const obj = { label: intl.string(intl7.t["MsUY/S"]), IconComponent: UploadIcon.UploadIcon, action };
+      intl = intl7.intl;
+      const items = [obj];
+      if (null != onConjure) {
+        const push = items.push;
+        const obj2 = { label: react, IconComponent: MagicWandIcon.MagicWandIcon, action: onConjure };
+        push(obj2);
+      }
+      if (null != onScreenshot) {
+        const push2 = items.push;
+        const obj3 = { label: intl2.string(_modDef4499.oNaz83), IconComponent: ImageIcon.ImageIcon, action: tmp8 };
+        intl2 = tmp4(1114).intl;
+        push2(obj3);
+      }
+      if (null != onRemove) {
+        const push3 = items.push;
+        const obj4 = { label: intl3.string(_modDef4499.GY3j4h), IconComponent: TrashIcon.TrashIcon, variant: "destructive", action: callback1 };
+        intl3 = tmp4(1114).intl;
+        push3(obj4);
+      }
+      return items;
+    }, items2)
+  };
+  return obj;
+}
 class ConjureAppIconTile {
   constructor(iconURL) {
-    let callback;
-    let items4;
+    let items2;
     let onChange;
-    let onRemove;
-    let tmp12;
-    let tmp13;
+    let onConjure;
+    let tmp10;
+    let tmp11;
     iconURL = iconURL.iconURL;
     size = iconURL.size;
     let num = iconURL.radius;
@@ -192,151 +331,58 @@ class ConjureAppIconTile {
       num = 16;
     }
     const disabled = iconURL.disabled;
-    ({ onChange, onRemove } = iconURL);
+    const onRemove = iconURL.onRemove;
     const onError = iconURL.onError;
-    const onConjure = iconURL.onConjure;
-    let tmp = closure_10();
+    ({ onChange, onConjure } = iconURL);
+    const tmp = closure_10();
     let tmp2 = null == iconURL;
     let closure_6 = tmp2;
-    let intl = iconURL(num[10]).intl;
-    const stringResult = intl.string(size(num[11]).vrKnie);
-    let c3 = stringResult;
-    let items = [onChange, onError];
-    const onPress = onError.useCallback(onRemove(async (arg0, value) => {
-      let closure_0;
-      function pickConjureAppImage() {
-        return closure_1_11(...arguments);
-      }
-      if (c4 === 2) {
-        c4 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
-        if (arg0 === 1) {
-          throw value;
-        } else if (arg0 === 2) {
-          const obj2 = { value, done: true };
-          return obj2;
-        } else {
-          return { value: "JSON", done: null };
-        }
-      } else {
-        let c2;
-        try {
-          c4 = 2;
-          if (0 === c3) {
-            if (arg0 === 1) {
-              c4 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c4 = 3;
-              const obj3 = { value, done: true };
-              return obj3;
-            } else {
-              let closure_1 = tmp;
-              onChange2 = undefined;
-              c2 = 1;
-              c3 = 2;
-              c4 = 1;
-              const obj4 = { value: pickConjureAppImage(), done: false };
-              return obj4;
-            }
-          } else if (1 === c3) {
-            c2 = 0;
-            c4 = 3;
-            return { value: "JSON", done: null };
-          } else if (arg0 === 1) {
-            c4 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c2 = 0;
-            c4 = 3;
-            const obj = { value, done: true };
-            return obj;
-          } else {
-            onChange2 = value;
-            c2 = 0;
-            if (null != onChange2) {
-              if ("error" in onChange2) {
-                closure_129_1(onChange2.error);
-              } else {
-                closure_129_1(null);
-                closure_129_0(onChange2.image);
-              }
-            }
-            c4 = 3;
-            return { value: "JSON", done: null };
-          }
-        } catch (tmp18) {
-          if (0 === c2) {
-            c4 = 3;
-            throw tmp18;
-          } else {
-            c3 = 1;
-          }
-        }
-      }
-    }), items);
-    let items1 = [stringResult, onConjure, onPress];
-    const memo = onError.useMemo(() => {
-      let intl;
-      let items;
-      if (null == onConjure) {
-        items = [];
-      } else {
-        const obj = { label: intl.string(coverURL(onRemove[10]).t["MsUY/S"]), IconComponent: coverURL(onRemove[14]).UploadIcon, action };
-        intl = coverURL(onRemove[10]).intl;
-        items = [obj, ];
-        items[1] = { label, IconComponent: coverURL(onRemove[15]).MagicWandIcon, action: tmp };
-        const obj2 = { label, IconComponent: coverURL(onRemove[15]).MagicWandIcon, action: tmp };
-      }
-      return items;
-    }, items1);
-    const items2 = [onError, onRemove];
-    const callback1 = onError.useCallback(() => {
+    const tmp3 = useConjureAppImagePicker({ onChange, onError, onConjure });
+    const pick = tmp3.pick;
+    const menuItems = tmp3.menuItems;
+    let items = [onError, onRemove];
+    const action = onError.useCallback(() => {
       onError(null);
       if (onRemove != null) {
         onRemove();
       }
-    }, items2);
-    const items3 = [memo, tmp2, callback1, onRemove, onPress];
-    const memo1 = onError.useMemo(() => {
+    }, items);
+    let items1 = [menuItems, tmp2, action, onRemove, pick];
+    const memo = onError.useMemo(() => {
       let intl;
       let intl2;
       const tmp2 = closure_6;
       if (!tmp2) {
         let items1;
         if (null != onRemove) {
-          let tmp15 = memo;
-          if (memo.length <= 0) {
-            const obj2 = { label: intl2.string(_modDef4499.iwCCor), IconComponent: UploadIcon.UploadIcon, action };
-            intl2 = intl6.intl;
+          let tmp15 = menuItems;
+          if (menuItems.length <= 0) {
+            const obj2 = { label: intl2.string(_modDef4499.iwCCor), IconComponent: UploadIcon.UploadIcon, action: pick };
+            intl2 = intl7.intl;
             const items = [obj2];
             tmp15 = items;
           }
           items1 = [];
-          const obj = { label: intl.string(_modDef4499.gqtFOS), IconComponent: TrashIcon.TrashIcon, variant: "destructive", action: callback1 };
+          const obj = { label: intl.string(_modDef4499.gqtFOS), IconComponent: TrashIcon.TrashIcon, variant: "destructive", action };
           const arraySpreadResult = HermesBuiltin.arraySpread(items1, tmp15, 0);
-          intl = intl6.intl;
+          intl = intl7.intl;
           items1[arraySpreadResult] = obj;
         }
         return items1;
       }
-      items1 = memo;
-    }, items3);
-    let obj = { style: tmp.tileFrame, children: items4 };
-    const tmp10 = memo;
-    const tmp11 = closure_6;
-    const tmp3 = iconURL;
-    const tmp5 = size;
-    if (0 === memo1.length) {
-      let tmp15 = IconTileCard;
-      let obj2 = { iconURL, size, radius: num, disabled, onPress };
-      tmp13 = onPress(IconTileCard, obj2);
-      tmp12 = onPress;
+      items1 = menuItems;
+    }, items1);
+    let obj = { style: tmp.tileFrame, children: items2 };
+    const tmp5 = menuItems;
+    const tmp6 = closure_6;
+    if (0 === memo.length) {
+      let obj2 = { iconURL, size, radius: num, disabled, onPress: pick };
+      tmp11 = pick(IconTileCard, obj2);
+      tmp10 = pick;
     } else {
-      tmp12 = onPress;
+      tmp10 = pick;
       const obj3 = {
-        items: memo1,
+        items: memo,
         triggerOnTap: true,
         enabled: !disabled,
         align: "below",
@@ -347,19 +393,20 @@ class ConjureAppIconTile {
             return metroImportDefault(View, obj);
           }
       };
-      tmp13 = onPress(tmp3(tmp4[17]).ContextMenu, obj3);
+      tmp11 = pick(iconURL(num[18]).ContextMenu, obj3);
     }
-    items4 = [tmp13, ];
-    let tmp12Result = null;
+    items2 = [tmp11, ];
+    let tmp10Result = null;
     if (!tmp2) {
-      tmp12Result = null;
+      tmp10Result = null;
       if (!disabled) {
+        let tmp15 = size;
         const obj4 = { style: tmp.editIcon };
-        tmp12Result = tmp12(tmp5(tmp4[18]), obj4);
+        tmp10Result = tmp10(size(num[19]), obj4);
       }
     }
-    items4[1] = tmp12Result;
-    return tmp10(tmp11, obj);
+    items2[1] = tmp10Result;
+    return tmp5(tmp6, obj);
   }
 }
 function IconTileCard(arg0) {
@@ -387,7 +434,7 @@ function IconTileCard(arg0) {
   t = tmp4(1114).t;
   if (null == iconURL) {
     const obj2 = { size: "md", color: nativeDefault.colors.ICON_MUTED };
-    const ImagePlusIcon = tmp4(11150).ImagePlusIcon;
+    const ImagePlusIcon = tmp4(11171).ImagePlusIcon;
     tmp3Result = tmp3(ImagePlusIcon, obj2);
   } else {
     const obj3 = { source: obj4, style: tmp.tileImage, resizeMode: "cover" };
@@ -396,319 +443,210 @@ function IconTileCard(arg0) {
   }
   return metroImportDefault(Card, obj);
 }
-function ConjureAppCoverTile(coverURL) {
-  let Card;
-  let callback;
-  let coverTile;
-  let intl2;
-  let intl3;
-  let items4;
-  let items5;
-  let items6;
-  let obj3;
-  let tmp15Result;
-  coverURL = coverURL.coverURL;
-  const disabled = coverURL.disabled;
-  const onRemove = coverURL.onRemove;
-  const onError = coverURL.onError;
-  const onChange = coverURL.onChange;
-  const tmp = closure_10();
-  _asyncToGenerator = tmp;
-  let obj = { onChange, onError };
-  let onChange2 = obj.onChange;
-  const onError2 = obj.onError;
-  const onConjure = obj.onConjure;
-  let tmp2 = coverURL;
-  const tmp3 = onRemove;
-  let intl = coverURL(onRemove[10]).intl;
-  const tmp4 = disabled;
-  let stringResult = intl.string(disabled(onRemove[11]).vrKnie);
-  let c3 = stringResult;
-  let onPress;
-  let items = [onChange2, onError2];
-  onPress = onPress.useCallback(_asyncToGenerator(async (arg0, value) => {
-    let closure_0;
-    function pickConjureAppImage() {
-      return closure_1_11(...arguments);
+class ConjureAppCoverTile {
+  constructor(coverURL) {
+    let _undefined;
+    let c6;
+    let coverTile;
+    let emptyCardResult;
+    let items1;
+    let onChange;
+    let onConjure;
+    let onRemove;
+    let tmp17;
+    let tmp24;
+    let tmp5;
+    let tmp8;
+    let tmp9;
+    coverURL = coverURL.coverURL;
+    const disabled = coverURL.disabled;
+    let flag = coverURL.loading;
+    if (flag === undefined) {
+      flag = false;
     }
-    if (c4 === 2) {
-      c4 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp3 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
-      } else {
-        return { value: "JSON", done: null };
+    let onScreenshotCover = coverURL.onScreenshotCover;
+    const onCaptureCover = coverURL.onCaptureCover;
+    const onError = coverURL.onError;
+    c6 = undefined;
+    let menuItems;
+    let emptyCard;
+    ({ onChange, onConjure, onRemove } = coverURL);
+    const tmp = closure_10();
+    react = tmp;
+    const tmp2 = null == coverURL;
+    let tmp3 = react;
+    const tmp4 = onCaptureCover(react.useState(false), 2);
+    [tmp5, c6] = tmp4;
+    flag = tmp5;
+    let items = [onCaptureCover, onError, onScreenshotCover];
+    let obj = { onChange, onError, onConjure, onScreenshot: tmp8, onRemove: tmp9 };
+    tmp8 = undefined;
+    let tmp7 = useConjureAppImagePicker;
+    if (null != onCaptureCover) {
+      if (null != onScreenshotCover) {
+        tmp8 = tmp6;
       }
-    } else {
-      let c2;
-      try {
-        c4 = 2;
-        if (0 === c3) {
-          if (arg0 === 1) {
-            c4 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c4 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
-          } else {
-            let closure_1 = tmp;
-            onChange2 = undefined;
-            c2 = 1;
-            c3 = 2;
-            c4 = 1;
-            const obj4 = { value: pickConjureAppImage(), done: false };
-            return obj4;
-          }
-        } else if (1 === c3) {
-          c2 = 0;
-          c4 = 3;
-          return { value: "JSON", done: null };
-        } else if (arg0 === 1) {
-          c4 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c2 = 0;
-          c4 = 3;
-          const obj = { value, done: true };
-          return obj;
-        } else {
-          onChange2 = value;
-          c2 = 0;
-          if (null != onChange2) {
-            if ("error" in onChange2) {
-              closure_129_1(onChange2.error);
-            } else {
-              closure_129_1(null);
-              closure_129_0(onChange2.image);
+    }
+    tmp9 = undefined;
+    if (!tmp2) {
+      tmp9 = onRemove;
+    }
+    menuItems = tmp7(obj).menuItems;
+    tmp7(obj);
+    if (tmp2) {
+      emptyCard = function emptyCard(onPress, accessibilityActions, onAccessibilityAction) {
+        let intl;
+        let intl3;
+        let items;
+        let items1;
+        let stringResult;
+        let tmp8;
+        let tmpResult;
+        const obj = { variant: "secondary", border: "strong", padding: "none", radius: 16, style: items, accessibilityLabel: intl.string(_modDef4499.HX14dX), accessibilityActions, onAccessibilityAction, accessibilityHint: stringResult, disabled: tmp8, onPress, children: tmpResult };
+        items = [, ];
+        ({ coverTile: arr[0], tileEmpty: arr[1] } = coverTile);
+        const Card = Card_Card.Card;
+        intl = intl7.intl;
+        stringResult = undefined;
+        if (menuItems.length > 0) {
+          if (!disabled) {
+            if (!flag) {
+              const intl2 = tmp2(1114).intl;
+              stringResult = intl2.string(tmp2(1114).t.X2x0MF);
             }
           }
-          c4 = 3;
-          return { value: "JSON", done: null };
         }
-      } catch (tmp18) {
-        if (0 === c2) {
-          c4 = 3;
-          throw tmp18;
+        tmp8 = disabled || flag;
+        const tmp9 = flag;
+        if (tmp9) {
+          tmpResult = tmp(tmp2(6868).ActivityIndicator, {});
         } else {
-          c3 = 1;
+          const obj2 = { children: items1 };
+          const obj3 = { size: "md", color: nativeDefault.colors.ICON_MUTED };
+          const ImagePlusIcon = tmp2(11171).ImagePlusIcon;
+          items1 = [metroImportDefault(ImagePlusIcon, obj3), ];
+          const obj4 = { variant: "body-sm/medium", color: "text-subtle", children: intl3.string(_modDef4499.HX14dX) };
+          const Text = tmp2(5926).Text;
+          intl3 = tmp2(1114).intl;
+          items1[1] = metroImportDefault(Text, obj4);
+          tmpResult = metroImportAll(React4, obj2);
+        }
+        return metroImportDefault(Card, obj);
+      };
+      let obj2 = { style: tmp.coverFrame, children: emptyCardResult };
+      const tmp21 = c6;
+      if (0 === menuItems.length) {
+        emptyCardResult = emptyCard(tmp11);
+      } else {
+        let obj3 = {
+          items: menuItems,
+          triggerOnTap: true,
+          enabled: tmp24,
+          keyboardShouldPersistTaps: "handled",
+          children(ref) {
+                const obj = { ref: ref.ref, children: emptyCard(ref.onPress, ref.accessibilityActions, ref.onAccessibilityAction) };
+                return metroImportDefault(View, obj);
+              }
+        };
+        tmp24 = !disabled;
+        const ContextMenu2 = coverURL(onScreenshotCover[18]).ContextMenu;
+        if (!disabled) {
+          tmp24 = !tmp5;
+        }
+        emptyCardResult = tmp20(ContextMenu2, obj3);
+      }
+      return flag(tmp21, obj2);
+    } else {
+      let obj4 = { style: tmp.coverFrame, children: items1 };
+      let obj5 = {
+        items: menuItems,
+        triggerOnTap: true,
+        enabled: tmp17,
+        keyboardShouldPersistTaps: "handled",
+        children(ref) {
+            let Card;
+            let accessibilityActions;
+            let intl;
+            let items;
+            let obj2;
+            let obj4;
+            let onAccessibilityAction;
+            let onPress;
+            let stringResult;
+            let tmp3;
+            let tmp8;
+            ({ onPress, accessibilityActions, onAccessibilityAction } = ref);
+            const obj = { ref: ref.ref, children: tmp3(Card, obj2) };
+            obj2 = { variant: "secondary", border: "subtle", padding: "none", radius: 16, style: coverTile.coverTile, accessibilityLabel: intl.string(_modDef4499.hWGi2y), accessibilityActions, onAccessibilityAction, accessibilityHint: stringResult, disabled: tmp8, onPress, children: items };
+            Card = Card_Card.Card;
+            intl = intl7.intl;
+            tmp8 = disabled;
+            stringResult = undefined;
+            tmp3 = metroImportAll;
+            if (!disabled) {
+              if (!flag) {
+                const intl2 = tmp4(1114).intl;
+                stringResult = intl2.string(tmp4(1114).t.X2x0MF);
+              }
+            }
+            if (!tmp8) {
+              tmp8 = flag;
+            }
+            const obj3 = { source: obj4, style: coverTile.tileImage, resizeMode: "cover", accessible: false };
+            obj4 = { uri: coverURL };
+            items = [metroImportDefault(FastImageDefault, obj3), ];
+            let tmpResult = null;
+            if (flag) {
+              const obj5 = { style: coverTile.coverBusy, children: metroImportDefault(ActivityIndicator_ActivityIndicator.ActivityIndicator, {}) };
+              tmpResult = tmp(tmp2, obj5);
+            }
+            items[1] = tmpResult;
+            return metroImportDefault(View, obj);
+          }
+      };
+      tmp17 = !disabled;
+      const ContextMenu = coverURL(onScreenshotCover[18]).ContextMenu;
+      const tmp12 = menuItems;
+      const tmp13 = c6;
+      const tmp16 = onScreenshotCover;
+      if (!disabled) {
+        tmp17 = !tmp5;
+      }
+      items1 = [tmp14(ContextMenu, obj5), ];
+      let tmp14Result = null;
+      if (!disabled) {
+        tmp14Result = null;
+        if (!tmp5) {
+          const obj6 = { style: tmp.editIcon };
+          tmp14Result = tmp14(disabled(tmp16[19]), obj6);
         }
       }
+      items1[1] = tmp14Result;
+      return tmp12(tmp13, obj4);
     }
-  }), items);
-  const items1 = [stringResult, onConjure, onPress];
-  const memo = onPress.useMemo(() => {
-    let intl;
-    let items;
-    if (null == onConjure) {
-      items = [];
-    } else {
-      const obj = { label: intl.string(coverURL(onRemove[10]).t["MsUY/S"]), IconComponent: coverURL(onRemove[14]).UploadIcon, action };
-      intl = coverURL(onRemove[10]).intl;
-      items = [obj, ];
-      items[1] = { label, IconComponent: coverURL(onRemove[15]).MagicWandIcon, action: tmp };
-      const obj2 = { label, IconComponent: coverURL(onRemove[15]).MagicWandIcon, action: tmp };
-    }
-    return items;
-  }, items1);
-  const items2 = [onError, onRemove];
-  const callback1 = onPress.useCallback(() => {
-    onError(null);
-    onRemove();
-  }, items2);
-  const items3 = [callback1, onPress];
-  if (null == coverURL) {
-    let obj2 = { style: tmp.coverFrame, children: closure_8(Card, obj3) };
-    obj3 = { variant: "secondary", border: "strong", padding: "none", radius: 16, style: items4, accessibilityLabel: intl2.string(tmp4(tmp3[11]).HX14dX), disabled, onPress, children: items5 };
-    items4 = [, ];
-    ({ coverTile: arr5[0], tileEmpty: arr5[1] } = tmp);
-    Card = tmp2(tmp3[19]).Card;
-    intl2 = tmp2(tmp3[10]).intl;
-    let obj4 = { size: "md", color: tmp4(tmp3[6]).colors.ICON_MUTED };
-    const ImagePlusIcon = tmp2(tmp3[20]).ImagePlusIcon;
-    items5 = [closure_7(ImagePlusIcon, obj4), ];
-    const obj5 = { variant: "body-sm/medium", color: "text-subtle", children: intl3.string(tmp4(tmp3[11]).HX14dX) };
-    const Text = tmp2(tmp3[22]).Text;
-    intl3 = tmp2(tmp3[10]).intl;
-    items5[1] = closure_7(Text, obj5);
-    tmp15Result = closure_7(callback1, obj2);
-  } else {
-    const obj6 = { style: tmp.coverFrame, children: items6 };
-    const obj7 = {
-      items: tmp9,
-      triggerOnTap: true,
-      enabled: !disabled,
-      keyboardShouldPersistTaps: "handled",
-      children(ref) {
-          let Card;
-          let accessibilityActions;
-          let intl;
-          let obj2;
-          let obj3;
-          let obj4;
-          let onAccessibilityAction;
-          let onPress;
-          let stringResult;
-          ({ onPress, accessibilityActions, onAccessibilityAction } = ref);
-          const obj = { ref: ref.ref, children: metroImportDefault(Card, obj2) };
-          obj2 = { variant: "secondary", border: "subtle", padding: "none", radius: 16, style: coverTile.coverTile, accessibilityLabel: intl.string(_modDef4499.hWGi2y), accessibilityActions, onAccessibilityAction, accessibilityHint: stringResult, disabled, onPress, children: metroImportDefault(FastImageDefault, obj3) };
-          Card = Card_Card.Card;
-          intl = intl6.intl;
-          stringResult = undefined;
-          const tmp2 = View;
-          const tmp5 = coverTile;
-          if (!disabled) {
-            const intl2 = tmp3(1114).intl;
-            stringResult = intl2.string(tmp3(1114).t.X2x0MF);
-          }
-          obj3 = { source: obj4, style: tmp5.tileImage, resizeMode: "cover", accessible: false };
-          obj4 = { uri: coverURL };
-          return metroImportDefault(tmp2, obj);
-        }
-    };
-    items6 = [closure_7(tmp2(tmp3[17]).ContextMenu, obj7), ];
-    let tmp17Result = null;
-    const tmp15 = closure_8;
-    const tmp16 = callback1;
-    const tmp17 = closure_7;
-    if (!disabled) {
-      const obj8 = { style: tmp.editIcon };
-      tmp17Result = tmp17(tmp4(tmp3[18]), obj8);
-    }
-    items6[1] = tmp17Result;
-    tmp15Result = tmp15(tmp16, obj6);
   }
-  return tmp15Result;
 }
-let _slicedToArray = _slicedToArray_mod;
-let _asyncToGenerator = _asyncToGenerator_mod;
+let react = react_mod;
 const View = react_native.View;
 ({ jsx: metroImportDefault, jsxs: metroImportAll, Fragment: c9 } = Fragment);
 let createStyles = createStyles_mod;
-value = { tileFrame: { alignSelf: "flex-start" }, tile: { padding: 0, alignItems: "center", justifyContent: "center", overflow: "hidden" }, tileEmpty: { borderStyle: "dashed" }, tileImage: { width: "100%", height: "100%" }, editIcon: rect, mediaSection: obj2, mediaStage: { width: "100%", maxWidth: 400 }, coverFrame: { width: "100%" }, coverTile: obj3, iconRow: obj4, iconCutout: obj5, coverHint: obj6 };
+value = { tileFrame: { alignSelf: "flex-start" }, tile: { padding: 0, alignItems: "center", justifyContent: "center", overflow: "hidden" }, tileEmpty: { borderStyle: "dashed" }, tileImage: { width: "100%", height: "100%" }, editIcon: rect, mediaSection: obj2, mediaStage: { width: "100%", maxWidth: 400 }, coverFrame: { width: "100%" }, coverTile: obj3, coverBusy: obj4, iconRow: obj5, iconCutout: obj6, coverHint: obj7 };
 rect = { position: "absolute", top: -nativeDefault.space.PX_4, right: -nativeDefault.space.PX_4, pointerEvents: "none" };
 createStyles = createStyles.createStyles;
 obj2 = { gap: nativeDefault.space.PX_8 };
 obj3 = { width: "100%", aspectRatio: 1.7777777777777777, alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_8, overflow: "hidden" };
-obj4 = { flexDirection: "row", alignItems: "flex-end", justifyContent: "space-between", gap: nativeDefault.space.PX_8, marginTop: -nativeDefault.space.PX_32, paddingHorizontal: nativeDefault.space.PX_12 };
-obj5 = { padding: nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
-obj6 = { paddingBottom: nativeDefault.space.PX_6 };
+obj4 = { position: "absolute", inset: 0, alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_SCRIM };
+obj5 = { flexDirection: "row", alignItems: "flex-end", justifyContent: "space-between", gap: nativeDefault.space.PX_8, marginTop: -nativeDefault.space.PX_32, paddingHorizontal: nativeDefault.space.PX_12 };
+obj6 = { padding: nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
+obj7 = { paddingBottom: nativeDefault.space.PX_6 };
 const authStore = createStyles(value);
 let size = size_mod;
 const result = size.fileFinishedImporting("modules/conjure/identity/native/ConjureAppIdentity.tsx");
 
-export function useConjureAppImagePicker(onChange) {
-  onChange = onChange.onChange;
-  const onError = onChange.onError;
-  const onConjure = onChange.onConjure;
-  let stringResult = arg1;
-  if (arg1 === undefined) {
-    const intl = onChange(onConjure[10]).intl;
-    stringResult = intl.string(onError(onConjure[11]).vrKnie);
-  }
-  _slicedToArray = stringResult;
-  let pick;
-  const items = [onChange, onError];
-  pick = react.useCallback(pick(async (arg0, value) => {
-    let closure_0;
-    function pickConjureAppImage() {
-      return closure_1_11(...arguments);
-    }
-    if (c4 === 2) {
-      c4 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp3 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
-      } else {
-        return { value: "JSON", done: null };
-      }
-    } else {
-      let c2;
-      try {
-        c4 = 2;
-        if (0 === c3) {
-          if (arg0 === 1) {
-            c4 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c4 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
-          } else {
-            let closure_1 = tmp;
-            onChange2 = undefined;
-            c2 = 1;
-            c3 = 2;
-            c4 = 1;
-            const obj4 = { value: pickConjureAppImage(), done: false };
-            return obj4;
-          }
-        } else if (1 === c3) {
-          c2 = 0;
-          c4 = 3;
-          return { value: "JSON", done: null };
-        } else if (arg0 === 1) {
-          c4 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c2 = 0;
-          c4 = 3;
-          const obj = { value, done: true };
-          return obj;
-        } else {
-          onChange2 = value;
-          c2 = 0;
-          if (null != onChange2) {
-            if ("error" in onChange2) {
-              closure_129_1(onChange2.error);
-            } else {
-              closure_129_1(null);
-              closure_129_0(onChange2.image);
-            }
-          }
-          c4 = 3;
-          return { value: "JSON", done: null };
-        }
-      } catch (tmp18) {
-        if (0 === c2) {
-          c4 = 3;
-          throw tmp18;
-        } else {
-          c3 = 1;
-        }
-      }
-    }
-  }), items);
-  const items1 = [stringResult, onConjure, pick];
-  const obj = {
-    pick,
-    menuItems: react.useMemo(() => {
-      let intl;
-      let items;
-      if (null == onConjure) {
-        items = [];
-      } else {
-        const obj = { label: intl.string(coverURL(onRemove[10]).t["MsUY/S"]), IconComponent: coverURL(onRemove[14]).UploadIcon, action };
-        intl = coverURL(onRemove[10]).intl;
-        items = [obj, ];
-        items[1] = { label, IconComponent: coverURL(onRemove[15]).MagicWandIcon, action: tmp };
-        const obj2 = { label, IconComponent: coverURL(onRemove[15]).MagicWandIcon, action: tmp };
-      }
-      return items;
-    }, items1)
-  };
-  return obj;
-}
+export { useConjureAppImagePicker };
 export { ConjureAppIconTile };
-export function ConjureAppIdentitySection(arg0) {
+export { ConjureAppCoverTile };
+export function ConjureAppIdentitySection(coverFromScreenshot) {
   let coverURL;
   let description;
   let disabled;
@@ -718,22 +656,29 @@ export function ConjureAppIdentitySection(arg0) {
   let intl3;
   let intl4;
   let intl5;
+  let intl6;
   let items;
   let items1;
   let items2;
   let name;
   let nameError;
-  let obj8;
+  let obj9;
+  let onCaptureCover;
   let onCoverChange;
   let onCoverRemove;
   let onDescriptionChange;
   let onIconChange;
   let onIconRemove;
   let onNameChange;
+  let onScreenshotCover;
   let tmp3;
   let tmp4;
-  ({ nameError, disabled } = arg0);
-  ({ iconURL, onIconChange, onIconRemove, coverURL, onCoverChange, onCoverRemove, name, onNameChange, description, onDescriptionChange } = arg0);
+  let flag = coverFromScreenshot.coverFromScreenshot;
+  ({ iconURL, onIconChange, onIconRemove, coverURL } = coverFromScreenshot);
+  if (flag === undefined) {
+    flag = false;
+  }
+  ({ nameError, disabled, onCoverChange, onScreenshotCover, onCaptureCover, onCoverRemove, name, onNameChange, description, onDescriptionChange } = coverFromScreenshot);
   if (disabled === undefined) {
     disabled = false;
   }
@@ -743,38 +688,46 @@ export function ConjureAppIdentitySection(arg0) {
   const obj2 = { variant: "body-sm/semibold", color: "text-subtle", children: intl.string(_modDef4499["6ZNmn9"]) };
   _slicedToArray(react.useState(null), 2);
   const Text = Text_Text.Text;
-  intl = intl6.intl;
-  items = [metroImportDefault(Text, obj2), , ];
+  intl = intl7.intl;
+  items = [metroImportDefault(Text, obj2), , , ];
   const obj3 = { style: tmp.mediaStage, children: items1 };
-  items1 = [metroImportDefault(ConjureAppCoverTile, { coverURL, disabled, onChange: onCoverChange, onRemove: onCoverRemove, onError: tmp4 }), ];
+  items1 = [metroImportDefault(ConjureAppCoverTile, { coverURL, disabled, onChange: onCoverChange, onScreenshotCover, onCaptureCover, onRemove: onCoverRemove, onError: tmp4 }), ];
   const obj4 = { style: tmp.iconRow, children: items2 };
   items2 = [, ];
   const obj5 = { style: tmp.iconCutout, children: metroImportDefault(ConjureAppIconTile, { iconURL, size: 56, radius: 12, disabled, onChange: onIconChange, onRemove: onIconRemove, onError: tmp4 }) };
   items2[0] = metroImportDefault(View, obj5);
   const obj6 = { style: tmp.coverHint, variant: "body-xs/medium", color: "text-muted", children: intl2.string(_modDef4499.mG9jDA) };
   const Text2 = Text_Text.Text;
-  intl2 = intl6.intl;
+  intl2 = intl7.intl;
   items2[1] = metroImportDefault(Text2, obj6);
   items1[1] = metroImportAll(View, obj4);
   items[1] = metroImportAll(View, obj3);
   let tmp8Result = null;
   const tmp6 = React4;
-  if (null != tmp3) {
-    const obj7 = { accessibilityLiveRegion: "polite", children: metroImportDefault(Text_Text.Text, obj8) };
-    obj8 = { variant: "body-xs/normal", color: "text-feedback-critical", children: tmp3 };
-    tmp8Result = tmp8(tmp7, obj7);
+  if (flag) {
+    const obj7 = { variant: "body-xs/normal", color: "text-subtle", children: intl3.string(_modDef4499.eQFG7M) };
+    const Text3 = tmp9(5926).Text;
+    intl3 = tmp9(1114).intl;
+    tmp8Result = tmp8(Text3, obj7);
   }
   items[2] = tmp8Result;
+  let tmp8Result2 = null;
+  if (null != tmp3) {
+    const obj8 = { accessibilityLiveRegion: "polite", children: metroImportDefault(Text_Text.Text, obj9) };
+    obj9 = { variant: "body-xs/normal", color: "text-feedback-critical", children: tmp3 };
+    tmp8Result2 = tmp8(tmp7, obj8);
+  }
+  items[3] = tmp8Result2;
   const items3 = [metroImportAll(View, obj), , ];
-  const obj9 = { label: intl3.string(_modDef4499.GWBCF9), value: name, onChange: onNameChange, maxLength: ConjureProjectTypes.MAX_PROJECT_NAME_LENGTH, disabled, errorMessage: nameError };
+  const obj10 = { label: intl4.string(_modDef4499.GWBCF9), value: name, onChange: onNameChange, maxLength: ConjureProjectTypes.MAX_PROJECT_NAME_LENGTH, disabled, errorMessage: nameError };
   const TextInput = tmp9(7136).TextInput;
-  intl3 = tmp9(1114).intl;
-  const obj10 = { children: items3 };
-  items3[1] = metroImportDefault(TextInput, obj9);
-  const obj11 = { label: intl4.string(_modDef4499.ynaGa1), placeholder: intl5.string(_modDef4499["I+3UTL"]), value: description, onChange: onDescriptionChange, maxLength: ConjureProjectTypes.MAX_APP_DESCRIPTION_LENGTH, disabled };
-  const TextArea = tmp9(7621).TextArea;
   intl4 = tmp9(1114).intl;
+  const obj11 = { children: items3 };
+  items3[1] = metroImportDefault(TextInput, obj10);
+  const obj12 = { label: intl5.string(_modDef4499.ynaGa1), placeholder: intl6.string(_modDef4499["I+3UTL"]), value: description, onChange: onDescriptionChange, maxLength: ConjureProjectTypes.MAX_APP_DESCRIPTION_LENGTH, disabled };
+  const TextArea = tmp9(7621).TextArea;
   intl5 = tmp9(1114).intl;
-  items3[2] = metroImportDefault(TextArea, obj11);
-  return metroImportAll(tmp6, obj10);
+  intl6 = tmp9(1114).intl;
+  items3[2] = metroImportDefault(TextArea, obj12);
+  return metroImportAll(tmp6, obj11);
 }

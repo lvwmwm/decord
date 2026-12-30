@@ -1,11 +1,11 @@
-// Module ID: 13207
-// Function ID: 13208
+// Module ID: 13225
+// Function ID: 13226
 // Name: useCompositeImagesLoaded
-// Dependencies: [32, 19, 13198, 2]
+// Dependencies: [32, 19, 13216, 2]
 // Exports: default
 
-// Module 13207 (useCompositeImagesLoaded)
-import CheckpointTransitionConstants from "CheckpointTransitionConstants" /* 13198 */;
+// Module 13225 (useCompositeImagesLoaded)
+import CheckpointTransitionConstants from "CheckpointTransitionConstants" /* 13216 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -21,7 +21,7 @@ export default function useCompositeImagesLoaded(arg0) {
   let tmp4;
   let tmp5;
   let uniqueUrls;
-  const f107813 = () => {
+  const f108027 = () => {
     map = new Map();
     return { key, generation: 0, urls: uniqueUrls, outcomes: map, revealOutcomes: map, timedOut: false };
   };
@@ -36,9 +36,9 @@ export default function useCompositeImagesLoaded(arg0) {
   }, items);
   uniqueUrls = memo.uniqueUrls;
   const key = memo.key;
-  [tmp4, tmp5] = _slicedToArray(uniqueUrls.useState(f107813), 2);
+  [tmp4, tmp5] = _slicedToArray(uniqueUrls.useState(f108027), 2);
   let tmp6 = tmp4;
-  const tmp3 = _slicedToArray(uniqueUrls.useState(f107813), 2);
+  const tmp3 = _slicedToArray(uniqueUrls.useState(f108027), 2);
   if (tmp4.key !== key) {
     let _Map = Map;
     const items1 = [];

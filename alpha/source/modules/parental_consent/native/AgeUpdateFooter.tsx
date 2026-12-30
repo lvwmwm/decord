@@ -1,16 +1,16 @@
-// Module ID: 21482
-// Function ID: 21483
+// Module ID: 21508
+// Function ID: 21509
 // Name: AgeUpdateFooter
-// Dependencies: [19, 21, 5398, 5926, 1114, 3363, 8210, 6063, 2]
+// Dependencies: [19, 21, 5398, 5926, 1114, 3363, 8207, 6063, 2]
 // Exports: default
 
-// Module 21482 (AgeUpdateFooter)
+// Module 21508 (AgeUpdateFooter)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef3363 from "module_3363" /* 3363 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6063 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8210 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8207 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

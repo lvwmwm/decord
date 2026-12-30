@@ -1,10 +1,10 @@
-// Module ID: 15493
-// Function ID: 15494
+// Module ID: 15568
+// Function ID: 15569
 // Name: ReorderUtils
 // Dependencies: [32, 2]
 // Exports: moveItem
 
-// Module 15493 (ReorderUtils)
+// Module 15568 (ReorderUtils)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

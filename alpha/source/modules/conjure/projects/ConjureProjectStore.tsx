@@ -65,13 +65,44 @@ function isRailProject(owner_user_id) {
   const hasItem = owner_user_id === id || set2.has(owner_user_id.id);
   return hasItem;
 }
+function withNewerUpdatedAt(updated_at, updated_at2) {
+  if (null == updated_at2) {
+    return updated_at;
+  } else {
+    const _Date2 = Date;
+    const parsed = Date.parse(updated_at2);
+    const _Number3 = Number;
+    if (Number.isNaN(parsed)) {
+      return updated_at;
+    } else {
+      let _NaN;
+      let tmp;
+      if (null != updated_at.updated_at) {
+        const _Date = Date;
+        _NaN = Date.parse(updated_at.updated_at);
+      } else {
+        const _Number = Number;
+        _NaN = Number.NaN;
+      }
+      const _Number2 = Number;
+      if (Number.isNaN(_NaN)) {
+        obj = { updated_at: updated_at2 };
+        const merged = Object.assign(updated_at);
+        tmp = obj;
+      } else {
+        tmp = updated_at;
+      }
+      return tmp;
+    }
+  }
+}
 const map = new Map();
 const map1 = new Map();
 const map2 = new Map();
 let c9 = null;
 const map3 = new Map();
 let set = new Set();
-const set1 = new Set();
+let set1 = new Set();
 const set2 = new Set();
 const set3 = new Set();
 let c15 = false;
@@ -364,13 +395,13 @@ obj = {
       }
     }
     ({ projects, guildId, savesCompletedAtRequest } = arg0);
-    set = new Set(projects.map((id) => id.id));
+    set1 = new Set(projects.map((id) => id.id));
     let tmp2 = map[Symbol.iterator]();
     while (tmp2 !== undefined) {
       let tmp4 = _slicedToArray;
       [first, tmp8] = tmp3;
       let tmp7 = first;
-      let hasItem = set.has(first);
+      let hasItem = set1.has(first);
       if (!hasItem) {
         let tmp10 = set1;
         let tmp11 = first;
@@ -398,13 +429,22 @@ obj = {
     while (iter !== undefined) {
       let tmp24 = nextResult;
       if (!requestedBeforeDelete(nextResult.id, savesCompletedAtRequest)) {
-        let obj2 = map;
-        let tmp28 = null != map.get(tmp24.id);
-        if (tmp28) {
-          tmp28 = requestedBeforeLastSave(tmp24.id, savesCompletedAtRequest);
+        let tmp27 = map;
+        let value = map.get(tmp24.id);
+        let tmp30 = value;
+        let tmp31 = null != value;
+        if (tmp31) {
+          tmp31 = requestedBeforeLastSave(tmp24.id, savesCompletedAtRequest);
         }
-        if (!tmp28) {
-          let result = obj2.set(tmp24.id, tmp24);
+        if (!tmp31) {
+          let updated_at;
+          set = tmp27.set;
+          let id = tmp24.id;
+          let tmp36 = withNewerUpdatedAt;
+          if (tmp30 != null) {
+            updated_at = tmp30.updated_at;
+          }
+          let result = set(id, tmp36(tmp24, updated_at));
         }
         let deleteResult2 = set1.delete(tmp24.id);
       }
@@ -464,15 +504,93 @@ obj = {
     let project;
     let projectId;
     let running;
-    ({ projectId, running, project } = removed);
+    let updatedAt;
+    ({ projectId, running, project, updatedAt } = removed);
     if (removed.removed) {
       return false;
     } else {
+      let flag;
       if (null != project) {
-        const result = map.set(project.id, project);
-      } else if (set2.has(projectId)) {
-        if (set3.has(projectId) === running) {
-          return false;
+        const value = map.get(project.id);
+        let updated_at;
+        const id = project.id;
+        set = map.set;
+        if (value != null) {
+          updated_at = value.updated_at;
+        }
+        let tmp10 = project;
+        if (null != updated_at) {
+          const _Date4 = Date;
+          const parsed = Date.parse(updated_at);
+          const _Number6 = Number;
+          tmp10 = project;
+          if (!Number.isNaN(parsed)) {
+            let _NaN2;
+            let tmp11;
+            if (null != project.updated_at) {
+              const _Date2 = Date;
+              _NaN2 = Date.parse(project.updated_at);
+            } else {
+              const _Number3 = Number;
+              _NaN2 = Number.NaN;
+            }
+            const _Number4 = Number;
+            if (Number.isNaN(_NaN2)) {
+              const obj2 = { updated_at };
+              const merged = Object.assign(project);
+              tmp11 = obj2;
+            } else {
+              tmp11 = project;
+            }
+            tmp10 = tmp11;
+          }
+        }
+        const result = set(id, tmp10);
+        flag = true;
+      } else {
+        const value2 = map.get(projectId);
+        flag = false;
+        const obj4 = map;
+        if (null != value2) {
+          let tmp2 = value2;
+          if (null != updatedAt) {
+            const _Date3 = Date;
+            const parsed1 = Date.parse(updatedAt);
+            const _Number5 = Number;
+            tmp2 = value2;
+            if (!Number.isNaN(parsed1)) {
+              let _NaN;
+              let tmp3;
+              if (null != value2.updated_at) {
+                const _Date = Date;
+                _NaN = Date.parse(value2.updated_at);
+              } else {
+                const _Number = Number;
+                _NaN = Number.NaN;
+              }
+              const _Number2 = Number;
+              if (Number.isNaN(_NaN)) {
+                obj = { updated_at: updatedAt };
+                const merged1 = Object.assign(value2);
+                tmp3 = obj;
+              } else {
+                tmp3 = value2;
+              }
+              tmp2 = tmp3;
+            }
+          }
+          flag = false;
+          if (tmp2 !== value2) {
+            const result1 = obj4.set(projectId, tmp2);
+            flag = true;
+          }
+        }
+      }
+      if (!flag) {
+        if (set2.has(projectId)) {
+          if (set3.has(projectId) === running) {
+            return false;
+          }
         }
       }
       set2.add(projectId);
@@ -483,14 +601,54 @@ obj = {
       }
     }
   },
-  CONJURE_TURN_SETTLED: function handleTurnSettled(projectId) {
-    projectId = projectId.projectId;
+  CONJURE_TURN_SETTLED: function handleTurnSettled(arg0) {
+    let projectId;
+    let updatedAt;
+    ({ projectId, updatedAt } = arg0);
+    let flag = false;
     obj = set2;
-    if (set2.has(projectId)) {
-      return false;
-    } else {
+    if (!set2.has(projectId)) {
       obj.add(projectId);
+      flag = true;
     }
+    const value = map.get(projectId);
+    let flag2 = flag;
+    const obj2 = map;
+    if (null != value) {
+      let tmp7 = value;
+      if (null != updatedAt) {
+        const _Date2 = Date;
+        const parsed = Date.parse(updatedAt);
+        const _Number3 = Number;
+        tmp7 = value;
+        if (!Number.isNaN(parsed)) {
+          let _NaN;
+          let tmp3;
+          if (null != value.updated_at) {
+            const _Date = Date;
+            _NaN = Date.parse(value.updated_at);
+          } else {
+            const _Number = Number;
+            _NaN = Number.NaN;
+          }
+          const _Number2 = Number;
+          if (Number.isNaN(_NaN)) {
+            const obj3 = { updated_at: updatedAt };
+            const merged = Object.assign(value);
+            tmp3 = obj3;
+          } else {
+            tmp3 = value;
+          }
+          tmp7 = tmp3;
+        }
+      }
+      flag2 = flag;
+      if (tmp7 !== value) {
+        const result = obj2.set(projectId, tmp7);
+        flag2 = true;
+      }
+    }
+    return flag2;
   },
   CONNECTION_OPEN: function handleConnectionOpen() {
     obj = set3;
@@ -537,7 +695,41 @@ obj = {
         tmp5 = savesCompletedAtRequest < num2;
       }
       if (!tmp5) {
-        const result = map.set(project.id, project);
+        const value = map.get(project.id);
+        let updated_at;
+        const id = project.id;
+        set = map.set;
+        if (value != null) {
+          updated_at = value.updated_at;
+        }
+        let tmp10 = project;
+        if (null != updated_at) {
+          const _Date2 = Date;
+          const parsed = Date.parse(updated_at);
+          const _Number3 = Number;
+          tmp10 = project;
+          if (!Number.isNaN(parsed)) {
+            let _NaN;
+            let tmp11;
+            if (null != project.updated_at) {
+              const _Date = Date;
+              _NaN = Date.parse(project.updated_at);
+            } else {
+              const _Number = Number;
+              _NaN = Number.NaN;
+            }
+            const _Number2 = Number;
+            if (Number.isNaN(_NaN)) {
+              obj = { updated_at };
+              const merged = Object.assign(project);
+              tmp11 = obj;
+            } else {
+              tmp11 = project;
+            }
+            tmp10 = tmp11;
+          }
+        }
+        const result = set(id, tmp10);
         if (true === saved) {
           const sum = c17 + 1;
           c17 = sum;

@@ -1,11 +1,11 @@
-// Module ID: 19520
-// Function ID: 19521
+// Module ID: 19575
+// Function ID: 19576
 // Name: useSubscribeToGuildMemberUpdates
-// Dependencies: [19, 12710, 2]
+// Dependencies: [19, 12728, 2]
 // Exports: useSubscribeToGuildMemberUpdates
 
-// Module 19520 (useSubscribeToGuildMemberUpdates)
-import GuildSubscriptionsActionCreatorsAll from "GuildSubscriptionsActionCreators" /* 12710 */;
+// Module 19575 (useSubscribeToGuildMemberUpdates)
+import GuildSubscriptionsActionCreatorsAll from "GuildSubscriptionsActionCreators" /* 12728 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

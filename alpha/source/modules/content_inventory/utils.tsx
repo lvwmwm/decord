@@ -1,16 +1,16 @@
-// Module ID: 8887
-// Function ID: 8888
+// Module ID: 8884
+// Function ID: 8885
 // Name: utils
-// Dependencies: [1088, 11, 1114, 2178, 8888, 8883, 2]
+// Dependencies: [1088, 11, 1114, 2178, 8885, 8880, 2]
 // Exports: calculateActiveTimestampDurations, formatActiveA11yTimestamp, formatEntryTimestamp, getAggregateRange, getEntryDuration, getEpisodeBadgeA11yText, getEpisodeBadgeText, getFullResurrectedBadgeText, getMarathonDescription, getResurrectedEntryLastPlayTime, getRichGameStateBadgeText, getStreakCount, getTrait, getTrendingType, isEntryActive, isEntryExpired, isEntryLive, isEntryMarathon, isEntryNew, isEntryRecent, isEntryTopGame, isValidStreak
 
-// Module 8887 (utils)
+// Module 8884 (utils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl4 from "intl" /* 1114 */;
 import _modDef2178 from "module_2178" /* 2178 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8883 */;
-import ContentInventoryTraitType from "ContentInventoryTraitType" /* 8888 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8880 */;
+import ContentInventoryTraitType from "ContentInventoryTraitType" /* 8885 */;
 import size_mod from "module_2" /* 2 */;
 
 function calculateTimestampDurations(end, now) {
@@ -439,13 +439,13 @@ export function getFullResurrectedBadgeText(arg0) {
 export function getEpisodeBadgeText(large_text) {
   if (null != large_text) {
     if ("" !== large_text) {
-      const obj = /\w+ (\d+), \w+ (\d+)/;
-      const match = obj.exec(large_text);
+      const obj2 = /\w+ (\d+), \w+ (\d+)/;
+      const match = obj2.exec(large_text);
       let formatToPlainStringResult = null;
       if (null != match) {
         const intl = intl4.intl;
-        const obj2 = { seasonNum: match[1], episodeNum: match[2] };
-        formatToPlainStringResult = intl.formatToPlainString(intl4.t.ijVm6y, obj2);
+        const obj = { seasonNum: match[1], episodeNum: match[2] };
+        formatToPlainStringResult = intl.formatToPlainString(intl4.t.ijVm6y, obj);
       }
       return formatToPlainStringResult;
     }

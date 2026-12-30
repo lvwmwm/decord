@@ -1,10 +1,10 @@
-// Module ID: 16290
-// Function ID: 16291
+// Module ID: 16353
+// Function ID: 16354
 // Name: GuildInviteActionSheet
-// Dependencies: [32, 19, 17, 21, 5398, 575, 1189, 1114, 16291, 16292, 16288, 5926, 7519, 14126, 16293, 7818, 7819, 7587, 10929, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 1189, 1114, 16354, 16355, 16351, 5926, 7519, 14144, 16356, 7818, 7819, 7587, 10927, 2]
 // Exports: default
 
-// Module 16290 (GuildInviteActionSheet)
+// Module 16353 (GuildInviteActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -13,10 +13,10 @@ import Text_Text from "Text/Text" /* 5926 */;
 import SearchBar2 from "SearchBar" /* 7587 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7818 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7819 */;
-import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10929 */;
-import AssetRegistryDefault from "AssetRegistry" /* 16291 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 16292 */;
-import GuildInviteRowDefault from "GuildInviteRow" /* 16293 */;
+import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10927 */;
+import AssetRegistryDefault from "AssetRegistry" /* 16354 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 16355 */;
+import GuildInviteRowDefault from "GuildInviteRow" /* 16356 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -55,7 +55,7 @@ function GuildList(recipientId) {
   dependencyMap = closure_8();
   let tmp = recipientId;
   let tmp2 = dependencyMap;
-  let obj = recipientId(16288);
+  let obj = recipientId(16351);
   [arr, arr2] = _slicedToArray(obj.useServerInviteRows(recipientId, query), 2);
   const tmp3 = _slicedToArray(obj.useServerInviteRows(recipientId, query), 2);
   if (0 === arr.length) {
@@ -100,7 +100,7 @@ function GuildList(recipientId) {
         },
       ListEmptyComponent: EmptyGuildList
     };
-    const UserProfileStackedActionSheetSectionList = tmp(14126).UserProfileStackedActionSheetSectionList;
+    const UserProfileStackedActionSheetSectionList = tmp(14144).UserProfileStackedActionSheetSectionList;
     const tmp6 = closure_6;
     if (tmp5) {
       num = 24;

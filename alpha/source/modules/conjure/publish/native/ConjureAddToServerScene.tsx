@@ -1,13 +1,13 @@
-// Module ID: 19910
-// Function ID: 19911
+// Module ID: 19933
+// Function ID: 19934
 // Name: ConjureAddToServerScene
-// Dependencies: [19, 17, 5552, 21, 5398, 575, 19559, 2030, 1189, 1509, 504, 11075, 19567, 1510, 19612, 7057, 1637, 9069, 5917, 19618, 8276, 7055, 1114, 5926, 4499, 1383, 1651, 5953, 671, 5940, 2]
+// Dependencies: [19, 17, 5552, 21, 5398, 575, 19602, 2030, 1189, 1509, 504, 11086, 19610, 1510, 19652, 7057, 1637, 9066, 5917, 19657, 8273, 7055, 1114, 5926, 4499, 1383, 1651, 5953, 671, 5940, 2]
 // Exports: default
 
-// Module 19910 (ConjureAddToServerScene)
+// Module 19933 (ConjureAddToServerScene)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import ConjureChatHeader from "ConjureChatHeader" /* 19559 */;
+import ConjureChatHeader from "ConjureChatHeader" /* 19602 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -108,7 +108,6 @@ function AddToServerPage(project) {
   let keepGrowingInputVisible;
   let obj10;
   let obj9;
-  let onConjureCover;
   let onConjureIcon;
   let onLayout;
   let publish;
@@ -135,7 +134,7 @@ function AddToServerPage(project) {
   };
   const tmp6 = review(top[14])(project, publish, entryPoint, obj3);
   review = tmp6.review;
-  ({ saveError, disabled, handlePublish, onConjureIcon, onConjureCover } = tmp6);
+  ({ saveError, disabled, handlePublish, onConjureIcon } = tmp6);
   const obj4 = navigation(top[15]);
   obj4.useNavigatorBackPressHandler(() => review.saving);
   const items = [navigation, review.saving];
@@ -161,8 +160,8 @@ function AddToServerPage(project) {
   const token = tmpResult.useToken(tmp5(tmp2[5]).colors.BACKGROUND_BASE_LOWEST);
   const obj5 = {
     review,
+    addingToServer: true,
     onConjureIcon,
-    onConjureCover,
     onDescriptionSelectionChange(current) {
       ref.current = current;
     }
@@ -297,8 +296,8 @@ export default function ConjureAddToServerScene(projectId) {
   const items1 = [projectId];
   const obj2 = projectId(504);
   const stateFromStores = obj2.useStateFromStores(items, () => ConjureProjectStore.getProject(projectId), items1);
-  const obj3 = { guildId, platform: projectId(19567).CONJURE_NATIVE_PUBLISH_PLATFORM };
-  const tmp3 = navigation(11075);
+  const obj3 = { guildId, platform: projectId(19610).CONJURE_NATIVE_PUBLISH_PLATFORM };
+  const tmp3 = navigation(11086);
   const tmp3Result = tmp3(projectId, obj3);
   dependencyMap = tmp5;
   const items2 = [navigation, null == stateFromStores || null == tmp3Result];

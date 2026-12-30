@@ -1,16 +1,16 @@
-// Module ID: 15223
-// Function ID: 15224
+// Module ID: 15299
+// Function ID: 15300
 // Name: AppDMOptionsBottomSheet
-// Dependencies: [19, 17, 7775, 1071, 21, 5398, 575, 504, 15224, 5978, 5835, 8444, 7843, 7819, 7114, 7023, 1114, 2]
+// Dependencies: [19, 17, 7775, 1071, 21, 5398, 575, 504, 15300, 5978, 5835, 8441, 7843, 7819, 7114, 7023, 1114, 2]
 // Exports: default
 
-// Module 15223 (AppDMOptionsBottomSheet)
+// Module 15299 (AppDMOptionsBottomSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
-import openUserSettings from "openUserSettings" /* 8444 */;
+import openUserSettings from "openUserSettings" /* 8441 */;
 import react from "react" /* 19 */;
 import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7775 */;
 import Fragment from "Fragment" /* 21 */;

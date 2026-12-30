@@ -1,15 +1,15 @@
-// Module ID: 12943
-// Function ID: 12944
+// Module ID: 12961
+// Function ID: 12962
 // Name: useConjureShareLink
-// Dependencies: [5, 32, 19, 12944, 504, 572, 12946, 12947, 2]
+// Dependencies: [5, 32, 19, 12962, 504, 572, 12964, 12965, 2]
 // Exports: default
 
-// Module 12943 (useConjureShareLink)
+// Module 12961 (useConjureShareLink)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureShareLinkMaxAgeStore from "ConjureShareLinkMaxAgeStore" /* 12944 */;
+import ConjureShareLinkMaxAgeStore from "ConjureShareLinkMaxAgeStore" /* 12962 */;
 import size from "module_2" /* 2 */;
 
 let c4;

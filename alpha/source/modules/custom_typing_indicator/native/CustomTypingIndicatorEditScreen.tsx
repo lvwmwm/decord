@@ -1,10 +1,10 @@
-// Module ID: 18014
-// Function ID: 18015
+// Module ID: 18073
+// Function ID: 18074
 // Name: CustomTypingIndicatorEditScreen
-// Dependencies: [5, 32, 19, 17, 1392, 1071, 5245, 21, 5398, 575, 5234, 1510, 7835, 1509, 504, 7862, 12726, 18011, 9917, 5231, 1259, 13533, 1414, 1415, 5835, 18015, 2128, 18016, 1405, 10641, 8905, 7522, 6079, 17097, 1114, 13535, 10452, 13546, 6022, 5926, 4501, 18017, 7114, 7023, 2198, 5925, 5940, 8957, 12278, 18062, 10278, 2]
+// Dependencies: [5, 32, 19, 17, 1392, 1071, 5245, 21, 5398, 575, 5234, 1510, 7835, 1509, 504, 7862, 12744, 18070, 9915, 5231, 1259, 13551, 1414, 1415, 5835, 18074, 2128, 18075, 1405, 10639, 8902, 7522, 6079, 17158, 1114, 13553, 10450, 13564, 6022, 5926, 4501, 18076, 7114, 7023, 2198, 5925, 5940, 8954, 12296, 18121, 10276, 2]
 // Exports: default
 
-// Module 18014 (CustomTypingIndicatorEditScreen)
+// Module 18073 (CustomTypingIndicatorEditScreen)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import user from "user" /* 1405 */;
@@ -16,8 +16,8 @@ import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import useAnalyticsLocations from "useAnalyticsLocations" /* 7835 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10452 */;
-import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13533 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10450 */;
+import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13551 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -178,7 +178,7 @@ function CustomTypingIndicatorEditScreenContent(mode) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     const obj = { initialValue: first2, presets: obj2.getCustomTypingIndicatorSuggestionPresets(enabled), onChange, highlightedPresets: prop, onDismiss: tmp7 };
     ActionSheetActionCreatorsDefault;
-    const tmp4 = asyncRequire(18015, dependencyMap.paths);
+    const tmp4 = asyncRequire(18074, dependencyMap.paths);
     prop = undefined;
     obj2 = CustomTypingIndicatorUtils;
     if (closure_5) {
@@ -193,7 +193,7 @@ function CustomTypingIndicatorEditScreenContent(mode) {
   const callback3 = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { emojis: memo, initialAnimation: first3, onChange: onChange2 };
-    obj.openLazy(asyncRequire(18016, dependencyMap.paths), "CustomTypingIndicatorAnimationPickerSheet", obj2);
+    obj.openLazy(asyncRequire(18075, dependencyMap.paths), "CustomTypingIndicatorAnimationPickerSheet", obj2);
   }, items6);
   const ref = react.useRef(null);
   const items7 = [analyticsLocations, enabled];

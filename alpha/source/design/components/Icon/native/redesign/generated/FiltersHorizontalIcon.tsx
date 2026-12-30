@@ -1,14 +1,14 @@
-// Module ID: 17597
-// Function ID: 17598
+// Module ID: 15156
+// Function ID: 15157
 // Name: FiltersHorizontalIcon
-// Dependencies: [19, 21, 575, 6121, 17598, 2]
+// Dependencies: [19, 21, 575, 6121, 15157, 2]
 // Exports: FiltersHorizontalIcon
 
-// Module 17597 (FiltersHorizontalIcon)
+// Module 15156 (FiltersHorizontalIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 17598 */;
+import AssetRegistry from "AssetRegistry" /* 15157 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

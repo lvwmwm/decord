@@ -1,9 +1,9 @@
-// Module ID: 15618
-// Function ID: 15619
+// Module ID: 15696
+// Function ID: 15697
 // Name: conjureAppBuildRequestConnection
 // Dependencies: [572, 2]
 
-// Module 15618 (conjureAppBuildRequestConnection)
+// Module 15696 (conjureAppBuildRequestConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

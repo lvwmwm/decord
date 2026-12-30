@@ -1,16 +1,16 @@
-// Module ID: 19957
-// Function ID: 19958
+// Module ID: 19980
+// Function ID: 19981
 // Name: ConjureChannelChatToasts
-// Dependencies: [19, 17, 21, 5398, 575, 1114, 5599, 7025, 1189, 5926, 19958, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 1114, 5599, 7025, 1189, 5926, 19981, 2]
 // Exports: default
 
-// Module 19957 (ConjureChannelChatToasts)
+// Module 19980 (ConjureChannelChatToasts)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import UserUtils from "UserUtils" /* 5599 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import useConjureChatToastMessagesDefault from "useConjureChatToastMessages" /* 19958 */;
+import useConjureChatToastMessagesDefault from "useConjureChatToastMessages" /* 19981 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -62,30 +62,67 @@ const View = react_native.View;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 let createStyles = createStyles_mod;
 let obj = { column: rect, opaque: obj2, card: obj3, body: { flex: 1 } };
-rect = { position: "absolute", top: nativeDefault.space.PX_8, right: nativeDefault.space.PX_12, left: nativeDefault.space.PX_12, alignItems: "flex-end", gap: nativeDefault.space.PX_8 };
+rect = { position: "absolute", zIndex: 10, top: nativeDefault.space.PX_8, right: nativeDefault.space.PX_12, left: nativeDefault.space.PX_12, alignItems: "flex-end", gap: nativeDefault.space.PX_8 };
 createStyles = createStyles.createStyles;
 obj2 = { width: 304, maxWidth: "100%", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.modules.mobile.CARD_DEFAULT_RADIUS };
 obj3 = { padding: nativeDefault.space.PX_8, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
 let closure_7 = createStyles(obj);
 const result = size.fileFinishedImporting("modules/conjure/app_channel/native/ConjureChannelChatToasts.tsx");
 
-export default function ConjureChannelChatToasts(onOpenChat) {
-  onOpenChat = onOpenChat.onOpenChat;
-  const channelId = onOpenChat.channelId;
+export default function ConjureChannelChatToasts(topInset) {
+  let items;
+  let tmp4;
+  let num = topInset.topInset;
+  const channelId = topInset.channelId;
+  if (num === undefined) {
+    num = 0;
+  }
+  let num2 = topInset.leftInset;
+  if (num2 === undefined) {
+    num2 = 0;
+  }
+  let num3 = topInset.rightInset;
+  if (num3 === undefined) {
+    num3 = 0;
+  }
+  const onOpenChat = topInset.onOpenChat;
   const tmp = closure_7();
   const arr = useConjureChatToastMessagesDefault(channelId, true);
-  let tmp2 = null;
-  if (0 !== arr.length) {
-    let obj = {
-      style: tmp.column,
-      pointerEvents: "box-none",
-      accessibilityLiveRegion: "polite",
-      children: arr.map((message) => {
-          const obj = { message, onOpenChat };
-          return hasOwnProperty(ChatToast, obj, message.id);
-        })
-    };
-    tmp2 = closure_5(View, obj);
+  if (0 === arr.length) {
+    return null;
+  } else {
+    if (num <= 0) {
+      const obj2 = {
+        style: items,
+        pointerEvents: "box-none",
+        accessibilityLiveRegion: "polite",
+        children: arr.map((message) => {
+              const obj = { message, onOpenChat };
+              return hasOwnProperty(ChatToast, obj, message.id);
+            })
+      };
+      items = [tmp.column, tmp4];
+      return closure_5(View, obj2);
+    }
+    let tmp5;
+    if (num > 0) {
+      let obj = { top: num + nativeDefault.space.PX_8 };
+      tmp5 = obj;
+    }
+    const obj3 = {};
+    const merged = Object.assign(tmp5);
+    let tmp9;
+    if (num2 > 0) {
+      tmp9 = { left: num2 + nativeDefault.space.PX_12 };
+      const obj4 = { left: num2 + nativeDefault.space.PX_12 };
+    }
+    const merged1 = Object.assign(tmp9);
+    let tmp13;
+    if (num3 > 0) {
+      tmp13 = { right: num3 + nativeDefault.space.PX_12 };
+      const obj5 = { right: num3 + nativeDefault.space.PX_12 };
+    }
+    const merged2 = Object.assign(tmp13);
+    tmp4 = obj3;
   }
-  return tmp2;
 };

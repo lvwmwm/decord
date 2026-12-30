@@ -1,11 +1,11 @@
-// Module ID: 13009
-// Function ID: 13010
+// Module ID: 13027
+// Function ID: 13028
 // Name: CharacterLimit
-// Dependencies: [10676, 2]
+// Dependencies: [10674, 2]
 // Exports: getSafeCharacterLimitBoundary, measureCharacterLimit
 
-// Module 13009 (CharacterLimit)
-import _modDef10676 from "module_10676" /* 10676 */;
+// Module 13027 (CharacterLimit)
+import _modDef10674 from "module_10674" /* 10674 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/CharacterLimit.tsx");
@@ -100,7 +100,7 @@ export function getSafeCharacterLimitBoundary(str, _location2) {
   }
   if (0 !== tmp9) {
     if (tmp9 !== str.length) {
-      const obj2 = _modDef10676();
+      const obj2 = _modDef10674();
       const match = obj2.exec(str);
       if (null != match) {
         let tmp21 = match;

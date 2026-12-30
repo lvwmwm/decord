@@ -1,15 +1,15 @@
-// Module ID: 20248
-// Function ID: 20249
+// Module ID: 20273
+// Function ID: 20274
 // Name: ContextMenuCommandRootScreen
-// Dependencies: [32, 19, 17, 5262, 6896, 21, 5398, 575, 504, 11215, 10174, 11208, 7519, 7586, 5964, 1114, 5926, 20249, 7587, 7592, 2]
+// Dependencies: [32, 19, 17, 5262, 6896, 21, 5398, 575, 504, 11234, 10172, 11227, 7519, 7586, 5964, 1114, 5926, 20274, 7587, 7592, 2]
 // Exports: default
 
-// Module 20248 (ContextMenuCommandRootScreen)
+// Module 20273 (ContextMenuCommandRootScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import executeCommandDefault from "executeCommand" /* 11208 */;
+import executeCommandDefault from "executeCommand" /* 11227 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;

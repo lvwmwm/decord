@@ -1,10 +1,10 @@
-// Module ID: 19072
-// Function ID: 19073
+// Module ID: 19125
+// Function ID: 19126
 // Name: DiscoverServerCounts
 // Dependencies: [19, 17, 21, 5398, 575, 1114, 5926, 2773, 2]
 // Exports: default
 
-// Module 19072 (DiscoverServerCounts)
+// Module 19125 (DiscoverServerCounts)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;

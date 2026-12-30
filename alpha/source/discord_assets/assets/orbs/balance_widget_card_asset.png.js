@@ -1,8 +1,8 @@
-// Module ID: 17582
-// Function ID: 17583
+// Module ID: 17643
+// Function ID: 17644
 // Dependencies: [2]
 
-// Module 17582
+// Module 17643
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/orbs/balance_widget_card_asset.png.js");

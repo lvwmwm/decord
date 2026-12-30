@@ -1,10 +1,10 @@
-// Module ID: 12075
-// Function ID: 12076
+// Module ID: 12093
+// Function ID: 12094
 // Name: useIsInvitedToSpeak
 // Dependencies: [502, 5302, 504, 6016, 2]
 // Exports: default
 
-// Module 12075 (useIsInvitedToSpeak)
+// Module 12093 (useIsInvitedToSpeak)
 import get_initialized from "get initialized" /* 504 */;
 import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6016 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

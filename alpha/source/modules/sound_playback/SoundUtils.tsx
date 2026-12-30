@@ -1,15 +1,15 @@
-// Module ID: 11390
-// Function ID: 11391
+// Module ID: 11408
+// Function ID: 11409
 // Name: SoundUtils
-// Dependencies: [11391, 5600, 5759, 3, 11393, 11394, 2]
+// Dependencies: [11409, 5600, 5759, 3, 11411, 11412, 2]
 // Exports: createSound, createSoundForPack, playSound
 
-// Module 11390 (SoundUtils)
+// Module 11408 (SoundUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 5759 */;
-import getSoundsForPackDefault from "getSoundsForPack" /* 11393 */;
-import sound_playback_SoundUtils from "sound_playback/SoundUtils" /* 11394 */;
-import SoundpackStore from "SoundpackStore" /* 11391 */;
+import getSoundsForPackDefault from "getSoundsForPack" /* 11411 */;
+import sound_playback_SoundUtils from "sound_playback/SoundUtils" /* 11412 */;
+import SoundpackStore from "SoundpackStore" /* 11409 */;
 import StreamerModeStore from "StreamerModeStore" /* 5600 */;
 import size from "module_2" /* 2 */;
 

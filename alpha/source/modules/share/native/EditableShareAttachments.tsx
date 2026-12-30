@@ -1,15 +1,15 @@
-// Module ID: 15880
-// Function ID: 15881
+// Module ID: 15957
+// Function ID: 15958
 // Name: EditableShareAttachments
-// Dependencies: [5, 19, 21, 5398, 6735, 15881, 10187, 7862, 6747, 11914, 11919, 5835, 11912, 2]
+// Dependencies: [5, 19, 21, 5398, 6735, 15958, 10185, 7862, 6747, 11932, 11937, 5835, 11930, 2]
 // Exports: default
 
-// Module 15880 (EditableShareAttachments)
+// Module 15957 (EditableShareAttachments)
 import Fragment from "Fragment" /* 21 */;
 import UploadDefault from "Upload" /* 6735 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import MediaDraftAnalytics from "MediaDraftAnalytics" /* 10187 */;
-import ShareUtils from "ShareUtils" /* 15881 */;
+import MediaDraftAnalytics from "MediaDraftAnalytics" /* 10185 */;
+import ShareUtils from "ShareUtils" /* 15958 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -60,7 +60,7 @@ function EditableShareAttachmentTile(attachment) {
   items2[2] = onUpdate;
   const callback = appEntryKey.useCallback((uri) => {
     let name;
-    size = { uri: uri.uri, name, mimeType: null, width: null, height: null, originalSize: "round" };
+    size = { uri: uri.uri, name, mimeType: null, width: null, height: null, originalSize: "d" };
     name = uri.filename;
     const id = attachment.id;
     const tmp = onUpdate;

@@ -1,17 +1,17 @@
-// Module ID: 19747
-// Function ID: 19748
+// Module ID: 19780
+// Function ID: 19781
 // Name: ConjureActivityBox
-// Dependencies: [32, 19, 17, 1071, 21, 5398, 19718, 575, 19748, 7983, 11135, 1114, 4499, 19658, 19794, 5926, 11146, 8274, 19795, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 19751, 575, 19781, 7985, 11145, 1114, 4499, 19692, 19827, 5926, 11167, 8271, 19828, 2]
 // Exports: default, stretchOf
 
-// Module 19747 (ConjureActivityBox)
+// Module 19780 (ConjureActivityBox)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import ConjureNativeStatusLineDefault from "ConjureNativeStatusLine" /* 19658 */;
-import conjureNativeChatLayout from "conjureNativeChatLayout" /* 19718 */;
-import ConjureSubagentMark from "ConjureSubagentMark" /* 19748 */;
+import ConjureNativeStatusLineDefault from "ConjureNativeStatusLine" /* 19692 */;
+import conjureNativeChatLayout from "conjureNativeChatLayout" /* 19751 */;
+import ConjureSubagentMark from "ConjureSubagentMark" /* 19781 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -29,8 +29,8 @@ let obj4;
 let obj5;
 let tmp2;
 let tmp5;
-const WarningIcon2 = tmp2(8274);
-const ConjureNativeStepImagesDefault = tmp5(19795);
+const WarningIcon2 = tmp2(8271);
+const ConjureNativeStepImagesDefault = tmp5(19828);
 function TurnStatusLine(epoch) {
   let _undefined;
   let c3;
@@ -252,7 +252,7 @@ function TimelineRow(inGutter) {
   let obj = { line: obj2.describeNode(node), live: flag2, settled: tmp9, failed: "failed" === node.status, presentation: str2, crestColor, inGutter: flag, epoch, trailing: tmp4Result };
   let tmp8 = node;
   let tmp7 = ConjureNativeStatusLineDefault;
-  obj2 = node(7983);
+  obj2 = node(7985);
   str2 = "detail";
   tmp9 = !flag2 && "failed" !== node.status;
   if (flag2) {
@@ -262,7 +262,7 @@ function TimelineRow(inGutter) {
   if (null != node.durationMs) {
     let obj3 = { variant: "body-xs/normal", color: "text-subtle", children: tmp8Result.describeDuration(node.durationMs) };
     let Text = tmp8(5926).Text;
-    tmp8Result = tmp8(11135);
+    tmp8Result = tmp8(11145);
     tmp4Result = tmp4(Text, obj3);
   }
   const children = [tmp4(tmp7, obj), , ];

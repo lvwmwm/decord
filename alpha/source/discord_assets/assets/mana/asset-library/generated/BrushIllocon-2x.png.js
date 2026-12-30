@@ -1,8 +1,8 @@
-// Module ID: 13995
-// Function ID: 13996
+// Module ID: 14013
+// Function ID: 14014
 // Dependencies: [2]
 
-// Module 13995
+// Module 14013
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/BrushIllocon-2x.png.js");

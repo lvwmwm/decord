@@ -1,19 +1,19 @@
-// Module ID: 17408
-// Function ID: 17409
+// Module ID: 17469
+// Function ID: 17470
 // Name: GoreMediaFiltersGuildsSetting
-// Dependencies: [8661, 8517, 17391, 17400, 8854, 8516, 17401, 1114, 1198, 12393, 2]
+// Dependencies: [8658, 8514, 17452, 17461, 8851, 8513, 17462, 1114, 1198, 12411, 2]
 
-// Module 17408 (GoreMediaFiltersGuildsSetting)
+// Module 17469 (GoreMediaFiltersGuildsSetting)
 import intl4 from "intl" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8516 */;
-import useUserIsTeen from "useUserIsTeen" /* 8517 */;
-import SettingsConstants from "SettingsConstants" /* 8661 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8854 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17391 */;
-import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 17400 */;
-import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 17401 */;
-import SettingBuilders from "SettingBuilders" /* 12393 */;
+import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8513 */;
+import useUserIsTeen from "useUserIsTeen" /* 8514 */;
+import SettingsConstants from "SettingsConstants" /* 8658 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8851 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17452 */;
+import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 17461 */;
+import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 17462 */;
+import SettingBuilders from "SettingBuilders" /* 12411 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

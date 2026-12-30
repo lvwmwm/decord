@@ -1,10 +1,10 @@
-// Module ID: 9397
-// Function ID: 9398
+// Module ID: 9395
+// Function ID: 9396
 // Name: CreateChannelModal
-// Dependencies: [32, 19, 17, 5253, 5268, 5250, 5262, 5330, 5340, 1392, 1071, 8189, 21, 5398, 575, 6971, 6979, 6992, 6988, 6985, 6978, 6997, 6969, 6977, 6989, 6987, 6984, 6976, 6996, 1114, 5926, 2198, 5432, 7023, 7116, 8423, 1189, 7519, 504, 38, 6023, 6244, 9398, 9399, 1509, 9400, 9402, 5786, 7051, 9405, 8096, 9406, 12, 9408, 5925, 7136, 7114, 9410, 9417, 7880, 6986, 8273, 9421, 6014, 9430, 1267, 9444, 6885, 7535, 2]
+// Dependencies: [32, 19, 17, 5253, 5268, 5250, 5262, 5330, 5340, 1392, 1071, 8186, 21, 5398, 575, 6971, 6979, 6992, 6988, 6985, 6978, 6997, 6969, 6977, 6989, 6987, 6984, 6976, 6996, 1114, 5926, 2198, 5432, 7023, 7116, 8420, 1189, 7519, 504, 38, 6023, 6244, 9396, 9397, 1509, 9398, 9400, 5786, 7051, 9403, 8093, 9404, 12, 9406, 5925, 7136, 7114, 9408, 9415, 7880, 6986, 8270, 9419, 6014, 9428, 1267, 9442, 6885, 7535, 2]
 // Exports: default
 
-// Module 9397 (CreateChannelModal)
+// Module 9395 (CreateChannelModal)
 import nativeDefault from "native" /* 575 */;
 import intl16 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -31,10 +31,10 @@ import AppsLockIcon from "AppsLockIcon" /* 6996 */;
 import AppsIcon from "AppsIcon" /* 6997 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
 import FormRadio from "FormRadio" /* 7116 */;
-import HeaderActionButton from "HeaderActionButton" /* 8096 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8189 */;
-import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9405 */;
-import sanitizeChannelNameDefault from "sanitizeChannelName" /* 9408 */;
+import HeaderActionButton from "HeaderActionButton" /* 8093 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8186 */;
+import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9403 */;
+import sanitizeChannelNameDefault from "sanitizeChannelName" /* 9406 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
@@ -170,7 +170,7 @@ function ChannelTypeRow(selected) {
   if (true === isBeta) {
     const obj16 = { style: tmp.horizontalContainer, children: items1 };
     const obj17 = { text: label };
-    items1 = [closure_20(tmp2(8423).FormLabel, obj17), ];
+    items1 = [closure_20(tmp2(8420).FormLabel, obj17), ];
     const obj18 = { size: native.BetaSizes.SMALL };
     const BetaTag = tmp2(1189).BetaTag;
     items1[1] = closure_20(BetaTag, obj18);

@@ -1,16 +1,16 @@
-// Module ID: 20003
-// Function ID: 20004
+// Module ID: 20028
+// Function ID: 20029
 // Name: ChannelContent
-// Dependencies: [19, 17, 5963, 6267, 21, 5398, 1383, 11407, 6953, 20004, 6986, 8274, 18887, 5926, 2]
+// Dependencies: [19, 17, 5963, 6267, 21, 5398, 1383, 11425, 6953, 20029, 6986, 8271, 18942, 5926, 2]
 // Exports: renderChannelContent
 
-// Module 20003 (ChannelContent)
+// Module 20028 (ChannelContent)
 import react_native from "react-native" /* 17 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5963 */;
 import ReadStateConstants from "ReadStateConstants" /* 6267 */;
 import isRoleRequiredDefault from "isRoleRequired" /* 6953 */;
-import ChannelListLayout from "ChannelListLayout" /* 11407 */;
-import guild_channels_ChannelTitleDefault from "guild_channels/ChannelTitle" /* 20004 */;
+import ChannelListLayout from "ChannelListLayout" /* 11425 */;
+import guild_channels_ChannelTitleDefault from "guild_channels/ChannelTitle" /* 20029 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -22,7 +22,7 @@ let metroRequire;
 let num2;
 let obj2;
 let tmp13;
-const GuildRoleSubscriptionGatedChannelIconDefault = tmp13(18887);
+const GuildRoleSubscriptionGatedChannelIconDefault = tmp13(18942);
 function ChannelContentComponent(arg0) {
   let channel;
   let connected;
@@ -104,7 +104,7 @@ function ChannelContentComponent(arg0) {
     items3 = [tmp10Result, , ];
     if (isNSFWResult) {
       const obj10 = { size: "xxs", color: "icon-muted", style: tmp.channelTraitIcon };
-      isNSFWResult = tmp10(tmp2(8274).WarningIcon, obj10);
+      isNSFWResult = tmp10(tmp2(8271).WarningIcon, obj10);
     }
     items3[1] = isNSFWResult;
     if (isSubscriptionGated) {

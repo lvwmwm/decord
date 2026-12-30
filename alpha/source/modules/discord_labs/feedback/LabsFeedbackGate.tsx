@@ -1,13 +1,13 @@
-// Module ID: 16168
-// Function ID: 16169
+// Module ID: 16231
+// Function ID: 16232
 // Name: LabsFeedbackGate
-// Dependencies: [1088, 16167, 16169, 2]
+// Dependencies: [1088, 16230, 16232, 2]
 // Exports: canShowPrompt, getPromptKey, hasBeenOnFor, pickPrompt
 
-// Module 16168 (LabsFeedbackGate)
+// Module 16231 (LabsFeedbackGate)
 import DurationsDefault from "Durations" /* 1088 */;
-import isLabsFeedbackBypassEnabledDefault from "isLabsFeedbackBypassEnabled" /* 16167 */;
-import LabsFeedbackTypes from "LabsFeedbackTypes" /* 16169 */;
+import isLabsFeedbackBypassEnabledDefault from "isLabsFeedbackBypassEnabled" /* 16230 */;
+import LabsFeedbackTypes from "LabsFeedbackTypes" /* 16232 */;
 import size from "module_2" /* 2 */;
 
 const result = 7 * DurationsDefault.Millis.DAY;

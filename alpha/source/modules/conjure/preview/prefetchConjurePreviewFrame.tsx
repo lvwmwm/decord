@@ -1,19 +1,21 @@
-// Module ID: 7999
-// Function ID: 8000
+// Module ID: 8004
+// Function ID: 8005
 // Name: prefetchConjurePreviewFrame
-// Dependencies: [7986, 7992, 5552, 8000, 5580, 8003, 8004, 8005, 8018, 2]
+// Dependencies: [7988, 7996, 5552, 8005, 8008, 5580, 8009, 8010, 8011, 8014, 8027, 2]
 // Exports: prefetchConjurePreviewFrame
 
-// Module 7999 (prefetchConjurePreviewFrame)
+// Module 8004 (prefetchConjurePreviewFrame)
 import FramesConstants from "FramesConstants" /* 5580 */;
-import conjurePreviewSurface2 from "conjurePreviewSurface" /* 8003 */;
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 8004 */;
-import frameLaunchSteps from "frameLaunchSteps" /* 8005 */;
-import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 8018 */;
-import ConjurePagesStore from "ConjurePagesStore" /* 7986 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7992 */;
+import conjurePreviewSurface2 from "conjurePreviewSurface" /* 8009 */;
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 8010 */;
+import conjurePreviewTargets from "conjurePreviewTargets" /* 8011 */;
+import frameLaunchSteps from "frameLaunchSteps" /* 8014 */;
+import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 8027 */;
+import ConjurePagesStore from "ConjurePagesStore" /* 7988 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7996 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
+import ConjurePreviewSurfaceOrderStore from "ConjurePreviewSurfaceOrderStore" /* 8008 */;
 import size from "module_2" /* 2 */;
 
 const isLaunched = FramesConstants.isLaunched;
@@ -38,8 +40,8 @@ export function prefetchConjurePreviewFrame(projectId, arg1) {
     prop = project.preview_application_id;
   }
   if (null != prop) {
-    const obj5 = conjurePreviewSurface2;
-    if (!isLaunched(obj5.getConjureBuilderPreviewFrame(prop))) {
+    const obj7 = conjurePreviewSurface2;
+    if (!isLaunched(obj7.getConjureBuilderPreviewFrame(prop))) {
       let integrationStatus = obj2.getIntegrationStatus(projectId);
       if (integrationStatus == null) {
         integrationStatus = ConjureLastIntegrationStatusStore.getIntegrationStatus(projectId);
@@ -56,9 +58,6 @@ export function prefetchConjurePreviewFrame(projectId, arg1) {
         if (items == null) {
           items = [];
         }
-        const resolvePreviewFrameTarget = conjurePreviewFrameSurfaces.resolvePreviewFrameTarget;
-        const tmp26Result = conjurePreviewFrameSurfaces;
-        const previewSelection = ConjurePagesStore.getProjectView(projectId).previewSelection;
         let prop1;
         const builderPreviewFrameSurfaceOptions = conjurePreviewFrameSurfaces.builderPreviewFrameSurfaceOptions;
         conjurePreviewFrameSurfaces;
@@ -80,13 +79,22 @@ export function prefetchConjurePreviewFrame(projectId, arg1) {
         if (previewAppChannels == null) {
           previewAppChannels = [];
         }
-        const previewFrameTarget = resolvePreviewFrameTarget(previewSelection, result, previewAppChannels, items);
+        const orderPreviewTargets = conjurePreviewTargets.orderPreviewTargets;
+        conjurePreviewTargets;
+        const tmp34Result9 = conjurePreviewTargets;
+        const previewTargetsResult = tmp34Result9.previewTargets(["frame"], result, previewAppChannels, items);
+        const orderPreviewTargetsResult = orderPreviewTargets(previewTargetsResult, ConjurePreviewSurfaceOrderStore.getOrder(projectId));
+        const resolvePreviewFrameTarget = conjurePreviewFrameSurfaces.resolvePreviewFrameTarget;
+        const tmp34Result10 = conjurePreviewFrameSurfaces;
+        const previewSelection = ConjurePagesStore.getProjectView(projectId).previewSelection;
+        const tmp34Result11 = conjurePreviewTargets;
+        const previewFrameTarget = resolvePreviewFrameTarget(previewSelection, result, previewAppChannels, items, tmp34Result11.firstFramePreviewTarget(orderPreviewTargetsResult));
         ({ view, frameSurface, appChannel } = previewFrameTarget);
         const getConjurePreviewSurface = conjurePreviewSurface2.getConjurePreviewSurface;
         conjurePreviewSurface2;
         let id;
-        const tmp26Result7 = conjurePreviewSurface2;
-        const conjurePreviewGuildId = tmp26Result7.getConjurePreviewGuildId(project);
+        const tmp34Result13 = conjurePreviewSurface2;
+        const conjurePreviewGuildId = tmp34Result13.getConjurePreviewGuildId(project);
         if (view != null) {
           id = view.id;
         }
@@ -94,8 +102,8 @@ export function prefetchConjurePreviewFrame(projectId, arg1) {
           id = appChannel;
         }
         const conjurePreviewSurface = getConjurePreviewSurface(conjurePreviewGuildId, frameSurface, id);
-        const tmp26Result8 = frameLaunchSteps;
-        tmp26Result8.prefetchFrameLaunch(FrameLaunchTimingTypes.LaunchTrigger.CONJURE_PREVIEW_PREFETCH, prop, conjurePreviewSurface);
+        const tmp34Result14 = frameLaunchSteps;
+        tmp34Result14.prefetchFrameLaunch(FrameLaunchTimingTypes.LaunchTrigger.CONJURE_PREVIEW_PREFETCH, prop, conjurePreviewSurface);
       } else {
         let preview_ready;
         if (integrationStatus != null) {

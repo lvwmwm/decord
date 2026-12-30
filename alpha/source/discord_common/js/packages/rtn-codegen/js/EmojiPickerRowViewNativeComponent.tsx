@@ -1,9 +1,9 @@
-// Module ID: 11577
-// Function ID: 11578
+// Module ID: 11595
+// Function ID: 11596
 // Name: EmojiPickerRowViewNativeComponent
 // Dependencies: [17, 106, 65, 2]
 
-// Module 11577 (EmojiPickerRowViewNativeComponent)
+// Module 11595 (EmojiPickerRowViewNativeComponent)
 import react_native from "react-native" /* 17 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;

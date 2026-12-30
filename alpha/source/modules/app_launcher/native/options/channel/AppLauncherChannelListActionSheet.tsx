@@ -1,10 +1,10 @@
-// Module ID: 13734
-// Function ID: 13735
+// Module ID: 13752
+// Function ID: 13753
 // Name: AppLauncherChannelListActionSheet
-// Dependencies: [32, 19, 5262, 21, 5398, 575, 6971, 6921, 13722, 6270, 5835, 13709, 13710, 6023, 7023, 5926, 2]
+// Dependencies: [32, 19, 5262, 21, 5398, 575, 6971, 6921, 13740, 6270, 5835, 13727, 13728, 6023, 7023, 5926, 2]
 // Exports: default
 
-// Module 13734 (AppLauncherChannelListActionSheet)
+// Module 13752 (AppLauncherChannelListActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import useChannelNameDefault from "useChannelName" /* 6023 */;
@@ -12,7 +12,7 @@ import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6270 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6921 */;
 import TextIcon3 from "TextIcon" /* 6971 */;
 import TableRow2 from "TableRow" /* 7023 */;
-import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13722 */;
+import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13740 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;

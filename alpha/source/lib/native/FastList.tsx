@@ -913,7 +913,7 @@ class FastListComputer {
           iter.return();
         } else if (targetSection === tmp2.section) {
           obj = { startIndex: Math.floor(tmp2.layoutStart / self.chunkSize), endIndex: Math.floor((tmp2.layoutStart + tmp2.layoutSize + padBottom) / self.chunkSize) };
-          let tmp5 = globalThis;
+          let tmp4 = globalThis;
           let _Math = Math;
           let _Math2 = Math;
           iter.return();

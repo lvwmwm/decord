@@ -1,10 +1,10 @@
-// Module ID: 19623
-// Function ID: 19624
+// Module ID: 19662
+// Function ID: 19663
 // Name: ConjureViewPlacementSection
-// Dependencies: [19, 17, 21, 5398, 575, 8002, 5926, 1114, 4499, 5940, 9768, 7046, 10251, 15661, 7136, 19622, 8276, 6142, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 8007, 5926, 1114, 4499, 5940, 9766, 7046, 10249, 15738, 7136, 19660, 8273, 6142, 2]
 // Exports: default
 
-// Module 19623 (ConjureViewPlacementSection)
+// Module 19662 (ConjureViewPlacementSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1114 */;
@@ -13,7 +13,7 @@ import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import TrashIcon from "TrashIcon" /* 6142 */;
 import TextInput_TextInput from "TextInput/TextInput" /* 7136 */;
-import ConjureViewsTypes from "ConjureViewsTypes" /* 8002 */;
+import ConjureViewsTypes from "ConjureViewsTypes" /* 8007 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -35,7 +35,7 @@ let obj7;
 let obj8;
 let obj9;
 let tmp2;
-const ChevronLargeDownIcon = tmp2(15661);
+const ChevronLargeDownIcon = tmp2(15738);
 function StatusRow(row) {
   let items1;
   let string;
@@ -133,7 +133,7 @@ function ViewPicker(label) {
       return hasOwnProperty(Button, obj);
     }
   };
-  items1[1] = label(tmp6(10251).ContextMenu, obj3);
+  items1[1] = label(tmp6(10249).ContextMenu, obj3);
   return tmp3(tmp4, obj);
 }
 function AppChannel(row) {
@@ -199,7 +199,7 @@ function AppChannel(row) {
         disabled
       };
       ({ label: obj6.channelLabel, isPrivate: obj6.checked } = found);
-      tmp12Result = tmp12(tmp15(19622), obj7);
+      tmp12Result = tmp12(tmp15(19660), obj7);
     }
   }
   items2[1] = tmp12Result;
@@ -213,7 +213,7 @@ function AppChannel(row) {
       return placement.removeAppChannel(row.key);
     }
   };
-  const IconButton = tmp13(8276).IconButton;
+  const IconButton = tmp13(8273).IconButton;
   intl4 = tmp13(1114).intl;
   items2[2] = hasOwnProperty(IconButton, obj13);
   items1[1] = metroRequire(View, obj3);

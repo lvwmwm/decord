@@ -1,13 +1,13 @@
-// Module ID: 11296
-// Function ID: 11297
+// Module ID: 11314
+// Function ID: 11315
 // Name: ConjurePublishScheduleSection
-// Dependencies: [19, 21, 11297, 5925, 575, 5926, 1114, 4499, 11300, 5940, 5852, 2]
+// Dependencies: [19, 21, 11315, 5925, 575, 5926, 1114, 4499, 11318, 5940, 5852, 2]
 // Exports: default
 
-// Module 11296 (ConjurePublishScheduleSection)
+// Module 11314 (ConjurePublishScheduleSection)
 import intl6 from "intl" /* 1114 */;
 import AlertModal from "AlertModal" /* 5852 */;
-import useConjurePublishScheduleDefault from "useConjurePublishSchedule" /* 11297 */;
+import useConjurePublishScheduleDefault from "useConjurePublishSchedule" /* 11315 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -75,7 +75,7 @@ export default function ConjurePublishScheduleSection(projectId) {
         items1 = [closure_3(Text2, obj5), ];
         const obj6 = { spacing: nativeDefault.space.PX_8, children: items2 };
         const Stack2 = tmp7(5925).Stack;
-        const tmp7Result = projectId(11300);
+        const tmp7Result = projectId(11318);
         const result = tmp7Result.publishScheduleDetails(tmp3.saved);
         items2 = [
           result.map((children, index) => {

@@ -1,12 +1,12 @@
-// Module ID: 21547
-// Function ID: 21548
+// Module ID: 21573
+// Function ID: 21574
 // Name: ToggleDeafen
-// Dependencies: [5250, 21544, 14999, 13942, 2]
+// Dependencies: [5250, 21570, 15019, 13960, 2]
 
-// Module 21547 (ToggleDeafen)
-import VoiceActionUtils from "VoiceActionUtils" /* 13942 */;
-import useDeafStates from "useDeafStates" /* 14999 */;
-import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 21544 */;
+// Module 21573 (ToggleDeafen)
+import VoiceActionUtils from "VoiceActionUtils" /* 13960 */;
+import useDeafStates from "useDeafStates" /* 15019 */;
+import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 21570 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 8900
-// Function ID: 8901
+// Module ID: 8897
+// Function ID: 8898
 // Name: CollectiblesRecommendationUtils
 // Dependencies: [2]
 // Exports: reorderCollectiblesByRecommendation
 
-// Module 8900 (CollectiblesRecommendationUtils)
+// Module 8897 (CollectiblesRecommendationUtils)
 import size from "module_2" /* 2 */;
 
 let map;

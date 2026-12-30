@@ -1,10 +1,10 @@
-// Module ID: 21023
-// Function ID: 21024
+// Module ID: 21049
+// Function ID: 21050
 // Name: HeaderRow
-// Dependencies: [5, 32, 19, 17, 21017, 1071, 1395, 21, 5398, 575, 9348, 11605, 1259, 1114, 1273, 6747, 5940, 5926, 504, 2]
+// Dependencies: [5, 32, 19, 17, 21043, 1071, 1395, 21, 5398, 575, 9346, 11623, 1259, 1114, 1273, 6747, 5940, 5926, 504, 2]
 // Exports: ConnectedHeaderRow
 
-// Module 21023 (HeaderRow)
+// Module 21049 (HeaderRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,7 +13,7 @@ import Text_Text from "Text/Text" /* 5926 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildSettingsEmojiStore from "GuildSettingsEmojiStore" /* 21017 */;
+import GuildSettingsEmojiStore from "GuildSettingsEmojiStore" /* 21043 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -230,7 +230,7 @@ function HeaderRow(guild) {
   [c6, c7] = tmp6;
   let tmp7 = guild;
   let tmp8 = dependencyMap;
-  obj = guild(9348);
+  obj = guild(9346);
   let canCreateExpressions = obj.useManageResourcePermissions(guild).canCreateExpressions;
   let intl = guild(1114).intl;
   let obj2 = { id: "GUILD_SETTINGS_EMOJI_UPLOAD_REQUIREMENTS_" + 1, text: stringResult };

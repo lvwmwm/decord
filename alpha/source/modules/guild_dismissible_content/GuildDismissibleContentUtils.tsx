@@ -1,10 +1,10 @@
-// Module ID: 14012
-// Function ID: 14013
+// Module ID: 14030
+// Function ID: 14031
 // Name: GuildDismissibleContentUtils
 // Dependencies: [1234, 1071, 5245, 1081, 5233, 504, 5231, 1259, 5234, 2]
 // Exports: isContentDismissed, markContentAsDismissed, unmarkContentAsDismissed, useIsContentDismissed
 
-// Module 14012 (GuildDismissibleContentUtils)
+// Module 14030 (GuildDismissibleContentUtils)
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;

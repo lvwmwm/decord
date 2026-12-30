@@ -1,15 +1,15 @@
-// Module ID: 18699
-// Function ID: 18700
+// Module ID: 18754
+// Function ID: 18755
 // Name: VEVOOPropTintColor
-// Dependencies: [32, 19, 17, 5913, 21, 5398, 575, 18696, 5395, 8423, 7881, 18698, 13055, 1089, 2]
+// Dependencies: [32, 19, 17, 5913, 21, 5398, 575, 18751, 5395, 8420, 7881, 18753, 13073, 1089, 2]
 
-// Module 18699 (VEVOOPropTintColor)
+// Module 18754 (VEVOOPropTintColor)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 13055 */;
-import VEVOO from "VEVOO" /* 18696 */;
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 13073 */;
+import VEVOO from "VEVOO" /* 18751 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import VEVOOStore from "VEVOOStore" /* 5913 */;
@@ -114,7 +114,7 @@ const memoResult = react.memo(function VEVOOPropTintColor() {
       tmp(obj);
     }
   };
-  const FormRow = tmp2(8423).FormRow;
+  const FormRow = tmp2(8420).FormRow;
   obj4 = {
     value: tmp7,
     onValueChange(arg0) {
@@ -129,11 +129,11 @@ const memoResult = react.memo(function VEVOOPropTintColor() {
   const obj5 = { style: visualEffectViewOverrideSharedStyles.zeroPadding, label: "Blur Tint", trailing: closure_8(closure_5, obj6) };
   obj6 = { style: items };
   items = [tmp.tintColor, { backgroundColor }];
-  const FormRow2 = tmp2(8423).FormRow;
+  const FormRow2 = tmp2(8420).FormRow;
   const items1 = [closure_8(FormRow2, obj5), ];
-  const obj7 = { style: visualEffectViewOverrideSharedStyles.zeroPaddingHorizontal, disabled: !tmp7, label: "Blur Tint Opacity " + str2, subLabel: closure_8(backgroundColor(18698), obj9) };
+  const obj7 = { style: visualEffectViewOverrideSharedStyles.zeroPaddingHorizontal, disabled: !tmp7, label: "Blur Tint Opacity " + str2, subLabel: closure_8(backgroundColor(18753), obj9) };
   str2 = undefined;
-  const FormRow3 = tmp2(8423).FormRow;
+  const FormRow3 = tmp2(8420).FormRow;
   tmp14 = closure_10;
   tmp15 = closure_9;
   if (first1 != null) {

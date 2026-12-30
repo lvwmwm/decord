@@ -1,10 +1,10 @@
-// Module ID: 19734
-// Function ID: 19735
+// Module ID: 19767
+// Function ID: 19768
 // Name: useConjurePublishedAppName
 // Dependencies: [2174, 5552, 504, 2]
 // Exports: default
 
-// Module 19734 (useConjurePublishedAppName)
+// Module 19767 (useConjurePublishedAppName)
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 14630
-// Function ID: 14631
+// Module ID: 14648
+// Function ID: 14649
 // Name: PremiumManagePlan
-// Dependencies: [5, 32, 19, 17, 7021, 2180, 1392, 2184, 2187, 2188, 8573, 2127, 6205, 1071, 6152, 1394, 21, 3, 5398, 575, 1509, 7032, 7055, 5926, 1114, 7835, 10548, 7862, 504, 5431, 5405, 1091, 6157, 6885, 10493, 10555, 1259, 10545, 10554, 2183, 38, 6194, 6122, 14631, 14632, 10519, 10357, 10356, 8815, 5940, 10513, 10553, 6982, 10550, 10329, 10562, 8274, 2198, 7025, 5953, 1189, 8793, 1637, 14576, 8572, 5935, 7915, 8813, 14579, 10623, 5265, 5911, 14633, 7527, 7531, 10559, 14609, 2]
+// Dependencies: [5, 32, 19, 17, 7021, 2180, 1392, 2184, 2187, 2188, 8570, 2127, 6205, 1071, 6152, 1394, 21, 3, 5398, 575, 1509, 7032, 7055, 5926, 1114, 7835, 10546, 7862, 504, 5431, 5405, 1091, 6157, 6885, 10491, 10553, 1259, 10543, 10552, 2183, 38, 6194, 6122, 14649, 14650, 10517, 10355, 10354, 8812, 5940, 10511, 10551, 6982, 10548, 10327, 10560, 8271, 2198, 7025, 5953, 1189, 8790, 1637, 14594, 8569, 5935, 7917, 8810, 14597, 10621, 5265, 5911, 14651, 7527, 7531, 10557, 14627, 2]
 // Exports: default
 
-// Module 14630 (PremiumManagePlan)
+// Module 14648 (PremiumManagePlan)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -26,16 +26,16 @@ import Pressables from "Pressables" /* 7032 */;
 import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7055 */;
 import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7527 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7531 */;
-import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8572 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8793 */;
-import PremiumFeaturesCardDefault from "PremiumFeaturesCard" /* 10329 */;
-import PremiumSubscriptionDetails from "PremiumSubscriptionDetails" /* 10513 */;
-import PremiumBillingInfoDefault from "PremiumBillingInfo" /* 10553 */;
-import PremiumManagementUtils from "PremiumManagementUtils" /* 10555 */;
-import PremiumAccountCreditDefault from "PremiumAccountCredit" /* 10559 */;
-import PremiumNitroHomeUtils from "PremiumNitroHomeUtils" /* 10623 */;
-import useFPDurationLeftDefault from "useFPDurationLeft" /* 14579 */;
-import PremiumFeaturesTableDefault from "PremiumFeaturesTable" /* 14609 */;
+import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8569 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8790 */;
+import PremiumFeaturesCardDefault from "PremiumFeaturesCard" /* 10327 */;
+import PremiumSubscriptionDetails from "PremiumSubscriptionDetails" /* 10511 */;
+import PremiumBillingInfoDefault from "PremiumBillingInfo" /* 10551 */;
+import PremiumManagementUtils from "PremiumManagementUtils" /* 10553 */;
+import PremiumAccountCreditDefault from "PremiumAccountCredit" /* 10557 */;
+import PremiumNitroHomeUtils from "PremiumNitroHomeUtils" /* 10621 */;
+import useFPDurationLeftDefault from "useFPDurationLeft" /* 14597 */;
+import PremiumFeaturesTableDefault from "PremiumFeaturesTable" /* 14627 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -44,7 +44,7 @@ import UserStore from "UserStore" /* 1392 */;
 import BillingInfoStore from "BillingInfoStore" /* 2184 */;
 import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2187 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
-import EntitlementStore from "EntitlementStore" /* 8573 */;
+import EntitlementStore from "EntitlementStore" /* 8570 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
 import IAPStore from "IAPStore" /* 6205 */;
 import Constants from "Constants" /* 1071 */;
@@ -730,7 +730,7 @@ export default function PremiumManagePlan() {
   let items9;
   let tmp10;
   let tmp11;
-  const f110721 = () => {
+  const f110935 = () => {
     const items = [SubscriptionStore.getPremiumTypeSubscription(), SubscriptionStore.hasFetchedSubscriptions()];
     return items;
   };
@@ -738,7 +738,7 @@ export default function PremiumManagePlan() {
   const rect = useSafeAreaInsetsDefault();
   const top = rect.top;
   const bottom = rect.bottom;
-  let obj = navigation(14576);
+  let obj = navigation(14594);
   const youBarSettingsOutsideSafeAreaTop = obj.useYouBarSettingsOutsideSafeAreaTop();
   let obj2 = navigation(1509);
   navigation = obj2.useNavigation();
@@ -752,8 +752,8 @@ export default function PremiumManagePlan() {
   const stateFromStores = obj4.useStateFromStores(items1, () => SubscriptionPlanStore.isLoadedForPremiumSKUs());
   const items2 = [SubscriptionStore];
   const obj5 = navigation(504);
-  [tmp10, tmp11] = obj5.useStateFromStoresArray(items2, f110721);
-  _slicedToArray(obj5.useStateFromStoresArray(items2, f110721), 2);
+  [tmp10, tmp11] = obj5.useStateFromStoresArray(items2, f110935);
+  _slicedToArray(obj5.useStateFromStoresArray(items2, f110935), 2);
   const items3 = [UserStore];
   const obj6 = navigation(504);
   const stateFromStores1 = obj6.useStateFromStores(items3, () => currentUser.getCurrentUser());
@@ -770,10 +770,10 @@ export default function PremiumManagePlan() {
       const premiumSubscriptionPlans = obj3.fetchPremiumSubscriptionPlans();
     }
   });
-  const obj8 = navigation(8813);
+  const obj8 = navigation(8810);
   let isInReverseTrial = obj8.useIsInReverseTrial();
   const tmp15 = useFPDurationLeftDefault;
-  const tmp15Result = tmp15(tmp12.endsAt, navigation(14579).CountDownMessageTypes.SHORT_TIME);
+  const tmp15Result = tmp15(tmp12.endsAt, navigation(14597).CountDownMessageTypes.SHORT_TIME);
   const obj9 = navigation(2183);
   const unactivatedFractionalPremiumDurationString = obj9.getUnactivatedFractionalPremiumDurationString(tmp12);
   if (null !== tmp10) {
@@ -846,7 +846,7 @@ export default function PremiumManagePlan() {
   items7[1] = { paddingTop: num2, paddingBottom: bottom };
   items8 = [closure_28(ManagePlanHeader, {}), ];
   const obj11 = { style: tmp.contentContainer, children: items9 };
-  items9 = [closure_28(tmp2(14633), {}), , , , , , , ];
+  items9 = [closure_28(tmp2(14651), {}), , , , , , , ];
   let tmp29Result = tmp23;
   if (tmp29Result) {
     const obj12 = { subscription: tmp10, fractionalPremiumInfo: tmp12, isPremiumGroup: result, premiumGroupRole };
@@ -855,13 +855,13 @@ export default function PremiumManagePlan() {
   items9[1] = tmp29Result;
   if (isInReverseTrial) {
     const obj13 = { premiumType: closure_26.TIER_2, forFractionalPremium: true, hideButton: true };
-    isInReverseTrial = tmp29(tmp2(10329), obj13);
+    isInReverseTrial = tmp29(tmp2(10327), obj13);
   }
   items9[2] = isInReverseTrial;
   let tmp29Result3 = result && !tmp23;
   if (tmp29Result3) {
     const obj14 = { premiumType: closure_26.TIER_2, hideButton: true, hidePrice: true, isPremiumGroup: true, premiumGroupRole };
-    tmp29Result3 = tmp29(tmp2(10329), obj14);
+    tmp29Result3 = tmp29(tmp2(10327), obj14);
   }
   items9[3] = tmp29Result3;
   if (tmp29Result4) {
@@ -889,7 +889,7 @@ export default function PremiumManagePlan() {
         },
       subscription: tmp10
     };
-    items10 = [closure_28(tmp2(10513), obj17), ];
+    items10 = [closure_28(tmp2(10511), obj17), ];
     const obj18 = { style: tmp.billingInfo, subscription: tmp10 };
     items10[1] = closure_28(PremiumBillingInfoDefault, obj18);
     tmp27Result = tmp27(tmp28, obj16);

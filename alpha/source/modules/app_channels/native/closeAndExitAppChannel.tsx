@@ -1,17 +1,17 @@
-// Module ID: 14351
-// Function ID: 14352
+// Module ID: 14369
+// Function ID: 14370
 // Name: closeAndExitAppChannel
-// Dependencies: [5579, 5302, 1071, 5580, 5581, 14352, 12172, 14354, 1100, 2]
+// Dependencies: [5579, 5302, 1071, 5580, 5581, 14370, 12190, 14372, 1100, 2]
 // Exports: default
 
-// Module 14351 (closeAndExitAppChannel)
+// Module 14369 (closeAndExitAppChannel)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1100 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import closeFrameDefault from "closeFrame" /* 12172 */;
-import useAppChannelClosed from "useAppChannelClosed" /* 14352 */;
-import getAppChannelExitDestinationDefault from "getAppChannelExitDestination" /* 14354 */;
+import closeFrameDefault from "closeFrame" /* 12190 */;
+import useAppChannelClosed from "useAppChannelClosed" /* 14370 */;
+import getAppChannelExitDestinationDefault from "getAppChannelExitDestination" /* 14372 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import size from "module_2" /* 2 */;

@@ -1,11 +1,11 @@
-// Module ID: 14352
-// Function ID: 14353
+// Module ID: 14370
+// Function ID: 14371
 // Name: useAppChannelClosed
-// Dependencies: [32, 19, 5580, 14353, 2]
+// Dependencies: [32, 19, 5580, 14371, 2]
 // Exports: default, markAppChannelExiting, requestAppChannelLaunch, useIsAppChannelClosed
 
-// Module 14352 (useAppChannelClosed)
-import useFrameBySurfaceDefault from "useFrameBySurface" /* 14353 */;
+// Module 14370 (useAppChannelClosed)
+import useFrameBySurfaceDefault from "useFrameBySurface" /* 14371 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
@@ -138,7 +138,7 @@ export default function useAppChannelClosed(shouldStartClosed) {
   _slicedToArray = tmp28;
   const items1 = [tmp, frameId1 === tmp && tmp4.isClosed];
   const effect1 = obj.useEffect(() => {
-    const f110018 = (fn) => fn();
+    const f110232 = (fn) => fn();
     const tmp = closure_2;
     if (tmp) {
       const obj = map1;
@@ -150,7 +150,7 @@ export default function useAppChannelClosed(shouldStartClosed) {
       const sum = num + 1;
       let result = obj.set(tmp2, sum);
       if (1 === sum) {
-        let item = set1.forEach(f110018);
+        let item = set1.forEach(f110232);
       }
       return () => {
         let num = map1.get(closure_1_0);
@@ -160,7 +160,7 @@ export default function useAppChannelClosed(shouldStartClosed) {
         const diff = num - 1;
         if (diff <= 0) {
           map1.delete(closure_1_0);
-          const item = set1.forEach(f110018);
+          const item = set1.forEach(f110232);
         } else {
           const result = obj.set(tmp, diff);
         }

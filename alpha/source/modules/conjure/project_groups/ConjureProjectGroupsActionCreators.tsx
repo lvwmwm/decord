@@ -1,10 +1,10 @@
-// Module ID: 15117
-// Function ID: 15118
+// Module ID: 15188
+// Function ID: 15189
 // Name: ConjureProjectGroupsActionCreators
 // Dependencies: [572, 2]
 // Exports: setConjureProjectGroupCollapsed
 
-// Module 15117 (ConjureProjectGroupsActionCreators)
+// Module 15188 (ConjureProjectGroupsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

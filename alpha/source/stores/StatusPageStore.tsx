@@ -1,9 +1,9 @@
-// Module ID: 16256
-// Function ID: 16257
+// Module ID: 16319
+// Function ID: 16320
 // Name: StatusPageStore
 // Dependencies: [510, 504, 572, 2]
 
-// Module 16256 (StatusPageStore)
+// Module 16319 (StatusPageStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

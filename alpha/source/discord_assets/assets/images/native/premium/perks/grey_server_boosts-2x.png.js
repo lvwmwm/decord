@@ -1,8 +1,8 @@
-// Module ID: 10597
-// Function ID: 10598
+// Module ID: 10595
+// Function ID: 10596
 // Dependencies: [2]
 
-// Module 10597
+// Module 10595
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/grey_server_boosts-2x.png.js");

@@ -1,12 +1,12 @@
-// Module ID: 21175
-// Function ID: 21176
+// Module ID: 21201
+// Function ID: 21202
 // Name: channelLinkChoiceOptions
-// Dependencies: [21159, 6051, 2]
+// Dependencies: [21185, 6051, 2]
 // Exports: getChannelLinkChoiceForOption, getChannelLinkOptionValue, getNewChannelLinkChoice
 
-// Module 21175 (channelLinkChoiceOptions)
+// Module 21201 (channelLinkChoiceOptions)
 import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 6051 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21159 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21185 */;
 import size from "module_2" /* 2 */;
 
 const constants = GameOrganizationsConstants.GameOrganizationChannelLinkType;

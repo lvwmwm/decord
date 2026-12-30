@@ -1,15 +1,15 @@
-// Module ID: 11570
-// Function ID: 11571
+// Module ID: 11588
+// Function ID: 11589
 // Name: PremiumUpsellSectionDivider
-// Dependencies: [19, 17, 6208, 21, 5398, 575, 11571, 5953, 1091, 6986, 2]
+// Dependencies: [19, 17, 6208, 21, 5398, 575, 11589, 5953, 1091, 6986, 2]
 // Exports: default
 
-// Module 11570 (PremiumUpsellSectionDivider)
+// Module 11588 (PremiumUpsellSectionDivider)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import ColorConstants from "ColorConstants" /* 6208 */;
-import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 11571 */;
+import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 11589 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,15 +1,15 @@
-// Module ID: 16438
-// Function ID: 16439
+// Module ID: 16501
+// Function ID: 16502
 // Name: UserProfileWidgetOptionConjureButton
-// Dependencies: [19, 17, 21, 5398, 575, 5835, 16439, 11147, 5926, 1114, 4499, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5835, 16502, 11168, 5926, 1114, 4499, 2]
 // Exports: default
 
-// Module 16438 (UserProfileWidgetOptionConjureButton)
+// Module 16501 (UserProfileWidgetOptionConjureButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import MagicWandIcon2 from "MagicWandIcon" /* 11147 */;
+import MagicWandIcon2 from "MagicWandIcon" /* 11168 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

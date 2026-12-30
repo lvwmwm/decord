@@ -1,10 +1,10 @@
-// Module ID: 11531
-// Function ID: 11532
+// Module ID: 11549
+// Function ID: 11550
 // Name: MediaPostMultipleThumbnailActionSheet
 // Dependencies: [19, 17, 5245, 21, 5398, 575, 1637, 7819, 7162, 5926, 1114, 1189, 5940, 2]
 // Exports: default
 
-// Module 11531 (MediaPostMultipleThumbnailActionSheet)
+// Module 11549 (MediaPostMultipleThumbnailActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;

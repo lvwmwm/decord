@@ -1,10 +1,10 @@
-// Module ID: 18907
-// Function ID: 18908
+// Module ID: 18962
+// Function ID: 18963
 // Name: useFavoritesCleanup
-// Dependencies: [5, 32, 19, 5597, 504, 11002, 2]
+// Dependencies: [5, 32, 19, 5597, 504, 11000, 2]
 // Exports: default
 
-// Module 18907 (useFavoritesCleanup)
+// Module 18962 (useFavoritesCleanup)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

@@ -8,7 +8,7 @@
 import _mod12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
-const f93866 = (item) => {
+const f94026 = (item) => {
   let tmp;
   let tmp2;
   [tmp, tmp2] = item;
@@ -16,7 +16,7 @@ const f93866 = (item) => {
   const tmp3 = obj.test(tmp) && typeof tmp2 === "number";
   return tmp3;
 };
-const f93867 = (item) => {
+const f94027 = (item) => {
   let clampResult;
   let tmp;
   let tmp2;
@@ -35,11 +35,11 @@ let c2 = 100;
 const result = size.fileFinishedImporting("modules/clips/ClipsSpeakerVolume.tsx");
 
 export const DEFAULT_VOLUME = 100;
-export function normalizeSpeakerVolume(scrollLength) {
+export function normalizeSpeakerVolume(NumberResult) {
   let clampResult;
-  if (Number.isFinite(scrollLength)) {
+  if (Number.isFinite(NumberResult)) {
     const obj = _mod12;
-    clampResult = obj.clamp(scrollLength, 0, 200);
+    clampResult = obj.clamp(NumberResult, 0, 200);
   } else {
     clampResult = c2;
   }
@@ -67,8 +67,8 @@ export function sanitizeSpeakerVolumes(speakerVolumes) {
         const _Object = Object;
         const _Object2 = Object;
         const entries = Object.entries(speakerVolumes);
-        const found = entries.filter(f93866);
-        fromEntries(found.map(f93867));
+        const found = entries.filter(f94026);
+        fromEntries(found.map(f94027));
       }
       return {};
     }
@@ -89,8 +89,8 @@ export function getExportTrackVolumes(speakerVolumes) {
         const _Object = Object;
         const _Object2 = Object;
         const entries = Object.entries(speakerVolumes);
-        const found = entries.filter(f93866);
-        fromEntriesResult = fromEntries(found.map(f93867));
+        const found = entries.filter(f94026);
+        fromEntriesResult = fromEntries(found.map(f94027));
       }
       let obj = { application: clampResult, soundboard: clampResult1 };
       const tmp2 = obj;

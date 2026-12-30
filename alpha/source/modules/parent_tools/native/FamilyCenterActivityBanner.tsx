@@ -1,10 +1,10 @@
-// Module ID: 17454
-// Function ID: 17455
+// Module ID: 17515
+// Function ID: 17516
 // Name: FamilyCenterActivityBanner
-// Dependencies: [19, 17, 21, 17455, 17456, 17457, 17458, 5398, 8518, 13161, 17459, 575, 13160, 1114, 2935, 6122, 7123, 5926, 2]
+// Dependencies: [19, 17, 21, 17516, 17517, 17518, 17519, 5398, 8515, 13179, 17520, 575, 13178, 1114, 2935, 6122, 7123, 5926, 2]
 // Exports: default
 
-// Module 17454 (FamilyCenterActivityBanner)
+// Module 17515 (FamilyCenterActivityBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
@@ -12,13 +12,13 @@ import _modDef2935 from "module_2935" /* 2935 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import react_native2 from "react-native" /* 7123 */;
-import useUserLinks from "useUserLinks" /* 8518 */;
-import useAgeSpecificText3 from "useAgeSpecificText" /* 13160 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 13161 */;
-import _modDef17455 from "module_17455" /* 17455 */;
-import _modDef17456 from "module_17456" /* 17456 */;
-import _modDef17457 from "module_17457" /* 17457 */;
-import _modDef17458 from "module_17458" /* 17458 */;
+import useUserLinks from "useUserLinks" /* 8515 */;
+import useAgeSpecificText3 from "useAgeSpecificText" /* 13178 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 13179 */;
+import _modDef17516 from "module_17516" /* 17516 */;
+import _modDef17517 from "module_17517" /* 17517 */;
+import _modDef17518 from "module_17518" /* 17518 */;
+import _modDef17519 from "module_17519" /* 17519 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -27,7 +27,7 @@ import size_mod from "module_2" /* 2 */;
 let closure_4;
 let hasOwnProperty;
 let tmp2;
-const FamilyCenterBannerButton = tmp2(17459);
+const FamilyCenterBannerButton = tmp2(17520);
 function FamilyCenterActivityBannerButton() {
   let tmp2Result;
   const tmp = closure_8();
@@ -50,18 +50,18 @@ function FamilyCenterActivityBannerButton() {
 const View = react_native.View;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef17455 };
+let obj2 = { uri: _modDef17516 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef17455 };
+let obj3 = { uri: _modDef17516 };
 obj[2] = obj3;
-let obj4 = { uri: _modDef17456 };
+let obj4 = { uri: _modDef17517 };
 obj[3] = obj4;
-let obj5 = { 1: null, 2: { uri: _modDef17457 }, 3: null };
-({ uri: _modDef17457 });
-obj5[2] = { uri: _modDef17457 };
-({ uri: _modDef17457 });
-obj5[3] = { uri: _modDef17458 };
-({ uri: _modDef17458 });
+let obj5 = { 1: null, 2: { uri: _modDef17518 }, 3: null };
+({ uri: _modDef17518 });
+obj5[2] = { uri: _modDef17518 };
+({ uri: _modDef17518 });
+obj5[3] = { uri: _modDef17519 };
+({ uri: _modDef17519 });
 let createStyles = createStyles_mod;
 let closure_8 = createStyles.createStyles({ container: { width: "100%" } });
 createStyles = createStyles_mod;

@@ -1,14 +1,14 @@
-// Module ID: 21499
-// Function ID: 21500
+// Module ID: 21525
+// Function ID: 21526
 // Name: FavoritesPseudoGuild
-// Dependencies: [5597, 19107, 5598, 1071, 1072, 19106, 1114, 2]
+// Dependencies: [5597, 19160, 5598, 1071, 1072, 19159, 1114, 2]
 
-// Module 21499 (FavoritesPseudoGuild)
+// Module 21525 (FavoritesPseudoGuild)
 import Constants from "Constants" /* 1071 */;
 import RouteConstants from "RouteConstants" /* 1072 */;
 import intl2 from "intl" /* 1114 */;
-import FavoritesGuildChannelList from "FavoritesGuildChannelList" /* 19106 */;
-import createFavoritesGuildChannelRecord from "createFavoritesGuildChannelRecord" /* 19107 */;
+import FavoritesGuildChannelList from "FavoritesGuildChannelList" /* 19159 */;
+import createFavoritesGuildChannelRecord from "createFavoritesGuildChannelRecord" /* 19160 */;
 import FavoriteStore from "FavoriteStore" /* 5597 */;
 import FavoritesConstants from "FavoritesConstants" /* 5598 */;
 import size from "module_2" /* 2 */;

@@ -1,15 +1,15 @@
-// Module ID: 9645
-// Function ID: 9646
+// Module ID: 9643
+// Function ID: 9644
 // Name: GameCoverArt
-// Dependencies: [19, 17, 21, 5398, 575, 9646, 1114, 6122, 5926, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 9644, 1114, 6122, 5926, 2]
 // Exports: default
 
-// Module 9645 (GameCoverArt)
+// Module 9643 (GameCoverArt)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import useGameArtworkDefault from "useGameArtwork" /* 9646 */;
+import useGameArtworkDefault from "useGameArtwork" /* 9644 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

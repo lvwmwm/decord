@@ -1,13 +1,13 @@
-// Module ID: 20231
-// Function ID: 20232
+// Module ID: 20256
+// Function ID: 20257
 // Name: useUnlinkLinkedLobbyBody
-// Dependencies: [5262, 5330, 1071, 504, 15951, 15954, 1114, 2771, 2]
+// Dependencies: [5262, 5330, 1071, 504, 16028, 16031, 1114, 2771, 2]
 // Exports: default
 
-// Module 20231 (useUnlinkLinkedLobbyBody)
+// Module 20256 (useUnlinkLinkedLobbyBody)
 import Constants from "Constants" /* 1071 */;
 import _modDef2771 from "module_2771" /* 2771 */;
-import useLinkedGameOrganizationDisplayNounDefault from "useLinkedGameOrganizationDisplayNoun" /* 15954 */;
+import useLinkedGameOrganizationDisplayNounDefault from "useLinkedGameOrganizationDisplayNoun" /* 16031 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import size from "module_2" /* 2 */;

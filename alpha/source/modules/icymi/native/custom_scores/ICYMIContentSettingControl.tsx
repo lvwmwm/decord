@@ -1,25 +1,25 @@
-// Module ID: 19398
-// Function ID: 19399
+// Module ID: 19453
+// Function ID: 19454
 // Name: ICYMIContentSettingControl
-// Dependencies: [32, 19, 17, 6266, 9178, 21, 5398, 575, 9189, 1114, 1189, 19399, 19400, 19401, 9483, 9484, 504, 19402, 5926, 7880, 6023, 2]
+// Dependencies: [32, 19, 17, 6266, 9175, 21, 5398, 575, 9186, 1114, 1189, 19454, 19455, 19456, 9481, 9482, 504, 19457, 5926, 7880, 6023, 2]
 // Exports: ChannelScoreSettings, GuildScoreSettings
 
-// Module 19398 (ICYMIContentSettingControl)
+// Module 19453 (ICYMIContentSettingControl)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import ICYMIUtils from "ICYMIUtils" /* 9189 */;
-import SegmentedControlState from "SegmentedControlState" /* 9483 */;
-import SegmentedControl from "SegmentedControl" /* 9484 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19399 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 19400 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 19401 */;
-import NativeICYMIActionCreatorsDefault from "NativeICYMIActionCreators" /* 19402 */;
+import ICYMIUtils from "ICYMIUtils" /* 9186 */;
+import SegmentedControlState from "SegmentedControlState" /* 9481 */;
+import SegmentedControl from "SegmentedControl" /* 9482 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19454 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 19455 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 19456 */;
+import NativeICYMIActionCreatorsDefault from "NativeICYMIActionCreators" /* 19457 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
-import ICYMIStore from "ICYMIStore" /* 9178 */;
+import ICYMIStore from "ICYMIStore" /* 9175 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -97,9 +97,9 @@ function ContentSettingsControl(initialValue) {
     onSetActiveIndex(arg0) {
       let MORE = ICYMIUtils.ICYMICustomScore.DEFAULT;
       if (0 === arg0) {
-        MORE = tmp(9189).ICYMICustomScore.LESS;
+        MORE = tmp(9186).ICYMICustomScore.LESS;
       } else if (2 === arg0) {
-        MORE = tmp(9189).ICYMICustomScore.MORE;
+        MORE = tmp(9186).ICYMICustomScore.MORE;
       }
       _undefined(MORE);
       require(MORE);
@@ -107,7 +107,7 @@ function ContentSettingsControl(initialValue) {
     items: items1,
     defaultIndex: num
   };
-  const useSegmentedControlState = tmp4(9483).useSegmentedControlState;
+  const useSegmentedControlState = tmp4(9481).useSegmentedControlState;
   num = 0;
   SegmentedControlState;
   if (ICYMIUtils.ICYMICustomScore.LESS !== tmp3) {
@@ -158,10 +158,10 @@ export function GuildScoreSettings(guild) {
   let obj = id(504);
   const items = [ICYMIStore];
   const stateFromStores = obj.useStateFromStores(items, () => ICYMIStore.getCustomGuildScore(id));
-  let obj2 = id(9189);
+  let obj2 = id(9186);
   const numberToCustomScoreResult = obj2.numberToCustomScore(stateFromStores);
   let c1 = numberToCustomScoreResult;
-  const tmp5 = numberToCustomScoreResult === id(9189).ICYMICustomScore.MUTED;
+  const tmp5 = numberToCustomScoreResult === id(9186).ICYMICustomScore.MUTED;
   const items1 = [id];
   const items2 = [numberToCustomScoreResult, id];
   const callback = react.useCallback((arg0) => {

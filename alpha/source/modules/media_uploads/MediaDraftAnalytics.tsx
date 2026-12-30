@@ -1,10 +1,10 @@
-// Module ID: 10187
-// Function ID: 10188
+// Module ID: 10185
+// Function ID: 10186
 // Name: MediaDraftAnalytics
 // Dependencies: [1071, 1259, 2]
 // Exports: trackMediaDraftEdited, trackMediaDraftUpdate
 
-// Module 10187 (MediaDraftAnalytics)
+// Module 10185 (MediaDraftAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import size from "module_2" /* 2 */;

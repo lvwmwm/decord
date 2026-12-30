@@ -1,26 +1,29 @@
-// Module ID: 11030
-// Function ID: 11031
+// Module ID: 11028
+// Function ID: 11029
 // Name: openConjureDestination
-// Dependencies: [502, 8982, 5978, 11031, 5835, 11042, 2128, 11062, 2]
+// Dependencies: [502, 7994, 8979, 5978, 11029, 11040, 5835, 11049, 2128, 11070, 2]
 // Exports: canOpenConjureOverlay, canPinConjureAppToRail, openConjureAppSettings, openConjureDestination, openConjurePatchNotesEditor, openOwnProfileWidgets
 
-// Module 11030 (openConjureDestination)
+// Module 11028 (openConjureDestination)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
-import Constants from "Constants" /* 8982 */;
-import openConjureDestinationShared from "openConjureDestinationShared" /* 11031 */;
+import Constants from "Constants" /* 8979 */;
+import openConjureDestinationShared from "openConjureDestinationShared" /* 11029 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
+import ConjurePinnedAppsStore from "ConjurePinnedAppsStore" /* 7994 */;
 import size from "module_2" /* 2 */;
 
+let tmp;
+const pinConjureApp = tmp(11040);
 const UserProfileSections = Constants.UserProfileSections;
-const result = size.fileFinishedImporting("modules/conjure/destinations/openConjureDestination.native.tsx");
+let result = size.fileFinishedImporting("modules/conjure/destinations/openConjureDestination.native.tsx");
 
 export function canOpenConjureOverlay() {
   return false;
 }
 export function canPinConjureAppToRail() {
-  return false;
+  return true;
 }
 export function openOwnProfileWidgets() {
   const obj = { userId: AuthenticationStore.getId(), initialSection: UserProfileSections.WIDGETS };
@@ -30,20 +33,30 @@ export function openOwnProfileWidgets() {
 export function openConjureDestination(destination, transitionToGuildFirst) {
   const obj = openConjureDestinationShared;
   if (!obj.openSharedConjureDestination(destination, transitionToGuildFirst)) {
-    if ("profile_widget" === destination.type) {
+    if ("profile_widget" !== destination.type) {
+      if ("rail_pin" === destination.type) {
+        const isPinnedResult = ConjurePinnedAppsStore.isPinned(destination.projectId);
+        const tmpResult = pinConjureApp;
+        if (isPinnedResult) {
+          const result = tmpResult.openConjurePinnedAppNative(destination.projectId);
+        } else {
+          tmpResult.pinConjureApp(destination.projectId, destination.projectName);
+        }
+      }
+    } else {
       const guildId = destination.guildId;
       const obj2 = { userId: AuthenticationStore.getId(), initialSection: UserProfileSections.WIDGETS };
-      const tmp3 = showUserProfileActionSheetDefault;
-      tmp3(obj2);
+      const tmp4 = showUserProfileActionSheetDefault;
+      tmp4(obj2);
     }
   }
 }
 export function openConjurePatchNotesEditor(editorProps) {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(11042, dependencyMap.paths), "ConjurePublishNotesSheet", editorProps);
+  obj.openLazy(asyncRequire(11049, dependencyMap.paths), "ConjurePublishNotesSheet", editorProps);
 }
 export function openConjureAppSettings(projectId, guildId) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { projectId, guildId, initialTab: "app", isPreview: true };
-  obj.openLazy(asyncRequire(11062, dependencyMap.paths), "ConjureSettingsSheet", obj2);
+  obj.openLazy(asyncRequire(11070, dependencyMap.paths), "ConjureSettingsSheet", obj2);
 }

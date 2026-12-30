@@ -1,10 +1,10 @@
-// Module ID: 7985
-// Function ID: 7986
+// Module ID: 7987
+// Function ID: 7988
 // Name: conjureAgentHiddenMessages
 // Dependencies: [109, 5996, 2]
 // Exports: dismissConjureAgentHiddenUpsell, isConjureAgentHiddenMessage, resetConjureAgentHiddenMode, setConjureAgentHiddenMode, useConjureAgentHiddenMode, useConjureAgentHiddenUpsellDismissed, withConjureAgentHiddenPrefix
 
-// Module 7985 (conjureAgentHiddenMessages)
+// Module 7987 (conjureAgentHiddenMessages)
 import ZustandStore from "ZustandStore" /* 5996 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import size from "module_2" /* 2 */;

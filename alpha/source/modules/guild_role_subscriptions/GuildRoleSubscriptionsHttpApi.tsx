@@ -1,10 +1,10 @@
-// Module ID: 7914
-// Function ID: 7915
+// Module ID: 7916
+// Function ID: 7917
 // Name: GuildRoleSubscriptionsHttpApi
 // Dependencies: [5, 1071, 1082, 1289, 6079, 2]
 // Exports: archiveGuildRoleSubscriptionListing, createGuildRoleSubscriptionGroupListing, createGuildRoleSubscriptionListing, deleteGuildRoleSubscriptionGroupListing, deleteGuildRoleSubscriptionListing, fetchHighlightedCreatorGuildDetails, getGuildMonetizationRestrictions, getGuildRoleSubscriptionGroupForSubscriptionPlan, getGuildRoleSubscriptionGroupListing, getGuildRoleSubscriptionGroupListingsForGuild, getGuildRoleSubscriptionTrialEligibility, getGuildRoleSubscriptionTrials, getGuildRoleSubscriptionsSettings, getPriceTiers, updateGuildRoleSubscriptionGroupListing, updateGuildRoleSubscriptionListing, updateGuildRoleSubscriptionsSettings, updateGuildRoleSubscriptionsTrial
 
-// Module 7914 (GuildRoleSubscriptionsHttpApi)
+// Module 7916 (GuildRoleSubscriptionsHttpApi)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;

@@ -1,15 +1,15 @@
-// Module ID: 19647
-// Function ID: 19648
+// Module ID: 19685
+// Function ID: 19686
 // Name: ConjureEditorTabs
-// Dependencies: [32, 19, 17, 21, 575, 5398, 19557, 7190, 1715, 1383, 1114, 4499, 19648, 15222, 5926, 7091, 5953, 2]
+// Dependencies: [32, 19, 17, 21, 575, 5398, 8011, 7190, 1715, 1383, 1114, 4499, 19686, 15292, 5926, 7091, 5953, 2]
 // Exports: default
 
-// Module 19647 (ConjureEditorTabs)
+// Module 19685 (ConjureEditorTabs)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import _modDef7091 from "module_7091" /* 7091 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
-import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15222 */;
+import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15292 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -83,7 +83,7 @@ export default function ConjureEditorTabs(targets) {
   if (null != activeTarget) {
     const tmp3 = targets;
     let tmp4 = dependencyMap;
-    let obj = targets(19557);
+    let obj = targets(8011);
     previewTargetKeyResult = obj.previewTargetKey(activeTarget);
   }
   c6 = previewTargetKeyResult;

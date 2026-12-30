@@ -1,16 +1,16 @@
-// Module ID: 17366
-// Function ID: 17367
+// Module ID: 17427
+// Function ID: 17428
 // Name: AccountBlockedUsersSetting
-// Dependencies: [5340, 8661, 1071, 504, 1114, 12393, 12278, 17367, 2]
+// Dependencies: [5340, 8658, 1071, 504, 1114, 12411, 12296, 17428, 2]
 
-// Module 17366 (AccountBlockedUsersSetting)
+// Module 17427 (AccountBlockedUsersSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import SettingsConstants from "SettingsConstants" /* 8661 */;
-import DenyIcon from "DenyIcon" /* 12278 */;
+import SettingsConstants from "SettingsConstants" /* 8658 */;
+import DenyIcon from "DenyIcon" /* 12296 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
-import SettingBuilders from "SettingBuilders" /* 12393 */;
+import SettingBuilders from "SettingBuilders" /* 12411 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

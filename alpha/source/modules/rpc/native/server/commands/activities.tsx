@@ -1,18 +1,18 @@
-// Module ID: 16988
-// Function ID: 16989
+// Module ID: 17051
+// Function ID: 17052
 // Name: commands/activities
-// Dependencies: [5, 6084, 1071, 6748, 16922, 6043, 16949, 7963, 10927, 16940, 7957, 5588, 8003, 6749, 6755, 10167, 6080, 2]
+// Dependencies: [5, 6084, 1071, 6748, 16985, 6043, 17012, 7965, 10925, 17003, 7959, 5588, 8009, 6749, 6755, 10165, 6080, 2]
 
-// Module 16988 (commands/activities)
+// Module 17051 (commands/activities)
 import OAuth2Scopes from "OAuth2Scopes" /* 6043 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 6748 */;
-import RPCErrorDefault from "RPCError" /* 7963 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10927 */;
-import validateOpenInviteDialog from "validateOpenInviteDialog" /* 16949 */;
+import RPCErrorDefault from "RPCError" /* 7965 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10925 */;
+import validateOpenInviteDialog from "validateOpenInviteDialog" /* 17012 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants_mod from "Constants" /* 6084 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16922 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16985 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, c4;
@@ -49,7 +49,7 @@ let obj2 = {
     } else {
       const obj3 = { source: constants.ACTIVITY_INVITE, targetApplicationId: id };
       id = socket.application.id;
-      const showInstantInviteActionSheet = tmp(10927).showInstantInviteActionSheet;
+      const showInstantInviteActionSheet = tmp(10925).showInstantInviteActionSheet;
       instant_invite_InstantInviteUtils;
       const result1 = showInstantInviteActionSheet(tmp4, obj3);
     }

@@ -1,9 +1,9 @@
-// Module ID: 8674
-// Function ID: 8675
+// Module ID: 8671
+// Function ID: 8672
 // Name: SystemMessageUtils
-// Dependencies: [32, 5341, 502, 5250, 5262, 5340, 1392, 1071, 1114, 11, 7017, 8675, 6022, 6023, 8676, 8678, 6712, 6336, 8679, 8680, 8607, 8636, 2]
+// Dependencies: [32, 5341, 502, 5250, 5262, 5340, 1392, 1071, 1114, 11, 7017, 8672, 6022, 6023, 8673, 8675, 6712, 6336, 8676, 8677, 8604, 8633, 2]
 
-// Module 8674 (SystemMessageUtils)
+// Module 8671 (SystemMessageUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl21 from "intl" /* 1114 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
@@ -11,12 +11,12 @@ import useChannelName from "useChannelName" /* 6023 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6336 */;
 import useMessageAuthor from "useMessageAuthor" /* 6712 */;
 import markup_MarkupParser from "markup/MarkupParser" /* 7017 */;
-import GuildSpaceSystemMessageUtils from "GuildSpaceSystemMessageUtils" /* 8636 */;
-import AutomodNotificationEmbedTypeKeys from "AutomodNotificationEmbedTypeKeys" /* 8675 */;
-import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8676 */;
-import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8678 */;
-import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSystemMessageUtils" /* 8679 */;
-import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 8680 */;
+import GuildSpaceSystemMessageUtils from "GuildSpaceSystemMessageUtils" /* 8633 */;
+import AutomodNotificationEmbedTypeKeys from "AutomodNotificationEmbedTypeKeys" /* 8672 */;
+import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8673 */;
+import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8675 */;
+import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSystemMessageUtils" /* 8676 */;
+import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 8677 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import MessageRecord from "MessageRecord" /* 5341 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -135,10 +135,10 @@ let obj = {
       const intl16 = intl21.intl;
       const formatToParts2 = intl16.formatToParts;
       if (isForumPost.isForumPost()) {
-        prop1 = tmp103(1114).t["qa0e/n"];
+        prop1 = tmp102(1114).t["qa0e/n"];
       } else {
         const isThreadResult = isForumPost.isThread();
-        const t = tmp103(1114).t;
+        const t = tmp102(1114).t;
         prop1 = isThreadResult ? t.yREUp4 : t.XCPMEG;
       }
       const obj7 = { username: name, usernameOnClick, channelName: mentions.content };

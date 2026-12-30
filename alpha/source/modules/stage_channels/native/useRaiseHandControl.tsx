@@ -1,18 +1,18 @@
-// Module ID: 14909
-// Function ID: 14910
+// Module ID: 14929
+// Function ID: 14930
 // Name: useRaiseHandControl
-// Dependencies: [32, 19, 21, 14910, 14911, 6249, 14912, 5835, 14913, 8210, 6063, 2]
+// Dependencies: [32, 19, 21, 14930, 14931, 6249, 14932, 5835, 14933, 8207, 6063, 2]
 // Exports: default
 
-// Module 14909 (useRaiseHandControl)
+// Module 14929 (useRaiseHandControl)
 import Fragment from "Fragment" /* 21 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6063 */;
 import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6249 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8210 */;
-import useLocalStorageState from "useLocalStorageState" /* 14911 */;
-import useCanRaiseHand from "useCanRaiseHand" /* 14912 */;
-import AgeVerificationSpeakerActionSheet from "AgeVerificationSpeakerActionSheet" /* 14913 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8207 */;
+import useLocalStorageState from "useLocalStorageState" /* 14931 */;
+import useCanRaiseHand from "useCanRaiseHand" /* 14932 */;
+import AgeVerificationSpeakerActionSheet from "AgeVerificationSpeakerActionSheet" /* 14933 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -28,7 +28,7 @@ export default function useRaiseHandControl(id) {
   let first;
   let shouldAgeVerifyToSpeakForCurrentUser;
   let tmp2;
-  let tmp = shouldAgeVerifyToSpeakForCurrentUser(first(14910)(id), 2);
+  let tmp = shouldAgeVerifyToSpeakForCurrentUser(first(14930)(id), 2);
   [tmp2, require] = tmp;
   let obj = useLocalStorageState;
   const tmp3 = shouldAgeVerifyToSpeakForCurrentUser(obj.useLocalStorageState("age-verification-stage-popover-dismissed", false), 2);

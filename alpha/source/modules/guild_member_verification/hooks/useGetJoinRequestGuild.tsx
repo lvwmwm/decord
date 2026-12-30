@@ -1,10 +1,10 @@
-// Module ID: 15140
-// Function ID: 15141
+// Module ID: 15213
+// Function ID: 15214
 // Name: useGetJoinRequestGuild
 // Dependencies: [19, 5769, 504, 6821, 2]
 // Exports: default
 
-// Module 15140 (useGetJoinRequestGuild)
+// Module 15213 (useGetJoinRequestGuild)
 import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6821 */;
 import react from "react" /* 19 */;
 import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5769 */;

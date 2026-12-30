@@ -1,10 +1,10 @@
-// Module ID: 11273
-// Function ID: 11274
+// Module ID: 11291
+// Function ID: 11292
 // Name: Tabs
-// Dependencies: [19, 17, 2199, 21, 1662, 5398, 575, 5937, 10151, 1715, 11274, 7190, 1383, 2]
+// Dependencies: [19, 17, 2199, 21, 1662, 5398, 575, 5937, 10149, 1715, 11292, 7190, 1383, 2]
 // Exports: Tabs
 
-// Module 11273 (Tabs)
+// Module 11291 (Tabs)
 import nativeDefault from "native" /* 575 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
 import react from "react" /* 19 */;

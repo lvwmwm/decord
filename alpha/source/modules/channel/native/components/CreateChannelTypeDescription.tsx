@@ -1,16 +1,16 @@
-// Module ID: 9417
-// Function ID: 9418
+// Module ID: 9415
+// Function ID: 9416
 // Name: CreateChannelTypeDescription
-// Dependencies: [19, 17, 9418, 1071, 21, 9419, 6830, 5926, 1114, 2]
+// Dependencies: [19, 17, 9416, 1071, 21, 9417, 6830, 5926, 1114, 2]
 // Exports: default
 
-// Module 9417 (CreateChannelTypeDescription)
+// Module 9415 (CreateChannelTypeDescription)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import GuildProfileStore from "GuildProfileStore" /* 9418 */;
-import useGuildProfile from "useGuildProfile" /* 9419 */;
+import GuildProfileStore from "GuildProfileStore" /* 9416 */;
+import useGuildProfile from "useGuildProfile" /* 9417 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

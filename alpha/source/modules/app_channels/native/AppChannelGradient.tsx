@@ -1,15 +1,15 @@
-// Module ID: 19625
-// Function ID: 19626
+// Module ID: 19664
+// Function ID: 19665
 // Name: AppChannelGradient
-// Dependencies: [19, 17, 21, 5398, 575, 1637, 5917, 10820, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 1637, 5917, 10818, 2]
 // Exports: default
 
-// Module 19625 (AppChannelGradient)
+// Module 19664 (AppChannelGradient)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import useToken from "useToken" /* 5917 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10820 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10818 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import createStyles from "createStyles" /* 5398 */;

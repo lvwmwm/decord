@@ -1,12 +1,12 @@
-// Module ID: 17435
-// Function ID: 17436
+// Module ID: 17496
+// Function ID: 17497
 // Name: RequestDataScreen
-// Dependencies: [19, 17, 21, 5398, 575, 17436, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 17497, 2]
 
-// Module 17435 (RequestDataScreen)
+// Module 17496 (RequestDataScreen)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import RequestDataContentDefault from "RequestDataContent" /* 17436 */;
+import RequestDataContentDefault from "RequestDataContent" /* 17497 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import createStyles_mod from "createStyles" /* 5398 */;

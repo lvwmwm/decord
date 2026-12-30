@@ -1,10 +1,10 @@
-// Module ID: 19953
-// Function ID: 19954
+// Module ID: 19976
+// Function ID: 19977
 // Name: useFrameLifecycle
-// Dependencies: [32, 5, 19, 5580, 10110, 19954, 19955, 7836, 2160, 5584, 2]
+// Dependencies: [32, 5, 19, 5580, 10108, 19977, 19978, 7836, 2160, 5584, 2]
 // Exports: default
 
-// Module 19953 (useFrameLifecycle)
+// Module 19976 (useFrameLifecycle)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -23,9 +23,11 @@ export default function useFrameLifecycle(applicationId) {
   let AwaitingLaunch;
   let data;
   let isLoading;
+  let launch;
   let obj10;
+  let surface;
   applicationId = applicationId.applicationId;
-  let surface = applicationId.surface;
+  ({ surface, launch } = applicationId);
   let callback;
   let state;
   let obj = react;
@@ -33,15 +35,15 @@ export default function useFrameLifecycle(applicationId) {
   const memo = react.useMemo(() => closure_2_7(applicationId, surface), items);
   const items1 = [memo];
   const memo1 = react.useMemo(() => surface, items1);
-  const tmp3 = memo1(callback[5])(memo);
-  const tmp4 = memo1(callback[6])(memo);
-  let obj2 = applicationId(callback[7]);
+  const tmp3 = launch(memo1[5])(memo);
+  const tmp4 = launch(memo1[6])(memo);
+  let obj2 = applicationId(memo1[7]);
   const application = obj2.useApplication(applicationId);
   ({ data, isLoading } = application);
-  let obj3 = applicationId(callback[8]);
+  let obj3 = applicationId(memo1[8]);
   const result = obj3.isEmbeddedApplication(data);
-  const tmp7 = null != memo1(callback[9])(applicationId);
-  const tmp8 = state(react.useState(null), 2);
+  const tmp7 = null != launch(memo1[9])(applicationId);
+  const tmp8 = callback(react.useState(null), 2);
   let closure_3 = tmp8[1];
   const items2 = [memo];
   const first = tmp8[0];
@@ -74,22 +76,22 @@ export default function useFrameLifecycle(applicationId) {
         if (tmp7) {
           let tmp14;
           const obj9 = { state: null };
+          const tmp13 = obj;
           if (result) {
-            obj9.state = obj.AwaitingLaunch;
+            obj9.state = tmp13.AwaitingLaunch;
             tmp14 = obj9;
           } else {
-            obj9.state = obj.DoesNotSupportSurface;
+            obj9.state = tmp13.DoesNotSupportSurface;
             tmp14 = obj9;
           }
           obj10 = tmp14;
         }
       }
       obj10 = { state: obj.NoApplication };
-      const tmp12 = obj;
     }
   }
   state = obj10.state;
-  const items3 = [state, applicationId, memo1, callback];
+  const items3 = [state, applicationId, memo1, launch, callback];
   const effect = obj.useEffect(() => {
     function launch() {
       return obj(...arguments);
@@ -97,7 +99,7 @@ export default function useFrameLifecycle(applicationId) {
     let obj = function _launch() {
       obj = _asyncToGenerator(async (arg0, value) => {
         let obj2;
-        let v0;
+        let v3;
         if (c3 === 2) {
           c3 = 3;
           throw new TypeError("Generator functions may not be called on executing generators");
@@ -111,10 +113,9 @@ export default function useFrameLifecycle(applicationId) {
             return { value: "JSON", done: null };
           }
         } else {
-          let c2;
           try {
             c3 = 2;
-            if (0 === surface) {
+            if (0 === launch) {
               if (arg0 === 1) {
                 c3 = 3;
                 throw value;
@@ -124,38 +125,38 @@ export default function useFrameLifecycle(applicationId) {
                 return obj4;
               } else {
                 applicationId = tmp;
-                c2 = 1;
-                const obj5 = { applicationId, surface };
-                surface = 2;
+                surface = 1;
+                const obj5 = { applicationId, surface, launch };
+                launch = 2;
                 c3 = 1;
                 const obj6 = { value: obj2.launchFrame(obj5), done: false };
-                obj2 = memo1(callback[4]);
+                obj2 = closure_2_1(memo1[4]);
                 return obj6;
               }
             } else {
               if (1 === tmp4) {
-                c2 = 0;
-                c2();
+                surface = 0;
+                c3();
               } else if (arg0 === 1) {
                 c3 = 3;
                 throw value;
               } else if (arg0 === 2) {
-                c2 = 0;
+                surface = 0;
                 c3 = 3;
                 obj = { value, done: true };
                 return obj;
               } else {
-                c2 = 0;
+                surface = 0;
               }
               c3 = 3;
               return { value: "JSON", done: null };
             }
-          } catch (tmp12) {
-            if (0 === c2) {
+          } catch (tmp13) {
+            if (0 === surface) {
               c3 = 3;
-              throw tmp12;
+              throw tmp13;
             } else {
-              surface = 1;
+              launch = 1;
             }
           }
         }

@@ -1,10 +1,10 @@
-// Module ID: 16953
-// Function ID: 16954
+// Module ID: 17016
+// Function ID: 17017
 // Name: fetchIsLinkTrusted
 // Dependencies: [5, 1071, 1289, 1384, 2]
 // Exports: fetchIsLinkTrusted
 
-// Module 16953 (fetchIsLinkTrusted)
+// Module 17016 (fetchIsLinkTrusted)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;

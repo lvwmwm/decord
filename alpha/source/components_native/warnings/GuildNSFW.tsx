@@ -1,14 +1,14 @@
-// Module ID: 12113
-// Function ID: 12114
+// Module ID: 12131
+// Function ID: 12132
 // Name: GuildNSFW
-// Dependencies: [109, 19, 5262, 21, 504, 6069, 6801, 8210, 6063, 1114, 12114, 2]
+// Dependencies: [109, 19, 5262, 21, 504, 6069, 6801, 8207, 6063, 1114, 12132, 2]
 // Exports: default
 
-// Module 12113 (GuildNSFW)
+// Module 12131 (GuildNSFW)
 import Fragment from "Fragment" /* 21 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8210 */;
-import GatedContentDefault from "GatedContent" /* 12114 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8207 */;
+import GatedContentDefault from "GatedContent" /* 12132 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;

@@ -1,11 +1,11 @@
-// Module ID: 17127
-// Function ID: 17128
+// Module ID: 17188
+// Function ID: 17189
 // Name: useProfileEditorBannerColor
-// Dependencies: [8902, 504, 9082, 9085, 2]
+// Dependencies: [8899, 504, 9079, 9082, 2]
 // Exports: default
 
-// Module 17127 (useProfileEditorBannerColor)
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8902 */;
+// Module 17188 (useProfileEditorBannerColor)
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -44,6 +44,6 @@ export default function useProfileEditorBannerColor(id, displayProfile, arg2) {
   const userProfileBannerBackgroundColor = useUserProfileBannerBackgroundColor(obj4);
   const obj5 = { bannerColor: tmpResult.getUserProfileBannerColor(obj6), automaticColor: userProfileBannerBackgroundColor, pendingAvatarSrc };
   obj6 = { displayProfile, pendingAccentColor, pendingThemeColors, automaticColor: userProfileBannerBackgroundColor };
-  tmpResult = tmp(9085);
+  tmpResult = tmp(9082);
   return obj5;
 };

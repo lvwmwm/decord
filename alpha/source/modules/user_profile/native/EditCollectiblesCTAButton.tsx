@@ -1,9 +1,9 @@
-// Module ID: 8921
-// Function ID: 8922
+// Module ID: 8918
+// Function ID: 8919
 // Name: EditCollectiblesCTAButton
-// Dependencies: [19, 17, 5399, 1073, 1633, 21, 5398, 575, 8922, 2183, 8537, 8923, 1114, 5837, 8924, 8925, 8524, 5835, 1637, 504, 1662, 5937, 5940, 2]
+// Dependencies: [19, 17, 5399, 1073, 1633, 21, 5398, 575, 8919, 2183, 8534, 8920, 1114, 5837, 8921, 8922, 8521, 5835, 1637, 504, 1662, 5937, 5940, 2]
 
-// Module 8921 (EditCollectiblesCTAButton)
+// Module 8918 (EditCollectiblesCTAButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,9 +15,9 @@ import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import HapticUtils from "HapticUtils" /* 5837 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8524 */;
-import EditCollectiblesActionCreators from "EditCollectiblesActionCreators" /* 8924 */;
-import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8925 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8521 */;
+import EditCollectiblesActionCreators from "EditCollectiblesActionCreators" /* 8921 */;
+import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8922 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import createStyles_mod from "createStyles" /* 5398 */;

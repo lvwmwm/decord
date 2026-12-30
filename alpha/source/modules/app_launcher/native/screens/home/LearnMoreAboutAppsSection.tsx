@@ -1,10 +1,10 @@
-// Module ID: 13630
-// Function ID: 13631
+// Module ID: 13648
+// Function ID: 13649
 // Name: LearnMoreAboutAppsSection
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 6114, 2198, 1114, 13631, 11206, 5926, 7032, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 6114, 2198, 1114, 13649, 11225, 5926, 7032, 2]
 // Exports: default
 
-// Module 13630 (LearnMoreAboutAppsSection)
+// Module 13648 (LearnMoreAboutAppsSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,8 +13,8 @@ import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import LinkingDefault from "Linking" /* 6114 */;
 import Pressables from "Pressables" /* 7032 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 11206 */;
-import TrackSectionHeaderDefault from "TrackSectionHeader" /* 13631 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 11225 */;
+import TrackSectionHeaderDefault from "TrackSectionHeader" /* 13649 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

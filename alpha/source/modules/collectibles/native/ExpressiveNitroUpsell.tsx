@@ -1,10 +1,10 @@
-// Module ID: 15328
-// Function ID: 15329
+// Module ID: 15404
+// Function ID: 15405
 // Name: ExpressiveNitroUpsell
-// Dependencies: [19, 17, 1073, 21, 5398, 575, 671, 5917, 5835, 15329, 2128, 7862, 1114, 5926, 5953, 1383, 8919, 7889, 2]
+// Dependencies: [19, 17, 1073, 21, 5398, 575, 671, 5917, 5835, 15405, 2128, 7862, 1114, 5926, 5953, 1383, 8916, 7889, 2]
 // Exports: default
 
-// Module 15328 (ExpressiveNitroUpsell)
+// Module 15404 (ExpressiveNitroUpsell)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
@@ -82,7 +82,7 @@ export default function _default(onTrackPress) {
     ActionSheetActionCreatorsDefault;
     const obj = { analyticsLocations: items, title: intl.string(intl3.t.XcOMLu), description: intl2.string(intl3.t.JhE8nA) };
     items = [];
-    const tmp5 = asyncRequire(15329, dependencyMap.paths);
+    const tmp5 = asyncRequire(15405, dependencyMap.paths);
     items[0] = AnalyticsLocationDefault.COLLECTIBLES_SHOP_DETAILS_MODAL;
     intl = intl3.intl;
     intl2 = intl3.intl;
@@ -114,7 +114,7 @@ export default function _default(onTrackPress) {
   items3[1] = closure_7(Text, obj5);
   const obj6 = { style: tmp.nitroUpsellCta, children: items5 };
   const obj7 = { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, size: "sm", style: tmp.nitroUpsellIcon };
-  const NitroWheelIcon = tmp5(8919).NitroWheelIcon;
+  const NitroWheelIcon = tmp5(8916).NitroWheelIcon;
   items5 = [closure_7(NitroWheelIcon, obj7), , ];
   const Text2 = tmp5(5926).Text;
   let androidTextPadding1;

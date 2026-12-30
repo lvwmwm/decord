@@ -1,10 +1,10 @@
-// Module ID: 11449
-// Function ID: 11450
+// Module ID: 11467
+// Function ID: 11468
 // Name: BugReporterModal
-// Dependencies: [5, 32, 19, 17, 1392, 11448, 21, 5398, 575, 671, 1088, 5974, 1509, 504, 1114, 7051, 6736, 6735, 6117, 11450, 559, 11451, 8096, 11461, 7115, 6122, 1419, 1383, 6749, 11462, 1651, 7622, 5925, 8273, 5926, 7025, 11474, 7032, 1189, 8097, 5940, 7136, 7114, 7023, 5835, 11489, 2128, 7112, 7621, 1366, 11490, 11442, 7535, 2]
+// Dependencies: [5, 32, 19, 17, 1392, 11466, 21, 5398, 575, 671, 1088, 5974, 1509, 504, 1114, 7051, 6736, 6735, 6117, 11468, 559, 11469, 8093, 11479, 7115, 6122, 1419, 1383, 6749, 11480, 1651, 7622, 5925, 8270, 5926, 7025, 11492, 7032, 1189, 8094, 5940, 7136, 7114, 7023, 5835, 11507, 2128, 7112, 7621, 1366, 11508, 11460, 7535, 2]
 // Exports: default
 
-// Module 11449 (BugReporterModal)
+// Module 11467 (BugReporterModal)
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl15 from "intl" /* 1114 */;
@@ -17,13 +17,13 @@ import UploadDefault from "Upload" /* 6735 */;
 import UploadPlatform from "UploadPlatform" /* 6736 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
 import TableRadioRow2 from "TableRadioRow" /* 7115 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 8096 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 8093 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1392 */;
-import BugReportStore from "BugReportStore" /* 11448 */;
+import BugReportStore from "BugReportStore" /* 11466 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import module_671 from "module_671" /* 671 */;
@@ -831,7 +831,7 @@ class BugCreateScreen {
     Stack = screenshotUri(5925).Stack;
     if (tmp35) {
       let obj5 = { type: "critical", title: intl.string(tmp25(1114).t.cTVCIK), message: intl2.string(tmp25(1114).t.x18RUs), role: "status" };
-      const InlineNotice = tmp25(8273).InlineNotice;
+      const InlineNotice = tmp25(8270).InlineNotice;
       intl = tmp25(1114).intl;
       intl2 = tmp25(1114).intl;
       tmp40Result = tmp40(InlineNotice, obj5);
@@ -905,7 +905,7 @@ class BugCreateScreen {
         onPress() {
             obj = ActionSheetActionCreatorsDefault;
             const obj2 = { features: null != first7 ? first7.features : [], feature: first8, setFeature };
-            return obj.openLazy(asyncRequire(11489, dependencyMap.paths), "BugReporterFeatureActionSheet", obj2);
+            return obj.openLazy(asyncRequire(11507, dependencyMap.paths), "BugReporterFeatureActionSheet", obj2);
           },
         label: name,
         arrow: true
@@ -949,7 +949,7 @@ class BugCreateScreen {
     if (num == null) {
       num = -1;
     }
-    const tmp25Result = tmp25(11451);
+    const tmp25Result = tmp25(11469);
     priorities = tmp25Result.getPriorities();
     items6[4] = tmp40(TableRadioGroup, obj14);
     const obj15 = { label: intl10.string(tmp25(1114).t["1SplH2"]), placeholder: intl11.string(tmp25(1114).t.CQmAZd), onChange: tmp7, autoCorrect: true, autoCapitalize: "sentences" };

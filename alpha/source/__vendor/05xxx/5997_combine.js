@@ -105,7 +105,7 @@ export function devtools(arg0, devtools) {
     let closure_129_3;
     let enabled;
     let store;
-    const f92779 = (item) => {
+    const f92939 = (item) => {
       let obj;
       let tmp;
       [tmp, obj] = item;
@@ -138,17 +138,17 @@ export function devtools(arg0, devtools) {
           return obj2;
         } else {
           const value = closure_1_4.get(name.name);
-          const obj = closure_1_4;
+          const obj5 = closure_1_4;
           if (value) {
             const obj3 = { type: "tracked", store };
             const merged = Object.assign(value);
             return obj3;
           } else {
-            const obj4 = { connection: connect.connect(name), stores: {} };
-            const result = obj.set(name.name, obj4);
-            const obj5 = { type: "tracked", store };
-            const merged1 = Object.assign(obj4);
-            return obj5;
+            const obj = { connection: connect.connect(name), stores: {} };
+            const result = obj5.set(name.name, obj);
+            const obj4 = { type: "tracked", store };
+            const merged1 = Object.assign(obj);
+            return obj4;
           }
         }
       })(store, tmp, tmp3);
@@ -227,7 +227,7 @@ export function devtools(arg0, devtools) {
                   const _Object = Object;
                   const _Object2 = Object;
                   const entries = Object.entries(value.stores);
-                  fromEntriesResult = fromEntries(entries.map(f92779));
+                  fromEntriesResult = fromEntries(entries.map(f92939));
                 } else {
                   fromEntriesResult = {};
                 }
@@ -364,7 +364,7 @@ export function devtools(arg0, devtools) {
                   const _Object4 = Object;
                   const fromEntries2 = Object.fromEntries;
                   let entries = Object.entries(value.stores);
-                  fromEntries2Result = fromEntries2(entries.map(f92779));
+                  fromEntries2Result = fromEntries2(entries.map(f92939));
                 } else {
                   fromEntries2Result = {};
                 }
@@ -389,7 +389,7 @@ export function devtools(arg0, devtools) {
                   let _Object = Object;
                   let _Object2 = Object;
                   const entries1 = Object.entries(value2.stores);
-                  fromEntriesResult = fromEntries(entries1.map(f92779));
+                  fromEntriesResult = fromEntries(entries1.map(f92939));
                 } else {
                   fromEntriesResult = {};
                 }
@@ -418,7 +418,7 @@ export function devtools(arg0, devtools) {
                       const _Object = Object;
                       const _Object2 = Object;
                       const entries = Object.entries(value.stores);
-                      fromEntriesResult = fromEntries(entries.map(f92779));
+                      fromEntriesResult = fromEntries(entries.map(f92939));
                     } else {
                       fromEntriesResult = {};
                     }
@@ -539,7 +539,7 @@ export function persist(arg0, arg1) {
       let closure_10 = tmp6;
       setState.getInitialState = () => closure_10;
       function hydrate() {
-        const f92783 = (name) => {
+        const f92943 = (name) => {
           try {
             const tmp3 = closure_0(name);
             closure_0 = tmp3;
@@ -560,7 +560,7 @@ export function persist(arg0, arg1) {
               then(arg0) {
                   return this;
                 },
-              catch: f130209
+              catch: f130541
             };
           }
         };
@@ -590,7 +590,7 @@ export function persist(arg0, arg1) {
           const getItem = storage.getItem;
           if (typeof closure_9 === "function") {
             callResult = getItem.bind(storage);
-            const promise = f92783(obj.name);
+            const promise = f92943(obj.name);
             let nextPromise = promise.then((version) => {
               const tmp = version;
               if (tmp) {

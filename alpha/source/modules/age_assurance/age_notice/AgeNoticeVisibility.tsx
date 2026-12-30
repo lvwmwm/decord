@@ -1,10 +1,10 @@
-// Module ID: 17282
-// Function ID: 17283
+// Module ID: 17343
+// Function ID: 17344
 // Name: AgeNoticeVisibility
 // Dependencies: [1392, 2126, 6066, 6065, 504, 2]
 // Exports: shouldShowAgeNotice, useShouldShowAgeNotice, useShouldShowAgeNoticePromo
 
-// Module 17282 (AgeNoticeVisibility)
+// Module 17343 (AgeNoticeVisibility)
 import get_initialized from "get initialized" /* 504 */;
 import Server from "Server" /* 2126 */;
 import AgeGatedFeature from "AgeGatedFeature" /* 6065 */;

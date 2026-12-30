@@ -1,88 +1,152 @@
-// Module ID: 19898
-// Function ID: 19899
+// Module ID: 15179
+// Function ID: 15180
 // Name: ConjureHomeTargetPicker
-// Dependencies: [19, 21, 1114, 4499, 19893, 11261, 10999, 10251, 5940, 13500, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 15180, 1114, 4499, 15137, 5835, 11351, 7035, 11280, 6874, 5926, 9363, 13518, 2]
 // Exports: default
 
-// Module 19898 (ConjureHomeTargetPicker)
-import Fragment from "Fragment" /* 21 */;
+// Module 15179 (ConjureHomeTargetPicker)
+import react_native from "react-native" /* 17 */;
+import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import components_Button_Button from "components/Button/Button" /* 5940 */;
-import UserIcon from "UserIcon" /* 11261 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
+import UserIcon2 from "UserIcon" /* 11280 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11351 */;
+import conjureTarget from "conjureTarget" /* 15137 */;
 import react_mod from "react" /* 19 */;
+import Fragment from "Fragment" /* 21 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
+let hasOwnProperty;
+let metroRequire;
+let obj2;
+let obj3;
 let react = react_mod;
-const jsx = Fragment.jsx;
+const View = react_native.View;
+({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
+const CONJURE_HOME_TARGET_SHEET = "CONJURE_HOME_TARGET_SHEET";
+let createStyles = createStyles_mod;
+let obj = { pill: obj2, guildIcon: obj3, label: { flexShrink: 1 } };
+obj2 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_6, maxWidth: nativeDefault.space.PX_192, minHeight: nativeDefault.space.PX_32, paddingHorizontal: nativeDefault.space.PX_10, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };
+createStyles = createStyles.createStyles;
+obj3 = { borderRadius: nativeDefault.radii.xs };
+let closure_8 = createStyles(obj);
 const result = size.fileFinishedImporting("modules/conjure/home/native/ConjureHomeTargetPicker.tsx");
 
 export default function ConjureHomeTargetPicker(target) {
-  let intl2;
+  let items1;
+  let items2;
+  let label;
+  let tmp15;
+  let tmp16;
+  let tmp19Result;
   target = target.target;
-  const guilds = target.guilds;
   const onChange = target.onChange;
-  let name;
-  let intl = target(onChange[2]).intl;
-  const stringResult = intl.string(guilds(onChange[3]).UPLaGM);
+  let found;
+  let guilds = target.guilds;
+  const tmp = closure_8();
+  guilds = onChange(guilds[5])(guilds);
+  let intl = target(guilds[6]).intl;
+  const stringResult = intl.string(onChange(guilds[7]).UPLaGM);
   react = stringResult;
-  let tmp5 = null;
-  const tmp3 = guilds;
-  if (target !== target(onChange[4]).CONJURE_TARGET_USER) {
-    let found = guilds.find((id) => id.id === target);
+  let tmp6 = null;
+  if (target !== target(guilds[8]).CONJURE_TARGET_USER) {
+    found = guilds.find((id) => id.id === target);
     if (found == null) {
       found = null;
     }
-    tmp5 = found;
+    tmp6 = found;
   }
-  name = undefined;
-  if (tmp5 != null) {
-    name = tmp5.name;
+  found = tmp6;
+  let name;
+  if (tmp6 != null) {
+    name = tmp6.name;
   }
   if (name == null) {
     name = stringResult;
   }
-  let items = [guilds, onChange, stringResult];
-  const memo = react.useMemo(() => {
-    let obj = {
-      label,
-      IconComponent: UserIcon.UserIcon,
-      action() {
-        return closure_1_2(target(onChange[4]).CONJURE_TARGET_USER);
+  const intl2 = tmp4(tmp3[6]).intl;
+  const formatToPlainStringResult = intl2.formatToPlainString(onChange(guilds[7]).Lyx6pW, { name });
+  let id;
+  let tmp11 = react;
+  const tmp10 = null != onChange && guilds.length > 0;
+  const useCallback = react.useCallback;
+  if (tmp6 != null) {
+    id = tmp6.id;
+  }
+  const items = [id, onChange, guilds, target, stringResult];
+  const callback = useCallback(() => {
+    let TableRowIcon;
+    let id;
+    let intl;
+    let obj;
+    let obj3;
+    let obj4;
+    let tmp11;
+    if (null != onChange) {
+      const obj2 = { key: CONJURE_HOME_TARGET_SHEET, stackingBehavior: "stack", content: hasOwnProperty(tmp11, obj3) };
+      const showActionSheet = ActionSheetActionCreators.showActionSheet;
+      obj3 = {
+        sheetKey: CONJURE_HOME_TARGET_SHEET,
+        title: intl.string(_modDef4499.NyVn6T),
+        guilds,
+        selectedGuildId: id,
+        onPick(id) {
+            return onChange(id.id);
+          },
+        otherOption: obj
+      };
+      ActionSheetActionCreators;
+      tmp11 = ConjureServerPickerSheetDefault;
+      intl = intl3.intl;
+      id = undefined;
+      if (found != null) {
+        id = found.id;
       }
-    };
-    const items = [
-      obj,
-      ...guilds.map((label) => {
-        const obj = {
-          label: label.name,
-          IconComponent: target(onChange[6]).ServerIcon,
-          action() {
-            return onChange(label.id);
+      if (id == null) {
+        id = null;
+      }
+      obj = {
+        label,
+        icon: hasOwnProperty(TableRowIcon, obj4),
+        selected: target === conjureTarget.CONJURE_TARGET_USER,
+        onPick() {
+            return onChange(target(arr[8]).CONJURE_TARGET_USER);
           }
-        };
-        return obj;
-      })
-    ];
-    return items;
-  }, items);
-  let obj = {
-    items: memo,
-    align: "above",
-    title: intl2.string(tmp3(onChange[3]).NyVn6T),
-    children(arg0) {
-      let accessibilityActions;
-      let onAccessibilityAction;
-      let onPress;
-      let ref;
-      ({ ref, onPress, accessibilityActions, onAccessibilityAction } = arg0);
-      const Button = components_Button_Button.Button;
-      const intl = intl3.intl;
-      const obj2 = { name };
-      return <Button ref={ref} variant="tertiary" size="sm" shrink text={name} icon={null} iconPosition="end" onPress={onPress} accessibilityLabel={intl.formatToPlainString(_modDef4499.Lyx6pW, obj2)} accessibilityActions={accessibilityActions} onAccessibilityAction={onAccessibilityAction} />;
+      };
+      obj4 = { IconComponent: UserIcon2.UserIcon };
+      TableRowIcon = tmp5(7035).TableRowIcon;
+      showActionSheet(obj2);
     }
-  };
-  const ContextMenu = tmp(tmp2[7]).ContextMenu;
-  intl2 = tmp(tmp2[2]).intl;
-  return name(ContextMenu, obj);
+  }, items);
+  if (null != tmp6) {
+    let obj2 = { guild: tmp6, size: target(tmp3[13]).GuildIconSizes.XXSMALL, selected: false, style: tmp.guildIcon };
+    const tmp2Result = onChange(guilds[13]);
+    tmp15 = closure_5(tmp2Result, obj2);
+    tmp16 = closure_5;
+  } else {
+    let obj = { size: "xxs", color: tmp2(tmp3[4]).colors.ICON_SUBTLE, accessible: false };
+    const UserIcon = tmp4(tmp3[12]).UserIcon;
+    tmp15 = closure_5(UserIcon, obj);
+    tmp16 = closure_5;
+  }
+  if (tmp10) {
+    let obj3 = { scaleAmountInPx: 4, style: tmp.pill, onPress: callback, accessibilityRole: "button", accessibilityLabel: formatToPlainStringResult, children: items1 };
+    items1 = [tmp15, , ];
+    const PressableScale = tmp4(tmp3[15]).PressableScale;
+    let obj4 = { variant: "body-xs/medium", color: "text-default", lineClamp: 1, style: tmp.label, children: name };
+    items1[1] = tmp16(target(guilds[14]).Text, obj4);
+    const obj5 = { size: "xxs", color: onChange(guilds[4]).colors.ICON_SUBTLE, accessible: false };
+    const ChevronSmallDownIcon = tmp4(tmp3[16]).ChevronSmallDownIcon;
+    items1[2] = tmp16(ChevronSmallDownIcon, obj5);
+    tmp19Result = tmp19(PressableScale, obj3);
+  } else {
+    const obj6 = { style: tmp.pill, accessible: true, accessibilityLabel: formatToPlainStringResult, children: items2 };
+    items2 = [tmp15, ];
+    const obj7 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, style: tmp.label, children: name };
+    items2[1] = tmp16(target(guilds[14]).Text, obj7);
+    tmp19Result = tmp19(found, obj6);
+  }
+  return tmp19Result;
 };

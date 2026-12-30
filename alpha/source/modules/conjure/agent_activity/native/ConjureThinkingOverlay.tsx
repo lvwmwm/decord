@@ -1,17 +1,17 @@
-// Module ID: 19859
-// Function ID: 19860
+// Module ID: 19892
+// Function ID: 19893
 // Name: ConjureThinkingOverlay
-// Dependencies: [19, 17, 7979, 21, 5398, 575, 19860, 11287, 504, 11293, 7025, 11618, 5926, 1114, 4499, 2]
+// Dependencies: [19, 17, 7981, 21, 5398, 575, 19893, 11305, 504, 11311, 7025, 11636, 5926, 1114, 4499, 2]
 // Exports: default
 
-// Module 19859 (ConjureThinkingOverlay)
+// Module 19892 (ConjureThinkingOverlay)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureNativeMarkdownDefault from "ConjureNativeMarkdown" /* 11287 */;
-import conjureThinkingTail from "conjureThinkingTail" /* 19860 */;
+import ConjureNativeMarkdownDefault from "ConjureNativeMarkdown" /* 11305 */;
+import conjureThinkingTail from "conjureThinkingTail" /* 19893 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ConjureChatStore from "ConjureChatStore" /* 7979 */;
+import ConjureChatStore from "ConjureChatStore" /* 7981 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -104,8 +104,8 @@ export default function ConjureThinkingOverlay(projectId) {
   const obj = projectId(504);
   const stateFromStores = obj.useStateFromStores(items, () => ConjureChatStore.getThinkingActivity(projectId), items1);
   let str;
-  const useConjureRevealedText = projectId(11293).useConjureRevealedText;
-  projectId(11293);
+  const useConjureRevealedText = projectId(11311).useConjureRevealedText;
+  projectId(11311);
   if (stateFromStores != null) {
     str = stateFromStores.text;
   }
@@ -120,7 +120,7 @@ export default function ConjureThinkingOverlay(projectId) {
   const obj5 = { style: tmp.header, children: items2 };
   Card = tmp2(7025).Card;
   const obj6 = { size: "xs", color: nativeDefault.colors.TEXT_BRAND };
-  const LightbulbIcon = tmp2(11618).LightbulbIcon;
+  const LightbulbIcon = tmp2(11636).LightbulbIcon;
   items2 = [closure_7(LightbulbIcon, obj6), ];
   const obj7 = { variant: "body-sm/semibold", color: "text-strong", children: intl.string(_modDef4499.XXYIeI) };
   const Text = tmp2(5926).Text;

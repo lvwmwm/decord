@@ -1,11 +1,11 @@
-// Module ID: 12149
-// Function ID: 12150
+// Module ID: 12167
+// Function ID: 12168
 // Name: CallTransferSession
-// Dependencies: [5589, 502, 5250, 5595, 5590, 5591, 8112, 504, 12148, 2]
+// Dependencies: [5589, 502, 5250, 5595, 5590, 5591, 8109, 504, 12166, 2]
 // Exports: useTransferableCall
 
-// Module 12149 (CallTransferSession)
-import GameConsoleConstants from "GameConsoleConstants" /* 8112 */;
+// Module 12167 (CallTransferSession)
+import GameConsoleConstants from "GameConsoleConstants" /* 8109 */;
 import GameConsoleStore from "GameConsoleStore" /* 5589 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

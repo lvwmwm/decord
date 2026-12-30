@@ -1,10 +1,10 @@
-// Module ID: 12532
-// Function ID: 12533
+// Module ID: 12550
+// Function ID: 12551
 // Name: useBatchUpdateChannelSettings
-// Dependencies: [19, 7785, 6266, 1071, 572, 504, 7781, 12533, 12530, 2]
+// Dependencies: [19, 7785, 6266, 1071, 572, 504, 7781, 12551, 12548, 2]
 // Exports: default
 
-// Module 12532 (useBatchUpdateChannelSettings)
+// Module 12550 (useBatchUpdateChannelSettings)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7781 */;

@@ -1,10 +1,10 @@
-// Module ID: 8153
-// Function ID: 8154
+// Module ID: 8150
+// Function ID: 8151
 // Name: DomainVerifyModal
-// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 1509, 1289, 7791, 5926, 1114, 7135, 8154, 5940, 5974, 7051, 7535, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 1509, 1289, 7791, 5926, 1114, 7135, 8151, 5940, 5974, 7051, 7535, 2]
 // Exports: default
 
-// Module 8153 (DomainVerifyModal)
+// Module 8150 (DomainVerifyModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
@@ -13,7 +13,7 @@ import useNavigation from "useNavigation" /* 1509 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7791 */;
-import DomainVerifyUtils from "DomainVerifyUtils" /* 8154 */;
+import DomainVerifyUtils from "DomainVerifyUtils" /* 8151 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;

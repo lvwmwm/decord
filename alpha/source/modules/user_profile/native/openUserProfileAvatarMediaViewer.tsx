@@ -1,12 +1,12 @@
-// Module ID: 9105
-// Function ID: 9106
+// Module ID: 9102
+// Function ID: 9103
 // Name: openUserProfileAvatarMediaViewer
-// Dependencies: [5399, 1071, 9106, 2]
+// Dependencies: [5399, 1071, 9103, 2]
 // Exports: default
 
-// Module 9105 (openUserProfileAvatarMediaViewer)
+// Module 9102 (openUserProfileAvatarMediaViewer)
 import Constants from "Constants" /* 1071 */;
-import openMediaModal from "openMediaModal" /* 9106 */;
+import openMediaModal from "openMediaModal" /* 9103 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import size_mod from "module_2" /* 2 */;
 

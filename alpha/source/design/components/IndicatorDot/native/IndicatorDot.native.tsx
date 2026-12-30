@@ -1,14 +1,14 @@
-// Module ID: 9017
-// Function ID: 9018
+// Module ID: 9014
+// Function ID: 9015
 // Name: IndicatorDot
-// Dependencies: [17, 21, 575, 5398, 9018, 2]
+// Dependencies: [17, 21, 575, 5398, 9015, 2]
 // Exports: IndicatorDot
 
-// Module 9017 (IndicatorDot)
+// Module 9014 (IndicatorDot)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import IndicatorDotShared from "IndicatorDotShared" /* 9018 */;
+import IndicatorDotShared from "IndicatorDotShared" /* 9015 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 

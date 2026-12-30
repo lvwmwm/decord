@@ -1,9 +1,9 @@
-// Module ID: 19199
-// Function ID: 19200
+// Module ID: 19254
+// Function ID: 19255
 // Name: YouBar
-// Dependencies: [5, 19, 17, 5422, 19200, 5768, 1392, 12189, 1071, 5245, 21, 5398, 575, 12194, 12147, 12141, 12235, 12186, 12190, 12191, 1662, 5937, 9188, 9199, 9925, 19201, 17281, 504, 10854, 19210, 5544, 5837, 1258, 12, 19144, 7862, 19211, 2128, 5543, 12789, 9207, 5234, 1114, 8444, 12150, 7190, 1715, 1189, 19225, 19226, 19227, 19232, 19234, 19236, 13938, 5431, 19237, 19238, 2]
+// Dependencies: [5, 19, 17, 5422, 19255, 5768, 1392, 12207, 1071, 5245, 21, 5398, 575, 12212, 12165, 12159, 12253, 12204, 12208, 12209, 1662, 5937, 9185, 9196, 9923, 19256, 17342, 504, 10852, 19265, 5544, 5837, 1258, 12, 19197, 7862, 19266, 2128, 5543, 12807, 9204, 5234, 1114, 8441, 12168, 7190, 1715, 1189, 19280, 19281, 19282, 19287, 19289, 19291, 13956, 5431, 19292, 19293, 2]
 
-// Module 19199 (YouBar)
+// Module 19254 (YouBar)
 import _mod12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -16,20 +16,20 @@ import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import HapticUtils from "HapticUtils" /* 5837 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import openUserSettings from "openUserSettings" /* 8444 */;
-import transitionToGuild from "transitionToGuild" /* 9207 */;
-import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12789 */;
-import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19144 */;
-import SurveyInviteStore from "SurveyInviteStore" /* 19200 */;
-import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 19237 */;
-import ConnectionBannerDefault from "ConnectionBanner" /* 19238 */;
+import openUserSettings from "openUserSettings" /* 8441 */;
+import transitionToGuild from "transitionToGuild" /* 9204 */;
+import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12807 */;
+import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19197 */;
+import SurveyInviteStore from "SurveyInviteStore" /* 19255 */;
+import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 19292 */;
+import ConnectionBannerDefault from "ConnectionBanner" /* 19293 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5422 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import UserStore from "UserStore" /* 1392 */;
-import YouBarConstants from "YouBarConstants" /* 12189 */;
+import YouBarConstants from "YouBarConstants" /* 12207 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

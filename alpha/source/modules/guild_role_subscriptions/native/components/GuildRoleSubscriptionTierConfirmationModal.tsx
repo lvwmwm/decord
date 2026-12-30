@@ -1,21 +1,21 @@
-// Module ID: 21367
-// Function ID: 21368
+// Module ID: 21393
+// Function ID: 21394
 // Name: GuildRoleSubscriptionTierConfirmationModal
-// Dependencies: [5, 32, 19, 17, 21335, 21, 5398, 575, 21336, 21346, 21338, 1114, 7114, 6122, 5926, 21368, 2]
+// Dependencies: [5, 32, 19, 17, 21361, 21, 5398, 575, 21362, 21372, 21364, 1114, 7114, 6122, 5926, 21394, 2]
 // Exports: default
 
-// Module 21367 (GuildRoleSubscriptionTierConfirmationModal)
+// Module 21393 (GuildRoleSubscriptionTierConfirmationModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import FormStylesDefault from "FormStyles" /* 21336 */;
-import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 21338 */;
-import EditStateContextProvider from "EditStateContextProvider" /* 21346 */;
+import FormStylesDefault from "FormStyles" /* 21362 */;
+import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 21364 */;
+import EditStateContextProvider from "EditStateContextProvider" /* 21372 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 21335 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 21361 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -162,6 +162,6 @@ export default function GuildRoleSubscriptionTierConfirmationModal(onDone) {
     items2[1] = React4(View, obj7);
     flag = tmp14(tmp17, obj3);
   }
-  items4 = [flag, metroImportAll(tmp6(21368).GuildRoleSubscriptionListingPreview, { guildId, listingId: editStateId })];
+  items4 = [flag, metroImportAll(tmp6(21394).GuildRoleSubscriptionListingPreview, { guildId, listingId: editStateId })];
   return React4(tmp15, obj2);
 };

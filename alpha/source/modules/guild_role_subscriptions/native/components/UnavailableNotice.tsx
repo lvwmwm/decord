@@ -1,14 +1,14 @@
-// Module ID: 19481
-// Function ID: 19482
+// Module ID: 19536
+// Function ID: 19537
 // Name: UnavailableNotice
-// Dependencies: [19, 17, 21, 5398, 575, 19026, 5926, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 19079, 5926, 2]
 // Exports: default
 
-// Module 19481 (UnavailableNotice)
+// Module 19536 (UnavailableNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import PremiumRoleUnavailableImage from "PremiumRoleUnavailableImage" /* 19026 */;
+import PremiumRoleUnavailableImage from "PremiumRoleUnavailableImage" /* 19079 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

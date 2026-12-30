@@ -1,19 +1,19 @@
-// Module ID: 17994
-// Function ID: 17995
+// Module ID: 18053
+// Function ID: 18054
 // Name: DisplayNameStylesEffectPickerSheet
-// Dependencies: [32, 19, 17, 1401, 21, 5398, 575, 8912, 17989, 5837, 5835, 7819, 17992, 1114, 3491, 5940, 5925, 10673, 10670, 10671, 2]
+// Dependencies: [32, 19, 17, 1401, 21, 5398, 575, 8909, 18048, 5837, 5835, 7819, 18051, 1114, 3491, 5940, 5925, 10671, 10668, 10669, 2]
 // Exports: default
 
-// Module 17994 (DisplayNameStylesEffectPickerSheet)
+// Module 18053 (DisplayNameStylesEffectPickerSheet)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1401 */;
 import _modDef3491 from "module_3491" /* 3491 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import HapticUtils from "HapticUtils" /* 5837 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10670 */;
-import types from "types" /* 10671 */;
-import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10673 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10668 */;
+import types from "types" /* 10669 */;
+import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10671 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -113,9 +113,9 @@ export default function DisplayNameStylesEffectPickerSheet(userId) {
   let closure_7;
   let tmp = closure_10();
   let tmp3 = dependencyMap;
-  let obj = userId(8912);
+  let obj = userId(8909);
   const bottomSheetRef = obj.useBottomSheetRef().bottomSheetRef;
-  let obj2 = userId(17989);
+  let obj2 = userId(18048);
   const displayNameStylesNewEffects = obj2.useDisplayNameStylesNewEffects(closure_7);
   ({ dotEffectIds: c2, dismissEffectDot: c3 } = displayNameStylesNewEffects);
   [first, closure_5] = first.useState(selectedEffectId);
@@ -130,7 +130,7 @@ export default function DisplayNameStylesEffectPickerSheet(userId) {
     const obj3 = { ref: bottomSheetRef, header: closure_8(tmp12, obj4), children: closure_8(closure_5, obj6) };
     const BottomSheet = tmp2(7819).BottomSheet;
     obj4 = { title: intl.string(onSelectEffect(3491).RVtMxT), trailing: closure_8(Button, obj5) };
-    tmp12 = onSelectEffect(17992);
+    tmp12 = onSelectEffect(18051);
     intl = tmp2(1114).intl;
     obj5 = { text: intl2.string(userId(1114).t.XqMe3N), onPress: tmp8, variant: "primary", size: "sm" };
     Button = tmp2(5940).Button;

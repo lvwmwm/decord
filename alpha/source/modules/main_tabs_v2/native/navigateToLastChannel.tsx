@@ -1,13 +1,13 @@
-// Module ID: 12788
-// Function ID: 12789
+// Module ID: 12806
+// Function ID: 12807
 // Name: navigateToLastChannel
-// Dependencies: [5543, 12789, 5966, 2]
+// Dependencies: [5543, 12807, 5966, 2]
 // Exports: default
 
-// Module 12788 (navigateToLastChannel)
+// Module 12806 (navigateToLastChannel)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import transitionToChannel2 from "transitionToChannel" /* 5966 */;
-import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12789 */;
+import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12807 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/navigateToLastChannel.tsx");

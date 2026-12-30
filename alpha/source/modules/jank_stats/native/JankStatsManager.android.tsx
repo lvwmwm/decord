@@ -1,12 +1,12 @@
-// Module ID: 20825
-// Function ID: 20826
+// Module ID: 20851
+// Function ID: 20852
 // Name: JankStatsManager
-// Dependencies: [1071, 7786, 20826, 1259, 9956, 2]
+// Dependencies: [1071, 7786, 20852, 1259, 9954, 2]
 
-// Module 20825 (JankStatsManager)
+// Module 20851 (JankStatsManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9956 */;
-import react_nativeDefault from "react-native" /* 20826 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9954 */;
+import react_nativeDefault from "react-native" /* 20852 */;
 import Constants from "Constants" /* 1071 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;

@@ -1,9 +1,9 @@
-// Module ID: 15064
-// Function ID: 15065
+// Module ID: 15084
+// Function ID: 15085
 // Name: KeybindRouterStore
 // Dependencies: [1071, 5557, 5570, 1261, 1266, 2]
 
-// Module 15064 (KeybindRouterStore)
+// Module 15084 (KeybindRouterStore)
 import matchPathCompat from "matchPathCompat" /* 5557 */;
 import Constants from "Constants" /* 1071 */;
 import module_1261 from "module_1261" /* 1261 */;
@@ -35,11 +35,11 @@ function getMatchData(pathname) {
   const tmp4 = constants;
   if (null != matchPathResult) {
     ({ guildId, channelId } = matchPathResult.params);
-    let tmp10 = null;
+    let tmp9 = null;
     if (guildId !== _false) {
-      tmp10 = guildId;
+      tmp9 = guildId;
     }
-    const obj2 = { guildId: tmp10, channelId };
+    const obj2 = { guildId: tmp9, channelId };
     if (channelId == null) {
       channelId = null;
     }

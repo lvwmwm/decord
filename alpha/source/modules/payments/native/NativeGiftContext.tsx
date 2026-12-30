@@ -1,10 +1,10 @@
-// Module ID: 10681
-// Function ID: 10682
+// Module ID: 10679
+// Function ID: 10680
 // Name: NativeGiftContext
-// Dependencies: [5, 32, 19, 9098, 9831, 10682, 1392, 1071, 6206, 1394, 1082, 21, 3, 6200, 10683, 6201, 5214, 10684, 1114, 10685, 2183, 8796, 10686, 10696, 504, 10697, 9103, 8983, 5834, 1259, 7862, 10700, 572, 1383, 10493, 10695, 2]
+// Dependencies: [5, 32, 19, 9095, 9829, 10680, 1392, 1071, 6206, 1394, 1082, 21, 3, 6200, 10681, 6201, 5214, 10682, 1114, 10683, 2183, 8793, 10684, 10694, 504, 10695, 9100, 8980, 5834, 1259, 7862, 10698, 572, 1383, 10491, 10693, 2]
 // Exports: NativeGiftContextProvider
 
-// Module 10681 (NativeGiftContext)
+// Module 10679 (NativeGiftContext)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -16,14 +16,14 @@ import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 
 import ContextUtilsDefault from "ContextUtils" /* 6200 */;
 import Constants3 from "Constants" /* 6206 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10493 */;
-import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10700 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10491 */;
+import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10698 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9098 */;
-import PromotionsStore from "PromotionsStore" /* 9831 */;
-import GiftCodeRecord from "GiftCodeRecord" /* 10682 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;
+import PromotionsStore from "PromotionsStore" /* 9829 */;
+import GiftCodeRecord from "GiftCodeRecord" /* 10680 */;
 import UserStore from "UserStore" /* 1392 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;

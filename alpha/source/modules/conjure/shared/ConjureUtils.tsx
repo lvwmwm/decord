@@ -23,12 +23,12 @@ let ChannelTypes;
 let c3;
 let c9;
 let closure_4;
-const f95635 = (guildId) => {
+const f95795 = (guildId) => {
   const obj = ConjureGuildExperiment;
   const obj2 = { guildId: guildId.id, location: _location };
   return obj.isConjureGuildEnabled(obj2);
 };
-const f95636 = (id, id2) => {
+const f95796 = (id, id2) => {
   let num = -1;
   if (id.id >= id2.id) {
     let num2 = 0;
@@ -161,8 +161,8 @@ export function isConjureGuildEligible(guildId, location) {
 }
 export function eligibleConjureGuilds(arr, arg1) {
   let closure_0 = arg1;
-  const found = arr.filter(f95635);
-  return found.sort(f95636);
+  const found = arr.filter(f95795);
+  return found.sort(f95796);
 }
 export function hasEligibleConjureGuild(guildsArray, useIsOwnedConjureApplication) {
   const _location = useIsOwnedConjureApplication;
@@ -190,9 +190,9 @@ export function resolveConjureWorkspaceGuildId(ConjureChatStore) {
   }
   const guildsArray = GuildStore.getGuildsArray();
   _require = ConjureChatStore;
-  const found = guildsArray.filter(f95635);
+  const found = guildsArray.filter(f95795);
   id = undefined;
-  const first = found.sort(f95636)[0];
+  const first = found.sort(f95796)[0];
   if (first != null) {
     id = first.id;
   }
@@ -261,6 +261,7 @@ export function isConjureChannelCandidate(channel, ActivitySounds) {
   return result;
 }
 export function useIsConjureChannelCandidate(channel, AppChannel) {
+  let tmp8;
   const obj = useAppChannelApplication;
   const appChannelApplication = obj.useAppChannelApplication(channel);
   let guild_id;
@@ -275,16 +276,28 @@ export function useIsConjureChannelCandidate(channel, AppChannel) {
   if (channel != null) {
     type = channel.type;
   }
-  let tmp6 = type === ChannelTypes.GUILD_APP;
-  if (tmp6) {
+  if (type === ChannelTypes.DM) {
     let conjureProjectId;
     if (appChannelApplication != null) {
       conjureProjectId = appChannelApplication.conjureProjectId;
     }
-    tmp6 = null != conjureProjectId;
+    tmp8 = null != conjureProjectId;
+  } else {
+    let type1;
+    if (channel != null) {
+      type1 = channel.type;
+    }
+    tmp8 = type1 === tmp6.GUILD_APP;
+    if (tmp8) {
+      let conjureProjectId1;
+      if (appChannelApplication != null) {
+        conjureProjectId1 = appChannelApplication.conjureProjectId;
+      }
+      tmp8 = null != conjureProjectId1;
+    }
+    if (tmp8) {
+      tmp8 = isConjureGuildEnabled;
+    }
   }
-  if (tmp6) {
-    tmp6 = isConjureGuildEnabled;
-  }
-  return tmp6;
+  return tmp8;
 }

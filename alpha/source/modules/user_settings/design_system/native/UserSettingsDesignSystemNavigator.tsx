@@ -1,10 +1,10 @@
-// Module ID: 18488
-// Function ID: 18489
+// Module ID: 18543
+// Function ID: 18544
 // Name: UserSettingsDesignSystemNavigator
-// Dependencies: [32, 19, 17, 21, 5398, 575, 8220, 5926, 8218, 7114, 7023, 7058, 12871, 16055, 6258, 5940, 7535, 7051, 5974, 18489, 8096, 5925, 7112, 7115, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 8217, 5926, 8215, 7114, 7023, 7058, 12889, 16123, 6258, 5940, 7535, 7051, 5974, 18544, 8093, 5925, 7112, 7115, 2]
 // Exports: default
 
-// Module 18488 (UserSettingsDesignSystemNavigator)
+// Module 18543 (UserSettingsDesignSystemNavigator)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
@@ -15,10 +15,10 @@ import NavigatorHeader2 from "NavigatorHeader" /* 7051 */;
 import _mod7058 from "module_7058" /* 7058 */;
 import TableRowGroup2 from "TableRowGroup" /* 7114 */;
 import Navigator from "Navigator" /* 7535 */;
-import ModalScreen2 from "ModalScreen" /* 8218 */;
-import ModalContent2 from "ModalContent" /* 8220 */;
-import ModalFooter2 from "ModalFooter" /* 12871 */;
-import ModalDisclaimer from "ModalDisclaimer" /* 16055 */;
+import ModalScreen2 from "ModalScreen" /* 8215 */;
+import ModalContent2 from "ModalContent" /* 8217 */;
+import ModalFooter2 from "ModalFooter" /* 12889 */;
+import ModalDisclaimer from "ModalDisclaimer" /* 16123 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -58,7 +58,7 @@ function HomeScreen(navigation) {
   let obj = { children: closure_7(DemoScreen, obj2) };
   obj2 = { title: "Header variants", description: "Each row opens a screen with a different header setup.", children: closure_7(closure_6, obj3) };
   obj3 = { style: closure_9().fullWidth, children: closure_7(TableRowGroup, obj4) };
-  const ModalScreen = navigation(8218).ModalScreen;
+  const ModalScreen = navigation(8215).ModalScreen;
   obj4 = {
     hasIcons: false,
     children: items.map((screen) => {

@@ -1,10 +1,10 @@
-// Module ID: 15886
-// Function ID: 15887
+// Module ID: 15963
+// Function ID: 15964
 // Name: ShareEmbed
 // Dependencies: [19, 17, 21, 5398, 575, 6868, 6122, 5926, 2]
 // Exports: default
 
-// Module 15886 (ShareEmbed)
+// Module 15963 (ShareEmbed)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;

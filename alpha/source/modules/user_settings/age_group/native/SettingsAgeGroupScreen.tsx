@@ -1,10 +1,10 @@
-// Module ID: 17290
-// Function ID: 17291
+// Module ID: 17351
+// Function ID: 17352
 // Name: SettingsAgeGroupScreen
-// Dependencies: [19, 17, 8661, 1071, 21, 5398, 575, 8210, 2198, 5926, 1114, 3719, 17248, 12393, 17291, 17252, 2]
+// Dependencies: [19, 17, 8658, 1071, 21, 5398, 575, 8207, 2198, 5926, 1114, 3719, 17309, 12411, 17352, 17313, 2]
 // Exports: default
 
-// Module 17290 (SettingsAgeGroupScreen)
+// Module 17351 (SettingsAgeGroupScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,10 +12,10 @@ import intl3 from "intl" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import _modDef3719 from "module_3719" /* 3719 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8210 */;
-import SettingsConstants from "SettingsConstants" /* 8661 */;
-import SettingBuilders from "SettingBuilders" /* 12393 */;
-import SettingLayoutDefault from "SettingLayout" /* 17252 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8207 */;
+import SettingsConstants from "SettingsConstants" /* 8658 */;
+import SettingBuilders from "SettingBuilders" /* 12411 */;
+import SettingLayoutDefault from "SettingLayout" /* 17313 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -25,7 +25,7 @@ let metroImportAll;
 let metroImportDefault;
 let obj2;
 let tmp;
-const AgeNoticeAgeGroupHeader2 = tmp(17291);
+const AgeNoticeAgeGroupHeader2 = tmp(17352);
 function SettingsAgeGroupHeader() {
   let constants;
   let intl;
@@ -60,7 +60,7 @@ const result = size.fileFinishedImporting("modules/user_settings/age_group/nativ
 
 export default function SettingsAgeGroupScreen() {
   let isAgeNoticeSettingsEnabled;
-  let obj = isAgeNoticeSettingsEnabled(17248);
+  let obj = isAgeNoticeSettingsEnabled(17309);
   isAgeNoticeSettingsEnabled = obj.useIsAgeNoticeSettingsEnabled();
   let items = [isAgeNoticeSettingsEnabled];
   const node = react.useMemo(() => {

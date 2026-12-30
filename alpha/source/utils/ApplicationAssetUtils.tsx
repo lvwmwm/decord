@@ -1,16 +1,16 @@
-// Module ID: 7971
-// Function ID: 7972
+// Module ID: 7973
+// Function ID: 7974
 // Name: ApplicationAssetUtils
-// Dependencies: [32, 5, 7972, 1071, 38, 3, 1289, 572, 1453, 2]
+// Dependencies: [32, 5, 7974, 1071, 38, 3, 1289, 572, 1453, 2]
 // Exports: getAssetFromImageURL, getAssetIds, getAssetImage
 
-// Module 7971 (ApplicationAssetUtils)
+// Module 7973 (ApplicationAssetUtils)
 import _modDef38 from "module_38" /* 38 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1453 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationAssetsStore from "ApplicationAssetsStore" /* 7972 */;
+import ApplicationAssetsStore from "ApplicationAssetsStore" /* 7974 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -20,7 +20,7 @@ let PlatformTypes;
 let metroRequire;
 let tmp;
 const LoggerDefault = tmp(3);
-const f95910 = (item) => {
+const f96076 = (item) => {
   let startsWithResult;
   if (item != null) {
     startsWithResult = item.startsWith("http:");
@@ -183,7 +183,7 @@ obj = function _resolveExternalAssets() {
 };
 function updateUrlAssetIds(arr, arg1) {
   let num = 0;
-  if (arr.filter(f95910).length > 0) {
+  if (arr.filter(f96076).length > 0) {
     let num3 = 0;
     let num4 = 0;
     num = 0;
@@ -522,7 +522,7 @@ export { fetchAssetIds };
 export function getAssetIds(id, arr) {
   const items = [];
   let num = 0;
-  if (arr.filter(f95910).length > 0) {
+  if (arr.filter(f96076).length > 0) {
     let num3 = 0;
     let num4 = 0;
     num = 0;

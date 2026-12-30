@@ -1,14 +1,14 @@
-// Module ID: 14831
-// Function ID: 14832
+// Module ID: 14850
+// Function ID: 14851
 // Name: useEmbeddedAppCSP
-// Dependencies: [5, 8010, 504, 8012, 8011, 5584, 2]
+// Dependencies: [5, 8019, 504, 8021, 8020, 5584, 2]
 // Exports: default
 
-// Module 14831 (useEmbeddedAppCSP)
-import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 8011 */;
-import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 8012 */;
+// Module 14850 (useEmbeddedAppCSP)
+import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 8020 */;
+import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 8021 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 8010 */;
+import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 8019 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 

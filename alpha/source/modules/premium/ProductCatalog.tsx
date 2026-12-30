@@ -1,10 +1,10 @@
-// Module ID: 12727
-// Function ID: 12728
+// Module ID: 12745
+// Function ID: 12746
 // Name: ProductCatalog
 // Dependencies: [1393, 1394, 3, 1405, 1398, 2]
 // Exports: canUserUse
 
-// Module 12727 (ProductCatalog)
+// Module 12745 (ProductCatalog)
 import LoggerDefault from "Logger" /* 3 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import PerksStateUtils from "PerksStateUtils" /* 1398 */;

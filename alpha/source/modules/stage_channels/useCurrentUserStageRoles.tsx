@@ -1,10 +1,10 @@
-// Module ID: 14857
-// Function ID: 14858
+// Module ID: 14877
+// Function ID: 14878
 // Name: useCurrentUserStageRoles
 // Dependencies: [502, 6248, 504, 2]
 // Exports: default
 
-// Module 14857 (useCurrentUserStageRoles)
+// Module 14877 (useCurrentUserStageRoles)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import StageChannelRoleStore from "StageChannelRoleStore" /* 6248 */;
 import size from "module_2" /* 2 */;

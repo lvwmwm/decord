@@ -1,17 +1,17 @@
-// Module ID: 19186
-// Function ID: 19187
+// Module ID: 19241
+// Function ID: 19242
 // Name: GuildsBarCreateJoinButton
-// Dependencies: [5, 19, 17, 5768, 1071, 1394, 21, 5398, 11646, 2128, 14229, 7892, 10194, 7862, 19129, 504, 19144, 15776, 1114, 19187, 12510, 575, 2]
+// Dependencies: [5, 19, 17, 5768, 1071, 1394, 21, 5398, 11664, 2128, 14247, 7892, 10192, 7862, 19182, 504, 19197, 15853, 1114, 19242, 12528, 575, 2]
 
-// Module 19186 (GuildsBarCreateJoinButton)
+// Module 19241 (GuildsBarCreateJoinButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
-import CirclePlusIcon2 from "CirclePlusIcon" /* 12510 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 19129 */;
+import CirclePlusIcon2 from "CirclePlusIcon" /* 12528 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 19182 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
@@ -156,7 +156,7 @@ const memoResult = react.memo(function GuildsBarCreateJoinButton() {
     };
     return obj;
   }, []);
-  obj4 = { selected: stateFromStores, circle: false, unread: false, styles: guildsBarAnimatedWrapperStyles, overState: "y", config: memo, label: intl.string(intl2.t.l5WIbf), expandedChildren: false, children: jsx(CirclePlusIcon, obj5) };
+  obj4 = { selected: stateFromStores, circle: false, unread: false, styles: guildsBarAnimatedWrapperStyles, overState: "y", config: memo, label: intl.string(intl2.t.l5WIbf), expandedChildren: "\u{1F642}", children: jsx(CirclePlusIcon, obj5) };
   tmp7 = GuildsBarAnimatedItemWrapperDefault;
   intl = intl2.intl;
   CirclePlusIcon = CirclePlusIcon2.CirclePlusIcon;

@@ -1,10 +1,10 @@
-// Module ID: 8742
-// Function ID: 8743
+// Module ID: 8739
+// Function ID: 8740
 // Name: PollTextUtils
 // Dependencies: [6890, 7017, 2]
 // Exports: getPollPlainText
 
-// Module 8742 (PollTextUtils)
+// Module 8739 (PollTextUtils)
 import MarkupUtilsDefault from "MarkupUtils" /* 6890 */;
 import markup_MarkupParser from "markup/MarkupParser" /* 7017 */;
 import size from "module_2" /* 2 */;

@@ -1,12 +1,12 @@
-// Module ID: 12464
-// Function ID: 12465
+// Module ID: 12482
+// Function ID: 12483
 // Name: handleMessagesTapImage
-// Dependencies: [5340, 1392, 9115, 12462, 12465, 9112, 6114, 6347, 6023, 6921, 12466, 12467, 9106, 2]
+// Dependencies: [5340, 1392, 9112, 12480, 12483, 9109, 6114, 6347, 6023, 6921, 12484, 12485, 9103, 2]
 // Exports: handleMessagesTapImage
 
-// Module 12464 (handleMessagesTapImage)
+// Module 12482 (handleMessagesTapImage)
 import LinkingDefault from "Linking" /* 6114 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 9112 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 9109 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
@@ -117,20 +117,20 @@ export function handleMessagesTapImage(tapImageData) {
           const tmp19Result6 = tmp19(6921);
           channelIcon = tmp19Result6.getChannelIcon(messageChannel);
         }
-        const tmp19Result7 = tmp19(9112);
+        const tmp19Result7 = tmp19(9109);
         let flattenSourceResult = tmp19Result7.flattenSource(found1[_require]);
         let noCarousel;
         if (flattenSourceResult != null) {
           noCarousel = flattenSourceResult.noCarousel;
         }
         if (true !== noCarousel) {
-          const tmp19Result8 = tmp19(12466);
+          const tmp19Result8 = tmp19(12484);
           if (tmp19Result8.getIsMediaViewerChannelMediaEnabled("handleMessagesTapImage")) {
-            const tmp19Result9 = tmp19(12467);
+            const tmp19Result9 = tmp19(12485);
             const result1 = tmp19Result9.openChannelMediaModal(obj4, message, messageChannel);
           }
         }
-        const tmp19Result10 = tmp19(9106);
+        const tmp19Result10 = tmp19(9103);
         tmp19Result10.openMediaModal(obj4);
       }
     }
@@ -200,13 +200,13 @@ export function handleMessagesTapImage(tapImageData) {
         if (flattenSourceResult1.noCarousel) {
           const items1 = [result4[num2]];
           _require = 0;
-          const tmp14Result = tmp14(9112);
+          const tmp14Result = tmp14(9109);
           tmp14Result.setMediaSourcePortal(items1[0], portal);
           found1 = items1;
           tmp19 = tmp14;
         } else {
           _require = num2;
-          const tmp14Result2 = tmp14(9112);
+          const tmp14Result2 = tmp14(9109);
           tmp14Result2.setMediaSourcePortal(result4[num2], portal);
           found1 = result4.filter((item, index) => {
             const obj = MediaSourceUtil;

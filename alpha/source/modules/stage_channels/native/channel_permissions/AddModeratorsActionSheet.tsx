@@ -1,14 +1,14 @@
-// Module ID: 20201
-// Function ID: 20202
+// Module ID: 20226
+// Function ID: 20227
 // Name: AddModeratorsActionSheet
-// Dependencies: [5, 32, 19, 17, 5262, 8189, 21, 5398, 575, 504, 6023, 6244, 2126, 9403, 6116, 5835, 7819, 7818, 1114, 5940, 9445, 5257, 2]
+// Dependencies: [5, 32, 19, 17, 5262, 8186, 21, 5398, 575, 504, 6023, 6244, 2126, 9401, 6116, 5835, 7819, 7818, 1114, 5940, 9443, 5257, 2]
 // Exports: default
 
-// Module 20201 (AddModeratorsActionSheet)
+// Module 20226 (AddModeratorsActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8189 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8186 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

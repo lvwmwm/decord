@@ -1,10 +1,10 @@
-// Module ID: 13941
-// Function ID: 13942
+// Module ID: 13959
+// Function ID: 13960
 // Name: VoicePanelDockSlotStore
-// Dependencies: [19, 5595, 560, 12144, 504, 2]
+// Dependencies: [19, 5595, 560, 12162, 504, 2]
 // Exports: useShareVoicePanelDockState, useVoicePanelDockState
 
-// Module 13941 (VoicePanelDockSlotStore)
+// Module 13959 (VoicePanelDockSlotStore)
 import react_mod from "react" /* 19 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import module_560 from "module_560" /* 560 */;

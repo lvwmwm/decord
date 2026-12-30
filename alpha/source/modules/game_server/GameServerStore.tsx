@@ -1,18 +1,18 @@
-// Module ID: 8697
-// Function ID: 8698
+// Module ID: 8694
+// Function ID: 8695
 // Name: GameServerStore
-// Dependencies: [8698, 8699, 504, 572, 2]
+// Dependencies: [8695, 8696, 504, 572, 2]
 
-// Module 8697 (GameServerStore)
+// Module 8694 (GameServerStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getPowerupEntitlementPriceDefault from "getPowerupEntitlementPrice" /* 8698 */;
-import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 8699 */;
+import getPowerupEntitlementPriceDefault from "getPowerupEntitlementPrice" /* 8695 */;
+import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 8696 */;
 import size from "module_2" /* 2 */;
 
 let sku;
 
-const f97535 = (acc, item) => {
+const f97663 = (acc, item) => {
   let num = getPowerupEntitlementPriceDefault(item);
   if (num == null) {
     num = 0;
@@ -234,7 +234,7 @@ obj = {
     ({ guildId, unlockedGameServers } = arg0);
     const values = Object.values(unlockedGameServers);
     obj = {};
-    const reduced = values.reduce(f97535, 0);
+    const reduced = values.reduce(f97663, 0);
     const merged = Object.assign(obj2);
     if (null == obj2[guildId]) {
       obj2 = { catalog: {}, instances: {}, instructions: {}, entitlements: {} };
@@ -291,7 +291,7 @@ obj = {
     });
     const values = Object.values(tmp2.entitlements);
     obj2 = {};
-    const reduced = values.reduce(f97535, 0);
+    const reduced = values.reduce(f97663, 0);
     const merged = Object.assign(obj2);
     const obj3 = { appliedBoosts: reduced };
     const merged1 = Object.assign(tmp2);
@@ -312,7 +312,7 @@ obj = {
     });
     const values = Object.values(tmp2.entitlements);
     obj2 = {};
-    const reduced = values.reduce(f97535, 0);
+    const reduced = values.reduce(f97663, 0);
     const merged = Object.assign(obj2);
     const obj3 = { appliedBoosts: reduced };
     const merged1 = Object.assign(tmp2);

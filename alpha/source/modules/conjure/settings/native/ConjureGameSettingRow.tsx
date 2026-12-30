@@ -1,15 +1,15 @@
-// Module ID: 11195
-// Function ID: 11196
+// Module ID: 11214
+// Function ID: 11215
 // Name: ConjureGameSettingRow
-// Dependencies: [19, 17, 21, 5398, 575, 11196, 11252, 5926, 1114, 4499, 7114, 7023, 5835, 11253, 7022, 11175, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 11215, 11271, 5926, 1114, 4499, 7114, 7023, 5835, 11272, 7022, 11195, 2]
 // Exports: default
 
-// Module 11195 (ConjureGameSettingRow)
+// Module 11214 (ConjureGameSettingRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
-import ConjureGamePickerSheetDefault from "ConjureGamePickerSheet" /* 11253 */;
+import ConjureGamePickerSheetDefault from "ConjureGamePickerSheet" /* 11272 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -44,14 +44,14 @@ export default function ConjureGameSettingRow(def) {
   }
   ({ value, pickingEmpty, disabled, onChange: importDefault, onPickingEmptyChange: dependencyMap } = def);
   let tmp = closure_6();
-  let obj = def(11196);
+  let obj = def(11215);
   let closure_3 = obj.useConjureGameNameLookup();
   let items = value;
   if (!Array.isArray(value)) {
     items = [];
   }
   const isArray = Array.isArray(value) && 0 === value.length && !pickingEmpty;
-  const tmp5 = def.key === def(11252).CONJURE_OVERLAY_GAMES_SETTING_KEY;
+  const tmp5 = def.key === def(11271).CONJURE_OVERLAY_GAMES_SETTING_KEY;
   const mapped = items.map((item) => {
     let tmp = closure_3(item);
     if (tmp == null) {
@@ -137,7 +137,7 @@ export default function ConjureGameSettingRow(def) {
     tmp12Result = null;
     if (null != hint) {
       const obj8 = { text: hint, variant: "body-xs/normal", color: "text-muted", shortLinks };
-      tmp12Result = tmp12(tmp17(11175), obj8);
+      tmp12Result = tmp12(tmp17(11195), obj8);
     }
   }
   items1[2] = tmp12Result;

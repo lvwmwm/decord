@@ -1,8 +1,8 @@
-// Module ID: 13397
-// Function ID: 13398
+// Module ID: 13415
+// Function ID: 13416
 // Dependencies: [2]
 
-// Module 13397
+// Module 13415
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_wearable_07_pixelWrench.webp.js");

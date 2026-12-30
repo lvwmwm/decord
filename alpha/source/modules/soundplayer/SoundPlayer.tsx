@@ -1,19 +1,19 @@
-// Module ID: 20323
-// Function ID: 20324
+// Module ID: 20348
+// Function ID: 20349
 // Name: SoundPlayer
-// Dependencies: [19, 5249, 2174, 12157, 5552, 5579, 5589, 5982, 5253, 5987, 502, 5250, 5262, 2140, 11365, 5595, 5302, 6247, 5591, 5596, 1071, 5580, 21, 504, 11390, 19017, 6016, 5988, 20324, 5320, 1258, 5588, 8003, 7906, 16081, 2]
+// Dependencies: [19, 5249, 2174, 12175, 5552, 5579, 5589, 5982, 5253, 5987, 502, 5250, 5262, 2140, 11384, 5595, 5302, 6247, 5591, 5596, 1071, 5580, 21, 504, 11408, 19070, 6016, 5988, 20349, 5320, 1258, 5588, 8009, 7906, 16145, 2]
 // Exports: default
 
-// Module 20323 (SoundPlayer)
+// Module 20348 (SoundPlayer)
 import EmbeddedActivitiesStore2 from "EmbeddedActivitiesStore" /* 5249 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
-import SoundUtils from "SoundUtils" /* 11390 */;
-import VoiceConnectFeedbackExperimentDefault from "VoiceConnectFeedbackExperiment" /* 19017 */;
-import _modDef20324 from "module_20324" /* 20324 */;
+import SoundUtils from "SoundUtils" /* 11408 */;
+import VoiceConnectFeedbackExperimentDefault from "VoiceConnectFeedbackExperiment" /* 19070 */;
+import _modDef20349 from "module_20349" /* 20349 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12157 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12175 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import GameConsoleStore from "GameConsoleStore" /* 5589 */;
@@ -23,7 +23,7 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 11365 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 11384 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import SpeakingStore from "SpeakingStore" /* 6247 */;
@@ -46,11 +46,11 @@ let closure_31;
 function MuteDeafen() {
   let voiceChannelId;
   const items = [MediaEngineStore, SelectedChannelStore];
-  const f123751 = () => {
+  const f124075 = () => {
     const obj = { inVoiceChannel: null != voiceChannelId.getVoiceChannelId(), selfMute: MediaEngineStore.isSelfMute(), selfDeaf: MediaEngineStore.isSelfDeaf(), audioPermissionReady: MediaEngineStore.isNativeAudioPermissionReady(), shouldSkipMuteUnmuteSound: MediaEngineStore.shouldSkipMuteUnmuteSound() };
     return obj;
   };
-  const f123752 = (selfDeaf, arg1) => {
+  const f124076 = (selfDeaf, arg1) => {
     let inVoiceChannel;
     let selfMute;
     ({ inVoiceChannel, selfMute, selfDeaf } = arg1);
@@ -82,9 +82,9 @@ function MuteDeafen() {
   const effect = react.useEffect(() => {
     let batchedStoreListener;
     let closure_0 = batchedStoreListener();
-    batchedStoreListener = new items(f123772[23]).BatchedStoreListener(closure_0, () => {
-      const tmp = f123771();
-      const tmp2 = f123772(closure_0, tmp);
+    batchedStoreListener = new items(f124096[23]).BatchedStoreListener(closure_0, () => {
+      const tmp = f124095();
+      const tmp2 = f124096(closure_0, tmp);
       const isSoundDisabledResult = null == tmp2 || NotificationSettingsStore.isSoundDisabled(tmp2);
       if (!isSoundDisabledResult) {
         const obj = SoundUtils;
@@ -100,11 +100,11 @@ function MuteDeafen() {
 function Camera() {
   let voiceChannelId;
   const items = [MediaEngineStore, SelectedChannelStore];
-  const f123753 = () => {
+  const f124077 = () => {
     const obj = { videoEnabled: videoEnabled.isVideoEnabled(), inVoiceChannel: null != voiceChannelId.getVoiceChannelId() };
     return obj;
   };
-  const f123754 = (videoEnabled, videoEnabled2) => {
+  const f124078 = (videoEnabled, videoEnabled2) => {
     videoEnabled = videoEnabled2.videoEnabled;
     if (videoEnabled.videoEnabled !== videoEnabled) {
       if (videoEnabled.inVoiceChannel) {
@@ -121,9 +121,9 @@ function Camera() {
   const effect = react.useEffect(() => {
     let batchedStoreListener;
     let closure_0 = batchedStoreListener();
-    batchedStoreListener = new items(f123772[23]).BatchedStoreListener(closure_0, () => {
-      const tmp = f123771();
-      const tmp2 = f123772(closure_0, tmp);
+    batchedStoreListener = new items(f124096[23]).BatchedStoreListener(closure_0, () => {
+      const tmp = f124095();
+      const tmp2 = f124096(closure_0, tmp);
       const isSoundDisabledResult = null == tmp2 || NotificationSettingsStore.isSoundDisabled(tmp2);
       if (!isSoundDisabledResult) {
         const obj = SoundUtils;
@@ -140,7 +140,7 @@ function RTCConnect() {
   let constants;
   let voiceChannelId;
   const items = [ChannelStore, RTCConnectionStore, SelectedChannelStore, GameConsoleStore];
-  const f123755 = () => {
+  const f124079 = () => {
     channel = channel.getChannel(voiceChannelId.getVoiceChannelId());
     let type;
     if (channel != null) {
@@ -155,7 +155,7 @@ function RTCConnect() {
     const obj = { channelType: type, guildId, connected: state === constants.RTC_CONNECTED, connectHasStarted: !wasEverRtcConnected && state !== constants.DISCONNECTED || state === constants.RTC_CONNECTED, awaitingRemote: null != GameConsoleStore.getAwaitingRemoteSessionInfo(), connectedRemote: null != GameConsoleStore.getRemoteSessionId() };
     return obj;
   };
-  const f123756 = (connectedRemote, arg1) => {
+  const f124080 = (connectedRemote, arg1) => {
     let awaitingRemote;
     let channelType;
     let channelType2;
@@ -188,7 +188,7 @@ function RTCConnect() {
     if (tmp) {
       return "user_join";
     } else {
-      const obj = f123755(f123756[25]);
+      const obj = f124079(f124080[25]);
       if (obj.getConfig({ location: "RTCConnect" }).rtcConnectionJoinSounds) {
         tmp2 = tmp3;
       }
@@ -200,9 +200,9 @@ function RTCConnect() {
   const effect = react.useEffect(() => {
     let batchedStoreListener;
     let closure_0 = batchedStoreListener();
-    batchedStoreListener = new items(f123772[23]).BatchedStoreListener(closure_0, () => {
-      const tmp = f123771();
-      const tmp2 = f123772(closure_0, tmp);
+    batchedStoreListener = new items(f124096[23]).BatchedStoreListener(closure_0, () => {
+      const tmp = f124095();
+      const tmp2 = f124096(closure_0, tmp);
       const isSoundDisabledResult = null == tmp2 || NotificationSettingsStore.isSoundDisabled(tmp2);
       if (!isSoundDisabledResult) {
         const obj = SoundUtils;
@@ -219,8 +219,8 @@ function Speaking() {
   let constants;
   let currentUserPTTActive;
   const items = [SpeakingStore];
-  const f123757 = () => currentUserPTTActive.isCurrentUserPTTActive();
-  const f123758 = (arg0, arg1) => {
+  const f124081 = () => currentUserPTTActive.isCurrentUserPTTActive();
+  const f124082 = (arg0, arg1) => {
     if (arg0 !== arg1) {
       const isSelfMuteResult = MediaEngineStore.isSelfMute();
       if (MediaEngineStore.getMode() === constants.PUSH_TO_TALK) {
@@ -237,9 +237,9 @@ function Speaking() {
   const effect = react.useEffect(() => {
     let batchedStoreListener;
     let closure_0 = batchedStoreListener();
-    batchedStoreListener = new items(f123772[23]).BatchedStoreListener(closure_0, () => {
-      const tmp = f123771();
-      const tmp2 = f123772(closure_0, tmp);
+    batchedStoreListener = new items(f124096[23]).BatchedStoreListener(closure_0, () => {
+      const tmp = f124095();
+      const tmp2 = f124096(closure_0, tmp);
       const isSoundDisabledResult = null == tmp2 || NotificationSettingsStore.isSoundDisabled(tmp2);
       if (!isSoundDisabledResult) {
         const obj = SoundUtils;
@@ -255,8 +255,8 @@ function Speaking() {
 function SelfMutedTemporarily() {
   let constants;
   const items = [MediaEngineStore, NotificationSettingsStore];
-  const f123759 = () => MediaEngineStore.isSelfMutedTemporarily();
-  const f123760 = (arg0, arg1) => {
+  const f124083 = () => MediaEngineStore.isSelfMutedTemporarily();
+  const f124084 = (arg0, arg1) => {
     if (arg0 !== arg1) {
       const isSelfMuteResult = MediaEngineStore.isSelfMute();
       if (MediaEngineStore.getMode() === constants.VOICE_ACTIVITY) {
@@ -280,9 +280,9 @@ function SelfMutedTemporarily() {
   const effect = react.useEffect(() => {
     let batchedStoreListener;
     let closure_0 = batchedStoreListener();
-    batchedStoreListener = new items(f123772[23]).BatchedStoreListener(closure_0, () => {
-      const tmp = f123771();
-      const tmp2 = f123772(closure_0, tmp);
+    batchedStoreListener = new items(f124096[23]).BatchedStoreListener(closure_0, () => {
+      const tmp = f124095();
+      const tmp2 = f124096(closure_0, tmp);
       const isSoundDisabledResult = null == tmp2 || NotificationSettingsStore.isSoundDisabled(tmp2);
       if (!isSoundDisabledResult) {
         const obj = SoundUtils;
@@ -299,8 +299,8 @@ function PriorityVAD() {
   let constants;
   let currentUserPrioritySpeaker;
   const items = [SpeakingStore];
-  const f123761 = () => currentUserPrioritySpeaker.isCurrentUserPrioritySpeaker();
-  const f123762 = (arg0, arg1) => {
+  const f124085 = () => currentUserPrioritySpeaker.isCurrentUserPrioritySpeaker();
+  const f124086 = (arg0, arg1) => {
     if (arg0 !== arg1) {
       const isSelfMuteResult = MediaEngineStore.isSelfMute();
       if (MediaEngineStore.getMode() === constants.VOICE_ACTIVITY) {
@@ -317,9 +317,9 @@ function PriorityVAD() {
   const effect = react.useEffect(() => {
     let batchedStoreListener;
     let closure_0 = batchedStoreListener();
-    batchedStoreListener = new items(f123772[23]).BatchedStoreListener(closure_0, () => {
-      const tmp = f123771();
-      const tmp2 = f123772(closure_0, tmp);
+    batchedStoreListener = new items(f124096[23]).BatchedStoreListener(closure_0, () => {
+      const tmp = f124095();
+      const tmp2 = f124096(closure_0, tmp);
       const isSoundDisabledResult = null == tmp2 || NotificationSettingsStore.isSoundDisabled(tmp2);
       if (!isSoundDisabledResult) {
         const obj = SoundUtils;
@@ -334,8 +334,8 @@ function PriorityVAD() {
 }
 function UserHasBeenMoved() {
   const items = [VoiceStateStore];
-  const f123763 = () => VoiceStateStore.userHasBeenMovedVersion;
-  const f123764 = (arg0, arg1) => {
+  const f124087 = () => VoiceStateStore.userHasBeenMovedVersion;
+  const f124088 = (arg0, arg1) => {
     if (arg0 !== arg1) {
       return "user_moved";
     }
@@ -343,9 +343,9 @@ function UserHasBeenMoved() {
   const effect = react.useEffect(() => {
     let batchedStoreListener;
     let closure_0 = batchedStoreListener();
-    batchedStoreListener = new items(f123772[23]).BatchedStoreListener(closure_0, () => {
-      const tmp = f123771();
-      const tmp2 = f123772(closure_0, tmp);
+    batchedStoreListener = new items(f124096[23]).BatchedStoreListener(closure_0, () => {
+      const tmp = f124095();
+      const tmp2 = f124096(closure_0, tmp);
       const isSoundDisabledResult = null == tmp2 || NotificationSettingsStore.isSoundDisabled(tmp2);
       if (!isSoundDisabledResult) {
         const obj = SoundUtils;
@@ -360,19 +360,19 @@ function UserHasBeenMoved() {
 }
 function UserInvitedToSpeak() {
   const items = [SelectedChannelStore, VoiceStateStore];
-  const f123765 = () => {
+  const f124089 = () => {
     voiceChannelId = voiceChannelId.getVoiceChannelId();
     if (null == voiceChannelId) {
-      return items(f123766[26]).RequestToSpeakStates.NONE;
+      return items(f124090[26]).RequestToSpeakStates.NONE;
     } else {
       voiceStateForChannel = voiceStateForChannel.getVoiceStateForChannel(voiceChannelId);
-      const obj = items(f123766[26]);
+      const obj = items(f124090[26]);
       return obj.getAudienceRequestToSpeakState(voiceStateForChannel);
     }
   };
-  const f123766 = (arg0, arg1) => {
+  const f124090 = (arg0, arg1) => {
     if (arg0 !== arg1) {
-      if (arg1 === items(f123766[26]).RequestToSpeakStates.REQUESTED_TO_SPEAK_AND_AWAITING_USER_ACK) {
+      if (arg1 === items(f124090[26]).RequestToSpeakStates.REQUESTED_TO_SPEAK_AND_AWAITING_USER_ACK) {
         return "reconnect";
       }
     }
@@ -380,9 +380,9 @@ function UserInvitedToSpeak() {
   const effect = react.useEffect(() => {
     let batchedStoreListener;
     let closure_0 = batchedStoreListener();
-    batchedStoreListener = new items(f123772[23]).BatchedStoreListener(closure_0, () => {
-      const tmp = f123771();
-      const tmp2 = f123772(closure_0, tmp);
+    batchedStoreListener = new items(f124096[23]).BatchedStoreListener(closure_0, () => {
+      const tmp = f124095();
+      const tmp2 = f124096(closure_0, tmp);
       const isSoundDisabledResult = null == tmp2 || NotificationSettingsStore.isSoundDisabled(tmp2);
       if (!isSoundDisabledResult) {
         const obj = SoundUtils;
@@ -399,7 +399,7 @@ function VoiceChannel() {
   let voiceStatesForChannel;
   let closure_0 = react.useRef([]);
   let items = [SelectedChannelStore, ApplicationStreamingStore, AuthenticationStore, VoiceStateStore, ChannelStore, RTCConnectionStore];
-  const f123767 = () => {
+  const f124091 = () => {
     let first;
     voiceChannelId = voiceChannelId.getVoiceChannelId();
     const currentUserId = id.getId();
@@ -462,7 +462,7 @@ function VoiceChannel() {
     let singleActiveStreamViewerCount = 0;
     let singleActiveStreamKey = null;
     if (null != first) {
-      const obj3 = items(f123768[27]);
+      const obj3 = items(f124092[27]);
       const encodeStreamKeyResult = obj3.encodeStreamKey(first);
       const viewerIds = obj.getViewerIds(encodeStreamKeyResult);
       singleActiveStreamViewerCount = viewerIds.filter((item) => item !== currentUserId).length;
@@ -470,7 +470,7 @@ function VoiceChannel() {
     }
     return { channelType, voiceChannelId, voiceChannelUserCount, streamingUserIds, singleActiveStreamKey, singleActiveStreamViewerCount, currentUserId, allActiveStreams, rtcConnected, rtcUserIds };
   };
-  const f123768 = (rtcConnected, arg1) => {
+  const f124092 = (rtcConnected, arg1) => {
     let channelType;
     let closure_129_2;
     let keys;
@@ -500,10 +500,10 @@ function VoiceChannel() {
     } else {
       keys = [];
     }
-    const tmp8 = _modDef20324(rtcUserIds, rtcConnected.rtcUserIds);
+    const tmp8 = _modDef20349(rtcUserIds, rtcConnected.rtcUserIds);
     const rtcConnected3 = rtcConnected.rtcConnected && rtcConnected.rtcUserIds.length <= 25 && tmp6(tmp7[28])(tmp8, keys).length > 0;
     const tmp9 = rtcConnected.rtcConnected && rtcConnected && rtcConnected.rtcUserIds.length <= 25 && tmp6(tmp7[28])(rtcConnected.rtcUserIds, rtcUserIds).length > 0;
-    tmp.current = _modDef20324(keys, tmp8);
+    tmp.current = _modDef20349(keys, tmp8);
     if (rtcConnected.voiceChannelId === voiceChannelId) {
       if (null != voiceChannelId) {
         channel = channel.getChannel(voiceChannelId);
@@ -592,9 +592,9 @@ function VoiceChannel() {
   const effect = react.useEffect(() => {
     let batchedStoreListener;
     let closure_0 = batchedStoreListener();
-    batchedStoreListener = new items(f123772[23]).BatchedStoreListener(closure_0, () => {
-      const tmp = f123771();
-      const tmp2 = f123772(closure_0, tmp);
+    batchedStoreListener = new items(f124096[23]).BatchedStoreListener(closure_0, () => {
+      const tmp = f124095();
+      const tmp2 = f124096(closure_0, tmp);
       const isSoundDisabledResult = null == tmp2 || NotificationSettingsStore.isSoundDisabled(tmp2);
       if (!isSoundDisabledResult) {
         const obj = SoundUtils;
@@ -612,42 +612,42 @@ function ActivitySounds() {
   let conjureProjectApplication;
   let constants;
   const items = [SelectedChannelStore, EmbeddedActivitiesStore, FramesStore, AuthenticationStore, ChannelStore, ConjureProjectStore, ConjureBuilderPreviewStore, ApplicationStore, GuildStore];
-  const f123769 = () => {
+  const f124093 = () => {
     let embeddedActivitiesForChannel;
     let embeddedActivitiesForChannel1;
     let embeddedActivitiesForChannel2;
     const voiceChannelId = SelectedChannelStore.getVoiceChannelId();
     const channelId = SelectedChannelStore.getChannelId();
     connectedActivityLocation = connectedActivityLocation.getConnectedActivityLocation();
-    const obj2 = items(f123770[29]);
+    const obj2 = items(f124094[29]);
     const embeddedActivityLocationChannelId = obj2.getEmbeddedActivityLocationChannelId(connectedActivityLocation);
     id = id.getId();
-    const obj3 = items(f123770[30]);
+    const obj3 = items(f124094[30]);
     if (obj3.isNotNullish(channelId)) {
       embeddedActivitiesForChannel = obj.getEmbeddedActivitiesForChannel(channelId);
     } else {
       embeddedActivitiesForChannel = NO_ACTIVITIES;
     }
-    const tmp4Result = items(f123770[30]);
+    const tmp4Result = items(f124094[30]);
     if (tmp4Result.isNotNullish(voiceChannelId)) {
       embeddedActivitiesForChannel1 = obj.getEmbeddedActivitiesForChannel(voiceChannelId);
     } else {
       embeddedActivitiesForChannel1 = NO_ACTIVITIES;
     }
-    const tmp4Result5 = items(f123770[30]);
+    const tmp4Result5 = items(f124094[30]);
     if (tmp4Result5.isNotNullish(embeddedActivityLocationChannelId)) {
       embeddedActivitiesForChannel2 = obj.getEmbeddedActivitiesForChannel(embeddedActivityLocationChannelId);
     } else {
       embeddedActivitiesForChannel2 = NO_ACTIVITIES;
     }
     let selfEmbeddedActivityForLocation = null;
-    const tmp4Result6 = items(f123770[30]);
+    const tmp4Result6 = items(f124094[30]);
     if (tmp4Result6.isNotNullish(connectedActivityLocation)) {
       selfEmbeddedActivityForLocation = obj.getSelfEmbeddedActivityForLocation(connectedActivityLocation);
     }
     mainFrame = mainFrame.getMainFrame();
     let surface;
-    const tmp13 = f123769(f123770[31]);
+    const tmp13 = f124093(f124094[31]);
     if (mainFrame != null) {
       surface = mainFrame.surface;
     }
@@ -655,7 +655,7 @@ function ActivitySounds() {
     let tmp16 = null != mainFrame;
     if (tmp16) {
       let result;
-      const tmp4Result7 = items(f123770[32]);
+      const tmp4Result7 = items(f124094[32]);
       if (tmp4Result7.isConjurePreviewSurface(mainFrame.surface)) {
         result = conjureProjectApplication.isConjureProjectApplication(mainFrame.applicationId);
       } else {
@@ -665,7 +665,7 @@ function ActivitySounds() {
     }
     let result1 = null != tmp13Result;
     if (result1) {
-      const tmp4Result8 = items(f123770[33]);
+      const tmp4Result8 = items(f124094[33]);
       result1 = tmp4Result8.isConjureChannelCandidate(ChannelStore.getChannel(tmp13Result), "ActivitySounds");
     }
     if (!result1) {
@@ -683,7 +683,7 @@ function ActivitySounds() {
     const obj4 = { connectedActivityLocation, voiceChannelId, currentUserId: id, channelActivities: embeddedActivitiesForChannel, connectedChannelActivities: embeddedActivitiesForChannel2, userConnectedActivity: selfEmbeddedActivityForLocation, voiceChannelActivities: embeddedActivitiesForChannel1, hasFrame: isLaunched(mainFrame), inConjureChannel: result1, isGuildSpaceActivity: tmp22 };
     return obj4;
   };
-  const f123770 = (isGuildSpaceActivity, arg1) => {
+  const f124094 = (isGuildSpaceActivity, arg1) => {
     let channelActivities;
     let closure_129_0;
     let connectedChannelActivities;
@@ -706,7 +706,7 @@ function ActivitySounds() {
       isGuildSpaceActivity = isGuildSpaceActivity.isGuildSpaceActivity;
     }
     let str;
-    const obj = items(f123770[30]);
+    const obj = items(f124094[30]);
     if (obj.isNotNullish(voiceChannelId)) {
       const prop = isGuildSpaceActivity.voiceChannelActivities;
       const found = prop.find((userIds) => {
@@ -719,7 +719,7 @@ function ActivitySounds() {
       });
       let isNotNullishResult = isGuildSpaceActivity.voiceChannelActivities.length < voiceChannelActivities.length;
       if (isNotNullishResult) {
-        const tmp2Result = items(f123770[30]);
+        const tmp2Result = items(f124094[30]);
         isNotNullishResult = tmp2Result.isNotNullish(isGuildSpaceActivity.voiceChannelId);
       }
       let str2;
@@ -728,7 +728,7 @@ function ActivitySounds() {
       }
       let isNotNullishResult1 = undefined === found1;
       if (isNotNullishResult1) {
-        const tmp2Result8 = items(f123770[30]);
+        const tmp2Result8 = items(f124094[30]);
         isNotNullishResult1 = tmp2Result8.isNotNullish(found);
       }
       if (isNotNullishResult1) {
@@ -736,7 +736,7 @@ function ActivitySounds() {
       }
       let isNotNullishResult2 = undefined === found;
       if (isNotNullishResult2) {
-        const tmp2Result9 = items(f123770[30]);
+        const tmp2Result9 = items(f124094[30]);
         isNotNullishResult2 = tmp2Result9.isNotNullish(found1);
       }
       if (isNotNullishResult2) {
@@ -745,10 +745,10 @@ function ActivitySounds() {
       if (isNotNullishResult2) {
         str2 = "activity_user_join";
       }
-      const tmp2Result10 = items(f123770[30]);
+      const tmp2Result10 = items(f124094[30]);
       let isNotNullishResult3 = tmp2Result10.isNotNullish(found1);
       if (isNotNullishResult3) {
-        const tmp2Result11 = items(f123770[30]);
+        const tmp2Result11 = items(f124094[30]);
         isNotNullishResult3 = tmp2Result11.isNotNullish(found);
       }
       str = str2;
@@ -773,16 +773,16 @@ function ActivitySounds() {
         const userConnectedActivity2 = isGuildSpaceActivity.userConnectedActivity;
         let isNotNullishResult4 = null == userConnectedActivity;
         if (isNotNullishResult4) {
-          const tmp2Result12 = items(f123770[30]);
+          const tmp2Result12 = items(f124094[30]);
           isNotNullishResult4 = tmp2Result12.isNotNullish(userConnectedActivity2);
         }
         if (isNotNullishResult4) {
           str = "activity_end";
         }
-        const tmp2Result13 = items(f123770[30]);
+        const tmp2Result13 = items(f124094[30]);
         let isNotNullishResult5 = tmp2Result13.isNotNullish(userConnectedActivity);
         if (isNotNullishResult5) {
-          const tmp2Result14 = items(f123770[30]);
+          const tmp2Result14 = items(f124094[30]);
           isNotNullishResult5 = tmp2Result14.isNotNullish(userConnectedActivity2);
         }
         str3 = str;
@@ -860,9 +860,9 @@ function ActivitySounds() {
   const effect = react.useEffect(() => {
     let batchedStoreListener;
     let closure_0 = batchedStoreListener();
-    batchedStoreListener = new items(f123772[23]).BatchedStoreListener(closure_0, () => {
-      const tmp = f123771();
-      const tmp2 = f123772(closure_0, tmp);
+    batchedStoreListener = new items(f124096[23]).BatchedStoreListener(closure_0, () => {
+      const tmp = f124095();
+      const tmp2 = f124096(closure_0, tmp);
       const isSoundDisabledResult = null == tmp2 || NotificationSettingsStore.isSoundDisabled(tmp2);
       if (!isSoundDisabledResult) {
         const obj = SoundUtils;
@@ -878,7 +878,7 @@ function ActivitySounds() {
 function PassTheController() {
   let constants;
   const items = [PassTheControllerStore, AuthenticationStore, RTCConnectionStore, SelectedChannelStore, ChannelStore, ApplicationStreamingStore];
-  const f123771 = () => {
+  const f124095 = () => {
     let arr;
     let controllerHolderId;
     let guestHostId;
@@ -891,7 +891,7 @@ function PassTheController() {
     voiceChannelId = voiceChannelId.getVoiceChannelId();
     let encodeStreamKeyResult = null;
     if (null != currentUserActiveStream) {
-      const obj2 = id(f123772[27]);
+      const obj2 = id(f124096[27]);
       encodeStreamKeyResult = obj2.encodeStreamKey(currentUserActiveStream);
     }
     guestStreamKey = guestStreamKey.getGuestStreamKey();
@@ -926,7 +926,7 @@ function PassTheController() {
     });
     return obj4;
   };
-  const f123772 = (voiceChannelId, arg1) => {
+  const f124096 = (voiceChannelId, arg1) => {
     let controllerHolderId;
     let guildId;
     let isHost;
@@ -949,13 +949,13 @@ function PassTheController() {
         if (!flag) {
           if (null != guildId) {
             const obj2 = { guildId, location: "PassTheController" };
-            const obj3 = f123771(f123772[34]);
+            const obj3 = f124095(f124096[34]);
             if (obj3.getConfig(obj2).enabled) {
               let str;
               let tmp7 = voiceChannelId.rtcConnected && tmp2;
               let someResult = tmp7;
               if (someResult) {
-                const obj = f123771(f123772[28])(voiceChannelId.otherHostUserIds, otherHostUserIds);
+                const obj = f124095(f124096[28])(voiceChannelId.otherHostUserIds, otherHostUserIds);
                 someResult = obj.some((item) => streamingUserIds.includes(item));
               }
               if (tmp7) {
@@ -1007,9 +1007,9 @@ function PassTheController() {
   const effect = react.useEffect(() => {
     let batchedStoreListener;
     let closure_0 = batchedStoreListener();
-    batchedStoreListener = new items(f123772[23]).BatchedStoreListener(closure_0, () => {
-      const tmp = f123771();
-      const tmp2 = f123772(closure_0, tmp);
+    batchedStoreListener = new items(f124096[23]).BatchedStoreListener(closure_0, () => {
+      const tmp = f124095();
+      const tmp2 = f124096(closure_0, tmp);
       const isSoundDisabledResult = null == tmp2 || NotificationSettingsStore.isSoundDisabled(tmp2);
       if (!isSoundDisabledResult) {
         const obj = SoundUtils;

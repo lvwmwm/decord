@@ -1,12 +1,12 @@
-// Module ID: 14898
-// Function ID: 14899
+// Module ID: 14918
+// Function ID: 14919
 // Name: useRequestToSpeakPermission
-// Dependencies: [32, 19, 5250, 1071, 504, 5335, 8186, 2]
+// Dependencies: [32, 19, 5250, 1071, 504, 5335, 8183, 2]
 // Exports: useRequestToSpeakPermission
 
-// Module 14898 (useRequestToSpeakPermission)
+// Module 14918 (useRequestToSpeakPermission)
 import Constants from "Constants" /* 1071 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 8186 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 8183 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

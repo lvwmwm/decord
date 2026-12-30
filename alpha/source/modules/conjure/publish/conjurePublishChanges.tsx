@@ -1,16 +1,16 @@
-// Module ID: 19605
-// Function ID: 19606
+// Module ID: 19646
+// Function ID: 19647
 // Name: conjurePublishChanges
-// Dependencies: [5, 19, 2174, 5250, 5305, 5262, 5330, 5340, 1392, 5552, 19603, 8000, 1071, 5553, 12931, 1114, 4499, 19604, 19606, 7990, 11050, 7987, 8028, 6023, 504, 12, 8002, 2]
+// Dependencies: [5, 19, 2174, 5250, 5305, 5262, 5330, 5340, 1392, 5552, 11155, 8005, 1071, 5553, 12949, 1114, 4499, 11156, 11157, 7992, 11057, 7989, 8040, 6023, 504, 12, 8007, 2]
 // Exports: conjurePublishChangesListed, conjurePublishIdentityKnown, readConjureRemovedAppChannels, useConjurePublishChanges
 
-// Module 19605 (conjurePublishChanges)
+// Module 19646 (conjurePublishChanges)
 import Constants from "Constants" /* 1071 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import conjureAppInServer from "conjureAppInServer" /* 8028 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11050 */;
-import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 19604 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 19606 */;
+import conjureAppInServer from "conjureAppInServer" /* 8040 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11057 */;
+import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 11156 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 11157 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
@@ -21,8 +21,8 @@ import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore_mod from "ConjureProjectStore" /* 5552 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19603 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 11155 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -783,6 +783,7 @@ function readConjurePublishChangesInput(c0) {
   }
 }
 function conjurePublishChangesPlacement(project, publishStatus, pending) {
+  let voiceChannel;
   let install_scope;
   if (project != null) {
     install_scope = project.install_scope;
@@ -837,31 +838,29 @@ function conjurePublishChangesPlacement(project, publishStatus, pending) {
       views2 = publishStatus.views;
     }
     if (null != views2) {
-      const obj6 = { personal: "user" === install_scope, live: true, buildAppChannels: publishStatus.previewAppChannels };
-      const tmp2Result4 = conjureViewPlacement;
-      const result1 = tmp2Result4.initialConjureViewPlacement(publishStatus.views, obj6);
-      let result3 = result;
-      if (result == null) {
-        let result2 = result1;
-        const conjureViewPlacementWire = conjureViewPlacement.conjureViewPlacementWire;
-        conjureViewPlacement;
-        if ("user" !== install_scope) {
-          const tmp2Result6 = conjureViewPlacement;
-          result2 = tmp2Result6.withConjureNewViewChannels(result1, publishStatus.views);
+      if (null != pending) {
+        const obj6 = { personal: "user" === install_scope, live: true, buildAppChannels: publishStatus.previewAppChannels };
+        const tmp2Result4 = conjureViewPlacement;
+        const result1 = tmp2Result4.initialConjureViewPlacement(publishStatus.views, obj6);
+        let result3 = result;
+        if (result == null) {
+          let result2 = result1;
+          const conjureViewPlacementWire = conjureViewPlacement.conjureViewPlacementWire;
+          conjureViewPlacement;
+          if ("user" !== install_scope) {
+            const tmp2Result6 = conjureViewPlacement;
+            result2 = tmp2Result6.withConjureNewViewChannels(result1, publishStatus.views);
+          }
+          result3 = conjureViewPlacementWire(result2);
         }
-        result3 = conjureViewPlacementWire(result2);
+        const obj7 = { activity: pending.activity, voice_channel: voiceChannel };
+        const merged2 = Object.assign(result3);
+        voiceChannel = null;
+        if ("user" !== install_scope) {
+          voiceChannel = pending.voiceChannel;
+        }
+        return obj7;
       }
-      let activity = tmp8.activity;
-      if (undefined === activity) {
-        activity = result3.activity;
-      }
-      let voice_channel = tmp8.voiceChannel;
-      if (undefined === voice_channel) {
-        voice_channel = result3.voice_channel;
-      }
-      const obj7 = { activity, voice_channel };
-      const merged2 = Object.assign(result3);
-      return obj7;
     }
   }
   return result;
@@ -958,7 +957,7 @@ export function useConjurePublishChanges(id) {
   const stateFromStoresObject = obj.useStateFromStoresObject(items, () => {
     obj = readConjurePublishChangesInput(id);
     if (obj == null) {
-      obj = { project: null, status: null, liveApplication: null, previewApplication: null, pendingBotPermissions: null, liveCoverImage: "t", previewCoverImage: "JSON", removedBotPermissions: "/assets/design/components/Icon/native/redesign/generated/images" };
+      obj = { project: null, status: null, liveApplication: null, previewApplication: null, pendingBotPermissions: null, liveCoverImage: "t", previewCoverImage: "AnalyticEvents", removedBotPermissions: "GE" };
     }
     return obj;
   }, items1);

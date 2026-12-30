@@ -1,10 +1,10 @@
-// Module ID: 17534
-// Function ID: 17535
+// Module ID: 17595
+// Function ID: 17596
 // Name: AddConnectionActionSheet
-// Dependencies: [1071, 2158, 21, 5398, 1189, 6215, 1637, 9984, 7841, 7819, 7818, 1114, 7162, 7023, 5835, 8092, 1419, 5405, 7838, 7835, 7862, 2]
+// Dependencies: [1071, 2158, 21, 5398, 1189, 6215, 1637, 9982, 7841, 7819, 7818, 1114, 7162, 7023, 5835, 8089, 1419, 5405, 7838, 7835, 7862, 2]
 // Exports: default
 
-// Module 17534 (AddConnectionActionSheet)
+// Module 17595 (AddConnectionActionSheet)
 import Constants from "Constants" /* 1071 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import UserApplicationIdentityConstants from "UserApplicationIdentityConstants" /* 2158 */;

@@ -1,9 +1,9 @@
-// Module ID: 21420
-// Function ID: 21421
+// Module ID: 21446
+// Function ID: 21447
 // Name: QuestMobileEmbedVisibilityManager
-// Dependencies: [32, 5836, 5578, 9306, 8182, 5253, 5250, 5302, 12463, 2127, 9899, 15078, 1071, 9907, 7786, 1460, 6028, 6275, 6279, 15079, 11373, 5543, 1091, 1092, 5848, 9949, 5544, 2]
+// Dependencies: [32, 5836, 5578, 9303, 8179, 5253, 5250, 5302, 12481, 2127, 9897, 15098, 1071, 9905, 7786, 1460, 6028, 6275, 6279, 15099, 11392, 5543, 1091, 1092, 5848, 9947, 5544, 2]
 
-// Module 21420 (QuestMobileEmbedVisibilityManager)
+// Module 21446 (QuestMobileEmbedVisibilityManager)
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
@@ -14,21 +14,21 @@ import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import CodedLink from "CodedLink" /* 6028 */;
 import QuestTypes from "QuestTypes" /* 6275 */;
 import AdCreativeType from "AdCreativeType" /* 6279 */;
-import getQuestLogger from "getQuestLogger" /* 9907 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
-import isChannelFocused from "isChannelFocused" /* 11373 */;
-import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 15078 */;
-import ContentImpressionTracker from "ContentImpressionTracker" /* 15079 */;
+import getQuestLogger from "getQuestLogger" /* 9905 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9947 */;
+import isChannelFocused from "isChannelFocused" /* 11392 */;
+import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 15098 */;
+import ContentImpressionTracker from "ContentImpressionTracker" /* 15099 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ActionSheetStore from "ActionSheetStore" /* 5836 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
-import ChannelDetailsStore from "ChannelDetailsStore" /* 9306 */;
-import VoicePanelStore from "VoicePanelStore" /* 8182 */;
+import ChannelDetailsStore from "ChannelDetailsStore" /* 9303 */;
+import VoicePanelStore from "VoicePanelStore" /* 8179 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import AlertStore from "AlertStore" /* 12463 */;
+import AlertStore from "AlertStore" /* 12481 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
-import QuestStore from "QuestStore" /* 9899 */;
+import QuestStore from "QuestStore" /* 9897 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 

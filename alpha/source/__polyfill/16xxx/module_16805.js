@@ -1,20 +1,25 @@
 // Module ID: 16805
 // Function ID: 16806
-// Dependencies: [16790]
+// Dependencies: [1161]
+// Exports: isMissingLocaleDataError
 
 // Module 16805
-import _mod16790 from "module_16790" /* 16790 */;
+import module_1161 from "module_1161" /* 1161 */;
 
-let _window = 0;
-let closure_1 = Math.random();
-let closure_2 = _mod16790((1).toString);
-
-export default (arg0) => {
-  let _window;
-  let str = "";
-  if (undefined !== arg0) {
-    str = arg0;
+module_1161.__extends(function MissingLocaleDataError() {
+  const self = this;
+  let applyResult = null !== Error;
+  const obj = Error;
+  if (applyResult) {
+    applyResult = obj(...arguments);
   }
-  _window = _window + 1;
-  return `Symbol(${str}` + ")_" + closure_2(_window + closure_1, 36);
-};
+  if (!applyResult) {
+    applyResult = self;
+  }
+  applyResult.type = "MISSING_LOCALE_DATA";
+  return applyResult;
+}, Error);
+
+export function isMissingLocaleDataError(type) {
+  return "MISSING_LOCALE_DATA" === type.type;
+}

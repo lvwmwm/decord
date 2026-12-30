@@ -1,9 +1,9 @@
-// Module ID: 7976
-// Function ID: 7977
+// Module ID: 7978
+// Function ID: 7979
 // Name: SocialSdkApplicationStore
 // Dependencies: [32, 1348, 504, 572, 2]
 
-// Module 7976 (SocialSdkApplicationStore)
+// Module 7978 (SocialSdkApplicationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

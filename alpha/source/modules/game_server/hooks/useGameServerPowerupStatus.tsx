@@ -1,14 +1,14 @@
-// Module ID: 14092
-// Function ID: 14093
+// Module ID: 14110
+// Function ID: 14111
 // Name: useGameServerPowerupStatus
-// Dependencies: [19, 8697, 504, 14076, 1114, 2967, 2]
+// Dependencies: [19, 8694, 504, 14094, 1114, 2967, 2]
 // Exports: default
 
-// Module 14092 (useGameServerPowerupStatus)
+// Module 14110 (useGameServerPowerupStatus)
 import intl2 from "intl" /* 1114 */;
 import _modDef2967 from "module_2967" /* 2967 */;
 import react from "react" /* 19 */;
-import GameServerStore from "GameServerStore" /* 8697 */;
+import GameServerStore from "GameServerStore" /* 8694 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,7 +31,7 @@ export default function useGameServerPowerupStatus(arg0) {
     }
     return entitlements;
   }, items1);
-  const tmp2 = stateFromStores(14076)(arg0);
+  const tmp2 = stateFromStores(14094)(arg0);
   dependencyMap = tmp2;
   const items2 = [tmp2, stateFromStores];
   return react.useMemo(() => {

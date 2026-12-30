@@ -1,17 +1,17 @@
-// Module ID: 11511
-// Function ID: 11512
+// Module ID: 11529
+// Function ID: 11530
 // Name: useCreateThread
-// Dependencies: [5, 19, 8452, 5403, 7835, 10182, 6229, 8831, 10188, 10185, 11512, 6743, 6772, 10189, 2]
+// Dependencies: [5, 19, 8449, 5403, 7835, 10180, 6229, 8828, 10186, 10183, 11530, 6743, 6772, 10187, 2]
 // Exports: default, useCreateForumPost
 
-// Module 11511 (useCreateThread)
+// Module 11529 (useCreateThread)
 import MessageConstants from "MessageConstants" /* 5403 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
-import DraftStore from "DraftStore" /* 8452 */;
-import MessageParserDefault from "MessageParser" /* 8831 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10185 */;
-import handleUploadAttachmentErrors from "handleUploadAttachmentErrors" /* 10188 */;
+import DraftStore from "DraftStore" /* 8449 */;
+import MessageParserDefault from "MessageParser" /* 8828 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10183 */;
+import handleUploadAttachmentErrors from "handleUploadAttachmentErrors" /* 10186 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -33,7 +33,7 @@ export default function useCreateThread(arg0) {
   let useDefaultThreadName;
   ({ parentChannel, parentMessageId, threadSettings, privateThreadMode, location: _location, onThreadCreated, useDefaultThreadName } = arg0);
   const analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
-  let obj = analyticsLocations(10182);
+  let obj = analyticsLocations(10180);
   let obj2 = {
     parentChannel,
     parentMessageId,
@@ -112,7 +112,7 @@ export function useCreateForumPost(parentChannel) {
   const callback = useCallback(function() {
     return closure_0(...arguments);
   }, items);
-  const tmp2 = parentChannel(10182);
+  const tmp2 = parentChannel(10180);
   let obj = { parentChannel, name: str, appliedTags, analyticsLocations, onThreadCreated, upload: callback };
   str = undefined;
   const useCreateForumPostCommon = tmp2.useCreateForumPostCommon;

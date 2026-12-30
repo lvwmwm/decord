@@ -1,80 +1,84 @@
-// Module ID: 11332
-// Function ID: 11333
+// Module ID: 11351
+// Function ID: 11352
 // Name: ConjureServerPickerSheet
-// Dependencies: [32, 19, 17, 21, 5398, 575, 7877, 7818, 7587, 1114, 4499, 7162, 5926, 7112, 5835, 7115, 6874, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 5926, 1114, 7112, 5835, 7115, 6874, 7877, 7818, 7587, 4499, 7162, 2]
 // Exports: default
 
-// Module 11332 (ConjureServerPickerSheet)
+// Module 11351 (ConjureServerPickerSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import GuildIcon from "GuildIcon" /* 6874 */;
+import TableRadioGroup2 from "TableRadioGroup" /* 7112 */;
 import TableRadioRow2 from "TableRadioRow" /* 7115 */;
-import SearchBar2 from "SearchBar" /* 7587 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7818 */;
-import ActionSheet2 from "ActionSheet" /* 7877 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import react_mod from "react" /* 19 */;
+import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let name;
 
+let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let obj2;
 let obj3;
-let react = react_mod;
 const View = react_native.View;
-({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
+({ jsx: metroRequire, Fragment: metroImportDefault, jsxs: metroImportAll } = Fragment);
 let createStyles = createStyles_mod;
 let obj = { scroll: { flex: 1, minHeight: 0 }, list: obj2, empty: obj3 };
 obj2 = { paddingBottom: nativeDefault.space.PX_64 };
 createStyles = createStyles.createStyles;
 obj3 = { alignItems: "center", paddingVertical: nativeDefault.space.PX_24 };
-let closure_8 = createStyles(obj);
+let closure_9 = createStyles(obj);
 const other = "other";
 const result = size.fileFinishedImporting("modules/conjure/shared/native/ConjureServerPickerSheet.tsx");
 
 export default function ConjureServerPickerSheet(selectedGuildId) {
   let Text;
-  let c4;
   let guilds;
   let intl;
   let intl2;
   let intl3;
+  let items1;
   let items3;
   let items4;
-  let obj5;
+  let obj3;
+  let obj6;
   let otherOption;
-  let str;
   let title;
-  let tmp4;
+  let tmp19;
+  let tmp7;
   ({ sheetKey: require, title, guilds } = selectedGuildId);
   selectedGuildId = selectedGuildId.selectedGuildId;
   if (selectedGuildId === undefined) {
     selectedGuildId = null;
   }
   ({ onPick: dependencyMap, otherOption } = selectedGuildId);
-  react = undefined;
-  const tmp2 = closure_8();
-  [str, tmp4] = otherOption(react.useState(""), 2);
-  const tmp3 = otherOption(react.useState(""), 2);
-  const trimmed = str.trim();
-  let toLocaleLowerCaseResult = trimmed.toLocaleLowerCase();
-  react = toLocaleLowerCaseResult;
-  const items = [guilds, toLocaleLowerCaseResult];
-  const memo = react.useMemo(() => {
+  let str2;
+  const tmp2 = closure_9();
+  let obj = str2;
+  const tmp4 = otherOption(str2.useState(""), 2);
+  str2 = "";
+  const str = tmp4[0];
+  const tmp5 = tmp4[1];
+  if (guilds.length >= 6) {
+    const trimmed = str.trim();
+    str2 = trimmed.toLocaleLowerCase();
+  }
+  const items = [guilds, str2];
+  const memo = obj.useMemo(() => {
     let found;
-    if ("" === c4) {
+    if ("" === str2) {
       found = guilds;
     } else {
       found = guilds.filter((name) => {
         name = name.name;
         const toLocaleLowerCaseResult = name.toLocaleLowerCase();
-        return toLocaleLowerCaseResult.includes(closure_1_4);
+        return toLocaleLowerCaseResult.includes(str2);
       });
     }
     return found;
@@ -82,44 +86,52 @@ export default function ConjureServerPickerSheet(selectedGuildId) {
   let tmp6 = null;
   if (null != otherOption) {
     const label = otherOption.label;
+    let toLocaleLowerCaseResult = label.toLocaleLowerCase();
     tmp6 = null;
-    const toLocaleLowerCaseResult1 = label.toLocaleLowerCase();
-    if (toLocaleLowerCaseResult1.includes(toLocaleLowerCaseResult)) {
+    if (toLocaleLowerCaseResult.includes(str2)) {
       tmp6 = otherOption;
     }
   }
-  let obj = { scrollable: true, startExpanded: true, keyboardShouldPersistTaps: "handled", header: closure_6(BottomSheetTitleHeader.BottomSheetTitleHeader, { title }), children: null };
-  const ActionSheet = ActionSheet2.ActionSheet;
-  let obj2 = { size: "md", round: true, grow: false, accessibilityLabel: intl.string(guilds(4499)["+g5NWE"]), placeholder: intl2.string(guilds(4499)["+g5NWE"]), onChange: tmp4 };
-  const SearchBar = SearchBar2.SearchBar;
-  intl = intl4.intl;
-  intl2 = intl4.intl;
-  const items1 = [closure_6(SearchBar, obj2), ];
-  let obj3 = { style: tmp2.scroll, contentContainerStyle: tmp2.list, keyboardShouldPersistTaps: "handled", children: null };
-  const tmp7 = closure_7;
   if (0 === memo.length) {
-    let tmp10Result;
+    let tmp7Result;
+    let tmp13;
     if (null == tmp6) {
-      const obj4 = { style: tmp2.empty, children: closure_6(Text, obj5) };
-      obj5 = { variant: "body-md/normal", color: "text-muted", children: intl3.string(intl4.t.V6nAfF) };
-      Text = tmp8(5926).Text;
-      intl3 = tmp8(1114).intl;
-      tmp10Result = tmp10(View, obj4);
+      let obj2 = { style: tmp2.empty, children: closure_6(Text, obj3) };
+      obj3 = { variant: "body-md/normal", color: "text-muted", children: intl.string(intl4.t.V6nAfF) };
+      Text = Text_Text.Text;
+      intl = intl4.intl;
+      tmp7Result = closure_6(View, obj2);
+      tmp13 = require;
+      tmp7 = closure_6;
     }
-    obj3.children = tmp10Result;
-    items1[1] = closure_6(tmp11, obj3);
-    obj.children = items1;
-    return tmp7(ActionSheet, obj);
+    const obj4 = { scrollable: guilds.length >= 6, keyboardShouldPersistTaps: "handled", header: tmp7(tmp13(7818).BottomSheetTitleHeader, obj6), children: tmp19 };
+    const ActionSheet = tmp13(7877).ActionSheet;
+    tmp19 = tmp7Result;
+    obj6 = { title };
+    if (guilds.length >= 6) {
+      const obj7 = { children: items1 };
+      const obj8 = { size: "md", round: true, grow: false, accessibilityLabel: intl2.string(guilds(4499)["+g5NWE"]), placeholder: intl3.string(guilds(4499)["+g5NWE"]), onChange: tmp5 };
+      const SearchBar = tmp13(7587).SearchBar;
+      intl2 = tmp13(1114).intl;
+      intl3 = tmp13(1114).intl;
+      items1 = [tmp7(SearchBar, obj8), ];
+      const obj9 = { style: null, contentContainerStyle: null, keyboardShouldPersistTaps: "handled", children: tmp7Result };
+      ({ scroll: obj12.style, list: obj12.contentContainerStyle } = tmp2);
+      items1[1] = tmp7(tmp13(7162).BottomSheetScrollView, obj9);
+      tmp19 = closure_8(closure_7, obj7);
+    }
+    return tmp7(ActionSheet, obj4);
   }
+  tmp7 = closure_6;
   let selected;
-  const TableRadioGroup = tmp8(7112).TableRadioGroup;
+  const TableRadioGroup = TableRadioGroup2.TableRadioGroup;
   if (otherOption != null) {
     selected = otherOption.selected;
   }
   if (true === selected) {
     selectedGuildId = other;
   }
-  const obj6 = {
+  const obj10 = {
     hasIcons: true,
     value: selectedGuildId,
     onChange: function handlePick(arg0) {
@@ -144,9 +156,9 @@ export default function ConjureServerPickerSheet(selectedGuildId) {
     children: items4
   };
   if (null != tmp6) {
-    const obj8 = { value: other, label: null, labelLineClamp: 1, icon: null };
-    ({ label: obj7.label, icon: obj7.icon } = tmp6);
-    const items2 = [tmp10(tmp8(7115).TableRadioRow, obj8, other)];
+    const obj11 = { value: other, label: null, labelLineClamp: 1, icon: null };
+    ({ label: obj5.label, icon: obj5.icon } = tmp6);
+    const items2 = [tmp7(tmp8(7115).TableRadioRow, obj11, other)];
     items3 = items2;
   } else {
     items3 = [];
@@ -159,9 +171,10 @@ export default function ConjureServerPickerSheet(selectedGuildId) {
       const obj = { value: guild.id, label: guild.name, labelLineClamp: 1, icon: closure_1_6(tmp, obj2) };
       const TableRadioRow = TableRadioRow2.TableRadioRow;
       obj2 = { guild, size: GuildIcon.GuildIconSizes.SMALL_32 };
-      tmp = guilds(dependencyMap[16]);
+      tmp = guilds(dependencyMap[11]);
       return closure_1_6(TableRadioRow, obj, guild.id);
     })
   ];
-  tmp10Result = tmp10(TableRadioGroup, obj6);
+  tmp7Result = tmp7(TableRadioGroup, obj10);
+  tmp13 = tmp8;
 };

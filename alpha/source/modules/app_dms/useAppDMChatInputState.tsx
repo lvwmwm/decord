@@ -1,18 +1,18 @@
-// Module ID: 15202
-// Function ID: 15203
+// Module ID: 15273
+// Function ID: 15274
 // Name: useAppDMChatInputState
-// Dependencies: [19, 10168, 2174, 8029, 2151, 1392, 1071, 2126, 504, 8998, 572, 7841, 2]
+// Dependencies: [19, 10166, 2174, 8041, 2151, 1392, 1071, 2126, 504, 8995, 572, 7841, 2]
 // Exports: default
 
-// Module 15202 (useAppDMChatInputState)
+// Module 15273 (useAppDMChatInputState)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import Server from "Server" /* 2126 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8998 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10168 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10166 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import UserProfileStore from "UserProfileStore" /* 8029 */;
+import UserProfileStore from "UserProfileStore" /* 8041 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;

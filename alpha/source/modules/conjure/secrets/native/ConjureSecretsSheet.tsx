@@ -1,19 +1,19 @@
-// Module ID: 19740
-// Function ID: 19741
+// Module ID: 19773
+// Function ID: 19774
 // Name: ConjureSecretsSheet
-// Dependencies: [5, 32, 19, 17, 8040, 8054, 21, 5398, 575, 9069, 504, 7869, 11169, 19741, 1114, 4499, 6118, 11257, 7877, 7818, 7878, 5926, 7791, 5940, 11175, 11258, 2]
+// Dependencies: [5, 32, 19, 17, 8052, 8066, 21, 5398, 575, 9066, 504, 7869, 11191, 19774, 1114, 4499, 6118, 11276, 7877, 7818, 7878, 5926, 7791, 5940, 11195, 11277, 2]
 // Exports: default
 
-// Module 19740 (ConjureSecretsSheet)
+// Module 19773 (ConjureSecretsSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8040 */;
-import conjureSetupForm from "conjureSetupForm" /* 11169 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8052 */;
+import conjureSetupForm from "conjureSetupForm" /* 11191 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 8054 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 8066 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -233,7 +233,7 @@ export default function ConjureSecretsSheet(arg0) {
   };
   let tmp = request;
   let tmp2 = dependencyMap;
-  let tmp3 = request(9069)();
+  let tmp3 = request(9066)();
   const height = tmp3.height;
   let num = 0;
   ({ ref, onLayout } = tmp3);
@@ -395,7 +395,7 @@ export default function ConjureSecretsSheet(arg0) {
   obj6 = { style: tmp4Result.footer, ref, onLayout, children: items1 };
   let tmp20Result = null;
   if (null != result1) {
-    let obj7 = { variant: "body-xs/normal", color: "text-muted", lineClamp: tmp6(11169).SETUP_STATUS_MAX_LINES, accessibilityLabel: result1, accessibilityLiveRegion: "polite", children: result1 };
+    let obj7 = { variant: "body-xs/normal", color: "text-muted", lineClamp: tmp6(11191).SETUP_STATUS_MAX_LINES, accessibilityLabel: result1, accessibilityLiveRegion: "polite", children: result1 };
     const Text = tmp6(5926).Text;
     tmp20Result = tmp20(Text, obj7);
   }
@@ -420,7 +420,7 @@ export default function ConjureSecretsSheet(arg0) {
     tmp20Result3 = null;
     if ("" !== request.note) {
       let obj11 = { text: request.note, variant: "body-sm/normal", color: "text-default", shortLinks: true };
-      tmp20Result3 = tmp20(tmp(11175), obj11);
+      tmp20Result3 = tmp20(tmp(11195), obj11);
     }
   }
   items2 = [tmp20Result3, , , ];
@@ -476,7 +476,7 @@ export default function ConjureSecretsSheet(arg0) {
     tmp21Result = tmp21(tmp22, obj12);
   }
   items2[1] = tmp21Result;
-  const tmpResult = tmp(11258);
+  const tmpResult = tmp(11277);
   const intl6 = tmp6(1114).intl;
   let string = intl6.string;
   if (copy_values.length > 0) {

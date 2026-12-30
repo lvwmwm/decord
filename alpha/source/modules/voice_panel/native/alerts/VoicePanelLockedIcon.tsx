@@ -1,15 +1,15 @@
-// Module ID: 19299
-// Function ID: 19300
+// Module ID: 19354
+// Function ID: 19355
 // Name: VoicePanelLockedIcon
-// Dependencies: [19, 21, 5398, 575, 6877, 1189, 19300, 2]
+// Dependencies: [19, 21, 5398, 575, 6877, 1189, 19355, 2]
 // Exports: default
 
-// Module 19299 (VoicePanelLockedIcon)
+// Module 19354 (VoicePanelLockedIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import NativeViewDefault from "NativeView" /* 6877 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19300 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19355 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

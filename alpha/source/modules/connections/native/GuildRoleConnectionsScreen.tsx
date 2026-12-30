@@ -1,10 +1,10 @@
-// Module ID: 12547
-// Function ID: 12548
+// Module ID: 12565
+// Function ID: 12566
 // Name: GuildRoleConnectionsScreen
-// Dependencies: [32, 19, 17, 1411, 502, 5311, 5305, 1071, 21, 5398, 575, 1189, 6215, 504, 1259, 5786, 6801, 5835, 12548, 2128, 12537, 12545, 7644, 1419, 5405, 5926, 1114, 2198, 12543, 7883, 12549, 2]
+// Dependencies: [32, 19, 17, 1411, 502, 5311, 5305, 1071, 21, 5398, 575, 1189, 6215, 504, 1259, 5786, 6801, 5835, 12566, 2128, 12555, 12563, 7644, 1419, 5405, 5926, 1114, 2198, 12561, 7883, 12567, 2]
 // Exports: default
 
-// Module 12547 (GuildRoleConnectionsScreen)
+// Module 12565 (GuildRoleConnectionsScreen)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -12,7 +12,7 @@ import asyncRequire from "asyncRequire" /* 2128 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
-import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 12545 */;
+import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 12563 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -228,12 +228,12 @@ export default function GuildRoleConnectionsScreen(guildId) {
                       const result = obj2.unassignGuildRoleConnection(closure_1, id.id);
                     }
                 };
-                const tmp22 = asyncRequire(12548, dependencyMap.paths);
+                const tmp22 = asyncRequire(12566, dependencyMap.paths);
                 openLazy2(tmp22, "LeaveConnectionRoleActionSheet-" + role.id, obj2);
               } else {
                 const openLazy = ActionSheetActionCreatorsDefault.openLazy;
                 ActionSheetActionCreatorsDefault;
-                const tmp10 = asyncRequire(12537, dependencyMap.paths);
+                const tmp10 = asyncRequire(12555, dependencyMap.paths);
                 let obj = GuildRoleConnectionsModalActionCreators;
                 const obj3 = { role, guildId, onCloseModal };
                 openLazy(tmp10, obj.makeGuildRoleConnectionsConnectAccountsActionSheetKey(role.id), obj3);

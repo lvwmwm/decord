@@ -1,16 +1,16 @@
-// Module ID: 17188
-// Function ID: 17189
+// Module ID: 17249
+// Function ID: 17250
 // Name: UserProfileDisplayNameStyleTileButton
-// Dependencies: [19, 17, 5399, 8902, 21, 5398, 575, 504, 8910, 5226, 7032, 1114, 17118, 10670, 10671, 7036, 2]
+// Dependencies: [19, 17, 5399, 8899, 21, 5398, 575, 504, 8907, 5226, 7032, 1114, 17179, 10668, 10669, 7036, 2]
 // Exports: default
 
-// Module 17188 (UserProfileDisplayNameStyleTileButton)
+// Module 17249 (UserProfileDisplayNameStyleTileButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8910 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8907 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8902 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -60,7 +60,7 @@ export default function UserProfileDisplayNameStyleTileButton(user) {
   const PressableHighlight = user(7032).PressableHighlight;
   intl = user(1114).intl;
   obj4 = { text: obj5.getDisplayNameStyleAccessibleValue(displayNameStyles) };
-  obj5 = user(17118);
+  obj5 = user(17179);
   intl2 = user(1114).intl;
   const obj6 = { style: tmp.previewContainer, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: null };
   const obj7 = { userId: user.id, userName: displayName, pendingDisplayNameStyles: displayNameStyles, ignoreDisabledStylesSetting: true, effectDisplayType: null, variant: "heading-xl/semibold", defaultColor: "text-muted", lineClamp: 1 };
@@ -69,7 +69,7 @@ export default function UserProfileDisplayNameStyleTileButton(user) {
   if (!stateFromStores) {
     let STATIC;
     if (setting) {
-      STATIC = tmp2(10671).EffectDisplayType.ANIMATED;
+      STATIC = tmp2(10669).EffectDisplayType.ANIMATED;
     }
     obj7.effectDisplayType = STATIC;
     obj6.children = closure_6(tmp10, obj7);
@@ -77,5 +77,5 @@ export default function UserProfileDisplayNameStyleTileButton(user) {
     obj3.children = items2;
     return tmp7(PressableHighlight, obj3);
   }
-  STATIC = tmp2(10671).EffectDisplayType.STATIC;
+  STATIC = tmp2(10669).EffectDisplayType.STATIC;
 };

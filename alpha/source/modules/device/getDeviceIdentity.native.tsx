@@ -1,14 +1,14 @@
-// Module ID: 19293
-// Function ID: 19294
+// Module ID: 19348
+// Function ID: 19349
 // Name: getDeviceIdentity
-// Dependencies: [5355, 19294, 1383, 19292, 2]
+// Dependencies: [5355, 19349, 1383, 19347, 2]
 // Exports: getDeviceIdentity
 
-// Module 19293 (getDeviceIdentity)
+// Module 19348 (getDeviceIdentity)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import DeviceUtils from "DeviceUtils" /* 5355 */;
-import DeviceType from "DeviceType" /* 19292 */;
-import normalizeDeviceModel2 from "normalizeDeviceModel" /* 19294 */;
+import DeviceType from "DeviceType" /* 19347 */;
+import normalizeDeviceModel2 from "normalizeDeviceModel" /* 19349 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/device/getDeviceIdentity.native.tsx");

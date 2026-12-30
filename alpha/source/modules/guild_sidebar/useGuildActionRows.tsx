@@ -1,20 +1,20 @@
-// Module ID: 19046
-// Function ID: 19047
+// Module ID: 19099
+// Function ID: 19100
 // Name: useGuildActionRows
-// Dependencies: [32, 7937, 10000, 1071, 13863, 7935, 7908, 7930, 7920, 7936, 563, 19047, 7939, 13811, 7941, 10859, 12524, 9295, 14025, 19000, 7945, 7944, 19048, 9917, 5234, 2]
+// Dependencies: [32, 7939, 9998, 1071, 13881, 7937, 7910, 7932, 7922, 7938, 563, 19100, 7941, 13829, 7943, 10857, 12542, 9292, 14043, 19053, 7947, 7946, 19101, 9915, 5234, 2]
 // Exports: default
 
-// Module 19046 (useGuildActionRows)
+// Module 19099 (useGuildActionRows)
 import Constants from "Constants" /* 1071 */;
-import useIsNewMemberDefault from "useIsNewMember" /* 7939 */;
-import GuildSidebarConstants from "GuildSidebarConstants" /* 10000 */;
-import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 12524 */;
-import useCanSeeEventsInChannelListDefault from "useCanSeeEventsInChannelList" /* 13863 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 14025 */;
-import useTotalPossibleBoostCountDefault from "useTotalPossibleBoostCount" /* 19000 */;
-import useShowConjureChannelDefault from "useShowConjureChannel" /* 19047 */;
+import useIsNewMemberDefault from "useIsNewMember" /* 7941 */;
+import GuildSidebarConstants from "GuildSidebarConstants" /* 9998 */;
+import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 12542 */;
+import useCanSeeEventsInChannelListDefault from "useCanSeeEventsInChannelList" /* 13881 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 14043 */;
+import useTotalPossibleBoostCountDefault from "useTotalPossibleBoostCount" /* 19053 */;
+import useShowConjureChannelDefault from "useShowConjureChannel" /* 19100 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7937 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7939 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

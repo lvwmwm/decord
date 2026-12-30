@@ -1,10 +1,10 @@
-// Module ID: 21350
-// Function ID: 21351
+// Module ID: 21376
+// Function ID: 21377
 // Name: EmojiAlias
 // Dependencies: [19, 17, 21, 5398, 5926, 2]
 // Exports: default
 
-// Module 21350 (EmojiAlias)
+// Module 21376 (EmojiAlias)
 import react_native from "react-native" /* 17 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import react from "react" /* 19 */;

@@ -1,10 +1,10 @@
-// Module ID: 18118
-// Function ID: 18119
+// Module ID: 18177
+// Function ID: 18178
 // Name: UserSettingsText
-// Dependencies: [19, 17, 1392, 2188, 1195, 1196, 1071, 21, 5398, 575, 1259, 5226, 5794, 5917, 504, 2183, 1509, 7527, 1189, 11674, 5926, 1114, 8423, 5925, 7114, 7880, 7112, 7115, 2]
+// Dependencies: [19, 17, 1392, 2188, 1195, 1196, 1071, 21, 5398, 575, 1259, 5226, 5794, 5917, 504, 2183, 1509, 7527, 1189, 11692, 5926, 1114, 8420, 5925, 7114, 7880, 7112, 7115, 2]
 // Exports: default, setDataSavingMode, setImageDescriptions, setLowQualityImageMode, setStickerAutocomplete, setVideoUploadQuality
 
-// Module 18118 (UserSettingsText)
+// Module 18177 (UserSettingsText)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import UnsyncedUserSettingsStore2 from "UnsyncedUserSettingsStore" /* 1196 */;
@@ -120,7 +120,7 @@ export default function UserSettingsText() {
   const obj7 = require("useNavigation");
   closure_4 = obj7.useNavigation();
   const obj8 = { style: tmp5.flex, children: closure_12(Form, obj24) };
-  Form = require("module_8423").Form;
+  Form = require("module_8420").Form;
   const obj9 = { spacing: videoUploadQuality(dataSavingMode[9]).space.PX_24, style: { paddingHorizontal: token }, children: items6 };
   const Stack = require("Stack/Stack").Stack;
   const obj10 = { children: items5 };

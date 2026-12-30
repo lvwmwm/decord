@@ -1,17 +1,17 @@
-// Module ID: 11567
-// Function ID: 11568
+// Module ID: 11585
+// Function ID: 11586
 // Name: useEmojiPickerData
-// Dependencies: [19, 6284, 6287, 11556, 504, 11568, 11569, 11570, 11572, 2]
+// Dependencies: [19, 6284, 6287, 11574, 504, 11586, 11587, 11588, 11590, 2]
 // Exports: default
 
-// Module 11567 (useEmojiPickerData)
+// Module 11585 (useEmojiPickerData)
 import EmojiStore2 from "EmojiStore" /* 6284 */;
 import EmojiPickerConstants from "EmojiPickerConstants" /* 6287 */;
-import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11556 */;
-import getEmojiPickerDataRowItemNativeSectionDefault from "getEmojiPickerDataRowItemNativeSection" /* 11568 */;
-import getEmojiPickerDataRowPremiumInlineRoadblockDefault from "getEmojiPickerDataRowPremiumInlineRoadblock" /* 11569 */;
-import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 11570 */;
-import getEmojiPickerDataRowItemSlimEmojiDefault from "getEmojiPickerDataRowItemSlimEmoji" /* 11572 */;
+import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11574 */;
+import getEmojiPickerDataRowItemNativeSectionDefault from "getEmojiPickerDataRowItemNativeSection" /* 11586 */;
+import getEmojiPickerDataRowPremiumInlineRoadblockDefault from "getEmojiPickerDataRowPremiumInlineRoadblock" /* 11587 */;
+import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 11588 */;
+import getEmojiPickerDataRowItemSlimEmojiDefault from "getEmojiPickerDataRowItemSlimEmoji" /* 11590 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

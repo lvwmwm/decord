@@ -1,9 +1,9 @@
-// Module ID: 18885
-// Function ID: 18886
+// Module ID: 18940
+// Function ID: 18941
 // Name: ChannelItem
-// Dependencies: [109, 19, 17, 5787, 5340, 1392, 1071, 5256, 6267, 21, 5398, 575, 6269, 13870, 1419, 6122, 18886, 6966, 6921, 504, 1189, 6904, 18887, 6023, 1100, 2]
+// Dependencies: [109, 19, 17, 5787, 5340, 1392, 1071, 5256, 6267, 21, 5398, 575, 6269, 13888, 1419, 6122, 18941, 6966, 6921, 504, 1189, 6904, 18942, 6023, 1100, 2]
 
-// Module 18885 (ChannelItem)
+// Module 18940 (ChannelItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
@@ -13,8 +13,8 @@ import ReadStateConstants from "ReadStateConstants" /* 6267 */;
 import LegacyTokens from "LegacyTokens" /* 6269 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6921 */;
 import BookCheckIcon2 from "BookCheckIcon" /* 6966 */;
-import BaseChannelItem from "BaseChannelItem" /* 13870 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18886 */;
+import BaseChannelItem from "BaseChannelItem" /* 13888 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18941 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import PresenceStore from "PresenceStore" /* 5787 */;
@@ -113,7 +113,7 @@ function ChannelIcon(arg0) {
     }
     const obj8 = { mode: tmp3, source: tmp13, isChannelLive, style: channelIconLive };
     channelIconLive = undefined;
-    const BaseChannelIcon = tmp10(13870).BaseChannelIcon;
+    const BaseChannelIcon = tmp10(13888).BaseChannelIcon;
     const tmp17 = map1;
     if (isChannelLive) {
       channelIconLive = tmp.channelIconLive;

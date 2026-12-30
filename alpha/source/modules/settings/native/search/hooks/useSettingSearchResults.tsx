@@ -1,18 +1,18 @@
-// Module ID: 17262
-// Function ID: 17263
+// Module ID: 17323
+// Function ID: 17324
 // Name: useSettingSearchResults
-// Dependencies: [32, 19, 2199, 17254, 17064, 17257, 17065, 504, 17263, 17256, 551, 2]
+// Dependencies: [32, 19, 2199, 17315, 17125, 17318, 17126, 504, 17324, 17317, 551, 2]
 // Exports: useSettingSearchResults
 
-// Module 17262 (useSettingSearchResults)
+// Module 17323 (useSettingSearchResults)
 import debounceDefault from "debounce" /* 551 */;
-import SettingRendererUtils from "SettingRendererUtils" /* 17256 */;
-import UserSettingSearchManagerDefault from "UserSettingSearchManager" /* 17263 */;
+import SettingRendererUtils from "SettingRendererUtils" /* 17317 */;
+import UserSettingSearchManagerDefault from "UserSettingSearchManager" /* 17324 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 17254 */;
-import SettingBlocklistStore from "SettingBlocklistStore" /* 17064 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 17315 */;
+import SettingBlocklistStore from "SettingBlocklistStore" /* 17125 */;
 import size from "module_2" /* 2 */;
 
 let scoredSearchResults, setting;

@@ -1,9 +1,9 @@
-// Module ID: 10033
-// Function ID: 10034
+// Module ID: 10031
+// Function ID: 10032
 // Name: DidBackgroundAppNativeExperiment
 // Dependencies: [1456, 2]
 
-// Module 10033 (DidBackgroundAppNativeExperiment)
+// Module 10031 (DidBackgroundAppNativeExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

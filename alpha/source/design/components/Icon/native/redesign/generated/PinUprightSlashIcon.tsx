@@ -1,14 +1,14 @@
-// Module ID: 15109
-// Function ID: 15110
+// Module ID: 15130
+// Function ID: 15131
 // Name: PinUprightSlashIcon
-// Dependencies: [19, 21, 575, 6121, 15110, 2]
+// Dependencies: [19, 21, 575, 6121, 15131, 2]
 // Exports: PinUprightSlashIcon
 
-// Module 15109 (PinUprightSlashIcon)
+// Module 15130 (PinUprightSlashIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 15110 */;
+import AssetRegistry from "AssetRegistry" /* 15131 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

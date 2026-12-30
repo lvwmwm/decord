@@ -1,10 +1,10 @@
-// Module ID: 21068
-// Function ID: 21069
+// Module ID: 21094
+// Function ID: 21095
 // Name: GuildSettingsModalIntegrationSettings
-// Dependencies: [19, 17, 5305, 9449, 21, 21069, 1114, 5398, 575, 7115, 7032, 7023, 21070, 7114, 7880, 5431, 5926, 7644, 6122, 1419, 5405, 8423, 5925, 2178, 7112, 21071, 7576, 9448, 504, 21002, 6215, 2]
+// Dependencies: [19, 17, 5305, 9447, 21, 21095, 1114, 5398, 575, 7115, 7032, 7023, 21096, 7114, 7880, 5431, 5926, 7644, 6122, 1419, 5405, 8420, 5925, 2178, 7112, 21097, 7576, 9446, 504, 21028, 6215, 2]
 // Exports: default
 
-// Module 21068 (GuildSettingsModalIntegrationSettings)
+// Module 21094 (GuildSettingsModalIntegrationSettings)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1114 */;
@@ -14,11 +14,11 @@ import Pressables from "Pressables" /* 7032 */;
 import TableRowGroup4 from "TableRowGroup" /* 7114 */;
 import TableRadioRow3 from "TableRadioRow" /* 7115 */;
 import TableSwitchRow2 from "TableSwitchRow" /* 7880 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
-import AssetRegistryDefault from "AssetRegistry" /* 21070 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9446 */;
+import AssetRegistryDefault from "AssetRegistry" /* 21096 */;
 import react from "react" /* 19 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9447 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -194,7 +194,7 @@ class GuildSettingsModalIntegrationSettings extends PureComponent {
       tmp15Result2 = tmp15(5405);
       tmp19Result = closure_6(tmp16Result, obj5);
     }
-    const values = Object.values(tmp12(21069).IntegrationExpireGracePeriodTypes);
+    const values = Object.values(tmp12(21095).IntegrationExpireGracePeriodTypes);
     const found = values.filter(function isInteger(item) {
       return Number.isInteger(item);
     });
@@ -206,7 +206,7 @@ class GuildSettingsModalIntegrationSettings extends PureComponent {
     });
     const obj6 = { style: { flex: 1 }, contentContainerStyle: items, children: closure_7(Stack, obj7) };
     items = [{ paddingTop: 16 }, self.props.contentContainerStyle];
-    const Form = tmp15(8423).Form;
+    const Form = tmp15(8420).Form;
     obj7 = { style: iter.stackPadding, spacing: self(575).space.PX_24, children: items1 };
     Stack = tmp15(5925).Stack;
     const TableRowGroup = tmp15(7114).TableRowGroup;
@@ -246,11 +246,11 @@ class GuildSettingsModalIntegrationSettings extends PureComponent {
     items1[1] = closure_7(TableRowGroup2, obj9);
     const obj15 = { title: stringResult, value: integration.expire_behavior, onChange: self.handleExpireBehaviorChange, hasIcons: false, children: items3 };
     const TableRadioGroup = tmp15(7112).TableRadioGroup;
-    const obj16 = { value: tmp15(21071).IntegrationExpireBehaviorTypes.REMOVE_ROLE, label: intl6.string(tmp15(1114).t["6kpw4i"]) };
+    const obj16 = { value: tmp15(21097).IntegrationExpireBehaviorTypes.REMOVE_ROLE, label: intl6.string(tmp15(1114).t["6kpw4i"]) };
     const TableRadioRow = tmp15(7115).TableRadioRow;
     intl6 = tmp15(1114).intl;
     items3 = [closure_6(TableRadioRow, obj16), ];
-    const obj17 = { value: tmp15(21071).IntegrationExpireBehaviorTypes.KICK, label: intl7.string(tmp15(1114).t.fQUQIJ) };
+    const obj17 = { value: tmp15(21097).IntegrationExpireBehaviorTypes.KICK, label: intl7.string(tmp15(1114).t.fQUQIJ) };
     const TableRadioRow2 = tmp15(7115).TableRadioRow;
     intl7 = tmp15(1114).intl;
     items3[1] = closure_6(TableRadioRow2, obj17);

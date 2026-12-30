@@ -1,12 +1,12 @@
-// Module ID: 8003
-// Function ID: 8004
+// Module ID: 8009
+// Function ID: 8010
 // Name: conjurePreviewSurface
-// Dependencies: [5579, 5580, 5581, 8004, 2]
+// Dependencies: [5579, 5580, 5581, 8010, 2]
 // Exports: getConjureBuilderPreviewFrame, getConjureBuilderPreviewFrames, getConjureBuilderPreviewOverlayFrame, getConjurePreviewActivityFrame, getConjurePreviewFrameCustomId, getConjurePreviewGuildId, getConjurePreviewSurface, isConjurePreviewOverlayFrame, isConjurePreviewSurface, setConjureBuilderPreviewShownFrame
 
-// Module 8003 (conjurePreviewSurface)
+// Module 8009 (conjurePreviewSurface)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 8004 */;
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 8010 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
 import size from "module_2" /* 2 */;

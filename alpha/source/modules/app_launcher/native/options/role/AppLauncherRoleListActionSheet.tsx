@@ -1,16 +1,16 @@
-// Module ID: 13724
-// Function ID: 13725
+// Module ID: 13742
+// Function ID: 13743
 // Name: AppLauncherRoleListActionSheet
-// Dependencies: [32, 19, 7797, 5306, 5305, 1071, 21, 7884, 13722, 9432, 504, 7798, 7023, 5926, 6980, 6798, 5835, 13709, 13710, 2]
+// Dependencies: [32, 19, 7797, 5306, 5305, 1071, 21, 7884, 13740, 9430, 504, 7798, 7023, 5926, 6980, 6798, 5835, 13727, 13728, 2]
 // Exports: default
 
-// Module 13724 (AppLauncherRoleListActionSheet)
+// Module 13742 (AppLauncherRoleListActionSheet)
 import Constants from "Constants" /* 1071 */;
 import GuildRoleRecord from "GuildRoleRecord" /* 5306 */;
 import GuildRoleMemberActionCreatorsAll from "GuildRoleMemberActionCreators" /* 7798 */;
 import getIconColorOnRoleColor from "getIconColorOnRoleColor" /* 7884 */;
-import ShieldUserIcon from "ShieldUserIcon" /* 9432 */;
-import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13722 */;
+import ShieldUserIcon from "ShieldUserIcon" /* 9430 */;
+import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13740 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7797 */;

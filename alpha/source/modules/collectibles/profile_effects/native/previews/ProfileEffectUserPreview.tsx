@@ -1,13 +1,13 @@
-// Module ID: 9073
-// Function ID: 9074
+// Module ID: 9070
+// Function ID: 9071
 // Name: ProfileEffectUserPreview
-// Dependencies: [19, 21, 9074, 1114, 2]
+// Dependencies: [19, 21, 9071, 1114, 2]
 // Exports: default
 
-// Module 9073 (ProfileEffectUserPreview)
+// Module 9070 (ProfileEffectUserPreview)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1114 */;
-import UserProfilePreviewDefault from "UserProfilePreview" /* 9074 */;
+import UserProfilePreviewDefault from "UserProfilePreview" /* 9071 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

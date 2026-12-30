@@ -1,10 +1,10 @@
-// Module ID: 10350
-// Function ID: 10351
+// Module ID: 10348
+// Function ID: 10349
 // Name: useDiscountedPremiumPlan
 // Dependencies: [19, 6205, 504, 2]
 // Exports: useDiscountedPremiumPlan
 
-// Module 10350 (useDiscountedPremiumPlan)
+// Module 10348 (useDiscountedPremiumPlan)
 import react from "react" /* 19 */;
 import IAPStore from "IAPStore" /* 6205 */;
 import size from "module_2" /* 2 */;

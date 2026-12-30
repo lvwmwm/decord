@@ -1,20 +1,20 @@
-// Module ID: 11245
-// Function ID: 11246
+// Module ID: 11264
+// Function ID: 11265
 // Name: SpotifyUtils
-// Dependencies: [5, 2148, 7953, 7950, 7951, 1071, 1088, 7644, 7952, 11244, 2]
+// Dependencies: [5, 2148, 7955, 7952, 7953, 1071, 1088, 7644, 7954, 11263, 2]
 // Exports: ensureSpotifyPlayable, ensureSpotifyPremium, getSpotifyMetadataFromActivity, isSpotifyPlayable, isSpotifyPremium
 
-// Module 11245 (SpotifyUtils)
+// Module 11264 (SpotifyUtils)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import PlatformsDefault from "Platforms" /* 7644 */;
-import SpotifyActionCreators from "SpotifyActionCreators" /* 7952 */;
-import UserActivityActionCreators from "UserActivityActionCreators" /* 11244 */;
+import SpotifyActionCreators from "SpotifyActionCreators" /* 7954 */;
+import UserActivityActionCreators from "UserActivityActionCreators" /* 11263 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import RunningGameStore from "RunningGameStore" /* 2148 */;
-import SpotifyProtocolStore from "SpotifyProtocolStore" /* 7953 */;
-import SpotifyStore from "SpotifyStore" /* 7950 */;
-import SpotifyConstants from "SpotifyConstants" /* 7951 */;
+import SpotifyProtocolStore from "SpotifyProtocolStore" /* 7955 */;
+import SpotifyStore from "SpotifyStore" /* 7952 */;
+import SpotifyConstants from "SpotifyConstants" /* 7953 */;
 import size from "module_2" /* 2 */;
 
 let TRACK, closure_3, closure_4;
@@ -157,7 +157,7 @@ export function ensureSpotifyPlayable() {
     if (isObservedAppRunning(obj2.get(PlatformTypes.SPOTIFY).name)) {
       if (playableComputerDevices.length > 0) {
         ({ socket, device } = playableComputerDevices[0]);
-        const obj3 = playableComputerDevices(7952);
+        const obj3 = playableComputerDevices(7954);
         obj3.setActiveDevice(socket.accountId, device.id);
         const obj4 = { socket, device };
         return Promise.resolve(obj4);

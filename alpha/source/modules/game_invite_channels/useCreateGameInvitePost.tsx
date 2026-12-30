@@ -1,20 +1,20 @@
-// Module ID: 14339
-// Function ID: 14340
+// Module ID: 14357
+// Function ID: 14358
 // Name: useCreateGameInvitePost
-// Dependencies: [5, 32, 19, 7975, 7974, 10183, 1071, 5256, 13038, 10107, 504, 12811, 10182, 9245, 2]
+// Dependencies: [5, 32, 19, 7977, 7976, 10181, 1071, 5256, 13056, 10105, 504, 12829, 10180, 9242, 2]
 // Exports: useCreateGameInvitePost
 
-// Module 14339 (useCreateGameInvitePost)
+// Module 14357 (useCreateGameInvitePost)
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
-import SlowmodeStore2 from "SlowmodeStore" /* 10183 */;
-import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12811 */;
-import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 13038 */;
+import SlowmodeStore2 from "SlowmodeStore" /* 10181 */;
+import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12829 */;
+import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 13056 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import LocalActivityStore from "LocalActivityStore" /* 7975 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7974 */;
+import LocalActivityStore from "LocalActivityStore" /* 7977 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7976 */;
 import size from "module_2" /* 2 */;
 
 const SlowmodeStore = SlowmodeStore2;

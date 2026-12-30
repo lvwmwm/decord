@@ -1,8 +1,8 @@
-// Module ID: 17357
-// Function ID: 17358
+// Module ID: 17418
+// Function ID: 17419
 // Dependencies: [2]
 
-// Module 17357
+// Module 17418
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/SecurityKeySpotIllustration-1x.png.js");

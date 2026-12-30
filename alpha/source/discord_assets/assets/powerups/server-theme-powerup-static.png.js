@@ -1,8 +1,8 @@
-// Module ID: 18937
-// Function ID: 18938
+// Module ID: 18992
+// Function ID: 18993
 // Dependencies: [2]
 
-// Module 18937
+// Module 18992
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/powerups/server-theme-powerup-static.png.js");

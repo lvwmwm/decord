@@ -1,9 +1,9 @@
-// Module ID: 19896
-// Function ID: 19897
+// Module ID: 19921
+// Function ID: 19922
 // Name: ConjureHomeFeatureList
-// Dependencies: [19, 17, 21, 5398, 575, 7851, 5953, 9648, 5926, 8978, 12687, 1114, 4499, 5917, 6144, 11335, 671, 19897, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 7851, 5953, 9646, 5926, 8975, 12705, 1114, 4499, 5917, 6144, 11354, 671, 19922, 2]
 
-// Module 19896 (ConjureHomeFeatureList)
+// Module 19921 (ConjureHomeFeatureList)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import intl3 from "intl" /* 1114 */;
@@ -11,8 +11,8 @@ import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import CircleCheckIcon2 from "CircleCheckIcon" /* 7851 */;
-import ShieldIcon2 from "ShieldIcon" /* 11335 */;
-import RobotIcon2 from "RobotIcon" /* 12687 */;
+import ShieldIcon2 from "ShieldIcon" /* 11354 */;
+import RobotIcon2 from "RobotIcon" /* 12705 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -196,20 +196,20 @@ let closure_14 = {
     items3 = [styles.pill, { left: nativeDefault.space.PX_6 }];
     const obj7 = { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_WARNING };
     ({ left: nativeDefault.space.PX_6 });
-    const TrophyIcon = styles(9648).TrophyIcon;
+    const TrophyIcon = styles(9646).TrophyIcon;
     items4 = [closure_5(TrophyIcon, obj7), closure_5(styles(5926).Text, { variant: "footnote/semibold", color: "text-overlay-light", children: 128 })];
     items1[4] = closure_6(closure_4, obj5);
     const obj8 = { style: items5, children: items6 };
     items5 = [styles.pill, { right: nativeDefault.space.PX_6 }];
     const obj10 = { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
     ({ right: nativeDefault.space.PX_6 });
-    const HeartIcon = styles(8978).HeartIcon;
+    const HeartIcon = styles(8975).HeartIcon;
     items6 = [closure_5(HeartIcon, obj10), , ];
     const obj11 = { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
-    const HeartIcon2 = styles(8978).HeartIcon;
+    const HeartIcon2 = styles(8975).HeartIcon;
     items6[1] = closure_5(HeartIcon2, obj11);
     const obj12 = { size: "xxs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT };
-    const HeartIcon3 = styles(8978).HeartIcon;
+    const HeartIcon3 = styles(8975).HeartIcon;
     items6[2] = closure_5(HeartIcon3, obj12);
     items1[5] = closure_6(closure_4, obj8);
     return closure_6(tmp, obj);

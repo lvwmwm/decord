@@ -1,16 +1,16 @@
-// Module ID: 17193
-// Function ID: 17194
+// Module ID: 17254
+// Function ID: 17255
 // Name: FloatingNavBar
-// Dependencies: [19, 17, 21, 575, 5398, 9365, 5926, 1637, 5431, 9896, 5953, 2]
+// Dependencies: [19, 17, 21, 575, 5398, 9363, 5926, 1637, 5431, 9894, 5953, 2]
 // Exports: FloatingNavBarButton, FloatingNavBarTabButton, FloatingNavBarTabList, default
 
-// Module 17193 (FloatingNavBar)
+// Module 17254 (FloatingNavBar)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import native from "native" /* 5431 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
-import native2 from "native" /* 9365 */;
-import useUserProfileFloatingNavBarColorsDefault from "useUserProfileFloatingNavBarColors" /* 9896 */;
+import native2 from "native" /* 9363 */;
+import useUserProfileFloatingNavBarColorsDefault from "useUserProfileFloatingNavBarColors" /* 9894 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

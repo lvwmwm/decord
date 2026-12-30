@@ -1,15 +1,15 @@
-// Module ID: 15007
-// Function ID: 15008
+// Module ID: 15027
+// Function ID: 15028
 // Name: SingleVideoCall
-// Dependencies: [19, 10122, 21, 1637, 7835, 14768, 1189, 14755, 5970, 5978, 2]
+// Dependencies: [19, 10120, 21, 1637, 7835, 14786, 1189, 14773, 5970, 5978, 2]
 // Exports: default
 
-// Module 15007 (SingleVideoCall)
+// Module 15027 (SingleVideoCall)
 import Fragment from "Fragment" /* 21 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5970 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import react from "react" /* 19 */;
-import ChannelCallStore from "ChannelCallStore" /* 10122 */;
+import ChannelCallStore from "ChannelCallStore" /* 10120 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

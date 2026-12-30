@@ -1,9 +1,9 @@
-// Module ID: 15216
-// Function ID: 15217
+// Module ID: 15287
+// Function ID: 15288
 // Name: GuildChannelHeader
-// Dependencies: [32, 19, 17, 15217, 5981, 5253, 7973, 5250, 5767, 5262, 5340, 1392, 1071, 5245, 21, 5917, 575, 504, 12326, 7155, 11560, 1114, 6023, 15212, 12308, 7907, 15218, 5926, 9917, 5234, 2198, 6921, 11984, 11503, 7906, 15219, 15205, 2]
+// Dependencies: [32, 19, 17, 15288, 5981, 5253, 7975, 5250, 5767, 5262, 5340, 1392, 1071, 5245, 21, 5917, 575, 504, 12344, 7155, 11578, 1114, 6023, 15283, 12326, 7907, 11158, 5926, 9915, 5234, 2198, 6921, 12002, 11521, 7906, 15289, 15276, 2]
 
-// Module 15216 (GuildChannelHeader)
+// Module 15287 (GuildChannelHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -11,14 +11,14 @@ import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import useChannelName from "useChannelName" /* 6023 */;
-import age_gate_AgeGateUtils from "age_gate/AgeGateUtils" /* 11560 */;
-import ChannelHeader from "ChannelHeader" /* 15205 */;
-import openConjureAppChannelSheetDefault from "openConjureAppChannelSheet" /* 15219 */;
+import age_gate_AgeGateUtils from "age_gate/AgeGateUtils" /* 11578 */;
+import ChannelHeader from "ChannelHeader" /* 15276 */;
+import openConjureAppChannelSheetDefault from "openConjureAppChannelSheet" /* 15289 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelMemberCountStore from "ChannelMemberCountStore" /* 15217 */;
+import ChannelMemberCountStore from "ChannelMemberCountStore" /* 15288 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 7973 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7975 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5767 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -98,7 +98,7 @@ function GuildChannelMemberCount(channel) {
     if (null != online) {
       let num2 = 500;
     }
-    const tmpResult = tmp(12326);
+    const tmpResult = tmp(12344);
     let tmp6 = tmpResult;
     let tmp7 = online;
     let tmp8 = total;
@@ -146,7 +146,7 @@ function ChannelLinkedLobbyCoachmark(guild) {
   const channel = guild.channel;
   _slicedToArray = undefined;
   const iconRef = guild.iconRef;
-  let tmp = guild(9917);
+  let tmp = guild(9915);
   const useSelectedDismissibleContent = tmp.useSelectedDismissibleContent;
   const items = [guild(5234).DismissibleContent.CHANNEL_LINKED_LOBBY_EDUCATION_TOOLTIP];
   const tmp2 = _slicedToArray(useSelectedDismissibleContent(items, { bypassAutoDismiss: true }), 2);
@@ -191,7 +191,7 @@ function ChannelLinkedLobbyCoachmark(guild) {
     }
     return obj;
   }, items1);
-  let obj = guild(11984);
+  let obj = guild(12002);
   const coachmark = obj.useCoachmark(iconRef, memo);
   return null;
 }

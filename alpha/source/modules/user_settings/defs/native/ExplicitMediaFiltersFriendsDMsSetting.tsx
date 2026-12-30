@@ -1,17 +1,17 @@
-// Module ID: 17399
-// Function ID: 17400
+// Module ID: 17460
+// Function ID: 17461
 // Name: ExplicitMediaFiltersFriendsDMsSetting
-// Dependencies: [8661, 17400, 8854, 8512, 1114, 17401, 12393, 17403, 2]
+// Dependencies: [8658, 17461, 8851, 8509, 1114, 17462, 12411, 17464, 2]
 
-// Module 17399 (ExplicitMediaFiltersFriendsDMsSetting)
+// Module 17460 (ExplicitMediaFiltersFriendsDMsSetting)
 import intl4 from "intl" /* 1114 */;
-import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8512 */;
-import SettingsConstants from "SettingsConstants" /* 8661 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8854 */;
-import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 17400 */;
-import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 17401 */;
-import useSensitiveMediaSettingDisabled from "useSensitiveMediaSettingDisabled" /* 17403 */;
-import SettingBuilders from "SettingBuilders" /* 12393 */;
+import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8509 */;
+import SettingsConstants from "SettingsConstants" /* 8658 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8851 */;
+import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 17461 */;
+import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 17462 */;
+import useSensitiveMediaSettingDisabled from "useSensitiveMediaSettingDisabled" /* 17464 */;
+import SettingBuilders from "SettingBuilders" /* 12411 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

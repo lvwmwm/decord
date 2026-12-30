@@ -1,12 +1,12 @@
-// Module ID: 14380
-// Function ID: 14381
+// Module ID: 14398
+// Function ID: 14399
 // Name: useConjureChannelProject
-// Dependencies: [5311, 5262, 5330, 1392, 5552, 7906, 504, 1456, 14123, 2]
+// Dependencies: [5311, 5262, 5330, 1392, 5552, 7908, 7906, 504, 1456, 14141, 2]
 // Exports: default
 
-// Module 14380 (useConjureChannelProject)
+// Module 14398 (useConjureChannelProject)
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5552 */;
-import useEditableConjureProject from "useEditableConjureProject" /* 14123 */;
+import useEditableConjureProject from "useEditableConjureProject" /* 14141 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
@@ -20,8 +20,13 @@ let result = size.fileFinishedImporting("modules/conjure/app_channel/useConjureC
 
 export default function useConjureChannelProject(guild_id) {
   const tmp = require;
-  const obj = require("ConjureUtils");
-  const conjureChannelAppIdResult = obj.conjureChannelAppId(guild_id);
+  const obj = require("conjureDMAppChannel");
+  const dMAppChannelApplicationId = obj.useDMAppChannelApplicationId(guild_id);
+  const obj2 = require("ConjureUtils");
+  let conjureChannelAppIdResult = obj2.conjureChannelAppId(guild_id);
+  if (conjureChannelAppIdResult == null) {
+    conjureChannelAppIdResult = dMAppChannelApplicationId;
+  }
   require = conjureChannelAppIdResult;
   guild_id = undefined;
   if (guild_id != null) {
@@ -31,9 +36,9 @@ export default function useConjureChannelProject(guild_id) {
     guild_id = null;
   }
   const items = [ConjureProjectStore, GuildStore, GuildMemberStore, PermissionStore, UserStore, ];
-  const useStateFromStores = tmp(tmp2[6]).useStateFromStores;
-  tmp(guild_id[6]);
-  items[5] = tmp(guild_id[7]).ApexExperimentStore;
+  const useStateFromStores = tmp(tmp2[7]).useStateFromStores;
+  tmp(guild_id[7]);
+  items[5] = tmp(guild_id[8]).ApexExperimentStore;
   const items1 = [conjureChannelAppIdResult, guild_id];
   return useStateFromStores(items, () => {
     if (null == require) {

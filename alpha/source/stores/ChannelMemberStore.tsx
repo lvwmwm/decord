@@ -1,9 +1,9 @@
-// Module ID: 7973
-// Function ID: 7974
+// Module ID: 7975
+// Function ID: 7976
 // Name: ChannelMemberStore
-// Dependencies: [5824, 5987, 502, 5250, 5767, 5311, 5305, 5262, 5787, 7974, 1392, 1071, 1114, 5335, 1254, 12, 1083, 504, 572, 2]
+// Dependencies: [5824, 5987, 502, 5250, 5767, 5311, 5305, 5262, 5787, 7976, 1392, 1071, 1114, 5335, 1254, 12, 1083, 504, 572, 2]
 
-// Module 7973 (ChannelMemberStore)
+// Module 7975 (ChannelMemberStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -19,7 +19,7 @@ import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PresenceStore from "PresenceStore" /* 5787 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7974 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7976 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -219,7 +219,7 @@ class MemberList {
             if (null != guild) {
               role = GuildRoleStore.getRole(guild.id, id);
             }
-            obj2 = { type: obj.GROUP, key: id, id, title: str, count, index: "round" };
+            obj2 = { type: obj.GROUP, key: id, id, title: str, count, index: "d" };
             str = "";
             if (null != role) {
               str = role.name;
@@ -304,7 +304,7 @@ class MemberList {
             if (null != guild) {
               role = GuildRoleStore.getRole(guild.id, id);
             }
-            obj2 = { type: obj.GROUP, key: id, id, title: str, count, index: "round" };
+            obj2 = { type: obj.GROUP, key: id, id, title: str, count, index: "d" };
             str = "";
             if (null != role) {
               str = role.name;

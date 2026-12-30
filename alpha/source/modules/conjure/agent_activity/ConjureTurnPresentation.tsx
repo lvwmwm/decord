@@ -1,11 +1,11 @@
-// Module ID: 19746
-// Function ID: 19747
+// Module ID: 19779
+// Function ID: 19780
 // Name: ConjureTurnPresentation
-// Dependencies: [7983, 2]
+// Dependencies: [7985, 2]
 // Exports: resolveAttachmentHost, resolveTurnPresentation, turnLeadsWithStretch
 
-// Module 19746 (ConjureTurnPresentation)
-import ConjureTimelineTree from "ConjureTimelineTree" /* 7983 */;
+// Module 19779 (ConjureTurnPresentation)
+import ConjureTimelineTree from "ConjureTimelineTree" /* 7985 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/agent_activity/ConjureTurnPresentation.tsx");

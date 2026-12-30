@@ -1,9 +1,9 @@
-// Module ID: 17249
-// Function ID: 17250
+// Module ID: 17310
+// Function ID: 17311
 // Name: SettingsAccountHeader
-// Dependencies: [19, 17, 5340, 1392, 1071, 8187, 21, 5398, 575, 17250, 1114, 8444, 504, 7533, 7048, 7023, 5940, 2]
+// Dependencies: [19, 17, 5340, 1392, 1071, 8184, 21, 5398, 575, 17311, 1114, 8441, 504, 7533, 7048, 7023, 5940, 2]
 
-// Module 17249 (SettingsAccountHeader)
+// Module 17310 (SettingsAccountHeader)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,9 +12,9 @@ import intl from "intl" /* 1114 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 7048 */;
 import UserSettingsAccountUnverifiedHeader from "UserSettingsAccountUnverifiedHeader" /* 7533 */;
-import Constants2 from "Constants" /* 8187 */;
-import openUserSettings from "openUserSettings" /* 8444 */;
-import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 17250 */;
+import Constants2 from "Constants" /* 8184 */;
+import openUserSettings from "openUserSettings" /* 8441 */;
+import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 17311 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;

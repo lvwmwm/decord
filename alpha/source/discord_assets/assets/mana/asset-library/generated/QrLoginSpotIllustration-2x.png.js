@@ -1,8 +1,8 @@
-// Module ID: 15751
-// Function ID: 15752
+// Module ID: 15828
+// Function ID: 15829
 // Dependencies: [2]
 
-// Module 15751
+// Module 15828
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/QrLoginSpotIllustration-2x.png.js");

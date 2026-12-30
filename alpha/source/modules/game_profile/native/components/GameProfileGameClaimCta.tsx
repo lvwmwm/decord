@@ -1,10 +1,10 @@
-// Module ID: 9808
-// Function ID: 9809
+// Module ID: 9806
+// Function ID: 9807
 // Name: GameProfileGameClaimCta
-// Dependencies: [5, 19, 1071, 21, 9610, 9809, 9813, 2126, 5940, 1114, 2]
+// Dependencies: [5, 19, 1071, 21, 9608, 9807, 9811, 2126, 5940, 1114, 2]
 // Exports: default
 
-// Module 9808 (GameProfileGameClaimCta)
+// Module 9806 (GameProfileGameClaimCta)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

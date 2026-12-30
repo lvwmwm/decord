@@ -1,10 +1,10 @@
-// Module ID: 13575
-// Function ID: 13576
+// Module ID: 13593
+// Function ID: 13594
 // Name: useCanShowAppLauncherOnboarding
-// Dependencies: [32, 5250, 5767, 1392, 13576, 13577, 6896, 1088, 504, 11, 5234, 9917, 7932, 2]
+// Dependencies: [32, 5250, 5767, 1392, 13594, 13595, 6896, 1088, 504, 11, 5234, 9915, 7934, 2]
 // Exports: default
 
-// Module 13575 (useCanShowAppLauncherOnboarding)
+// Module 13593 (useCanShowAppLauncherOnboarding)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6896 */;
@@ -12,8 +12,8 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5767 */;
 import UserStore from "UserStore" /* 1392 */;
-import AppLauncherOnboardingPersistedStore from "AppLauncherOnboardingPersistedStore" /* 13576 */;
-import AppLauncherOnboardingStore from "AppLauncherOnboardingStore" /* 13577 */;
+import AppLauncherOnboardingPersistedStore from "AppLauncherOnboardingPersistedStore" /* 13594 */;
+import AppLauncherOnboardingStore from "AppLauncherOnboardingStore" /* 13595 */;
 import size from "module_2" /* 2 */;
 
 const BuiltInSectionId = ApplicationCommandConstants.BuiltInSectionId;
@@ -70,7 +70,7 @@ export default function useCanShowAppLauncherOnboarding(channelId) {
   if (!tmp16) {
     items4.push(channelId(5234).DismissibleContent.APP_LAUNCHER_GLOBAL_SEARCH_ONBOARDING);
   }
-  const tmp2Result11 = channelId(9917);
+  const tmp2Result11 = channelId(9915);
   const first = _slicedToArray(tmp2Result11.useSelectedDismissibleContent(items4), 1)[0];
   const APP_LAUNCHER_GLOBAL_SEARCH_ONBOARDING = tmp2(5234).DismissibleContent.APP_LAUNCHER_GLOBAL_SEARCH_ONBOARDING;
   const items5 = [AppLauncherOnboardingStore];
@@ -103,12 +103,12 @@ export default function useCanShowAppLauncherOnboarding(channelId) {
     applicationId = recentApplicationCommandMetadata.applicationId;
   }
   const BUILT_IN = BuiltInSectionId.BUILT_IN;
-  const tmp2Result14 = channelId(7932);
+  const tmp2Result14 = channelId(7934);
   result = tmp2Result14.useIsDismissibleContentDismissed_UNSAFE(tmp2(5234).DismissibleContent.APP_LAUNCHER_ONBOARDING_BOTS_BANNER);
-  const tmp2Result15 = channelId(7932);
+  const tmp2Result15 = channelId(7934);
   let result1 = tmp2Result15.useIsDismissibleContentDismissed_UNSAFE(tmp2(5234).DismissibleContent.APP_LAUNCHER_ONBOARDING_APPS_BANNER);
   let tmp31 = null != stateFromStores4;
-  const tmp2Result16 = channelId(7932);
+  const tmp2Result16 = channelId(7934);
   const result2 = tmp2Result16.useIsDismissibleContentDismissed_UNSAFE(tmp2(5234).DismissibleContent.APP_LAUNCHER_ONBOARDING_ACTIVITIES_BANNER);
   if (tmp31) {
     tmp31 = stateFromStores4.channelId === channelId;

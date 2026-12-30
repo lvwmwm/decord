@@ -1,15 +1,15 @@
-// Module ID: 16377
-// Function ID: 16378
+// Module ID: 16440
+// Function ID: 16441
 // Name: ConjureBotProfileOriginalCreator
-// Dependencies: [19, 21, 5835, 16269, 16271, 12937, 2]
+// Dependencies: [19, 21, 5835, 16332, 16334, 12955, 2]
 // Exports: default
 
-// Module 16377 (ConjureBotProfileOriginalCreator)
+// Module 16440 (ConjureBotProfileOriginalCreator)
 import Fragment from "Fragment" /* 21 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import ConjureAppProfileCreator from "ConjureAppProfileCreator" /* 12937 */;
-import useConjureBotApplicationDefault from "useConjureBotApplication" /* 16269 */;
-import useConjureBotProfileFooterDefault from "useConjureBotProfileFooter" /* 16271 */;
+import ConjureAppProfileCreator from "ConjureAppProfileCreator" /* 12955 */;
+import useConjureBotApplicationDefault from "useConjureBotApplication" /* 16332 */;
+import useConjureBotProfileFooterDefault from "useConjureBotProfileFooter" /* 16334 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 16976
-// Function ID: 16977
+// Module ID: 17039
+// Function ID: 17040
 // Name: userProfile
-// Dependencies: [5, 5836, 1392, 5978, 8039, 2]
+// Dependencies: [5, 5836, 1392, 5978, 8051, 2]
 // Exports: isAnyUserProfileOpen, openUserProfile
 
-// Module 16976 (userProfile)
+// Module 17039 (userProfile)
 import showUserProfileActionSheet from "showUserProfileActionSheet" /* 5978 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ActionSheetStore from "ActionSheetStore" /* 5836 */;

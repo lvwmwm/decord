@@ -1,20 +1,20 @@
-// Module ID: 12343
-// Function ID: 12344
+// Module ID: 12361
+// Function ID: 12362
 // Name: ChatBanner
-// Dependencies: [19, 17, 5981, 5577, 12344, 1071, 21, 5398, 575, 12345, 12346, 504, 11, 1259, 5786, 7781, 5926, 1114, 5940, 7947, 8449, 7032, 7778, 12347, 2]
+// Dependencies: [19, 17, 5981, 5577, 12362, 1071, 21, 5398, 575, 12363, 12364, 504, 11, 1259, 5786, 7781, 5926, 1114, 5940, 7949, 8446, 7032, 7778, 12365, 2]
 // Exports: default
 
-// Module 12343 (ChatBanner)
+// Module 12361 (ChatBanner)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
 import ReadStateActionCreators from "ReadStateActionCreators" /* 7778 */;
 import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7781 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8449 */;
-import ChatOverlayConstants from "ChatOverlayConstants" /* 12344 */;
-import useShowChannelOptInNoticeDefault from "useShowChannelOptInNotice" /* 12345 */;
-import useAllowedChatOverlaysDefault from "useAllowedChatOverlays" /* 12346 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8446 */;
+import ChatOverlayConstants from "ChatOverlayConstants" /* 12362 */;
+import useShowChannelOptInNoticeDefault from "useShowChannelOptInNotice" /* 12363 */;
+import useAllowedChatOverlaysDefault from "useAllowedChatOverlays" /* 12364 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
@@ -115,7 +115,7 @@ function ArchivedLockedThreadChatBanner(channel) {
     const merged1 = Object.assign(obj3.collectChannelAnalyticsMetadata(channel));
     track(CHANNEL_BANNER_VIEWED, obj);
   }, items);
-  let obj = channel(7947);
+  let obj = channel(7949);
   let canUnarchiveThread = obj.useCanUnarchiveThread(channel);
   let obj2 = { style: tmp.threadBannerContainer, children: items1 };
   let obj3 = { lineClamp: 4, style: tmp.threadBannerTitle, variant: "body-sm/medium", color: "text-default", children: stringResult };
@@ -178,7 +178,7 @@ function LockedThreadChatBanner(channel) {
     const merged1 = Object.assign(obj3.collectChannelAnalyticsMetadata(channel));
     track(CHANNEL_BANNER_VIEWED, obj);
   }, items);
-  let obj = channel(7947);
+  let obj = channel(7949);
   let isThreadModerator = obj.useIsThreadModerator(channel);
   let obj2 = { style: tmp.threadBannerContainer, children: items1 };
   let obj3 = { lineClamp: 4, style: tmp.threadBannerTitle, variant: "body-sm/medium", color: "text-default", children: stringResult };
@@ -268,7 +268,7 @@ function NewMessagesChatBar(channel) {
       const PressableOpacity2 = tmp2(7032).PressableOpacity;
       intl2 = tmp2(1114).intl;
       obj7 = { size: "sm", color: nativeDefault.colors.WHITE };
-      XSmallBoldIcon = tmp2(12347).XSmallBoldIcon;
+      XSmallBoldIcon = tmp2(12365).XSmallBoldIcon;
       items1[1] = closure_12(PressableOpacity2, obj6);
       tmp5 = closure_13(closure_4, obj2);
     }

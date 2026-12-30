@@ -1,25 +1,25 @@
-// Module ID: 19066
-// Function ID: 19067
+// Module ID: 19119
+// Function ID: 19120
 // Name: WaterwheelsDiscoverPanel
-// Dependencies: [5, 32, 19, 17, 1249, 9178, 502, 1392, 9191, 1071, 21, 575, 5398, 5835, 15816, 19067, 9194, 12188, 19079, 9190, 19082, 19088, 1503, 5947, 9192, 8444, 19091, 19092, 7793, 19097, 19098, 1114, 2773, 9188, 504, 15775, 18819, 12697, 1245, 2]
+// Dependencies: [5, 32, 19, 17, 1249, 9175, 502, 1392, 9188, 1071, 21, 575, 5398, 5835, 15893, 19120, 9191, 12206, 19132, 9187, 19135, 19141, 1503, 5947, 9189, 8441, 19144, 19145, 7793, 19150, 19151, 1114, 2773, 9185, 504, 15852, 18874, 12715, 1245, 2]
 // Exports: default
 
-// Module 19066 (WaterwheelsDiscoverPanel)
+// Module 19119 (WaterwheelsDiscoverPanel)
 import nativeDefault from "native" /* 575 */;
-import openUserSettings from "openUserSettings" /* 8444 */;
-import WaterwheelsDiscoverContentTypesExperiment from "WaterwheelsDiscoverContentTypesExperiment" /* 9192 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15775 */;
-import useWaterwheelsDiscoverAnalytics from "useWaterwheelsDiscoverAnalytics" /* 19088 */;
-import WaterwheelsDiscoverStatusDefault from "WaterwheelsDiscoverStatus" /* 19098 */;
+import openUserSettings from "openUserSettings" /* 8441 */;
+import WaterwheelsDiscoverContentTypesExperiment from "WaterwheelsDiscoverContentTypesExperiment" /* 9189 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15852 */;
+import useWaterwheelsDiscoverAnalytics from "useWaterwheelsDiscoverAnalytics" /* 19141 */;
+import WaterwheelsDiscoverStatusDefault from "WaterwheelsDiscoverStatus" /* 19151 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
-import ICYMIStore from "ICYMIStore" /* 9178 */;
+import ICYMIStore from "ICYMIStore" /* 9175 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1392 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 9191 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 9188 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -765,7 +765,7 @@ export default function WaterwheelsDiscoverPanel(style) {
   let waterwheelsDiscoverEnabled;
   style = style.style;
   let tmp = closure_22();
-  let obj = waterwheelsDiscoverEnabled(9188);
+  let obj = waterwheelsDiscoverEnabled(9185);
   waterwheelsDiscoverEnabled = obj.useWaterwheelsDiscoverEnabled(WaterwheelsDiscoverPanel_str);
   const items = [AuthenticationStore, UserStore, ApexExperimentStore];
   const obj2 = waterwheelsDiscoverEnabled(504);
@@ -788,11 +788,11 @@ export default function WaterwheelsDiscoverPanel(style) {
   }, items1);
   const obj3 = { style, children: tmp7Result };
   tmp7Result = null;
-  const tmp8 = gateReady(18819);
+  const tmp8 = gateReady(18874);
   if (waterwheelsDiscoverEnabled) {
     const obj4 = { style: tmp.content, children: closure_15(ErrorBoundary, obj5, userId) };
     obj5 = {
-      onReset: waterwheelsDiscoverEnabled(19082).retryWaterwheelsDiscover,
+      onReset: waterwheelsDiscoverEnabled(19135).retryWaterwheelsDiscover,
       onError(arg0) {
           const obj = gateReady(dependencyMap[38]);
           return obj.captureException(arg0, { tags: { feature: "waterwheels_discover" } });
@@ -803,7 +803,7 @@ export default function WaterwheelsDiscoverPanel(style) {
         },
       children: closure_15(WaterwheelsDiscoverFeed, obj6)
     };
-    ErrorBoundary = tmp2(12697).ErrorBoundary;
+    ErrorBoundary = tmp2(12715).ErrorBoundary;
     obj6 = { enabled: waterwheelsDiscoverEnabled };
     tmp7Result = tmp7(closure_7, obj4);
   }

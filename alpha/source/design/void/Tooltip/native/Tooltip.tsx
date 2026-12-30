@@ -1,10 +1,10 @@
-// Module ID: 16641
-// Function ID: 16642
+// Module ID: 16704
+// Function ID: 16705
 // Name: Tooltip
 // Dependencies: [19, 17, 1071, 21, 5398, 575, 1258, 5926, 1189, 2]
 // Exports: default
 
-// Module 16641 (Tooltip)
+// Module 16704 (Tooltip)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

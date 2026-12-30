@@ -1,10 +1,10 @@
-// Module ID: 8865
-// Function ID: 8866
+// Module ID: 8862
+// Function ID: 8863
 // Name: ComponentStateContext
-// Dependencies: [32, 19, 8611, 5331, 5250, 5311, 6242, 1392, 8866, 21, 2126, 6347, 6344, 6343, 504, 8663, 7947, 8868, 8871, 572, 5935, 6338, 2]
+// Dependencies: [32, 19, 8608, 5331, 5250, 5311, 6242, 1392, 8863, 21, 2126, 6347, 6344, 6343, 504, 8660, 7949, 8865, 8868, 572, 5935, 6338, 2]
 // Exports: ComponentStateContextProvider, useComponentContainerId, useComponentError, useComponentState, useComponentStateContext, useExecuteComponentInteraction, useGetActionComponentState
 
-// Module 8865 (ComponentStateContext)
+// Module 8862 (ComponentStateContext)
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Server from "Server" /* 2126 */;
@@ -13,13 +13,13 @@ import InteractionTypes from "InteractionTypes" /* 6343 */;
 import InteractionComponentTypes from "InteractionComponentTypes" /* 6347 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import InteractionStore from "InteractionStore" /* 8611 */;
+import InteractionStore from "InteractionStore" /* 8608 */;
 import LurkingStore from "LurkingStore" /* 5331 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildVerificationStore from "GuildVerificationStore" /* 6242 */;
 import UserStore from "UserStore" /* 1392 */;
-import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8866 */;
+import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8863 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -141,16 +141,16 @@ function useShouldDisableInteractiveComponents(channel_id) {
     return flag;
   });
   let guild_id;
-  const useCurrentUserCommunicationDisabled = channel(8663).useCurrentUserCommunicationDisabled;
-  channel(8663);
+  const useCurrentUserCommunicationDisabled = channel(8660).useCurrentUserCommunicationDisabled;
+  channel(8660);
   if (channel != null) {
     guild_id = channel.guild_id;
   }
   const tmp8 = _slicedToArray(useCurrentUserCommunicationDisabled(guild_id), 2)[1];
-  const tmpResult = tmp(7947);
+  const tmpResult = tmp(7949);
   const isThreadModerator = tmpResult.useIsThreadModerator(channel);
   let tmp11 = !stateFromStores;
-  const tmpResult2 = tmp(7947);
+  const tmpResult2 = tmp(7949);
   const canUnarchiveThread = tmpResult2.useCanUnarchiveThread(channel);
   if (stateFromStores) {
     tmp11 = stateFromStores1;

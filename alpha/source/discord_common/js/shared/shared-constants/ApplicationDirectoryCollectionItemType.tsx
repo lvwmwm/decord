@@ -1,9 +1,9 @@
-// Module ID: 11220
-// Function ID: 11221
+// Module ID: 11239
+// Function ID: 11240
 // Name: ApplicationDirectoryCollectionItemType
 // Dependencies: [2]
 
-// Module 11220 (ApplicationDirectoryCollectionItemType)
+// Module 11239 (ApplicationDirectoryCollectionItemType)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set([1, 2, 3]) };

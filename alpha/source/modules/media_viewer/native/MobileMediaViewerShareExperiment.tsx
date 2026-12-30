@@ -1,10 +1,10 @@
-// Module ID: 9215
-// Function ID: 9216
+// Module ID: 9212
+// Function ID: 9213
 // Name: MobileMediaViewerShareExperiment
 // Dependencies: [1456, 2]
 // Exports: getMobileMediaViewerShareExperimentEnabled, useMobileMediaViewerShareExperimentEnabled
 
-// Module 9215 (MobileMediaViewerShareExperiment)
+// Module 9212 (MobileMediaViewerShareExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

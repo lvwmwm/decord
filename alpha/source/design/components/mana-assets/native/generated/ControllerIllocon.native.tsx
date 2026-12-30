@@ -1,15 +1,15 @@
-// Module ID: 14236
-// Function ID: 14237
+// Module ID: 14254
+// Function ID: 14255
 // Name: ControllerIllocon
-// Dependencies: [19, 21, 14237, 14238, 14239, 7123, 6122, 2]
+// Dependencies: [19, 21, 14255, 14256, 14257, 7123, 6122, 2]
 
-// Module 14236 (ControllerIllocon)
+// Module 14254 (ControllerIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import react_native from "react-native" /* 7123 */;
-import _modDef14237 from "module_14237" /* 14237 */;
-import _modDef14238 from "module_14238" /* 14238 */;
-import _modDef14239 from "module_14239" /* 14239 */;
+import _modDef14255 from "module_14255" /* 14255 */;
+import _modDef14256 from "module_14256" /* 14256 */;
+import _modDef14257 from "module_14257" /* 14257 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -38,13 +38,13 @@ class ControllerIllocon {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef14237 };
+let obj2 = { uri: _modDef14255 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef14238 };
-({ uri: _modDef14238 });
-obj[3] = { uri: _modDef14239 };
+obj[2] = { uri: _modDef14256 };
+({ uri: _modDef14256 });
+obj[3] = { uri: _modDef14257 };
 ControllerIllocon.asset = { kind: "illocon", width: 64, height: 64 };
-({ uri: _modDef14239 });
+({ uri: _modDef14257 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ControllerIllocon.native.tsx");
 

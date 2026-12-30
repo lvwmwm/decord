@@ -1,15 +1,15 @@
-// Module ID: 19879
-// Function ID: 19880
+// Module ID: 19906
+// Function ID: 19907
 // Name: conjureHomeCategoryIcons
-// Dependencies: [8101, 6997, 19880, 9787, 11335, 12687, 2]
+// Dependencies: [8098, 6997, 19907, 9785, 11354, 12705, 2]
 
-// Module 19879 (conjureHomeCategoryIcons)
+// Module 19906 (conjureHomeCategoryIcons)
 import AppsIcon from "AppsIcon" /* 6997 */;
-import GameControllerIcon from "GameControllerIcon" /* 8101 */;
-import ScreenIcon from "ScreenIcon" /* 9787 */;
-import ShieldIcon from "ShieldIcon" /* 11335 */;
-import RobotIcon from "RobotIcon" /* 12687 */;
-import WidgetsIcon from "WidgetsIcon" /* 19880 */;
+import GameControllerIcon from "GameControllerIcon" /* 8098 */;
+import ScreenIcon from "ScreenIcon" /* 9785 */;
+import ShieldIcon from "ShieldIcon" /* 11354 */;
+import RobotIcon from "RobotIcon" /* 12705 */;
+import WidgetsIcon from "WidgetsIcon" /* 19907 */;
 import size from "module_2" /* 2 */;
 
 const obj = { games: GameControllerIcon.GameControllerIcon, apps: AppsIcon.AppsIcon, profile_widget: WidgetsIcon.WidgetsIcon, overlay_widget: ScreenIcon.ScreenIcon, automod: ShieldIcon.ShieldIcon, chat_bot: RobotIcon.RobotIcon };

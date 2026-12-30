@@ -1,10 +1,10 @@
-// Module ID: 9326
-// Function ID: 9327
+// Module ID: 9324
+// Function ID: 9325
 // Name: PrivateChannelCallUtils
-// Dependencies: [5, 19, 5836, 8182, 5250, 5340, 5302, 1392, 1071, 1096, 6748, 21, 6069, 5970, 8181, 1109, 7574, 6074, 5835, 9327, 2128, 5974, 6240, 5834, 1114, 1259, 7862, 6755, 5992, 15179, 5848, 8196, 2]
+// Dependencies: [5, 19, 5836, 8179, 5250, 5340, 5302, 1392, 1071, 1096, 6748, 21, 6069, 5970, 8178, 1109, 7574, 6074, 5835, 9325, 2128, 5974, 6240, 5834, 1114, 1259, 7862, 6755, 5992, 15252, 5848, 8193, 2]
 // Exports: dismissVoiceChannelScreens, getVoiceChannelKey, getVoiceChannelKeyByChannelId, handleJoinCall, handleRedesignGroupDMCall, handleRedesignJoinCall, handleStartCall, hideVoiceChannelActionSheet, isVoiceChannelModalKey, maybeShowAgeGateModal, navigateToVoiceChannel, openChannelCallModal, openGuildVoiceModal, openVoiceChannelActionSheet, showGuardCallAlert
 
-// Module 9326 (PrivateChannelCallUtils)
+// Module 9324 (PrivateChannelCallUtils)
 import Fragment from "Fragment" /* 21 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
 import intl4 from "intl" /* 1114 */;
@@ -18,11 +18,11 @@ import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 6074 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6240 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 6748 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8181 */;
+import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8178 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5836 */;
-import VoicePanelStore from "VoicePanelStore" /* 8182 */;
+import VoicePanelStore from "VoicePanelStore" /* 8179 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
@@ -202,7 +202,7 @@ export function openVoiceChannelActionSheet(channel) {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   ActionSheetActionCreatorsDefault;
   const obj = { channel };
-  const tmp2 = asyncRequire(9327, dependencyMap.paths);
+  const tmp2 = asyncRequire(9325, dependencyMap.paths);
   openLazy(tmp2, "" + c18 + "-" + channel.id, obj);
 }
 export function hideVoiceChannelActionSheet(id) {

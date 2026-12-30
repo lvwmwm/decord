@@ -1,13 +1,13 @@
-// Module ID: 10146
-// Function ID: 10147
+// Module ID: 10144
+// Function ID: 10145
 // Name: usePipVideoOrStream
-// Dependencies: [5249, 5578, 10147, 5987, 502, 5250, 2140, 5595, 5593, 504, 5988, 5543, 10128, 2]
+// Dependencies: [5249, 5578, 10145, 5987, 502, 5250, 2140, 5595, 5593, 504, 5988, 5543, 10126, 2]
 // Exports: default, useHasPipParticipant
 
-// Module 10146 (usePipVideoOrStream)
+// Module 10144 (usePipVideoOrStream)
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
-import VideoSpeakerStore from "VideoSpeakerStore" /* 10147 */;
+import VideoSpeakerStore from "VideoSpeakerStore" /* 10145 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

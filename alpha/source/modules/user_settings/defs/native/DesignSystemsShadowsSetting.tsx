@@ -1,12 +1,12 @@
-// Module ID: 18463
-// Function ID: 18464
+// Module ID: 18518
+// Function ID: 18519
 // Name: DesignSystemsShadowsSetting
-// Dependencies: [8661, 1071, 12393, 18461, 2]
+// Dependencies: [8658, 1071, 12411, 18516, 2]
 
-// Module 18463 (DesignSystemsShadowsSetting)
+// Module 18518 (DesignSystemsShadowsSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8661 */;
-import SettingBuilders from "SettingBuilders" /* 12393 */;
+import SettingsConstants from "SettingsConstants" /* 8658 */;
+import SettingBuilders from "SettingBuilders" /* 12411 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

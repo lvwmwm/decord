@@ -1,19 +1,19 @@
-// Module ID: 19463
-// Function ID: 19464
+// Module ID: 19518
+// Function ID: 19519
 // Name: NotificationNudgeBottomSheet
-// Dependencies: [19, 17, 13911, 1071, 5245, 21, 5398, 575, 1259, 5835, 13912, 11008, 15782, 6258, 5940, 1114, 2]
+// Dependencies: [19, 17, 13929, 1071, 5245, 21, 5398, 575, 1259, 5835, 13930, 11006, 15859, 6258, 5940, 1114, 2]
 // Exports: default
 
-// Module 19463 (NotificationNudgeBottomSheet)
+// Module 19518 (NotificationNudgeBottomSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13912 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13930 */;
 import react from "react" /* 19 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13911 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13929 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

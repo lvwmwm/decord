@@ -1,9 +1,9 @@
-// Module ID: 20815
-// Function ID: 20816
+// Module ID: 20841
+// Function ID: 20842
 // Name: IOSUserIdentifiersManager
-// Dependencies: [5, 17, 1392, 1071, 7786, 1383, 20816, 1289, 1245, 1259, 2]
+// Dependencies: [5, 17, 1392, 1071, 7786, 1383, 20842, 1289, 1245, 1259, 2]
 
-// Module 20815 (IOSUserIdentifiersManager)
+// Module 20841 (IOSUserIdentifiersManager)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;

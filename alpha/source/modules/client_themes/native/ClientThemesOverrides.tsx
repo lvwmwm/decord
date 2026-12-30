@@ -1,12 +1,12 @@
-// Module ID: 9302
-// Function ID: 9303
+// Module ID: 9299
+// Function ID: 9300
 // Name: ClientThemesOverrides
-// Dependencies: [19, 5398, 5537, 9303, 2]
+// Dependencies: [19, 5398, 5537, 9300, 2]
 // Exports: useClientThemesOverride, useGradientBottom, useGradientMidpoint, useGradientTop
 
-// Module 9302 (ClientThemesOverrides)
+// Module 9299 (ClientThemesOverrides)
 import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5537 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9303 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9300 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

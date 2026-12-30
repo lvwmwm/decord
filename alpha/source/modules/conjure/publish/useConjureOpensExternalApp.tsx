@@ -1,11 +1,11 @@
-// Module ID: 14387
-// Function ID: 14388
+// Module ID: 14405
+// Function ID: 14406
 // Name: useConjureOpensExternalApp
-// Dependencies: [8000, 504, 2]
+// Dependencies: [8005, 504, 2]
 // Exports: default
 
-// Module 14387 (useConjureOpensExternalApp)
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
+// Module 14405 (useConjureOpensExternalApp)
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,10 +1,10 @@
-// Module ID: 10504
-// Function ID: 10505
+// Module ID: 10502
+// Function ID: 10503
 // Name: purchaseExceptionAlerts
 // Dependencies: [1114, 2]
 // Exports: getPurchaseExceptionAlert
 
-// Module 10504 (purchaseExceptionAlerts)
+// Module 10502 (purchaseExceptionAlerts)
 import intl3 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

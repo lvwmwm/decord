@@ -1,12 +1,12 @@
-// Module ID: 9824
-// Function ID: 9825
+// Module ID: 9822
+// Function ID: 9823
 // Name: useGameProfileCommunitiesLocaleOptions
-// Dependencies: [19, 9822, 1114, 2]
+// Dependencies: [19, 9820, 1114, 2]
 // Exports: default
 
-// Module 9824 (useGameProfileCommunitiesLocaleOptions)
+// Module 9822 (useGameProfileCommunitiesLocaleOptions)
 import intl3 from "intl" /* 1114 */;
-import GameProfileCommunitiesLocaleFilterStore2 from "GameProfileCommunitiesLocaleFilterStore" /* 9822 */;
+import GameProfileCommunitiesLocaleFilterStore2 from "GameProfileCommunitiesLocaleFilterStore" /* 9820 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 14891
-// Function ID: 14892
+// Module ID: 14911
+// Function ID: 14912
 // Name: RequestToSpeakActionSheet
-// Dependencies: [32, 19, 17, 502, 5250, 6243, 21, 5398, 575, 504, 6016, 1114, 14892, 14894, 7023, 6249, 8210, 6063, 5835, 8186, 1189, 14896, 5917, 7835, 7862, 6256, 6250, 7819, 7162, 5925, 7114, 14897, 5926, 14902, 2]
+// Dependencies: [32, 19, 17, 502, 5250, 6243, 21, 5398, 575, 504, 6016, 1114, 14912, 14914, 7023, 6249, 8207, 6063, 5835, 8183, 1189, 14916, 5917, 7835, 7862, 6256, 6250, 7819, 7162, 5925, 7114, 14917, 5926, 14922, 2]
 // Exports: default
 
-// Module 14891 (RequestToSpeakActionSheet)
+// Module 14911 (RequestToSpeakActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
@@ -12,8 +12,8 @@ import useAudienceRequestToSpeakStateDefault from "useAudienceRequestToSpeakStat
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6063 */;
 import StageChannelsConstants from "StageChannelsConstants" /* 6243 */;
 import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6249 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 8186 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8210 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 8183 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8207 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -28,7 +28,7 @@ let c10;
 let c9;
 let obj2;
 let tmp4;
-const AssetRegistryDefault = tmp4(14896);
+const AssetRegistryDefault = tmp4(14916);
 function ManageSelfSpeakerRow(channel) {
   let Icon;
   let MicrophoneArrowRightIcon;
@@ -58,9 +58,9 @@ function ManageSelfSpeakerRow(channel) {
     stringResult = string(t["8Joh+p"]);
   }
   if (tmp8) {
-    MicrophoneArrowRightIcon = tmp(14892).GroupArrowDownIcon;
+    MicrophoneArrowRightIcon = tmp(14912).GroupArrowDownIcon;
   } else {
-    MicrophoneArrowRightIcon = tmp(14894).MicrophoneArrowRightIcon;
+    MicrophoneArrowRightIcon = tmp(14914).MicrophoneArrowRightIcon;
   }
   let obj2 = {
     onPress: function handleSetSelfSpeaker() {
@@ -176,7 +176,7 @@ export default function RequestToSpeakActionSheet(channelId) {
     const obj9 = { hasIcons: true, children: items2 };
     const TableRowGroup = tmp2(7114).TableRowGroup;
     const obj10 = { channel: stateFromStores };
-    items2 = [closure_9(tmp2(14897).RequestToSpeakSwitchRow, obj10), ];
+    items2 = [closure_9(tmp2(14917).RequestToSpeakSwitchRow, obj10), ];
     const obj11 = { channel: stateFromStores };
     items2[1] = closure_9(ManageSelfSpeakerRow, obj11);
     items3 = [closure_10(TableRowGroup, obj9), ];
@@ -193,7 +193,7 @@ export default function RequestToSpeakActionSheet(channelId) {
     items4 = [closure_10(Stack2, obj8), ];
     const _Math = Math;
     const obj16 = { channel: stateFromStores, height: Math.max(first1 - first - 8, 0) };
-    const tmp4Result = tmp4(14902);
+    const tmp4Result = tmp4(14922);
     items4[1] = closure_9(tmp4Result, obj16);
     tmp15 = closure_9(AnalyticsLocationProvider, obj4);
   }

@@ -1,10 +1,10 @@
-// Module ID: 19836
-// Function ID: 19837
+// Module ID: 19869
+// Function ID: 19870
 // Name: ConjureClarificationEntityPicker
-// Dependencies: [19, 5329, 5262, 5330, 21, 18985, 7114, 7023, 19673, 6874, 5835, 11332, 19688, 19837, 11165, 19838, 504, 7906, 11060, 1114, 4499, 11259, 2]
+// Dependencies: [19, 5329, 5262, 5330, 21, 15138, 7114, 7023, 19706, 6874, 5835, 11351, 19721, 19870, 11187, 19871, 504, 7906, 11068, 1114, 4499, 11278, 2]
 // Exports: default
 
-// Module 19836 (ConjureClarificationEntityPicker)
+// Module 19869 (ConjureClarificationEntityPicker)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -12,11 +12,11 @@ import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
 import TableRow2 from "TableRow" /* 7023 */;
 import TableRowGroup2 from "TableRowGroup" /* 7114 */;
 import ConjureUtils from "ConjureUtils" /* 7906 */;
-import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11060 */;
-import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 11259 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11332 */;
-import ConjureClarification from "ConjureClarification" /* 19673 */;
-import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19688 */;
+import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11068 */;
+import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 11278 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11351 */;
+import ConjureClarification from "ConjureClarification" /* 19706 */;
+import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19721 */;
 import react from "react" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -91,7 +91,7 @@ function ProjectPicker(arg0) {
       name = first.name;
     }
     if (name == null) {
-      const tmp4Result = tmp4(19673);
+      const tmp4Result = tmp4(19706);
       name = tmp4Result.clarificationPickerPlaceholder("project", false);
     }
     let obj = { hasIcons: false, children: null };

@@ -1,10 +1,10 @@
-// Module ID: 12998
-// Function ID: 12999
+// Module ID: 13016
+// Function ID: 13017
 // Name: FileUploadActionComponent
-// Dependencies: [5, 19, 17, 5250, 8452, 1071, 21, 5398, 6085, 7023, 12999, 1114, 6338, 7851, 11474, 8276, 7107, 8865, 38, 504, 13001, 6772, 6743, 13002, 2126, 5833, 6747, 13003, 10185, 11921, 2027, 11920, 6745, 5925, 575, 7114, 2]
+// Dependencies: [5, 19, 17, 5250, 8449, 1071, 21, 5398, 6085, 7023, 13017, 1114, 6338, 7851, 11492, 8273, 7107, 8862, 38, 504, 13019, 6772, 6743, 13020, 2126, 5833, 6747, 13021, 10183, 11939, 2027, 11938, 6745, 5925, 575, 7114, 2]
 // Exports: default
 
-// Module 12998 (FileUploadActionComponent)
+// Module 13016 (FileUploadActionComponent)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
@@ -13,11 +13,11 @@ import InteractionComponentUtils from "InteractionComponentUtils" /* 6338 */;
 import TableRow2 from "TableRow" /* 7023 */;
 import XSmallIcon from "XSmallIcon" /* 7107 */;
 import CircleCheckIcon from "CircleCheckIcon" /* 7851 */;
-import DraftStore from "DraftStore" /* 8452 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10185 */;
-import AttachmentPreview from "AttachmentPreview" /* 11474 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11920 */;
-import FileUpIcon from "FileUpIcon" /* 12999 */;
+import DraftStore from "DraftStore" /* 8449 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10183 */;
+import AttachmentPreview from "AttachmentPreview" /* 11492 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11938 */;
+import FileUpIcon from "FileUpIcon" /* 13017 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -97,7 +97,7 @@ function File(upload) {
     },
     accessibilityLabel: intl2.string(intl3.t.N86XcP)
   };
-  IconButton = tmp3(8276).IconButton;
+  IconButton = tmp3(8273).IconButton;
   intl2 = tmp3(1114).intl;
   return React4(TableRow, obj);
 }

@@ -1,18 +1,18 @@
-// Module ID: 12913
-// Function ID: 12914
+// Module ID: 12931
+// Function ID: 12932
 // Name: ConjureAppProfileSheet
-// Dependencies: [19, 17, 5302, 21, 5398, 575, 5835, 12912, 12914, 12441, 12915, 6868, 5925, 6986, 5926, 1114, 4499, 12916, 7877, 12909, 12920, 12921, 12937, 12938, 2]
+// Dependencies: [19, 17, 5302, 21, 5398, 575, 5835, 12930, 12932, 12459, 12933, 6868, 5925, 6986, 5926, 1114, 4499, 12934, 7877, 12927, 12938, 12939, 12955, 12956, 2]
 // Exports: default
 
-// Module 12913 (ConjureAppProfileSheet)
+// Module 12931 (ConjureAppProfileSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12441 */;
-import useConjureSharedProjectFrameDefault from "useConjureSharedProjectFrame" /* 12909 */;
-import openConjureAppProfileSheet from "openConjureAppProfileSheet" /* 12912 */;
-import ConjureAppProfileDefault from "ConjureAppProfile" /* 12916 */;
-import ConjureAppProfileActionsDefault from "ConjureAppProfileActions" /* 12938 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12459 */;
+import useConjureSharedProjectFrameDefault from "useConjureSharedProjectFrame" /* 12927 */;
+import openConjureAppProfileSheet from "openConjureAppProfileSheet" /* 12930 */;
+import ConjureAppProfileDefault from "ConjureAppProfile" /* 12934 */;
+import ConjureAppProfileActionsDefault from "ConjureAppProfileActions" /* 12956 */;
 import react from "react" /* 19 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import Fragment from "Fragment" /* 21 */;
@@ -84,25 +84,25 @@ function ReadyProfileSheetContent(arg0) {
   } else {
     const obj3 = { accessibilityViewIsModal: true, onAccessibilityEscape: hideSheet, children: items1 };
     const obj4 = { shared, guildId, channelId, ticket, onClose: hideSheet };
-    items1 = [closure_6(tmp3(12921), obj4), ];
+    items1 = [closure_6(tmp3(12939), obj4), ];
     const obj5 = { application: shared.application, coverURL: null, onCoverError, onClose: hideSheet, types: [], hasFullDescription: true, originalCreator: tmp17Result, actions: closure_7(Stack, obj7), footer: tmp17Result2 };
     tmp17Result = null;
     const tmp15 = View;
     const tmp3Result = ConjureAppProfileDefault;
     if (null != originalCreator) {
       const obj6 = { originalCreator, guildId, onClose: hideSheet };
-      tmp17Result = tmp17(tmp6(12937).ConjureAppOriginalCreator, obj6);
+      tmp17Result = tmp17(tmp6(12955).ConjureAppOriginalCreator, obj6);
     }
     obj7 = { spacing: nativeDefault.space.PX_16, children: items2 };
     Stack = tmp6(5925).Stack;
     const obj8 = { shared };
-    items2 = [closure_6(tmp6(12921).ConjureShareIncludes, obj8), ];
+    items2 = [closure_6(tmp6(12939).ConjureShareIncludes, obj8), ];
     const obj9 = { remixProject: null, editProject: null, guildId, linkRemix, onClose: hideSheet };
     items2[1] = closure_6(ConjureAppProfileActionsDefault, obj9);
     tmp17Result2 = null;
     if (null != creator) {
       const obj10 = { creator, isCopy: null != originalCreator, guildId, onClose: hideSheet };
-      tmp17Result2 = tmp17(tmp3(12937), obj10);
+      tmp17Result2 = tmp17(tmp3(12955), obj10);
     }
     items1[1] = closure_6(tmp3Result, obj5);
     tmp14Result = tmp14(tmp15, obj3);

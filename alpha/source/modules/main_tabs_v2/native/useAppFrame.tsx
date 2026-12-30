@@ -1,10 +1,10 @@
-// Module ID: 12569
-// Function ID: 12570
+// Module ID: 12587
+// Function ID: 12588
 // Name: useAppFrame
 // Dependencies: [17, 5398, 575, 1637, 5547, 5355, 2]
 // Exports: default
 
-// Module 12569 (useAppFrame)
+// Module 12587 (useAppFrame)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;

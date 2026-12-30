@@ -1,11 +1,11 @@
-// Module ID: 13670
-// Function ID: 13671
+// Module ID: 13688
+// Function ID: 13689
 // Name: useCanInstallApplication
-// Dependencies: [5552, 2174, 504, 11221, 2]
+// Dependencies: [5552, 2174, 504, 11240, 2]
 // Exports: default
 
-// Module 13670 (useCanInstallApplication)
-import ApplicationInstallUtils from "ApplicationInstallUtils" /* 11221 */;
+// Module 13688 (useCanInstallApplication)
+import ApplicationInstallUtils from "ApplicationInstallUtils" /* 11240 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import size from "module_2" /* 2 */;

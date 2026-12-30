@@ -1,11 +1,11 @@
-// Module ID: 20759
-// Function ID: 20760
+// Module ID: 20785
+// Function ID: 20786
 // Name: protocol
-// Dependencies: [20760, 2]
+// Dependencies: [20786, 2]
 // Exports: generateNonce, isSameChildState, isShimWindowMessage, mergeChildStates, readNonce
 
-// Module 20759 (protocol)
-import Safe2 from "Safe" /* 20760 */;
+// Module 20785 (protocol)
+import Safe2 from "Safe" /* 20786 */;
 import size from "module_2" /* 2 */;
 
 const discordEmbeddedAppShim = "discordEmbeddedAppShim";

@@ -1,9 +1,9 @@
-// Module ID: 20073
-// Function ID: 20074
+// Module ID: 20098
+// Function ID: 20099
 // Name: ThreadListTableRow
-// Dependencies: [19, 17, 5250, 21, 5398, 7023, 20074, 504, 2]
+// Dependencies: [19, 17, 5250, 21, 5398, 7023, 20099, 504, 2]
 
-// Module 20073 (ThreadListTableRow)
+// Module 20098 (ThreadListTableRow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import TableRow2 from "TableRow" /* 7023 */;

@@ -1,15 +1,15 @@
-// Module ID: 19753
-// Function ID: 19754
+// Module ID: 19786
+// Function ID: 19787
 // Name: GoatIllocon
-// Dependencies: [19, 21, 19754, 19755, 19756, 7123, 6122, 2]
+// Dependencies: [19, 21, 19787, 19788, 19789, 7123, 6122, 2]
 
-// Module 19753 (GoatIllocon)
+// Module 19786 (GoatIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import react_native from "react-native" /* 7123 */;
-import _modDef19754 from "module_19754" /* 19754 */;
-import _modDef19755 from "module_19755" /* 19755 */;
-import _modDef19756 from "module_19756" /* 19756 */;
+import _modDef19787 from "module_19787" /* 19787 */;
+import _modDef19788 from "module_19788" /* 19788 */;
+import _modDef19789 from "module_19789" /* 19789 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -38,13 +38,13 @@ class GoatIllocon {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19754 };
+let obj2 = { uri: _modDef19787 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef19755 };
-({ uri: _modDef19755 });
-obj[3] = { uri: _modDef19756 };
+obj[2] = { uri: _modDef19788 };
+({ uri: _modDef19788 });
+obj[3] = { uri: _modDef19789 };
 GoatIllocon.asset = { kind: "illocon", width: 64, height: 64 };
-({ uri: _modDef19756 });
+({ uri: _modDef19789 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/GoatIllocon.native.tsx");
 

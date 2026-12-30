@@ -1,12 +1,12 @@
-// Module ID: 8025
-// Function ID: 8026
+// Module ID: 8037
+// Function ID: 8038
 // Name: conjureAgentNeedsPreview
-// Dependencies: [7979, 8026, 504, 2]
+// Dependencies: [7981, 8038, 504, 2]
 // Exports: conjureAgentNeedsPreview, useConjureAgentNeedsPreview
 
-// Module 8025 (conjureAgentNeedsPreview)
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 8026 */;
-import ConjureChatStore from "ConjureChatStore" /* 7979 */;
+// Module 8037 (conjureAgentNeedsPreview)
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 8038 */;
+import ConjureChatStore from "ConjureChatStore" /* 7981 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

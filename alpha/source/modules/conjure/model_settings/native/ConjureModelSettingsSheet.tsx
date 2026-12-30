@@ -1,21 +1,21 @@
-// Module ID: 11312
-// Function ID: 11313
+// Module ID: 11330
+// Function ID: 11331
 // Name: ConjureModelSettingsSheet
-// Dependencies: [32, 19, 17, 8040, 8050, 21, 504, 8068, 11313, 5925, 575, 11314, 5926, 1114, 4499, 7985, 7877, 7818, 7114, 7880, 2]
+// Dependencies: [32, 19, 17, 8052, 8062, 21, 504, 11331, 11332, 5925, 575, 11333, 5926, 1114, 4499, 7987, 7877, 7818, 7114, 7880, 2]
 // Exports: default
 
-// Module 11312 (ConjureModelSettingsSheet)
+// Module 11330 (ConjureModelSettingsSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureAgentHiddenMessages from "conjureAgentHiddenMessages" /* 7985 */;
-import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 8068 */;
-import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 11313 */;
-import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 11314 */;
+import conjureAgentHiddenMessages from "conjureAgentHiddenMessages" /* 7987 */;
+import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 11331 */;
+import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 11332 */;
+import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 11333 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8040 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 8050 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8052 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 8062 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -91,7 +91,7 @@ export default function ConjureModelSettingsSheet(projectId) {
   let obj5;
   let obj7;
   projectId = projectId.projectId;
-  let obj = projectId(7985);
+  let obj = projectId(7987);
   const items = [projectId];
   const conjureAgentHiddenMode = obj.useConjureAgentHiddenMode(projectId);
   const callback = react.useCallback((arg0) => {

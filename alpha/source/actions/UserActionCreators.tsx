@@ -1,10 +1,10 @@
-// Module ID: 8039
-// Function ID: 8040
+// Module ID: 8051
+// Function ID: 8052
 // Name: UserActionCreators
 // Dependencies: [5, 1411, 1392, 1071, 1072, 3, 1289, 572, 5773, 1352, 38, 6079, 2]
 // Exports: acceptAgreements, fetchCurrentUser, fetchMutualFriends, fetchProfile, getUser, insertStaticUser, setFlag
 
-// Module 8039 (UserActionCreators)
+// Module 8051 (UserActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

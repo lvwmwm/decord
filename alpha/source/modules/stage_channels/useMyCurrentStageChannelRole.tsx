@@ -1,10 +1,10 @@
-// Module ID: 15012
-// Function ID: 15013
+// Module ID: 15032
+// Function ID: 15033
 // Name: useMyCurrentStageChannelRole
 // Dependencies: [502, 5302, 6248, 504, 2]
 // Exports: default
 
-// Module 15012 (useMyCurrentStageChannelRole)
+// Module 15032 (useMyCurrentStageChannelRole)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import StageChannelRoleStore from "StageChannelRoleStore" /* 6248 */;

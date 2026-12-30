@@ -1,16 +1,16 @@
-// Module ID: 18853
-// Function ID: 18854
+// Module ID: 18908
+// Function ID: 18909
 // Name: HappeningNowAvatarStack
-// Dependencies: [32, 19, 17, 2199, 16058, 21, 5398, 575, 1189, 1662, 563, 5937, 1715, 9034, 5926, 2034, 18854, 2]
+// Dependencies: [32, 19, 17, 2199, 15166, 21, 5398, 575, 1189, 1662, 563, 5937, 1715, 9031, 5926, 2034, 18909, 2]
 // Exports: HappeningNowAvatarStack
 
-// Module 18853 (HappeningNowAvatarStack)
+// Module 18908 (HappeningNowAvatarStack)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import spring_spring from "spring/spring" /* 5937 */;
-import ClipView from "ClipView" /* 9034 */;
-import ChannelAnimationConstants from "ChannelAnimationConstants" /* 16058 */;
+import ClipView from "ClipView" /* 9031 */;
+import ChannelAnimationConstants from "ChannelAnimationConstants" /* 15166 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import LocaleStore_mod from "LocaleStore" /* 2199 */;

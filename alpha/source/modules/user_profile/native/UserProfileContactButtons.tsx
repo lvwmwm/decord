@@ -1,20 +1,20 @@
-// Module ID: 16500
-// Function ID: 16501
+// Module ID: 16563
+// Function ID: 16564
 // Name: UserProfileContactButtons
-// Dependencies: [5, 19, 17, 5340, 1071, 21, 5398, 575, 5940, 7835, 9096, 16391, 504, 5599, 16501, 6125, 1114, 14142, 8197, 12788, 5835, 5974, 8194, 6116, 16503, 8276, 6962, 9312, 15203, 2]
+// Dependencies: [5, 19, 17, 5340, 1071, 21, 5398, 575, 5940, 7835, 9093, 16454, 504, 5599, 16564, 6125, 1114, 14160, 8194, 12806, 5835, 5974, 8191, 6116, 16566, 8273, 6962, 9310, 15274, 2]
 // Exports: default
 
-// Module 16500 (UserProfileContactButtons)
+// Module 16563 (UserProfileContactButtons)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8197 */;
-import navigateToLastChannelDefault from "navigateToLastChannel" /* 12788 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 14142 */;
-import ConfirmStartCall from "ConfirmStartCall" /* 15203 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8194 */;
+import navigateToLastChannelDefault from "navigateToLastChannel" /* 12806 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 14160 */;
+import ConfirmStartCall from "ConfirmStartCall" /* 15274 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -66,13 +66,13 @@ function FriendRequestButton(user) {
   ({ hasCustomProfileTheme, ButtonComponent } = user);
   const tmp = trackUserProfileAction;
   const newestAnalyticsLocation = trackUserProfileAction(7835)().newestAnalyticsLocation;
-  let obj = user(9096);
+  let obj = user(9093);
   trackUserProfileAction = obj.useUserProfileAnalyticsContext().trackUserProfileAction;
   if (_location == null) {
     _location = newestAnalyticsLocation;
   }
   dependencyMap = { location: _location };
-  const tmp3Result = user(16391);
+  const tmp3Result = user(16454);
   const gameFriendsForUser = tmp3Result.useGameFriendsForUser(user.id);
   const items = [RelationshipStore];
   const tmp3Result2 = user(504);
@@ -90,7 +90,7 @@ function FriendRequestButton(user) {
         let stringResult;
         let string2Result;
         if (stateFromStores === RelationshipTypes.PENDING_OUTGOING) {
-          UserPlusIcon = tmp3(16501).UserClockIcon;
+          UserPlusIcon = tmp3(16564).UserClockIcon;
         } else {
           UserPlusIcon = tmp3(6125).UserPlusIcon;
         }

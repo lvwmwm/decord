@@ -1,20 +1,20 @@
-// Module ID: 10660
-// Function ID: 10661
+// Module ID: 10658
+// Function ID: 10659
 // Name: BalanceWidgetActionSheet
-// Dependencies: [19, 17, 1071, 5245, 21, 10661, 10662, 10663, 1114, 6110, 2198, 5412, 5917, 575, 1259, 7932, 5234, 5431, 7819, 6122, 9145, 7824, 10664, 8960, 5926, 5940, 5398, 1383, 2]
+// Dependencies: [19, 17, 1071, 5245, 21, 10659, 10660, 10661, 1114, 6110, 2198, 5412, 5917, 575, 1259, 7934, 5234, 5431, 7819, 6122, 9142, 7824, 10662, 8957, 5926, 5940, 5398, 1383, 2]
 // Exports: default
 
-// Module 10660 (BalanceWidgetActionSheet)
+// Module 10658 (BalanceWidgetActionSheet)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7932 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7934 */;
+import _mod10659 from "module_10659" /* 10659 */;
+import _mod10660 from "module_10660" /* 10660 */;
 import _mod10661 from "module_10661" /* 10661 */;
-import _mod10662 from "module_10662" /* 10662 */;
-import _mod10663 from "module_10663" /* 10663 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
@@ -103,7 +103,7 @@ export default function _default(balance) {
     let intl;
     let tmp = null;
     if (num > 4100) {
-      const obj = { backgroundVideo: _mod10661.default, backgroundImage: _mod10662.default, bannerImage: _mod10663.default, bannerText: intl.string(intl3.t.LaMEFL) };
+      const obj = { backgroundVideo: _mod10659.default, backgroundImage: _mod10660.default, bannerImage: _mod10661.default, bannerText: intl.string(intl3.t.LaMEFL) };
       intl = intl3.intl;
       tmp = obj;
     }

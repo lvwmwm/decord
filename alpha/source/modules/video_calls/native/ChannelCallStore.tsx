@@ -1,22 +1,22 @@
-// Module ID: 10122
-// Function ID: 10123
+// Module ID: 10120
+// Function ID: 10121
 // Name: ChannelCallStore
-// Dependencies: [19, 5249, 10123, 5593, 5246, 9175, 560, 1266, 5970, 12, 10124, 10125, 10126, 504, 2154, 10127, 2]
+// Dependencies: [19, 5249, 10121, 5593, 5246, 9172, 560, 1266, 5970, 12, 10122, 10123, 10124, 504, 2154, 10125, 2]
 // Exports: clearFocusTimer, resetChannelCallStore, resetFocus, resetFocusTimer, setFocus, setVoiceChatDrawerState, toggleFocus, useChannelCallOrientationHandlers, useIsVoiceChatFocused
 
-// Module 10122 (ChannelCallStore)
+// Module 10120 (ChannelCallStore)
 import react_native from "react-native" /* 1266 */;
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2154 */;
 import Timers from "Timers" /* 5246 */;
 import CallConstants from "CallConstants" /* 5593 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5970 */;
-import DeviceOrientation from "DeviceOrientation" /* 9175 */;
-import useIsPrivateAudioOnlyCallDefault from "useIsPrivateAudioOnlyCall" /* 10124 */;
-import useSelectedParticipantDefault from "useSelectedParticipant" /* 10125 */;
-import isOrientationLockSupportedDefault from "isOrientationLockSupported" /* 10127 */;
+import DeviceOrientation from "DeviceOrientation" /* 9172 */;
+import useIsPrivateAudioOnlyCallDefault from "useIsPrivateAudioOnlyCall" /* 10122 */;
+import useSelectedParticipantDefault from "useSelectedParticipant" /* 10123 */;
+import isOrientationLockSupportedDefault from "isOrientationLockSupported" /* 10125 */;
 import react_mod from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
-import ChannelCallConstants from "ChannelCallConstants" /* 10123 */;
+import ChannelCallConstants from "ChannelCallConstants" /* 10121 */;
 import module_560 from "module_560" /* 560 */;
 import module_12 from "module_12" /* 12 */;
 import size_mod from "module_2" /* 2 */;
@@ -27,7 +27,7 @@ let _require, dependencyMap, importDefault;
 let VoiceCallOverlayType;
 let VoiceChatDrawerState;
 let obj2;
-const f100893 = () => {
+const f101026 = () => {
   const obj = require("react-native");
   obj.batchUpdates(() => state.setState({ focus: false }));
 };
@@ -73,13 +73,13 @@ export function toggleFocus() {
 }
 export function resetFocusTimer() {
   timeout.stop();
-  timeout.start(5000, f100893);
+  timeout.start(5000, f101026);
 }
 export function resetFocus() {
   let state;
   if (obj3.getState().focus) {
     timeout.stop();
-    timeout.start(5000, f100893);
+    timeout.start(5000, f101026);
   } else {
     let obj = react_native;
     obj.batchUpdates(() => state.setState({ focus: true }));

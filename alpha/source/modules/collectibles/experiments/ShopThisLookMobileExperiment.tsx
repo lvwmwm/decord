@@ -1,10 +1,10 @@
-// Module ID: 16277
-// Function ID: 16278
+// Module ID: 16340
+// Function ID: 16341
 // Name: ShopThisLookMobileExperiment
 // Dependencies: [1456, 2]
 // Exports: useIsShopThisLookMobileEnabled
 
-// Module 16277 (ShopThisLookMobileExperiment)
+// Module 16340 (ShopThisLookMobileExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

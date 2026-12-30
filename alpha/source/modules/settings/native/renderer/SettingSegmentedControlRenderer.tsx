@@ -1,17 +1,17 @@
-// Module ID: 17267
-// Function ID: 17268
+// Module ID: 17328
+// Function ID: 17329
 // Name: SettingSegmentedControlRenderer
-// Dependencies: [32, 19, 17, 17254, 12394, 21, 5398, 575, 9069, 17257, 17065, 38, 17256, 9483, 9484, 14136, 2]
+// Dependencies: [32, 19, 17, 17315, 12412, 21, 5398, 575, 9066, 17318, 17126, 38, 17317, 9481, 9482, 14154, 2]
 // Exports: default
 
-// Module 17267 (SettingSegmentedControlRenderer)
+// Module 17328 (SettingSegmentedControlRenderer)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import SettingRendererConstants from "SettingRendererConstants" /* 12394 */;
-import SettingTreeManagerDefault from "SettingTreeManager" /* 17257 */;
+import SettingRendererConstants from "SettingRendererConstants" /* 12412 */;
+import SettingTreeManagerDefault from "SettingTreeManager" /* 17318 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 17254 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 17315 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -43,7 +43,7 @@ export default function SettingSegmentedControl(node) {
   ({ defaultIndex: c0, settings } = node.node);
   let tmp = closure_11();
   let tmp2 = dependencyMap;
-  const tmp3 = settings(9069)();
+  const tmp3 = settings(9066)();
   const width = tmp3.width;
   let num = 0;
   ({ ref, onLayout } = tmp3);

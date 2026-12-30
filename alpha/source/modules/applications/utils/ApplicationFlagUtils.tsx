@@ -1,10 +1,10 @@
-// Module ID: 8083
-// Function ID: 8084
+// Module ID: 7909
+// Function ID: 7910
 // Name: ApplicationFlagUtils
 // Dependencies: [2151, 1083, 2]
 // Exports: hasApplicationFlag
 
-// Module 8083 (ApplicationFlagUtils)
+// Module 7909 (ApplicationFlagUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
 import size from "module_2" /* 2 */;
@@ -47,7 +47,7 @@ function getApplicationFlags(application) {
 const result = size.fileFinishedImporting("modules/applications/utils/ApplicationFlagUtils.tsx");
 
 export { getApplicationFlags };
-export function hasApplicationFlag(application, EMBEDDED_FIRST_PARTY) {
+export function hasApplicationFlag(application, DM_OPENS_ACTIVITY) {
   const obj = BigFlagUtilsAll;
-  return obj.has(getApplicationFlags(application), EMBEDDED_FIRST_PARTY);
+  return obj.has(getApplicationFlags(application), DM_OPENS_ACTIVITY);
 }

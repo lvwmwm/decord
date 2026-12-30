@@ -1,10 +1,10 @@
-// Module ID: 10849
-// Function ID: 10850
+// Module ID: 10847
+// Function ID: 10848
 // Name: UserProfileVoiceActivityIcon
-// Dependencies: [19, 5330, 1082, 21, 504, 9312, 6953, 6987, 6988, 6990, 6989, 6992, 2]
+// Dependencies: [19, 5330, 1082, 21, 504, 9310, 6953, 6987, 6988, 6990, 6989, 6992, 2]
 // Exports: default
 
-// Module 10849 (UserProfileVoiceActivityIcon)
+// Module 10847 (UserProfileVoiceActivityIcon)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1082 */;
 import isRoleRequiredDefault from "isRoleRequired" /* 6953 */;
@@ -67,7 +67,7 @@ export default function UserProfileVoiceActivityIcon(channel) {
       }
     }
   }
-  const PhoneCallIcon = tmp2(9312).PhoneCallIcon;
+  const PhoneCallIcon = tmp2(9310).PhoneCallIcon;
   const merged5 = Object.assign(merged);
   return <PhoneCallIcon />;
 };

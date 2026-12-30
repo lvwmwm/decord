@@ -1,10 +1,10 @@
-// Module ID: 21330
-// Function ID: 21331
+// Module ID: 21356
+// Function ID: 21357
 // Name: FormGuildGatingModeSelector
-// Dependencies: [19, 17, 21, 5398, 575, 21331, 5834, 1114, 5926, 21333, 6971, 7505, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 21357, 5834, 1114, 5926, 21359, 6971, 7505, 2]
 // Exports: default
 
-// Module 21330 (FormGuildGatingModeSelector)
+// Module 21356 (FormGuildGatingModeSelector)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
@@ -43,7 +43,7 @@ export default function FormGuildGatingModeSelector(isFullServerGating) {
   const onChange = isFullServerGating.onChange;
   let tmp = closure_8();
   dependencyMap = tmp;
-  let obj = isFullServerGating(21331);
+  let obj = isFullServerGating(21357);
   const roleSubscriptionSettingsDisabled = obj.useRoleSubscriptionSettingsDisabled();
   let items = [onChange];
   const items1 = [onChange, isFullServerGating, tmp];
@@ -77,12 +77,12 @@ export default function FormGuildGatingModeSelector(isFullServerGating) {
     onChange(true);
   }, items1);
   let obj3 = { icon: isFullServerGating(6971).TextIcon, title: intl.string(isFullServerGating(1114).t.rXqxhF), description: intl2.string(isFullServerGating(1114).t.yQiJne), selected: !isFullServerGating, onPress: callback, disabled: roleSubscriptionSettingsDisabled };
-  const tmp5 = onChange(21333);
+  const tmp5 = onChange(21359);
   intl = isFullServerGating(1114).intl;
   intl2 = isFullServerGating(1114).intl;
   items2 = [closure_5(tmp5, obj3), ];
   let obj4 = { icon: isFullServerGating(7505).KeyIcon, title: intl3.string(isFullServerGating(1114).t.WzC9s6), description: intl4.string(isFullServerGating(1114).t.WmagiB), selected: isFullServerGating, onPress: callback1, disabled: roleSubscriptionSettingsDisabled };
-  const tmp6 = onChange(21333);
+  const tmp6 = onChange(21359);
   intl3 = isFullServerGating(1114).intl;
   intl4 = isFullServerGating(1114).intl;
   items2[1] = closure_5(tmp6, obj4);

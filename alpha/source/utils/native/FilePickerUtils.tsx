@@ -1,10 +1,10 @@
-// Module ID: 11462
-// Function ID: 11463
+// Module ID: 11480
+// Function ID: 11481
 // Name: FilePickerUtils
-// Dependencies: [5, 1071, 11463, 1383, 5834, 1114, 5786, 2]
+// Dependencies: [5, 1071, 11481, 1383, 5834, 1114, 5786, 2]
 // Exports: handleDocumentSelection
 
-// Module 11462 (FilePickerUtils)
+// Module 11480 (FilePickerUtils)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 14747
-// Function ID: 14748
+// Module ID: 14765
+// Function ID: 14766
 // Name: StreamTile
-// Dependencies: [19, 17, 5987, 502, 1071, 5603, 21, 5398, 575, 5395, 5926, 1189, 504, 14748, 14750, 1114, 6022, 14755, 14765, 14757, 14745, 7190, 7032, 14767, 2]
+// Dependencies: [19, 17, 5987, 502, 1071, 5603, 21, 5398, 575, 5395, 5926, 1189, 504, 14766, 14768, 1114, 6022, 14773, 14783, 14775, 14763, 7190, 7032, 14785, 2]
 // Exports: default
 
-// Module 14747 (StreamTile)
+// Module 14765 (StreamTile)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 5603 */;
@@ -12,12 +12,12 @@ import Text_Text from "Text/Text" /* 5926 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
 import Pressables from "Pressables" /* 7032 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
-import useParticipantTileTapGestureDefault from "useParticipantTileTapGesture" /* 14745 */;
-import useVideoStreamErrorDefault from "useVideoStreamError" /* 14748 */;
-import VideoEmptyStateDefault from "VideoEmptyState" /* 14750 */;
-import VideoRenderer from "VideoRenderer" /* 14755 */;
-import StreamQualityLiveIndicatorDefault from "StreamQualityLiveIndicator" /* 14765 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14767 */;
+import useParticipantTileTapGestureDefault from "useParticipantTileTapGesture" /* 14763 */;
+import useVideoStreamErrorDefault from "useVideoStreamError" /* 14766 */;
+import VideoEmptyStateDefault from "VideoEmptyState" /* 14768 */;
+import VideoRenderer from "VideoRenderer" /* 14773 */;
+import StreamQualityLiveIndicatorDefault from "StreamQualityLiveIndicator" /* 14783 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14785 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
@@ -106,11 +106,11 @@ let closure_15 = react.memo(function StreamContent(participant) {
   if (null != stateFromStores) {
     const state = stateFromStores.state;
     if (ApplicationStreamStates.FAILED === state) {
-      const obj2 = { stream: stateFromStores, removeCloseButton: removeEmptyStateButton, removeSplashImage: removeEmptyStateImage, type: participant(14750).VideoEmptyTypes.STREAM_FAILED, style: StyleSheet.absoluteFill };
+      const obj2 = { stream: stateFromStores, removeCloseButton: removeEmptyStateButton, removeSplashImage: removeEmptyStateImage, type: participant(14768).VideoEmptyTypes.STREAM_FAILED, style: StyleSheet.absoluteFill };
       const tmp4Result = VideoEmptyStateDefault;
       return closure_10(tmp4Result, obj2);
     } else if (ApplicationStreamStates.ENDED === state) {
-      const obj3 = { stream: stateFromStores, removeCloseButton: removeEmptyStateButton, removeSplashImage: removeEmptyStateImage, type: participant(14750).VideoEmptyTypes.STREAM_ENDED, style: StyleSheet.absoluteFill };
+      const obj3 = { stream: stateFromStores, removeCloseButton: removeEmptyStateButton, removeSplashImage: removeEmptyStateImage, type: participant(14768).VideoEmptyTypes.STREAM_ENDED, style: StyleSheet.absoluteFill };
       const tmp4Result5 = VideoEmptyStateDefault;
       return closure_10(tmp4Result5, obj3);
     } else {
@@ -133,7 +133,7 @@ let closure_15 = react.memo(function StreamContent(participant) {
         }
       }
       if (null != tmp5) {
-        const obj7 = { stream: stateFromStores, removeCloseButton: removeEmptyStateButton, removeSplashImage: removeEmptyStateImage, type: participant(14750).VideoEmptyTypes.STREAM_FAILED, style: StyleSheet.absoluteFill, avError: tmp5 };
+        const obj7 = { stream: stateFromStores, removeCloseButton: removeEmptyStateButton, removeSplashImage: removeEmptyStateImage, type: participant(14768).VideoEmptyTypes.STREAM_FAILED, style: StyleSheet.absoluteFill, avError: tmp5 };
         const tmp4Result7 = VideoEmptyStateDefault;
         return closure_10(tmp4Result7, obj7);
       } else {
@@ -156,9 +156,9 @@ let closure_15 = react.memo(function StreamContent(participant) {
         const tmp25 = closure_10;
         const tmp4Result8 = VideoRendererDefault;
         if (ownerId === id) {
-          REMOTE_STREAM = tmp(14757).VideoSpinnerContext.SELF_STREAM;
+          REMOTE_STREAM = tmp(14775).VideoSpinnerContext.SELF_STREAM;
         } else {
-          REMOTE_STREAM = tmp(14757).VideoSpinnerContext.REMOTE_STREAM;
+          REMOTE_STREAM = tmp(14775).VideoSpinnerContext.REMOTE_STREAM;
         }
         const obj9 = { children: items1 };
         items1 = [tmp25(tmp4Result8, obj8), tmp9];

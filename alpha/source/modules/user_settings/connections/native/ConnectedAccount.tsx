@@ -1,9 +1,9 @@
-// Module ID: 17524
-// Function ID: 17525
+// Module ID: 17585
+// Function ID: 17586
 // Name: ConnectedAccount
-// Dependencies: [5, 32, 19, 17, 7642, 5262, 1071, 7860, 21, 5398, 1189, 575, 6011, 7858, 504, 5940, 1114, 5926, 6874, 7644, 7020, 5431, 17525, 12378, 5833, 5958, 8092, 8273, 17526, 17529, 7880, 7859, 12552, 6114, 2198, 8276, 9015, 12926, 3847, 1419, 5405, 9565, 7024, 7023, 2]
+// Dependencies: [5, 32, 19, 17, 7642, 5262, 1071, 7860, 21, 5398, 1189, 575, 6011, 7858, 504, 5940, 1114, 5926, 6874, 7644, 7020, 5431, 17586, 12396, 5833, 5958, 8089, 8270, 17587, 17590, 7880, 7859, 12570, 6114, 2198, 8273, 9012, 12944, 3847, 1419, 5405, 9563, 7024, 7023, 2]
 
-// Module 17524 (ConnectedAccount)
+// Module 17585 (ConnectedAccount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
@@ -19,13 +19,13 @@ import PlatformsDefault from "Platforms" /* 7644 */;
 import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7858 */;
 import Constants2 from "Constants" /* 7860 */;
 import TableSwitchRow2 from "TableSwitchRow" /* 7880 */;
-import authorizeConnectionDefault from "authorizeConnection" /* 8092 */;
-import InlineNotice2 from "InlineNotice" /* 8273 */;
-import XLargeBoldIcon from "XLargeBoldIcon" /* 9565 */;
-import InfoBoxDefault from "InfoBox" /* 12378 */;
-import shouldWarnConnectedAccountTwoWayDefault from "shouldWarnConnectedAccountTwoWay" /* 17525 */;
-import XboxTwoWayLinkUpsell from "XboxTwoWayLinkUpsell" /* 17526 */;
-import PlayStationTwoWayLinkUpsell from "PlayStationTwoWayLinkUpsell" /* 17529 */;
+import authorizeConnectionDefault from "authorizeConnection" /* 8089 */;
+import InlineNotice2 from "InlineNotice" /* 8270 */;
+import XLargeBoldIcon from "XLargeBoldIcon" /* 9563 */;
+import InfoBoxDefault from "InfoBox" /* 12396 */;
+import shouldWarnConnectedAccountTwoWayDefault from "shouldWarnConnectedAccountTwoWay" /* 17586 */;
+import XboxTwoWayLinkUpsell from "XboxTwoWayLinkUpsell" /* 17587 */;
+import PlayStationTwoWayLinkUpsell from "PlayStationTwoWayLinkUpsell" /* 17590 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -685,35 +685,35 @@ class ConnectedAccount extends PureComponent {
       const type = account.type;
       const tmp5 = MetadataFields;
       if (constants2.REDDIT === type) {
-        const tmp3Result = account(12552);
+        const tmp3Result = account(12570);
         redditMetadataItems = tmp3Result.generateRedditMetadataItems(metadata);
       } else if (constants2.STEAM === type) {
-        const tmp3Result7 = account(12552);
+        const tmp3Result7 = account(12570);
         redditMetadataItems = tmp3Result7.generateSteamMetadataItems(metadata);
       } else if (constants2.LETTERBOXD === type) {
-        const tmp3Result8 = account(12552);
+        const tmp3Result8 = account(12570);
         redditMetadataItems = tmp3Result8.generateLetterboxdMetadataItems(metadata);
       } else {
         if (constants2.BLUESKY !== type) {
           if (constants2.TWITTER !== type) {
             if (constants2.MASTODON !== type) {
               if (constants2.EBAY === type) {
-                const tmp3Result9 = account(12552);
+                const tmp3Result9 = account(12570);
                 redditMetadataItems = tmp3Result9.generateEbayMetadataItems(metadata);
               } else if (constants2.PAYPAL === type) {
-                const tmp3Result10 = account(12552);
+                const tmp3Result10 = account(12570);
                 redditMetadataItems = tmp3Result10.generatePaypalMetadataItems(metadata);
               } else {
                 redditMetadataItems = [];
                 if (constants2.TIKTOK === type) {
-                  const tmp3Result11 = account(12552);
+                  const tmp3Result11 = account(12570);
                   redditMetadataItems = tmp3Result11.generateTikTokMetadataItems(metadata);
                 }
               }
             }
           }
         }
-        const tmp3Result12 = account(12552);
+        const tmp3Result12 = account(12570);
         redditMetadataItems = tmp3Result12.generateTwitterMetadataItems(metadata);
       }
       if (null !== createdAtDate) {
@@ -792,11 +792,11 @@ class ConnectedAccount extends PureComponent {
         return tmp21Result;
       } else {
         let tmp20Result;
-        const IconButton = tmp3(8276).IconButton;
+        const IconButton = tmp3(8273).IconButton;
         if (self.state.metadataAlreadyRefreshed) {
-          tmp20Result = tmp20(tmp3(9015).CheckmarkLargeBoldIcon, { size: "sm" });
+          tmp20Result = tmp20(tmp3(9012).CheckmarkLargeBoldIcon, { size: "sm" });
         } else {
-          tmp20Result = tmp20(tmp3(12926).RefreshIcon, { size: "sm" });
+          tmp20Result = tmp20(tmp3(12944).RefreshIcon, { size: "sm" });
         }
         const obj12 = { size: "sm", variant: "icon-only", icon: tmp20Result, accessibilityLabel: intl2.string(account(1114).t.wzzjk9), onPress: handleRefresh, disabled: self.state.metadataRefreshing || self.state.metadataAlreadyRefreshed };
         intl2 = tmp3(1114).intl;
@@ -902,7 +902,7 @@ class ConnectedAccount extends PureComponent {
     obj4 = shared;
     const obj5 = { size: "sm", variant: "icon-only", icon: closure_15(XLargeBoldIcon.XLargeBoldIcon, { size: "sm" }), accessibilityLabel: intl2.string(intl7.t["DT39A+"]), onPress: self.handleDisconnect };
     const tmp6Result = closure_15(Icon, obj3);
-    const IconButton = tmp7(8276).IconButton;
+    const IconButton = tmp7(8273).IconButton;
     intl2 = tmp7(1114).intl;
     const tmp6Result2 = closure_15(IconButton, obj5);
     const result = self.renderIntegrationsRow();

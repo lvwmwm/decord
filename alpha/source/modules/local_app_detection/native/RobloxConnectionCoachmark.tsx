@@ -1,10 +1,10 @@
-// Module ID: 20329
-// Function ID: 20330
+// Module ID: 20354
+// Function ID: 20355
 // Name: RobloxConnectionCoachmark
-// Dependencies: [32, 19, 17, 7642, 1392, 16204, 1071, 5245, 21, 5398, 575, 5431, 1637, 5835, 7819, 7818, 7878, 5925, 8090, 5926, 1114, 5940, 15226, 8092, 8444, 5420, 7644, 1419, 1189, 504, 16205, 7858, 7932, 5234, 2]
+// Dependencies: [32, 19, 17, 7642, 1392, 16267, 1071, 5245, 21, 5398, 575, 5431, 1637, 5835, 7819, 7818, 7878, 5925, 8087, 5926, 1114, 5940, 15302, 8089, 8441, 5420, 7644, 1419, 1189, 504, 16268, 7858, 7934, 5234, 2]
 // Exports: default, useShouldShowRobloxConnectionCoachmark
 
-// Module 20329 (RobloxConnectionCoachmark)
+// Module 20354 (RobloxConnectionCoachmark)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,13 +17,13 @@ import themes from "themes" /* 5420 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import PlatformsDefault from "Platforms" /* 7644 */;
 import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7858 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7932 */;
-import openUserSettings from "openUserSettings" /* 8444 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7934 */;
+import openUserSettings from "openUserSettings" /* 8441 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;
 import UserStore from "UserStore" /* 1392 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 16204 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 16267 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -40,7 +40,7 @@ let size;
 let size1;
 let tmp;
 let unpackModuleId;
-const authorizeConnectionDefault = tmp(8092);
+const authorizeConnectionDefault = tmp(8089);
 function RobloxIcon(theme) {
   let Icon;
   let items;
@@ -138,7 +138,7 @@ export default function RobloxConnectionActionSheet(markAsDismissed) {
   const Stack2 = markAsDismissed(5925).Stack;
   items = [closure_13(RobloxIcon, { theme }), , ];
   const obj6 = { size: "md", color: nativeDefault.colors.ICON_MUTED, accessible: false };
-  const MoreHorizontalIcon = markAsDismissed(8090).MoreHorizontalIcon;
+  const MoreHorizontalIcon = markAsDismissed(8087).MoreHorizontalIcon;
   items[1] = closure_13(MoreHorizontalIcon, obj6);
   items[2] = closure_13(UserIcon, {});
   items1 = [closure_14(Stack2, obj5), , ];
@@ -176,7 +176,7 @@ export default function RobloxConnectionActionSheet(markAsDismissed) {
   const Button = markAsDismissed(5940).Button;
   intl3 = markAsDismissed(1114).intl;
   obj12 = { size: "sm", color: nativeDefault.colors.WHITE };
-  WindowLaunchIcon = markAsDismissed(15226).WindowLaunchIcon;
+  WindowLaunchIcon = markAsDismissed(15302).WindowLaunchIcon;
   items3 = [closure_13(Button, obj11), ];
   const obj13 = { text: intl4.string(markAsDismissed(1114).t.DiGJy3), variant: "secondary", size: "lg", onPress: handleCancel };
   const Button2 = markAsDismissed(5940).Button;

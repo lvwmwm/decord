@@ -1,12 +1,12 @@
-// Module ID: 14858
-// Function ID: 14859
+// Module ID: 14878
+// Function ID: 14879
 // Name: useStageChannelConnectAction
-// Dependencies: [8184, 14857, 2]
+// Dependencies: [8181, 14877, 2]
 // Exports: default, useStageChannelStartEvent
 
-// Module 14858 (useStageChannelConnectAction)
-import useStateChannelIsLiveDefault from "useStateChannelIsLive" /* 8184 */;
-import useCurrentUserStageRolesDefault from "useCurrentUserStageRoles" /* 14857 */;
+// Module 14878 (useStageChannelConnectAction)
+import useStateChannelIsLiveDefault from "useStateChannelIsLive" /* 8181 */;
+import useCurrentUserStageRolesDefault from "useCurrentUserStageRoles" /* 14877 */;
 import size from "module_2" /* 2 */;
 
 const ChannelConnectAction = { NORMAL: 0, [0]: "NORMAL", START_EVENT: 1, [1]: "START_EVENT" };

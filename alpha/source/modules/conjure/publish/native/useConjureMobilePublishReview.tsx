@@ -1,13 +1,12 @@
-// Module ID: 19612
-// Function ID: 19613
+// Module ID: 19652
+// Function ID: 19653
 // Name: useConjureMobilePublishReview
-// Dependencies: [5, 32, 19, 19613, 11077, 6117, 19616, 19617, 2]
+// Dependencies: [5, 32, 19, 19653, 11088, 6117, 19656, 2]
 // Exports: default
 
-// Module 19612 (useConjureMobilePublishReview)
-import useConjurePublishReviewDefault from "useConjurePublishReview" /* 19613 */;
-import requestConjureAppIconDefault from "requestConjureAppIcon" /* 19616 */;
-import requestConjureAppCoverDefault from "requestConjureAppCover" /* 19617 */;
+// Module 19652 (useConjureMobilePublishReview)
+import useConjurePublishReviewDefault from "useConjurePublishReview" /* 19653 */;
+import requestConjureAppIconDefault from "requestConjureAppIcon" /* 19656 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -128,9 +127,6 @@ export default function useConjureMobilePublishReview(arg0, guildId, arg2, place
     });
     return obj(...arguments);
   };
-  function handleConjureImage(arg0) {
-    return obj(...arguments);
-  }
   obj = function _handleConjureImage() {
     obj = _asyncToGenerator(async (arg0, value) => {
       closure_0 = arg0;
@@ -297,10 +293,10 @@ export default function useConjureMobilePublishReview(arg0, guildId, arg2, place
       return obj(...arguments);
     },
     onConjureIcon() {
+      function handleConjureImage(arg0) {
+        return obj(...arguments);
+      }
       return handleConjureImage(requestConjureAppIconDefault);
-    },
-    onConjureCover() {
-      return handleConjureImage(requestConjureAppCoverDefault);
     }
   };
   tmp10 = guildId.disabled || null != tmp.nameError;

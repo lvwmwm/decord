@@ -1,9 +1,9 @@
-// Module ID: 13082
-// Function ID: 13083
+// Module ID: 13100
+// Function ID: 13101
 // Name: TransferOwnershipConstants
 // Dependencies: [2]
 
-// Module 13082 (TransferOwnershipConstants)
+// Module 13100 (TransferOwnershipConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_settings/safety/TransferOwnershipConstants.tsx");

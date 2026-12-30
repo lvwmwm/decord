@@ -1,10 +1,10 @@
-// Module ID: 15741
-// Function ID: 15742
+// Module ID: 15818
+// Function ID: 15819
 // Name: AddFriendById
-// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 1114, 5926, 7143, 8201, 8197, 6116, 8202, 1259, 5407, 7621, 5940, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 1114, 5926, 7143, 8198, 8194, 6116, 8199, 1259, 5407, 7621, 5940, 2]
 // Exports: default
 
-// Module 15741 (AddFriendById)
+// Module 15818 (AddFriendById)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -12,8 +12,8 @@ import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
 import TextField2 from "TextField" /* 7143 */;
-import FriendsUtils from "FriendsUtils" /* 8201 */;
-import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8202 */;
+import FriendsUtils from "FriendsUtils" /* 8198 */;
+import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8199 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

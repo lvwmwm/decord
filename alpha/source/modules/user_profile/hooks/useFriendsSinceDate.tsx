@@ -1,10 +1,10 @@
-// Module ID: 15316
-// Function ID: 15317
+// Module ID: 15392
+// Function ID: 15393
 // Name: useFriendsSinceDate
 // Dependencies: [2199, 5340, 1071, 563, 7859, 2]
 // Exports: useFriendsSinceDate
 
-// Module 15316 (useFriendsSinceDate)
+// Module 15392 (useFriendsSinceDate)
 import Constants from "Constants" /* 1071 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;

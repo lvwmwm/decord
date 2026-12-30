@@ -1,9 +1,9 @@
-// Module ID: 11255
-// Function ID: 11256
+// Module ID: 11274
+// Function ID: 11275
 // Name: ConjureSettingsTypes
 // Dependencies: [2]
 
-// Module 11255 (ConjureSettingsTypes)
+// Module 11274 (ConjureSettingsTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/settings/ConjureSettingsTypes.tsx");

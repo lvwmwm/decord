@@ -1,8 +1,8 @@
-// Module ID: 17164
-// Function ID: 17165
+// Module ID: 17225
+// Function ID: 17226
 // Dependencies: [2]
 
-// Module 17164
+// Module 17225
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/user_profile/try_it_out/above_the_clouds_banner.png.js");

@@ -1,10 +1,10 @@
-// Module ID: 19560
-// Function ID: 19561
+// Module ID: 19603
+// Function ID: 19604
 // Name: ConjureEditorChatSheet
-// Dependencies: [32, 19, 17, 21, 1662, 5398, 575, 7160, 5992, 1637, 1503, 5917, 5937, 7190, 1715, 5943, 5926, 1114, 4499, 18987, 19561, 8276, 13500, 7824, 2]
+// Dependencies: [32, 19, 17, 21, 1662, 5398, 575, 7160, 5992, 1637, 1503, 5917, 5937, 7190, 1715, 5943, 5926, 1114, 4499, 19040, 19604, 8273, 13518, 7824, 2]
 // Exports: default, sheetProgressForSnap
 
-// Module 19560 (ConjureEditorChatSheet)
+// Module 19603 (ConjureEditorChatSheet)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7160 */;

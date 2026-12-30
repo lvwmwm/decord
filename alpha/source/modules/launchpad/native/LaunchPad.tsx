@@ -1,9 +1,9 @@
-// Module ID: 20400
-// Function ID: 20401
+// Module ID: 20425
+// Function ID: 20426
 // Name: LaunchPad
-// Dependencies: [32, 19, 17, 5836, 9992, 11374, 6330, 5253, 502, 5250, 9940, 9289, 5262, 16253, 5577, 6263, 6266, 5591, 1071, 21, 575, 5398, 7032, 5926, 504, 1662, 5992, 1715, 7587, 1114, 16338, 9466, 18244, 1383, 17062, 14349, 9240, 5543, 9241, 9228, 1503, 1637, 9229, 15063, 1259, 20401, 20408, 18433, 20421, 20422, 2]
+// Dependencies: [32, 19, 17, 5836, 9990, 11393, 6330, 5253, 502, 5250, 9938, 9286, 5262, 16316, 5577, 6263, 6266, 5591, 1071, 21, 575, 5398, 7032, 5926, 504, 1662, 5992, 1715, 7587, 1114, 16401, 9464, 18303, 1383, 17123, 14367, 9237, 5543, 9238, 9225, 1503, 1637, 9226, 15083, 1259, 20426, 20433, 18492, 20446, 20447, 2]
 
-// Module 20400 (LaunchPad)
+// Module 20425 (LaunchPad)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -11,22 +11,22 @@ import PlatformUtils from "PlatformUtils" /* 1383 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import ChatInputUtils from "ChatInputUtils" /* 5992 */;
 import Pressables from "Pressables" /* 7032 */;
-import _mod9228 from "module_9228" /* 9228 */;
-import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 9240 */;
-import hideLaunchPadDefault from "hideLaunchPad" /* 14349 */;
+import _mod9225 from "module_9225" /* 9225 */;
+import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 9237 */;
+import hideLaunchPadDefault from "hideLaunchPad" /* 14367 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5836 */;
-import ChannelListStore from "ChannelListStore" /* 9992 */;
-import NavigationHistoryStore_mod from "NavigationHistoryStore" /* 11374 */;
+import ChannelListStore from "ChannelListStore" /* 9990 */;
+import NavigationHistoryStore_mod from "NavigationHistoryStore" /* 11393 */;
 import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6330 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9940 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9289 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9938 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9286 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 16253 */;
+import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 16316 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import SortedGuildStore from "SortedGuildStore" /* 6263 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
@@ -53,7 +53,7 @@ let obj3;
 let obj4;
 let size;
 let tmp;
-const DevToolsNavigator = tmp(17062);
+const DevToolsNavigator = tmp(17123);
 function TabButton(selected) {
   let accessibilityLabel;
   let colors;
@@ -329,7 +329,7 @@ let closure_35 = react.memo(function LaunchPadHeader(tab) {
   return closure_28(tmp20, obj4);
 });
 let closure_37 = [];
-let items = [_mod9228.AutocompleterResultTypes.GUILD, _mod9228.AutocompleterResultTypes.TEXT_CHANNEL, _mod9228.AutocompleterResultTypes.GROUP_DM, _mod9228.AutocompleterResultTypes.VOICE_CHANNEL, _mod9228.AutocompleterResultTypes.USER];
+let items = [_mod9225.AutocompleterResultTypes.GUILD, _mod9225.AutocompleterResultTypes.TEXT_CHANNEL, _mod9225.AutocompleterResultTypes.GROUP_DM, _mod9225.AutocompleterResultTypes.VOICE_CHANNEL, _mod9225.AutocompleterResultTypes.USER];
 let closure_39 = { code: "(function LaunchPadTsx3(){let[sharedState]=this.__closure;return sharedState.get()===0;})" };
 let closure_40 = { code: "(function LaunchPadTsx4(hidden,prevHidden){let[scheduleOnRN,clearQuery,cancelTimeout]=this.__closure;if(hidden===prevHidden)return;if(hidden&&hidden!==prevHidden){scheduleOnRN(clearQuery);}else if(!hidden&&hidden!==prevHidden){scheduleOnRN(cancelTimeout);}})" };
 const memoResult = react.memo(function LaunchPad(arg0) {

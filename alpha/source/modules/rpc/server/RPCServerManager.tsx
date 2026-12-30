@@ -1,9 +1,9 @@
-// Module ID: 16914
-// Function ID: 16915
+// Module ID: 16977
+// Function ID: 16978
 // Name: RPCServerManager
-// Dependencies: [32, 9899, 5250, 5311, 5262, 2140, 5787, 5595, 5340, 5302, 1392, 5591, 6084, 1071, 5580, 11198, 5603, 1383, 572, 1259, 16915, 504, 1258, 12163, 16918, 12164, 7956, 6185, 16919, 16921, 7961, 12162, 9946, 2]
+// Dependencies: [32, 9897, 5250, 5311, 5262, 2140, 5787, 5595, 5340, 5302, 1392, 5591, 6084, 1071, 5580, 11217, 5603, 1383, 572, 1259, 16978, 504, 1258, 12181, 16981, 12182, 7958, 6185, 16982, 16984, 7963, 12180, 9944, 2]
 
-// Module 16914 (RPCServerManager)
+// Module 16977 (RPCServerManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -12,17 +12,17 @@ import FramesConstants from "FramesConstants" /* 5580 */;
 import Constants2 from "Constants" /* 5603 */;
 import Constants3 from "Constants" /* 6084 */;
 import frameDeepLinks from "frameDeepLinks" /* 6185 */;
-import transformUserDefault from "transformUser" /* 7961 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9946 */;
-import Constants4 from "Constants" /* 11198 */;
-import RPCHelpers from "RPCHelpers" /* 12162 */;
-import transformMessage from "transformMessage" /* 12163 */;
-import getRemoteIconURLDefault from "getRemoteIconURL" /* 12164 */;
-import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 16915 */;
-import useThermalState from "useThermalState" /* 16919 */;
-import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16921 */;
+import transformUserDefault from "transformUser" /* 7963 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9944 */;
+import Constants4 from "Constants" /* 11217 */;
+import RPCHelpers from "RPCHelpers" /* 12180 */;
+import transformMessage from "transformMessage" /* 12181 */;
+import getRemoteIconURLDefault from "getRemoteIconURL" /* 12182 */;
+import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 16978 */;
+import useThermalState from "useThermalState" /* 16982 */;
+import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16984 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import QuestStore from "QuestStore" /* 9899 */;
+import QuestStore from "QuestStore" /* 9897 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;

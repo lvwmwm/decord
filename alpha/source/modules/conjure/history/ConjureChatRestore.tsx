@@ -1,10 +1,10 @@
-// Module ID: 19721
-// Function ID: 19722
+// Module ID: 19754
+// Function ID: 19755
 // Name: ConjureChatRestore
 // Dependencies: [2]
 // Exports: proposalRestoreEntry, turnRestoreEntry
 
-// Module 19721 (ConjureChatRestore)
+// Module 19754 (ConjureChatRestore)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/history/ConjureChatRestore.tsx");

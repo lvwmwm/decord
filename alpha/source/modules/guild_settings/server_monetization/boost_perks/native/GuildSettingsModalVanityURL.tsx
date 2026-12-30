@@ -1,10 +1,10 @@
-// Module ID: 21154
-// Function ID: 21155
+// Module ID: 21180
+// Function ID: 21181
 // Name: GuildSettingsModalVanityURL
-// Dependencies: [19, 17, 21155, 5262, 9449, 1071, 21, 5398, 575, 7051, 8096, 1114, 21156, 10926, 5926, 20928, 7136, 6122, 21157, 1509, 504, 7576, 2]
+// Dependencies: [19, 17, 21181, 5262, 9447, 1071, 21, 5398, 575, 7051, 8093, 1114, 21182, 10924, 5926, 20954, 7136, 6122, 21183, 1509, 504, 7576, 2]
 // Exports: default
 
-// Module 21154 (GuildSettingsModalVanityURL)
+// Module 21180 (GuildSettingsModalVanityURL)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,15 +12,15 @@ import intl7 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import TextInput_TextInput from "TextInput/TextInput" /* 7136 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 8096 */;
-import getInviteURLDefault from "getInviteURL" /* 10926 */;
-import GuildSettingsVanityURLUtils from "GuildSettingsVanityURLUtils" /* 20928 */;
-import ChangeVanityURLActionCreatorsDefault from "ChangeVanityURLActionCreators" /* 21156 */;
-import AssetRegistryDefault from "AssetRegistry" /* 21157 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 8093 */;
+import getInviteURLDefault from "getInviteURL" /* 10924 */;
+import GuildSettingsVanityURLUtils from "GuildSettingsVanityURLUtils" /* 20954 */;
+import ChangeVanityURLActionCreatorsDefault from "ChangeVanityURLActionCreators" /* 21182 */;
+import AssetRegistryDefault from "AssetRegistry" /* 21183 */;
 import react from "react" /* 19 */;
-import ChangeVanityURLModalStore from "ChangeVanityURLModalStore" /* 21155 */;
+import ChangeVanityURLModalStore from "ChangeVanityURLModalStore" /* 21181 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9447 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

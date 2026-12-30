@@ -1,17 +1,17 @@
-// Module ID: 18411
-// Function ID: 18412
+// Module ID: 18470
+// Function ID: 18471
 // Name: FRAME_BUDGET_MS
-// Dependencies: [2, 18412, 18413, 18414, 18415, 18416, 18417, 18418, 18419]
+// Dependencies: [2, 18471, 18472, 18473, 18474, 18475, 18476, 18477, 18478]
 
-// Module 18411 (FRAME_BUDGET_MS)
-import types from "types" /* 18412 */;
-import startFrameMonitor from "startFrameMonitor" /* 18413 */;
-import useMountTimerDefault from "useMountTimer" /* 18414 */;
-import useFrameMonitorDefault from "useFrameMonitor" /* 18415 */;
-import useBenchmarkResultsDefault from "useBenchmarkResults" /* 18416 */;
-import BenchmarkResultsListDefault from "BenchmarkResultsList" /* 18417 */;
-import ScrollBenchmarkDefault from "ScrollBenchmark" /* 18418 */;
-import MountMeasureDefault from "MountMeasure" /* 18419 */;
+// Module 18470 (FRAME_BUDGET_MS)
+import types from "types" /* 18471 */;
+import startFrameMonitor from "startFrameMonitor" /* 18472 */;
+import useMountTimerDefault from "useMountTimer" /* 18473 */;
+import useFrameMonitorDefault from "useFrameMonitor" /* 18474 */;
+import useBenchmarkResultsDefault from "useBenchmarkResults" /* 18475 */;
+import BenchmarkResultsListDefault from "BenchmarkResultsList" /* 18476 */;
+import ScrollBenchmarkDefault from "ScrollBenchmark" /* 18477 */;
+import MountMeasureDefault from "MountMeasure" /* 18478 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/devtools/native/components/screens/performance/index.tsx");

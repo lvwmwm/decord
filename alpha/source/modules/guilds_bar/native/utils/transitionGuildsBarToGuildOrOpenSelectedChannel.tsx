@@ -1,15 +1,15 @@
-// Module ID: 15776
-// Function ID: 15777
+// Module ID: 15853
+// Function ID: 15854
 // Name: transitionGuildsBarToGuildOrOpenSelectedChannel
-// Dependencies: [5302, 5768, 1071, 5544, 5543, 5966, 9207, 2]
+// Dependencies: [5302, 5768, 1071, 5544, 5543, 5966, 9204, 2]
 // Exports: default
 
-// Module 15776 (transitionGuildsBarToGuildOrOpenSelectedChannel)
+// Module 15853 (transitionGuildsBarToGuildOrOpenSelectedChannel)
 import Constants from "Constants" /* 1071 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import transitionToChannel from "transitionToChannel" /* 5966 */;
-import transitionToGuild from "transitionToGuild" /* 9207 */;
+import transitionToGuild from "transitionToGuild" /* 9204 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import size from "module_2" /* 2 */;

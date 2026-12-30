@@ -1,14 +1,14 @@
-// Module ID: 19876
-// Function ID: 19877
+// Module ID: 15162
+// Function ID: 15163
 // Name: ConjureCollaboratorChatBar
-// Dependencies: [19, 17, 5399, 5552, 21, 5398, 575, 18983, 504, 7985, 5599, 14141, 1114, 4499, 16056, 1189, 1662, 5926, 7881, 7107, 2]
+// Dependencies: [19, 17, 5399, 5552, 21, 5398, 575, 15163, 504, 7987, 5599, 14159, 1114, 4499, 15164, 1189, 1662, 5926, 7881, 7107, 2]
 // Exports: default
 
-// Module 19876 (ConjureCollaboratorChatBar)
+// Module 15162 (ConjureCollaboratorChatBar)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import conjureAgentHiddenMessages from "conjureAgentHiddenMessages" /* 7985 */;
-import AvatarPile2 from "AvatarPile" /* 16056 */;
+import conjureAgentHiddenMessages from "conjureAgentHiddenMessages" /* 7987 */;
+import AvatarPile2 from "AvatarPile" /* 15164 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -60,7 +60,7 @@ export default function ConjureCollaboratorChatBar(projectId) {
   let substr;
   let mapped;
   const tmp = closure_9();
-  arr = arr(18983)(projectId);
+  arr = arr(15163)(projectId);
   let obj = projectId(504);
   const items = [ConjureProjectStore];
   const items1 = [projectId];
@@ -72,9 +72,9 @@ export default function ConjureCollaboratorChatBar(projectId) {
     }
     return guild_id;
   }, items1);
-  let obj2 = projectId(7985);
+  let obj2 = projectId(7987);
   const conjureAgentHiddenMode = obj2.useConjureAgentHiddenMode(projectId);
-  const obj3 = projectId(7985);
+  const obj3 = projectId(7987);
   const conjureAgentHiddenUpsellDismissed = obj3.useConjureAgentHiddenUpsellDismissed();
   const items2 = [AccessibilityStore];
   const obj4 = projectId(504);
@@ -89,7 +89,7 @@ export default function ConjureCollaboratorChatBar(projectId) {
         const obj = projectId(closure_2[10]);
         return obj.getName(item);
       });
-      const tmp4Result = projectId(14141);
+      const tmp4Result = projectId(14159);
       const listSummaryLabel = tmp4Result.getListSummaryLabel(mapped, arr.length);
       const intl = tmp4(1114).intl;
       const obj5 = { users: listSummaryLabel };
@@ -167,7 +167,7 @@ export default function ConjureCollaboratorChatBar(projectId) {
       const FormSwitch = tmp4(7881).FormSwitch;
       intl3 = tmp4(1114).intl;
       items5 = [closure_7(FormSwitch, obj11), ];
-      const obj12 = { style: tmp.closeButton, hitSlop: 8, onPress: projectId(7985).dismissConjureAgentHiddenUpsell, accessibilityRole: "button", accessibilityLabel: intl4.string(projectId(1114).t.WAI6xu), testID: "conjure-collaborator-chat-bar-dismiss", children: closure_7(XSmallIcon, obj13) };
+      const obj12 = { style: tmp.closeButton, hitSlop: 8, onPress: projectId(7987).dismissConjureAgentHiddenUpsell, accessibilityRole: "button", accessibilityLabel: intl4.string(projectId(1114).t.WAI6xu), testID: "conjure-collaborator-chat-bar-dismiss", children: closure_7(XSmallIcon, obj13) };
       intl4 = tmp4(1114).intl;
       obj13 = { size: "xs", color: arr(575).colors.ICON_MUTED };
       XSmallIcon = tmp4(7107).XSmallIcon;

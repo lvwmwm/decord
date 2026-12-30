@@ -1,12 +1,12 @@
-// Module ID: 20130
-// Function ID: 20131
+// Module ID: 20155
+// Function ID: 20156
 // Name: IncomingRequestRowActions
-// Dependencies: [19, 17, 21, 5398, 1662, 5952, 18812, 5925, 8276, 17506, 15407, 5940, 1114, 2]
+// Dependencies: [19, 17, 21, 5398, 1662, 5952, 18867, 5925, 8273, 17567, 15482, 5940, 1114, 2]
 // Exports: IncomingRequestRowActions
 
-// Module 20130 (IncomingRequestRowActions)
+// Module 20155 (IncomingRequestRowActions)
 import react_native from "react-native" /* 17 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18812 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18867 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

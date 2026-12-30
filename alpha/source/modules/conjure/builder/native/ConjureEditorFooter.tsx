@@ -1,15 +1,15 @@
-// Module ID: 19652
-// Function ID: 19653
+// Module ID: 19689
+// Function ID: 19690
 // Name: ConjureEditorFooter
-// Dependencies: [109, 19, 17, 5399, 21, 1662, 575, 5398, 19653, 5945, 19654, 7993, 18983, 1114, 4499, 14141, 5599, 504, 5952, 5946, 8090, 5953, 5926, 16000, 18987, 19657, 9017, 2]
+// Dependencies: [109, 19, 17, 5399, 21, 1662, 575, 5398, 19690, 5945, 15182, 7997, 15163, 1114, 4499, 14159, 5599, 504, 5952, 5946, 8087, 5953, 5926, 15173, 19040, 19691, 9014, 2]
 // Exports: default
 
-// Module 19652 (ConjureEditorFooter)
+// Module 19689 (ConjureEditorFooter)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import ButtonConstants from "ButtonConstants" /* 5945 */;
 import timing_timing from "timing/timing" /* 5952 */;
-import ConjureEditorIconButton from "ConjureEditorIconButton" /* 19653 */;
+import ConjureEditorIconButton from "ConjureEditorIconButton" /* 19690 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

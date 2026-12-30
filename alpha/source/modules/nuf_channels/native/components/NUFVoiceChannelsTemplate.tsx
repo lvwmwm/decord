@@ -1,16 +1,16 @@
-// Module ID: 9336
-// Function ID: 9337
+// Module ID: 9334
+// Function ID: 9335
 // Name: NUFVoiceChannelsTemplate
-// Dependencies: [19, 21, 9337, 1114, 9338, 9329, 2027, 6240, 2]
+// Dependencies: [19, 21, 9335, 1114, 9336, 9327, 2027, 6240, 2]
 // Exports: default
 
-// Module 9336 (NUFVoiceChannelsTemplate)
+// Module 9334 (NUFVoiceChannelsTemplate)
 import Fragment from "Fragment" /* 21 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2027 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6240 */;
-import NUFChannelsManagerDefault from "NUFChannelsManager" /* 9329 */;
-import NUFTemplateDefault from "NUFTemplate" /* 9337 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9338 */;
+import NUFChannelsManagerDefault from "NUFChannelsManager" /* 9327 */;
+import NUFTemplateDefault from "NUFTemplate" /* 9335 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9336 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

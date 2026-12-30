@@ -1,17 +1,17 @@
-// Module ID: 14338
-// Function ID: 14339
+// Module ID: 14356
+// Function ID: 14357
 // Name: CreateGameInvitePostModal
-// Dependencies: [32, 19, 17, 5250, 10183, 21, 5398, 575, 7835, 504, 7057, 14337, 7519, 14339, 5966, 5835, 11961, 2128, 1114, 7032, 7107, 5926, 4435, 7621, 13038, 7114, 7023, 7880, 7827, 13550, 5940, 2]
+// Dependencies: [32, 19, 17, 5250, 10181, 21, 5398, 575, 7835, 504, 7057, 14355, 7519, 14357, 5966, 5835, 11979, 2128, 1114, 7032, 7107, 5926, 4435, 7621, 13056, 7114, 7023, 7880, 7827, 13568, 5940, 2]
 // Exports: default
 
-// Module 14338 (CreateGameInvitePostModal)
+// Module 14356 (CreateGameInvitePostModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
-import SlowmodeStore from "SlowmodeStore" /* 10183 */;
+import SlowmodeStore from "SlowmodeStore" /* 10181 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -82,7 +82,7 @@ function CreateGameInvitePostContent(parentChannel) {
     set = new Set(first.map((id) => id.id));
     return set;
   }, items);
-  let obj = parentChannel(14339);
+  let obj = parentChannel(14357);
   let obj2 = {
     parentChannel,
     description: tmp5,
@@ -124,7 +124,7 @@ function CreateGameInvitePostContent(parentChannel) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     const obj = { parentChannel, onSave, title: intl.string(intl10.t.HPu3kq), tags };
     ActionSheetActionCreatorsDefault;
-    const tmp2 = asyncRequire(11961, dependencyMap.paths);
+    const tmp2 = asyncRequire(11979, dependencyMap.paths);
     intl = intl10.intl;
     openLazy(tmp2, "ForumPostTagsActionSheet", obj);
   }, items2);
@@ -147,7 +147,7 @@ function CreateGameInvitePostContent(parentChannel) {
   items4[1] = closure_8(Text, obj6);
   items5 = [closure_9(View, obj4), , ];
   const obj7 = { style: tmp.body, children: items6 };
-  const obj8 = { label: intl3.string(tmp2(4435)["/mEbGf"]), placeholder: intl4.string(tmp2(4435)["SU/IAE"]), value: tmp5, onChange: tmp6, maxLength: parentChannel(13038).GAME_INVITE_POST_MESSAGE_MAX_LENGTH, autoFocus: true };
+  const obj8 = { label: intl3.string(tmp2(4435)["/mEbGf"]), placeholder: intl4.string(tmp2(4435)["SU/IAE"]), value: tmp5, onChange: tmp6, maxLength: parentChannel(13056).GAME_INVITE_POST_MESSAGE_MAX_LENGTH, autoFocus: true };
   const TextArea = parentChannel(7621).TextArea;
   intl3 = parentChannel(1114).intl;
   intl4 = parentChannel(1114).intl;
@@ -189,7 +189,7 @@ function CreateGameInvitePostContent(parentChannel) {
   let tmp15Result4 = null;
   const LayerScope = tmp9(7827).LayerScope;
   if (isSlowmodeEnabled) {
-    const obj16 = { style: tmp.slowmodeRow, children: closure_8(tmp2(13550), obj17) };
+    const obj16 = { style: tmp.slowmodeRow, children: closure_8(tmp2(13568), obj17) };
     obj17 = { channel: parentChannel, hasTypingText: false, slowmodeType: SlowmodeType.CreateThread };
     tmp15Result4 = tmp15(tmp14, obj16);
   }

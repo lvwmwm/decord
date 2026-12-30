@@ -1,14 +1,14 @@
-// Module ID: 20939
-// Function ID: 20940
+// Module ID: 20965
+// Function ID: 20966
 // Name: guildSpaceWidgetLayout
 // Dependencies: [2]
 // Exports: addWidget, getFullColumnIndex, moveWidget, renumberWidgets, splitWidgetsByColumn
 
-// Module 20939 (guildSpaceWidgetLayout)
+// Module 20965 (guildSpaceWidgetLayout)
 import size from "module_2" /* 2 */;
 
-const f125420 = (position) => 1 !== position.position.column;
-const f125421 = (position) => 1 === position.position.column;
+const f125752 = (position) => 1 !== position.position.column;
+const f125753 = (position) => 1 === position.position.column;
 function byOrder(position, position2) {
   return position.position.order - position2.position.order;
 }
@@ -17,16 +17,16 @@ const result = size.fileFinishedImporting("modules/guild_space/guildSpaceWidgetL
 export const LEFT_COLUMN = 0;
 export const RIGHT_COLUMN = 1;
 export function splitWidgetsByColumn(arr) {
-  const found = arr.filter(f125420);
+  const found = arr.filter(f125752);
   const items = [found.sort(byOrder), ];
-  const found1 = arr.filter(f125421);
+  const found1 = arr.filter(f125753);
   items[1] = found1.sort(byOrder);
   return items;
 }
 export function renumberWidgets(arr) {
-  const found = arr.filter(f125420);
+  const found = arr.filter(f125752);
   const items = [found.sort(byOrder), ];
-  const found1 = arr.filter(f125421);
+  const found1 = arr.filter(f125753);
   items[1] = found1.sort(byOrder);
   return items.flatMap((arr, index) => {
     let closure_0 = index;
@@ -46,9 +46,9 @@ export function renumberWidgets(arr) {
   });
 }
 export function addWidget(arr, arg1, column) {
-  const found = arr.filter(f125420);
+  const found = arr.filter(f125752);
   const items = [found.sort(byOrder), ];
-  const found1 = arr.filter(f125421);
+  const found1 = arr.filter(f125753);
   items[1] = found1.sort(byOrder);
   column = undefined;
   if (column != null) {
@@ -110,9 +110,9 @@ export function moveWidget(arr, arg1, arg2, arg3) {
   if (null == found) {
     return null;
   } else {
-    const found1 = arr.filter(f125420);
+    const found1 = arr.filter(f125752);
     const items = [found1.sort(byOrder), ];
-    const found2 = arr.filter(f125421);
+    const found2 = arr.filter(f125753);
     items[1] = found2.sort(byOrder);
     const first = items[0];
     const items1 = [first.filter((id) => id.id !== closure_0), ];

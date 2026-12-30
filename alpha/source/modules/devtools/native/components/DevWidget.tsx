@@ -1,10 +1,10 @@
-// Module ID: 18695
-// Function ID: 18696
+// Module ID: 18750
+// Function ID: 18751
 // Name: DevWidget
-// Dependencies: [19, 9939, 573, 21, 5398, 575, 1662, 12202, 13566, 7190, 1715, 5937, 5943, 7032, 17062, 18244, 18696, 18243, 2]
+// Dependencies: [19, 9937, 573, 21, 5398, 575, 1662, 12220, 13584, 7190, 1715, 5937, 5943, 7032, 17123, 18303, 18751, 18302, 2]
 // Exports: default
 
-// Module 18695 (DevWidget)
+// Module 18750 (DevWidget)
 import Constants from "Constants" /* 573 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
@@ -13,12 +13,12 @@ import spring_spring from "spring/spring" /* 5937 */;
 import springPresets from "springPresets" /* 5943 */;
 import Pressables from "Pressables" /* 7032 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 12202 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13566 */;
-import StaffBadgeIcon from "StaffBadgeIcon" /* 18244 */;
-import VEVOODefault from "VEVOO" /* 18696 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 12220 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13584 */;
+import StaffBadgeIcon from "StaffBadgeIcon" /* 18303 */;
+import VEVOODefault from "VEVOO" /* 18751 */;
 import react from "react" /* 19 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9939 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9937 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

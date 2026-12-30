@@ -1,23 +1,23 @@
-// Module ID: 17225
-// Function ID: 17226
+// Module ID: 17286
+// Function ID: 17287
 // Name: EditProfileFrameActionSheet
-// Dependencies: [32, 19, 17, 8541, 8532, 1071, 21, 5398, 575, 9001, 8912, 7835, 7862, 1259, 8905, 8909, 7819, 7818, 1114, 8921, 8913, 504, 17226, 15361, 8910, 8998, 17227, 15366, 15367, 8922, 10667, 5953, 2]
+// Dependencies: [32, 19, 17, 8538, 8529, 1071, 21, 5398, 575, 8998, 8909, 7835, 7862, 1259, 8902, 8906, 7819, 7818, 1114, 8918, 8910, 504, 17287, 15437, 8907, 8995, 17288, 15442, 15443, 8919, 10665, 5953, 2]
 // Exports: default
 
-// Module 17225 (EditProfileFrameActionSheet)
+// Module 17286 (EditProfileFrameActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import ProfileFrameRecord from "ProfileFrameRecord" /* 8532 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8905 */;
-import useShopProductItems from "useShopProductItems" /* 8909 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8998 */;
-import EditProfileFrameSection from "EditProfileFrameSection" /* 17227 */;
+import ProfileFrameRecord from "ProfileFrameRecord" /* 8529 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8902 */;
+import useShopProductItems from "useShopProductItems" /* 8906 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
+import EditProfileFrameSection from "EditProfileFrameSection" /* 17288 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8541 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8538 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -135,7 +135,7 @@ function ProfileFrameSectionPreview(arg0) {
   let purchase;
   ({ previewSkuId, user, guildId } = arg0);
   const tmp = closure_12();
-  const tmp2 = purchase(8922)(previewSkuId);
+  const tmp2 = purchase(8919)(previewSkuId);
   const product = tmp2.product;
   let c0 = product;
   purchase = tmp2.purchase;
@@ -159,7 +159,7 @@ function ProfileFrameSectionPreview(arg0) {
     }
     return tmp3;
   }, items);
-  items1 = [closure_9(purchase(10667), { user, guildId, profileFrame: memo, maxWidth: 280 }), ];
+  items1 = [closure_9(purchase(10665), { user, guildId, profileFrame: memo, maxWidth: 280 }), ];
   const obj2 = { style: tmp.previewGradient, start: { x: 0, y: 0.6 }, end: { x: 0, y: 1 }, colors: items2 };
   items2 = [, ];
   const tmp4 = purchase(5953);

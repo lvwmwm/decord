@@ -1,11 +1,11 @@
-// Module ID: 20288
-// Function ID: 20289
+// Module ID: 20313
+// Function ID: 20314
 // Name: OpenUserSettingsTriggerPoint
-// Dependencies: [5825, 10509, 2]
+// Dependencies: [5825, 10507, 2]
 
-// Module 20288 (OpenUserSettingsTriggerPoint)
+// Module 20313 (OpenUserSettingsTriggerPoint)
 import ExperimentConstants from "ExperimentConstants" /* 5825 */;
-import Helpers from "Helpers" /* 10509 */;
+import Helpers from "Helpers" /* 10507 */;
 import size from "module_2" /* 2 */;
 
 const commonTriggerPointConfiguration = new Helpers.CommonTriggerPointConfiguration([], ExperimentConstants.CommonTriggerPoints.OPEN_USER_SETTINGS, { location: "open user settings" });

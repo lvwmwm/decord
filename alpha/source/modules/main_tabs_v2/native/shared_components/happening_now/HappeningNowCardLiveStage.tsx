@@ -1,9 +1,9 @@
-// Module ID: 18841
-// Function ID: 18842
+// Module ID: 18896
+// Function ID: 18897
 // Name: HappeningNowCardLiveStage
-// Dependencies: [19, 17, 17947, 1071, 21, 5398, 575, 1259, 11241, 2128, 18842, 18843, 18844, 17948, 6988, 1189, 18853, 6023, 1114, 6022, 2]
+// Dependencies: [19, 17, 18006, 1071, 21, 5398, 575, 1259, 11260, 2128, 18897, 18898, 18899, 18007, 6988, 1189, 18908, 6023, 1114, 6022, 2]
 
-// Module 18841 (HappeningNowCardLiveStage)
+// Module 18896 (HappeningNowCardLiveStage)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,10 +12,10 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
 import useChannelNameDefault from "useChannelName" /* 6023 */;
-import HappeningNowCard from "HappeningNowCard" /* 17948 */;
-import useLiveStageData from "useLiveStageData" /* 18842 */;
+import HappeningNowCard from "HappeningNowCard" /* 18007 */;
+import useLiveStageData from "useLiveStageData" /* 18897 */;
 import react from "react" /* 19 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17947 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 18006 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -250,7 +250,7 @@ const memoResult = react.memo(function HappeningNowCardLiveStage(arg0) {
     const obj = AnalyticsUtilsDefault;
     const obj2 = { order: index, guild_id, type: hasOwnProperty.GUILD_LIVE_STAGE_CARD, destination_channel_id: channel_id };
     obj.track(AnalyticEvents.ACTIVITY_CARD_CLICKED, obj2);
-    const promise = asyncRequire(11241, dependencyMap.paths);
+    const promise = asyncRequire(11260, dependencyMap.paths);
     promise.then((result) => {
       result.default(channel_id, true);
     });

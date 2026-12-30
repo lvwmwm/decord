@@ -1,10 +1,10 @@
-// Module ID: 11554
-// Function ID: 11555
+// Module ID: 11572
+// Function ID: 11573
 // Name: useEmojiPickerSearchState
 // Dependencies: [32, 19, 6284, 1266, 5231, 2]
 // Exports: default
 
-// Module 11554 (useEmojiPickerSearchState)
+// Module 11572 (useEmojiPickerSearchState)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6284 */;

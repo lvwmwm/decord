@@ -1,37 +1,37 @@
-// Module ID: 15302
-// Function ID: 15303
+// Module ID: 15378
+// Function ID: 15379
 // Name: UserProfilePrimaryInfo
-// Dependencies: [32, 19, 17, 9098, 1392, 8982, 7888, 1071, 8619, 9100, 21, 575, 5398, 1383, 15303, 10670, 10671, 9498, 7032, 13500, 5926, 15304, 5544, 15307, 1114, 15309, 8983, 6122, 14467, 8444, 6117, 9083, 9937, 10039, 6275, 9034, 504, 14427, 9096, 14488, 14464, 14469, 15310, 9017, 14320, 8906, 9579, 5599, 2]
+// Dependencies: [32, 19, 17, 9095, 1392, 8979, 7888, 1071, 8616, 9097, 21, 575, 5398, 1383, 15379, 10668, 10669, 9496, 7032, 13518, 5926, 15380, 5544, 15383, 1114, 15385, 8980, 6122, 14485, 8441, 6117, 9080, 9935, 10037, 6275, 9031, 504, 14445, 9093, 14506, 14482, 14487, 15386, 9014, 14338, 8903, 9577, 5599, 2]
 // Exports: default
 
-// Module 15302 (UserProfilePrimaryInfo)
+// Module 15378 (UserProfilePrimaryInfo)
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1071 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import QuestTypes from "QuestTypes" /* 6275 */;
-import openUserSettings from "openUserSettings" /* 8444 */;
-import GuildTagConstants from "GuildTagConstants" /* 8619 */;
-import GuildTagUtils from "GuildTagUtils" /* 8906 */;
-import Constants3 from "Constants" /* 8982 */;
-import BadgeId from "BadgeId" /* 8983 */;
-import ClipView from "ClipView" /* 9034 */;
-import useBadges from "useBadges" /* 9083 */;
-import Constants4 from "Constants" /* 9100 */;
-import BotTagDefault from "BotTag" /* 9498 */;
-import GuildTagDefault from "GuildTag" /* 9579 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9937 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10039 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10670 */;
-import types from "types" /* 10671 */;
-import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14464 */;
-import BadgeUtils from "BadgeUtils" /* 14469 */;
-import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14488 */;
+import openUserSettings from "openUserSettings" /* 8441 */;
+import GuildTagConstants from "GuildTagConstants" /* 8616 */;
+import GuildTagUtils from "GuildTagUtils" /* 8903 */;
+import Constants3 from "Constants" /* 8979 */;
+import BadgeId from "BadgeId" /* 8980 */;
+import ClipView from "ClipView" /* 9031 */;
+import useBadges from "useBadges" /* 9080 */;
+import Constants4 from "Constants" /* 9097 */;
+import BotTagDefault from "BotTag" /* 9496 */;
+import GuildTagDefault from "GuildTag" /* 9577 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9935 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10037 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10668 */;
+import types from "types" /* 10669 */;
+import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14482 */;
+import BadgeUtils from "BadgeUtils" /* 14487 */;
+import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14506 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9098 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 7888 */;
 import Fragment from "Fragment" /* 21 */;
@@ -418,7 +418,7 @@ function UnreadDotCutoutLayer(showDot) {
   const obj = { style: tmp.cutoutLayer, cutouts: memo, onLayout: callback, pointerEvents: "none", children: closure_14(closure_6, obj2) };
   obj2 = { style: items1 };
   items1 = [tmp.cutoutLayerFill, style];
-  const tmp6 = first(9034);
+  const tmp6 = first(9031);
   return closure_14(tmp6, obj);
 }
 class ProfileBadgeRows {

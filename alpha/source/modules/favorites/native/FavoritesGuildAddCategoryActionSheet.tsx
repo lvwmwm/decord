@@ -1,14 +1,14 @@
-// Module ID: 18920
-// Function ID: 18921
+// Module ID: 18975
+// Function ID: 18976
 // Name: FavoritesGuildAddCategoryActionSheet
-// Dependencies: [32, 19, 5598, 21, 5398, 575, 5602, 11002, 5835, 7819, 7818, 1114, 7136, 5940, 2]
+// Dependencies: [32, 19, 5598, 21, 5398, 575, 5602, 11000, 5835, 7819, 7818, 1114, 7136, 5940, 2]
 // Exports: openFavoritesGuildAddCategoryActionSheet
 
-// Module 18920 (FavoritesGuildAddCategoryActionSheet)
+// Module 18975 (FavoritesGuildAddCategoryActionSheet)
 import nativeDefault from "native" /* 575 */;
 import FavoritesConstants from "FavoritesConstants" /* 5598 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 11002 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 11000 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

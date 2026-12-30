@@ -1,10 +1,10 @@
-// Module ID: 8532
-// Function ID: 8533
+// Module ID: 8529
+// Function ID: 8530
 // Name: ProfileFrameRecord
 // Dependencies: [2120, 2121, 2]
 // Exports: isProfileFrameRecord
 
-// Module 8532 (ProfileFrameRecord)
+// Module 8529 (ProfileFrameRecord)
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import BaseCollectiblesItemRecord from "BaseCollectiblesItemRecord" /* 2120 */;
 import size from "module_2" /* 2 */;

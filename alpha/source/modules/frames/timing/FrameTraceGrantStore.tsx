@@ -1,9 +1,9 @@
-// Module ID: 8016
-// Function ID: 8017
+// Module ID: 8025
+// Function ID: 8026
 // Name: FrameTraceGrantStore
 // Dependencies: [504, 572, 2]
 
-// Module 8016 (FrameTraceGrantStore)
+// Module 8025 (FrameTraceGrantStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

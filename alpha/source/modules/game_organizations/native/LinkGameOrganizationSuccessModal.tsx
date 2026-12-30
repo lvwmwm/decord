@@ -1,10 +1,10 @@
-// Module ID: 21182
-// Function ID: 21183
+// Module ID: 21208
+// Function ID: 21209
 // Name: LinkGameOrganizationSuccessModal
-// Dependencies: [19, 5262, 21159, 21, 5974, 504, 8218, 8220, 5925, 575, 12905, 7845, 6874, 21164, 1114, 2771, 12871, 5940, 7535, 7051, 12707, 2]
+// Dependencies: [19, 5262, 21185, 21, 5974, 504, 8215, 8217, 5925, 575, 12923, 7845, 6874, 21190, 1114, 2771, 12889, 5940, 7535, 7051, 12725, 2]
 // Exports: default
 
-// Module 21182 (LinkGameOrganizationSuccessModal)
+// Module 21208 (LinkGameOrganizationSuccessModal)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef2771 from "module_2771" /* 2771 */;
@@ -13,11 +13,11 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import GuildIcon from "GuildIcon" /* 6874 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
 import GameIcon from "GameIcon" /* 7845 */;
-import ModalScreen2 from "ModalScreen" /* 8218 */;
-import ModalContent2 from "ModalContent" /* 8220 */;
-import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12905 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21159 */;
-import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 21164 */;
+import ModalScreen2 from "ModalScreen" /* 8215 */;
+import ModalContent2 from "ModalContent" /* 8217 */;
+import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12923 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21185 */;
+import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 21190 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import Fragment from "Fragment" /* 21 */;
@@ -81,7 +81,7 @@ function LinkGameOrganizationSuccessScreen(arg0) {
   items1[1] = closure_5(tmp6Result6, obj8);
   items2 = [closure_5(ModalContent, obj7), ];
   const obj10 = { children: closure_5(Button, obj11) };
-  const ModalFooter = tmp(12871).ModalFooter;
+  const ModalFooter = tmp(12889).ModalFooter;
   obj11 = { text: intl3.string(_modDef2771.jlrwIu), size: "lg", onPress: closeLinkGameOrganizationSuccessModal };
   Button = tmp(5940).Button;
   intl3 = tmp(1114).intl;

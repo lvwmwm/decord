@@ -1,9 +1,9 @@
-// Module ID: 18957
-// Function ID: 18958
+// Module ID: 19012
+// Function ID: 19013
 // Name: UnclaimedGamesStore
 // Dependencies: [504, 572, 2]
 
-// Module 18957 (UnclaimedGamesStore)
+// Module 19012 (UnclaimedGamesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

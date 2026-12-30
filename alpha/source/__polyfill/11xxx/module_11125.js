@@ -1,1199 +1,1074 @@
 // Module ID: 11125
 // Function ID: 11126
-// Dependencies: [32, 11121, 11126, 11119, 11103, 11112]
-// Exports: fromJSONSchema
+// Dependencies: [11113, 11122]
+// Exports: createStandardJSONSchemaMethod, createToJSONSchemaMethod, handleUnrepresentable
 
 // Module 11125
-import $output from "$output" /* 11112 */;
-import ZodType from "ZodType" /* 11119 */;
-import lt2 from "lt" /* 11121 */;
-import ZodISODate2 from "ZodISODate" /* 11126 */;
-import _slicedToArray_mod from "_slicedToArray" /* 32 */;
+import captureStackTrace from "captureStackTrace" /* 11113 */;
+import $output from "$output" /* 11122 */;
 
 const require = globalThis.__r;
 let _require, hasOwnProperty, map;
 
-let ZodISODate;
-let self = this;
-function applyMinItems(arr, minItems) {
-  let closure_0 = minItems;
-  return arr.map((optional, index) => {
-    let optionalResult = optional;
-    if (index >= minItems) {
-      optionalResult = optional.optional();
+function assignProps(schema) {
+  const substr = [...arguments].slice();
+  const iter = substr[Symbol.iterator]();
+  const nextResult = iter.next();
+  while (iter !== undefined) {
+    let tmp3 = nextResult;
+    let _Reflect = Reflect;
+    let ownKeysResult = Reflect.ownKeys(nextResult);
+    for (const item10019 of ownKeysResult) {
+      let tmp7 = item10019;
+      let _Object = Object;
+      if (propertyIsEnumerable.call(tmp3, item10019)) {
+        let assignPropResult = captureStackTrace.assignProp(schema, tmp7, tmp3[tmp7]);
+      }
+      continue;
     }
-    return optionalResult;
-  });
+    continue;
+  }
+  return schema;
 }
-function canonicalKey(obj, has) {
-  if (null === obj) {
-    return "z";
-  } else if (typeof obj !== "object") {
-    if (typeof obj === "number") {
-      const _Number = Number;
-      if (Number.isNaN(obj)) {
-        return null;
+function initializeContext(target) {
+  let external;
+  let fn;
+  let metadata;
+  let str2;
+  let str3;
+  let str4;
+  let str5;
+  let str;
+  if (target != null) {
+    str = target.target;
+  }
+  if (str == null) {
+    str = "draft-2020-12";
+  }
+  if ("draft-4" === str) {
+    str = "draft-04";
+  }
+  if ("draft-7" === str) {
+    str = "draft-07";
+  }
+  let processors = target.processors;
+  if (processors == null) {
+    processors = {};
+  }
+  const obj = { processors, metadataRegistry: metadata, target: str, unrepresentable: str2, override: fn, io: str3, counter: 0, seen: new Map(), sharedDefsExtractedFor: "Boolean", sharedEmitDoneFor: "unicodeVersion", cycles: str4, reused: str5, intersections: [], deferred: [], external };
+  metadata = undefined;
+  if (target != null) {
+    metadata = target.metadata;
+  }
+  if (metadata == null) {
+    metadata = $output.globalRegistry;
+  }
+  str2 = undefined;
+  if (target != null) {
+    str2 = target.unrepresentable;
+  }
+  if (str2 == null) {
+    str2 = "throw";
+  }
+  fn = undefined;
+  if (target != null) {
+    fn = target.override;
+  }
+  if (fn == null) {
+    fn = () => {
+
+    };
+  }
+  str3 = undefined;
+  if (target != null) {
+    str3 = target.io;
+  }
+  if (str3 == null) {
+    str3 = "output";
+  }
+  str4 = undefined;
+  new Map();
+  if (target != null) {
+    str4 = target.cycles;
+  }
+  if (str4 == null) {
+    str4 = "ref";
+  }
+  str5 = undefined;
+  if (target != null) {
+    str5 = target.reused;
+  }
+  if (str5 == null) {
+    str5 = "inline";
+  }
+  external = undefined;
+  if (target != null) {
+    external = target.external;
+  }
+  return obj;
+}
+function processSchema(innerType, initializeContextResult, path) {
+  let items;
+  let tmp2 = path;
+  if (path === undefined) {
+    tmp2 = { path: [], schemaPath: [] };
+    const obj = { path: [], schemaPath: [] };
+  }
+  const def = innerType._zod.def;
+  const seen = initializeContextResult.seen;
+  const value = seen.get(innerType);
+  if (value) {
+    value.count = value.count + 1;
+    const schemaPath = tmp2.schemaPath;
+    if (schemaPath.includes(innerType)) {
+      value.cycle = tmp2.path;
+    }
+    return value.schema;
+  } else {
+    const obj3 = { schema: {}, count: 1, cycle: "t", path: tmp2.path };
+    const seen2 = initializeContextResult.seen;
+    const result = seen2.set(innerType, obj3);
+    initializeContextResult.sharedDefsExtractedFor = undefined;
+    initializeContextResult.sharedEmitDoneFor = undefined;
+    const _zod = innerType._zod;
+    const toJSONSchema = _zod.toJSONSchema;
+    let toJSONSchemaResult;
+    if (toJSONSchema != null) {
+      toJSONSchemaResult = toJSONSchema();
+    }
+    if (toJSONSchemaResult) {
+      obj3.schema = toJSONSchemaResult;
+    } else {
+      const obj5 = { schemaPath: items, path: tmp2.path };
+      const merged = Object.assign(tmp2);
+      items = [];
+      items[HermesBuiltin.arraySpread(items, tmp2.schemaPath, 0)] = innerType;
+      if (innerType._zod.processJSONSchema) {
+        const _zod2 = innerType._zod;
+        _zod2.processJSONSchema(initializeContextResult, obj3.schema, obj5);
+      } else {
+        const schema = obj3.schema;
+        if (initializeContextResult.processors[def.type]) {
+          initializeContextResult.processors[def.type](innerType, initializeContextResult, schema, obj5);
+        } else {
+          const _Error = Error;
+          const _HermesInternal = HermesInternal;
+          const self = this;
+          const self2 = this;
+          const error = new Error("[toJSONSchema]: Non-representable type encountered: " + def.type);
+          throw error;
+        }
+      }
+      const parent = innerType._zod.parent;
+      if (parent) {
+        if (!obj3.ref) {
+          obj3.ref = parent;
+        }
+        processSchema(parent, initializeContextResult, obj5);
+        const seen3 = initializeContextResult.seen;
+        seen3.get(parent).isParent = true;
       }
     }
-    const _String = String;
-    const tmp40 = typeof obj;
-    const StringResult = String(obj);
-    const _HermesInternal4 = HermesInternal;
-    return "" + tmp40[0] + StringResult.length + ":" + StringResult;
-  } else if (has.has(obj)) {
-    return null;
-  } else {
-    has.add(obj);
-    try {
-      const _Array = Array;
-      if (Array.isArray(obj)) {
-        const items = [];
-        const obj2 = obj[Symbol.iterator]();
-        while (obj2 !== undefined) {
-          let tmp27 = canonicalKey(tmp24, has);
-          if (null === tmp27) {
-            obj2.return();
-            let deleteResult = has.delete(obj);
-            return null;
+    const metadataRegistry = initializeContextResult.metadataRegistry;
+    const value2 = metadataRegistry.get(innerType);
+    if (value2) {
+      assignProps(obj3.schema, value2);
+    }
+    const tmp26 = "input" === initializeContextResult.io && isTransforming(innerType);
+    if (tmp26) {
+      delete obj2.schema["examples"];
+      delete obj2.schema["default"];
+    }
+    const tmp28 = "input" === initializeContextResult.io && "_prefault" in obj3.schema;
+    if (tmp28) {
+      const schema2 = obj3.schema;
+      if (schema2.default == null) {
+        schema2.default = obj3.schema._prefault;
+      }
+    }
+    delete obj2.schema["_prefault"];
+    const seen4 = initializeContextResult.seen;
+    return seen4.get(innerType).schema;
+  }
+}
+function extractDefs(initializeContextResult, _idmap) {
+  const seen = initializeContextResult.seen;
+  const value = seen.get(_idmap);
+  exports = value;
+  if (exports) {
+    if (!initializeContextResult.external) {
+      const _Map = Map;
+      const self3 = this;
+      const self4 = this;
+      map = new Map();
+      const seen2 = initializeContextResult.seen;
+      const entries = seen2.entries();
+      const iter = entries[Symbol.iterator]();
+      const nextResult = iter.next();
+      while (iter !== undefined) {
+        let tmp13 = nextResult;
+        let metadataRegistry = initializeContextResult.metadataRegistry;
+        let value5 = metadataRegistry.get(nextResult[0]);
+        let id1;
+        if (value5 != null) {
+          id1 = value5.id;
+        }
+        let tmp16 = id1;
+        if (tmp16) {
+          let value6 = map.get(tmp16);
+          if (value6) {
+            if (tmp19 !== tmp13[0]) {
+              let _Error2 = Error;
+              let _HermesInternal = HermesInternal;
+              let str2 = "\" detected during JSON Schema conversion. Two different schemas cannot share the same id when converted together.";
+              let str3 = "Duplicate schema id \"";
+              let self5 = this;
+              let self6 = this;
+              let error = new Error("Duplicate schema id \"" + tmp16 + "\" detected during JSON Schema conversion. Two different schemas cannot share the same id when converted together.");
+              throw error;
+            }
+          }
+          let result = map.set(tmp16, tmp13[0]);
+        }
+        continue;
+      }
+      function extractToDef(arg0) {
+        let fnResult;
+        let str14;
+        let str8;
+        if (!arg0[1].schema.$ref) {
+          let obj;
+          let str = "definitions";
+          if ("draft-2020-12" === initializeContextResult.target) {
+            str = "$defs";
+          }
+          if (initializeContextResult.external) {
+            const registry = tmp2.external.registry;
+            exports = registry.get(arg0[0]);
+            let id;
+            if (exports != null) {
+              id = exports.id;
+            }
+            let fn = tmp2.external.uri;
+            if (fn == null) {
+              fn = (__shared) => __shared;
+            }
+            if (id) {
+              obj = { ref: fn(id) };
+              const obj2 = { ref: fn(id) };
+            } else {
+              let str10 = arg0[1].defId;
+              if (str10 == null) {
+                str10 = arg0[1].schema.id;
+              }
+              if (str10 == null) {
+                initializeContextResult.counter = +initializeContextResult.counter + 1;
+                str10 = `schema${tmp11}`;
+              }
+              arg0[1].defId = str10;
+              const obj3 = { defId: str10, ref: "" + fnResult + "#/" + str + "/" + str14.replace(/\//g, "~1") };
+              const _HermesInternal2 = HermesInternal;
+              fnResult = fn("__shared");
+              obj = obj3;
+              str14 = str10.replace(/~/g, "~0");
+            }
           } else {
-            let arr = items.push(tmp28);
+            const _HermesInternal = HermesInternal;
+            const combined = "#/" + str + "/";
+            if (arg0[1] === exports) {
+              if (!arg0[1].schema.id) {
+                obj = { ref: "#" };
+              }
+            }
+            let str5 = arg0[1].schema.id;
+            if (str5 == null) {
+              initializeContextResult.counter = +initializeContextResult.counter + 1;
+              str5 = `__schema${tmp7}`;
+            }
+            const obj4 = { defId: str5, ref: combined + str8.replace(/\//g, "~1") };
+            obj = obj4;
+            str8 = str5.replace(/~/g, "~0");
+          }
+          const defId = obj.defId;
+          const obj5 = {};
+          const ref = obj.ref;
+          const merged = Object.assign(tmp.schema);
+          arg0[1].def = obj5;
+          if (defId) {
+            arg0[1].defId = defId;
+          }
+          const schema = tmp.schema;
+          for (const key10091 in schema) {
+            delete schema[key10091];
             continue;
           }
+          schema.$ref = ref;
         }
-        const _HermesInternal3 = HermesInternal;
-        const combined = "a" + length2 + ":[" + items.join(",") + "]";
-        has.delete(obj);
-        return combined;
-      } else {
-        const _Object = Object;
-        const keys = Object.keys(obj);
-        const sorted = keys.sort();
-        const items1 = [];
-        const iter = sorted[Symbol.iterator]();
+      }
+      if ("throw" === initializeContextResult.cycles) {
+        const seen4 = initializeContextResult.seen;
+        const entries1 = seen4.entries();
+        for (const item10074 of entries1) {
+          let tmp29 = item10074[1];
+          if (tmp29.cycle) {
+            let cycle = tmp29.cycle;
+            let joined;
+            let _Error3 = Error;
+            if (cycle != null) {
+              let str5 = "/";
+              joined = cycle.join("/");
+            }
+            let _HermesInternal2 = HermesInternal;
+            let str6 = "/<root>\n\nSet the `cycles` parameter to `\"ref\"` to resolve cyclical schemas with defs.";
+            let str7 = "Cycle detected: #/";
+            let self7 = this;
+            let self8 = this;
+            let _Error31 = new _Error3("Cycle detected: #/" + joined + "/<root>\n\nSet the `cycles` parameter to `\"ref\"` to resolve cyclical schemas with defs.");
+            throw _Error31;
+          }
+        }
+      }
+      const seen3 = initializeContextResult.seen;
+      const entries2 = seen3.entries();
+      const iter2 = entries2[Symbol.iterator]();
+      let str8 = "ref";
+      const nextResult1 = iter2.next();
+      while (iter2 !== undefined) {
+        let tmp39 = nextResult1;
+        let tmp40 = nextResult1[1];
+        if (_idmap !== nextResult1[0]) {
+          if (initializeContextResult.external) {
+            let registry = initializeContextResult.external.registry;
+            let value7 = registry.get(tmp39[0]);
+            if (value7 != null) {
+              let id = value7.id;
+            }
+            if (_idmap !== tmp39[0]) {
+              if (tmp45) {
+                let extractToDefResult = extractToDef(tmp39);
+                continue;
+              }
+            }
+          }
+          let metadataRegistry2 = initializeContextResult.metadataRegistry;
+          let value8 = metadataRegistry2.get(tmp39[0]);
+          let id2;
+          if (value8 != null) {
+            id2 = value8.id;
+          }
+          if (!id2) {
+            id2 = tmp40.cycle;
+          }
+          if (!id2) {
+            let tmp53 = tmp40.count > 1 && "ref" === initializeContextResult.reused;
+            id2 = tmp53;
+          }
+          if (id2) {
+            let extractToDefResult1 = extractToDef(tmp39);
+          }
+        } else {
+          let extractToDefResult2 = extractToDef(tmp39);
+        }
+        continue;
+      }
+      if (initializeContextResult.external) {
+        initializeContextResult.sharedDefsExtractedFor = initializeContextResult.external;
+      }
+    }
+  } else {
+    const tmp2 = globalThis;
+    const _Error = Error;
+    const self = this;
+    let str = "Unprocessed schema. This is a bug in Zod.";
+    const self2 = this;
+    const error1 = new Error("Unprocessed schema. This is a bug in Zod.");
+    throw error1;
+  }
+}
+function compactTypeUnion(anyOf) {
+  anyOf = anyOf.anyOf;
+  const tmp = anyOf;
+  if (Array.isArray(anyOf)) {
+    if (0 !== anyOf.length) {
+      if (undefined === anyOf.type) {
+        const items = [];
+        const iter = anyOf[Symbol.iterator]();
         const nextResult = iter.next();
         while (iter !== undefined) {
-          let arr2 = nextResult;
-          let tmp9 = canonicalKey(obj[nextResult], has);
-          if (null === tmp9) {
-            iter.return();
-            let deleteResult2 = has.delete(obj);
-            return null;
-          } else {
-            let _HermesInternal = HermesInternal;
-            let str4 = "";
-            let str5 = ":";
-            let str6 = "=";
-            let arr3 = items1.push("" + arr2.length + ":" + nextResult + "=" + tmp10);
+          let tmp5 = nextResult;
+          if (tmp5) {
+            if (typeof tmp5 === "object") {
+              let tmp20 = compactTypeUnion(tmp5);
+              let _Object = Object;
+              let keys = Object.keys(tmp5);
+              if (1 === keys.length) {
+                if ("type" === tmp21[0]) {
+                  let type = tmp5.type;
+                  let tmp24 = type;
+                  let _Array = Array;
+                  if (Array.isArray(type)) {
+                    let items1 = tmp24;
+                  } else {
+                    items1 = [tmp24];
+                  }
+                  for (const item10022 of items1) {
+                    let tmp9 = item10022;
+                    if (typeof item10022 !== "string") {
+                      obj.return();
+                      iter.return();
+                    } else {
+                      if (!items.includes(tmp9)) {
+                        let arr = items.push(tmp9);
+                      }
+                      continue;
+                    }
+                  }
+                  continue;
+                }
+              }
+              iter.return();
+            }
+          }
+          iter.return();
+        }
+        delete tmp["anyOf"];
+        let first = items;
+        if (1 === items.length) {
+          first = items[0];
+        }
+        anyOf.type = first;
+      }
+    }
+  }
+}
+function foldObjects(allOf) {
+  const items = [];
+  const iter = allOf[Symbol.iterator]();
+  const nextResult = iter.next();
+  while (iter !== undefined) {
+    let tmp2 = nextResult;
+    if (typeof nextResult === "object") {
+      if ("object" === tmp2.type) {
+        for (const key10016 in tmp2) {
+          if (set.has(key10016)) {
             continue;
+          } else {
+            let tmp4 = iter;
+            iter.return();
+            return null;
           }
         }
-        const _HermesInternal2 = HermesInternal;
-        const combined1 = "o" + length + ":{" + items1.join(",") + "}";
-        has.delete(obj);
-        return combined1;
-      }
-    } catch (tmp38) {
-      has.delete(obj);
-      throw tmp38;
-    }
-  }
-}
-function containsRef(contains) {
-  const f102777 = (item) => {
-    let someResult1;
-    let tmp;
-    [tmp, obj] = item;
-    if (set.has(tmp)) {
-      let tmp9 = typeof obj === "object";
-      if (typeof obj === "object") {
-        tmp9 = null !== obj;
-      }
-      if (tmp9) {
-        let someResult;
-        const _Array = Array;
-        if (Array.isArray(obj)) {
-          someResult = obj.some(containsRef);
-        } else {
-          someResult = typeof obj.$ref === "string";
-          if (!someResult) {
-            const _Object2 = Object;
-            const entries = Object.entries(obj);
-            someResult = entries.some(f102777);
-          }
-        }
-        tmp9 = someResult;
-      }
-      someResult1 = tmp9;
-    } else {
-      const hasItem = set2.has(tmp);
-      let tmp4 = !hasItem;
-      if (hasItem) {
-        tmp4 = typeof obj !== "object";
-      }
-      if (!tmp4) {
-        tmp4 = null === obj;
-      }
-      someResult1 = !tmp4;
-      if (someResult1) {
-        const _Object = Object;
-        const values = Object.values(obj);
-        someResult1 = values.some(containsRef);
+        let tmp6 = nextResult;
+        let arr = items.push(tmp2);
+        continue;
       }
     }
-    return someResult1;
-  };
-  let tmp = typeof contains === "object";
-  if (typeof contains === "object") {
-    tmp = null !== contains;
+    iter.return();
+    return null;
   }
-  if (tmp) {
-    let someResult;
-    let _Array = Array;
-    if (Array.isArray(contains)) {
-      let tmp4 = containsRef;
-      someResult = contains.some(containsRef);
-    } else {
-      someResult = typeof contains.$ref === "string";
-      if (!someResult) {
-        let _Object = Object;
-        let entries = Object.entries(contains);
-        someResult = entries.some(f102777);
-      }
-    }
-    tmp = someResult;
-  }
-  return tmp;
-}
-function plural(interval) {
-  let str = "elements";
-  if (1 === interval) {
-    str = "element";
-  }
-  return str;
-}
-function getTupleRest(additionalItems, refs) {
-  if (false !== additionalItems) {
-    if (undefined !== additionalItems) {
-      let anyResult;
-      if (true !== additionalItems) {
-        anyResult = convertSchema(additionalItems, refs);
-      }
-      return anyResult;
-    }
-    anyResult = obj.any();
-  }
-}
-function convertBaseSchema(not, refs) {
-  let closure_3;
-  let items;
-  let length;
-  let maxContains;
-  let minContains;
-  let prefixItems;
-  let tmp25;
-  function resolveRef($ref, rootSchema) {
-    if ($ref.startsWith("#")) {
-      const str2 = $ref.slice(1);
-      const parts = str2.split("/");
-      const _Boolean = Boolean;
-      const found = parts.filter(Boolean);
-      if (0 === found.length) {
-        return rootSchema.rootSchema;
+  const obj = {};
+  set = new Set();
+  const iter2 = items[Symbol.iterator]();
+  const nextResult1 = iter2.next();
+  while (iter2 !== undefined) {
+    let tmp11 = nextResult1;
+    for (const key10043 in nextResult1.properties) {
+      let _Object = Object;
+      hasOwnProperty = Object.prototype.hasOwnProperty;
+      let tmp41 = key10043;
+      if (hasOwnProperty.call(obj, key10043)) {
+        continue;
       } else {
-        let str4 = "definitions";
-        if ("draft-2020-12" === rootSchema.version) {
-          str4 = "$defs";
-        }
-        if (found[0] === str4) {
-          let replaced;
-          if (undefined !== found[1]) {
-            const str6 = found[1];
-            const str7 = str6.replace(/~1/g, "/");
-            replaced = str7.replace(/~0/g, "~");
+        let first;
+        let items1 = [];
+        let arr3 = items1;
+        function _loop() {
+          const properties = item10051.properties;
+          let tmp2;
+          const tmp = item10051;
+          if (properties != null) {
+            tmp2 = properties[key10043];
           }
-          if (replaced) {
-            if (rootSchema.defs[replaced]) {
-              return rootSchema.defs[replaced];
+          if (tmp2 == null) {
+            let additionalProperties = tmp.additionalProperties;
+            let tmp4 = null;
+            if (undefined !== additionalProperties) {
+              tmp4 = null;
+              if (false !== additionalProperties) {
+                tmp4 = null;
+                if (typeof additionalProperties === "object") {
+                  tmp4 = null;
+                  if (null !== additionalProperties) {
+                    const _Object = Object;
+                    let tmp6 = null;
+                    if (Object.keys(additionalProperties).length) {
+                      tmp6 = additionalProperties;
+                    }
+                    tmp4 = tmp6;
+                  }
+                }
+              }
+            }
+            tmp2 = tmp4;
+          }
+          additionalProperties = tmp2;
+          if (null == tmp2) {
+            return 1;
+          } else {
+            const arr = items1;
+            if (!items1.some((item) => {
+              const json = JSON.stringify(item);
+              return json === JSON.stringify(additionalProperties);
+            })) {
+              arr.push(tmp2);
             }
           }
-          const _Error3 = Error;
-          const _HermesInternal2 = HermesInternal;
-          const self5 = this;
-          const self6 = this;
-          const error = new Error("Reference not found: " + $ref);
-          throw error;
-        } else {
-          const _Error2 = Error;
-          const _HermesInternal = HermesInternal;
-          const self3 = this;
-          const self4 = this;
-          const error1 = new Error("Reference not found: " + $ref);
-          throw error1;
         }
+        for (const item10051 of items) {
+          let _loopResult = _loop();
+          continue;
+        }
+        if (1 === arr3.length) {
+          first = arr3[0];
+        } else {
+          first = foldObjects(arr3);
+          if (first == null) {
+            let obj2 = { allOf: arr3 };
+            first = obj2;
+          }
+        }
+        let assignPropResult = captureStackTrace.assignProp(obj, tmp41, first);
+        continue;
       }
-    } else {
-      const _Error = Error;
-      const self = this;
-      const self2 = this;
-      const error2 = new Error("External $ref is not supported, only local refs (#/...) are allowed");
-      throw error2;
+      continue;
+    }
+    let required = tmp11.required;
+    if (required == null) {
+      required = [];
+    }
+    for (const item10076 of required) {
+      let addResult = set.add(item10076);
+      continue;
+    }
+    continue;
+  }
+  const obj3 = { type: "object", properties: obj };
+  if (set.size) {
+    const items2 = [];
+    HermesBuiltin.arraySpread(items2, set, 0);
+    obj3.required = items2;
+  }
+  if (items.every((additionalProperties) => false === additionalProperties.additionalProperties)) {
+    obj3.additionalProperties = false;
+  } else {
+    const items3 = [];
+    for (const item10097 of items) {
+      let tmp34Result = tmp34();
+      continue;
+    }
+    if (1 === items3.length) {
+      obj3.additionalProperties = items3[0];
+    } else if (items3.length > 1) {
+      const obj4 = { allOf: items3 };
+      obj3.additionalProperties = obj4;
     }
   }
-  function checkObjectGuards(checkResult1, arg1) {
-    let closure_0 = checkResult1;
-    let closure_1 = arg1;
-    const transformResult = obj.transform((arg0) => arg0);
-    const checkResult = transformResult.check((value) => {
-      value = value.value;
-      if (typeof value === "object") {
-        if (null !== value) {
-          const _Array = Array;
-          if (!Array.isArray(value)) {
-            const _Object = Object;
-            const ownPropertyNames = Object.getOwnPropertyNames(value);
-            const tmp3 = undefined !== closure_1.minProperties && ownPropertyNames.length < tmp2.minProperties;
-            if (tmp3) {
-              const issues = value.issues;
-              const _HermesInternal = HermesInternal;
-              const push = issues.push;
-              obj = { origin: "object", code: "too_small", minimum: closure_1.minProperties, inclusive: true, message: "Too small: expected object to have >=" + closure_1.minProperties + " properties", input: value, inst, continue: true };
-              push(obj);
+  return obj3;
+}
+function foldIntersection(item10125) {
+  const allOf = item10125.allOf;
+  const tmp = item10125;
+  if (Array.isArray(allOf)) {
+    if (allOf.length >= 2) {
+      let tmp5;
+      for (const item10009 of set) {
+        if (item10009 in item10125) {
+          obj3.return();
+        }
+      }
+      const found = allOf.filter((item) => {
+        let closure_0 = item;
+        return closure_1_9.some((item) => Array.isArray(closure_0[item]));
+      });
+      if (found.length) {
+        const first = found[0];
+        const found1 = closure_9.find((item) => Array.isArray(first[item]));
+        const _Object = Object;
+        if (1 === Object.keys(first).length) {
+          let closure_1 = allOf.filter((item) => item !== first);
+          const arr3 = first[found1];
+          const mapped = arr3.map((item) => {
+            const items = [];
+            items[HermesBuiltin.arraySpread(items, closure_1, 0)] = item;
+            return foldObjects(items);
+          });
+          if (!mapped.some((item) => !item)) {
+            const obj = {};
+            obj[found1] = mapped;
+            tmp5 = obj;
+          }
+        }
+      } else {
+        tmp5 = foldObjects(allOf);
+      }
+      if (tmp5) {
+        delete tmp["allOf"];
+        assignProps(item10125, tmp5);
+      }
+    }
+  }
+}
+function finalize(seen, _standard) {
+  let obj4;
+  let obj5;
+  _require = seen;
+  seen = seen.seen;
+  let value = seen.get(_standard);
+  if (value) {
+    let schema2;
+    function flattenRef(item10035) {
+      let path;
+      seen = seen.seen;
+      const value = seen.get(item10035);
+      if (null !== value.ref) {
+        let schema = value.def;
+        if (schema == null) {
+          schema = value.schema;
+        }
+        const obj = {};
+        const merged = Object.assign(schema);
+        value.ref = null;
+        if (value.ref) {
+          flattenRef(value.ref);
+          const seen2 = tmp.seen;
+          const value3 = seen2.get(ref);
+          const schema2 = value3.schema;
+          if (!schema2.$ref) {
+            assignProps(schema, schema2);
+          } else {
+            let allOf = schema.allOf;
+            if (allOf == null) {
+              allOf = [];
             }
-            const tmp9 = undefined !== tmp2.maxProperties && ownPropertyNames.length > tmp2.maxProperties;
-            if (tmp9) {
-              const issues1 = value.issues;
-              const _HermesInternal2 = HermesInternal;
-              const push2 = issues1.push;
-              const obj2 = { origin: "object", code: "too_big", maximum: closure_1.maxProperties, inclusive: true, message: "Too big: expected object to have <=" + closure_1.maxProperties + " properties", input: value, inst, continue: true };
-              push2(obj2);
+            schema.allOf = allOf;
+            const allOf1 = schema.allOf;
+            allOf1.push(schema2);
+          }
+          assignProps(schema, obj);
+          if (item10035._zod.parent === value.ref) {
+            for (const key10044 in tmp6) {
+              let tmp16 = "$ref" !== key10044;
+              let tmp28 = key10044;
+              if (tmp16) {
+                tmp16 = "allOf" !== key10044;
+              }
+              if (!tmp16) {
+                continue;
+              } else {
+                if (key10044 in obj) {
+                  continue;
+                } else {
+                  delete tmp6[tmp28];
+                  continue;
+                }
+                continue;
+              }
+              continue;
             }
-            if (closure_1.keySchema) {
-              for (const item10052 of ownPropertyNames) {
-                let tmp17 = item10052;
-                let keySchema = closure_1.keySchema;
-                let safeParseResult = keySchema.safeParse(item10052);
-                if (!safeParseResult.success) {
-                  let issues2 = value.issues;
-                  let obj3 = { code: "invalid_key", origin: "record", issues: tmp21.error.issues, input: tmp17, path: items, continue: true };
-                  let items = [tmp17];
-                  let arr2 = issues2.push(obj3);
+          }
+          if (schema2.$ref) {
+            if (value3.def) {
+              for (const key10054 in tmp6) {
+                let tmp19 = "$ref" !== key10054;
+                let tmp29 = key10054;
+                if (tmp19) {
+                  tmp19 = "allOf" !== key10054;
+                }
+                if (tmp19) {
+                  tmp19 = key10054 in value3.def;
+                }
+                if (tmp19) {
+                  let _JSON = JSON;
+                  let _JSON2 = JSON;
+                  let json = JSON.stringify(schema[key10054]);
+                  tmp19 = json === JSON.stringify(value3.def[key10054]);
+                }
+                if (!tmp19) {
+                  continue;
+                } else {
+                  delete tmp6[tmp29];
+                  continue;
                 }
                 continue;
               }
             }
           }
         }
-      }
-    });
-    return checkResult.pipe(checkResult1);
-  }
-  function checkArrayGuards(checkResult3, arg1) {
-    let closure_0 = arg1;
-    const transformResult = closure_6.transform((arg0) => arg0);
-    const checkResult = transformResult.check(function(value) {
-      let items;
-      value = value.value;
-      if (Array.isArray(value)) {
-        if (true === closure_0.uniqueItems) {
-          let num;
-          const _Map = Map;
-          const self3 = this;
-          const self4 = this;
-          map = new Map();
-          for (let num = 0; num < value.length; num = num + 1) {
-            let _Set = Set;
-            let self = this;
-            let self2 = this;
-            let tmp4 = value[num];
-            set = new Set();
-            let tmp7 = canonicalKey(tmp4, set);
-            if (null !== tmp7) {
-              let value2 = map.get(tmp7);
-              if (undefined !== value2) {
-                let issues = value.issues;
-                obj = { code: "custom", message: "Array items must be unique: element at index " + num + " duplicates the one at index " + value2, input: value, path: items, continue: true };
-                let _HermesInternal = HermesInternal;
-                let push = issues.push;
-                items = [num];
-                let arr = push(obj);
-              } else {
-                let result = map.set(tmp7, num);
+        const parent = item10035._zod.parent;
+        if (parent) {
+          if (parent !== value.ref) {
+            flattenRef(parent);
+            const seen3 = seen.seen;
+            const value4 = seen3.get(parent);
+            let prop;
+            if (value4 != null) {
+              prop = value4.schema.$ref;
+            }
+            if (prop) {
+              schema.$ref = value4.schema.$ref;
+              if (value4.def) {
+                for (const key10078 in tmp6) {
+                  let tmp24 = "$ref" !== key10078;
+                  let tmp34 = key10078;
+                  if (tmp24) {
+                    tmp24 = "allOf" !== key10078;
+                  }
+                  if (tmp24) {
+                    tmp24 = key10078 in value4.def;
+                  }
+                  if (tmp24) {
+                    let _JSON3 = JSON;
+                    let _JSON4 = JSON;
+                    let json1 = JSON.stringify(schema[key10078]);
+                    tmp24 = json1 === JSON.stringify(value4.def[key10078]);
+                  }
+                  if (!tmp24) {
+                    continue;
+                  } else {
+                    delete tmp6[tmp34];
+                    continue;
+                  }
+                  continue;
+                }
               }
             }
           }
         }
-        if (closure_0.containsSchema) {
-          let POSITIVE_INFINITY;
-          let num2 = tmp13.minContains;
-          if (num2 == null) {
-            num2 = 1;
+        const obj2 = { zodSchema: item10035, jsonSchema: schema, path };
+        path = value.path;
+        const override = seen.override;
+        if (path == null) {
+          path = [];
+        }
+        override(obj2);
+      }
+    }
+    if (!seen.external) {
+      let seen2 = seen.seen;
+      const items = [];
+      const tmp6 = items;
+      HermesBuiltin.arraySpread(items, seen2.entries(), 0);
+      const reversed = items.reverse();
+      for (const item10035 of reversed) {
+        let flattenRefResult = flattenRef(item10035[0]);
+        continue;
+      }
+      if ("openapi-3.0" !== seen.target) {
+        let seen3 = seen.seen;
+        const entries = seen3.entries();
+        const iter = entries[Symbol.iterator]();
+        const nextResult = iter.next();
+        while (iter !== undefined) {
+          let schema = nextResult[1].def;
+          let tmp19 = compactTypeUnion;
+          if (schema == null) {
+            schema = tmp18[1].schema;
           }
-          if (undefined !== closure_0.maxContains) {
-            POSITIVE_INFINITY = tmp13.maxContains + 1;
-          } else {
-            const _Number = Number;
-            POSITIVE_INFINITY = Number.POSITIVE_INFINITY;
-          }
-          let num5 = 0;
-          for (const item10053 of value) {
-            let containsSchema = closure_0.containsSchema;
-            if (containsSchema.safeParse(item10053).success) {
-              let sum = num5 + 1;
-              num5 = sum;
-              if (sum >= POSITIVE_INFINITY) {
-                obj2.return();
-                break;
-              }
-              if (num5 < num2) {
-                let issues1 = value.issues;
-                let obj3 = { code: "custom", message: "Array must contain at least " + num2 + " matching " + plural(num2) + "; found " + num5, input: value, continue: true };
-                let push2 = issues1.push;
-                let _HermesInternal2 = HermesInternal;
-                let str = "; found ";
-                let str2 = " matching ";
-                let str3 = "Array must contain at least ";
-                let push2Result = push2(obj3);
-              }
-              let tmp30 = closure_0;
-              let tmp32 = undefined !== closure_0.maxContains;
-              if (tmp32) {
-                tmp32 = num5 > tmp31.maxContains;
-              }
-              if (tmp32) {
-                let issues2 = value.issues;
-                let obj4 = { code: "custom", message: "Array must contain at most " + tmp30.maxContains + " matching " + plural(tmp30.maxContains), input: value, continue: true };
-                let push3 = issues2.push;
-                let _HermesInternal3 = HermesInternal;
-                let str4 = " matching ";
-                let str5 = "Array must contain at most ";
-                let push3Result = push3(obj4);
+          let tmp19Result = tmp19(schema);
+          continue;
+        }
+      }
+      const deferred = seen.deferred;
+      for (const item10063 of deferred) {
+        let item10063Result = item10063();
+        continue;
+      }
+      if (seen.intersections.length) {
+        const _Map = Map;
+        const self3 = this;
+        const self4 = this;
+        map = new Map();
+        const seen4 = seen.seen;
+        const values = seen4.values();
+        let tmp28 = values;
+        const iter2 = values[Symbol.iterator]();
+        let tmp29 = null;
+        const nextResult1 = iter2.next();
+        while (iter2 !== undefined) {
+          let items1 = [, ];
+          ({ schema: arr2[0], def: arr2[1] } = nextResult1);
+          let tmp34 = items1;
+          for (const item10090 of items1) {
+            let tmp35 = item10090;
+            let allOf;
+            if (item10090 != null) {
+              allOf = item10090.allOf;
+            }
+            let tmp37 = allOf;
+            let _Array = Array;
+            if (Array.isArray(allOf)) {
+              let value5 = map.get(tmp37);
+              let arr3 = value5;
+              if (arr3) {
+                let arr = arr3.push(tmp35);
+              } else {
+                let items2 = [tmp35];
+                let result = map.set(tmp37, items2);
               }
             }
             continue;
           }
+          continue;
+        }
+        const intersections = seen.intersections;
+        for (const item10118 of intersections) {
+          let value6 = map.get(item10118) ?? [];
+          for (const item10125 of value6) {
+            let tmp51 = foldIntersection(item10125);
+            continue;
+          }
+          continue;
         }
       }
-    });
-    return checkResult.pipe(checkResult3);
-  }
-  _require = not;
-  if (undefined !== not.not) {
-    if (typeof not.not === "object") {
-      const _Object5 = Object;
-      if (0 === Object.keys(not.not).length) {
-        return obj.never();
+    }
+    let obj = {};
+    if ("draft-2020-12" === seen.target) {
+      obj.$schema = "https://json-schema.org/draft/2020-12/schema";
+    } else if ("draft-07" === seen.target) {
+      obj.$schema = "http://json-schema.org/draft-07/schema#";
+    } else if ("draft-04" === seen.target) {
+      obj.$schema = "http://json-schema.org/draft-04/schema#";
+    } else {
+      const target = seen.target;
+    }
+    const external = seen.external;
+    let uri;
+    if (external != null) {
+      uri = external.uri;
+    }
+    if (uri) {
+      const registry = seen.external.registry;
+      const value7 = registry.get(_standard);
+      let id;
+      if (value7 != null) {
+        id = value7.id;
+      }
+      if (id) {
+        const external2 = seen.external;
+        obj.$id = external2.uri(id);
+      } else {
+        const _Error2 = Error;
+        const self5 = this;
+        const self6 = this;
+        const error = new Error("Schema is missing an `id` property");
+        throw error;
       }
     }
-    const _Error6 = Error;
-    const self16 = this;
-    const self17 = this;
-    let error = new Error("not is not supported in Zod (except { not: {} } for never)");
-    throw error;
-  } else if (undefined !== not.unevaluatedItems) {
-    const _Error5 = Error;
-    const self14 = this;
-    const self15 = this;
-    let error1 = new Error("unevaluatedItems is not supported");
-    throw error1;
-  } else if (undefined !== not.unevaluatedProperties) {
-    const _Error4 = Error;
-    const self12 = this;
-    const self13 = this;
-    let error2 = new Error("unevaluatedProperties is not supported");
-    throw error2;
+    const tmp59 = assignProps;
+    if (value.defId) {
+      schema2 = value.schema;
+    } else {
+      schema2 = value.def;
+      if (schema2 == null) {
+        schema2 = value.schema;
+      }
+    }
+    tmp59(obj, schema2);
+    const metadataRegistry = seen.metadataRegistry;
+    const value8 = metadataRegistry.get(_standard);
+    let id1;
+    if (value8 != null) {
+      id1 = value8.id;
+    }
+    const tmp63 = undefined !== id1 && obj.id === id1;
+    if (tmp63) {
+      delete obj2["id"];
+    }
+    const external3 = seen.external;
+    let defs;
+    if (external3 != null) {
+      defs = external3.defs;
+    }
+    if (defs == null) {
+      defs = {};
+    }
+    if (!seen.external) {
+      const seen5 = seen.seen;
+      const entries1 = seen5.entries();
+      const iter3 = entries1[Symbol.iterator]();
+      while (iter3 !== undefined) {
+        let tmp68 = iter3.next()[1];
+        let tmp69 = tmp68;
+        let defId = tmp68.def;
+        if (defId) {
+          defId = tmp69.defId;
+        }
+        if (defId) {
+          if (tmp69.def.id === tmp69.defId) {
+            delete tmp69.def[str10];
+          }
+          let assignPropResult = require("captureStackTrace").assignProp(defs, tmp69.defId, tmp69.def);
+        }
+        continue;
+      }
+    }
+    if (seen.external) {
+      seen.sharedEmitDoneFor = seen.external;
+    }
+    if (!seen.external) {
+      const _Object = Object;
+      if (Object.keys(defs).length > 0) {
+        if ("draft-2020-12" === seen.target) {
+          obj.$defs = defs;
+        } else {
+          obj.definitions = defs;
+        }
+      }
+    }
+    try {
+      let _JSON = JSON;
+      let _JSON2 = JSON;
+      const parsed = JSON.parse(JSON.stringify(obj));
+      const _Object2 = Object;
+      const obj3 = { value: obj4, enumerable: false, writable: false };
+      obj4 = { jsonSchema: obj5 };
+      let merged = Object.assign(_standard["~standard"]);
+      obj5 = { input: flattenRef.createStandardJSONSchemaMethod(_standard, "input", seen.processors), output: flattenRef.createStandardJSONSchemaMethod(_standard, "output", seen.processors) };
+      defineProperty(parsed, "~standard", obj3);
+      return parsed;
+    } catch (err) {
+      const _Error3 = Error;
+      const self7 = this;
+      const self8 = this;
+      const error1 = new Error("Error converting schema to JSON.");
+      throw error1;
+    }
   } else {
-    if (undefined === not.if) {
-      if (undefined === not.then) {
-        if (undefined === not.else) {
-          if (undefined === not.dependentSchemas) {
-            if (undefined === not.dependentRequired) {
-              let $ref;
-              if (not.$ref) {
-                $ref = not.$ref;
-                refs = refs.refs;
-                if (refs.has($ref)) {
-                  const refs3 = refs.refs;
-                  return refs3.get($ref);
-                } else {
-                  const processing = refs.processing;
-                  if (processing.has($ref)) {
-                    return obj.lazy(function() {
-                      refs = refs.refs;
-                      const tmp = refs;
-                      if (refs.has($ref)) {
-                        const refs2 = tmp.refs;
-                        return refs2.get($ref);
+    const _Error = Error;
+    const self = this;
+    const self2 = this;
+    const error2 = new Error("Unprocessed schema. This is a bug in Zod.");
+    throw error2;
+  }
+}
+function isTransforming(def, arg1) {
+  let tmp = arg1;
+  if (arg1 == null) {
+    const _Set = Set;
+    const self = this;
+    const self2 = this;
+    const obj = { seen: set };
+    tmp = obj;
+    set = new Set();
+  }
+  const seen = tmp.seen;
+  if (seen.has(def)) {
+    return false;
+  } else {
+    const seen2 = tmp.seen;
+    seen2.add(def);
+    def = def._zod.def;
+    if ("transform" === def.type) {
+      return true;
+    } else if ("array" === def.type) {
+      return isTransforming(def.element, tmp);
+    } else if ("set" === def.type) {
+      return isTransforming(def.valueType, tmp);
+    } else if ("lazy" === def.type) {
+      return isTransforming(def.getter(), tmp);
+    } else {
+      if ("promise" !== def.type) {
+        if ("optional" !== def.type) {
+          if ("nonoptional" !== def.type) {
+            if ("nullable" !== def.type) {
+              if ("readonly" !== def.type) {
+                if ("default" !== def.type) {
+                  if ("prefault" !== def.type) {
+                    if ("catch" !== def.type) {
+                      if ("intersection" === def.type) {
+                        let tmp29Result = isTransforming(def.left, tmp);
+                        const tmp29 = isTransforming;
+                        if (!tmp29Result) {
+                          tmp29Result = tmp29(def.right, tmp);
+                        }
+                        return tmp29Result;
                       } else {
-                        const _Error = Error;
-                        const _HermesInternal = HermesInternal;
-                        const self = this;
-                        const self2 = this;
-                        const error = new Error("Circular reference not resolved: " + tmp2);
-                        throw error;
-                      }
-                    });
-                  } else {
-                    const processing2 = refs.processing;
-                    processing2.add($ref);
-                    const tmp154 = convertSchema(resolveRef($ref, refs), refs);
-                    let refs2 = refs.refs;
-                    let result = refs2.set($ref, tmp154);
-                    const processing3 = refs.processing;
-                    processing3.delete($ref);
-                    return tmp154;
-                  }
-                }
-              } else if (undefined !== not.enum) {
-                const _enum = not.enum;
-                if ("openapi-3.0" === refs.version) {
-                  if (true === not.nullable) {
-                    if (1 === _enum.length) {
-                      if (null === _enum[0]) {
-                        return obj.null();
-                      }
-                    }
-                  }
-                }
-                if (0 === _enum.length) {
-                  return obj.never();
-                } else if (1 === _enum.length) {
-                  return obj.literal(_enum[0]);
-                } else if (_enum.every((item) => typeof item === "string")) {
-                  return obj.enum(_enum);
-                } else {
-                  let first;
-                  const mapped = _enum.map((item) => obj.literal(item));
-                  if (mapped.length < 2) {
-                    first = mapped[0];
-                  } else {
-                    const items1 = [, ];
-                    [arr9[0], arr9[1]] = mapped;
-                    const union = obj.union;
-                    HermesBuiltin.arraySpread(items1, mapped.slice(2), 2);
-                    first = union(items1);
-                  }
-                  return first;
-                }
-              } else if (undefined !== not.const) {
-                return obj.literal(not.const);
-              } else {
-                const type = not.type;
-                const _Array4 = Array;
-                if (Array.isArray(type)) {
-                  let neverResult;
-                  const mapped1 = type.map((type) => {
-                    obj = { type };
-                    const merged = Object.assign(not);
-                    return convertBaseSchema(obj, refs);
-                  });
-                  if (0 === mapped1.length) {
-                    neverResult = obj.never();
-                  } else if (1 === mapped1.length) {
-                    neverResult = mapped1[0];
-                  } else {
-                    neverResult = obj.union(mapped1);
-                  }
-                  return neverResult;
-                } else if (type) {
-                  let booleanResult;
-                  let str = "string";
-                  if ("string" === type) {
-                    const stringResult = obj.string();
-                    let checkResult = stringResult;
-                    if (not.format) {
-                      const format = not.format;
-                      let str4 = "email";
-                      if ("email" === format) {
-                        checkResult = stringResult.check(obj27.email());
-                      } else {
-                        if ("uri" !== format) {
-                          if ("uri-reference" !== format) {
-                            if ("uuid" !== format) {
-                              if ("guid" !== format) {
-                                if ("date-time" === format) {
-                                  const iso3 = obj27.iso;
-                                  checkResult = stringResult.check(iso3.datetime({ offset: true }));
-                                } else if ("date" === format) {
-                                  const iso2 = obj27.iso;
-                                  checkResult = stringResult.check(iso2.date());
-                                } else if ("time" === format) {
-                                  checkResult = stringResult.check(obj27.regex(closure_15));
-                                } else if ("duration" === format) {
-                                  const iso = obj27.iso;
-                                  checkResult = stringResult.check(iso.duration());
-                                } else if ("hostname" === format) {
-                                  checkResult = stringResult.check(obj27.hostname());
-                                } else if ("ipv4" === format) {
-                                  checkResult = stringResult.check(obj27.ipv4());
-                                } else if ("ipv6" === format) {
-                                  checkResult = stringResult.check(obj27.ipv6());
-                                } else if ("mac" === format) {
-                                  checkResult = stringResult.check(obj27.mac());
-                                } else if ("cidr" === format) {
-                                  checkResult = stringResult.check(obj27.cidrv4());
-                                } else if ("cidr-v6" === format) {
-                                  checkResult = stringResult.check(obj27.cidrv6());
-                                } else if ("base64" === format) {
-                                  checkResult = stringResult.check(obj27.base64());
-                                } else if ("base64url" === format) {
-                                  checkResult = stringResult.check(obj27.base64url());
-                                } else if ("e164" === format) {
-                                  checkResult = stringResult.check(obj27.e164());
-                                } else if ("credit_card" === format) {
-                                  checkResult = stringResult.check(obj27.creditCard());
-                                } else if ("iban" === format) {
-                                  checkResult = stringResult.check(obj27.iban());
-                                } else if ("jwt" === format) {
-                                  checkResult = stringResult.check(obj27.jwt());
-                                } else if ("emoji" === format) {
-                                  checkResult = stringResult.check(obj27.emoji());
-                                } else if ("nanoid" === format) {
-                                  checkResult = stringResult.check(obj27.nanoid());
-                                } else if ("cuid" === format) {
-                                  checkResult = stringResult.check(obj27.cuid());
-                                } else if ("cuid2" === format) {
-                                  checkResult = stringResult.check(obj27.cuid2());
+                        if ("record" !== def.type) {
+                          if ("map" !== def.type) {
+                            if ("pipe" === def.type) {
+                              const traits = def._zod.traits;
+                              let hasItem = traits.has("$ZodCodec");
+                              if (!hasItem) {
+                                let tmp21Result = isTransforming(def.in, tmp);
+                                const tmp21 = isTransforming;
+                                if (!tmp21Result) {
+                                  tmp21Result = tmp21(def.out, tmp);
+                                }
+                                hasItem = tmp21Result;
+                              }
+                              return hasItem;
+                            } else if ("object" === def.type) {
+                              for (const key10060 in def.shape) {
+                                if (!isTransforming(def.shape[key10060], tmp)) {
+                                  continue;
                                 } else {
-                                  let str5 = "ulid";
-                                  if ("ulid" === format) {
-                                    checkResult = stringResult.check(obj27.ulid());
-                                  } else {
-                                    let str6 = "xid";
-                                    if ("xid" === format) {
-                                      checkResult = stringResult.check(obj27.xid());
-                                    } else {
-                                      let str7 = "ksuid";
-                                      checkResult = stringResult;
-                                      if ("ksuid" === format) {
-                                        checkResult = stringResult.check(obj27.ksuid());
-                                      }
-                                    }
-                                  }
+                                  let flag5 = true;
+                                  return true;
                                 }
                               }
-                            }
-                            checkResult = stringResult.check(obj27.uuid());
-                          }
-                        }
-                        checkResult = stringResult.check(obj27.url());
-                      }
-                    }
-                    let minResult = checkResult;
-                    if (typeof not.minLength === "number") {
-                      minResult = checkResult.min(not.minLength);
-                    }
-                    let maxResult = minResult;
-                    if (typeof not.maxLength === "number") {
-                      maxResult = minResult.max(not.maxLength);
-                    }
-                    let regex2Result = maxResult;
-                    if (not.pattern) {
-                      const _RegExp2 = RegExp;
-                      let self6 = this;
-                      const self7 = this;
-                      const regex2 = maxResult.regex;
-                      let regExp = new RegExp(not.pattern);
-                      regex2Result = regex2(regExp);
-                    }
-                    booleanResult = regex2Result;
-                  } else {
-                    let intResult;
-                    let gtResult;
-                    let ltResult;
-                    if ("number" !== type) {
-                      if ("integer" !== type) {
-                        if ("boolean" === type) {
-                          booleanResult = obj.boolean();
-                        } else if ("null" === type) {
-                          booleanResult = obj.null();
-                        } else if ("object" === type) {
-                          let tmp32;
-                          let checkResult1;
-                          obj = {};
-                          let required = not.required;
-                          let _Set = Set;
-                          const tmp29 = not.properties || {};
-                          if (!required) {
-                            required = [];
-                          }
-                          let self3 = this;
-                          let self4 = this;
-                          let tmp30 = required;
-                          const _Set1 = new _Set(required);
-                          const tmp31 = _Set1;
-                          if (typeof not.additionalProperties === "object") {
-                            tmp32 = convertSchema(not.additionalProperties, refs);
-                          }
-                          let _Object = Object;
-                          const entries = Object.entries(tmp29);
-                          let tmp34 = entries;
-                          let tmp35 = entries[Symbol.iterator]();
-                          while (tmp35 !== undefined) {
-                            let optionalResult;
-                            let tmp40 = _slicedToArray(tmp37, 2);
-                            let first1 = tmp40[0];
-                            let obj14 = convertSchema(tmp40[1], refs);
-                            let assignProp = require("captureStackTrace").assignProp;
-                            if (_Set1.has(first1)) {
-                              optionalResult = obj14;
-                            } else {
-                              optionalResult = obj14.optional();
-                            }
-                            let assignPropResult = assignProp(obj, first1, optionalResult);
-                            continue;
-                          }
-                          if (not.patternProperties) {
-                            let passthroughResult;
-                            const patternProperties = not.patternProperties;
-                            const _Object2 = Object;
-                            let keys = Object.keys(patternProperties);
-                            const items2 = [];
-                            for (const item10164 of keys) {
-                              let tmp54 = convertSchema(patternProperties[item10164], refs);
-                              let stringResult1 = obj.string();
-                              let _RegExp = RegExp;
-                              let self5 = this;
-                              self4 = this;
-                              let regex = stringResult1.regex;
-                              let regExp1 = new RegExp(item10164);
-                              let arr = items2.push(obj.looseRecord(regex(regExp1), tmp54));
-                              continue;
-                            }
-                            const items3 = [];
-                            const _Object3 = Object;
-                            if (Object.keys(obj).length > 0) {
-                              let push = items3.push;
-                              const objectResult = obj.object(obj);
-                              let arr2 = push(objectResult.passthrough());
-                            }
-                            let push2 = items3.push;
-                            const items4 = [];
-                            HermesBuiltin.arraySpread(items4, items2, 0);
-                            HermesBuiltin.apply(push2, items4, items3);
-                            if (0 === items3.length) {
-                              const objectResult3 = obj.object({});
-                              passthroughResult = objectResult3.passthrough();
-                            } else if (1 === items3.length) {
-                              passthroughResult = items3[0];
-                            } else {
-                              const intersectionResult = obj.intersection(items3[0], items3[1]);
-                              let num12 = 2;
-                              let intersectionResult1 = intersectionResult;
-                              passthroughResult = intersectionResult;
-                              if (2 < items3.length) {
-                                do {
-                                  intersectionResult1 = obj.intersection(intersectionResult1, items3[num12]);
-                                  num12 = num12 + 1;
-                                  passthroughResult = intersectionResult1;
-                                  length = items3.length;
-                                } while (num12 < length);
-                              }
-                            }
-                            checkResult1 = passthroughResult;
-                            if (false === not.additionalProperties) {
-                              const _Object4 = Object;
-                              _slicedToArray = Object.keys(obj);
-                              closure_4 = keys.map((item) => {
-                                const regExp = new RegExp(item);
-                                return regExp;
-                              });
-                              const inst = passthroughResult;
-                              checkResult1 = passthroughResult.check((value) => {
-                                if (not($ref[4]).isPlainObject(value.value)) {
-                                  const items = [];
-                                  const _Object = Object;
-                                  function _loop(iter) {
-                                    let closure_0 = iter;
-                                    let num = 0;
-                                    if (!closure_3.includes(iter)) {
-                                      num = 0;
-                                      if (!closure_4.some((test) => test.test(closure_0))) {
-                                        items.push(iter);
-                                      }
-                                    }
-                                    return num;
-                                  }
-                                  const keys = Object.keys(value.value);
-                                  const iter = keys[Symbol.iterator]();
-                                  let num = 0;
-                                  while (iter !== undefined) {
-                                    let _loopResult = _loop(iter.next());
-                                    continue;
-                                  }
-                                  if (items.length) {
-                                    const issues = value.issues;
-                                    obj = { code: "unrecognized_keys", keys: items, input: value.value, inst };
-                                    issues.push(obj);
-                                  }
+                              return false;
+                            } else if ("union" === def.type) {
+                              const options = def.options;
+                              for (const item10048 of options) {
+                                if (isTransforming(item10048, tmp)) {
+                                  obj3.return();
+                                  let flag3 = true;
+                                  return true;
                                 }
-                              });
-                            }
-                          } else {
-                            const objectResult4 = obj.object(obj);
-                            if (false === not.additionalProperties) {
-                              checkResult1 = objectResult4.strict();
-                            } else if (tmp32) {
-                              checkResult1 = objectResult4.catchall(tmp32);
+                              }
+                              return false;
+                            } else if ("tuple" === def.type) {
+                              const items = def.items;
+                              for (const item10028 of items) {
+                                if (isTransforming(item10028, tmp)) {
+                                  obj2.return();
+                                  let flag2 = true;
+                                  return true;
+                                }
+                              }
+                              const rest = def.rest;
+                              let tmp11 = !rest;
+                              if (rest) {
+                                tmp11 = !isTransforming(def.rest, tmp);
+                              }
+                              return !tmp11;
                             } else {
-                              checkResult1 = objectResult4.passthrough();
+                              return false;
                             }
                           }
-                          let minProperties;
-                          if (typeof not.minProperties === "number") {
-                            minProperties = not.minProperties;
-                          }
-                          let maxProperties;
-                          if (typeof not.maxProperties === "number") {
-                            maxProperties = not.maxProperties;
-                          }
-                          if (!(undefined !== not.propertyNames && true !== not.propertyNames)) {
-                            if (undefined === minProperties) {
-                              booleanResult = checkResult1;
-                            }
-                          }
-                          let tmp84Result;
-                          if (undefined !== not.propertyNames && true !== not.propertyNames) {
-                            if (typeof not.propertyNames === "object") {
-                              let propertyNames;
-                              if (undefined === not.propertyNames.type) {
-                                let obj2 = { type: "string" };
-                                let merged = Object.assign(not.propertyNames);
-                                propertyNames = obj2;
-                              }
-                              tmp84Result = tmp84(propertyNames, refs);
-                            }
-                            propertyNames = not.propertyNames;
-                          }
-                          let obj4 = { keySchema: tmp84Result, minProperties, maxProperties };
-                          booleanResult = checkObjectGuards(checkResult1, obj4);
-                        } else if ("array" === type) {
-                          let checkResult3;
-                          ({ prefixItems, items } = not);
-                          if (prefixItems) {
-                            let _Array = Array;
-                            if (Array.isArray(prefixItems)) {
-                              let num5 = 0;
-                              if (typeof not.minItems === "number") {
-                                num5 = not.minItems;
-                              }
-                              let tmp18 = applyMinItems;
-                              const _Array3 = Array;
-                              let tmp19 = applyMinItems(prefixItems.map((item) => convertSchema(item, refs)), num5);
-                              let tmp20;
-                              if (!Array.isArray(items)) {
-                                let tmp21 = getTupleRest;
-                                tmp20 = getTupleRest(items, refs);
-                              }
-                              let tmp22 = obj;
-                              const tupleResult = obj.tuple(tmp19);
-                              let restResult = tupleResult;
-                              if (tmp20) {
-                                restResult = tupleResult.rest(tmp20);
-                              }
-                              let checkResult2 = restResult;
-                              if (typeof not.minItems === "number") {
-                                checkResult2 = restResult.check(obj7.minLength(not.minItems));
-                              }
-                              checkResult3 = checkResult2;
-                              if (typeof not.maxItems === "number") {
-                                checkResult3 = checkResult2.check(obj7.maxLength(not.maxItems));
-                              }
-                            }
-                            let tmp23 = true !== not.uniqueItems && undefined === not.contains;
-                            booleanResult = checkResult3;
-                            if (!tmp23) {
-                              const obj5 = { uniqueItems: true === not.uniqueItems, containsSchema: tmp25, minContains, maxContains };
-                              tmp25 = undefined;
-                              if (undefined !== not.contains) {
-                                let tmp26 = convertSchema;
-                                tmp25 = convertSchema(not.contains, refs);
-                              }
-                              minContains = undefined;
-                              if (typeof not.minContains === "number") {
-                                minContains = not.minContains;
-                              }
-                              maxContains = undefined;
-                              if (typeof not.maxContains === "number") {
-                                maxContains = not.maxContains;
-                              }
-                              booleanResult = checkArrayGuards(checkResult3, obj5);
-                            }
-                          }
-                          const _Array2 = Array;
-                          if (Array.isArray(items)) {
-                            let num2 = 0;
-                            let num3 = 0;
-                            if (typeof not.minItems === "number") {
-                              num3 = not.minItems;
-                            }
-                            const tmp13 = applyMinItems;
-                            const tmp14 = applyMinItems(items.map((item) => convertSchema(item, refs)), num3);
-                            const tmp16 = getTupleRest(not.additionalItems, refs);
-                            let tmp17 = obj;
-                            let obj3 = obj;
-                            const tupleResult1 = obj.tuple(tmp14);
-                            let restResult1 = tupleResult1;
-                            if (tmp16) {
-                              restResult1 = tupleResult1.rest(tmp16);
-                            }
-                            let checkResult4 = restResult1;
-                            if (typeof not.minItems === "number") {
-                              checkResult4 = restResult1.check(obj3.minLength(not.minItems));
-                            }
-                            checkResult3 = checkResult4;
-                            if (typeof not.maxItems === "number") {
-                              checkResult3 = checkResult4.check(obj3.maxLength(not.maxItems));
-                            }
-                          } else if (undefined !== items) {
-                            let tmp9 = convertSchema;
-                            let num = 0;
-                            const arrayResult = obj.array(convertSchema(items, refs));
-                            let minResult1 = arrayResult;
-                            if (typeof not.minItems === "number") {
-                              minResult1 = arrayResult.min(not.minItems);
-                            }
-                            let maxResult1 = minResult1;
-                            if (typeof not.maxItems === "number") {
-                              maxResult1 = minResult1.max(not.maxItems);
-                            }
-                            checkResult3 = maxResult1;
-                          } else {
-                            let tmp6 = obj;
-                            let tmp7 = obj;
-                            checkResult3 = obj.array(obj.any());
-                          }
-                        } else {
-                          let _Error = Error;
-                          let _HermesInternal = HermesInternal;
-                          let str2 = "Unsupported type: ";
-                          let self = this;
-                          let self2 = this;
-                          const error3 = new Error("Unsupported type: " + type);
-                          throw error3;
                         }
+                        let tmp25Result = isTransforming(def.keyType, tmp);
+                        const tmp25 = isTransforming;
+                        if (!tmp25Result) {
+                          tmp25Result = tmp25(def.valueType, tmp);
+                        }
+                        return tmp25Result;
                       }
                     }
-                    let str3 = "integer";
-                    if ("integer" === type) {
-                      const numberResult = obj.number();
-                      intResult = numberResult.int();
-                    } else {
-                      intResult = obj.number();
-                    }
-                    const minimum = not.minimum;
-                    let tmp95 = typeof minimum === "number";
-                    if (typeof minimum === "number") {
-                      tmp95 = true !== not.exclusiveMinimum;
-                    }
-                    let minResult2 = intResult;
-                    if (tmp95) {
-                      minResult2 = intResult.min(not.minimum);
-                    }
-                    const maximum = not.maximum;
-                    let tmp96 = typeof maximum === "number";
-                    if (typeof maximum === "number") {
-                      tmp96 = true !== not.exclusiveMaximum;
-                    }
-                    let maxResult2 = minResult2;
-                    if (tmp96) {
-                      maxResult2 = minResult2.max(not.maximum);
-                    }
-                    if (typeof not.exclusiveMinimum === "number") {
-                      gtResult = maxResult2.gt(not.exclusiveMinimum);
-                    } else {
-                      gtResult = maxResult2;
-                      const tmp97 = true === not.exclusiveMinimum && typeof not.minimum === "number";
-                      if (tmp97) {
-                        gtResult = maxResult2.gt(not.minimum);
-                      }
-                    }
-                    if (typeof not.exclusiveMaximum === "number") {
-                      ltResult = gtResult.lt(not.exclusiveMaximum);
-                    } else {
-                      ltResult = gtResult;
-                      const tmp98 = true === not.exclusiveMaximum && typeof not.maximum === "number";
-                      if (tmp98) {
-                        ltResult = gtResult.lt(not.maximum);
-                      }
-                    }
-                    let multipleOfResult = ltResult;
-                    if (typeof not.multipleOf === "number") {
-                      multipleOfResult = ltResult.multipleOf(not.multipleOf);
-                    }
-                    booleanResult = multipleOfResult;
                   }
-                  return booleanResult;
-                } else {
-                  const tmp2 = obj;
-                  let tmp3 = obj;
-                  return obj.any();
                 }
               }
             }
           }
-          let _Error2 = Error;
-          const self8 = this;
-          const self9 = this;
-          const error4 = new Error("dependentSchemas and dependentRequired are not supported");
-          throw error4;
         }
       }
+      return isTransforming(def.innerType, tmp);
     }
-    let _Error3 = Error;
-    const self10 = this;
-    const self11 = this;
-    const error5 = new Error("Conditional schemas (if/then/else) are not supported");
-    throw error5;
   }
 }
-function convertSchema(additionalProperties, version) {
-  let length;
-  _require = version;
-  if (typeof additionalProperties === "boolean") {
-    let anyResult;
-    if (additionalProperties) {
-      anyResult = obj6.any();
-    } else {
-      anyResult = obj6.never();
-    }
-    return anyResult;
-  } else {
-    const tmp53 = convertBaseSchema(additionalProperties, version);
-    let tmp2 = tmp53;
-    if (additionalProperties.anyOf) {
-      const _Array = Array;
-      tmp2 = tmp53;
-      if (Array.isArray(additionalProperties.anyOf)) {
-        const anyOf = additionalProperties.anyOf;
-        const unionResult = obj.union(anyOf.map((item) => convertSchema(item, version)));
-        let intersectionResult = unionResult;
-        if (additionalProperties.type || undefined !== additionalProperties.enum || undefined !== additionalProperties.const) {
-          intersectionResult = obj.intersection(tmp53, unionResult);
-        }
-        tmp2 = intersectionResult;
-      }
-    }
-    let anyResult1 = tmp2;
-    if (additionalProperties.oneOf) {
-      const _Array2 = Array;
-      anyResult1 = tmp2;
-      if (Array.isArray(additionalProperties.oneOf)) {
-        const oneOf = additionalProperties.oneOf;
-        const xorResult = obj.xor(oneOf.map((item) => convertSchema(item, version)));
-        let intersectionResult1 = xorResult;
-        const obj2 = obj;
-        if (additionalProperties.type || undefined !== additionalProperties.enum || undefined !== additionalProperties.const) {
-          intersectionResult1 = obj2.intersection(tmp2, xorResult);
-        }
-        anyResult1 = intersectionResult1;
-      }
-    }
-    let tmp10 = anyResult1;
-    if (additionalProperties.allOf) {
-      const _Array3 = Array;
-      tmp10 = anyResult1;
-      if (Array.isArray(additionalProperties.allOf)) {
-        if (0 === additionalProperties.allOf.length) {
-          if (!(additionalProperties.type || undefined !== additionalProperties.enum || undefined !== additionalProperties.const)) {
-            anyResult1 = obj.any();
-          }
-          tmp10 = anyResult1;
-        } else {
-          let tmp13 = anyResult1;
-          if (!(additionalProperties.type || undefined !== additionalProperties.enum || undefined !== additionalProperties.const)) {
-            tmp13 = convertSchema(additionalProperties.allOf[0], version);
-          }
-          let num2 = 1;
-          if (additionalProperties.type || undefined !== additionalProperties.enum || undefined !== additionalProperties.const) {
-            num2 = 0;
-          }
-          let intersectionResult2 = tmp13;
-          let tmp15 = tmp13;
-          if (num2 < additionalProperties.allOf.length) {
-            do {
-              intersectionResult2 = obj.intersection(intersectionResult2, convertSchema(additionalProperties.allOf[num2], version));
-              num2 = num2 + 1;
-              tmp15 = intersectionResult2;
-              length = additionalProperties.allOf.length;
-            } while (num2 < length);
-          }
-          tmp10 = tmp15;
-        }
-      }
-    }
-    let nullableResult = tmp10;
-    const tmp19 = true === additionalProperties.nullable && "openapi-3.0" === version.version;
-    if (tmp19) {
-      nullableResult = obj.nullable(tmp10);
-    }
-    let readonlyResult = nullableResult;
-    if (true === additionalProperties.readOnly) {
-      readonlyResult = obj.readonly(nullableResult);
-    }
-    let defaultResult = readonlyResult;
-    if (undefined !== additionalProperties.default) {
-      defaultResult = readonlyResult.default(additionalProperties.default);
-    }
-    const obj3 = {};
-    const items = ["$id", "id", "$comment", "$anchor", "$vocabulary", "$dynamicRef", "$dynamicAnchor"];
-    for (const item10092 of items) {
-      let tmp24 = item10092;
-      if (item10092 in additionalProperties) {
-        obj3[tmp24] = additionalProperties[tmp24];
-      }
-      continue;
-    }
-    const items1 = ["contentEncoding", "contentMediaType", "contentSchema"];
-    for (const item10102 of items1) {
-      let tmp27 = item10102;
-      if (item10102 in additionalProperties) {
-        obj3[tmp27] = additionalProperties[tmp27];
-      }
-      continue;
-    }
-    if ("object" === additionalProperties.type) {
-      if (undefined === additionalProperties.$ref) {
-        const tmp29 = undefined === additionalProperties.propertyNames || containsRef(additionalProperties.propertyNames);
-        if (!tmp29) {
-          obj3.propertyNames = additionalProperties.propertyNames;
-        }
-        const items2 = ["minProperties", "maxProperties"];
-        for (const item10120 of items2) {
-          let tmp32 = item10120;
-          if (undefined !== additionalProperties[item10120]) {
-            obj3[tmp32] = additionalProperties[tmp32];
-          }
-          continue;
-        }
-      }
-    }
-    if ("array" === additionalProperties.type) {
-      if (undefined === additionalProperties.$ref) {
-        const tmp34 = undefined === additionalProperties.contains || containsRef(additionalProperties.contains);
-        if (!tmp34) {
-          obj3.contains = additionalProperties.contains;
-        }
-        const items3 = ["uniqueItems", "minContains", "maxContains"];
-        for (const item10138 of items3) {
-          let tmp37 = item10138;
-          if (undefined !== additionalProperties[item10138]) {
-            obj3[tmp37] = additionalProperties[tmp37];
-          }
-          continue;
-        }
-      }
-    }
-    const _Object = Object;
-    const keys = Object.keys(additionalProperties);
-    for (const item10152 of keys) {
-      let tmp43 = item10152;
-      if (!set.has(item10152)) {
-        let assignPropResult = require("captureStackTrace").assignProp(obj3, tmp43, additionalProperties[tmp43]);
-      }
-      continue;
-    }
-    const _Object2 = Object;
-    if (Object.keys(obj3).length > 0) {
-      const registry = version.registry;
-      registry.add(defaultResult, obj3);
-    }
-    let describeResult = defaultResult;
-    if (additionalProperties.description) {
-      describeResult = defaultResult.describe(additionalProperties.description);
-    }
-    return describeResult;
-  }
-}
-let _slicedToArray = _slicedToArray_mod;
-let tmp = this && self.__createBinding;
-if (!tmp) {
-  let tmp2 = globalThis;
-  let _Object = Object;
-  tmp = Object.create ? ((arg0, __esModule, arg2, arg3) => {
-    function get() {
-      return __esModule[closure_1];
-    }
-    let closure_0 = __esModule;
-    let closure_1 = arg2;
-    let tmp = arg3;
-    if (undefined === arg3) {
-      tmp = arg2;
-    }
-    let ownPropertyDescriptor = Object.getOwnPropertyDescriptor(__esModule, arg2);
-    let tmp3 = ownPropertyDescriptor;
-    if (tmp3) {
-      let tmp4;
-      if ("get" in ownPropertyDescriptor) {
-        tmp4 = !__esModule.__esModule;
-      } else {
-        tmp4 = ownPropertyDescriptor.writable || ownPropertyDescriptor.configurable;
-      }
-      tmp3 = !tmp4;
-    }
-    if (!tmp3) {
-      ownPropertyDescriptor = { enumerable: true, get };
-      obj = { enumerable: true, get };
-    }
-    Object.defineProperty(arg0, tmp, ownPropertyDescriptor);
-  }) : ((arg0, arg1, arg2, arg3) => {
-    let tmp = arg3;
-    if (undefined === arg3) {
-      tmp = arg2;
-    }
-    arg0[tmp] = arg1[arg2];
-  });
-}
-let closure_4 = tmp;
-let tmp3 = self && self.__setModuleDefault;
-if (!tmp3) {
-  let tmp4 = globalThis;
-  let _Object2 = Object;
-  tmp3 = Object.create ? ((arg0, value) => {
-    obj = { enumerable: true, value };
-    Object.defineProperty(arg0, "default", obj);
-  }) : ((arg0, arg1) => {
-    arg0.default = arg1;
-  });
-}
-let closure_5 = tmp3;
-let tmp5 = self && self.__importStar || ((__esModule) => {
-  const tmp = __esModule;
-  if (tmp) {
-    if (__esModule.__esModule) {
-      return __esModule;
-    }
-  }
-  obj = {};
-  if (null != __esModule) {
-    for (const key10009 in __esModule) {
-      let callResult = "default" !== key10009;
-      if (callResult) {
-        let _Object = Object;
-        hasOwnProperty = Object.prototype.hasOwnProperty;
-        callResult = hasOwnProperty.call(__esModule, key10009);
-      }
-      if (!callResult) {
-        continue;
-      } else {
-        let tmp6 = closure_4(obj, __esModule, key10009);
-        continue;
-      }
-      continue;
-    }
-  }
-  closure_5(obj, __esModule);
-  return obj;
-});
-let lt = tmp5(lt2);
-let obj = { iso: ZodISODate };
-ZodISODate = tmp5(ZodISODate2);
-let merged = Object.assign(tmp5(ZodType));
-lt = Object.assign(lt);
-let set = new Set(["$schema", "$ref", "$defs", "definitions", "$id", "id", "$comment", "$anchor", "$vocabulary", "$dynamicRef", "$dynamicAnchor", "type", "enum", "const", "anyOf", "oneOf", "allOf", "not", "properties", "required", "additionalProperties", "patternProperties", "propertyNames", "minProperties", "maxProperties", "items", "prefixItems", "additionalItems", "minItems", "maxItems", "uniqueItems", "contains", "minContains", "maxContains", "minLength", "maxLength", "pattern", "format", "minimum", "maximum", "exclusiveMinimum", "exclusiveMaximum", "multipleOf", "description", "default", "contentEncoding", "contentMediaType", "contentSchema", "unevaluatedItems", "unevaluatedProperties", "if", "then", "else", "dependentSchemas", "dependentRequired", "nullable", "readOnly"]);
-const set1 = new Set(["items", "prefixItems", "additionalItems", "additionalProperties", "contains", "propertyNames", "not", "if", "then", "else", "allOf", "anyOf", "oneOf", "unevaluatedItems", "unevaluatedProperties", "contentSchema"]);
-const set2 = new Set(["properties", "patternProperties", "dependentSchemas", "dependencies", "$defs", "definitions"]);
-const re15 = /^(?:[01]\d|2[0-3]):[0-5]\d:[0-5]\d(?:\.\d+)?(?:Z|[+-](?:[01]\d|2[0-3]):[0-5]\d)$/;
-let tmp14 = (() => {
+let set = new Set(["type", "properties", "required", "additionalProperties"]);
+let closure_9 = ["oneOf", "anyOf"];
+let tmp3 = (() => {
   let tmp = exports;
   const ownPropertyNames = Object.getOwnPropertyNames(exports);
   let num = 0;
@@ -1210,7 +1085,7 @@ let tmp14 = (() => {
           }
           if (undefined !== value) {
             const _Object2 = Object;
-            obj = { value, writable: false, enumerable: ownPropertyDescriptor.enumerable, configurable: false };
+            const obj = { value, writable: false, enumerable: ownPropertyDescriptor.enumerable, configurable: false };
             Object.defineProperty(exports, ownPropertyNames[num], obj);
           }
         }
@@ -1222,72 +1097,69 @@ let tmp14 = (() => {
   const frozen = Object.freeze(tmp);
 })();
 
-export function fromJSONSchema(flag, defaultTarget) {
-  let registry;
-  function detectVersion(parsed, defaultTarget) {
-    const $schema = parsed.$schema;
-    if ("https://json-schema.org/draft/2020-12/schema" === $schema) {
-      return "draft-2020-12";
-    } else if ("http://json-schema.org/draft-07/schema#" === $schema) {
-      return "draft-7";
-    } else if ("http://json-schema.org/draft-04/schema#" === $schema) {
-      return "draft-4";
-    } else {
-      let str3 = defaultTarget;
-      if (defaultTarget == null) {
-        str3 = "draft-2020-12";
-      }
-      return str3;
-    }
-  }
-  if (typeof flag === "boolean") {
-    let anyResult;
-    if (flag) {
-      anyResult = obj3.any();
-    } else {
-      anyResult = obj3.never();
-    }
-    return anyResult;
+export { initializeContext };
+export function handleUnrepresentable(zodSchema, unrepresentable, properties, path, message) {
+  if (typeof unrepresentable.unrepresentable === "function") {
+    const obj = { zodSchema, path: path.path, message };
+    unrepresentable = unrepresentable.unrepresentable(obj);
   } else {
-    try {
-      const _JSON = JSON;
-      const _JSON2 = JSON;
-      const parsed = JSON.parse(JSON.stringify(flag));
-      defaultTarget = undefined;
-      if (defaultTarget != null) {
-        defaultTarget = defaultTarget.defaultTarget;
+    unrepresentable = unrepresentable.unrepresentable;
+  }
+  if ("any" === unrepresentable) {
+    return false;
+  } else {
+    if (undefined !== unrepresentable) {
+      if ("throw" !== unrepresentable) {
+        const _Object = Object;
+        const merged = Object.assign(properties, unrepresentable);
+        return true;
       }
-      let prop = parsed.$defs;
-      const tmp7 = detectVersion(parsed, defaultTarget);
-      if (!prop) {
-        prop = parsed.definitions;
-      }
-      if (!prop) {
-        prop = {};
-      }
-      const _Map = Map;
-      const self = this;
-      const self2 = this;
-      obj = { version: tmp7, defs: prop, refs: map, processing: set, rootSchema: parsed, registry };
-      const _Set = Set;
-      const self3 = this;
-      const self4 = this;
-      map = new Map();
-      registry = undefined;
-      set = new Set();
-      if (defaultTarget != null) {
-        registry = defaultTarget.registry;
-      }
-      if (registry == null) {
-        registry = $output.globalRegistry;
-      }
-      return convertSchema(parsed, obj);
-    } catch (err) {
-      const _Error = Error;
-      const self5 = this;
-      const self6 = this;
-      const error = new Error("fromJSONSchema input is not valid JSON (possibly cyclic); use $defs/$ref for recursive schemas");
-      throw error;
     }
+    const _Error = Error;
+    const self = this;
+    const self2 = this;
+    const error = new Error(message);
+    throw error;
   }
 }
+export { processSchema };
+export const process = processSchema;
+export { extractDefs };
+export { finalize };
+export const createToJSONSchemaMethod = (arg0, processors) => {
+  let closure_0 = arg0;
+  if (processors === undefined) {
+    processors = {};
+  }
+  return (arg0) => {
+    processors = { processors };
+    const merged = Object.assign(arg0);
+    const tmp2 = initializeContext(processors);
+    processSchema(closure_0, tmp2);
+    extractDefs(tmp2, closure_0);
+    return finalize(tmp2, closure_0);
+  };
+};
+export const createStandardJSONSchemaMethod = (arg0, io, processors) => {
+  let closure_0 = arg0;
+  if (processors === undefined) {
+    processors = {};
+  }
+  return (arg0) => {
+    processors = arg0;
+    if (arg0 == null) {
+      processors = {};
+    }
+    let libraryOptions = processors.libraryOptions;
+    const tmp = initializeContext;
+    if (libraryOptions == null) {
+      libraryOptions = {};
+    }
+    const obj2 = { target: processors.target, io, processors };
+    const merged = Object.assign(libraryOptions);
+    const tmpResult = tmp(obj2);
+    processSchema(closure_0, tmpResult);
+    extractDefs(tmpResult, closure_0);
+    return finalize(tmpResult, closure_0);
+  };
+};

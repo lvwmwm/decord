@@ -1,10 +1,10 @@
-// Module ID: 12659
-// Function ID: 12660
+// Module ID: 12677
+// Function ID: 12678
 // Name: PollInteractionUtils
-// Dependencies: [5835, 12660, 2128, 2]
+// Dependencies: [5835, 12678, 2128, 2]
 // Exports: showVotesForAnswer
 
-// Module 12659 (PollInteractionUtils)
+// Module 12677 (PollInteractionUtils)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import size from "module_2" /* 2 */;
@@ -16,5 +16,5 @@ export function showVotesForAnswer(message) {
   const initialAnswerId = message.initialAnswerId;
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { channelId: message.channel_id, messageId: message.id, initialAnswerId };
-  obj.openLazy(asyncRequire(12660, dependencyMap.paths), "PollVotesActionSheet", obj2);
+  obj.openLazy(asyncRequire(12678, dependencyMap.paths), "PollVotesActionSheet", obj2);
 }

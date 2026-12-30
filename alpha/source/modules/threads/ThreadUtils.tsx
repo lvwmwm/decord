@@ -1,18 +1,18 @@
-// Module ID: 8489
-// Function ID: 8490
+// Module ID: 8486
+// Function ID: 8487
 // Name: ThreadUtils
-// Dependencies: [109, 5577, 6266, 5332, 1113, 1071, 1114, 8490, 5786, 1259, 8467, 7782, 1410, 504, 11, 2178, 2]
+// Dependencies: [109, 5577, 6266, 5332, 1113, 1071, 1114, 8487, 5786, 1259, 8464, 7782, 1410, 504, 11, 2178, 2]
 // Exports: getTimestampAccessibilityLabel, trackActiveThreadsPopoutOpened, trackThreadBrowserOpened, trackThreadBrowserTab, trackThreadNotificationSettingsUpdated, useLastMessageTimestamp
 
-// Module 8489 (ThreadUtils)
+// Module 8486 (ThreadUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import ThreadConstants from "ThreadConstants" /* 1113 */;
 import intl2 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
-import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8467 */;
-import getTimestampStringDefault from "getTimestampString" /* 8490 */;
+import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8464 */;
+import getTimestampStringDefault from "getTimestampString" /* 8487 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;

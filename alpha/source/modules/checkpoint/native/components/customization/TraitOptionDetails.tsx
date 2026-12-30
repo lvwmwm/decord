@@ -1,15 +1,15 @@
-// Module ID: 13490
-// Function ID: 13491
+// Module ID: 13508
+// Function ID: 13509
 // Name: TraitOptionDetails
-// Dependencies: [19, 17, 21, 5398, 575, 6386, 1114, 3715, 5926, 10452, 7862, 6707, 13491, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 6386, 1114, 3715, 5926, 10450, 7862, 6707, 13509, 2]
 // Exports: default
 
-// Module 13490 (TraitOptionDetails)
+// Module 13508 (TraitOptionDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3715 from "module_3715" /* 3715 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import RarityBadgeDefault from "RarityBadge" /* 13491 */;
+import RarityBadgeDefault from "RarityBadge" /* 13509 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

@@ -1,14 +1,14 @@
-// Module ID: 19710
-// Function ID: 19711
+// Module ID: 19743
+// Function ID: 19744
 // Name: askConjureToRemoveBotPermissions
-// Dependencies: [8040, 1114, 4499, 7990, 2]
+// Dependencies: [8052, 1114, 4499, 7992, 2]
 // Exports: default
 
-// Module 19710 (askConjureToRemoveBotPermissions)
+// Module 19743 (askConjureToRemoveBotPermissions)
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7990 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8040 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7992 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8052 */;
 import size from "module_2" /* 2 */;
 
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;

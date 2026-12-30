@@ -1,12 +1,12 @@
-// Module ID: 10034
-// Function ID: 10035
+// Module ID: 10032
+// Function ID: 10033
 // Name: IOSAnchoredChatScrollerExperiment
-// Dependencies: [1456, 1383, 10035, 2]
+// Dependencies: [1456, 1383, 10033, 2]
 // Exports: isIOSAnchoredChatScrollerEnabled, shouldUseIOSAnchoredChatScroller
 
-// Module 10034 (IOSAnchoredChatScrollerExperiment)
+// Module 10032 (IOSAnchoredChatScrollerExperiment)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import react_nativeDefault from "react-native" /* 10035 */;
+import react_nativeDefault from "react-native" /* 10033 */;
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 15615
-// Function ID: 15616
+// Module ID: 11151
+// Function ID: 11152
 // Name: conjurePreviewClaims
 // Dependencies: [32, 2]
 // Exports: awaitConjurePreviewClaim, clearConjurePreviewClaims, resolveConjurePreviewClaim
 
-// Module 15615 (conjurePreviewClaims)
+// Module 11151 (conjurePreviewClaims)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -29,6 +29,7 @@ export function awaitConjurePreviewClaim(projectId, id) {
   map = id;
   const value = map.get(id);
   if (null != value) {
+    let tmp = globalThis;
     const _clearTimeout = clearTimeout;
     clearTimeout(value.timer);
     value.resolve(null);
@@ -42,7 +43,7 @@ export function awaitConjurePreviewClaim(projectId, id) {
       obj2.delete(id);
     }
     let obj = { projectId };
-    projectId = map2;
+    let c0 = map2;
     map = id;
     const value6 = map2.get(id);
     if (null != value6) {

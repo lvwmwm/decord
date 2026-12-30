@@ -1,17 +1,17 @@
-// Module ID: 8798
-// Function ID: 8799
+// Module ID: 8795
+// Function ID: 8796
 // Name: ReferralProgramUtils
-// Dependencies: [1234, 6224, 5245, 1088, 1114, 7932, 5234, 11, 5235, 8799, 504, 2]
+// Dependencies: [1234, 6224, 5245, 1088, 1114, 7934, 5234, 11, 5235, 8796, 504, 2]
 // Exports: getReferralTrialOfferExpirationCopy, isReferralProgramBadgeAcknowledged, markReferralProgramBadgeAcknowledged, markReferralProgramEntrypointBadgeAcknowledged, markReferralProgramPopoverSeen, useIsReferralProgramBadgeShowable, useIsReferralProgramEntrypointBadgeAcknowledged, useIsReferralProgramPopoverShowable
 
-// Module 8798 (ReferralProgramUtils)
+// Module 8795 (ReferralProgramUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl4 from "intl" /* 1114 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentUtils from "DismissibleContentUtils" /* 5235 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7932 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7934 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import ReferralTrialStore from "ReferralTrialStore" /* 6224 */;
 import size from "module_2" /* 2 */;
@@ -97,7 +97,7 @@ export function markReferralProgramPopoverSeen(promotionId) {
 }
 export function useIsReferralProgramPopoverShowable() {
   let stateFromStores1;
-  let obj = stateFromStores1(8799);
+  let obj = stateFromStores1(8796);
   let isEligibleSenderForReferralProgram = obj.useIsEligibleSenderForReferralProgram(false);
   const items = [ReferralTrialStore];
   const obj2 = stateFromStores1(504);

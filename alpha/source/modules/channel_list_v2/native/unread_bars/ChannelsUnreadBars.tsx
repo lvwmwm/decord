@@ -1,9 +1,9 @@
-// Module ID: 18945
-// Function ID: 18946
+// Module ID: 19000
+// Function ID: 19001
 // Name: ChannelsUnreadBars
-// Dependencies: [32, 19, 17, 5399, 5332, 5250, 9289, 5577, 6266, 5963, 6267, 21, 5398, 9994, 5947, 7609, 12188, 551, 558, 504, 1662, 1715, 18898, 7492, 5837, 5838, 18946, 2]
+// Dependencies: [32, 19, 17, 5399, 5332, 5250, 9286, 5577, 6266, 5963, 6267, 21, 5398, 9992, 5947, 7609, 12206, 551, 558, 504, 1662, 1715, 18953, 7492, 5837, 5838, 19001, 2]
 
-// Module 18945 (ChannelsUnreadBars)
+// Module 19000 (ChannelsUnreadBars)
 import debounceDefault from "debounce" /* 551 */;
 import HapticUtils from "HapticUtils" /* 5837 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5838 */;
@@ -11,14 +11,14 @@ import useFontScale from "useFontScale" /* 5947 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5963 */;
 import ReadStateConstants from "ReadStateConstants" /* 6267 */;
 import FastList from "FastList" /* 7609 */;
-import ChannelListState from "ChannelListState" /* 9994 */;
+import ChannelListState from "ChannelListState" /* 9992 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9289 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9286 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import Fragment from "Fragment" /* 21 */;

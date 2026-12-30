@@ -1,10 +1,10 @@
-// Module ID: 17783
-// Function ID: 17784
+// Module ID: 17842
+// Function ID: 17843
 // Name: QuestOrbMultiplierPerkPill
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 6215, 5420, 5917, 5395, 9932, 10056, 1114, 8919, 5926, 7032, 17784, 5953, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 6215, 5420, 5917, 5395, 9930, 10054, 1114, 8916, 5926, 7032, 17843, 5953, 2]
 // Exports: QuestOrbMultiplierPerkPill
 
-// Module 17783 (QuestOrbMultiplierPerkPill)
+// Module 17842 (QuestOrbMultiplierPerkPill)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
@@ -12,9 +12,9 @@ import themes from "themes" /* 5420 */;
 import useToken from "useToken" /* 5917 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import useTheme from "useTheme" /* 6215 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9932 */;
-import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 10056 */;
-import openQuestOrbMultiplierPerkInfoActionSheetDefault from "openQuestOrbMultiplierPerkInfoActionSheet" /* 17784 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9930 */;
+import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 10054 */;
+import openQuestOrbMultiplierPerkInfoActionSheetDefault from "openQuestOrbMultiplierPerkInfoActionSheet" /* 17843 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -102,7 +102,7 @@ export function QuestOrbMultiplierPerkPill(questId) {
     let tmp19 = tmp21Result;
     const tmp17 = closure_7;
     if (!tmp13) {
-      tmp19 = closure_6(tmp2(8919).NitroWheelIcon, { size: "xs", color: "white" });
+      tmp19 = closure_6(tmp2(8916).NitroWheelIcon, { size: "xs", color: "white" });
     }
     const obj13 = { children: items2 };
     items2 = [tmp19, ];

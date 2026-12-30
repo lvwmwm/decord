@@ -1,9 +1,9 @@
-// Module ID: 8044
-// Function ID: 8045
+// Module ID: 8056
+// Function ID: 8057
 // Name: ConjureBrowserSessionsStore
 // Dependencies: [504, 572, 2]
 
-// Module 8044 (ConjureBrowserSessionsStore)
+// Module 8056 (ConjureBrowserSessionsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

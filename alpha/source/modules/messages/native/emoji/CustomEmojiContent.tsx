@@ -1,10 +1,10 @@
-// Module ID: 11607
-// Function ID: 11608
+// Module ID: 11625
+// Function ID: 11626
 // Name: CustomEmojiContent
-// Dependencies: [19, 17, 6875, 5353, 5768, 1392, 1071, 21, 5398, 575, 2183, 1259, 10452, 5835, 11600, 504, 7835, 5352, 5347, 5323, 11552, 5226, 11608, 8444, 11601, 11605, 6117, 1114, 10086, 10088, 11609, 2128, 8090, 1189, 5940, 6122, 5926, 11610, 8423, 11611, 11612, 2]
+// Dependencies: [19, 17, 6875, 5353, 5768, 1392, 1071, 21, 5398, 575, 2183, 1259, 10450, 5835, 11618, 504, 7835, 5352, 5347, 5323, 11570, 5226, 11626, 8441, 11619, 11623, 6117, 1114, 10084, 10086, 11627, 2128, 8087, 1189, 5940, 6122, 5926, 11628, 8420, 11629, 11630, 2]
 // Exports: default
 
-// Module 11607 (CustomEmojiContent)
+// Module 11625 (CustomEmojiContent)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -14,12 +14,12 @@ import RoleSubscriptionEmojiUtilsAll from "RoleSubscriptionEmojiUtils" /* 5352 *
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import ExpressionSourceRecord from "ExpressionSourceRecord" /* 6875 */;
-import openUserSettings from "openUserSettings" /* 8444 */;
-import StarOutlineIcon from "StarOutlineIcon" /* 10086 */;
-import StarIcon from "StarIcon" /* 10088 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10452 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 11605 */;
-import guild_GuildUtils from "guild/GuildUtils" /* 11610 */;
+import openUserSettings from "openUserSettings" /* 8441 */;
+import StarOutlineIcon from "StarOutlineIcon" /* 10084 */;
+import StarIcon from "StarIcon" /* 10086 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10450 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 11623 */;
+import guild_GuildUtils from "guild/GuildUtils" /* 11628 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5353 */;
@@ -254,7 +254,7 @@ export default function CustomEmojiContent(emojiNode) {
       handleOpenEmojiOptionsMenu = function handleOpenEmojiOptionsMenu() {
         const obj = ActionSheetActionCreatorsDefault;
         const obj2 = { emojiSrc: emojiNode.src };
-        obj.openLazy(asyncRequire(11609, dependencyMap.paths), "EmojiOptionsActionSheet", obj2, "stack");
+        obj.openLazy(asyncRequire(11627, dependencyMap.paths), "EmojiOptionsActionSheet", obj2, "stack");
       };
       intl4 = tmp2(tmp3[27]).intl;
       obj18 = { color: expressionSourceGuild(tmp3[9]).colors.INTERACTIVE_TEXT_DEFAULT };

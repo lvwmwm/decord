@@ -1,10 +1,10 @@
-// Module ID: 14697
-// Function ID: 14698
+// Module ID: 14715
+// Function ID: 14716
 // Name: PremiumPlanSelectYearlyUpsellModal
-// Dependencies: [32, 19, 17, 2199, 6205, 14683, 1394, 1082, 21, 5398, 6011, 6269, 10348, 504, 2034, 5958, 6122, 14698, 1189, 1114, 2183, 5940, 2]
+// Dependencies: [32, 19, 17, 2199, 6205, 14701, 1394, 1082, 21, 5398, 6011, 6269, 10346, 504, 2034, 5958, 6122, 14716, 1189, 1114, 2183, 5940, 2]
 // Exports: default
 
-// Module 14697 (PremiumPlanSelectYearlyUpsellModal)
+// Module 14715 (PremiumPlanSelectYearlyUpsellModal)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1082 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
@@ -12,8 +12,8 @@ import AlertDefault from "Alert" /* 5958 */;
 import TextStylesDefault from "TextStyles" /* 6011 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import LegacyTokens from "LegacyTokens" /* 6269 */;
-import PremiumPlanSelectStore from "PremiumPlanSelectStore" /* 14683 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14698 */;
+import PremiumPlanSelectStore from "PremiumPlanSelectStore" /* 14701 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14716 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
@@ -77,7 +77,7 @@ export default function PremiumPlanSelectYearlyUpsellModal(arg0) {
   const tmp2 = usePremiumPlanSelectStore((isPurchasing) => isPurchasing.isPurchasing);
   [tmp4, c3] = _slicedToArray(react.useState(null), 2);
   const tmp3 = _slicedToArray(react.useState(null), 2);
-  const obj2 = productId(10348);
+  const obj2 = productId(10346);
   const premiumBundledItemsFromProductId = obj2.getPremiumBundledItemsFromProductId(productId);
   let items = [LocaleStore];
   const obj3 = productId(504);

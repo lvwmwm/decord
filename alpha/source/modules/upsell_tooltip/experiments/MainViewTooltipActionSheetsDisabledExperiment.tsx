@@ -1,9 +1,9 @@
-// Module ID: 20382
-// Function ID: 20383
+// Module ID: 20407
+// Function ID: 20408
 // Name: MainViewTooltipActionSheetsDisabledExperiment
 // Dependencies: [1456, 2]
 
-// Module 20382 (MainViewTooltipActionSheetsDisabledExperiment)
+// Module 20407 (MainViewTooltipActionSheetsDisabledExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

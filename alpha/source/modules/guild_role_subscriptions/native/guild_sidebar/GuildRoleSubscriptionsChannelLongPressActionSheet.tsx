@@ -1,10 +1,10 @@
-// Module ID: 18970
-// Function ID: 18971
+// Module ID: 19025
+// Function ID: 19026
 // Name: GuildRoleSubscriptionsChannelLongPressActionSheet
-// Dependencies: [19, 17, 5256, 21, 5398, 575, 7877, 7818, 1189, 14346, 1114, 8423, 18869, 11341, 2]
+// Dependencies: [19, 17, 5256, 21, 5398, 575, 7877, 7818, 1189, 14364, 1114, 8420, 18924, 11360, 2]
 // Exports: default
 
-// Module 18970 (GuildRoleSubscriptionsChannelLongPressActionSheet)
+// Module 19025 (GuildRoleSubscriptionsChannelLongPressActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -12,10 +12,10 @@ import native from "native" /* 1189 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7818 */;
 import ActionSheet2 from "ActionSheet" /* 7877 */;
-import _mod8423 from "module_8423" /* 8423 */;
-import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 11341 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14346 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18869 */;
+import _mod8420 from "module_8420" /* 8420 */;
+import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 11360 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14364 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18924 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -64,11 +64,11 @@ export default function GuildRoleSubscriptionsChannelLongPressActionSheet(arg0) 
       const result = obj.copyGuildChannelOrThreadLink(require, StaticChannelRoute.ROLE_SUBSCRIPTIONS);
     }
   };
-  const FormRow = _mod8423.FormRow;
+  const FormRow = _mod8420.FormRow;
   obj6 = { source: AssetRegistryDefault2 };
   Icon2 = native.Icon;
   obj7 = { text: intl2.string(intl3.t.WqhZss) };
-  FormLabel = _mod8423.FormLabel;
+  FormLabel = _mod8420.FormLabel;
   intl2 = intl3.intl;
   items[1] = closure_5(FormRow, obj5);
   return closure_6(ActionSheet, obj);

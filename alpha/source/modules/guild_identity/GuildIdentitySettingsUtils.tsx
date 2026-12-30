@@ -1,10 +1,10 @@
-// Module ID: 17241
-// Function ID: 17242
+// Module ID: 17302
+// Function ID: 17303
 // Name: GuildIdentitySettingsUtils
 // Dependencies: [2]
 // Exports: canResetThemeColors
 
-// Module 17241 (GuildIdentitySettingsUtils)
+// Module 17302 (GuildIdentitySettingsUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_identity/GuildIdentitySettingsUtils.tsx");

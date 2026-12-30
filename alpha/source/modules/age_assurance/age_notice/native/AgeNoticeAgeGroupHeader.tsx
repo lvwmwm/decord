@@ -1,10 +1,10 @@
-// Module ID: 17291
-// Function ID: 17292
+// Module ID: 17352
+// Function ID: 17353
 // Name: AgeNoticeAgeGroupHeader
-// Dependencies: [32, 19, 17, 6072, 5245, 21, 5398, 575, 5234, 6095, 3751, 8210, 17281, 9917, 6139, 5926, 1114, 7032, 7107, 17280, 17292, 5940, 2]
+// Dependencies: [32, 19, 17, 6072, 5245, 21, 5398, 575, 5234, 6095, 3751, 8207, 17342, 9915, 6139, 5926, 1114, 7032, 7107, 17341, 17353, 5940, 2]
 // Exports: AgeNoticeAgeGroupHeader
 
-// Module 17291 (AgeNoticeAgeGroupHeader)
+// Module 17352 (AgeNoticeAgeGroupHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -14,9 +14,9 @@ import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */
 import Text_Text from "Text/Text" /* 5926 */;
 import AgeNoticeConstants from "AgeNoticeConstants" /* 6072 */;
 import AgeGroup from "AgeGroup" /* 6095 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8210 */;
-import useAgeGroupPresentation from "useAgeGroupPresentation" /* 17280 */;
-import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 17292 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8207 */;
+import useAgeGroupPresentation from "useAgeGroupPresentation" /* 17341 */;
+import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 17353 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

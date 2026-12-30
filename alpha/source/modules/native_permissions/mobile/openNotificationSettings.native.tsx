@@ -1,10 +1,10 @@
-// Module ID: 13910
-// Function ID: 13911
+// Module ID: 13928
+// Function ID: 13929
 // Name: react-native
 // Dependencies: [6764, 2]
 // Exports: default
 
-// Module 13910 (react-native)
+// Module 13928 (react-native)
 import react_nativeDefault from "react-native" /* 6764 */;
 import size from "module_2" /* 2 */;
 

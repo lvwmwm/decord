@@ -1,14 +1,14 @@
-// Module ID: 9523
-// Function ID: 9524
+// Module ID: 9521
+// Function ID: 9522
 // Name: MicrophoneSlashIcon
-// Dependencies: [19, 21, 575, 6121, 9524, 2]
+// Dependencies: [19, 21, 575, 6121, 9522, 2]
 // Exports: MicrophoneSlashIcon
 
-// Module 9523 (MicrophoneSlashIcon)
+// Module 9521 (MicrophoneSlashIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 9524 */;
+import AssetRegistry from "AssetRegistry" /* 9522 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

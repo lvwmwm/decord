@@ -1,10 +1,10 @@
-// Module ID: 9206
-// Function ID: 9207
+// Module ID: 9203
+// Function ID: 9204
 // Name: GuildDiscoveryUtils
-// Dependencies: [5, 5331, 5767, 5262, 1071, 1100, 9207, 7903, 6801, 1259, 1289, 1496, 2]
+// Dependencies: [5, 5331, 5767, 5262, 1071, 1100, 9204, 7903, 6801, 1259, 1289, 1496, 2]
 // Exports: fetchPublicDiscoveryGuild, getDiscoverableGuild, startLurking, trackDiscoveryExited, trackGuildDiscoveryGetFeaturedGuildsFailed, trackGuildDiscoverySearchStart, trackGuildJoinClicked, trackSearchClosed, trackSearchFailed, trackSearchResultsViewed, trackSearchStarted
 
-// Module 9206 (GuildDiscoveryUtils)
+// Module 9203 (GuildDiscoveryUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _modDef1496 from "module_1496" /* 1496 */;
@@ -243,11 +243,11 @@ obj = function _fetchPublicDiscoveryGuild() {
         const uRL = new URL(body.seo.canonical_url);
         const pathname = uRL.pathname;
         slug = pathname.slice(9);
-        obj = { guild: body.data.guild, slug };
+        const obj7 = { guild: body.data.guild, slug };
         let c3 = 0;
         let c4 = 3;
-        const obj7 = { value: obj, done: true };
-        return obj7;
+        obj = { value: obj7, done: true };
+        return obj;
       }
     }
     return null;

@@ -1,10 +1,10 @@
-// Module ID: 17952
-// Function ID: 17953
+// Module ID: 18011
+// Function ID: 18012
 // Name: SettingsAppearancePickerUtils
-// Dependencies: [19, 1082, 16522, 1244, 5396, 5395, 575, 1233, 5917, 1114, 2]
+// Dependencies: [19, 1082, 16585, 1244, 5396, 5395, 575, 1233, 5917, 1114, 2]
 // Exports: convertThemesToAnimatedThemes, useLaunchWelcomeSystemTheme
 
-// Module 17952 (SettingsAppearancePickerUtils)
+// Module 18011 (SettingsAppearancePickerUtils)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl2 from "intl" /* 1114 */;
@@ -12,7 +12,7 @@ import getSystemThemeDefault from "getSystemTheme" /* 1233 */;
 import ClientThemesTypes from "ClientThemesTypes" /* 1244 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
 import utils_ColorDefault from "utils/Color" /* 5396 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 16522 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 16585 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

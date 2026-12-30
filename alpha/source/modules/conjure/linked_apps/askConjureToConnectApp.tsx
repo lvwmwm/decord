@@ -1,13 +1,13 @@
-// Module ID: 11266
-// Function ID: 11267
+// Module ID: 11285
+// Function ID: 11286
 // Name: askConjureToConnectApp
-// Dependencies: [11267, 1114, 4499, 2]
+// Dependencies: [11286, 1114, 4499, 2]
 // Exports: default
 
-// Module 11266 (askConjureToConnectApp)
+// Module 11285 (askConjureToConnectApp)
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureComposerPrefill2 from "conjureComposerPrefill" /* 11267 */;
+import conjureComposerPrefill2 from "conjureComposerPrefill" /* 11286 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/linked_apps/askConjureToConnectApp.tsx");

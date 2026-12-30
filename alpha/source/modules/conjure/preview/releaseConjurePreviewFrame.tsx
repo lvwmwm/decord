@@ -1,16 +1,16 @@
-// Module ID: 8024
-// Function ID: 8025
+// Module ID: 8036
+// Function ID: 8037
 // Name: releaseConjurePreviewFrame
-// Dependencies: [8025, 8003, 8027, 2]
+// Dependencies: [8037, 8009, 8039, 2]
 // Exports: acquireConjurePreviewFrameHold, releaseConjurePreviewFrameHold, scheduleConjurePreviewFrameRelease
 
-// Module 8024 (releaseConjurePreviewFrame)
-import conjurePreviewSurface from "conjurePreviewSurface" /* 8003 */;
-import conjureAgentNeedsPreview from "conjureAgentNeedsPreview" /* 8025 */;
-import leaveFrame from "leaveFrame" /* 8027 */;
+// Module 8036 (releaseConjurePreviewFrame)
+import conjurePreviewSurface from "conjurePreviewSurface" /* 8009 */;
+import conjureAgentNeedsPreview from "conjureAgentNeedsPreview" /* 8037 */;
+import leaveFrame from "leaveFrame" /* 8039 */;
 import size from "module_2" /* 2 */;
 
-const f96100 = () => {
+const f96288 = () => {
   map.delete(closure_0);
   const value = map1.get(closure_0);
   num = undefined;
@@ -50,7 +50,7 @@ const f96100 = () => {
           const _Date3 = Date;
           closure_3 = Date.now() + num3;
           const _setTimeout2 = setTimeout;
-          const result = obj.set(tmp, setTimeout(f96100, num3));
+          const result = obj.set(tmp, setTimeout(f96288, num3));
         }
       }
     }
@@ -82,7 +82,7 @@ const f96100 = () => {
         const _Date2 = Date;
         closure_3 = Date.now() + num5;
         const _setTimeout = setTimeout;
-        const result1 = obj.set(tmp, setTimeout(f96100, num5));
+        const result1 = obj.set(tmp, setTimeout(f96288, num5));
       }
     } else {
       releaseConjurePreviewFrame(closure_0);
@@ -187,7 +187,7 @@ export function releaseConjurePreviewFrameHold(previewAppId, projectId1, current
       let _Date = Date;
       map1 = Date.now() + num;
       let _setTimeout = setTimeout;
-      let result = obj3.set(previewAppId, setTimeout(f96100, num));
+      let result = obj3.set(previewAppId, setTimeout(f96288, num));
     }
   }
 }
@@ -218,6 +218,6 @@ export function scheduleConjurePreviewFrameRelease(arg0, arg1) {
     const _Date = Date;
     map1 = Date.now() + num;
     const _setTimeout = setTimeout;
-    const result = obj.set(arg0, setTimeout(f96100, num));
+    const result = obj.set(arg0, setTimeout(f96288, num));
   }
 }

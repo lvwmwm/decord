@@ -1,10 +1,10 @@
-// Module ID: 11173
-// Function ID: 11174
+// Module ID: 11193
+// Function ID: 11194
 // Name: conjureSettingsSaveError
 // Dependencies: [1114, 4499, 2]
 // Exports: conjureSettingsSaveErrorMessage
 
-// Module 11173 (conjureSettingsSaveError)
+// Module 11193 (conjureSettingsSaveError)
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import size from "module_2" /* 2 */;

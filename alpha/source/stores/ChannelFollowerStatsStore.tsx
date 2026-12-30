@@ -1,9 +1,9 @@
-// Module ID: 12646
-// Function ID: 12647
+// Module ID: 12664
+// Function ID: 12665
 // Name: ChannelFollowerStatsStore
 // Dependencies: [504, 572, 2]
 
-// Module 12646 (ChannelFollowerStatsStore)
+// Module 12664 (ChannelFollowerStatsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

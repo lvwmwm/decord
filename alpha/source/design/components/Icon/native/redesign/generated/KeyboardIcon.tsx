@@ -1,14 +1,14 @@
-// Module ID: 11959
-// Function ID: 11960
+// Module ID: 11977
+// Function ID: 11978
 // Name: KeyboardIcon
-// Dependencies: [19, 21, 575, 6121, 11960, 2]
+// Dependencies: [19, 21, 575, 6121, 11978, 2]
 // Exports: KeyboardIcon
 
-// Module 11959 (KeyboardIcon)
+// Module 11977 (KeyboardIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 11960 */;
+import AssetRegistry from "AssetRegistry" /* 11978 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

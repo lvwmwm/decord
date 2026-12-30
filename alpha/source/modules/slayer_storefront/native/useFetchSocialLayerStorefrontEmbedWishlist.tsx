@@ -1,16 +1,16 @@
-// Module ID: 12436
-// Function ID: 12437
+// Module ID: 12454
+// Function ID: 12455
 // Name: useFetchSocialLayerStorefrontEmbedWishlist
-// Dependencies: [19, 8029, 8989, 502, 1392, 504, 8998, 8996, 8995, 2]
+// Dependencies: [19, 8041, 8986, 502, 1392, 504, 8995, 8993, 8992, 2]
 // Exports: useFetchSocialLayerStorefrontEmbedWishlist
 
-// Module 12436 (useFetchSocialLayerStorefrontEmbedWishlist)
-import WishlistFetchSource from "WishlistFetchSource" /* 8995 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8996 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8998 */;
+// Module 12454 (useFetchSocialLayerStorefrontEmbedWishlist)
+import WishlistFetchSource from "WishlistFetchSource" /* 8992 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8993 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 8029 */;
-import WishlistStore from "WishlistStore" /* 8989 */;
+import UserProfileStore from "UserProfileStore" /* 8041 */;
+import WishlistStore from "WishlistStore" /* 8986 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
@@ -18,7 +18,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require;
 
-let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "default", wishlist: "app", updatedAt: "overlay", storedUpdatedAt: "profile_widget", fetching: "bot", error: "automod" };
+let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "data", wishlist: "app", updatedAt: "overlay", storedUpdatedAt: "profile_widget", fetching: "bot", error: "automod" };
 const result = size.fileFinishedImporting("modules/slayer_storefront/native/useFetchSocialLayerStorefrontEmbedWishlist.tsx");
 
 export function useFetchSocialLayerStorefrontEmbedWishlist(arg0) {

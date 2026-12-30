@@ -1,9 +1,9 @@
-// Module ID: 8055
-// Function ID: 8056
+// Module ID: 8067
+// Function ID: 8068
 // Name: ConjureSpendLimitStore
 // Dependencies: [504, 572, 2]
 
-// Module 8055 (ConjureSpendLimitStore)
+// Module 8067 (ConjureSpendLimitStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

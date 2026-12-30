@@ -1,20 +1,20 @@
-// Module ID: 15516
-// Function ID: 15517
+// Module ID: 15591
+// Function ID: 15592
 // Name: UserProfileApplicationWidgetCard
-// Dependencies: [19, 17, 2199, 502, 21, 5398, 575, 11096, 15517, 15523, 15524, 15525, 15526, 15527, 15528, 5947, 504, 11090, 7841, 9576, 9601, 9610, 15529, 7838, 7835, 7862, 9096, 14115, 15533, 15224, 11147, 1114, 11628, 15514, 10251, 8090, 11089, 15537, 6043, 7890, 15473, 5926, 7887, 5940, 15538, 7032, 11444, 2]
+// Dependencies: [19, 17, 2199, 502, 21, 5398, 575, 11106, 15592, 15598, 15599, 15600, 15601, 15602, 15603, 5947, 504, 11100, 7841, 9574, 9599, 9608, 15604, 7838, 7835, 7862, 9093, 14133, 15608, 15300, 11168, 1114, 11646, 15589, 10249, 8087, 11099, 15612, 6043, 7890, 15548, 5926, 7887, 5940, 15613, 7032, 11462, 2]
 // Exports: default
 
-// Module 15516 (UserProfileApplicationWidgetCard)
+// Module 15591 (UserProfileApplicationWidgetCard)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
-import ContextMenu from "ContextMenu" /* 10251 */;
-import _mod11090 from "module_11090" /* 11090 */;
-import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 11096 */;
-import MagicWandIcon from "MagicWandIcon" /* 11147 */;
-import FlagIcon from "FlagIcon" /* 11628 */;
-import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 15517 */;
-import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 15523 */;
-import UserProfileApplicationWidgetTopConjureHeroLayoutDefault from "UserProfileApplicationWidgetTopConjureHeroLayout" /* 15524 */;
+import ContextMenu from "ContextMenu" /* 10249 */;
+import _mod11100 from "module_11100" /* 11100 */;
+import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 11106 */;
+import MagicWandIcon from "MagicWandIcon" /* 11168 */;
+import FlagIcon from "FlagIcon" /* 11646 */;
+import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 15592 */;
+import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 15598 */;
+import UserProfileApplicationWidgetTopConjureHeroLayoutDefault from "UserProfileApplicationWidgetTopConjureHeroLayout" /* 15599 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
@@ -139,7 +139,7 @@ export default function UserProfileApplicationWidgetCard(userId) {
   let obj3 = stateFromStores;
   let items1 = [stateFromStores];
   const memo = stateFromStores.useMemo(() => {
-    const obj = _mod11090;
+    const obj = _mod11100;
     return obj.createCompactNumberFormat(stateFromStores);
   }, items1);
   let items2 = [token];

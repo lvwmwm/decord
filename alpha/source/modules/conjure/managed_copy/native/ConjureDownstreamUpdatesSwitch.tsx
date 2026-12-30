@@ -1,14 +1,14 @@
-// Module ID: 11152
-// Function ID: 11153
+// Module ID: 11173
+// Function ID: 11174
 // Name: ConjureDownstreamUpdatesSwitch
-// Dependencies: [32, 19, 17, 21, 5398, 575, 11138, 8067, 7114, 7880, 1114, 4499, 5926, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 11148, 11174, 7114, 7880, 1114, 4499, 5926, 2]
 // Exports: default
 
-// Module 11152 (ConjureDownstreamUpdatesSwitch)
+// Module 11173 (ConjureDownstreamUpdatesSwitch)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 8067 */;
+import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 11174 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -41,7 +41,7 @@ export default function ConjureDownstreamUpdatesSwitch(projectId) {
   projectId = projectId.projectId;
   importDefault = undefined;
   const tmp = closure_8();
-  let obj = projectId(11138);
+  let obj = projectId(11148);
   const conjureDownstreamUpdates = obj.useConjureDownstreamUpdates(projectId);
   [first, importDefault] = react.useState(false);
   [][0] = projectId;

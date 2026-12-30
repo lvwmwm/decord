@@ -1,11 +1,11 @@
-// Module ID: 18387
-// Function ID: 18388
+// Module ID: 18446
+// Function ID: 18447
 // Name: useCampaignDismissibleContent
-// Dependencies: [32, 5, 19, 1234, 5231, 11018, 504, 9882, 2]
+// Dependencies: [32, 5, 19, 1234, 5231, 11016, 504, 9880, 2]
 // Exports: default
 
-// Module 18387 (useCampaignDismissibleContent)
-import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9882 */;
+// Module 18446 (useCampaignDismissibleContent)
+import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9880 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
@@ -352,7 +352,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
   if (null == arg0) {
     items2 = [];
   } else {
-    const tmpResult = tmp(9882);
+    const tmpResult = tmp(9880);
     const result = tmpResult.campaignDismissibleContents(arg1);
     items2 = result.map((content) => {
       let campaignPromotionDismissalStatus;

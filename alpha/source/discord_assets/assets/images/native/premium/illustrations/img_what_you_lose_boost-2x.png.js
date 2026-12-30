@@ -1,8 +1,8 @@
-// Module ID: 10539
-// Function ID: 10540
+// Module ID: 10537
+// Function ID: 10538
 // Dependencies: [2]
 
-// Module 10539
+// Module 10537
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/illustrations/img_what_you_lose_boost-2x.png.js");

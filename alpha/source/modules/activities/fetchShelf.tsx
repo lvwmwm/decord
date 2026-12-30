@@ -1,10 +1,10 @@
-// Module ID: 10160
-// Function ID: 10161
+// Module ID: 10158
+// Function ID: 10159
 // Name: fetchShelf
 // Dependencies: [5, 2174, 2151, 5249, 1071, 1258, 572, 5773, 1267, 2]
 // Exports: fetchShelf
 
-// Module 10160 (fetchShelf)
+// Module 10158 (fetchShelf)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;

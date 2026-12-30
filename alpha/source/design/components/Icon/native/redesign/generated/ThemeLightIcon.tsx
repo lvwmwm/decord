@@ -1,14 +1,14 @@
-// Module ID: 17915
-// Function ID: 17916
+// Module ID: 17974
+// Function ID: 17975
 // Name: ThemeLightIcon
-// Dependencies: [19, 21, 575, 6121, 17916, 2]
+// Dependencies: [19, 21, 575, 6121, 17975, 2]
 // Exports: ThemeLightIcon
 
-// Module 17915 (ThemeLightIcon)
+// Module 17974 (ThemeLightIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 17916 */;
+import AssetRegistry from "AssetRegistry" /* 17975 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 7967
-// Function ID: 7968
+// Module ID: 7969
+// Function ID: 7970
 // Name: getGuildIdForEmbeddedSurface
 // Dependencies: [5581, 2]
 // Exports: default
 
-// Module 7967 (getGuildIdForEmbeddedSurface)
+// Module 7969 (getGuildIdForEmbeddedSurface)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import size from "module_2" /* 2 */;
 

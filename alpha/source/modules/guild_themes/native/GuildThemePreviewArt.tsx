@@ -1,16 +1,16 @@
-// Module ID: 18928
-// Function ID: 18929
+// Module ID: 18983
+// Function ID: 18984
 // Name: GuildThemePreviewArt
-// Dependencies: [19, 17, 21, 5398, 575, 5540, 18929, 6215, 5953, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5540, 18984, 6215, 5953, 2]
 // Exports: default
 
-// Module 18928 (GuildThemePreviewArt)
+// Module 18983 (GuildThemePreviewArt)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import GuildThemePresets from "GuildThemePresets" /* 5540 */;
 import useThemeDefault from "useTheme" /* 6215 */;
-import GuildThemePreviewOverlayDefault from "GuildThemePreviewOverlay" /* 18929 */;
+import GuildThemePreviewOverlayDefault from "GuildThemePreviewOverlay" /* 18984 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

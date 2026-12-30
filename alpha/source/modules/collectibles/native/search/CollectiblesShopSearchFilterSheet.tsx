@@ -1,10 +1,10 @@
-// Module ID: 18577
-// Function ID: 18578
+// Module ID: 18632
+// Function ID: 18633
 // Name: CollectiblesShopSearchFilterSheet
-// Dependencies: [32, 19, 17, 1073, 21, 1114, 1075, 1076, 1077, 5398, 575, 18573, 18575, 7112, 7115, 7022, 6258, 5940, 5909, 1637, 5935, 5835, 5405, 2669, 7877, 7818, 7162, 5925, 7114, 2]
+// Dependencies: [32, 19, 17, 1073, 21, 1114, 1075, 1076, 1077, 5398, 575, 18628, 18630, 7112, 7115, 7022, 6258, 5940, 5909, 1637, 5935, 5835, 5405, 2669, 7877, 7818, 7162, 5925, 7114, 2]
 // Exports: default
 
-// Module 18577 (CollectiblesShopSearchFilterSheet)
+// Module 18632 (CollectiblesShopSearchFilterSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectibleSearchItemType from "CollectibleSearchItemType" /* 1075 */;
@@ -16,8 +16,8 @@ import shared from "shared" /* 5405 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import ButtonGroup2 from "ButtonGroup" /* 6258 */;
-import useFilterState2 from "useFilterState" /* 18573 */;
-import CollectiblesShopSearchFilterSheetUtils from "CollectiblesShopSearchFilterSheetUtils" /* 18575 */;
+import useFilterState2 from "useFilterState" /* 18628 */;
+import CollectiblesShopSearchFilterSheetUtils from "CollectiblesShopSearchFilterSheetUtils" /* 18630 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
@@ -86,7 +86,7 @@ function SortSection(analyticsContext) {
   dependencyMap = undefined;
   let POPULARITY;
   let tmp = analyticsContext;
-  obj = analyticsContext(18573);
+  obj = analyticsContext(18628);
   const filterState = obj.useFilterState();
   ({ sort, onSetSort } = filterState);
   const hasRelevanceFiltersResult = filterState.hasRelevanceFilters();

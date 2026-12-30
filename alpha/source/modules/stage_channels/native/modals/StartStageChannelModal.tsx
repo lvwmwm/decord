@@ -1,10 +1,10 @@
-// Module ID: 15153
-// Function ID: 15154
+// Module ID: 15226
+// Function ID: 15227
 // Name: StartStageChannelModal
-// Dependencies: [5, 32, 19, 17, 5254, 6243, 1071, 5255, 21, 5398, 575, 5974, 7032, 1114, 1189, 7625, 9493, 6874, 504, 7893, 8423, 5926, 13121, 15154, 15155, 5935, 1259, 2027, 8186, 7896, 6079, 13757, 15156, 8209, 5940, 7791, 6869, 2]
+// Dependencies: [5, 32, 19, 17, 5254, 6243, 1071, 5255, 21, 5398, 575, 5974, 7032, 1114, 1189, 7625, 9491, 6874, 504, 7893, 8420, 5926, 13139, 15227, 15228, 5935, 1259, 2027, 8183, 7896, 6079, 13775, 15229, 8206, 5940, 7791, 6869, 2]
 // Exports: default
 
-// Module 15153 (StartStageChannelModal)
+// Module 15226 (StartStageChannelModal)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -18,8 +18,8 @@ import GuildIcon from "GuildIcon" /* 6874 */;
 import Pressables from "Pressables" /* 7032 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7625 */;
 import HotspotStore2 from "HotspotStore" /* 7893 */;
-import _mod8423 from "module_8423" /* 8423 */;
-import StageSparkleDefault from "StageSparkle" /* 9493 */;
+import _mod8420 from "module_8420" /* 8420 */;
+import StageSparkleDefault from "StageSparkle" /* 9491 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -108,9 +108,9 @@ class NotificationToggle {
     });
     const obj = { DEPRECATED_style: tmp.notificationToggle, label: tmp7(metroImportDefault, obj2), onPress: onToggle, trailing: gesture(native.Checkbox, { selected: sendStartNotification }) };
     obj2 = { style: tmp.label, children: items1 };
-    const FormRow = _mod8423.FormRow;
+    const FormRow = _mod8420.FormRow;
     const obj3 = { text: intl.string(intl9.t.BYJgew) };
-    const FormLabel = _mod8423.FormLabel;
+    const FormLabel = _mod8420.FormLabel;
     intl = intl9.intl;
     items1 = [gesture(FormLabel, obj3), ];
     let tmp6Result = null;

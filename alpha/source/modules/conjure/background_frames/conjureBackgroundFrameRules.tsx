@@ -1,20 +1,20 @@
-// Module ID: 12166
-// Function ID: 12167
+// Module ID: 12184
+// Function ID: 12185
 // Name: conjureBackgroundFrameRules
-// Dependencies: [5249, 5579, 1196, 12156, 12157, 5580, 12167, 12159, 5581, 8003, 2]
+// Dependencies: [5249, 5579, 1196, 12174, 12175, 5580, 12185, 12177, 5581, 8009, 2]
 // Exports: isBuilderPreviewFrame, shouldRunInBackgroundOnRelease
 
-// Module 12166 (conjureBackgroundFrameRules)
+// Module 12184 (conjureBackgroundFrameRules)
 import FramesConstants from "FramesConstants" /* 5580 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 8003 */;
-import validateConjureAppFrame from "validateConjureAppFrame" /* 12159 */;
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12167 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 8009 */;
+import validateConjureAppFrame from "validateConjureAppFrame" /* 12177 */;
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12185 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
-import VoiceChannelAppStore from "VoiceChannelAppStore" /* 12156 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12157 */;
+import VoiceChannelAppStore from "VoiceChannelAppStore" /* 12174 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12175 */;
 import size from "module_2" /* 2 */;
 
 const FrameIntent = FramesConstants.FrameIntent;
@@ -37,7 +37,7 @@ export function shouldRunInBackgroundOnRelease(frame) {
     let tmp11 = frame.surface.type === EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL;
     const tmp10 = require;
     if (tmp11) {
-      const tmp10Result = tmp10(8003);
+      const tmp10Result = tmp10(8009);
       tmp11 = !tmp10Result.isConjurePreviewSurface(frame.surface);
     }
     let isAppVisibleResult = !tmp11;

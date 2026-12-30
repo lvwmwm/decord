@@ -1,11 +1,11 @@
-// Module ID: 12588
-// Function ID: 12589
+// Module ID: 12606
+// Function ID: 12607
 // Name: MarkupReactLinkUtils
-// Dependencies: [8157, 7017, 2]
+// Dependencies: [8154, 7017, 2]
 // Exports: isLinkTrusted
 
-// Module 12588 (MarkupReactLinkUtils)
-import MaskedLinkUtils from "MaskedLinkUtils" /* 8157 */;
+// Module 12606 (MarkupReactLinkUtils)
+import MaskedLinkUtils from "MaskedLinkUtils" /* 8154 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup/MarkupReactLinkUtils.tsx");

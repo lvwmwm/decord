@@ -1,12 +1,12 @@
-// Module ID: 17492
-// Function ID: 17493
+// Module ID: 17553
+// Function ID: 17554
 // Name: useUserIsTeenAgeGroup
-// Dependencies: [8519, 504, 2]
+// Dependencies: [8516, 504, 2]
 // Exports: default
 
-// Module 17492 (useUserIsTeenAgeGroup)
+// Module 17553 (useUserIsTeenAgeGroup)
 import get_initialized from "get initialized" /* 504 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8519 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8516 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/hooks/useUserIsTeenAgeGroup.tsx");

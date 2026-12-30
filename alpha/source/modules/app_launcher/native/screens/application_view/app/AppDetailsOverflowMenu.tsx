@@ -1,10 +1,10 @@
-// Module ID: 13669
-// Function ID: 13670
+// Module ID: 13687
+// Function ID: 13688
 // Name: AppDetailsOverflowMenu
-// Dependencies: [19, 21, 11204, 13670, 1114, 12510, 5226, 7869, 6116, 11910, 10251, 8276, 8091, 2]
+// Dependencies: [19, 21, 11223, 13688, 1114, 12528, 5226, 7869, 6116, 11928, 10249, 8273, 8088, 2]
 // Exports: default
 
-// Module 13669 (AppDetailsOverflowMenu)
+// Module 13687 (AppDetailsOverflowMenu)
 import Fragment from "Fragment" /* 21 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
@@ -22,10 +22,10 @@ export default function AppDetailsOverflowMenu(application) {
   let intl2;
   application = application.application;
   const onAddAppMenuClick = application.onAddAppMenuClick;
-  let obj = application(11204);
+  let obj = application(11223);
   dependencyMap = obj.getInstallAppProps(application);
-  const tmp3 = onAddAppMenuClick(13670);
-  let obj2 = application(11204);
+  const tmp3 = onAddAppMenuClick(13688);
+  let obj2 = application(11223);
   const items = [];
   const tmp3Result = tmp3(obj2.getInstallableApplication(application)) && null != onAddAppMenuClick;
   if (tmp3Result) {
@@ -36,7 +36,7 @@ export default function AppDetailsOverflowMenu(application) {
           const obj = { installAppProps };
           return onAddAppMenuClick(obj);
         },
-      IconComponent: application(12510).CirclePlusIcon
+      IconComponent: application(12528).CirclePlusIcon
     };
     intl = tmp(1114).intl;
     push(obj3);
@@ -52,14 +52,14 @@ export default function AppDetailsOverflowMenu(application) {
           const obj2 = ToastUtils;
           obj2.presentIdCopied();
         },
-      IconComponent: application(11910).IdIcon
+      IconComponent: application(11928).IdIcon
     };
     intl2 = tmp(1114).intl;
     push2(obj4);
   }
   let tmp8 = null;
   if (0 !== items.length) {
-    tmp8 = jsx(tmp(10251).ContextMenu, {
+    tmp8 = jsx(tmp(10249).ContextMenu, {
       items,
       children(ref) {
           ref = ref.ref;

@@ -1,10 +1,10 @@
-// Module ID: 8184
-// Function ID: 8185
+// Module ID: 8181
+// Function ID: 8182
 // Name: useStateChannelIsLive
 // Dependencies: [5254, 504, 2]
 // Exports: default
 
-// Module 8184 (useStateChannelIsLive)
+// Module 8181 (useStateChannelIsLive)
 import StageInstanceStore from "StageInstanceStore" /* 5254 */;
 import size from "module_2" /* 2 */;
 

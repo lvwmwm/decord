@@ -1,10 +1,10 @@
-// Module ID: 20675
-// Function ID: 20676
+// Module ID: 20700
+// Function ID: 20701
 // Name: getTimeZone
 // Dependencies: [5355, 2]
 // Exports: default
 
-// Module 20675 (getTimeZone)
+// Module 20700 (getTimeZone)
 import DeviceUtils from "DeviceUtils" /* 5355 */;
 import size from "module_2" /* 2 */;
 

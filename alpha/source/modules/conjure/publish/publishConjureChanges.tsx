@@ -1,12 +1,12 @@
-// Module ID: 19602
-// Function ID: 19603
+// Module ID: 19645
+// Function ID: 19646
 // Name: publishConjureChanges
-// Dependencies: [5, 19603, 560, 7987, 11075, 19605, 19606, 19607, 1114, 4499, 2]
+// Dependencies: [5, 11155, 560, 7989, 11086, 19646, 11157, 19647, 1114, 4499, 2]
 // Exports: publishConjureChanges, useConjurePublishStarting
 
-// Module 19602 (publishConjureChanges)
+// Module 19645 (publishConjureChanges)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19603 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 11155 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -42,7 +42,7 @@ let obj = function _publishConjureChanges() {
       let c0;
       let c1;
       function allowBotPermissions(c0, c4) {
-        const f149578 = (arg0, arg1) => {
+        const f150007 = (arg0, arg1) => {
           const timeout = setTimeout(() => {
             const error = new Error("Timed out allowing bot permissions");
             return closure_0(error);
@@ -51,8 +51,8 @@ let obj = function _publishConjureChanges() {
         const items = [, ];
         obj = closure_1_0(closure_1_2[3]);
         items[0] = obj.approveConjureBotPermissions(c0, c4);
-        items[1] = new Promise(f149578);
-        new Promise(f149578);
+        items[1] = new Promise(f150007);
+        new Promise(f150007);
         const raceResult = race(items);
         return raceResult.finally(() => clearTimeout(closure_0));
       }

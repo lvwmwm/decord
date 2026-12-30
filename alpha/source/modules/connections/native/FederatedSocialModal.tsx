@@ -1,10 +1,10 @@
-// Module ID: 8155
-// Function ID: 8156
+// Module ID: 8152
+// Function ID: 8153
 // Name: FederatedSocialModal
-// Dependencies: [5, 32, 19, 21, 5398, 7644, 1114, 7858, 6114, 8156, 7791, 5926, 7135, 1189, 5940, 7051, 7535, 2]
+// Dependencies: [5, 32, 19, 21, 5398, 7644, 1114, 7858, 6114, 8153, 7791, 5926, 7135, 1189, 5940, 7051, 7535, 2]
 // Exports: default
 
-// Module 8155 (FederatedSocialModal)
+// Module 8152 (FederatedSocialModal)
 import PlatformsDefault from "Platforms" /* 7644 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

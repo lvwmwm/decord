@@ -1,17 +1,17 @@
-// Module ID: 20626
-// Function ID: 20627
+// Module ID: 20651
+// Function ID: 20652
 // Name: VoicePanelSoundboardButton
-// Dependencies: [32, 19, 5250, 21, 5398, 575, 12117, 20618, 19312, 19307, 504, 9114, 19313, 20627, 20619, 1114, 6877, 19309, 14042, 20628, 2]
+// Dependencies: [32, 19, 5250, 21, 5398, 575, 12135, 20643, 19367, 19362, 504, 9111, 19368, 20652, 20644, 1114, 6877, 19364, 14060, 20653, 2]
 // Exports: default
 
-// Module 20626 (VoicePanelSoundboardButton)
+// Module 20651 (VoicePanelSoundboardButton)
 import nativeDefault from "native" /* 575 */;
 import NativeViewDefault from "NativeView" /* 6877 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12117 */;
-import useSoundboardConfigDefault from "useSoundboardConfig" /* 19312 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20619 */;
-import useSoundboardCoachmarkDefault from "useSoundboardCoachmark" /* 20627 */;
-import SoundboardButtonCoachmarkDefault from "SoundboardButtonCoachmark" /* 20628 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12135 */;
+import useSoundboardConfigDefault from "useSoundboardConfig" /* 19367 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20644 */;
+import useSoundboardCoachmarkDefault from "useSoundboardCoachmark" /* 20652 */;
+import SoundboardButtonCoachmarkDefault from "SoundboardButtonCoachmark" /* 20653 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -47,28 +47,28 @@ export default function SoundboardButton(wrapperSpecs) {
   const props = wrapperSpecs.props;
   const channelId = react.useContext(VoicePanelStateContextDefault).channelId;
   const tmp3 = closure_9();
-  const obj2 = channelId(20618);
+  const obj2 = channelId(20643);
   const voicePanelButtonStyles = obj2.useVoicePanelButtonStyles(wrapperSpecs);
   const backgroundColor = voicePanelButtonStyles.iconBg.backgroundColor;
   const tmp6 = useSoundboardConfigDefault;
-  ({ disabled, visible, handlePress, disabledAccessibilityHint } = tmp6(channelId, channelId(19312).SoundboardButtonLocation.VOICE_PANEL_CONTROLS));
-  tmp6(channelId, channelId(19312).SoundboardButtonLocation.VOICE_PANEL_CONTROLS);
+  ({ disabled, visible, handlePress, disabledAccessibilityHint } = tmp6(channelId, channelId(19367).SoundboardButtonLocation.VOICE_PANEL_CONTROLS));
+  tmp6(channelId, channelId(19367).SoundboardButtonLocation.VOICE_PANEL_CONTROLS);
   const obj = react;
   if (disabled) {
     color = tmp(575).colors.ICON_MUTED;
   } else {
     color = voicePanelButtonStyles.iconFill.color;
   }
-  const tmp4Result = channelId(19307);
+  const tmp4Result = channelId(19362);
   const tmp8 = tmp4Result.useShowSoundboardNewSoundsDotMobile(channelId, "VoicePanelSoundboardButton") && !disabled;
   const items = [ChannelStore];
   const tmp4Result4 = channelId(504);
   const stateFromStores = tmp4Result4.useStateFromStores(items, () => ChannelStore.getChannel(channelId));
-  const tmp4Result5 = channelId(9114);
+  const tmp4Result5 = channelId(9111);
   const derivedStateFromSharedValue = tmp4Result5.useDerivedStateFromSharedValue(wrapperSpecs, (hidden) => !hidden.hidden);
   let tmp12 = visible;
-  const useSoundboardMobileNUXConfig = channelId(19313).useSoundboardMobileNUXConfig;
-  channelId(19313);
+  const useSoundboardMobileNUXConfig = channelId(19368).useSoundboardMobileNUXConfig;
+  channelId(19368);
   if (visible) {
     tmp12 = derivedStateFromSharedValue;
   }
@@ -91,9 +91,9 @@ export default function SoundboardButton(wrapperSpecs) {
     const tmp20 = closure_8;
     const tmpResult2 = NativeViewDefault;
     if (tmp8) {
-      SoundboardIcon = tmp4(19309).SoundboardNewIcon;
+      SoundboardIcon = tmp4(19364).SoundboardNewIcon;
     } else {
-      SoundboardIcon = tmp4(14042).SoundboardIcon;
+      SoundboardIcon = tmp4(14060).SoundboardIcon;
     }
     const obj6 = { children: items3 };
     obj7 = { color };

@@ -1,14 +1,14 @@
-// Module ID: 19551
-// Function ID: 19552
+// Module ID: 19596
+// Function ID: 19597
 // Name: useConjureExternalAppCopy
-// Dependencies: [19, 8000, 504, 1114, 4499, 2]
+// Dependencies: [19, 8005, 504, 1114, 4499, 2]
 // Exports: default
 
-// Module 19551 (useConjureExternalAppCopy)
+// Module 19596 (useConjureExternalAppCopy)
 import intl3 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import react from "react" /* 19 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

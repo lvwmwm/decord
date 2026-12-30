@@ -1,23 +1,23 @@
-// Module ID: 17826
-// Function ID: 17827
+// Module ID: 17885
+// Function ID: 17886
 // Name: QuestDockInsetHeaderBody
-// Dependencies: [19, 17, 6272, 12154, 21, 575, 5398, 15071, 15070, 12197, 17802, 17827, 1637, 17782, 17779, 5926, 5940, 1189, 2]
+// Dependencies: [19, 17, 6272, 12172, 21, 575, 5398, 15091, 15090, 12215, 17861, 17886, 1637, 17841, 17838, 5926, 5940, 1189, 2]
 // Exports: QuestDockBodyQuestRewardTile, QuestDockBodyRewardTile
 
-// Module 17826 (QuestDockInsetHeaderBody)
+// Module 17885 (QuestDockInsetHeaderBody)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import QuestConstants from "QuestConstants" /* 6272 */;
-import QuestDockHooks from "QuestDockHooks" /* 12197 */;
-import QuestRewardTileDefault from "QuestRewardTile" /* 15070 */;
-import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 15071 */;
-import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 17779 */;
-import PremiumRewardGradientDefault from "PremiumRewardGradient" /* 17782 */;
-import reactDefault from "react" /* 17802 */;
-import MobileQuestBarStandardCtaExperiment2 from "MobileQuestBarStandardCtaExperiment" /* 17827 */;
+import QuestDockHooks from "QuestDockHooks" /* 12215 */;
+import QuestRewardTileDefault from "QuestRewardTile" /* 15090 */;
+import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 15091 */;
+import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 17838 */;
+import PremiumRewardGradientDefault from "PremiumRewardGradient" /* 17841 */;
+import reactDefault from "react" /* 17861 */;
+import MobileQuestBarStandardCtaExperiment2 from "MobileQuestBarStandardCtaExperiment" /* 17886 */;
 import react from "react" /* 19 */;
-import QuestDockConstants from "QuestDockConstants" /* 12154 */;
+import QuestDockConstants from "QuestDockConstants" /* 12172 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

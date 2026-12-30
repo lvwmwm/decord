@@ -1,14 +1,14 @@
-// Module ID: 18615
-// Function ID: 18616
+// Module ID: 18670
+// Function ID: 18671
 // Name: ManageSponsoredContentSetting
-// Dependencies: [8661, 1071, 12393, 1114, 2404, 18616, 2]
+// Dependencies: [8658, 1071, 12411, 1114, 2404, 18671, 2]
 
-// Module 18615 (ManageSponsoredContentSetting)
+// Module 18670 (ManageSponsoredContentSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef2404 from "module_2404" /* 2404 */;
-import SettingsConstants from "SettingsConstants" /* 8661 */;
-import SettingBuilders from "SettingBuilders" /* 12393 */;
+import SettingsConstants from "SettingsConstants" /* 8658 */;
+import SettingBuilders from "SettingBuilders" /* 12411 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

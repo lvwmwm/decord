@@ -1,10 +1,10 @@
-// Module ID: 16068
-// Function ID: 16069
+// Module ID: 16132
+// Function ID: 16133
 // Name: ScreenShareDtxAvSyncExperiment
 // Dependencies: [1456, 2]
 // Exports: getScreenShareDtxAvSyncConfig
 
-// Module 16068 (ScreenShareDtxAvSyncExperiment)
+// Module 16132 (ScreenShareDtxAvSyncExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

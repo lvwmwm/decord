@@ -1,16 +1,17 @@
-// Module ID: 19649
-// Function ID: 19650
+// Module ID: 19687
+// Function ID: 19688
 // Name: ConjureEditorOpenChannelPill
-// Dependencies: [19, 17, 21, 5398, 575, 1114, 4499, 15222, 9283, 5926, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 9280, 1114, 4499, 15292, 5926, 2]
 // Exports: default
 
-// Module 19649 (ConjureEditorOpenChannelPill)
+// Module 19687 (ConjureEditorOpenChannelPill)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15222 */;
+import ArrowAngleRightUpIcon from "ArrowAngleRightUpIcon" /* 9280 */;
+import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15292 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -33,37 +34,43 @@ let closure_6 = createStyles(obj);
 const result = size.fileFinishedImporting("modules/conjure/builder/native/ConjureEditorOpenChannelPill.tsx");
 
 export default function ConjureEditorOpenChannelPill(inline) {
-  let ArrowAngleRightUpIcon;
+  let IconComponent;
   let items1;
+  let label;
   let obj3;
   let flag = inline.inline;
   const onPress = inline.onPress;
   if (flag === undefined) {
     flag = false;
   }
-  const tmp = closure_6();
-  const intl = intl2.intl;
-  const stringResult = intl.string(_modDef4499.BNaTA3);
-  const items = [tmp.pill, ];
+  ({ label, IconComponent } = inline);
+  if (IconComponent === undefined) {
+    IconComponent = ArrowAngleRightUpIcon.ArrowAngleRightUpIcon;
+  }
+  const tmp3 = closure_6();
+  if (label == null) {
+    const intl = intl2.intl;
+    label = intl.string(_modDef4499.BNaTA3);
+  }
+  const items = [tmp3.pill, ];
   let pillInline = flag;
-  const tmp6 = hasOwnProperty;
-  const tmp7 = AnimatedPressableOpacityDefault;
+  const tmp10 = AnimatedPressableOpacityDefault;
+  const tmp7 = hasOwnProperty;
   if (flag) {
-    pillInline = tmp.pillInline;
+    pillInline = tmp3.pillInline;
   }
-  const obj = { style: items, onPress, accessibilityRole: "button", accessibilityLabel: stringResult, children: items1 };
+  const obj = { style: items, onPress, accessibilityRole: "button", accessibilityLabel: label, children: items1 };
   items[1] = pillInline;
-  const obj2 = { importantForAccessibility: "no-hide-descendants", accessibilityElementsHidden: true, children: React3(ArrowAngleRightUpIcon, obj3) };
+  const obj2 = { importantForAccessibility: "no-hide-descendants", accessibilityElementsHidden: true, children: React3(IconComponent, obj3) };
   obj3 = { size: "xs", color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT };
-  ArrowAngleRightUpIcon = tmp2(9283).ArrowAngleRightUpIcon;
-  items1 = [React3(View, obj2), React3(Text_Text.Text, { variant: "body-sm/semibold", color: "text-default", lineClamp: 1, maxFontSizeMultiplier: 2, children: stringResult })];
-  const tmp6Result = tmp6(tmp7, obj);
-  let tmp8Result = tmp6Result;
-  const tmp8 = React3;
-  const tmp9 = View;
+  items1 = [React3(View, obj2), React3(Text_Text.Text, { variant: "body-sm/semibold", color: "text-default", lineClamp: 1, maxFontSizeMultiplier: 2, children: label })];
+  const tmp7Result = tmp7(tmp10, obj);
+  let tmp11Result = tmp7Result;
+  const tmp11 = React3;
+  const tmp12 = View;
   if (!flag) {
-    const obj4 = { style: tmp.row, children: tmp6Result };
-    tmp8Result = tmp8(tmp9, obj4);
+    const obj4 = { style: tmp3.row, children: tmp7Result };
+    tmp11Result = tmp11(tmp12, obj4);
   }
-  return tmp8Result;
+  return tmp11Result;
 };

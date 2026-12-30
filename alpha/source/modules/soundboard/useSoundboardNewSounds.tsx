@@ -1,13 +1,13 @@
-// Module ID: 19308
-// Function ID: 19309
+// Module ID: 19363
+// Function ID: 19364
 // Name: useSoundboardNewSounds
-// Dependencies: [32, 19, 1234, 5262, 1392, 5594, 5245, 11, 5234, 504, 7932, 2]
+// Dependencies: [32, 19, 1234, 5262, 1392, 5594, 5245, 11, 5234, 504, 7934, 2]
 // Exports: default, useGuildHasNewSounds
 
-// Module 19308 (useSoundboardNewSounds)
+// Module 19363 (useSoundboardNewSounds)
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7932 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7934 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;

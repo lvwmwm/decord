@@ -1,26 +1,26 @@
-// Module ID: 18008
-// Function ID: 18009
+// Module ID: 18067
+// Function ID: 18068
 // Name: DisplayNameStylesEditPreview
-// Dependencies: [19, 17, 5399, 8902, 21, 5398, 575, 8910, 2118, 504, 9082, 9074, 1114, 3491, 10668, 18009, 15303, 10136, 10669, 5223, 1189, 9085, 10670, 10671, 5926, 2]
+// Dependencies: [19, 17, 5399, 8899, 21, 5398, 575, 8907, 2118, 504, 9079, 9071, 1114, 3491, 10666, 18068, 15379, 10134, 10667, 5223, 1189, 9082, 10668, 10669, 5926, 2]
 // Exports: default
 
-// Module 18008 (DisplayNameStylesEditPreview)
+// Module 18067 (DisplayNameStylesEditPreview)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import DateUtils from "DateUtils" /* 5223 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 9082 */;
-import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 9085 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 10136 */;
-import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 10669 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10670 */;
-import types from "types" /* 10671 */;
-import useMaxDisplayNameLineHeight from "useMaxDisplayNameLineHeight" /* 15303 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 9079 */;
+import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 9082 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 10134 */;
+import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 10667 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10668 */;
+import types from "types" /* 10669 */;
+import useMaxDisplayNameLineHeight from "useMaxDisplayNameLineHeight" /* 15379 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8902 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

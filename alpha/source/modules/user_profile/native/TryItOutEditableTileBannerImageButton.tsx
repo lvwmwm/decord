@@ -1,16 +1,16 @@
-// Module ID: 17190
-// Function ID: 17191
+// Module ID: 17251
+// Function ID: 17252
 // Name: TryItOutEditableTileBannerImageButton
-// Dependencies: [19, 8902, 8029, 21, 9001, 504, 9085, 9082, 17128, 17118, 2]
+// Dependencies: [19, 8899, 8041, 21, 8998, 504, 9082, 9079, 17189, 17179, 2]
 // Exports: default
 
-// Module 17190 (TryItOutEditableTileBannerImageButton)
+// Module 17251 (TryItOutEditableTileBannerImageButton)
 import Fragment from "Fragment" /* 21 */;
-import useDisplayProfileDefault from "useDisplayProfile" /* 9001 */;
-import EditableTileBannerImageButtonDefault from "EditableTileBannerImageButton" /* 17128 */;
+import useDisplayProfileDefault from "useDisplayProfile" /* 8998 */;
+import EditableTileBannerImageButtonDefault from "EditableTileBannerImageButton" /* 17189 */;
 import react from "react" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8902 */;
-import UserProfileStore from "UserProfileStore" /* 8029 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
+import UserProfileStore from "UserProfileStore" /* 8041 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -43,12 +43,12 @@ export default function TryItOutEditableTileBannerImageButton(user) {
   }, items1);
   ({ tryItOutBanner, tryItOutAvatar, tryItOutThemeColors, pendingAccentColor, currentProfileBanner } = stateFromStoresObject);
   const obj2 = { user, displayProfile: tmp, pendingAvatarSrc: obj3.getPendingAvatarSrc(obj4), pendingAccentColor, pendingThemeColors: tryItOutThemeColors };
-  const useUserProfileBannerColor = user(9085).useUserProfileBannerColor;
-  user(9085);
-  obj3 = user(9082);
+  const useUserProfileBannerColor = user(9082).useUserProfileBannerColor;
+  user(9082);
+  obj3 = user(9079);
   obj4 = { userId: user.id, image: tryItOutAvatar };
   const userProfileBannerColor = useUserProfileBannerColor(obj2);
   EditableTileBannerImageButtonDefault;
-  const obj6 = user(17118);
+  const obj6 = user(17179);
   return <tmp5 displayProfile={tmp} bannerChange={tryItOutBanner} bannerColor={userProfileBannerColor} accessibilityValue={obj6.getBannerAccessibleValue(tryItOutBanner, currentProfileBanner)} onPress={onPress} />;
 };

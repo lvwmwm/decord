@@ -1,10 +1,10 @@
-// Module ID: 16424
-// Function ID: 16425
+// Module ID: 16487
+// Function ID: 16488
 // Name: AvailableWidgetFooter
-// Dependencies: [19, 17, 5399, 5329, 5311, 7888, 21, 5398, 575, 504, 8648, 5926, 5978, 1114, 4499, 5599, 6122, 1419, 9207, 5835, 5940, 9768, 2]
+// Dependencies: [19, 17, 5399, 5329, 5311, 7888, 21, 5398, 575, 504, 8645, 5926, 5978, 1114, 4499, 5599, 6122, 1419, 9204, 5835, 5940, 9766, 2]
 // Exports: ServerWidgetAttribution, default
 
-// Module 16424 (AvailableWidgetFooter)
+// Module 16487 (AvailableWidgetFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -14,8 +14,8 @@ import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import Constants from "Constants" /* 7888 */;
-import transitionToGuild from "transitionToGuild" /* 9207 */;
-import PlusSmallIcon from "PlusSmallIcon" /* 9768 */;
+import transitionToGuild from "transitionToGuild" /* 9204 */;
+import PlusSmallIcon from "PlusSmallIcon" /* 9766 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
@@ -63,13 +63,13 @@ function CreatorLine(creator) {
   }
   dependencyMap = tmp4(tmp5);
   let colorStrings;
-  const useProcessColorStringsArray = tmp(8648).useProcessColorStringsArray;
-  const tmpResult = tmp(8648);
+  const useProcessColorStringsArray = tmp(8645).useProcessColorStringsArray;
+  const tmpResult = tmp(8645);
   if (member != null) {
     colorStrings = member.colorStrings;
   }
   processColorStringsArray = useProcessColorStringsArray(colorStrings);
-  const tmpResult3 = tmp(8648);
+  const tmpResult3 = tmp(8645);
   roleStyle = tmpResult3.useIsRoleStyleAndRoleColorsEligibleForERC(guildId, creator.id, stateFromStores, processColorStringsArray);
   const obj2 = {
     variant: "body-sm/normal",

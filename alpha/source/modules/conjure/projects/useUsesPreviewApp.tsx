@@ -1,10 +1,10 @@
-// Module ID: 11279
-// Function ID: 11280
+// Module ID: 11297
+// Function ID: 11298
 // Name: useUsesPreviewApp
 // Dependencies: [5552, 504, 5553, 2]
 // Exports: default
 
-// Module 11279 (useUsesPreviewApp)
+// Module 11297 (useUsesPreviewApp)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import size from "module_2" /* 2 */;

@@ -1,14 +1,15 @@
-// Module ID: 19601
-// Function ID: 19602
+// Module ID: 19644
+// Function ID: 19645
 // Name: useConjureStartPublish
-// Dependencies: [5, 19, 5552, 8000, 11075, 19602, 11050, 12931, 8028, 19609, 2]
+// Dependencies: [5, 19, 8061, 5552, 8005, 11086, 19645, 11057, 12949, 8040, 19649, 2]
 // Exports: default
 
-// Module 19601 (useConjureStartPublish)
+// Module 19644 (useConjureStartPublish)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
+import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8061 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -89,20 +90,21 @@ function startConjurePublish() {
   return obj(...arguments);
 }
 obj = function _startConjurePublish() {
+  let copy;
   obj = _asyncToGenerator(async (arg0, value, arg2) => {
     let closure_0;
     let closure_1;
     let closure_2;
-    let obj10;
-    let obj5;
+    let obj11;
+    let obj6;
     function reviewBlocked(id, busy) {
       let approvalPendingResult = true === busy.busy;
       if (!approvalPendingResult) {
-        obj = closure_1_0(closure_1_1[4]);
+        obj = closure_1_0(closure_1_1[5]);
         approvalPendingResult = obj.approvalPending(id);
       }
       if (!approvalPendingResult) {
-        const obj2 = closure_1_0(closure_1_1[4]);
+        const obj2 = closure_1_0(closure_1_1[5]);
         approvalPendingResult = obj2.isConjureProjectPublishing(id);
       }
       return approvalPendingResult;
@@ -139,40 +141,46 @@ obj = function _startConjurePublish() {
             let closure_5 = tmp3;
             let closure_4 = tmp;
             obj4 = undefined;
-            const obj11 = require("publishConjureChanges");
-            if (!obj11.isConjurePublishStarting(projectId)) {
+            const obj12 = require("publishConjureChanges");
+            if (!obj12.isConjurePublishStarting(projectId)) {
               obj4 = { projectId, publishOptions, entryPoint };
               if (reviewBlocked(projectId, publishOptions)) {
                 publishNow(projectId, entryPoint, publishOptions);
               } else {
-                project = project.getProject(tmp35);
-                publishStatus = publishStatus.getPublishStatus(tmp35);
+                const obj5 = project;
+                project = project.getProject(tmp42);
+                publishStatus = publishStatus.getPublishStatus(tmp42);
                 if (null != project) {
                   if (null != publishStatus) {
                     if (true !== publishStatus.safetyHold) {
                       if ("nothing_built" !== publishStatus.publishState) {
-                        const obj12 = require("ConjurePublishTypes");
-                        if (obj12.isConjureLive(publishStatus.publishState)) {
+                        const obj13 = require("ConjurePublishTypes");
+                        if (obj13.isConjureLive(publishStatus.publishState)) {
                           const conjurePlacesViewsAsFirstPublish = require("conjurePublishReview").conjurePlacesViewsAsFirstPublish;
                           const install_scope = project.install_scope;
-                          const tmp14 = require("conjurePublishReview");
+                          const tmp13 = require("conjurePublishReview");
                           const guild_id = project.guild_id;
                           let c3 = guild_id;
                           const readConjureBotInGuild = require("conjureAppInServer").readConjureBotInGuild;
-                          const tmp17 = require("conjureAppInServer");
+                          const tmp16 = require("conjureAppInServer");
                           if (guild_id == null) {
                             c3 = null;
                           }
                           if (!conjurePlacesViewsAsFirstPublish(install_scope, publishStatus, readConjureBotInGuild(project, c3))) {
-                            c6 = 1;
-                            c7 = 1;
-                            const obj6 = { value: obj5.openConjurePublishChanges(obj4), done: false };
-                            obj5 = require("openConjurePublishReview");
-                            return obj6;
+                            const tmp20 = require("conjurePublishReview");
+                            const conjureNeedsAutoCoverReview = tmp20.conjureNeedsAutoCoverReview;
+                            const integrationStatus = obj5.getIntegrationStatus(tmp42);
+                            if (!conjureNeedsAutoCoverReview(project, publishStatus, integrationStatus, null != copy.getCopy(projectId))) {
+                              c6 = 1;
+                              c7 = 1;
+                              const obj7 = { value: obj6.openConjurePublishChanges(obj4), done: false };
+                              obj6 = require("openConjurePublishReview");
+                              return obj7;
+                            }
                           }
                         }
-                        const obj7 = require("openConjurePublishReview");
-                        const result = obj7.openConjurePublishReview(obj4);
+                        const obj8 = require("openConjurePublishReview");
+                        const result = obj8.openConjurePublishReview(obj4);
                       }
                     }
                   }
@@ -187,14 +195,14 @@ obj = function _startConjurePublish() {
             throw value;
           } else if (arg0 === 2) {
             c7 = 3;
-            const obj8 = { value, done: true };
-            return obj8;
+            const obj9 = { value, done: true };
+            return obj9;
           } else if ("not_listed" === value) {
             c6 = 2;
             c7 = 1;
-            const obj9 = { value: obj10.publishConjureChanges(obj4), done: false };
-            obj10 = closure_133_0(closure_133_1[5]);
-            return obj9;
+            const obj10 = { value: obj11.publishConjureChanges(obj4), done: false };
+            obj11 = closure_133_0(closure_133_1[6]);
+            return obj10;
           }
         } else if (arg0 === 1) {
           c7 = 3;
@@ -206,9 +214,9 @@ obj = function _startConjurePublish() {
         }
         c7 = 3;
         return { value: "JSON", done: null };
-      } catch (tmp26) {
+      } catch (tmp33) {
         c7 = 3;
-        throw tmp26;
+        throw tmp33;
       }
     }
   });

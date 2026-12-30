@@ -1,10 +1,10 @@
-// Module ID: 9097
-// Function ID: 9098
+// Module ID: 9094
+// Function ID: 9095
 // Name: UserProfileAnalyticsUtils
-// Dependencies: [9098, 7775, 8819, 5987, 5311, 5787, 5340, 1392, 8029, 8982, 1071, 1082, 1419, 5788, 9001, 1259, 5786, 9104, 2]
+// Dependencies: [9095, 7775, 8816, 5987, 5311, 5787, 5340, 1392, 8041, 8979, 1071, 1082, 1419, 5788, 8998, 1259, 5786, 9101, 2]
 // Exports: getActivityType, getTrackUserRelationshipProperties, getUserStatus, maybeTrackUserProfileUiViewed, trackDmProfileToggled, trackUserProfileActivityAction, trackUserProfileActivityJoined, trackUserProfileBadgeAction, trackUserProfileEditAction, trackUserProfileEditSaved, trackUserProfileWishlistAction
 
-// Module 9097 (UserProfileAnalyticsUtils)
+// Module 9094 (UserProfileAnalyticsUtils)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -12,17 +12,17 @@ import AvatarUtils from "AvatarUtils" /* 1419 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
 import ActivityTypes from "ActivityTypes" /* 5788 */;
 import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7775 */;
-import Constants3 from "Constants" /* 8982 */;
-import useDisplayProfile from "useDisplayProfile" /* 9001 */;
-import UserProfilePerformanceAnalyticsExperiment from "UserProfilePerformanceAnalyticsExperiment" /* 9104 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9098 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8819 */;
+import Constants3 from "Constants" /* 8979 */;
+import useDisplayProfile from "useDisplayProfile" /* 8998 */;
+import UserProfilePerformanceAnalyticsExperiment from "UserProfilePerformanceAnalyticsExperiment" /* 9101 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8816 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import PresenceStore from "PresenceStore" /* 5787 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import UserProfileStore from "UserProfileStore" /* 8029 */;
+import UserProfileStore from "UserProfileStore" /* 8041 */;
 import size from "module_2" /* 2 */;
 
 const AuthorizedAppsStore = AuthorizedAppsStore2;

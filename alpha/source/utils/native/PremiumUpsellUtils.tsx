@@ -1,10 +1,10 @@
-// Module ID: 10194
-// Function ID: 10195
+// Module ID: 10192
+// Function ID: 10193
 // Name: PremiumUpsellUtils
-// Dependencies: [19, 1392, 1071, 1394, 21, 6772, 10195, 6085, 2183, 2117, 10196, 1114, 3071, 10197, 10198, 10226, 10227, 10228, 10229, 5834, 10298, 2128, 6219, 10328, 5992, 1259, 5835, 10452, 2]
+// Dependencies: [19, 1392, 1071, 1394, 21, 6772, 10193, 6085, 2183, 2117, 10194, 1114, 3071, 10195, 10196, 10224, 10225, 10226, 10227, 5834, 10296, 2128, 6219, 10326, 5992, 1259, 5835, 10450, 2]
 // Exports: getUpsellItems, usePremiumUpsellConfig
 
-// Module 10194 (PremiumUpsellUtils)
+// Module 10192 (PremiumUpsellUtils)
 import Fragment from "Fragment" /* 21 */;
 import intl18 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -16,15 +16,15 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835
 import ChatInputUtils from "ChatInputUtils" /* 5992 */;
 import FileSizeUtils from "FileSizeUtils" /* 6085 */;
 import UploadLimits from "UploadLimits" /* 6772 */;
-import PremiumFeatureUtils from "PremiumFeatureUtils" /* 10195 */;
-import EclairExperiment from "EclairExperiment" /* 10196 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10197 */;
-import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 10198 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10226 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 10227 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 10228 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10328 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10452 */;
+import PremiumFeatureUtils from "PremiumFeatureUtils" /* 10193 */;
+import EclairExperiment from "EclairExperiment" /* 10194 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10195 */;
+import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 10196 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10224 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 10225 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 10226 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10326 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10450 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
@@ -265,7 +265,7 @@ let obj = {
           importer() {
                 let imageSource;
                 let largestFileSize;
-                const promise = asyncRequire(10298, dependencyMap.paths);
+                const promise = asyncRequire(10296, dependencyMap.paths);
                 return promise.then((result) => {
                   let closure_0 = result.default;
                   return (arg0) => {

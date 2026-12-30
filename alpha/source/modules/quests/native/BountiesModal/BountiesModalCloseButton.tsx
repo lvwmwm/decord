@@ -1,10 +1,10 @@
-// Module ID: 17657
-// Function ID: 17658
+// Module ID: 17716
+// Function ID: 17717
 // Name: BountiesModalCloseButton
 // Dependencies: [19, 21, 5398, 575, 7032, 1114, 7107, 2]
 // Exports: default
 
-// Module 17657 (BountiesModalCloseButton)
+// Module 17716 (BountiesModalCloseButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;

@@ -1,9 +1,9 @@
-// Module ID: 14334
-// Function ID: 14335
+// Module ID: 14352
+// Function ID: 14353
 // Name: ForumChannelEmptyState
-// Dependencies: [19, 17, 21, 5398, 5405, 1637, 6122, 14335, 14336, 5926, 1114, 2]
+// Dependencies: [19, 17, 21, 5398, 5405, 1637, 6122, 14353, 14354, 5926, 1114, 2]
 
-// Module 14334 (ForumChannelEmptyState)
+// Module 14352 (ForumChannelEmptyState)
 import react_native from "react-native" /* 17 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import shared from "shared" /* 5405 */;
@@ -41,9 +41,9 @@ const memoResult = react.memo(function ForumChannelEmptyState(topViewHeight) {
   const tmp6 = hasOwnProperty;
   const tmp7 = View;
   if (obj3.isThemeLight(theme)) {
-    tmp4Result = tmp4(14335);
+    tmp4Result = tmp4(14353);
   } else {
-    tmp4Result = tmp4(14336);
+    tmp4Result = tmp4(14354);
   }
   items1 = [, , ];
   const obj4 = { source: tmp4Result, style: tmp.image };

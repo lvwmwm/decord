@@ -1,27 +1,27 @@
-// Module ID: 20724
-// Function ID: 20725
+// Module ID: 20749
+// Function ID: 20750
 // Name: background_sync/BackgroundSync
-// Dependencies: [32, 5, 5253, 5250, 5577, 2127, 9960, 1071, 6325, 6284, 5262, 3, 1088, 510, 11514, 1383, 572, 1245, 1259, 5277, 1289, 5278, 11, 12, 10014, 10017, 10015, 18239, 9958, 1258, 9968, 2]
+// Dependencies: [32, 5, 5253, 5250, 5577, 2127, 9958, 1071, 6325, 6284, 5262, 3, 1088, 510, 11532, 1383, 572, 1245, 1259, 5277, 1289, 5278, 11, 12, 10012, 10015, 10013, 18298, 9956, 1258, 9966, 2]
 // Exports: backgroundSync
 
-// Module 20724 (background_sync/BackgroundSync)
+// Module 20749 (background_sync/BackgroundSync)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import Storage4 from "Storage" /* 510 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5277 */;
-import modules_Messages from "modules/Messages" /* 9958 */;
-import GuildVersionsDefault from "GuildVersions" /* 10014 */;
-import KvCacheVersionDefault from "KvCacheVersion" /* 10015 */;
-import NonGuildVersionsDefault from "NonGuildVersions" /* 10017 */;
+import modules_Messages from "modules/Messages" /* 9956 */;
+import GuildVersionsDefault from "GuildVersions" /* 10012 */;
+import KvCacheVersionDefault from "KvCacheVersion" /* 10013 */;
+import NonGuildVersionsDefault from "NonGuildVersions" /* 10015 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import "ChannelStore";
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
-import FileSystemStore from "FileSystemStore" /* 9960 */;
+import FileSystemStore from "FileSystemStore" /* 9958 */;
 import Constants from "Constants" /* 1071 */;
 import StickersStore from "StickersStore" /* 6325 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

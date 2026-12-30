@@ -1,15 +1,15 @@
-// Module ID: 19777
-// Function ID: 19778
+// Module ID: 19810
+// Function ID: 19811
 // Name: DogIllocon
-// Dependencies: [19, 21, 19778, 19779, 19780, 7123, 6122, 2]
+// Dependencies: [19, 21, 19811, 19812, 19813, 7123, 6122, 2]
 
-// Module 19777 (DogIllocon)
+// Module 19810 (DogIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import react_native from "react-native" /* 7123 */;
-import _modDef19778 from "module_19778" /* 19778 */;
-import _modDef19779 from "module_19779" /* 19779 */;
-import _modDef19780 from "module_19780" /* 19780 */;
+import _modDef19811 from "module_19811" /* 19811 */;
+import _modDef19812 from "module_19812" /* 19812 */;
+import _modDef19813 from "module_19813" /* 19813 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -38,13 +38,13 @@ class DogIllocon {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19778 };
+let obj2 = { uri: _modDef19811 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef19779 };
-({ uri: _modDef19779 });
-obj[3] = { uri: _modDef19780 };
+obj[2] = { uri: _modDef19812 };
+({ uri: _modDef19812 });
+obj[3] = { uri: _modDef19813 };
 DogIllocon.asset = { kind: "illocon", width: 64, height: 64 };
-({ uri: _modDef19780 });
+({ uri: _modDef19813 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/DogIllocon.native.tsx");
 

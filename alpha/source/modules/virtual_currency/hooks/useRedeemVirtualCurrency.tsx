@@ -1,10 +1,10 @@
-// Module ID: 9758
-// Function ID: 9759
+// Module ID: 9756
+// Function ID: 9757
 // Name: useRedeemVirtualCurrency
-// Dependencies: [5, 32, 19, 9759, 6202, 9756, 1114, 2]
+// Dependencies: [5, 32, 19, 9757, 6202, 9754, 1114, 2]
 // Exports: useRedeemVirtualCurrency
 
-// Module 9758 (useRedeemVirtualCurrency)
+// Module 9756 (useRedeemVirtualCurrency)
 import intl3 from "intl" /* 1114 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
@@ -101,7 +101,7 @@ export function useRedeemVirtualCurrency(arg0) {
               c7 = 1;
               v3 = 1;
               obj6 = { skuId, loadId };
-              const obj7 = { value: tmp58(obj4), done: false };
+              const obj7 = { value: tmp52(obj4), done: false };
               return obj7;
             }
           } else {
@@ -128,12 +128,12 @@ export function useRedeemVirtualCurrency(arg0) {
             } else if (2 === c7) {
               v0 = 0;
               v3(false);
-              throw tmp58;
+              throw tmp52;
             } else {
               if (3 === c7) {
                 v0 = 1;
                 const obj10 = { skuId, loadId, orderId: closure_3.order.id };
-                v0(tmp58, obj10);
+                v0(tmp52, obj10);
               } else if (arg0 === 1) {
                 v3 = 3;
                 throw value;
@@ -166,11 +166,11 @@ export function useRedeemVirtualCurrency(arg0) {
             v3 = 3;
             return { value: "JSON", done: null };
           }
-        } catch (tmp58) {
+        } catch (tmp52) {
           if (0 === v0) {
             v3 = 3;
-            throw tmp58;
-          } else if (1 === tmp60) {
+            throw tmp52;
+          } else if (1 === tmp54) {
             c7 = 2;
           } else {
             c7 = 3;

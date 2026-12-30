@@ -1,10 +1,10 @@
-// Module ID: 17055
-// Function ID: 17056
+// Module ID: 17118
+// Function ID: 17119
 // Name: AccessibilityPreferencesContextProvider
 // Dependencies: [19, 5399, 21, 504, 5412, 2]
 // Exports: default
 
-// Module 17055 (AccessibilityPreferencesContextProvider)
+// Module 17118 (AccessibilityPreferencesContextProvider)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;

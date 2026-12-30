@@ -1,9 +1,9 @@
-// Module ID: 16268
-// Function ID: 16269
+// Module ID: 16331
+// Function ID: 16332
 // Name: UserProfileActionSheet
-// Dependencies: [32, 19, 17, 5250, 5311, 1392, 8902, 7888, 1071, 7820, 21, 5398, 1637, 16269, 16270, 7162, 1662, 504, 9001, 7835, 7862, 8912, 5226, 9096, 10163, 9079, 16276, 16277, 14459, 9045, 9050, 9030, 9075, 16278, 1503, 7109, 9044, 6215, 5917, 575, 16267, 16279, 8039, 5300, 8998, 1259, 5544, 5547, 16280, 5835, 1509, 5978, 7819, 1189, 11994, 1114, 5431, 16281, 16282, 8444, 16283, 16286, 16387, 9023, 7824, 16506, 1198, 2]
+// Dependencies: [32, 19, 17, 5250, 5311, 1392, 8899, 7888, 1071, 7820, 21, 5398, 1637, 16332, 16333, 7162, 1662, 504, 8998, 7835, 7862, 8909, 5226, 9093, 10161, 9076, 16339, 16340, 14477, 9042, 9047, 9027, 9072, 16341, 1503, 7109, 9041, 6215, 5917, 575, 16330, 16342, 8051, 5300, 8995, 1259, 5544, 5547, 16343, 5835, 1509, 5978, 7819, 1189, 12012, 1114, 5431, 16344, 16345, 8441, 16346, 16349, 16450, 9020, 7824, 16569, 1198, 2]
 
-// Module 16268 (UserProfileActionSheet)
+// Module 16331 (UserProfileActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1662 from "module_1662" /* 1662 */;
@@ -13,21 +13,21 @@ import BottomSheetModal from "BottomSheetModal" /* 7162 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7820 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import Constants2 from "Constants" /* 7888 */;
-import UserActionCreators from "UserActionCreators" /* 8039 */;
-import openUserSettings from "openUserSettings" /* 8444 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8998 */;
-import scaleProfileFrameDefault from "scaleProfileFrame" /* 9044 */;
-import ProfileFrameDefault from "ProfileFrame" /* 9045 */;
-import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 9050 */;
-import useConjureBotApplicationDefault from "useConjureBotApplication" /* 16269 */;
-import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 16279 */;
+import UserActionCreators from "UserActionCreators" /* 8051 */;
+import openUserSettings from "openUserSettings" /* 8441 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
+import scaleProfileFrameDefault from "scaleProfileFrame" /* 9041 */;
+import ProfileFrameDefault from "ProfileFrame" /* 9042 */;
+import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 9047 */;
+import useConjureBotApplicationDefault from "useConjureBotApplication" /* 16332 */;
+import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 16342 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import UserStore from "UserStore" /* 1392 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8902 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -44,7 +44,7 @@ let hasOwnProperty;
 let map1;
 let metroRequire;
 let tmp;
-const ConjureBotProfileFooterDefault = tmp(16270);
+const ConjureBotProfileFooterDefault = tmp(16333);
 function BotProfileFooter(arg0) {
   let guildId;
   let tmp5Result;

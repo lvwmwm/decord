@@ -1,13 +1,13 @@
-// Module ID: 15210
-// Function ID: 15211
+// Module ID: 15281
+// Function ID: 15282
 // Name: PrivateChannelHeader
-// Dependencies: [19, 17, 5250, 5787, 5340, 1392, 1071, 21, 1189, 5398, 575, 504, 15205, 6023, 1114, 10830, 15211, 15212, 12326, 5599, 15214, 2]
+// Dependencies: [19, 17, 5250, 5787, 5340, 1392, 1071, 21, 1189, 5398, 575, 504, 15276, 6023, 1114, 10828, 15282, 15283, 12344, 5599, 15285, 2]
 
-// Module 15210 (PrivateChannelHeader)
+// Module 15281 (PrivateChannelHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import ChannelHeader from "ChannelHeader" /* 15205 */;
+import ChannelHeader from "ChannelHeader" /* 15276 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PresenceStore from "PresenceStore" /* 5787 */;

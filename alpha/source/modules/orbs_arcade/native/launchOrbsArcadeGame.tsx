@@ -1,21 +1,21 @@
-// Module ID: 17714
-// Function ID: 17715
+// Module ID: 17773
+// Function ID: 17774
 // Name: launchOrbsArcadeGame
-// Dependencies: [5, 2174, 5579, 17687, 1071, 5580, 1114, 6117, 17693, 6080, 5835, 7836, 12230, 17688, 8027, 10110, 5544, 572, 2]
+// Dependencies: [5, 2174, 5579, 17746, 1071, 5580, 1114, 6117, 17752, 6080, 5835, 7836, 12248, 17747, 8039, 10108, 5544, 572, 2]
 // Exports: default
 
-// Module 17714 (launchOrbsArcadeGame)
+// Module 17773 (launchOrbsArcadeGame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7836 */;
-import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17693 */;
+import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17752 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import FramesStore from "FramesStore" /* 5579 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17687 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17746 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
 import size from "module_2" /* 2 */;
 

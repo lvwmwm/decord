@@ -1,7 +1,7 @@
 // Module ID: 7903
 // Function ID: 7904
 // Name: safeTransitionTo
-// Dependencies: [5, 5262, 1071, 5971, 7904, 1100, 7905, 5834, 1114, 11507, 3201, 14276, 6185, 2]
+// Dependencies: [5, 5262, 1071, 5971, 7904, 1100, 7905, 5834, 1114, 11525, 3201, 14294, 6185, 2]
 // Exports: safeTransitionToForDirectNavigation
 
 // Module 7903 (safeTransitionTo)

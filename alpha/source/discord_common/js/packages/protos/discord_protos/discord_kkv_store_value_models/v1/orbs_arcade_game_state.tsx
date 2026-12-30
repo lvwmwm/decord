@@ -1,9 +1,9 @@
-// Module ID: 17690
-// Function ID: 17691
+// Module ID: 17749
+// Function ID: 17750
 // Name: orbs_arcade_game_state
 // Dependencies: [32, 1199, 1228, 1229, 2]
 
-// Module 17690 (orbs_arcade_game_state)
+// Module 17749 (orbs_arcade_game_state)
 import _mod1199 from "module_1199" /* 1199 */;
 import timestamp from "timestamp" /* 1228 */;
 import wrappers from "wrappers" /* 1229 */;

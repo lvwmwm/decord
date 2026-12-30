@@ -1,9 +1,9 @@
-// Module ID: 9289
-// Function ID: 9290
+// Module ID: 9286
+// Function ID: 9287
 // Name: GuildReadStateStore
-// Dependencies: [9290, 9292, 6330, 5332, 5253, 5268, 502, 5250, 5262, 1070, 5330, 5577, 5302, 6266, 1392, 1071, 5256, 6267, 9295, 11, 6096, 5270, 12, 5338, 2]
+// Dependencies: [9287, 9289, 6330, 5332, 5253, 5268, 502, 5250, 5262, 1070, 5330, 5577, 5302, 6266, 1392, 1071, 5256, 6267, 9292, 11, 6096, 5270, 12, 5338, 2]
 
-// Module 9289 (GuildReadStateStore)
+// Module 9286 (GuildReadStateStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,9 +12,9 @@ import GuildRecord from "GuildRecord" /* 5268 */;
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5270 */;
 import ThreadActionUtils from "ThreadActionUtils" /* 5338 */;
 import NSFWContentGate from "NSFWContentGate" /* 6096 */;
-import isOptInEnabled from "isOptInEnabled" /* 9295 */;
-import RecentMentionsStore from "RecentMentionsStore" /* 9290 */;
-import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9292 */;
+import isOptInEnabled from "isOptInEnabled" /* 9292 */;
+import RecentMentionsStore from "RecentMentionsStore" /* 9287 */;
+import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9289 */;
 import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6330 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
@@ -38,7 +38,7 @@ let c9;
 let closure_21;
 let closure_22;
 let metroImportAll;
-const f98758 = (item) => {
+const f98886 = (item) => {
   let tmp;
   let tmp2;
   [tmp, tmp2] = item;
@@ -133,7 +133,7 @@ function isCountableChannel(channel, mentionCount) {
 }
 function updateNotificationCenterMentions(mentionCounts, mentionCounts2) {
   let c1;
-  const f98759 = (item) => {
+  const f98887 = (item) => {
     const _ackMessageId = notifCenterReadState1._ackMessageId;
     const lastMessageIdResult = ReadStateStore.lastMessageId(item);
     const obj = c1(notifCenterReadState[19]);
@@ -153,7 +153,7 @@ function updateNotificationCenterMentions(mentionCounts, mentionCounts2) {
     if (null != notifCenterReadState) {
       const obj2 = require("SnowflakeUtils");
       const keys = obj2.keys(mentionCounts.mentionCounts);
-      const item = keys.forEach(f98759);
+      const item = keys.forEach(f98887);
     }
     closure_0 = mentionCounts2;
     let closure_1 = 0;
@@ -167,7 +167,7 @@ function updateNotificationCenterMentions(mentionCounts, mentionCounts2) {
     if (!tmp14) {
       const obj3 = require("SnowflakeUtils");
       const keys1 = obj3.keys(mentionCounts2.mentionCounts);
-      const item1 = keys1.forEach(f98759);
+      const item1 = keys1.forEach(f98887);
     }
     let num2;
     const _Math = Math;
@@ -184,7 +184,7 @@ function updateNotificationCenterMentions(mentionCounts, mentionCounts2) {
 function aggregateGuildState(guild_id, unreadByType, unread) {
   let closure_0 = unreadByType;
   const entries = Object.entries(unreadByType.unreadByType);
-  unreadByType.unread = entries.some(f98758);
+  unreadByType.unread = entries.some(f98886);
   unreadByType.lowImportanceMentionCount = 0;
   unreadByType.highImportanceMentionCount = 0;
   const arr = SnowflakeUtilsDefault;
@@ -410,7 +410,7 @@ function recountGuild(guildId, arg1) {
     if (tmp2 == null) {
       tmp7 = tmp3;
     }
-    const obj = { unread: entries.some(f98758), unreadByType: {}, unreadChannelId: null, lowImportanceMentionCount: 0, highImportanceMentionCount: 0, mentionCounts: {}, ncMentionCount: 0, sentinel: num };
+    const obj = { unread: entries.some(f98886), unreadByType: {}, unreadChannelId: null, lowImportanceMentionCount: 0, highImportanceMentionCount: 0, mentionCounts: {}, ncMentionCount: 0, sentinel: num };
     num = undefined;
     if (tmp5[tmp7] != null) {
       num = tmp8.sentinel;

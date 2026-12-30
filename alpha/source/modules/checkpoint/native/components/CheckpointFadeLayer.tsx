@@ -1,10 +1,10 @@
-// Module ID: 13239
-// Function ID: 13240
+// Module ID: 13257
+// Function ID: 13258
 // Name: CheckpointFadeLayer
-// Dependencies: [32, 19, 5399, 21, 1662, 504, 6067, 7511, 13240, 5952, 2]
+// Dependencies: [32, 19, 5399, 21, 1662, 504, 6067, 7511, 13258, 5952, 2]
 // Exports: default
 
-// Module 13239 (CheckpointFadeLayer)
+// Module 13257 (CheckpointFadeLayer)
 import Fragment from "Fragment" /* 21 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import timing_timing from "timing/timing" /* 5952 */;
@@ -102,7 +102,7 @@ export default function CheckpointFadeLayer(visible) {
     }
   });
   closure_14 = num.useCallback(() => closure_12(true), []);
-  context = num.useContext(enter(13240));
+  context = num.useContext(enter(13258));
   const tmp15 = keepMounted(num.useState(null), 2);
   first2 = tmp15[0];
   closure_17 = tmp15[1];
@@ -282,7 +282,7 @@ export default function CheckpointFadeLayer(visible) {
       str2 = "auto";
     }
     obj4 = { value: callback, children: currentWhen };
-    Provider = tmp13(13240).Provider;
+    Provider = tmp13(13258).Provider;
     if (visible) {
       currentWhen = children;
     }

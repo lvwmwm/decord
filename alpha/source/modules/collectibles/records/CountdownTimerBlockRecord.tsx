@@ -1,10 +1,10 @@
-// Module ID: 8557
-// Function ID: 8558
+// Module ID: 8554
+// Function ID: 8555
 // Name: CountdownTimerBlockRecord
-// Dependencies: [8555, 2]
+// Dependencies: [8552, 2]
 
-// Module 8557 (CountdownTimerBlockRecord)
-import ShopBlockType from "ShopBlockType" /* 8555 */;
+// Module 8554 (CountdownTimerBlockRecord)
+import ShopBlockType from "ShopBlockType" /* 8552 */;
 import size from "module_2" /* 2 */;
 
 class CountdownTimerBlockRecord {

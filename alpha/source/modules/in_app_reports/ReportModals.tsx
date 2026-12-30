@@ -1,17 +1,17 @@
-// Module ID: 8495
-// Function ID: 8496
+// Module ID: 8492
+// Function ID: 8493
 // Name: ReportModals
-// Dependencies: [5, 5254, 5341, 1411, 8496, 1071, 8497, 8498, 8501, 5271, 5786, 2]
+// Dependencies: [5, 5254, 5341, 1411, 8493, 1071, 8494, 8495, 8498, 5271, 5786, 2]
 // Exports: showReportModalForApp, showReportModalForFirstDM, showReportModalForGuild, showReportModalForGuildDirectoryEntry, showReportModalForGuildScheduledEvent, showReportModalForInappropriateConversationSafetyAlert, showReportModalForMessage, showReportModalForStageChannel, showReportModalForUser, showReportModalForVoiceCall, showReportModalForWidget, showReportToModMessageModal, showStaffTestReportModalForGuild, showStaffTestReportModalForMessage, showStaffTestReportModalForUser, showUnauthenticatedReportModalForGuild, showUnauthenticatedReportModalForMessage, showUnauthenticatedReportModalForTida, showUnauthenticatedReportModalForUser, submitHamReportForFirstDM, submitReportForInappropriateConversationSafetyAlert
 
-// Module 8495 (ReportModals)
+// Module 8492 (ReportModals)
 import Constants from "Constants" /* 1071 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
-import VoiceCallReportStore2 from "VoiceCallReportStore" /* 8496 */;
-import MenuTypes from "MenuTypes" /* 8497 */;
-import showReportModal2 from "showReportModal" /* 8498 */;
-import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8501 */;
+import VoiceCallReportStore2 from "VoiceCallReportStore" /* 8493 */;
+import MenuTypes from "MenuTypes" /* 8494 */;
+import showReportModal2 from "showReportModal" /* 8495 */;
+import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8498 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import StageInstanceStore from "StageInstanceStore" /* 5254 */;
 import MessageRecord from "MessageRecord" /* 5341 */;
@@ -247,20 +247,20 @@ export function showStaffTestReportModalForGuild(guild_id, arg1, onSubmit) {
 export function showReportModalForVoiceCall(id, location) {
   const tmp = closure_8(id.id);
   if (null == VoiceCallReportStore.getReportId(tmp)) {
-    obj = { channel_id: null, guild_id: null, media_session_id: tmp };
-    ({ id: obj.channel_id, guild_id: obj.guild_id } = id);
+    const obj2 = { channel_id: null, guild_id: null, media_session_id: tmp };
+    ({ id: obj4.channel_id, guild_id: obj4.guild_id } = id);
     const VOICE_CALL = MenuTypes.ReportNames.VOICE_CALL;
-    const obj2 = { report_type: VOICE_CALL, location };
+    const obj3 = { report_type: VOICE_CALL, location };
     const trackWithMetadata = AppAnalyticsUtilsDefault.trackWithMetadata;
     const IAR_MODAL_OPEN = AnalyticEvents.IAR_MODAL_OPEN;
     AppAnalyticsUtilsDefault;
-    const merged = Object.assign(obj);
-    trackWithMetadata(IAR_MODAL_OPEN, obj2);
+    const merged = Object.assign(obj2);
+    trackWithMetadata(IAR_MODAL_OPEN, obj3);
   }
-  const obj3 = showReportModal2;
-  const obj4 = { name: MenuTypes.ReportNames.VOICE_CALL, record: id, location };
-  const obj5 = { isEligibleForFeedback: false, location };
-  obj3.showReportModal(obj4, {}, obj5);
+  obj = showReportModal2;
+  const obj5 = { name: MenuTypes.ReportNames.VOICE_CALL, record: id, location };
+  const obj9 = { isEligibleForFeedback: false, location };
+  obj.showReportModal(obj5, {}, obj9);
 }
 export function showReportModalForStageChannel(channel, onSubmit) {
   const stageInstanceByChannel = StageInstanceStore.getStageInstanceByChannel(channel.id);
@@ -393,7 +393,7 @@ export function showUnauthenticatedReportModalForMessage(emailToken, onClose) {
   const IAR_MODAL_OPEN = AnalyticEvents.IAR_MODAL_OPEN;
   obj = { report_type: MESSAGE, location: "isArray" };
   AppAnalyticsUtilsDefault;
-  const merged = Object.assign({ message_id: "getCurrentUser", channel_id: "fileBytes" });
+  const merged = Object.assign({ message_id: "channelId", channel_id: "guildId" });
   trackWithMetadata(IAR_MODAL_OPEN, obj);
   const obj2 = showReportModal2;
   const obj3 = { name: MenuTypes.UnauthenticatedReportNames.MESSAGE, record: tmp };

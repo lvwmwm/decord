@@ -7,7 +7,7 @@
 // Module 64 (sizesDiffer)
 let size;
 
-let closure_0 = { width: "getCurrentUser", height: "fileBytes" };
+let closure_0 = { width: "channelId", height: "guildId" };
 
 export default function sizesDiffer(arg0, arg1) {
   size = arg0 || closure_0;

@@ -1,9 +1,9 @@
-// Module ID: 17254
-// Function ID: 17255
+// Module ID: 17315
+// Function ID: 17316
 // Name: UserSettingSearchStore
 // Dependencies: [5996, 2]
 
-// Module 17254 (UserSettingSearchStore)
+// Module 17315 (UserSettingSearchStore)
 import ZustandStore from "ZustandStore" /* 5996 */;
 import size from "module_2" /* 2 */;
 

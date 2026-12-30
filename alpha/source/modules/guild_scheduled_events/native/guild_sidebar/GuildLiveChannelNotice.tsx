@@ -1,10 +1,10 @@
-// Module ID: 18952
-// Function ID: 18953
+// Module ID: 19007
+// Function ID: 19008
 // Name: GuildLiveChannelNotice
-// Dependencies: [19, 17, 6246, 5254, 5987, 5330, 5596, 5255, 1082, 21, 575, 1189, 6890, 11417, 7016, 5964, 1383, 5945, 5398, 5926, 14044, 11407, 6069, 2027, 9326, 8180, 6215, 9303, 5940, 5405, 6023, 504, 1114, 6921, 9475, 9357, 9380, 9480, 6256, 6250, 6245, 9340, 6988, 18951, 10881, 7025, 2]
+// Dependencies: [19, 17, 6246, 5254, 5987, 5330, 5596, 5255, 1082, 21, 575, 1189, 6890, 11435, 7016, 5964, 1383, 5945, 5398, 5926, 14062, 11425, 6069, 2027, 9324, 8177, 6215, 9300, 5940, 5405, 6023, 504, 1114, 6921, 9473, 9355, 9378, 9478, 6256, 6250, 6245, 9338, 6988, 19006, 10879, 7025, 2]
 // Exports: getScaledLiveChannelNoticeHeight
 
-// Module 18952 (GuildLiveChannelNotice)
+// Module 19007 (GuildLiveChannelNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
@@ -17,12 +17,12 @@ import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5964 */;
 import useChannelNameDefault from "useChannelName" /* 6023 */;
 import StageChannelParticipants from "StageChannelParticipants" /* 6250 */;
 import MarkupRulesUtils from "MarkupRulesUtils" /* 7016 */;
-import EntityUtils from "EntityUtils" /* 9357 */;
-import LocationIcon from "LocationIcon" /* 9380 */;
-import CalendarIcon from "CalendarIcon" /* 9475 */;
-import guild_scheduled_events_GuildScheduledEventModalActionCreators from "guild_scheduled_events/GuildScheduledEventModalActionCreators" /* 9480 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10881 */;
-import MarkupInlineChannelMentionRules from "MarkupInlineChannelMentionRules" /* 11417 */;
+import EntityUtils from "EntityUtils" /* 9355 */;
+import LocationIcon from "LocationIcon" /* 9378 */;
+import CalendarIcon from "CalendarIcon" /* 9473 */;
+import guild_scheduled_events_GuildScheduledEventModalActionCreators from "guild_scheduled_events/GuildScheduledEventModalActionCreators" /* 9478 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10879 */;
+import MarkupInlineChannelMentionRules from "MarkupInlineChannelMentionRules" /* 11435 */;
 import react from "react" /* 19 */;
 import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6246 */;
 import StageInstanceStore from "StageInstanceStore" /* 5254 */;
@@ -123,8 +123,8 @@ function UserSummaryRow(arg0) {
       items2 = [, ];
       ({ badge: arr3[0], audienceBadge: arr3[1] } = tmp);
       let obj4 = { size: "custom", style: obj5.makeSizeStyle(14) };
-      const HeadphonesIcon = max(14044).HeadphonesIcon;
-      obj5 = max(11407);
+      const HeadphonesIcon = max(14062).HeadphonesIcon;
+      obj5 = max(11425);
       items3 = [tmp8(HeadphonesIcon, obj4), ];
       let obj6 = { variant: "body-xs/semibold", style: { marginLeft: 4 }, maxFontSizeMultiplier: 1, children: audienceCount };
       items3[1] = closure_13(max(5926).Text, obj6);
@@ -162,7 +162,7 @@ function JoinChannelButton(label) {
   const tmp = closure_29();
   const tmp2 = isChannelContentGated(6215)();
   isChannelContentGated = undefined;
-  const tmp3 = isChannelContentGated(9303)();
+  const tmp3 = isChannelContentGated(9300)();
   const obj = channel(6069);
   isChannelContentGated = obj.useIsChannelContentGated(channel);
   const items = [channel, isChannelContentGated];
@@ -214,7 +214,7 @@ function GuildVoiceEventNotice(channel) {
   const obj2 = channel(504);
   const stateFromStores = obj2.useStateFromStores(items1, () => PermissionStore.can(Permissions.CONNECT, channel));
   const items2 = [ApplicationStreamingStore];
-  const obj4 = { heading: intl.string(channel(1114).t["X2K3/4"]), topic: guildEvent.name, location: tmp2, LocationIcon: obj5.getChannelIconComponent(channel), LiveIcon: channel(9475).CalendarIcon, voiceUsers: closure_13(UserSummaryRow, obj6), joinButton: tmp7Result };
+  const obj4 = { heading: intl.string(channel(1114).t["X2K3/4"]), topic: guildEvent.name, location: tmp2, LocationIcon: obj5.getChannelIconComponent(channel), LiveIcon: channel(9473).CalendarIcon, voiceUsers: closure_13(UserSummaryRow, obj6), joinButton: tmp7Result };
   const obj3 = channel(504);
   const stateFromStores1 = obj3.useStateFromStores(items2, () => ApplicationStreamingStore.getAllApplicationStreamsForChannel(channel.id).length > 0);
   intl = channel(1114).intl;
@@ -285,7 +285,7 @@ function GuildLiveStageNotice(channel) {
   const stateFromStores1 = obj3.useStateFromStores(items2, () => PermissionStore.can(Permissions.CONNECT, channel));
   const obj4 = channel(6245);
   const stageHasStream = obj4.useStageHasStream(channel.id);
-  const obj5 = channel(9340);
+  const obj5 = channel(9338);
   const guildActiveEvent = obj5.useGuildActiveEvent(channel.guild_id);
   const obj6 = { heading: intl.string(channel(1114).t["X2K3/4"]), location: tmp2, LocationIcon: channelIconComponent, LiveIcon: StageIcon, topic: stageInstance.topic, voiceUsers: closure_13(UserSummaryRow, obj7), joinButton: tmp9Result };
   intl = channel(1114).intl;
@@ -296,7 +296,7 @@ function GuildLiveStageNotice(channel) {
     channelIconComponent = tmp3Result.getChannelIconComponent(channel);
   }
   if (null != guildActiveEvent) {
-    StageIcon = tmp3(9475).CalendarIcon;
+    StageIcon = tmp3(9473).CalendarIcon;
   } else {
     StageIcon = tmp3(6988).StageIcon;
   }
@@ -448,9 +448,9 @@ const memoResult = react.memo(function GuildLiveChannelNotice(guild) {
   const style = guild.style;
   const tmp2 = activeEventOrStageInstanceChannel;
   const tmp = closure_29();
-  let obj = activeEventOrStageInstanceChannel(18951);
+  let obj = activeEventOrStageInstanceChannel(19006);
   activeEventOrStageInstanceChannel = obj.useActiveEventOrStageInstanceChannel(guild.id);
-  let obj2 = activeEventOrStageInstanceChannel(9340);
+  let obj2 = activeEventOrStageInstanceChannel(9338);
   const guildActiveEvent = obj2.useGuildActiveEvent(guild.id);
   let obj3 = activeEventOrStageInstanceChannel(504);
   const items = [StageInstanceStore];

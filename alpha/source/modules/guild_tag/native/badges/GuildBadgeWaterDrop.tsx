@@ -1,12 +1,12 @@
-// Module ID: 15908
-// Function ID: 15909
+// Module ID: 15985
+// Function ID: 15986
 // Name: GuildBadgeWaterDrop
-// Dependencies: [19, 21, 15906, 8279, 2]
+// Dependencies: [19, 21, 15983, 8276, 2]
 // Exports: GuildBadgeWaterDrop
 
-// Module 15908 (GuildBadgeWaterDrop)
-import inlineStyles from "inlineStyles" /* 8279 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15906 */;
+// Module 15985 (GuildBadgeWaterDrop)
+import inlineStyles from "inlineStyles" /* 8276 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15983 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 8441
-// Function ID: 8442
+// Module ID: 8438
+// Function ID: 8439
 // Name: useLegacyTextMigrationHighlight
 // Dependencies: [5929, 5398, 575, 504, 2]
 // Exports: useLegacyTextMigrationHighlight
 
-// Module 8441 (useLegacyTextMigrationHighlight)
+// Module 8438 (useLegacyTextMigrationHighlight)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import DevSettingsStore from "DevSettingsStore" /* 5929 */;

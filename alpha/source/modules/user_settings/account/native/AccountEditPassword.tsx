@@ -1,12 +1,12 @@
-// Module ID: 17316
-// Function ID: 17317
+// Module ID: 17377
+// Function ID: 17378
 // Name: AccountEditPassword
-// Dependencies: [19, 17, 21, 5398, 575, 17317, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 17378, 2]
 
-// Module 17316 (AccountEditPassword)
+// Module 17377 (AccountEditPassword)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import UserSettingsAccountEditPasswordDefault from "UserSettingsAccountEditPassword" /* 17317 */;
+import UserSettingsAccountEditPasswordDefault from "UserSettingsAccountEditPassword" /* 17378 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import createStyles_mod from "createStyles" /* 5398 */;

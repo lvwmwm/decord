@@ -1,16 +1,16 @@
-// Module ID: 20575
-// Function ID: 20576
+// Module ID: 20600
+// Function ID: 20601
 // Name: useVoiceChannelGames
-// Dependencies: [19, 502, 5787, 7974, 1392, 504, 9574, 9575, 7002, 2]
+// Dependencies: [19, 502, 5787, 7976, 1392, 504, 9572, 9573, 7002, 2]
 // Exports: default
 
-// Module 20575 (useVoiceChannelGames)
+// Module 20600 (useVoiceChannelGames)
 import useGameProfileObscured from "useGameProfileObscured" /* 7002 */;
-import isPlayingGameActivityDefault from "isPlayingGameActivity" /* 9574 */;
+import isPlayingGameActivityDefault from "isPlayingGameActivity" /* 9572 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import PresenceStore from "PresenceStore" /* 5787 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7974 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7976 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 

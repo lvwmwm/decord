@@ -1,9 +1,9 @@
-// Module ID: 11905
-// Function ID: 11906
+// Module ID: 11923
+// Function ID: 11924
 // Name: HorizontalAutocomplete
-// Dependencies: [19, 17, 5399, 5305, 5262, 5340, 1392, 1071, 21, 5398, 6011, 575, 1662, 5935, 5952, 504, 1189, 5926, 5599, 7868, 7886, 8877, 6921, 6023, 6122, 2]
+// Dependencies: [19, 17, 5399, 5305, 5262, 5340, 1392, 1071, 21, 5398, 6011, 575, 1662, 5935, 5952, 504, 1189, 5926, 5599, 7868, 7886, 8874, 6921, 6023, 6122, 2]
 
-// Module 11905 (HorizontalAutocomplete)
+// Module 11923 (HorizontalAutocomplete)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
@@ -14,7 +14,7 @@ import timing_timing from "timing/timing" /* 5952 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import RoleIconUtils from "RoleIconUtils" /* 7868 */;
 import RoleIconDefault from "RoleIcon" /* 7886 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8877 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8874 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;

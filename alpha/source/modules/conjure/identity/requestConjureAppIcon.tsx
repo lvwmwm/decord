@@ -1,13 +1,13 @@
-// Module ID: 19616
-// Function ID: 19617
+// Module ID: 19656
+// Function ID: 19657
 // Name: requestConjureAppIcon
-// Dependencies: [8040, 1114, 4499, 2]
+// Dependencies: [8052, 1114, 4499, 2]
 // Exports: default
 
-// Module 19616 (requestConjureAppIcon)
+// Module 19656 (requestConjureAppIcon)
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8040 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8052 */;
 import size from "module_2" /* 2 */;
 
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;

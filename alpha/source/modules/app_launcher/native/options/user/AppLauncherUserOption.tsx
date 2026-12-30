@@ -1,18 +1,18 @@
-// Module ID: 13727
-// Function ID: 13728
+// Module ID: 13745
+// Function ID: 13746
 // Name: AppLauncherUserOption
-// Dependencies: [32, 19, 5399, 21, 5398, 575, 504, 13719, 2027, 5835, 13728, 2128, 13728, 1189, 13722, 10885, 13725, 5926, 2]
+// Dependencies: [32, 19, 5399, 21, 5398, 575, 504, 13737, 2027, 5835, 13746, 2128, 13746, 1189, 13740, 10883, 13743, 5926, 2]
 // Exports: default
 
-// Module 13727 (AppLauncherUserOption)
+// Module 13745 (AppLauncherUserOption)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import AppLauncherSelectOptionFormRowDefault from "AppLauncherSelectOptionFormRow" /* 13719 */;
-import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13722 */;
-import AppLauncherUserListActionSheet from "AppLauncherUserListActionSheet" /* 13728 */;
+import AppLauncherSelectOptionFormRowDefault from "AppLauncherSelectOptionFormRow" /* 13737 */;
+import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13740 */;
+import AppLauncherUserListActionSheet from "AppLauncherUserListActionSheet" /* 13746 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -87,7 +87,7 @@ export default function AppLauncherUserOption(option) {
         },
         onActionSheetDismiss: _slicedToArray
       };
-      const tmp5 = asyncRequire(13728, dependencyMap.paths);
+      const tmp5 = asyncRequire(13746, dependencyMap.paths);
       openLazy(tmp5, AppLauncherUserListActionSheet.APP_LAUNCHER_USER_LIST_ACTION_SHEET_KEY, obj2);
     },
     leading: tmp9Result,
@@ -105,13 +105,13 @@ export default function AppLauncherUserOption(option) {
     const Avatar = tmp2(1189).Avatar;
     tmp9Result = tmp9(Avatar, obj3);
   } else {
-    const obj4 = { icon: jsx(option(10885).UserCircleIcon, { size: "sm", color: "interactive-text-default" }), wrapperStyle: tmp.iconWrapper };
+    const obj4 = { icon: jsx(option(10883).UserCircleIcon, { size: "sm", color: "interactive-text-default" }), wrapperStyle: tmp.iconWrapper };
     const tmp10Result = AppLauncherOptionIconDefault;
     tmp9Result = tmp9(tmp10Result, obj4);
   }
   if (null != tmp8) {
     const obj5 = { guildId: guild_id, user: tmp8 };
-    tmp9Result2 = tmp9(tmp10(13725), obj5);
+    tmp9Result2 = tmp9(tmp10(13743), obj5);
   } else {
     tmp9Result2 = null;
     if (null != tmp6) {

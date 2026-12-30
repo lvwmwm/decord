@@ -1,17 +1,17 @@
-// Module ID: 19435
-// Function ID: 19436
+// Module ID: 19490
+// Function ID: 19491
 // Name: ICYMIMessageRowPreview
-// Dependencies: [19, 1071, 21, 9202, 9309, 8593, 6794, 6215, 5398, 575, 5226, 8591, 10259, 8879, 1114, 2]
+// Dependencies: [19, 1071, 21, 9199, 9306, 8590, 6794, 6215, 5398, 575, 5226, 8588, 10257, 8876, 1114, 2]
 
-// Module 19435 (ICYMIMessageRowPreview)
+// Module 19490 (ICYMIMessageRowPreview)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import createStyles from "createStyles" /* 5398 */;
-import RowGeneratorDefault from "RowGenerator" /* 8591 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8879 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9309 */;
+import RowGeneratorDefault from "RowGenerator" /* 8588 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8876 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9306 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -65,7 +65,7 @@ function ICYMIMessageRowPreview(pointerEvents) {
     messageSizeCacheRef,
     maxHeight
   };
-  return setting2(messageOptions(10259), obj3);
+  return setting2(messageOptions(10257), obj3);
 }
 const MessageEmbedTypes = Constants.MessageEmbedTypes;
 const jsx = Fragment.jsx;
@@ -167,7 +167,7 @@ const memoResult2 = react.memo(function MessageRowPreview(message) {
   const tmp3 = merged(6794)(message);
   const merged1 = Object.assign(memo);
   const obj2 = { ignoreMentioned: true, renderReplies: false, renderThreadEmbeds: false, renderReactions: false, gifAutoPlay: true, animateEmoji: true, renderPolls: true, renderForumPostActions: false, renderAttachments: tmp3, renderEmbeds: tmp3, inlineEmbedMedia: tmp3 };
-  const merged2 = Object.assign(message(8593).DEFAULT_OPTIONS);
+  const merged2 = Object.assign(message(8590).DEFAULT_OPTIONS);
   const merged3 = Object.assign(messageOptions);
   return <ICYMIMessageRowPreview messageOptions={obj2} seeMoreLabel="..." />;
 });

@@ -1,10 +1,10 @@
-// Module ID: 12232
-// Function ID: 12233
+// Module ID: 12250
+// Function ID: 12251
 // Name: useSafeAreaBottomKeyboardInfoController
 // Dependencies: [19, 1634, 1383, 1649, 1650, 1506, 1651, 1662, 2026, 1715, 2]
 // Exports: default
 
-// Module 12232 (useSafeAreaBottomKeyboardInfoController)
+// Module 12250 (useSafeAreaBottomKeyboardInfoController)
 import KeyboardStateDebuggingDefault from "KeyboardStateDebugging" /* 2026 */;
 import react from "react" /* 19 */;
 import MetaQuestUtils_mod from "MetaQuestUtils" /* 1634 */;

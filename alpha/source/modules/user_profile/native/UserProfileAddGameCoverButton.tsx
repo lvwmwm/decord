@@ -1,14 +1,14 @@
-// Module ID: 15507
-// Function ID: 15508
+// Module ID: 15582
+// Function ID: 15583
 // Name: UserProfileAddGameCoverButton
-// Dependencies: [19, 21, 5398, 15458, 575, 7032, 15462, 1114, 10273, 2]
+// Dependencies: [19, 21, 5398, 15533, 575, 7032, 15537, 1114, 10271, 2]
 // Exports: default
 
-// Module 15507 (UserProfileAddGameCoverButton)
+// Module 15582 (UserProfileAddGameCoverButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15458 */;
-import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 15462 */;
+import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15533 */;
+import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 15537 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -29,7 +29,7 @@ export default function UserProfileAddGameCoverButton(ref) {
   const intl = ref(1114).intl;
   const items = [tmp.button, { width: coverWidth }];
   ({ size: "md", color: widgetType(575).colors.ICON_MUTED });
-  const PlusLargeIcon = ref(10273).PlusLargeIcon;
+  const PlusLargeIcon = ref(10271).PlusLargeIcon;
   return <PressableOpacity ref={ref} onPress={function onPress() {
     const obj = { widgetType, returnFocusRef: ref };
     return openUserProfileAddGameActionSheetDefault(obj);

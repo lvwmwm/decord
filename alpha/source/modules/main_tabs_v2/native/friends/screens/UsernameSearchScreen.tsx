@@ -1,10 +1,10 @@
-// Module ID: 20137
-// Function ID: 20138
+// Module ID: 20162
+// Function ID: 20163
 // Name: UsernameSearchScreen
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 1259, 7519, 5909, 9302, 1383, 6869, 10820, 15741, 1114, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 1259, 7519, 5909, 9299, 1383, 6869, 10818, 15818, 1114, 2]
 // Exports: default
 
-// Module 20137 (UsernameSearchScreen)
+// Module 20162 (UsernameSearchScreen)
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -73,7 +73,7 @@ export default function UsernameSearchScreen(navigation) {
       }
     }
   }), items);
-  let obj = navigation(9302);
+  let obj = navigation(9299);
   const clientThemesOverride = obj.useClientThemesOverride();
   let obj2 = navigation(1383);
   let prop = null;
@@ -91,12 +91,12 @@ export default function UsernameSearchScreen(navigation) {
   items1 = [tmp.content, clientThemesOverride];
   items2 = [, ];
   tmp3Result = ref(6869);
-  items2[0] = closure_8(ref(10820), { absolute: true });
+  items2[0] = closure_8(ref(10818), { absolute: true });
   const obj5 = { alwaysBounceVertical: false, keyboardShouldPersistTaps: "handled", contentContainerStyle: items3, children: closure_8(tmp3Result2, obj7) };
   items3 = [tmp.container, prop, { paddingBottom: insets.bottom + tmp3(575).space.PX_16 }];
   obj7 = { style: tmp.inputContainer, autoFocusInput: false, headerText: intl.string(navigation(1114).t.YEOwDM), headerTextStyle: tmp.headerText, ref };
   ({ paddingBottom: insets.bottom + ref(575).space.PX_16 });
-  tmp3Result2 = ref(15741);
+  tmp3Result2 = ref(15818);
   intl = tmp7(1114).intl;
   items2[1] = closure_8(closure_4, obj5);
   return closure_8(closure_5, obj3);

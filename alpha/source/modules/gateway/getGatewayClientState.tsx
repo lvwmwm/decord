@@ -1,14 +1,14 @@
-// Module ID: 16117
-// Function ID: 16118
+// Module ID: 16181
+// Function ID: 16182
 // Name: getGatewayClientState
-// Dependencies: [32, 5, 10010, 10014, 10017, 10015, 5570, 2]
+// Dependencies: [32, 5, 10008, 10012, 10015, 10013, 5570, 2]
 // Exports: default
 
-// Module 16117 (getGatewayClientState)
-import isCacheEnabled from "isCacheEnabled" /* 10010 */;
-import GuildVersionsDefault from "GuildVersions" /* 10014 */;
-import KvCacheVersionDefault from "KvCacheVersion" /* 10015 */;
-import NonGuildVersionsDefault from "NonGuildVersions" /* 10017 */;
+// Module 16181 (getGatewayClientState)
+import isCacheEnabled from "isCacheEnabled" /* 10008 */;
+import GuildVersionsDefault from "GuildVersions" /* 10012 */;
+import KvCacheVersionDefault from "KvCacheVersion" /* 10013 */;
+import NonGuildVersionsDefault from "NonGuildVersions" /* 10015 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

@@ -1,9 +1,9 @@
-// Module ID: 10909
-// Function ID: 10910
+// Module ID: 10907
+// Function ID: 10908
 // Name: GroupDMInviteManagementScreen
-// Dependencies: [5, 32, 19, 17, 8167, 8448, 1071, 21, 5398, 575, 5935, 1289, 12, 10910, 7575, 1189, 10997, 10998, 1114, 7793, 7051, 1267, 7535, 2]
+// Dependencies: [5, 32, 19, 17, 8164, 8445, 1071, 21, 5398, 575, 5935, 1289, 12, 10908, 7575, 1189, 10995, 10996, 1114, 7793, 7051, 1267, 7535, 2]
 
-// Module 10909 (GroupDMInviteManagementScreen)
+// Module 10907 (GroupDMInviteManagementScreen)
 import _modDef12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,8 +14,8 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import InviteRecord from "InviteRecord" /* 8167 */;
-import ChannelSettingsStore from "ChannelSettingsStore" /* 8448 */;
+import InviteRecord from "InviteRecord" /* 8164 */;
+import ChannelSettingsStore from "ChannelSettingsStore" /* 8445 */;
 import Constants from "Constants" /* 1071 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -141,7 +141,7 @@ function GroupDMInviteManagement(channelId) {
     const EmptyState = channelId(1189).EmptyState;
     const intl = channelId(1114).intl;
     const intl2 = channelId(1114).intl;
-    tmp13 = <EmptyState lightSource={tmp5(10997)} darkSource={tmp5(10998)} title={intl.string(channelId(1114).t["+nLJkZ"])} body={intl2.string(channelId(1114).t.F53CAc)} />;
+    tmp13 = <EmptyState lightSource={tmp5(10995)} darkSource={tmp5(10996)} title={intl.string(channelId(1114).t["+nLJkZ"])} body={intl2.string(channelId(1114).t.F53CAc)} />;
   } else {
     const tmp12 = channelId;
     tmp13 = jsx(channelId(7793).FlashList, { contentContainerStyle: tmp.listContent, data: memo, keyExtractor: callback, renderItem: tmp10 });

@@ -1,10 +1,10 @@
-// Module ID: 10125
-// Function ID: 10126
+// Module ID: 10123
+// Function ID: 10124
 // Name: useSelectedParticipant
 // Dependencies: [5578, 504, 2]
 // Exports: default
 
-// Module 10125 (useSelectedParticipant)
+// Module 10123 (useSelectedParticipant)
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import size from "module_2" /* 2 */;
 

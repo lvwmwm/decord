@@ -1,22 +1,22 @@
-// Module ID: 13639
-// Function ID: 13640
+// Module ID: 13657
+// Function ID: 13658
 // Name: SearchLocalAndGlobalContentView
-// Dependencies: [32, 19, 17, 10168, 13602, 1508, 21, 5398, 575, 13583, 13588, 13640, 11206, 1114, 7023, 11204, 13586, 1637, 7586, 11236, 13601, 8488, 8486, 13641, 13642, 5407, 13625, 13617, 13637, 5926, 13643, 9365, 13644, 2]
+// Dependencies: [32, 19, 17, 10166, 13620, 1508, 21, 5398, 575, 13601, 13606, 13658, 11225, 1114, 7023, 11223, 13604, 1637, 7586, 11255, 13619, 8485, 8483, 13659, 13660, 5407, 13643, 13635, 13655, 5926, 13661, 9363, 13662, 2]
 // Exports: SearchLocalAndGlobalContentView
 
-// Module 13639 (SearchLocalAndGlobalContentView)
+// Module 13657 (SearchLocalAndGlobalContentView)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import TableRow2 from "TableRow" /* 7023 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8486 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8488 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10168 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 11206 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13583 */;
-import react2 from "react" /* 13586 */;
-import ApplicationDirectorySearchStore from "ApplicationDirectorySearchStore" /* 13602 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8483 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8485 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10166 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 11225 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13601 */;
+import react2 from "react" /* 13604 */;
+import ApplicationDirectorySearchStore from "ApplicationDirectorySearchStore" /* 13620 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1508 */;
@@ -69,15 +69,15 @@ function CommandRow(arg0) {
   let onPressSend;
   let tmp = hasOptions;
   ({ context, onPress, isFirstRow, isLastRow, beforeExecuteCommand, onExecuteCommand } = arg0);
-  obj = hasOptions(13583);
+  obj = hasOptions(13601);
   const appLauncherIconSource = obj.getAppLauncherIconSource(application);
   let tmp4 = null != appLauncherIconSource;
   if (tmp4) {
     const obj2 = { iconSource: appLauncherIconSource };
-    tmp4 = closure_10(onPressSend(13588), obj2);
+    tmp4 = closure_10(onPressSend(13606), obj2);
   }
-  const tmpResult = tmp(13640);
-  const obj3 = { command, context, beforeExecuteCommand, onExecuteCommand, sectionName: tmp(11206).AppLauncherSectionName.SEARCH };
+  const tmpResult = tmp(13658);
+  const obj3 = { command, context, beforeExecuteCommand, onExecuteCommand, sectionName: tmp(11225).AppLauncherSectionName.SEARCH };
   const commandRowSend = tmpResult.useCommandRowSend(obj3);
   hasOptions = commandRowSend.hasOptions;
   onPressSend = commandRowSend.onPressSend;
@@ -100,9 +100,9 @@ function CommandRow(arg0) {
       onPressSend();
     }
   }, items1);
-  const obj4 = { icon: tmp4, label: command.displayName, subLabel: tmpResult2.getSectionName(application), subLabelLineClamp: 1, start: isFirstRow, end: isLastRow, onPress, accessibilityActions: memo, onAccessibilityAction: callback, trailing: closure_10(onPressSend(13640), { hasOptions, sending, onPressSend }) };
+  const obj4 = { icon: tmp4, label: command.displayName, subLabel: tmpResult2.getSectionName(application), subLabelLineClamp: 1, start: isFirstRow, end: isLastRow, onPress, accessibilityActions: memo, onAccessibilityAction: callback, trailing: closure_10(onPressSend(13658), { hasOptions, sending, onPressSend }) };
   const TableRow = tmp(7023).TableRow;
-  tmpResult2 = tmp(11204);
+  tmpResult2 = tmp(11223);
   return closure_10(TableRow, obj4);
 }
 function PlaceholderCommandRow(isFirstRow) {

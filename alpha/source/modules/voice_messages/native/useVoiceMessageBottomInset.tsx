@@ -1,12 +1,12 @@
-// Module ID: 13791
-// Function ID: 13792
+// Module ID: 13809
+// Function ID: 13810
 // Name: useVoiceMessageBottomInset
-// Dependencies: [19, 7519, 6871, 1637, 12151, 12141, 1662, 5937, 12235, 2]
+// Dependencies: [19, 7519, 6871, 1637, 12169, 12159, 1662, 5937, 12253, 2]
 // Exports: default
 
-// Module 13791 (useVoiceMessageBottomInset)
+// Module 13809 (useVoiceMessageBottomInset)
 import spring_spring from "spring/spring" /* 5937 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 12235 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 12253 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -24,9 +24,9 @@ export default function useVoiceMessageBottomInset() {
   const insets = sharedValue(7519)({ includeCustomKeyboardHeight: true, includeKeyboardHeight: true }).insets;
   const tmp = sharedValue(6871)(insets.bottom);
   const bottom = sharedValue(1637)().bottom;
-  const useConnectedConjureAppsDockHeight = connectedConjureAppsDockHeight(12151).useConnectedConjureAppsDockHeight;
-  connectedConjureAppsDockHeight(12151);
-  let obj = connectedConjureAppsDockHeight(12141);
+  const useConnectedConjureAppsDockHeight = connectedConjureAppsDockHeight(12169).useConnectedConjureAppsDockHeight;
+  connectedConjureAppsDockHeight(12169);
+  let obj = connectedConjureAppsDockHeight(12159);
   connectedConjureAppsDockHeight = useConnectedConjureAppsDockHeight(obj.useChannelDockHeight(), bottom);
   const obj2 = connectedConjureAppsDockHeight(1662);
   sharedValue = obj2.useSharedValue(connectedConjureAppsDockHeight);

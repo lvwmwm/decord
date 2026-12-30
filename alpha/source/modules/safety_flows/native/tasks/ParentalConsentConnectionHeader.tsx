@@ -1,10 +1,10 @@
-// Module ID: 21479
-// Function ID: 21480
+// Module ID: 21505
+// Function ID: 21506
 // Name: ParentalConsentConnectionHeader
 // Dependencies: [19, 17, 1392, 21, 5398, 7109, 575, 1637, 504, 5926, 6075, 1114, 3363, 2]
 // Exports: ParentalConsentConnectionNavbar
 
-// Module 21479 (ParentalConsentConnectionHeader)
+// Module 21505 (ParentalConsentConnectionHeader)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;

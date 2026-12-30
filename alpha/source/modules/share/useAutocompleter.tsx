@@ -1,10 +1,10 @@
-// Module ID: 14371
-// Function ID: 14372
+// Module ID: 14389
+// Function ID: 14390
 // Name: useAutocompleter
-// Dependencies: [32, 19, 6885, 9228, 2]
+// Dependencies: [32, 19, 6885, 9225, 2]
 // Exports: default
 
-// Module 14371 (useAutocompleter)
+// Module 14389 (useAutocompleter)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

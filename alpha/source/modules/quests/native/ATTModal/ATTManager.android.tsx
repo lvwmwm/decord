@@ -1,11 +1,11 @@
-// Module ID: 20718
-// Function ID: 20719
+// Module ID: 20743
+// Function ID: 20744
 // Name: ATTManager
-// Dependencies: [7786, 9953, 1245, 2]
+// Dependencies: [7786, 9951, 1245, 2]
 
-// Module 20718 (ATTManager)
+// Module 20743 (ATTManager)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import AdUserActionCreators from "AdUserActionCreators" /* 9953 */;
+import AdUserActionCreators from "AdUserActionCreators" /* 9951 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 

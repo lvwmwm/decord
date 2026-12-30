@@ -1,12 +1,12 @@
-// Module ID: 9880
-// Function ID: 9881
+// Module ID: 9878
+// Function ID: 9879
 // Name: shop_gift_icon
-// Dependencies: [32, 1199, 9848, 9838, 2]
+// Dependencies: [32, 1199, 9846, 9836, 2]
 
-// Module 9880 (shop_gift_icon)
+// Module 9878 (shop_gift_icon)
 import _mod1199 from "module_1199" /* 1199 */;
-import localized_string from "localized_string" /* 9838 */;
-import gradient2 from "gradient" /* 9848 */;
+import localized_string from "localized_string" /* 9836 */;
+import gradient2 from "gradient" /* 9846 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

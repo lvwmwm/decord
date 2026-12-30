@@ -1,15 +1,15 @@
-// Module ID: 20450
-// Function ID: 20451
+// Module ID: 20475
+// Function ID: 20476
 // Name: ConjureAppPictureInPictureCloseTarget
-// Dependencies: [19, 21, 5398, 20449, 575, 1662, 5952, 5937, 12347, 2]
+// Dependencies: [19, 21, 5398, 20474, 575, 1662, 5952, 5937, 12365, 2]
 // Exports: default
 
-// Module 20450 (ConjureAppPictureInPictureCloseTarget)
+// Module 20475 (ConjureAppPictureInPictureCloseTarget)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import spring_spring from "spring/spring" /* 5937 */;
 import timing_timing from "timing/timing" /* 5952 */;
-import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20449 */;
+import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20474 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -23,7 +23,7 @@ let closure_4;
 let rect;
 let size;
 let tmp2;
-const XSmallBoldIcon3 = tmp2(12347);
+const XSmallBoldIcon3 = tmp2(12365);
 ({ jsx: c3, jsxs: closure_4 } = Fragment);
 let closure_5 = { mass: 0.4, damping: 18, stiffness: 300 };
 let closure_6 = { duration: 150 };

@@ -1,23 +1,23 @@
-// Module ID: 20745
-// Function ID: 20746
+// Module ID: 20771
+// Function ID: 20772
 // Name: ConjureTurnNotificationManager
-// Dependencies: [8519, 1234, 11365, 5302, 5768, 7974, 7986, 5552, 1071, 5256, 7786, 8072, 5226, 7994, 11390, 7906, 19651, 2]
+// Dependencies: [8516, 1234, 11384, 5302, 5768, 7976, 7988, 5552, 1071, 5256, 7786, 8069, 5226, 7998, 11408, 7906, 15151, 2]
 
-// Module 20745 (ConjureTurnNotificationManager)
+// Module 20771 (ConjureTurnNotificationManager)
 import UserSettings from "UserSettings" /* 5226 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import ConjureUtils from "ConjureUtils" /* 7906 */;
-import conjureProjectMute from "conjureProjectMute" /* 7994 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8072 */;
-import SoundUtils from "SoundUtils" /* 11390 */;
-import conjureMentions from "conjureMentions" /* 19651 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8519 */;
+import conjureProjectMute from "conjureProjectMute" /* 7998 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8069 */;
+import SoundUtils from "SoundUtils" /* 11408 */;
+import conjureMentions from "conjureMentions" /* 15151 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8516 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 11365 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 11384 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7974 */;
-import ConjurePagesStore from "ConjurePagesStore" /* 7986 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7976 */;
+import ConjurePagesStore from "ConjurePagesStore" /* 7988 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import Constants from "Constants" /* 1071 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;

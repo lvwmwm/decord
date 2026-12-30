@@ -1,19 +1,19 @@
-// Module ID: 15734
-// Function ID: 15735
+// Module ID: 15811
+// Function ID: 15812
 // Name: NitroOrbsDeliveredModal
-// Dependencies: [32, 19, 17, 1071, 1073, 21, 5398, 575, 5933, 1267, 8524, 7862, 8444, 15085, 7791, 7878, 6122, 15735, 5926, 1114, 5940, 2]
+// Dependencies: [32, 19, 17, 1071, 1073, 21, 5398, 575, 5933, 1267, 8521, 7862, 8441, 15105, 7791, 7878, 6122, 15812, 5926, 1114, 5940, 2]
 // Exports: default
 
-// Module 15734 (NitroOrbsDeliveredModal)
+// Module 15811 (NitroOrbsDeliveredModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5933 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import openUserSettings from "openUserSettings" /* 8444 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8524 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15735 */;
+import openUserSettings from "openUserSettings" /* 8441 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8521 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15812 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -97,7 +97,7 @@ export default function NitroOrbsDeliveredModal(arg0) {
   }, items1);
   [tmp10, c1] = react.useState(false);
   let obj2 = { style: tmp.root, children: items2 };
-  const obj3 = { style: StyleSheet.absoluteFill, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_10(onClose(15085).OrbsRewardBackground, obj4) };
+  const obj3 = { style: StyleSheet.absoluteFill, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_10(onClose(15105).OrbsRewardBackground, obj4) };
   _slicedToArray(react.useState(false), 2);
   const callback2 = react.useCallback(() => _undefined(true), []);
   obj4 = { style: tmp.background, onReady: callback2 };

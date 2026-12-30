@@ -1,14 +1,14 @@
-// Module ID: 8901
-// Function ID: 8902
+// Module ID: 8898
+// Function ID: 8899
 // Name: usePendingAvatarDecoration
-// Dependencies: [19, 5311, 8902, 504, 8905, 2]
+// Dependencies: [19, 5311, 8899, 504, 8902, 2]
 // Exports: default
 
-// Module 8901 (usePendingAvatarDecoration)
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8905 */;
+// Module 8898 (usePendingAvatarDecoration)
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8902 */;
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8902 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
 import size from "module_2" /* 2 */;
 
 let c2;

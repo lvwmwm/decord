@@ -1,18 +1,18 @@
-// Module ID: 9023
-// Function ID: 9024
+// Module ID: 9020
+// Function ID: 9021
 // Name: ProfileEffect
-// Dependencies: [32, 19, 17, 5399, 2127, 21, 5398, 1503, 9024, 9025, 9026, 9028, 504, 1091, 9029, 9027, 6122, 9030, 2]
+// Dependencies: [32, 19, 17, 5399, 2127, 21, 5398, 1503, 9021, 9022, 9023, 9025, 504, 1091, 9026, 9024, 6122, 9027, 2]
 // Exports: default, usePreloadProfileEffect
 
-// Module 9023 (ProfileEffect)
+// Module 9020 (ProfileEffect)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import utils from "utils" /* 9024 */;
-import profile_effects_constants from "profile_effects/constants" /* 9025 */;
-import ProfileEffectUtils from "ProfileEffectUtils" /* 9026 */;
-import ProfileEffectLayerDefault from "ProfileEffectLayer" /* 9029 */;
-import useProfileEffectDefault from "useProfileEffect" /* 9030 */;
+import utils from "utils" /* 9021 */;
+import profile_effects_constants from "profile_effects/constants" /* 9022 */;
+import ProfileEffectUtils from "ProfileEffectUtils" /* 9023 */;
+import ProfileEffectLayerDefault from "ProfileEffectLayer" /* 9026 */;
+import useProfileEffectDefault from "useProfileEffect" /* 9027 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

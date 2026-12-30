@@ -1,24 +1,24 @@
-// Module ID: 12439
-// Function ID: 12440
+// Module ID: 12457
+// Function ID: 12458
 // Name: conjureProjectLinkCard
-// Dependencies: [109, 5399, 2174, 5250, 1392, 5552, 12438, 5553, 12440, 12441, 9927, 8647, 8648, 8650, 2]
+// Dependencies: [109, 5399, 2174, 5250, 1392, 5552, 12456, 5553, 12458, 12459, 9925, 8644, 8645, 8647, 2]
 // Exports: conjureProjectLinkCardKey
 
-// Module 12439 (conjureProjectLinkCard)
+// Module 12457 (conjureProjectLinkCard)
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5552 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8647 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8648 */;
-import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8650 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9927 */;
-import conjureShareApplicationDefault from "conjureShareApplication" /* 12440 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12441 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8644 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8645 */;
+import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8647 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9925 */;
+import conjureShareApplicationDefault from "conjureShareApplication" /* 12458 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12459 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12438 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12456 */;
 import size from "module_2" /* 2 */;
 
 const ConjureProjectStore = ConjureProjectStore2;

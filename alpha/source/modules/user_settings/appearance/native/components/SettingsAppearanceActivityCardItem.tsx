@@ -1,17 +1,17 @@
-// Module ID: 17946
-// Function ID: 17947
+// Module ID: 18005
+// Function ID: 18006
 // Name: SettingsAppearanceActivityCardItem
-// Dependencies: [19, 17, 2199, 17947, 21, 1662, 1189, 5398, 575, 563, 9034, 6122, 5926, 2034, 17948, 17949, 17950, 2]
+// Dependencies: [19, 17, 2199, 18006, 21, 1662, 1189, 5398, 575, 563, 9031, 6122, 5926, 2034, 18007, 18008, 18009, 2]
 // Exports: default
 
-// Module 17946 (SettingsAppearanceActivityCardItem)
+// Module 18005 (SettingsAppearanceActivityCardItem)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import ClipView from "ClipView" /* 9034 */;
+import ClipView from "ClipView" /* 9031 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17947 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 18006 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1662 from "module_1662" /* 1662 */;
 import createStyles_mod from "createStyles" /* 5398 */;

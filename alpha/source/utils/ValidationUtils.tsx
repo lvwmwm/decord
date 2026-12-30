@@ -1,9 +1,9 @@
-// Module ID: 8163
-// Function ID: 8164
+// Module ID: 8160
+// Function ID: 8161
 // Name: ValidationUtils
 // Dependencies: [2]
 
-// Module 8163 (ValidationUtils)
+// Module 8160 (ValidationUtils)
 import size from "module_2" /* 2 */;
 
 const re0 = /^([\w-+]+(?:\.[\w-+]+)*)@((?:[\w-]+\.)*\w[\w-]{0,66})\.([a-z]{2,63}(?:\.[a-z]{2})?)$/i;

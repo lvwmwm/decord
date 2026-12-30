@@ -1,11 +1,11 @@
-// Module ID: 19549
-// Function ID: 19550
+// Module ID: 19594
+// Function ID: 19595
 // Name: conjureBuilderOpened
-// Dependencies: [19, 5552, 1273, 8058, 504, 7511, 19550, 2]
+// Dependencies: [19, 5552, 1273, 11065, 504, 7511, 19595, 2]
 // Exports: useTrackConjureBuilderOpened
 
-// Module 19549 (conjureBuilderOpened)
-import conjureBuilderPresence2 from "conjureBuilderPresence" /* 19550 */;
+// Module 19594 (conjureBuilderOpened)
+import conjureBuilderPresence2 from "conjureBuilderPresence" /* 19595 */;
 import react from "react" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import size from "module_2" /* 2 */;
@@ -15,7 +15,7 @@ let _require, dependencyMap, projectId;
 
 let tmp;
 const v1 = tmp(1273);
-const ConjureAnalytics = tmp(8058);
+const ConjureAnalytics = tmp(11065);
 let result = size.fileFinishedImporting("modules/conjure/builder/conjureBuilderOpened.tsx");
 
 export function useTrackConjureBuilderOpened(projectId1, entryPoint, arg2) {

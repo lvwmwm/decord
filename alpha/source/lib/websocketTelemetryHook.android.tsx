@@ -1,10 +1,10 @@
-// Module ID: 21509
-// Function ID: 21510
+// Module ID: 21535
+// Function ID: 21536
 // Name: websocketTelemetryHook
 // Dependencies: [2]
 // Exports: installWebsocketTelemetryHook
 
-// Module 21509 (websocketTelemetryHook)
+// Module 21535 (websocketTelemetryHook)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/websocketTelemetryHook.android.tsx");

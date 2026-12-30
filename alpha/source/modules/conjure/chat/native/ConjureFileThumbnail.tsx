@@ -1,20 +1,20 @@
-// Module ID: 11188
-// Function ID: 11189
+// Module ID: 11207
+// Function ID: 11208
 // Name: ConjureFileThumbnail
-// Dependencies: [19, 21, 575, 11146, 11189, 11191, 6122, 2]
+// Dependencies: [19, 21, 575, 11167, 11208, 11210, 6122, 2]
 // Exports: default
 
-// Module 11188 (ConjureFileThumbnail)
+// Module 11207 (ConjureFileThumbnail)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 11146 */;
-import useConjureAttachmentImage from "useConjureAttachmentImage" /* 11191 */;
+import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 11167 */;
+import useConjureAttachmentImage from "useConjureAttachmentImage" /* 11210 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const FileIcon = tmp(11189);
+const FileIcon = tmp(11208);
 function ImageThumbnail(style) {
   let attachmentId;
   let iconColor;

@@ -1,17 +1,17 @@
-// Module ID: 20334
-// Function ID: 20335
+// Module ID: 20359
+// Function ID: 20360
 // Name: DisplayNameStylesFlywheelMobileActionSheet
-// Dependencies: [19, 17, 1392, 1071, 5245, 21, 5412, 5405, 6215, 504, 2183, 15730, 1114, 3491, 7932, 5234, 17158, 8444, 7574, 7819, 7791, 7824, 20335, 6122, 20339, 5926, 5940, 5398, 575, 2]
+// Dependencies: [19, 17, 1392, 1071, 5245, 21, 5412, 5405, 6215, 504, 2183, 15807, 1114, 3491, 7934, 5234, 17219, 8441, 7574, 7819, 7791, 7824, 20360, 6122, 20364, 5926, 5940, 5398, 575, 2]
 // Exports: default
 
-// Module 20334 (DisplayNameStylesFlywheelMobileActionSheet)
+// Module 20359 (DisplayNameStylesFlywheelMobileActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7932 */;
-import openUserSettings from "openUserSettings" /* 8444 */;
-import openPremiumTryItOutModal from "openPremiumTryItOutModal" /* 17158 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7934 */;
+import openUserSettings from "openUserSettings" /* 8441 */;
+import openPremiumTryItOutModal from "openPremiumTryItOutModal" /* 17219 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
@@ -70,7 +70,7 @@ export default function DisplayNameStylesFlywheelMobileActionSheet(markAsDismiss
   let obj4 = ref(2183);
   let result = obj4.canUsePremiumProfileCustomization(stateFromStores);
   dependencyMap = result;
-  const obj5 = markAsDismissed(15730);
+  const obj5 = markAsDismissed(15807);
   enabled2 = obj5.useTryItOutMobileRefreshConfig("DisplayNameStylesFlywheelMobileActionSheet").enabled;
   const intl = markAsDismissed(1114).intl;
   const string = intl.string;
@@ -134,12 +134,12 @@ export default function DisplayNameStylesFlywheelMobileActionSheet(markAsDismiss
   };
   items4[0] = closure_9(tmp2(7824).ActionSheetHeaderBar, obj8);
   const obj9 = { style: tmp6.imageContainer, children: items5 };
-  items5 = [enabled && tmp14(tmp2(20335).DisplayNameStylesV2AbstractUI, { resizeMode: "contain" }), ];
+  items5 = [enabled && tmp14(tmp2(20360).DisplayNameStylesV2AbstractUI, { resizeMode: "contain" }), ];
   let tmp14Result = !enabled;
-  enabled && closure_9(tmp2(20335).DisplayNameStylesV2AbstractUI, { resizeMode: "contain" });
+  enabled && closure_9(tmp2(20360).DisplayNameStylesV2AbstractUI, { resizeMode: "contain" });
   if (tmp14Result) {
     const obj10 = { source: obj11, style: tmp6.image, resizeMode: "contain" };
-    obj11 = { uri: ref(20339) };
+    obj11 = { uri: ref(20364) };
     const tmp4Result = ref(6122);
     tmp14Result = tmp14(tmp4Result, obj10);
   }

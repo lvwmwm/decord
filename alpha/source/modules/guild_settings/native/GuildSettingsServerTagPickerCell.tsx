@@ -1,10 +1,10 @@
-// Module ID: 21064
-// Function ID: 21065
+// Module ID: 21090
+// Function ID: 21091
 // Name: GuildSettingsServerTagPickerCell
 // Dependencies: [19, 17, 21, 5398, 575, 5432, 2]
 // Exports: default
 
-// Module 21064 (GuildSettingsServerTagPickerCell)
+// Module 21090 (GuildSettingsServerTagPickerCell)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

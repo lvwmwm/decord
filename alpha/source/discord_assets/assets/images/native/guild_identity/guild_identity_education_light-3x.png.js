@@ -1,8 +1,8 @@
-// Module ID: 10219
-// Function ID: 10220
+// Module ID: 10217
+// Function ID: 10218
 // Dependencies: [2]
 
-// Module 10219
+// Module 10217
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/guild_identity/guild_identity_education_light-3x.png.js");

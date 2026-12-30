@@ -1,14 +1,14 @@
-// Module ID: 19233
-// Function ID: 19234
+// Module ID: 19288
+// Function ID: 19289
 // Name: YouBarButton
-// Dependencies: [19, 17, 12189, 21, 5398, 575, 9034, 9299, 8276, 2]
+// Dependencies: [19, 17, 12207, 21, 5398, 575, 9031, 9296, 8273, 2]
 
-// Module 19233 (YouBarButton)
+// Module 19288 (YouBarButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import IconButton2 from "IconButton" /* 8276 */;
+import IconButton2 from "IconButton" /* 8273 */;
 import react from "react" /* 19 */;
-import YouBarConstants from "YouBarConstants" /* 12189 */;
+import YouBarConstants from "YouBarConstants" /* 12207 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -70,7 +70,7 @@ class YouBarButtonIcon {
     let items1 = [size2, badgeSize, num4, num3];
     const items2 = [memo, hasBadge];
     const memo1 = obj2.useMemo(() => {
-      const rect = { position: "absolute", left: size2 - badgeSize + num3, top: size2 - badgeSize + num4, right: "backgroundColor", bottom: "category", padding: "flags", minWidth: "t" };
+      const rect = { position: "absolute", left: size2 - badgeSize + num3, top: size2 - badgeSize + num4, right: "assign", bottom: "required", padding: "_desired", minWidth: "isArray" };
       return rect;
     }, items1);
     const obj4 = { style: { position: "relative", height: tmp, width: tmp }, children: items3 };
@@ -85,14 +85,14 @@ class YouBarButtonIcon {
       }
       return items1;
     }, items2);
-    items3 = [closure_7(memo(9034), { cutouts: memo2, children: icon }), ];
+    items3 = [closure_7(memo(9031), { cutouts: memo2, children: icon }), ];
     const tmp5 = closure_8;
     const tmp6 = View;
     const tmp7 = closure_7;
     const tmp8 = memo;
     if (hasBadge) {
       const obj5 = { style: memo1, size: 8, badgeStyle };
-      hasBadge = tmp7(tmp8(9299), obj5);
+      hasBadge = tmp7(tmp8(9296), obj5);
     }
     items3[1] = hasBadge;
     return tmp5(tmp6, obj4);

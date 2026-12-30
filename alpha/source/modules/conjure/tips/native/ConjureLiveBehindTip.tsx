@@ -1,16 +1,16 @@
-// Module ID: 19713
-// Function ID: 19714
+// Module ID: 19746
+// Function ID: 19747
 // Name: ConjureLiveBehindTip
-// Dependencies: [19, 21, 19601, 19711, 10340, 1114, 4499, 19701, 2]
+// Dependencies: [19, 21, 19644, 19744, 10338, 1114, 4499, 19734, 2]
 
-// Module 19713 (ConjureLiveBehindTip)
+// Module 19746 (ConjureLiveBehindTip)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import UploadIcon from "UploadIcon" /* 10340 */;
-import useConjureStartPublishDefault from "useConjureStartPublish" /* 19601 */;
-import conjureLiveBehindTip from "conjureLiveBehindTip" /* 19701 */;
-import ConjureTipHintDefault from "ConjureTipHint" /* 19711 */;
+import UploadIcon from "UploadIcon" /* 10338 */;
+import useConjureStartPublishDefault from "useConjureStartPublish" /* 19644 */;
+import conjureLiveBehindTip from "conjureLiveBehindTip" /* 19734 */;
+import ConjureTipHintDefault from "ConjureTipHint" /* 19744 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

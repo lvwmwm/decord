@@ -1,9 +1,9 @@
-// Module ID: 13777
-// Function ID: 13778
+// Module ID: 13795
+// Function ID: 13796
 // Name: GiftingPromoMobileButtonAnimationDismissHoldoutExperiment
 // Dependencies: [1456, 2]
 
-// Module 13777 (GiftingPromoMobileButtonAnimationDismissHoldoutExperiment)
+// Module 13795 (GiftingPromoMobileButtonAnimationDismissHoldoutExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

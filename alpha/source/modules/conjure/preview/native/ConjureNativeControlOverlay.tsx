@@ -1,16 +1,16 @@
-// Module ID: 19629
-// Function ID: 19630
+// Module ID: 19668
+// Function ID: 19669
 // Name: ConjureNativeControlOverlay
-// Dependencies: [19, 17, 5399, 2127, 21, 5398, 575, 19630, 8026, 504, 1662, 5937, 5943, 5952, 1114, 4499, 15996, 18489, 5926, 5940, 2]
+// Dependencies: [19, 17, 5399, 2127, 21, 5398, 575, 19669, 8038, 504, 1662, 5937, 5943, 5952, 1114, 4499, 15169, 18544, 5926, 5940, 2]
 // Exports: default
 
-// Module 19629 (ConjureNativeControlOverlay)
+// Module 19668 (ConjureNativeControlOverlay)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import spring_spring from "spring/spring" /* 5937 */;
 import springPresets from "springPresets" /* 5943 */;
 import timing_timing from "timing/timing" /* 5952 */;
-import useConjureControlBar from "useConjureControlBar" /* 19630 */;
+import useConjureControlBar from "useConjureControlBar" /* 19669 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;

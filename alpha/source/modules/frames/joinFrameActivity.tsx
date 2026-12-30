@@ -1,14 +1,14 @@
-// Module ID: 11238
-// Function ID: 11239
+// Module ID: 11257
+// Function ID: 11258
 // Name: joinFrameActivity
-// Dependencies: [5, 2174, 5250, 5591, 5580, 1071, 11198, 572, 11203, 5581, 11239, 10120, 1114, 11235, 11240, 11242, 10115, 6080, 11243, 11041, 7954, 8194, 11244, 2]
+// Dependencies: [5, 2174, 5250, 5591, 5580, 1071, 11217, 572, 11222, 5581, 11258, 10118, 1114, 11254, 11259, 11261, 10113, 6080, 11262, 11039, 7956, 8191, 11263, 2]
 // Exports: default
 
-// Module 11238 (joinFrameActivity)
+// Module 11257 (joinFrameActivity)
 import FramesConstants from "FramesConstants" /* 5580 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
-import Constants2 from "Constants" /* 11198 */;
-import UserActivityActionCreators from "UserActivityActionCreators" /* 11244 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
+import Constants2 from "Constants" /* 11217 */;
+import UserActivityActionCreators from "UserActivityActionCreators" /* 11263 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

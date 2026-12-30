@@ -1,9 +1,9 @@
-// Module ID: 19089
-// Function ID: 19090
+// Module ID: 19142
+// Function ID: 19143
 // Name: WaterwheelsDiscoverAnalyticsSession
 // Dependencies: [5, 32, 1273, 2]
 
-// Module 19089 (WaterwheelsDiscoverAnalyticsSession)
+// Module 19142 (WaterwheelsDiscoverAnalyticsSession)
 import v1 from "v1" /* 1273 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

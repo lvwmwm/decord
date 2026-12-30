@@ -1,9 +1,9 @@
-// Module ID: 17775
-// Function ID: 17776
+// Module ID: 17834
+// Function ID: 17835
 // Name: QuestJoinServerBannerExperiment
 // Dependencies: [1456, 2]
 
-// Module 17775 (QuestJoinServerBannerExperiment)
+// Module 17834 (QuestJoinServerBannerExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

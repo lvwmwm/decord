@@ -1,15 +1,15 @@
-// Module ID: 12984
-// Function ID: 12985
+// Module ID: 13002
+// Function ID: 13003
 // Name: OverflowMenuComponentActionSheet
-// Dependencies: [19, 21, 6338, 8865, 5835, 12985, 7877, 7114, 12986, 2126, 2]
+// Dependencies: [19, 21, 6338, 8862, 5835, 13003, 7877, 7114, 13004, 2126, 2]
 // Exports: default
 
-// Module 12984 (OverflowMenuComponentActionSheet)
+// Module 13002 (OverflowMenuComponentActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import TableRowGroup2 from "TableRowGroup" /* 7114 */;
-import ComponentStateContext from "ComponentStateContext" /* 8865 */;
-import renderComponents from "renderComponents" /* 12986 */;
+import ComponentStateContext from "ComponentStateContext" /* 8862 */;
+import renderComponents from "renderComponents" /* 13004 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -20,7 +20,7 @@ function OverflowMenuSheetContent(component) {
   component = component.component;
   const getOverflowMenuComponentActionSheetKey = component(6338).getOverflowMenuComponentActionSheetKey;
   const tmp = component(6338);
-  let obj = component(8865);
+  let obj = component(8862);
   const overflowMenuComponentActionSheetKey = getOverflowMenuComponentActionSheetKey(obj.useComponentContainerId(), component.id);
   const groups = component.groups;
   dependencyMap = groups.some((components) => {
@@ -39,7 +39,7 @@ function OverflowMenuSheetContent(component) {
     const items = [component];
     return items;
   }, items1);
-  let obj2 = component(12985);
+  let obj2 = component(13003);
   const isComponentTreeLoading = obj2.useIsComponentTreeLoading(memo, callback);
   const groups1 = component.groups;
   const ActionSheet = component(7877).ActionSheet;

@@ -1,10 +1,10 @@
-// Module ID: 11219
-// Function ID: 11220
+// Module ID: 11238
+// Function ID: 11239
 // Name: stageAttachmentFiles
 // Dependencies: [5, 1071, 6734, 2]
 // Exports: default
 
-// Module 11219 (stageAttachmentFiles)
+// Module 11238 (stageAttachmentFiles)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

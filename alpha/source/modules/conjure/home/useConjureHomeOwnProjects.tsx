@@ -1,12 +1,12 @@
-// Module ID: 15095
-// Function ID: 15096
+// Module ID: 15117
+// Function ID: 15118
 // Name: useConjureHomeOwnProjects
-// Dependencies: [7979, 5552, 504, 15096, 7980, 15097, 2]
+// Dependencies: [7981, 5552, 504, 15115, 15116, 7982, 15118, 2]
 // Exports: default, useConjureProjectsByActivity
 
-// Module 15095 (useConjureHomeOwnProjects)
-import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 15096 */;
-import ConjureChatStore from "ConjureChatStore" /* 7979 */;
+// Module 15117 (useConjureHomeOwnProjects)
+import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 15116 */;
+import ConjureChatStore from "ConjureChatStore" /* 7981 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import size from "module_2" /* 2 */;
 
@@ -17,28 +17,26 @@ const result = size.fileFinishedImporting("modules/conjure/home/useConjureHomeOw
 
 export default function useConjureHomeOwnProjects() {
   let ownedProjects;
-  const f111442 = () => ownedProjects.getOwnedProjects();
-  let obj = f111442(504);
-  const items = [ConjureProjectStore, ConjureChatStore];
-  return obj.useStateFromStoresArray(items, () => {
+  const f111668 = () => ownedProjects.getOwnedProjects();
+  let obj = f111668(504);
+  return obj.useStateFromStoresArray(f111668(15115).CONJURE_RAIL_ACTIVITY_STORES, () => {
     let messages;
-    let tmp = conjureHomeProjectOrder;
-    const sortConjureProjectsByActivity = tmp.sortConjureProjectsByActivity;
-    const arr = f111442();
+    const sortConjureProjectsByActivity = conjureHomeProjectOrder.sortConjureProjectsByActivity;
+    const arr = f111668();
     return sortConjureProjectsByActivity(arr.map((id) => {
       let conjureTurnStartedAtResult;
       let obj2;
-      const obj = closure_1_0(closure_1_1[4]);
+      let tmpResult2;
+      const obj = closure_1_0(closure_1_1[5]);
       const findOpenTurnResult = obj.findOpenTurn(messages.getMessages(id.id));
-      const obj3 = { project: id, turnStartedAt: conjureTurnStartedAtResult, finishedAt: obj2.getFinishedAt(id.id) };
+      const obj3 = { project: id, turnStartedAt: conjureTurnStartedAtResult, finishedAt: obj2.getFinishedAt(id.id), priority: tmpResult2.readConjureProjectPriority(id.id) };
       conjureTurnStartedAtResult = null;
       obj2 = messages;
-      const tmp = closure_1_0;
-      const tmp2 = closure_1_1;
       if (null != findOpenTurnResult) {
-        const tmpResult = tmp(tmp2[5]);
+        const tmpResult = closure_1_0(closure_1_1[6]);
         conjureTurnStartedAtResult = tmpResult.conjureTurnStartedAt(findOpenTurnResult);
       }
+      tmpResult2 = closure_1_0(closure_1_1[3]);
       return obj3;
     }));
   }, []);
@@ -48,27 +46,25 @@ export function useConjureProjectsByActivity(getListedConjureProjects, items) {
   if (items === undefined) {
     items = [];
   }
-  const items1 = [ConjureProjectStore, ConjureChatStore];
   const obj = require("get initialized");
-  return obj.useStateFromStoresArray(items1, () => {
+  return obj.useStateFromStoresArray(require("conjureRailActivity").CONJURE_RAIL_ACTIVITY_STORES, () => {
     let messages;
-    let tmp = conjureHomeProjectOrder;
-    const sortConjureProjectsByActivity = tmp.sortConjureProjectsByActivity;
-    const arr = f111442();
+    const sortConjureProjectsByActivity = conjureHomeProjectOrder.sortConjureProjectsByActivity;
+    const arr = f111668();
     return sortConjureProjectsByActivity(arr.map((id) => {
       let conjureTurnStartedAtResult;
       let obj2;
-      const obj = closure_1_0(closure_1_1[4]);
+      let tmpResult2;
+      const obj = closure_1_0(closure_1_1[5]);
       const findOpenTurnResult = obj.findOpenTurn(messages.getMessages(id.id));
-      const obj3 = { project: id, turnStartedAt: conjureTurnStartedAtResult, finishedAt: obj2.getFinishedAt(id.id) };
+      const obj3 = { project: id, turnStartedAt: conjureTurnStartedAtResult, finishedAt: obj2.getFinishedAt(id.id), priority: tmpResult2.readConjureProjectPriority(id.id) };
       conjureTurnStartedAtResult = null;
       obj2 = messages;
-      const tmp = closure_1_0;
-      const tmp2 = closure_1_1;
       if (null != findOpenTurnResult) {
-        const tmpResult = tmp(tmp2[5]);
+        const tmpResult = closure_1_0(closure_1_1[6]);
         conjureTurnStartedAtResult = tmpResult.conjureTurnStartedAt(findOpenTurnResult);
       }
+      tmpResult2 = closure_1_0(closure_1_1[3]);
       return obj3;
     }));
   }, items);

@@ -1,10 +1,10 @@
-// Module ID: 11494
-// Function ID: 11495
+// Module ID: 11512
+// Function ID: 11513
 // Name: ForumPostReactionButton
-// Dependencies: [19, 17, 21, 5398, 575, 11495, 7032, 1114, 5926, 8633, 11966, 12029, 5226, 11990, 1089, 1419, 5342, 7799, 12031, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 11513, 7032, 1114, 5926, 8630, 11984, 12047, 5226, 12008, 1089, 1419, 5342, 7799, 12049, 2]
 // Exports: AddReactionButton, AdditionalReactionCount, ForumPostReactionButton
 
-// Module 11494 (ForumPostReactionButton)
+// Module 11512 (ForumPostReactionButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
@@ -15,11 +15,11 @@ import ReactionUtils from "ReactionUtils" /* 5342 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import Pressables from "Pressables" /* 7032 */;
 import EmojiDefault from "Emoji" /* 7799 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8633 */;
-import useNativeForumPostHandlersDefault from "useNativeForumPostHandlers" /* 11495 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11966 */;
-import useEmojiColorPalette from "useEmojiColorPalette" /* 11990 */;
-import useReactionPermissionsDefault from "useReactionPermissions" /* 12029 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8630 */;
+import useNativeForumPostHandlersDefault from "useNativeForumPostHandlers" /* 11513 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11984 */;
+import useEmojiColorPalette from "useEmojiColorPalette" /* 12008 */;
+import useReactionPermissionsDefault from "useReactionPermissions" /* 12047 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -30,7 +30,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp10;
-const AnimatedCounterDefault = tmp10(12031);
+const AnimatedCounterDefault = tmp10(12049);
 class BurstReactionButton {
   constructor(arg0) {
     let accentColor;

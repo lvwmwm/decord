@@ -1,9 +1,9 @@
-// Module ID: 9550
-// Function ID: 9551
+// Module ID: 9548
+// Function ID: 9549
 // Name: SecureFramesPlatformUtils
-// Dependencies: [5250, 5595, 9547, 1071, 5974, 9551, 2128, 5835, 9560, 1114, 5834, 1189, 7903, 9563, 2]
+// Dependencies: [5250, 5595, 9545, 1071, 5974, 9549, 2128, 5835, 9558, 1114, 5834, 1189, 7903, 9561, 2]
 
-// Module 9550 (SecureFramesPlatformUtils)
+// Module 9548 (SecureFramesPlatformUtils)
 import intl3 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
@@ -13,7 +13,7 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import safeTransitionToDefault from "safeTransitionTo" /* 7903 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
-import SecureFramesConstants from "SecureFramesConstants" /* 9547 */;
+import SecureFramesConstants from "SecureFramesConstants" /* 9545 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -28,13 +28,13 @@ let obj = {
   openSecureFramesStreamVerification(streamKey, channelId) {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { streamKey, channelId };
-    obj.openLazy(asyncRequire(9560, dependencyMap.paths), metroRequire, obj2);
+    obj.openLazy(asyncRequire(9558, dependencyMap.paths), metroRequire, obj2);
   },
   openSecureFramesUserVerificationModal(id, id2, fn) {
     if (fn()) {
       const obj2 = { userId: id, channelId: id2 };
       const obj = ModalActionCreatorsDefault;
-      obj.pushLazy(asyncRequire(9551, dependencyMap.paths), obj2, metroImportDefault);
+      obj.pushLazy(asyncRequire(9549, dependencyMap.paths), obj2, metroImportDefault);
     }
   },
   openSecureFramesUpdateConfirmation(confirmText) {
@@ -82,7 +82,7 @@ let obj = {
         tmp7(React4.CHANNEL(guildId, channelId));
         const obj = { userId, channelId, guildId, fingerprint };
         const obj3 = ActionSheetActionCreatorsDefault;
-        obj3.openLazy(asyncRequire(9563, dependencyMap.paths), hasOwnProperty, obj);
+        obj3.openLazy(asyncRequire(9561, dependencyMap.paths), hasOwnProperty, obj);
       }
     }
     const obj2 = { title: intl.string(intl3.t["5ICxE6"]), body: intl2.string(intl3.t["v1eXp/"]) };

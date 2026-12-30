@@ -1,14 +1,14 @@
-// Module ID: 15659
-// Function ID: 15660
+// Module ID: 15736
+// Function ID: 15737
 // Name: ChevronLargeUpIcon
-// Dependencies: [19, 21, 575, 6121, 15660, 2]
+// Dependencies: [19, 21, 575, 6121, 15737, 2]
 // Exports: ChevronLargeUpIcon
 
-// Module 15659 (ChevronLargeUpIcon)
+// Module 15736 (ChevronLargeUpIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 15660 */;
+import AssetRegistry from "AssetRegistry" /* 15737 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

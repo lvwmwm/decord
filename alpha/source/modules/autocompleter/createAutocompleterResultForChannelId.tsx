@@ -1,10 +1,10 @@
-// Module ID: 9240
-// Function ID: 9241
+// Module ID: 9237
+// Function ID: 9238
 // Name: createAutocompleterResultForChannelId
 // Dependencies: [5250, 5340, 1392, 6796, 1071, 6023, 2]
 // Exports: default
 
-// Module 9240 (createAutocompleterResultForChannelId)
+// Module 9237 (createAutocompleterResultForChannelId)
 import Constants from "Constants" /* 1071 */;
 import useChannelName from "useChannelName" /* 6023 */;
 import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6796 */;

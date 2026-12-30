@@ -1,9 +1,9 @@
-// Module ID: 17635
-// Function ID: 17636
+// Module ID: 17694
+// Function ID: 17695
 // Name: VideoQuestPlayerControlButton
 // Dependencies: [19, 21, 5398, 575, 671, 7032, 5912, 2]
 
-// Module 17635 (VideoQuestPlayerControlButton)
+// Module 17694 (VideoQuestPlayerControlButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import VisualEffectViewDefault from "VisualEffectView" /* 5912 */;

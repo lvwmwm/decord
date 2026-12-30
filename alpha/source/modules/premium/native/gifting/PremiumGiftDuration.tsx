@@ -1,17 +1,17 @@
-// Module ID: 14440
-// Function ID: 14441
+// Module ID: 14458
+// Function ID: 14459
 // Name: PremiumGiftDuration
-// Dependencies: [19, 17, 1394, 21, 5398, 575, 10681, 7023, 8425, 10707, 5432, 5926, 1114, 2]
+// Dependencies: [19, 17, 1394, 21, 5398, 575, 10679, 7023, 8422, 10705, 5432, 5926, 1114, 2]
 // Exports: default
 
-// Module 14440 (PremiumGiftDuration)
+// Module 14458 (PremiumGiftDuration)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import react_native2 from "react-native" /* 5432 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import NativeGiftContext from "NativeGiftContext" /* 10681 */;
-import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 10707 */;
+import NativeGiftContext from "NativeGiftContext" /* 10679 */;
+import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 10705 */;
 import react from "react" /* 19 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import Fragment from "Fragment" /* 21 */;
@@ -48,7 +48,7 @@ function PremiumGiftDurationButton(arg0) {
   if (selected) {
     RowButton = tmp(7023).TableRow;
   } else {
-    RowButton = tmp(8425).RowButton;
+    RowButton = tmp(8422).RowButton;
   }
   let combined = null;
   const tmp5 = SubscriptionIntervalTypes;
@@ -126,7 +126,7 @@ export default function PremiumGiftDuration() {
   let intl;
   let planInterval;
   const tmp = closure_11();
-  let obj = planInterval(10681);
+  let obj = planInterval(10679);
   planInterval = obj.useNativeGiftContext().planInterval;
   const obj2 = { style: tmp.durationContainer, children: items };
   const obj3 = { style: tmp.durationTitle, variant: "body-sm/semibold", children: intl.string(planInterval(1114).t["8XT6Nf"]) };

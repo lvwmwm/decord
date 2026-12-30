@@ -1,10 +1,10 @@
-// Module ID: 19532
-// Function ID: 19533
+// Module ID: 19587
+// Function ID: 19588
 // Name: useSortedMemberApplications
 // Dependencies: [19, 6231, 504, 5771, 2]
 // Exports: useSortedMemberApplications
 
-// Module 19532 (useSortedMemberApplications)
+// Module 19587 (useSortedMemberApplications)
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5771 */;
 import react from "react" /* 19 */;
 import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6231 */;

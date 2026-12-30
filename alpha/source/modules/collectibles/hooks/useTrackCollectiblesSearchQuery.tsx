@@ -1,15 +1,15 @@
-// Module ID: 18579
-// Function ID: 18580
+// Module ID: 18634
+// Function ID: 18635
 // Name: useTrackCollectiblesSearchQuery
-// Dependencies: [19, 1073, 1071, 18574, 1259, 8943, 18573, 2]
+// Dependencies: [19, 1073, 1071, 18629, 1259, 8940, 18628, 2]
 // Exports: default, useClearPendingSearchQueryOnUnmount
 
-// Module 18579 (useTrackCollectiblesSearchQuery)
+// Module 18634 (useTrackCollectiblesSearchQuery)
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import useFilterState2 from "useFilterState" /* 18573 */;
-import usePageState3 from "usePageState" /* 18574 */;
+import useFilterState2 from "useFilterState" /* 18628 */;
+import usePageState3 from "usePageState" /* 18629 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -75,7 +75,7 @@ const result = size.fileFinishedImporting("modules/collectibles/hooks/useTrackCo
 
 export default function useTrackCollectiblesSearchQuery() {
   let sessionId;
-  obj = sessionId(8943);
+  obj = sessionId(8940);
   const collectiblesAnalyticsContext = obj.useCollectiblesAnalyticsContext();
   sessionId = undefined;
   if (collectiblesAnalyticsContext != null) {
@@ -103,7 +103,7 @@ export default function useTrackCollectiblesSearchQuery() {
       const tmp10 = require;
       const tmp8 = sessionId;
       if (closure_7 == null) {
-        const usePageState2 = tmp10(18574).usePageState;
+        const usePageState2 = tmp10(18629).usePageState;
         closure_7 = usePageState2.subscribe(trackIfResultsLoaded);
       }
       const obj2 = { collectibles_shop_session_id: tmp8, search_query_id: searchQueryId, input_method, suggestion_text: text, suggestion_position: position };

@@ -1,10 +1,10 @@
-// Module ID: 16358
-// Function ID: 16359
+// Module ID: 16421
+// Function ID: 16422
 // Name: UserProfileActivityButtons
-// Dependencies: [5, 19, 5249, 5250, 7642, 5767, 5262, 7975, 5330, 5340, 5302, 7974, 5591, 1071, 7951, 21, 5398, 575, 7835, 5320, 563, 16359, 6069, 16360, 9571, 5940, 1114, 6997, 5835, 5974, 11197, 10846, 1189, 8891, 12800, 6114, 16361, 9095, 5544, 8180, 9326, 7644, 1419, 8092, 8444, 9009, 11244, 1384, 8157, 2]
+// Dependencies: [5, 19, 5249, 5250, 7642, 5767, 5262, 7977, 5330, 5340, 5302, 7976, 5591, 1071, 7953, 21, 5398, 575, 7835, 5320, 563, 16422, 6069, 16423, 9569, 5940, 1114, 6997, 5835, 5974, 11216, 10844, 1189, 8888, 12818, 6114, 16424, 9092, 5544, 8177, 9324, 7644, 1419, 8089, 8441, 9006, 11263, 1384, 8154, 2]
 // Exports: ConnectPlatformButton, CustomActivityButton, JoinActivityButton, JoinGameActivityButton, PlayOnSpotifyButton, VoiceChannelButtons, WatchActivityButton
 
-// Module 16358 (UserProfileActivityButtons)
+// Module 16421 (UserProfileActivityButtons)
 import Fragment from "Fragment" /* 21 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,14 +17,14 @@ import components_Button_Button from "components/Button/Button" /* 5940 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import LinkingDefault from "Linking" /* 6114 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
-import authorizeConnectionDefault from "authorizeConnection" /* 8092 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8180 */;
-import isStreamingDefault from "isStreaming" /* 9095 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9326 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 11197 */;
-import getActivityChannelIdDefault from "getActivityChannelId" /* 16359 */;
-import getActivityJoinability from "getActivityJoinability" /* 16360 */;
-import getStreamURLDefault from "getStreamURL" /* 16361 */;
+import authorizeConnectionDefault from "authorizeConnection" /* 8089 */;
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8177 */;
+import isStreamingDefault from "isStreaming" /* 9092 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9324 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 11216 */;
+import getActivityChannelIdDefault from "getActivityChannelId" /* 16422 */;
+import getActivityJoinability from "getActivityJoinability" /* 16423 */;
+import getStreamURLDefault from "getStreamURL" /* 16424 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
@@ -32,14 +32,14 @@ import ChannelStore from "ChannelStore" /* 5250 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5767 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import LocalActivityStore from "LocalActivityStore" /* 7975 */;
+import LocalActivityStore from "LocalActivityStore" /* 7977 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7974 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7976 */;
 import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import Constants from "Constants" /* 1071 */;
-import SpotifyConstants from "SpotifyConstants" /* 7951 */;
+import SpotifyConstants from "SpotifyConstants" /* 7953 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
@@ -210,13 +210,13 @@ export function PlayOnSpotifyButton(arg0) {
   const tmp2 = sync_id;
   let tmp4 = null;
   const tmp = closure_20();
-  if (sync_id(10846)(activity)) {
+  if (sync_id(10844)(activity)) {
     tmp4 = null;
     if (null != sync_id) {
       const Button = components_Button_Button.Button;
       const intl = intl5.intl;
       let obj2 = { platform: activity.name };
-      let obj3 = { size: native.Icon.Sizes.SMALL, source: tmp2(8891), disableColor: true, style: tmp.icon };
+      let obj3 = { size: native.Icon.Sizes.SMALL, source: tmp2(8888), disableColor: true, style: tmp.icon };
       const Icon = native.Icon;
       tmp4 = <Button text={intl.formatToPlainString(intl5.t.LEgD7t, obj2)} icon={null} variant="secondary" onPress={_asyncToGenerator(async () => {
         let c1;

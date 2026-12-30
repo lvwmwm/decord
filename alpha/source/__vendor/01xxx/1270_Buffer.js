@@ -515,29 +515,29 @@ class Buffer {
   lastIndexOf(arg0, arg1, arg2) {
     return bidirectionalIndexOf(this, arg0, arg1, arg2, false);
   }
-  write(arg0, scrollLength, scrollLength2, arg3) {
+  write(arg0, NumberResult, NumberResult2, arg3) {
     let length;
     let num2;
     let str2;
     const self = this;
-    if (undefined === scrollLength) {
+    if (undefined === NumberResult) {
       length = self.length;
       str2 = "utf8";
       num2 = 0;
     } else {
-      if (undefined === scrollLength) {
-        if (typeof scrollLength === "string") {
+      if (undefined === NumberResult) {
+        if (typeof NumberResult === "string") {
           length = self.length;
           num2 = 0;
-          str2 = scrollLength;
+          str2 = NumberResult;
         }
       }
       const _isFinite = isFinite;
-      if (isFinite(scrollLength)) {
+      if (isFinite(NumberResult)) {
         const _isFinite2 = isFinite;
-        str2 = scrollLength;
+        str2 = NumberResult;
         num2 = tmp4;
-        if (isFinite(scrollLength)) {
+        if (isFinite(NumberResult)) {
           str2 = arg3;
           length = tmp5;
           num2 = tmp4;

@@ -1,14 +1,14 @@
-// Module ID: 12903
-// Function ID: 12904
+// Module ID: 12921
+// Function ID: 12922
 // Name: GameOrganizationLinkUnavailableActionSheet
-// Dependencies: [21, 11008, 7818, 1114, 2769, 2]
+// Dependencies: [21, 11006, 7818, 1114, 2769, 2]
 // Exports: default
 
-// Module 12903 (GameOrganizationLinkUnavailableActionSheet)
+// Module 12921 (GameOrganizationLinkUnavailableActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef2769 from "module_2769" /* 2769 */;
-import PromoSheet2 from "PromoSheet" /* 11008 */;
+import PromoSheet2 from "PromoSheet" /* 11006 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

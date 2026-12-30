@@ -1,17 +1,17 @@
-// Module ID: 11382
-// Function ID: 11383
+// Module ID: 11400
+// Function ID: 11401
 // Name: InAppNotificationUtils
-// Dependencies: [19, 11383, 1071, 12, 1273, 1363, 1088, 6794, 5786, 2]
+// Dependencies: [19, 11401, 1071, 12, 1273, 1363, 1088, 6794, 5786, 2]
 // Exports: extractMetadataFromNotification, generateInAppNotificationId, getMessagePreviewTextVariant, getNotificationDuration, isReactionMilestoneNotification, trackDismissed, useHasPreviewableMedia
 
-// Module 11382 (InAppNotificationUtils)
+// Module 11400 (InAppNotificationUtils)
 import _mod12 from "module_12" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import v1 from "v1" /* 1273 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
 import isForwardMessageDefault from "isForwardMessage" /* 6794 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 11383 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 11401 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -99,7 +99,7 @@ export function getNotificationDuration(ALERT) {
 export function useHasPreviewableMedia(message) {
   const items = [message];
   return react.useMemo(() => {
-    const f103362 = (type) => type.type === constants.GIFV;
+    const f103576 = (type) => type.type === constants.GIFV;
     let hasFlagResult = message.hasFlag(constants.IS_VOICE_MESSAGE);
     if (!hasFlagResult) {
       hasFlagResult = tmp.attachments.length > 0;
@@ -108,7 +108,7 @@ export function useHasPreviewableMedia(message) {
       let everyResult = tmp.embeds.length > 0;
       if (everyResult) {
         let embeds = tmp.embeds;
-        everyResult = embeds.every(f103362);
+        everyResult = embeds.every(f103576);
       }
       hasFlagResult = everyResult;
     }
@@ -126,7 +126,7 @@ export function useHasPreviewableMedia(message) {
             let everyResult = message.embeds.length > 0;
             if (everyResult) {
               const embeds = message.embeds;
-              everyResult = embeds.every(f103362);
+              everyResult = embeds.every(f103576);
             }
             hasFlagResult = everyResult;
           }

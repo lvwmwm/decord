@@ -1,15 +1,15 @@
-// Module ID: 21074
-// Function ID: 21075
+// Module ID: 21100
+// Function ID: 21101
 // Name: GuildSettingsIntegrationsStore
-// Dependencies: [5330, 20217, 9449, 1071, 20218, 12, 504, 572, 2]
+// Dependencies: [5330, 20242, 9447, 1071, 20243, 12, 504, 572, 2]
 
-// Module 21074 (GuildSettingsIntegrationsStore)
+// Module 21100 (GuildSettingsIntegrationsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 20218 */;
+import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 20243 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import WebhooksStore from "WebhooksStore" /* 20217 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
+import WebhooksStore from "WebhooksStore" /* 20242 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9447 */;
 import Constants from "Constants" /* 1071 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;

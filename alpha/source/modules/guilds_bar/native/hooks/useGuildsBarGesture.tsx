@@ -1,10 +1,10 @@
-// Module ID: 19119
-// Function ID: 19120
+// Module ID: 19172
+// Function ID: 19173
 // Name: useGuildsBarGesture
-// Dependencies: [5, 19, 17, 5262, 6263, 19120, 19117, 1662, 551, 5837, 5405, 12, 1245, 1114, 7609, 18791, 5917, 575, 5314, 13618, 1266, 6801, 5794, 10253, 1383, 1637, 5909, 19121, 19122, 10253, 12200, 7190, 1715, 2]
+// Dependencies: [5, 19, 17, 5262, 6263, 19173, 19170, 1662, 551, 5837, 5405, 12, 1245, 1114, 7609, 18846, 5917, 575, 5314, 13636, 1266, 6801, 5794, 10251, 1383, 1637, 5909, 19174, 19175, 10251, 12218, 7190, 1715, 2]
 // Exports: default
 
-// Module 19119 (useGuildsBarGesture)
+// Module 19172 (useGuildsBarGesture)
 import react_native from "react-native" /* 17 */;
 import intl15 from "intl" /* 1114 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
@@ -16,12 +16,12 @@ import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5909 */;
 import SortedGuildStore2 from "SortedGuildStore" /* 6263 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
 import FastList from "FastList" /* 7609 */;
-import ContextMenuState from "ContextMenuState" /* 10253 */;
+import ContextMenuState from "ContextMenuState" /* 10251 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 19120 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 19117 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 19173 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 19170 */;
 import "module_1662";
 import module_1662_mod from "module_1662" /* 1662 */;
 import debounce from "debounce" /* 551 */;
@@ -268,7 +268,7 @@ function getItemAndNodeFromTouchEvent(arg0, arg1, fastListRef, map) {
     sectionItemFromPosition = current.getSectionItemFromPosition(bound, map);
   }
   if (sectionItemFromPosition == null) {
-    sectionItemFromPosition = { item: "fileBytes", positionPercentage: false };
+    sectionItemFromPosition = { item: "exports", positionPercentage: false };
   }
   const item = sectionItemFromPosition.item;
   let tmp6;
@@ -702,7 +702,7 @@ export default function useGuildsBarGesture() {
         const close = menu.requestClose(-1 === activeIndex.get());
       }
     }
-    setStateShallow({ dragSpecs: "getCurrentUser", overSpecs: "fileBytes" });
+    setStateShallow({ dragSpecs: "channelId", overSpecs: "guildId" });
     const value = gestureState.get();
     if (null != value.mode) {
       const obj10 = { mode: null };
@@ -904,7 +904,7 @@ export default function useGuildsBarGesture() {
         id1 = node.id;
       }
       if (id !== id1) {
-        const ContextMenuStore = tmp66(10253).ContextMenuStore;
+        const ContextMenuStore = tmp66(10251).ContextMenuStore;
         if (null != ContextMenuStore.getState().menu) {
           const tmp66Result = ContextMenuState;
           tmp66Result.hideContextMenu();

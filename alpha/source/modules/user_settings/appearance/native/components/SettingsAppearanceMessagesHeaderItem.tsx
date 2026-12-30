@@ -1,10 +1,10 @@
-// Module ID: 17944
-// Function ID: 17945
+// Module ID: 18003
+// Function ID: 18004
 // Name: SettingsAppearanceMessagesHeaderItem
 // Dependencies: [19, 17, 21, 5398, 575, 5926, 1114, 2]
 // Exports: default
 
-// Module 17944 (SettingsAppearanceMessagesHeaderItem)
+// Module 18003 (SettingsAppearanceMessagesHeaderItem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

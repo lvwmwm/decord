@@ -1,16 +1,16 @@
-// Module ID: 13460
-// Function ID: 13461
+// Module ID: 13478
+// Function ID: 13479
 // Name: CheckpointTag
-// Dependencies: [32, 19, 17, 6339, 21, 5398, 575, 8279, 6707, 5926, 2]
+// Dependencies: [32, 19, 17, 6339, 21, 5398, 575, 8276, 6707, 5926, 2]
 // Exports: default
 
-// Module 13460 (CheckpointTag)
+// Module 13478 (CheckpointTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import CheckpointConstants from "CheckpointConstants" /* 6339 */;
 import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6707 */;
-import inlineStyles from "inlineStyles" /* 8279 */;
+import inlineStyles from "inlineStyles" /* 8276 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

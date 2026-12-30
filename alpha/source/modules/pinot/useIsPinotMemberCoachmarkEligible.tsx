@@ -1,14 +1,14 @@
-// Module ID: 12315
-// Function ID: 12316
+// Module ID: 12333
+// Function ID: 12334
 // Name: useIsPinotMemberCoachmarkEligible
-// Dependencies: [12310, 9428, 12316, 12313, 2]
+// Dependencies: [12328, 9426, 12334, 12331, 2]
 // Exports: useIsPinotMemberCoachmarkEligible
 
-// Module 12315 (useIsPinotMemberCoachmarkEligible)
-import PinotExperiment from "PinotExperiment" /* 9428 */;
-import useIsChannelPinotPromotable from "useIsChannelPinotPromotable" /* 12310 */;
-import useCanMessageInPinotChannel from "useCanMessageInPinotChannel" /* 12313 */;
-import PinotMemberSettingState from "PinotMemberSettingState" /* 12316 */;
+// Module 12333 (useIsPinotMemberCoachmarkEligible)
+import PinotExperiment from "PinotExperiment" /* 9426 */;
+import useIsChannelPinotPromotable from "useIsChannelPinotPromotable" /* 12328 */;
+import useCanMessageInPinotChannel from "useCanMessageInPinotChannel" /* 12331 */;
+import PinotMemberSettingState from "PinotMemberSettingState" /* 12334 */;
 import size from "module_2" /* 2 */;
 
 let c2 = true;

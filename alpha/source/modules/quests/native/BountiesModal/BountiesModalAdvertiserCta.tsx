@@ -1,19 +1,19 @@
-// Module ID: 17643
-// Function ID: 17644
+// Module ID: 17702
+// Function ID: 17703
 // Name: BountiesModalAdvertiserCta
-// Dependencies: [19, 5399, 6272, 21, 5952, 6862, 17644, 10073, 10075, 6279, 9949, 6277, 17645, 17606, 504, 1662, 17607, 8954, 2]
+// Dependencies: [19, 5399, 6272, 21, 5952, 6862, 17703, 10071, 10073, 6279, 9947, 6277, 17704, 17665, 504, 1662, 17666, 8951, 2]
 // Exports: default
 
-// Module 17643 (BountiesModalAdvertiserCta)
+// Module 17702 (BountiesModalAdvertiserCta)
 import Fragment from "Fragment" /* 21 */;
 import timing_timing from "timing/timing" /* 5952 */;
 import QuestConstants from "QuestConstants" /* 6272 */;
 import QuestContent from "QuestContent" /* 6277 */;
 import AdCreativeType from "AdCreativeType" /* 6279 */;
 import timingPresets from "timingPresets" /* 6862 */;
-import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8954 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 10075 */;
+import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8951 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9947 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 10073 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import size from "module_2" /* 2 */;
@@ -103,7 +103,7 @@ export default function BountiesModalAdvertiserCta(visible) {
   visible = visible.visible;
   let merged = Object.assign(visible, Object.assign({ visible: 0 }));
   let animatedStyle;
-  let obj = animatedStyle(17606);
+  let obj = animatedStyle(17665);
   const isBountiesModalTransitionsRefactorEnabled = obj.useIsBountiesModalTransitionsRefactorEnabled(QuestsExperimentLocations.VIDEO_MODAL_MOBILE);
   const obj2 = animatedStyle(504);
   let items = [AccessibilityStore];
@@ -147,7 +147,7 @@ export default function BountiesModalAdvertiserCta(visible) {
     const merged = Object.assign(arg0);
     return <BountiesModalAdvertiserCtaContent opacityStyle={arg1} transformStyle={animatedStyle} />;
   }, items3);
-  const tmp2Result2 = animatedStyle(17607);
+  const tmp2Result2 = animatedStyle(17666);
   const obj3 = { visible, entranceTiming: animatedStyle(6862).timingStandard, exitTiming: animatedStyle(6862).timingFast };
   const visibilityTransition = tmp2Result2.useVisibilityTransition(obj3);
   let shouldRender = visibilityTransition.shouldRender;

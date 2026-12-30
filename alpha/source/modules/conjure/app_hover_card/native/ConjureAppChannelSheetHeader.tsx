@@ -1,12 +1,12 @@
-// Module ID: 14390
-// Function ID: 14391
+// Module ID: 14408
+// Function ID: 14409
 // Name: ConjureAppChannelSheetHeader
-// Dependencies: [19, 5552, 21, 504, 12441, 12916, 12937, 12938, 2]
+// Dependencies: [19, 5552, 21, 504, 12459, 12934, 12955, 12956, 2]
 // Exports: default
 
-// Module 14390 (ConjureAppChannelSheetHeader)
+// Module 14408 (ConjureAppChannelSheetHeader)
 import Fragment from "Fragment" /* 21 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12441 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12459 */;
 import react from "react" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import size from "module_2" /* 2 */;
@@ -60,15 +60,15 @@ export default function ConjureAppChannelSheetHeader(arg0) {
     return conjureSharedProjectTypes(items);
   }, items2);
   let tmp5Result = null;
-  stateFromStores(12916);
+  stateFromStores(12934);
   if (null != originalCreator) {
     const obj3 = { originalCreator, guildId, onClose };
-    tmp5Result = tmp5(tmp(12937).ConjureAppOriginalCreator, obj3);
+    tmp5Result = tmp5(tmp(12955).ConjureAppOriginalCreator, obj3);
   }
   let tmp5Result2 = null;
   if (null != creator) {
     const obj4 = { creator, isCopy: null != originalCreator, guildId, onClose };
-    tmp5Result2 = tmp5(tmp6(12937), obj4);
+    tmp5Result2 = tmp5(tmp6(12955), obj4);
   }
   return <tmp7 application={application} coverURL={coverURL} onCoverError={onCoverError} onClose={onClose} types={memo} originalCreator={tmp5Result} actions={null} footer={tmp5Result2} />;
 };

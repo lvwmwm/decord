@@ -1,10 +1,10 @@
-// Module ID: 18612
-// Function ID: 18613
+// Module ID: 18667
+// Function ID: 18668
 // Name: PinotMemberSetting
-// Dependencies: [17, 1071, 8661, 21, 5398, 575, 12393, 1114, 3783, 9428, 12316, 2198, 5926, 8273, 2]
+// Dependencies: [17, 1071, 8658, 21, 5398, 575, 12411, 1114, 3783, 9426, 12334, 2198, 5926, 8270, 2]
 // Exports: usePinotDataPrivacySections
 
-// Module 18612 (PinotMemberSetting)
+// Module 18667 (PinotMemberSetting)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,12 +12,12 @@ import intl3 from "intl" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import _modDef3783 from "module_3783" /* 3783 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import SettingsConstants from "SettingsConstants" /* 8661 */;
-import PinotExperiment from "PinotExperiment" /* 9428 */;
-import PinotMemberSettingState from "PinotMemberSettingState" /* 12316 */;
+import SettingsConstants from "SettingsConstants" /* 8658 */;
+import PinotExperiment from "PinotExperiment" /* 9426 */;
+import PinotMemberSettingState from "PinotMemberSettingState" /* 12334 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
-import SettingBuilders from "SettingBuilders" /* 12393 */;
+import SettingBuilders from "SettingBuilders" /* 12411 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -44,7 +44,7 @@ function PinotMemberSettingFooter() {
   const tmp8 = metroRequire;
   if (locked) {
     const obj5 = { type: "info", message: intl2.format(_modDef3783.Z9bKIJ, obj6), role: "none" };
-    const InlineNotice = tmp2(8273).InlineNotice;
+    const InlineNotice = tmp2(8270).InlineNotice;
     intl2 = tmp2(1114).intl;
     obj6 = { learnMoreURL: articleURL };
     tmp8Result = tmp8(InlineNotice, obj5);

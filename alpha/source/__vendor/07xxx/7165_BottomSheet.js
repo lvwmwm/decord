@@ -1170,7 +1170,7 @@ class BottomSheet {
     const tmp141Result16 = DEFAULT_DYNAMIC_SIZING(handleSnapToPosition, items45);
     const snapToPosition = tmp141Result16;
     const tmp33Result69 = tmp33(tmp34[6]);
-    const stableCallback1 = tmp33Result69.useStableCallback(function handleSetToIndex(arg0, scrollLength) {
+    const stableCallback1 = tmp33Result69.useStableCallback(function handleSetToIndex(arg0, NumberResult) {
       let tmp11;
       let tmp12;
       let tmp13;
@@ -1193,12 +1193,12 @@ class BottomSheet {
         }
         tmp4(tmp5, `'index' was provided but out of the provided snap points range! expected value to be between -1, ${arr.length - 1}`);
         if (!sharedValue7.value) {
-          if (undefined !== scrollLength) {
+          if (undefined !== NumberResult) {
             let bound;
             const _Number = Number;
-            if (Number.isFinite(scrollLength)) {
+            if (Number.isFinite(NumberResult)) {
               const _Math = Math;
-              bound = Math.max(0, scrollLength);
+              bound = Math.max(0, NumberResult);
             }
             if (undefined !== bound) {
               sharedValue6.value = false;

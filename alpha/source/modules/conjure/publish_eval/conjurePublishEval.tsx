@@ -1,26 +1,26 @@
-// Module ID: 11078
-// Function ID: 11079
+// Module ID: 11089
+// Function ID: 11090
 // Name: conjurePublishEval
-// Dependencies: [32, 5, 19, 5262, 1392, 7979, 5552, 8000, 11079, 11080, 1071, 11081, 504, 11082, 11083, 572, 4499, 1114, 11084, 2]
+// Dependencies: [32, 5, 19, 5262, 1392, 7981, 5552, 8005, 11090, 11091, 1071, 11092, 504, 11093, 11094, 572, 4499, 1114, 11095, 2]
 // Exports: conjurePublishEvalDimensionLabel, conjurePublishEvalScoreLabel, dismissConjurePublishEval, getPendingConjurePublishEval, requestConjurePublishEval, useActiveConjurePublishEval, useConjurePublishEvalForm, usePendingConjurePublishEval, useVisibleConjurePublishEval
 
-// Module 11078 (conjurePublishEval)
+// Module 11089 (conjurePublishEval)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjurePublishEvalTypes from "ConjurePublishEvalTypes" /* 11081 */;
-import conjurePublishEvalVisit2 from "conjurePublishEvalVisit" /* 11083 */;
+import ConjurePublishEvalTypes from "ConjurePublishEvalTypes" /* 11092 */;
+import conjurePublishEvalVisit2 from "conjurePublishEvalVisit" /* 11094 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjureChatStore from "ConjureChatStore" /* 7979 */;
+import ConjureChatStore from "ConjureChatStore" /* 7981 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8000 */;
-import ConjurePublishEvalCooldownStore from "ConjurePublishEvalCooldownStore" /* 11079 */;
-import ConjurePublishEvalStore from "ConjurePublishEvalStore" /* 11080 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
+import ConjurePublishEvalCooldownStore from "ConjurePublishEvalCooldownStore" /* 11090 */;
+import ConjurePublishEvalStore from "ConjurePublishEvalStore" /* 11091 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -57,7 +57,7 @@ function useConjurePublishEvalSoak(projectId, arg1) {
   }, items1);
   let result = null;
   if (null != stateFromStores) {
-    const tmpResult = tmp(11081);
+    const tmpResult = tmp(11092);
     result = tmpResult.conjurePublishEvalShowAt(stateFromStores, arg1);
   }
   importDefault = result;
@@ -74,8 +74,8 @@ function useConjurePublishEvalSoak(projectId, arg1) {
     tmp3 = closure_14;
   }, items2);
   let createdAt;
-  const useConjureTipClock = tmp(11082).useConjureTipClock;
-  tmp(11082);
+  const useConjureTipClock = tmp(11093).useConjureTipClock;
+  tmp(11093);
   if (stateFromStores != null) {
     createdAt = stateFromStores.createdAt;
   }
@@ -86,7 +86,7 @@ function useConjurePublishEvalSoak(projectId, arg1) {
   if (null != stateFromStores) {
     if (null != result) {
       let obj2;
-      const tmpResult4 = tmp(11081);
+      const tmpResult4 = tmp(11092);
       if (!tmpResult4.isConjurePublishEvalExpired(stateFromStores, conjureTipClock)) {
         obj2 = { active: stateFromStores, soaked: conjureTipClock >= result };
       }

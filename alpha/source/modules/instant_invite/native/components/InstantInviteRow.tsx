@@ -1,22 +1,22 @@
-// Module ID: 10990
-// Function ID: 10991
+// Module ID: 10988
+// Function ID: 10989
 // Name: InstantInviteRow
-// Dependencies: [19, 17, 5250, 10928, 5262, 10940, 1392, 10991, 6038, 21, 5398, 575, 504, 6023, 5407, 1114, 10929, 10992, 7032, 1189, 9497, 5599, 1419, 2162, 5926, 7023, 10993, 2]
+// Dependencies: [19, 17, 5250, 10926, 5262, 10938, 1392, 10989, 6038, 21, 5398, 575, 504, 6023, 5407, 1114, 10927, 10990, 7032, 1189, 9495, 5599, 1419, 2162, 5926, 7023, 10991, 2]
 
-// Module 10990 (InstantInviteRow)
+// Module 10988 (InstantInviteRow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 6038 */;
-import InstantInviteUtils from "InstantInviteUtils" /* 10929 */;
-import InviteQueue from "InviteQueue" /* 10992 */;
+import InstantInviteUtils from "InstantInviteUtils" /* 10927 */;
+import InviteQueue from "InviteQueue" /* 10990 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10928 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10926 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10940 */;
+import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10938 */;
 import UserStore from "UserStore" /* 1392 */;
-import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10991 */;
+import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10989 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -49,7 +49,7 @@ const memoResult = react.memo(function InstantInviteRow(row) {
   ({ start, end } = row);
   const id = row.item.id;
   let tmp2 = row;
-  let tmp3 = onPressAvatar;
+  const tmp3 = onPressAvatar;
   let tmp = closure_13();
   let obj = row(onPressAvatar[12]);
   const items = [id];
@@ -137,7 +137,7 @@ const memoResult = react.memo(function InstantInviteRow(row) {
       }
       function handlePress() {
         let obj3;
-        let obj5;
+        let obj4;
         let obj6;
         const tmp = code;
         if (null != code) {
@@ -162,28 +162,28 @@ const memoResult = react.memo(function InstantInviteRow(row) {
               if (InstantInviteUtils.RowTypes.GROUP_DM === type) {
                 if (null != tmp) {
                   const obj2 = { inviteKey: tmp, type: InviteQueue.InvitePropertiesType.GROUP_DM, channel: ChannelStore.getChannel(id), location: "Invite Action Sheet", inviteAnalyticsMetadata: obj3 };
-                  const enqueue3 = InviteQueueDefault.enqueue;
+                  const enqueue2 = InviteQueueDefault.enqueue;
                   InviteQueueDefault;
                   obj3 = { suggestionData: InviteSuggestionsStore.getSelectedInviteMetadata(row), source: ChannelStore };
-                  enqueue3(obj2, handleSendState);
+                  enqueue2(obj2, handleSendState);
                 }
               } else if (InstantInviteUtils.RowTypes.CHANNEL === type) {
                 if (null != tmp) {
-                  const obj4 = { inviteKey: tmp, type: InviteQueue.InvitePropertiesType.CHANNEL, channel: ChannelStore.getChannel(id), location: "Invite Action Sheet", inviteAnalyticsMetadata: obj5 };
-                  const enqueue2 = InviteQueueDefault.enqueue;
+                  const obj = { inviteKey: tmp, type: InviteQueue.InvitePropertiesType.CHANNEL, channel: ChannelStore.getChannel(id), location: "Invite Action Sheet", inviteAnalyticsMetadata: obj4 };
+                  const enqueue = InviteQueueDefault.enqueue;
                   InviteQueueDefault;
-                  obj5 = { suggestionData: InviteSuggestionsStore.getSelectedInviteMetadata(row), source: ChannelStore };
-                  enqueue2(obj4, handleSendState);
+                  obj4 = { suggestionData: InviteSuggestionsStore.getSelectedInviteMetadata(row), source: ChannelStore };
+                  enqueue(obj, handleSendState);
                 }
               }
             }
           }
           if (null != tmp) {
-            const tmp3 = InviteQueueDefault;
-            const enqueue = tmp3.enqueue;
-            const obj = { inviteKey: tmp, type: InviteQueue.InvitePropertiesType.USER, user: UserStore.getUser(id), location: "Invite Action Sheet", inviteAnalyticsMetadata: obj6 };
+            const obj5 = { inviteKey: tmp, type: InviteQueue.InvitePropertiesType.USER, user: UserStore.getUser(id), location: "Invite Action Sheet", inviteAnalyticsMetadata: obj6 };
+            const enqueue3 = InviteQueueDefault.enqueue;
+            InviteQueueDefault;
             obj6 = { suggestionData: InviteSuggestionsStore.getSelectedInviteMetadata(row), source: ChannelStore };
-            enqueue(obj, handleSendState);
+            enqueue3(obj5, handleSendState);
           }
         }
       }

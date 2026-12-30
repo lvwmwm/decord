@@ -1,24 +1,24 @@
-// Module ID: 18850
-// Function ID: 18851
+// Module ID: 18905
+// Function ID: 18906
 // Name: HappeningNowCardActivitySubtitle
-// Dependencies: [19, 17, 5250, 21, 5398, 504, 6023, 17948, 9459, 5788, 1114, 9095, 10846, 2]
+// Dependencies: [19, 17, 5250, 21, 5398, 504, 6023, 18007, 9457, 5788, 1114, 9092, 10844, 2]
 // Exports: HappeningNowActivityCardSubtitle, HappeningNowVoiceCardSubtitle
 
-// Module 18850 (HappeningNowCardActivitySubtitle)
+// Module 18905 (HappeningNowCardActivitySubtitle)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import ActivityTypes from "ActivityTypes" /* 5788 */;
 import useChannelNameDefault from "useChannelName" /* 6023 */;
-import isStreamingDefault from "isStreaming" /* 9095 */;
-import HappeningNowCard from "HappeningNowCard" /* 17948 */;
+import isStreamingDefault from "isStreaming" /* 9092 */;
+import HappeningNowCard from "HappeningNowCard" /* 18007 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let tmp4;
-const getChannelA11yLabelDefault = tmp4(9459);
+const getChannelA11yLabelDefault = tmp4(9457);
 const View = react_native.View;
 const jsx = Fragment.jsx;
 let closure_6 = createStyles.createStyles({ cardDetails: { marginTop: 2, flexDirection: "row", alignItems: "center" } });
@@ -31,7 +31,7 @@ export function HappeningNowVoiceCardSubtitle(voiceState) {
   const obj = voiceState(504);
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(voiceState.channelId));
   useChannelNameDefault(stateFromStores);
-  const HappeningNowCardSubtitle = voiceState(17948).HappeningNowCardSubtitle;
+  const HappeningNowCardSubtitle = voiceState(18007).HappeningNowCardSubtitle;
   if (null != stateFromStores) {
     const obj3 = { channel: stateFromStores };
     getChannelA11yLabelDefault(obj3);
@@ -82,7 +82,7 @@ export function HappeningNowActivityCardSubtitle(activity) {
         }
         name2 = activity.name;
       } else {
-        if (tmp5(10846)(activity)) {
+        if (tmp5(10844)(activity)) {
           if (null != activity.details) {
             if (null != activity.state) {
               const _HermesInternal = HermesInternal;

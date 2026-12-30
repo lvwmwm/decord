@@ -1,14 +1,14 @@
-// Module ID: 12605
-// Function ID: 12606
+// Module ID: 12623
+// Function ID: 12624
 // Name: GuildHighlightsNotificationsActionCreators
-// Dependencies: [12606, 1071, 5835, 12607, 2128, 1114, 1259, 2]
+// Dependencies: [12624, 1071, 5835, 12625, 2128, 1114, 1259, 2]
 // Exports: openGuildHighlightNotificationForPush
 
-// Module 12605 (GuildHighlightsNotificationsActionCreators)
+// Module 12623 (GuildHighlightsNotificationsActionCreators)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import Constants2 from "Constants" /* 12606 */;
+import Constants2 from "Constants" /* 12624 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -64,7 +64,7 @@ export function openGuildHighlightNotificationForPush(guild_id2, message, notifi
     }
   };
   const obj3 = { value: constants.TOO_MANY, label: intl.string(require("intl").t.pLeQp0) };
-  const tmp2 = require("asyncRequire")(12607, dependencyMap.paths);
+  const tmp2 = require("asyncRequire")(12625, dependencyMap.paths);
   intl = require("intl").intl;
   items = [obj3, , , , ];
   const obj4 = { value: constants.IRRELEVANT_CHANNEL, label: intl2.string(require("intl").t.Lu4n25) };

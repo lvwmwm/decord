@@ -1,10 +1,10 @@
-// Module ID: 20105
-// Function ID: 20106
+// Module ID: 20130
+// Function ID: 20131
 // Name: FavoritesEmptyState
-// Dependencies: [19, 17, 21, 5398, 575, 14358, 11010, 5925, 5926, 1114, 4077, 5940, 14320, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 14376, 11008, 5925, 5926, 1114, 4077, 5940, 14338, 2]
 // Exports: default
 
-// Module 20105 (FavoritesEmptyState)
+// Module 20130 (FavoritesEmptyState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -12,9 +12,9 @@ import _modDef4077 from "module_4077" /* 4077 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
-import FavoritesSpotIllustration from "FavoritesSpotIllustration" /* 11010 */;
-import PlusMediumIcon from "PlusMediumIcon" /* 14320 */;
-import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 14358 */;
+import FavoritesSpotIllustration from "FavoritesSpotIllustration" /* 11008 */;
+import PlusMediumIcon from "PlusMediumIcon" /* 14338 */;
+import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 14376 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

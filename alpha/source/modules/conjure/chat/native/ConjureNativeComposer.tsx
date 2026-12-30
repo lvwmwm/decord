@@ -1,10 +1,10 @@
-// Module ID: 19871
-// Function ID: 19872
+// Module ID: 15149
+// Function ID: 15150
 // Name: ConjureNativeComposer
-// Dependencies: [5, 32, 19, 17, 5399, 8050, 19539, 11913, 21, 575, 5398, 1114, 4499, 5917, 11912, 8274, 19538, 7985, 19872, 15625, 19541, 1383, 13556, 13006, 19543, 11267, 7574, 11185, 19651, 19873, 11146, 11187, 504, 19542, 11192, 11462, 14047, 10842, 11463, 12999, 12055, 5835, 11312, 13767, 15195, 17597, 12338, 13774, 10251, 10273, 13781, 5431, 12444, 5599, 19633, 19874, 5926, 19875, 7146, 19876, 15996, 16000, 19656, 2]
+// Dependencies: [5, 32, 19, 17, 5399, 8062, 15141, 11931, 21, 575, 5398, 1114, 4499, 5917, 11930, 8271, 15140, 7987, 15150, 15152, 15143, 1383, 13574, 13024, 15145, 11286, 7574, 11204, 15151, 15153, 11167, 11206, 504, 15144, 11211, 11480, 14065, 10840, 11481, 13017, 12073, 5835, 11330, 13785, 15154, 15156, 12356, 13792, 10249, 10271, 13799, 5431, 12462, 5599, 15158, 15159, 5926, 15160, 7146, 15162, 15169, 15173, 15178, 2]
 // Exports: default
 
-// Module 19871 (ConjureNativeComposer)
+// Module 15149 (ConjureNativeComposer)
 import nativeDefault from "native" /* 575 */;
 import intl11 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -12,36 +12,36 @@ import _modDef4499 from "module_4499" /* 4499 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
 import useToken from "useToken" /* 5917 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import PlusLargeIcon from "PlusLargeIcon" /* 10273 */;
-import MusicIcon from "MusicIcon" /* 10842 */;
-import conjureStoredAttachments2 from "conjureStoredAttachments" /* 11185 */;
-import openConjureNativeImages from "openConjureNativeImages" /* 11192 */;
-import conjureComposerPrefill2 from "conjureComposerPrefill" /* 11267 */;
-import ConjureModelSettingsSheet from "ConjureModelSettingsSheet" /* 11312 */;
-import ImageCarouselConstants from "ImageCarouselConstants" /* 11913 */;
-import ChatArrowRightIcon from "ChatArrowRightIcon" /* 12055 */;
-import ArrowLargeUpIcon from "ArrowLargeUpIcon" /* 12338 */;
-import FileUpIcon from "FileUpIcon" /* 12999 */;
-import ChatInputParser from "ChatInputParser" /* 13006 */;
-import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 13556 */;
-import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13767 */;
-import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13774 */;
-import ImagesIcon from "ImagesIcon" /* 14047 */;
-import StopIcon from "StopIcon" /* 15195 */;
-import FiltersHorizontalIcon from "FiltersHorizontalIcon" /* 17597 */;
-import ConjureChatActionCreators from "ConjureChatActionCreators" /* 19541 */;
-import conjurePickedFiles from "conjurePickedFiles" /* 19542 */;
-import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19543 */;
-import ConjureDesignFeedback from "ConjureDesignFeedback" /* 19633 */;
-import conjureMentions from "conjureMentions" /* 19651 */;
-import conjureComposerPills from "conjureComposerPills" /* 19872 */;
+import PlusLargeIcon from "PlusLargeIcon" /* 10271 */;
+import MusicIcon from "MusicIcon" /* 10840 */;
+import conjureStoredAttachments2 from "conjureStoredAttachments" /* 11204 */;
+import openConjureNativeImages from "openConjureNativeImages" /* 11211 */;
+import conjureComposerPrefill2 from "conjureComposerPrefill" /* 11286 */;
+import ConjureModelSettingsSheet from "ConjureModelSettingsSheet" /* 11330 */;
+import ImageCarouselConstants from "ImageCarouselConstants" /* 11931 */;
+import ChatArrowRightIcon from "ChatArrowRightIcon" /* 12073 */;
+import ArrowLargeUpIcon from "ArrowLargeUpIcon" /* 12356 */;
+import FileUpIcon from "FileUpIcon" /* 13017 */;
+import ChatInputParser from "ChatInputParser" /* 13024 */;
+import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 13574 */;
+import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13785 */;
+import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13792 */;
+import ImagesIcon from "ImagesIcon" /* 14065 */;
+import ConjureChatActionCreators from "ConjureChatActionCreators" /* 15143 */;
+import conjurePickedFiles from "conjurePickedFiles" /* 15144 */;
+import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 15145 */;
+import conjureComposerPills from "conjureComposerPills" /* 15150 */;
+import conjureMentions from "conjureMentions" /* 15151 */;
+import StopIcon from "StopIcon" /* 15154 */;
+import FiltersHorizontalIcon from "FiltersHorizontalIcon" /* 15156 */;
+import ConjureDesignFeedback from "ConjureDesignFeedback" /* 15158 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 8050 */;
-import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 19539 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 8062 */;
+import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 15141 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -69,6 +69,9 @@ let obj19;
 let obj2;
 let obj20;
 let obj21;
+let obj22;
+let obj23;
+let obj24;
 let obj4;
 let obj5;
 let obj6;
@@ -108,7 +111,7 @@ function ConjureNativeDraftTile(draft) {
   const callback = react.useCallback(() => onOpen(draft.localId), items);
   const callback1 = react.useCallback(() => onRemove(draft.localId), items1);
   const obj2 = { itemKey: String(draft.localId), uri: str2, fileName: draft.name, isImage: startsWithResult, isVideo: contentType2.startsWith("video/"), accessibilityLabel: formatToPlainStringResult, accessibilityHint: formatToPlainStringResult1, removeAccessibilityLabel: intl5.formatToPlainString(intl11.t.FxKgb3, obj8), onPress: tmp14, onRemove: callback1, children: tmp11Result };
-  const ImageCarouselTile = tmp2(11912).ImageCarouselTile;
+  const ImageCarouselTile = tmp2(11930).ImageCarouselTile;
   str2 = draft.previewUrl;
   if (str2 == null) {
     str2 = "";
@@ -149,7 +152,7 @@ function ConjureNativeDraftTile(draft) {
     if ("error" === draft.status) {
       const obj11 = { style: tmp.draftOverlay, children: authStore2(WarningIcon, obj21) };
       obj21 = { size: "sm", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
-      WarningIcon = tmp2(8274).WarningIcon;
+      WarningIcon = tmp2(8271).WarningIcon;
       tmp11Result = tmp11(metroImportAll, obj11);
     }
   }
@@ -164,30 +167,34 @@ let obj = { pill: obj2 };
 obj2 = { backgroundColor: nativeDefault.colors.MENTION_BACKGROUND, color: nativeDefault.colors.MENTION_FOREGROUND, borderRadius: nativeDefault.radii.xs };
 let closure_16 = createStyles.createStyles(obj);
 createStyles = createStyles_mod;
-let obj3 = { container: obj4, containerFlushTop: { paddingTop: 0 }, box: obj5, boxFocused: obj6, boxSending: obj7, sendingStatus: obj8, replyBar: obj9, replyTarget: obj10, replyPreview: { flex: 1 }, boxContentsStacked: obj11, actionsRow: obj12, actionsAccessory: { flex: 1, flexDirection: "row" }, boxContents: obj13, input: obj14, prefixPill: obj15, inputStacked: obj16, draftCarousel: { marginTop: -IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING, marginBottom: 0 }, draftOverlay: obj17, roundActionButton: obj18, trailingButton: size, trailingSlot: { alignItems: "center", justifyContent: "center" }, promptSendButton: size1, sendButtonActive: obj19, sendIconActive: obj20, promptSendIcon: size2, sendingButton: obj21 };
+let obj3 = { container: obj4, containerFlushTop: { paddingTop: 0 }, boxShadowStacked: obj5, box: obj6, boxStacked: obj7, boxFocused: obj8, boxStackedFocused: obj9, boxSending: obj10, sendingStatus: obj11, replyBar: obj12, replyTarget: obj13, replyPreview: { flex: 1 }, boxContentsStacked: obj14, actionsRow: obj15, actionsAccessory: { flex: 1, flexDirection: "row" }, boxContents: obj16, input: obj17, prefixPill: obj18, inputStacked: obj19, draftCarousel: { marginTop: -IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING, marginBottom: 0 }, draftOverlay: obj20, roundActionButton: obj21, trailingButton: size, trailingSlot: { alignItems: "center", justifyContent: "center" }, promptSendButton: size1, sendButtonActive: obj22, sendIconActive: obj23, promptSendIcon: size2, sendingButton: obj24 };
 obj4 = { paddingHorizontal: nativeDefault.modules.mobile.CHAT_INPUT_CONTAINER_HORIZONTAL_PADDING, paddingTop: nativeDefault.space.PX_4, paddingBottom: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 };
 createStyles = createStyles.createStyles;
-obj5 = { backgroundColor: nativeDefault.colors.MOBILE_CHATINPUT_BACKGROUND_DEFAULT, borderWidth: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_ACCESSORY_BORDER_WIDTH, borderColor: nativeDefault.colors.MOBILE_CHATINPUT_BORDER_DEFAULT, borderRadius: nativeDefault.radii.xl, overflow: "hidden" };
-obj6 = { backgroundColor: nativeDefault.colors.MOBILE_CHATINPUT_BACKGROUND_ACTIVE, borderColor: nativeDefault.colors.MOBILE_CHATINPUT_BORDER_ACTIVE };
-obj7 = { borderColor: nativeDefault.colors.BACKGROUND_BRAND };
-obj8 = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingStart: nativeDefault.space.PX_8 };
-obj9 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_8, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: nativeDefault.colors.BORDER_SUBTLE };
-obj10 = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
-obj11 = { paddingHorizontal: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_CONTENT_PADDING_HORIZONTAL, paddingVertical: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_CONTENT_PADDING_VERTICAL, gap: nativeDefault.space.PX_4 };
-obj12 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_CONTENT_GAP };
-obj13 = { flexDirection: "row", alignItems: "flex-end", paddingHorizontal: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_CONTENT_PADDING_HORIZONTAL, paddingVertical: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_CONTENT_PADDING_VERTICAL, gap: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_CONTENT_GAP };
-obj14 = { flex: 1, paddingHorizontal: nativeDefault.space.PX_4 };
-obj15 = { alignItems: "center", justifyContent: "center", minWidth: nativeDefault.space.PX_24, minHeight: nativeDefault.space.PX_24, paddingHorizontal: nativeDefault.space.PX_6, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.INTERACTIVE_ACCENT_BACKGROUND_DEFAULT };
-obj16 = { paddingHorizontal: nativeDefault.space.PX_4 };
-obj17 = { alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_SCRIM_LIGHTBOX };
-let merged = Object.assign(StyleSheet.absoluteFillObject);
-obj18 = { borderRadius: nativeDefault.radii.round };
+obj5 = { borderRadius: nativeDefault.radii.xl, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
+let merged = Object.assign(nativeDefault.shadows.SHADOW_HIGH);
+obj6 = { backgroundColor: nativeDefault.colors.MOBILE_CHATINPUT_BACKGROUND_DEFAULT, borderWidth: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_ACCESSORY_BORDER_WIDTH, borderColor: nativeDefault.colors.MOBILE_CHATINPUT_BORDER_DEFAULT, borderRadius: nativeDefault.radii.xl, overflow: "hidden" };
+obj7 = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderColor: nativeDefault.colors.BORDER_NORMAL };
+obj8 = { backgroundColor: nativeDefault.colors.MOBILE_CHATINPUT_BACKGROUND_ACTIVE, borderColor: nativeDefault.colors.MOBILE_CHATINPUT_BORDER_ACTIVE };
+obj9 = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderColor: nativeDefault.colors.BORDER_STRONG };
+obj10 = { borderColor: nativeDefault.colors.BACKGROUND_BRAND };
+obj11 = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingStart: nativeDefault.space.PX_8 };
+obj12 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_8, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: nativeDefault.colors.BORDER_SUBTLE };
+obj13 = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
+obj14 = { paddingHorizontal: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_CONTENT_PADDING_HORIZONTAL, paddingVertical: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_CONTENT_PADDING_VERTICAL, gap: nativeDefault.space.PX_4 };
+obj15 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_CONTENT_GAP };
+obj16 = { flexDirection: "row", alignItems: "flex-end", paddingHorizontal: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_CONTENT_PADDING_HORIZONTAL, paddingVertical: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_CONTENT_PADDING_VERTICAL, gap: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_CONTENT_GAP };
+obj17 = { flex: 1, paddingHorizontal: nativeDefault.space.PX_4 };
+obj18 = { alignItems: "center", justifyContent: "center", minWidth: nativeDefault.space.PX_24, minHeight: nativeDefault.space.PX_24, paddingHorizontal: nativeDefault.space.PX_6, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.INTERACTIVE_ACCENT_BACKGROUND_DEFAULT };
+obj19 = { paddingHorizontal: nativeDefault.space.PX_4 };
+obj20 = { alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_SCRIM_LIGHTBOX };
+let merged1 = Object.assign(StyleSheet.absoluteFillObject);
+obj21 = { borderRadius: nativeDefault.radii.round };
 size = { width: nativeDefault.modules.mobile.CHAT_INPUT_SEND_BUTTON_WIDTH, height: nativeDefault.modules.mobile.CHAT_INPUT_SEND_BUTTON_HEIGHT, borderRadius: nativeDefault.radii.round };
 size1 = { width: nativeDefault.space.PX_32, height: nativeDefault.space.PX_32, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };
-obj19 = { backgroundColor: nativeDefault.colors.CHAT_INPUT_SEND_BUTTON_ACTIVE_BACKGROUND };
-obj20 = { tintColor: nativeDefault.colors.CHAT_INPUT_SEND_BUTTON_ICON_ACTIVE_TINT };
+obj22 = { backgroundColor: nativeDefault.colors.CHAT_INPUT_SEND_BUTTON_ACTIVE_BACKGROUND };
+obj23 = { tintColor: nativeDefault.colors.CHAT_INPUT_SEND_BUTTON_ICON_ACTIVE_TINT };
 size2 = { width: nativeDefault.space.PX_20, height: nativeDefault.space.PX_20, tintColor: nativeDefault.colors.ICON_OVERLAY_LIGHT };
-obj21 = { alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.CHAT_INPUT_SEND_BUTTON_ACTIVE_BACKGROUND };
+obj24 = { alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.CHAT_INPUT_SEND_BUTTON_ACTIVE_BACKGROUND };
 let closure_17 = createStyles(obj3);
 let c20 = 1;
 size = size_mod;
@@ -200,7 +207,6 @@ export default function ConjureNativeComposer(projectId) {
   let _undefined2;
   let _undefined3;
   let aiPaused;
-  let boxFocused;
   let c34;
   let c35;
   let callback14Result;
@@ -224,10 +230,11 @@ export default function ConjureNativeComposer(projectId) {
   let items47;
   let items49;
   let num2;
-  let obj18;
-  let obj20;
-  let obj23;
-  let obj34;
+  let obj15;
+  let obj19;
+  let obj21;
+  let obj24;
+  let obj35;
   let obj5;
   let obj7;
   let obj8;
@@ -237,10 +244,11 @@ export default function ConjureNativeComposer(projectId) {
   let sending;
   let stackedAccessory;
   let stringResult;
-  let tmp117;
+  let tmp119;
   let tmp23;
-  let tmp35;
-  let tmp46Result3;
+  let tmp34;
+  let tmp36;
+  let tmp47Result3;
   projectId = projectId.projectId;
   ({ canSend, aiPaused } = projectId);
   if (aiPaused === undefined) {
@@ -463,9 +471,9 @@ export default function ConjureNativeComposer(projectId) {
     }
     return mapped;
   }, items7);
-  [boxFocused, c34] = tmp12(obj3.useState(false), 2);
+  [tmp34, c34] = tmp12(obj3.useState(false), 2);
   tmp12(obj3.useState(false), 2);
-  [tmp35, c35] = tmp12(obj3.useState(null), 2);
+  [tmp36, c35] = tmp12(obj3.useState(null), 2);
   tmp12(obj3.useState(null), 2);
   callback2 = obj3.useCallback(() => {
     const obj = ChatInputNativeCommandsDefault;
@@ -550,22 +558,22 @@ export default function ConjureNativeComposer(projectId) {
     return result;
   }, items10);
   let text;
-  const tmp47 = running(tmp8[29]);
+  const tmp48 = running(tmp8[29]);
   if (memo1 != null) {
     text = memo1.text;
   }
   if (text == null) {
     text = null;
   }
-  const tmp47Result = tmp47(projectId, text);
-  closure_42 = tmp47Result;
+  const tmp48Result = tmp48(projectId, text);
+  closure_42 = tmp48Result;
   let str2 = null;
-  const tmp46Result = running(tmp8[29]);
+  const tmp47Result = running(tmp8[29]);
   if (str.includes("@")) {
     str2 = "";
   }
-  const tmp46ResultResult = tmp46Result(projectId, str2, false);
-  closure_43 = tmp46ResultResult;
+  const tmp47ResultResult = tmp47Result(projectId, str2, false);
+  closure_43 = tmp47ResultResult;
   start = undefined;
   if (memo1 != null) {
     start = memo1.start;
@@ -580,7 +588,7 @@ export default function ConjureNativeComposer(projectId) {
       conjureStoredAttachments = obj.fetchConjureStoredAttachments(projectId);
     }
   }, items11);
-  const items12 = [memo1, tmp47Result, conjureStoredAttachments];
+  const items12 = [memo1, tmp48Result, conjureStoredAttachments];
   const memo2 = obj3.useMemo(() => {
     let items;
     if (null == memo1) {
@@ -655,13 +663,13 @@ export default function ConjureNativeComposer(projectId) {
     }
   }, items13);
   const tmp7Result17 = tmp7(tmp8[13]);
-  const token = tmp7Result17.useToken(tmp46(tmp8[9]).modules.mobile.CHAT_INPUT_ACTION_BUTTON_SIZE);
+  const token = tmp7Result17.useToken(tmp47(tmp8[9]).modules.mobile.CHAT_INPUT_ACTION_BUTTON_SIZE);
   const tmp7Result18 = tmp7(tmp8[13]);
-  const token1 = tmp7Result18.useToken(tmp46(tmp8[9]).modules.mobile.CHAT_INPUT_SEND_BUTTON_HEIGHT);
+  const token1 = tmp7Result18.useToken(tmp47(tmp8[9]).modules.mobile.CHAT_INPUT_SEND_BUTTON_HEIGHT);
   const tmp7Result19 = tmp7(tmp8[13]);
-  const token2 = tmp7Result19.useToken(tmp46(tmp8[9]).modules.mobile.CHAT_INPUT_SEND_BUTTON_WIDTH);
+  const token2 = tmp7Result19.useToken(tmp47(tmp8[9]).modules.mobile.CHAT_INPUT_SEND_BUTTON_WIDTH);
   const tmp7Result20 = tmp7(tmp8[13]);
-  const token3 = tmp7Result20.useToken(tmp46(tmp8[9]).modules.mobile.CHAT_INPUT_ACTION_BUTTON_MARGIN);
+  const token3 = tmp7Result20.useToken(tmp47(tmp8[9]).modules.mobile.CHAT_INPUT_ACTION_BUTTON_MARGIN);
   const items14 = [onSendToOtherProjects];
   const tmp7Result21 = tmp7(tmp8[32]);
   const stateFromStores = tmp7Result21.useStateFromStores(items14, () => onSendToOtherProjects.useReducedMotion);
@@ -676,8 +684,8 @@ export default function ConjureNativeComposer(projectId) {
     num = 2;
   }
   const bound2 = Math.max(min2(120, 20 * num + 2 * bound1), minResult);
-  const tmp64 = conjureAgentHiddenMode();
-  closure_45 = tmp64;
+  const tmp65 = conjureAgentHiddenMode();
+  closure_45 = tmp65;
   const items15 = [projectId, tmp2, first1.length];
   callback6 = obj3.useCallback((arr) => {
     let substr;
@@ -1006,15 +1014,15 @@ export default function ConjureNativeComposer(projectId) {
     return items;
   }, items23);
   const everyResult = memo.every((status) => "ready" === status.status);
-  let tmp73 = "" !== str.trim();
-  if (!tmp73) {
+  let tmp74 = "" !== str.trim();
+  if (!tmp74) {
     if (!tmp2) {
       tmp9 = memo.length > 0;
     }
-    tmp73 = tmp9;
+    tmp74 = tmp9;
   }
-  closure_53 = tmp73;
-  sendable = tmp74;
+  closure_53 = tmp74;
+  sendable = tmp75;
   const items24 = [callback];
   callback11 = obj3.useCallback(() => {
     closure_21.current = new Map();
@@ -1099,7 +1107,7 @@ export default function ConjureNativeComposer(projectId) {
     };
     return obj;
   }, items25);
-  const items26 = [onSend, replyingTo, onCancelReply, confirmBeforeSend, onSendFiles, first1, projectId, canSend && tmp73 && everyResult, str, tmp46ResultResult, conjureAgentHiddenMode, callback11];
+  const items26 = [onSend, replyingTo, onCancelReply, confirmBeforeSend, onSendFiles, first1, projectId, canSend && tmp74 && everyResult, str, tmp47ResultResult, conjureAgentHiddenMode, callback11];
   callback12 = obj3.useCallback(() => {
     function commitSend() {
       return obj(...arguments);
@@ -1221,8 +1229,8 @@ export default function ConjureNativeComposer(projectId) {
     showActionSheet(obj);
   }, items29);
   const tmp7Result23 = tmp7(tmp8[13]);
-  token4 = tmp7Result23.useToken(tmp46(tmp8[9]).colors.ICON_OVERLAY_LIGHT);
-  const items30 = [sending, tmp73, running, stateFromStores1, canSend && tmp73 && everyResult];
+  token4 = tmp7Result23.useToken(tmp47(tmp8[9]).colors.ICON_OVERLAY_LIGHT);
+  const items30 = [sending, tmp74, running, stateFromStores1, canSend && tmp74 && everyResult];
   const memo5 = obj3.useMemo(() => {
     str = "sending";
     if (!sending) {
@@ -1246,7 +1254,7 @@ export default function ConjureNativeComposer(projectId) {
     items[0] = obj;
     return items;
   }, items30);
-  const items31 = [tmp64, tmp11, token4, canSend, onInterrupt, callback13, callback12];
+  const items31 = [tmp65, tmp11, token4, canSend, onInterrupt, callback13, callback12];
   callback14 = obj3.useCallback((key) => {
     let intl;
     let intl2;
@@ -1315,18 +1323,18 @@ export default function ConjureNativeComposer(projectId) {
       onFocusChange(true);
     }
   }, items33);
-  let tmp86 = null != tmp35;
+  let tmp87 = null != tmp36;
   const callback17 = obj3.useCallback(() => {
     _undefined2(false);
     if (onFocusChange != null) {
       onFocusChange(false);
     }
   }, items34);
-  if (!tmp86) {
-    tmp86 = memo.length > 0;
+  if (!tmp87) {
+    tmp87 = memo.length > 0;
   }
-  if (!tmp86) {
-    tmp86 = memo2.length > 0;
+  if (!tmp87) {
+    tmp87 = memo2.length > 0;
   }
   let num3 = 0;
   if (!tmp11) {
@@ -1348,48 +1356,48 @@ export default function ConjureNativeComposer(projectId) {
       return authStore2(tmp, obj);
     }
   };
-  const tmp87Result = focusRequest(flag, obj4);
-  const items35 = [tmp11 ? tmp64.inputStacked : tmp64.input, ];
+  const tmp88Result = focusRequest(flag, obj4);
+  const items35 = [tmp11 ? tmp65.inputStacked : tmp65.input, ];
   let num4 = 0;
   if (!tmp11) {
     num4 = bound;
   }
   let obj6 = { style: items35, onPress: callback2, disabled: minResult >= bound2, accessible: false, children: focusRequest(flag, obj7) };
   items35[1] = { marginBottom: num4, height: bound2 };
-  obj7 = { style: { height: minResult }, children: focusRequest(tmp46Result3, obj8) };
+  obj7 = { style: { height: minResult }, children: focusRequest(tmp47Result3, obj8) };
   obj8 = { ref: ref1, editable: canSend, shouldShowCursor: !sending, maxHeight: 120, verticalInset: bound1, placeholder, accessibilityLabel: intl2.string(running(tmp8[12]).ldNl9x), onBeginFocus: callback16, onEndBlur: callback17, onChangeContentSize: callback3, onSelectionOrTextChange: callback4, onPasteImage: callback8 };
-  tmp46Result3 = running(tmp8[50]);
+  tmp47Result3 = running(tmp8[50]);
   if (placeholder == null) {
     let zZ9NgM;
     let intl = tmp7(tmp8[11]).intl;
     const string = intl.string;
-    const tmp46Result4 = running(tmp8[12]);
+    const tmp47Result4 = running(tmp8[12]);
     if (aiPaused) {
-      zZ9NgM = tmp46Result4.Z0hyNL;
+      zZ9NgM = tmp47Result4.Z0hyNL;
     } else if (canSend) {
       let prop;
       if (conjureAgentHiddenMode) {
-        prop = tmp46Result4["0/ll2Z"];
+        prop = tmp47Result4["0/ll2Z"];
       } else {
-        prop = running ? tmp46Result4["0BJa/0"] : tmp46Result4.TEeU7z;
+        prop = running ? tmp47Result4["0BJa/0"] : tmp47Result4.TEeU7z;
       }
       zZ9NgM = prop;
     } else {
-      zZ9NgM = tmp46Result4.zZ9NgM;
+      zZ9NgM = tmp47Result4.zZ9NgM;
     }
     placeholder = string(zZ9NgM);
   }
   intl2 = tmp7(tmp8[11]).intl;
-  const tmp87Result10 = focusRequest(onDraftHasTextChange, obj6);
+  const tmp88Result10 = focusRequest(onDraftHasTextChange, obj6);
   const obj9 = { style: items36, children: callback14Result };
-  items36 = [tmp64.trailingSlot, { width: token2 + 2 * token3, height: token1 }];
+  items36 = [tmp65.trailingSlot, { width: token2 + 2 * token3, height: token1 }];
   if (stateFromStores) {
     callback14Result = callback14(memo5[0]);
   } else {
     const obj10 = { items: memo5, renderItem: callback15, getItemKey };
-    callback14Result = tmp87(tmp7(tmp8[51]).TransitionGroup, obj10);
+    callback14Result = tmp88(tmp7(tmp8[51]).TransitionGroup, obj10);
   }
-  const tmp87Result11 = focusRequest(flag, obj9);
+  const tmp88Result11 = focusRequest(flag, obj9);
   let role;
   const useMessageAuthorUser = tmp7(tmp8[52]).useMessageAuthorUser;
   tmp7(tmp8[52]);
@@ -1409,7 +1417,7 @@ export default function ConjureNativeComposer(projectId) {
   }
   if ("assistant" === role1) {
     let intl4 = tmp7(tmp8[11]).intl;
-    stringResult = intl4.string(tmp46(tmp8[12]).uk6jhJ);
+    stringResult = intl4.string(tmp47(tmp8[12]).uk6jhJ);
   } else {
     stringResult = name;
     if (name == null) {
@@ -1454,17 +1462,17 @@ export default function ConjureNativeComposer(projectId) {
     }
     str6 = str7;
   }
-  const items38 = [tmp64.container, ];
+  const items38 = [tmp65.container, ];
   const obj11 = { style: items38, children: items39 };
-  const tmp108 = tmp11 && !tmp86 && tmp64.containerFlushTop;
-  items38[1] = tmp108;
-  items39 = [focusRequest(tmp46(tmp8[55]), { projectId, suggestions: memo2, onSelect: callback5 }), , , , ];
-  let tmp87Result12 = null;
-  if (null != tmp35) {
-    const obj12 = { variant: "body-xs/normal", color: "text-feedback-critical", children: tmp35 };
-    tmp87Result12 = tmp87(tmp7(tmp8[56]).Text, obj12);
+  const tmp109 = tmp11 && !tmp87 && tmp65.containerFlushTop;
+  items38[1] = tmp109;
+  items39 = [focusRequest(running(tmp8[55]), { projectId, suggestions: memo2, onSelect: callback5 }), , , , ];
+  let tmp88Result12 = null;
+  if (null != tmp36) {
+    const obj12 = { variant: "body-xs/normal", color: "text-feedback-critical", children: tmp36 };
+    tmp88Result12 = tmp88(tmp7(tmp8[56]).Text, obj12);
   }
-  items39[1] = tmp87Result12;
+  items39[1] = tmp88Result12;
   items39[2] = memo.map((errorText) => {
     let intl;
     let obj3;
@@ -1479,46 +1487,51 @@ export default function ConjureNativeComposer(projectId) {
     }
     return tmp;
   });
-  let tmp87Result13 = null;
+  let tmp88Result13 = null;
   if (memo.length > 0) {
     const obj13 = {
       visible: true,
-      style: tmp64.draftCarousel,
+      style: tmp65.draftCarousel,
       children: memo.map((draft) => {
           const obj = { draft, onOpen, onRemove };
           return authStore2(ConjureNativeDraftTile, obj, draft.localId);
         })
     };
     const ImageCarouselRow = tmp7(tmp8[14]).ImageCarouselRow;
-    tmp87Result13 = tmp87(ImageCarouselRow, obj13);
+    tmp88Result13 = tmp88(ImageCarouselRow, obj13);
   }
-  items39[3] = tmp87Result13;
-  const items40 = [tmp64.box, , ];
-  if (boxFocused) {
-    boxFocused = tmp64.boxFocused;
+  items39[3] = tmp88Result13;
+  let boxShadowStacked;
+  if (tmp11) {
+    boxShadowStacked = tmp65.boxShadowStacked;
   }
-  items40[1] = boxFocused;
-  const obj14 = { style: items40, children: items41 };
-  const tmp111 = sending && tmp64.boxSending;
-  items40[2] = tmp111;
-  let tmp87Result14 = null;
+  const items40 = [tmp65.box, tmp11 && tmp65.boxStacked, , ];
+  const obj14 = { style: boxShadowStacked, children: onFocusChange(flag, obj15) };
+  if (tmp34) {
+    tmp34 = tmp11 ? tmp65.boxStackedFocused : tmp65.boxFocused;
+  }
+  items40[2] = tmp34;
+  obj15 = { style: items40, children: items41 };
+  const tmp113 = sending && tmp65.boxSending;
+  items40[3] = tmp113;
+  let tmp88Result14 = null;
   if (queued.length > 0) {
-    const obj15 = { projectId, queued };
-    tmp87Result14 = tmp87(tmp46(tmp8[57]), obj15);
+    const obj16 = { projectId, queued };
+    tmp88Result14 = tmp88(tmp47(tmp8[57]), obj16);
   }
-  items41 = [tmp87Result14, , , ];
-  let tmp107Result = null;
+  items41 = [tmp88Result14, , , ];
+  let tmp108Result = null;
   if (null != replyingTo) {
-    tmp107Result = null;
+    tmp108Result = null;
     if (null != onCancelReply) {
-      const obj16 = { style: tmp64.replyBar, children: items43 };
-      const obj17 = { style: tmp64.replyTarget, onPress: onJumpToReplying, accessibilityRole: "button", accessibilityLabel: intl5.formatToPlainString(tmp7(tmp8[11]).t.EpJL4E, obj18), children: items42 };
+      const obj17 = { style: tmp65.replyBar, children: items43 };
+      const obj18 = { style: tmp65.replyTarget, onPress: onJumpToReplying, accessibilityRole: "button", accessibilityLabel: intl5.formatToPlainString(tmp7(tmp8[11]).t.EpJL4E, obj19), children: items42 };
       intl5 = tmp7(tmp8[11]).intl;
-      obj18 = { username: stringResult };
-      const obj19 = { variant: "body-sm/normal", color: "text-default", lineClamp: 1, children: intl6.format(tmp7(tmp8[11]).t["8E4GxS"], obj20) };
+      obj19 = { username: stringResult };
+      const obj20 = { variant: "body-sm/normal", color: "text-default", lineClamp: 1, children: intl6.format(tmp7(tmp8[11]).t["8E4GxS"], obj21) };
       let Text = tmp7(tmp8[56]).Text;
       intl6 = tmp7(tmp8[11]).intl;
-      obj20 = {
+      obj21 = {
         userHook(arg0, arg1) {
               str = "text-default";
               const Text = Text_Text.Text;
@@ -1530,86 +1543,86 @@ export default function ConjureNativeComposer(projectId) {
               return tmp(Text, obj, arg1);
             }
       };
-      items42 = [focusRequest(Text, obj19), ];
-      let tmp87Result15 = null;
+      items42 = [focusRequest(Text, obj20), ];
+      let tmp88Result15 = null;
       if ("" !== str6) {
         let _HermesInternal = HermesInternal;
-        const obj21 = { variant: "body-sm/normal", color: "text-muted", lineClamp: 1, style: tmp64.replyPreview, children: "\u00B7 " + str6 };
+        const obj22 = { variant: "body-sm/normal", color: "text-muted", lineClamp: 1, style: tmp65.replyPreview, children: "\u00B7 " + str6 };
         const Text2 = tmp7(tmp8[56]).Text;
-        tmp87Result15 = tmp87(Text2, obj21);
+        tmp88Result15 = tmp88(Text2, obj22);
       }
-      items42[1] = tmp87Result15;
-      items43 = [onFocusChange(onDraftHasTextChange, obj17), ];
-      const obj22 = { hitSlop: 8, onPress: onCancelReply, accessibilityRole: "button", accessibilityLabel: intl7.string(tmp7(tmp8[11]).t.jSnJGT), children: focusRequest(CircleXIcon, obj23) };
+      items42[1] = tmp88Result15;
+      items43 = [onFocusChange(onDraftHasTextChange, obj18), ];
+      const obj23 = { hitSlop: 8, onPress: onCancelReply, accessibilityRole: "button", accessibilityLabel: intl7.string(tmp7(tmp8[11]).t.jSnJGT), children: focusRequest(CircleXIcon, obj24) };
       intl7 = tmp7(tmp8[11]).intl;
-      obj23 = { size: "xs", color: running(tmp8[9]).colors.ICON_MUTED };
+      obj24 = { size: "xs", color: running(tmp8[9]).colors.ICON_MUTED };
       CircleXIcon = tmp7(tmp8[58]).CircleXIcon;
-      items43[1] = focusRequest(onDraftHasTextChange, obj22);
-      tmp107Result = tmp107(tmp88, obj16);
+      items43[1] = focusRequest(onDraftHasTextChange, obj23);
+      tmp108Result = tmp108(tmp89, obj17);
     }
   }
-  items41[1] = tmp107Result;
-  let tmp87Result16 = null;
+  items41[1] = tmp108Result;
+  let tmp88Result16 = null;
   if (!tmp2) {
-    const obj24 = { projectId, disabled: !canSend };
-    tmp87Result16 = tmp87(tmp46(tmp8[59]), obj24);
+    const obj25 = { projectId, disabled: !canSend };
+    tmp88Result16 = tmp88(tmp47(tmp8[59]), obj25);
   }
-  items41[2] = tmp87Result16;
-  const obj25 = { style: null, children: null };
+  items41[2] = tmp88Result16;
+  const obj26 = { style: null, children: null };
   if (tmp11) {
-    let tmp107Result2;
-    obj25.style = tmp64.boxContentsStacked;
-    const items44 = [tmp87Result10, ];
-    const obj26 = { style: tmp64.actionsRow, children: items47 };
+    let tmp108Result2;
+    obj26.style = tmp65.boxContentsStacked;
+    const items44 = [tmp88Result10, ];
+    const obj27 = { style: tmp65.actionsRow, children: items47 };
     if (sending) {
-      let tmp87Result17;
-      const obj27 = { style: tmp64.sendingStatus, accessibilityLiveRegion: "polite", children: items45 };
+      let tmp88Result17;
+      const obj28 = { style: tmp65.sendingStatus, accessibilityLiveRegion: "polite", children: items45 };
       items45 = [focusRequest(tmp7(tmp8[60]).AILoader, { size: 10, color: "text-subtle" }), ];
       if (stateFromStores) {
-        const obj28 = { variant: "body-xs/medium", color: "text-subtle", children: intl10.string(running(tmp8[12]).L9EDub) };
+        const obj29 = { variant: "body-xs/medium", color: "text-subtle", children: intl10.string(running(tmp8[12]).L9EDub) };
         const Text4 = tmp7(tmp8[56]).Text;
         intl10 = tmp7(tmp8[11]).intl;
-        tmp87Result17 = tmp87(Text4, obj28);
+        tmp88Result17 = tmp88(Text4, obj29);
       } else {
-        const obj29 = { text: intl9.string(running(tmp8[12]).L9EDub), variant: "body-xs/medium", color: "text-subtle", duration: tmp7(tmp8[62]).INDICATOR_PASS_MS };
+        const obj30 = { text: intl9.string(running(tmp8[12]).L9EDub), variant: "body-xs/medium", color: "text-subtle", duration: tmp7(tmp8[62]).INDICATOR_PASS_MS };
         const AIShimmer = tmp7(tmp8[61]).AIShimmer;
         intl9 = tmp7(tmp8[11]).intl;
-        tmp87Result17 = tmp87(AIShimmer, obj29);
+        tmp88Result17 = tmp88(AIShimmer, obj30);
       }
-      items45[1] = tmp87Result17;
-      tmp107Result2 = tmp107(tmp88, obj27);
+      items45[1] = tmp88Result17;
+      tmp108Result2 = tmp108(tmp89, obj28);
     } else {
-      const obj30 = { children: items46 };
-      items46 = [tmp87Result, ];
-      const obj31 = { style: tmp64.actionsAccessory, children: stackedAccessory };
-      items46[1] = focusRequest(flag, obj31);
-      tmp107Result2 = tmp107(canSend, obj30);
+      const obj31 = { children: items46 };
+      items46 = [tmp88Result, ];
+      const obj32 = { style: tmp65.actionsAccessory, children: stackedAccessory };
+      items46[1] = focusRequest(flag, obj32);
+      tmp108Result2 = tmp108(canSend, obj31);
     }
-    items47 = [tmp107Result2, tmp87Result11];
-    items44[1] = onFocusChange(flag, obj26);
-    obj25.children = items44;
-    tmp117 = obj25;
+    items47 = [tmp108Result2, tmp88Result11];
+    items44[1] = onFocusChange(flag, obj27);
+    obj26.children = items44;
+    tmp119 = obj26;
   } else {
-    obj25.style = tmp64.boxContents;
-    const items48 = [tmp87Result, , , ];
-    let tmp87Result18 = null;
+    obj26.style = tmp65.boxContents;
+    const items48 = [tmp88Result, , , ];
+    let tmp88Result18 = null;
     if (conjureAgentHiddenMode) {
-      const obj32 = { style: items49, hitSlop: 4, onPress: callback13, accessibilityRole: "button", accessibilityLabel: intl8.string(running(tmp8[12])["Qcs+fU"]), testID: "conjure-collaborator-chat-pill", children: focusRequest(Text3, obj34) };
-      items49 = [tmp64.prefixPill, ];
-      const obj33 = { marginBottom: bound + (token - 24) / 2 };
-      items49[1] = obj33;
+      const obj33 = { style: items49, hitSlop: 4, onPress: callback13, accessibilityRole: "button", accessibilityLabel: intl8.string(running(tmp8[12])["Qcs+fU"]), testID: "conjure-collaborator-chat-pill", children: focusRequest(Text3, obj35) };
+      items49 = [tmp65.prefixPill, ];
+      const obj34 = { marginBottom: bound + (token - 24) / 2 };
+      items49[1] = obj34;
       intl8 = tmp7(tmp8[11]).intl;
-      obj34 = { variant: "body-sm/semibold", color: "text-brand", children: tmp7(tmp8[17]).CONJURE_AGENT_HIDDEN_PREFIX };
+      obj35 = { variant: "body-sm/semibold", color: "text-brand", children: tmp7(tmp8[17]).CONJURE_AGENT_HIDDEN_PREFIX };
       Text3 = tmp7(tmp8[56]).Text;
-      tmp87Result18 = tmp87(tmp90, obj32);
+      tmp88Result18 = tmp88(tmp91, obj33);
     }
-    items48[1] = tmp87Result18;
-    items48[2] = tmp87Result10;
-    items48[3] = tmp87Result11;
-    obj25.children = items48;
-    tmp117 = obj25;
+    items48[1] = tmp88Result18;
+    items48[2] = tmp88Result10;
+    items48[3] = tmp88Result11;
+    obj26.children = items48;
+    tmp119 = obj26;
   }
-  items41[3] = onFocusChange(flag, tmp117);
-  items39[4] = onFocusChange(flag, obj14);
+  items41[3] = onFocusChange(flag, tmp119);
+  items39[4] = focusRequest(flag, obj14);
   return onFocusChange(flag, obj11);
 };

@@ -1,9 +1,9 @@
-// Module ID: 20511
-// Function ID: 20512
+// Module ID: 20536
+// Function ID: 20537
 // Name: VoicePanelUI
-// Dependencies: [32, 19, 17, 5578, 9136, 8182, 12118, 12116, 5593, 12119, 21, 3, 5937, 5398, 575, 1662, 1634, 12117, 1637, 7190, 10151, 1715, 12122, 20512, 5837, 20513, 12235, 20443, 5917, 12124, 14862, 13566, 12128, 20498, 13618, 5711, 20514, 6163, 20516, 20517, 7835, 7862, 1266, 20518, 7827, 20519, 20540, 20573, 20578, 20581, 20582, 10111, 20583, 20585, 20595, 20604, 2]
+// Dependencies: [32, 19, 17, 5578, 9133, 8179, 12136, 12134, 5593, 12137, 21, 3, 5937, 5398, 575, 1662, 1634, 12135, 1637, 7190, 10149, 1715, 12140, 20537, 5837, 20538, 12253, 20468, 5917, 12142, 14882, 13584, 12146, 20523, 13636, 5711, 20539, 6163, 20541, 20542, 7835, 7862, 1266, 20543, 7827, 20544, 20565, 20598, 20603, 20606, 20607, 10109, 20608, 20610, 20620, 20629, 2]
 
-// Module 20511 (VoicePanelUI)
+// Module 20536 (VoicePanelUI)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
@@ -12,18 +12,18 @@ import CallConstants from "CallConstants" /* 5593 */;
 import spring_spring from "spring/spring" /* 5937 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12116 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12117 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 12119 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13566 */;
-import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 14862 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12134 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12135 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 12137 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13584 */;
+import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 14882 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
-import AppFreezeStore from "AppFreezeStore" /* 9136 */;
-import VoicePanelStore from "VoicePanelStore" /* 8182 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12118 */;
+import AppFreezeStore from "AppFreezeStore" /* 9133 */;
+import VoicePanelStore from "VoicePanelStore" /* 8179 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12136 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
@@ -67,26 +67,26 @@ let unpackModuleId;
 const _mod1715 = tmp3(1715);
 const ExternalPipDefault = tmp(5711);
 const ReleaseChannelUtils = tmp3(6163);
-const closeVoicePanelsDefault = tmp2(10111);
-const cheapWorkletShallowEqual = tmp3(10151);
-const updateSharedValueIfChangedDefault = tmp(12122);
-const calculateVoicePanelHeaderSpecsDefault = tmp2(12124);
-const VoicePanelPIPStateContext = tmp3(12128);
-const roundToNearestPixelDefault = tmp(13618);
-const PanelSizeUtils = tmp3(20498);
-const useControlsLockDefault = tmp2(20512);
-const VoicePanelDockSheet = tmp3(20514);
-const VoicePanelDockSheetLayersDefault = tmp(20516);
-const voicePanelLayoutTransitionDefault = tmp(20517);
-const useControlsHoverGestureDefault = tmp2(20518);
-const VoicePanelHeaderDefault = tmp2(20519);
-const VoicePanelCardViewDefault = tmp2(20540);
-const VoicePanelPreJoinContentDefault = tmp2(20573);
-const VoicePanelVoiceChannelAppDefault = tmp2(20578);
-const VoicePanelSystemUIManagerDefault = tmp2(20581);
-const VoicePanelAccessibilityViewDefault = tmp2(20582);
-const VoicePanelDismissableContentDefault = tmp2(20583);
-const VoicePanelControlsDefault = tmp2(20604);
+const closeVoicePanelsDefault = tmp2(10109);
+const cheapWorkletShallowEqual = tmp3(10149);
+const updateSharedValueIfChangedDefault = tmp(12140);
+const calculateVoicePanelHeaderSpecsDefault = tmp2(12142);
+const VoicePanelPIPStateContext = tmp3(12146);
+const roundToNearestPixelDefault = tmp(13636);
+const PanelSizeUtils = tmp3(20523);
+const useControlsLockDefault = tmp2(20537);
+const VoicePanelDockSheet = tmp3(20539);
+const VoicePanelDockSheetLayersDefault = tmp(20541);
+const voicePanelLayoutTransitionDefault = tmp(20542);
+const useControlsHoverGestureDefault = tmp2(20543);
+const VoicePanelHeaderDefault = tmp2(20544);
+const VoicePanelCardViewDefault = tmp2(20565);
+const VoicePanelPreJoinContentDefault = tmp2(20598);
+const VoicePanelVoiceChannelAppDefault = tmp2(20603);
+const VoicePanelSystemUIManagerDefault = tmp2(20606);
+const VoicePanelAccessibilityViewDefault = tmp2(20607);
+const VoicePanelDismissableContentDefault = tmp2(20608);
+const VoicePanelControlsDefault = tmp2(20629);
 function NOOP() {
 
 }
@@ -1125,7 +1125,7 @@ const memoResult = react.memo(function VoicePanelUI() {
   VoicePanelUITsx3.__initData = tmp26;
   let items5 = [closure_31, , , , , , , ];
   const useAnimatedReaction = tmp25.useAnimatedReaction;
-  items5[1] = tmp14(10151).cheapWorkletShallowEqual;
+  items5[1] = tmp14(10149).cheapWorkletShallowEqual;
   items5[2] = PANEL;
   items5[3] = tmp14(1715).scheduleOnRN;
   items5[4] = callback;
@@ -2397,11 +2397,11 @@ const memoResult = react.memo(function VoicePanelUI() {
     const tmp123 = AnimatedWrapper;
     if (isDockEnabled) {
       const obj22 = { children: tmp117 };
-      tmp115Result = tmp115(tmp14(20514).VoicePanelContentWithDock, obj22);
+      tmp115Result = tmp115(tmp14(20539).VoicePanelContentWithDock, obj22);
     }
     items37[1] = tmp115(tmp123, obj21);
     obj23 = { children: items36 };
-    items37[2] = tmp115(tmp2(isDockEnabled ? 20585 : 20595), {});
+    items37[2] = tmp115(tmp2(isDockEnabled ? 20610 : 20620), {});
     const obj24 = { gestureState: sharedValue4 };
     items37[3] = tmp115(VoicePanelControlsDefault, obj24);
     items36[2] = tmp115(GestureDetector3, obj19);

@@ -1,10 +1,10 @@
-// Module ID: 12660
-// Function ID: 12661
+// Module ID: 12678
+// Function ID: 12679
 // Name: PollVotesActionSheet
-// Dependencies: [32, 5, 19, 17, 5399, 6284, 5250, 6334, 1392, 21, 5398, 575, 504, 1419, 7799, 8742, 6890, 1114, 7032, 5926, 8630, 7190, 12661, 7835, 12667, 11988, 8633, 6022, 5599, 7023, 1189, 9497, 5978, 1662, 5952, 7793, 6215, 6122, 5405, 12668, 12669, 7862, 5835, 7819, 2]
+// Dependencies: [32, 5, 19, 17, 5399, 6284, 5250, 6334, 1392, 21, 5398, 575, 504, 1419, 7799, 8739, 6890, 1114, 7032, 5926, 8627, 7190, 12679, 7835, 12685, 12006, 8630, 6022, 5599, 7023, 1189, 9495, 5978, 1662, 5952, 7793, 6215, 6122, 5405, 12686, 12687, 7862, 5835, 7819, 2]
 // Exports: default
 
-// Module 12660 (PollVotesActionSheet)
+// Module 12678 (PollVotesActionSheet)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
@@ -16,9 +16,9 @@ import FastImageDefault from "FastImage" /* 6122 */;
 import useThemeDefault from "useTheme" /* 6215 */;
 import MarkupUtilsDefault from "MarkupUtils" /* 6890 */;
 import EmojiDefault from "Emoji" /* 7799 */;
-import PollsUtils from "PollsUtils" /* 8630 */;
-import PollTextUtils from "PollTextUtils" /* 8742 */;
-import formatPollMessageChatData from "formatPollMessageChatData" /* 12661 */;
+import PollsUtils from "PollsUtils" /* 8627 */;
+import PollTextUtils from "PollTextUtils" /* 8739 */;
+import formatPollMessageChatData from "formatPollMessageChatData" /* 12679 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
@@ -497,9 +497,9 @@ function NoResults() {
   const tmp5 = gesture;
   const tmp6 = metroRequire;
   if (obj3.isThemeDark(tmp4)) {
-    tmp2Result = tmp2(12668);
+    tmp2Result = tmp2(12686);
   } else {
-    tmp2Result = tmp2(12669);
+    tmp2Result = tmp2(12687);
   }
   items = [map1(tmp8, obj2), , ];
   const obj4 = { style: tmp.noResultsTitle, variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: intl.string(intl3.t.vhQK3o) };

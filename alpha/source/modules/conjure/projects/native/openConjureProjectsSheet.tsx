@@ -1,14 +1,14 @@
-// Module ID: 15103
-// Function ID: 15104
+// Module ID: 15124
+// Function ID: 15125
 // Name: openConjureProjectsSheet
-// Dependencies: [5552, 15104, 11269, 5835, 15107, 2128, 2]
+// Dependencies: [5552, 15125, 11043, 5835, 15128, 2128, 2]
 // Exports: default
 
-// Module 15103 (openConjureProjectsSheet)
+// Module 15124 (openConjureProjectsSheet)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11269 */;
-import useConjureProjectGroups from "useConjureProjectGroups" /* 15104 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11043 */;
+import useConjureProjectGroups from "useConjureProjectGroups" /* 15125 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import size from "module_2" /* 2 */;
 
@@ -22,5 +22,5 @@ export default function openConjureProjectsSheet() {
     }
   }
   const obj2 = ActionSheetActionCreatorsDefault;
-  obj2.openLazy(asyncRequire(15107, dependencyMap.paths), "ConjureProjectsSheet");
+  obj2.openLazy(asyncRequire(15128, dependencyMap.paths), "ConjureProjectsSheet");
 };

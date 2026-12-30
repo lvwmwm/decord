@@ -1,16 +1,16 @@
-// Module ID: 10112
-// Function ID: 10113
+// Module ID: 10110
+// Function ID: 10111
 // Name: launchFrame
-// Dependencies: [32, 5, 5579, 5580, 5582, 8007, 8018, 10113, 572, 5588, 5581, 8019, 8008, 10115, 10120, 8027, 2]
-// Exports: attachFrameHostWindow, attachFrameIframe, detachFrameHostWindow, detachFrameIframe, getPendingExplicitRefresh, launchFrame, refreshProxyTicket, resetFrameGuestClaims, resetFrameLayoutModes, setFramePictureInPictureInteractive, setFrameRunsInBackground, setFrameUserMuted, updateFramePanelMode
+// Dependencies: [32, 5, 5579, 5580, 5582, 8016, 8027, 10111, 572, 5588, 5581, 8028, 8017, 10113, 10118, 8039, 2]
+// Exports: attachFrameHostWindow, attachFrameIframe, detachFrameHostWindow, detachFrameIframe, getPendingExplicitRefresh, launchFrame, refreshProxyTicket, resetFrameLayoutModes, setFrameRunsInBackground, setFrameUserMuted, updateFramePanelMode
 
-// Module 10112 (launchFrame)
+// Module 10110 (launchFrame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
 import getChannelIdForEmbeddedSurface from "getChannelIdForEmbeddedSurface" /* 5588 */;
-import createProxyTicket2 from "createProxyTicket" /* 8019 */;
-import leaveFrame from "leaveFrame" /* 8027 */;
-import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 10113 */;
+import createProxyTicket2 from "createProxyTicket" /* 8028 */;
+import leaveFrame from "leaveFrame" /* 8039 */;
+import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 10111 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import FramesStore from "FramesStore" /* 5579 */;
@@ -352,7 +352,7 @@ function promoteFrame(frameId) {
     const tmp4 = require;
     if (null != mainFrame1) {
       if (mainFrame1.intent === metroRequire.MAIN) {
-        const tmp4Result = tmp4(8027);
+        const tmp4Result = tmp4(8039);
         tmp4Result.leaveFrame(mainFrame1.id);
       } else {
         demoteMainFrame(mainFrame1.id);
@@ -665,16 +665,6 @@ export { updateFrameLayoutMode };
 export function setFrameRunsInBackground(id, enabled) {
   obj = DispatcherDefault;
   const obj2 = { type: "FRAME_SET_RUNS_IN_BACKGROUND", frameId: id, enabled };
-  obj.dispatch(obj2);
-}
-export function setFramePictureInPictureInteractive(frameId, enabled) {
-  obj = DispatcherDefault;
-  const obj2 = { type: "FRAME_SET_PICTURE_IN_PICTURE_INTERACTIVE", frameId, enabled };
-  obj.dispatch(obj2);
-}
-export function resetFrameGuestClaims(frameId) {
-  obj = DispatcherDefault;
-  const obj2 = { type: "FRAME_SET_PICTURE_IN_PICTURE_INTERACTIVE", frameId, enabled: false };
   obj.dispatch(obj2);
 }
 export function setFrameUserMuted(frameId, muted) {

@@ -1,9 +1,9 @@
-// Module ID: 15588
-// Function ID: 15589
+// Module ID: 15663
+// Function ID: 15664
 // Name: TrustedURLs
 // Dependencies: [2]
 
-// Module 15588 (TrustedURLs)
+// Module 15663 (TrustedURLs)
 import size from "module_2" /* 2 */;
 
 const items = [...new Set(["https://account.riotgames.com/#connected-accounts", "https://aes.sgp.pvp.net/providers/discord/link/v1", "https://aes.sgp.pvp.net/providers/discord/link/v1?origin=Discord", "https://marvelrivals.com/discord", "https://wutheringwaves-dc.kurogames-global.com/", "https://id.embark.games/id/connected-platforms", "https://myaccount.ea.com/am/ui/connected-accounts", "https://playbpsr.com/discord_bind", "https://infinitynikki.infoldgames.com/proj/dcbd.html", "https://vrchat.com/home/profile", "https://account.1047games.com/", "https://discord.facepunch.com/", "https://account.battle.net/connections/discord"])];

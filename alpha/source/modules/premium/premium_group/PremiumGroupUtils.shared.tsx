@@ -1,9 +1,9 @@
-// Module ID: 8792
-// Function ID: 8793
+// Module ID: 8789
+// Function ID: 8790
 // Dependencies: [2187, 2183, 6194, 2]
 // Exports: getPriceString
 
-// Module 8792
+// Module 8789
 import PremiumUtils from "PremiumUtils" /* 2183 */;
 import PriceUtils from "PriceUtils" /* 6194 */;
 import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2187 */;

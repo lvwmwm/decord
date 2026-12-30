@@ -1,17 +1,17 @@
-// Module ID: 19236
-// Function ID: 19237
+// Module ID: 19291
+// Function ID: 19292
 // Name: YouBarNotificationsButton
-// Dependencies: [19, 17, 12039, 12189, 21, 5398, 575, 17107, 1662, 5937, 504, 5837, 12034, 12035, 19144, 7862, 5544, 1114, 9466, 19233, 8276, 1189, 2]
+// Dependencies: [19, 17, 12057, 12207, 21, 5398, 575, 17168, 1662, 5937, 504, 5837, 12052, 12053, 19197, 7862, 5544, 1114, 9464, 19288, 8273, 1189, 2]
 
-// Module 19236 (YouBarNotificationsButton)
+// Module 19291 (YouBarNotificationsButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19144 */;
+import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19197 */;
 import react from "react" /* 19 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 12039 */;
-import YouBarConstants from "YouBarConstants" /* 12189 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 12057 */;
+import YouBarConstants from "YouBarConstants" /* 12207 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

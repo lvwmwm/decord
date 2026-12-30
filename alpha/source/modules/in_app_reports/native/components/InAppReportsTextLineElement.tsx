@@ -1,10 +1,10 @@
-// Module ID: 8588
-// Function ID: 8589
+// Module ID: 8585
+// Function ID: 8586
 // Name: InAppReportsTextLineElement
 // Dependencies: [5, 32, 19, 17, 21, 5398, 575, 6885, 5959, 1383, 5355, 6114, 5926, 5940, 1114, 7869, 6116, 2]
 // Exports: default
 
-// Module 8588 (InAppReportsTextLineElement)
+// Module 8585 (InAppReportsTextLineElement)
 import nativeDefault from "native" /* 575 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;

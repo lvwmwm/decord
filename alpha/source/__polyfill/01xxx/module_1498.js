@@ -4,11 +4,11 @@
 
 // Module 1498
 
-export default (scrollLength, arg1, arg2, scrollLength2) => {
+export default (NumberResult, arg1, arg2, NumberResult2) => {
   let _undefined;
   let str11;
-  let tmp = scrollLength;
-  let c0 = scrollLength;
+  let tmp = NumberResult;
+  let c0 = NumberResult;
   let str = arg1;
   let str2 = arg2;
   if (!arg1) {
@@ -105,25 +105,25 @@ export default (scrollLength, arg1, arg2, scrollLength2) => {
   } else {
     let str9 = "";
     str11 = "";
-    if (scrollLength) {
+    if (NumberResult) {
       const str3 = "string";
-      let tmp4 = scrollLength;
+      let tmp4 = NumberResult;
       let _encodeURIComponent = encodeURIComponent;
-      if ("string" !== typeof scrollLength) {
+      if ("string" !== typeof NumberResult) {
         let str4 = "boolean";
-        if ("boolean" === typeof scrollLength) {
+        if ("boolean" === typeof NumberResult) {
           let str6 = "false";
-          if (scrollLength) {
+          if (NumberResult) {
             str6 = "true";
           }
           tmp4 = str6;
         } else {
           let str5 = "number";
-          if ("number" === typeof scrollLength) {
+          if ("number" === typeof NumberResult) {
             let _isFinite = isFinite;
             let tmp5 = str9;
-            if (isFinite(scrollLength)) {
-              tmp5 = scrollLength;
+            if (isFinite(NumberResult)) {
+              tmp5 = NumberResult;
             }
             tmp4 = tmp5;
           } else {

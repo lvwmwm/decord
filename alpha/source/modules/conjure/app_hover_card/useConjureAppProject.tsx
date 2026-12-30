@@ -1,14 +1,14 @@
-// Module ID: 14386
-// Function ID: 14387
+// Module ID: 14404
+// Function ID: 14405
 // Name: useConjureAppProject
-// Dependencies: [19, 5311, 5262, 5330, 1392, 5552, 5791, 7987, 504, 1456, 14123, 14387, 2]
+// Dependencies: [19, 5311, 5262, 5330, 1392, 5552, 5791, 7989, 504, 1456, 14141, 14405, 2]
 // Exports: default
 
-// Module 14386 (useConjureAppProject)
+// Module 14404 (useConjureAppProject)
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5552 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7987 */;
-import useEditableConjureProject from "useEditableConjureProject" /* 14123 */;
-import useConjureOpensExternalAppDefault from "useConjureOpensExternalApp" /* 14387 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7989 */;
+import useEditableConjureProject from "useEditableConjureProject" /* 14141 */;
+import useConjureOpensExternalAppDefault from "useConjureOpensExternalApp" /* 14405 */;
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;

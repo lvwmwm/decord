@@ -1,15 +1,15 @@
-// Module ID: 13645
-// Function ID: 13646
+// Module ID: 13663
+// Function ID: 13664
 // Name: InThisServerSection
-// Dependencies: [19, 17, 21, 5398, 575, 13623, 1258, 5926, 1114, 7032, 13583, 9365, 11206, 13588, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 13641, 1258, 5926, 1114, 7032, 13601, 9363, 11225, 13606, 2]
 // Exports: default
 
-// Module 13645 (InThisServerSection)
+// Module 13663 (InThisServerSection)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 11206 */;
-import AppLauncherHomeTypes from "AppLauncherHomeTypes" /* 13623 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 11225 */;
+import AppLauncherHomeTypes from "AppLauncherHomeTypes" /* 13641 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -30,7 +30,7 @@ function AppInThisServer(onAppSelected) {
   let tmp = closure_7();
   const application = appItem.application;
   let tmp2 = onAppSelected;
-  let obj = onAppSelected(13583);
+  let obj = onAppSelected(13601);
   const appLauncherIconSource = obj.getAppLauncherIconSource(application);
   let tmp6 = null;
   const obj2 = {
@@ -51,11 +51,11 @@ function AppInThisServer(onAppSelected) {
     style: tmp.appCardContainer,
     children: items
   };
-  const PressableScale = onAppSelected(9365).PressableScale;
+  const PressableScale = onAppSelected(9363).PressableScale;
   const tmp5 = closure_6;
   if (null != appLauncherIconSource) {
     const obj3 = { iconSource: appLauncherIconSource, wrapperStyle: tmp.iconContainer, iconSize: 36 };
-    tmp6 = closure_5(application(13588), obj3);
+    tmp6 = closure_5(application(13606), obj3);
   }
   items = [tmp6, ];
   const obj4 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 1, children: application.name };

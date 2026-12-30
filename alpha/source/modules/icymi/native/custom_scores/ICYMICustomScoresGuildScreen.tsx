@@ -1,27 +1,27 @@
-// Module ID: 19396
-// Function ID: 19397
+// Module ID: 19451
+// Function ID: 19452
 // Name: ICYMICustomScoresGuildScreen
-// Dependencies: [32, 19, 17, 9992, 5250, 5262, 6266, 9178, 21, 5398, 575, 504, 6023, 9189, 1114, 5835, 19397, 2128, 6921, 7023, 1189, 11433, 5926, 9994, 1637, 19398, 13500, 7793, 2]
+// Dependencies: [32, 19, 17, 9990, 5250, 5262, 6266, 9175, 21, 5398, 575, 504, 6023, 9186, 1114, 5835, 19452, 2128, 6921, 7023, 1189, 11451, 5926, 9992, 1637, 19453, 13518, 7793, 2]
 // Exports: default
 
-// Module 19396 (ICYMICustomScoresGuildScreen)
+// Module 19451 (ICYMICustomScoresGuildScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import ICYMIUtils from "ICYMIUtils" /* 9189 */;
-import ChannelListState from "ChannelListState" /* 9994 */;
-import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 13500 */;
-import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 19398 */;
+import ICYMIUtils from "ICYMIUtils" /* 9186 */;
+import ChannelListState from "ChannelListState" /* 9992 */;
+import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 13518 */;
+import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 19453 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelListStore from "ChannelListStore" /* 9992 */;
+import ChannelListStore from "ChannelListStore" /* 9990 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
-import ICYMIStore from "ICYMIStore" /* 9178 */;
+import ICYMIStore from "ICYMIStore" /* 9175 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -185,7 +185,7 @@ export default function ICYMICustomScoresGuildScreen(navigation) {
   const items2 = [ICYMIStore];
   const tmp2Result = navigation(504);
   const stateFromStores1 = tmp2Result.useStateFromStores(items2, () => ICYMIStore.getCustomGuildScore(guildId));
-  const tmp2Result3 = navigation(9189);
+  const tmp2Result3 = navigation(9186);
   const numberToCustomScoreResult = tmp2Result3.numberToCustomScore(stateFromStores1);
   react = numberToCustomScoreResult;
   const items3 = [ChannelListStore];
@@ -220,13 +220,13 @@ export default function ICYMICustomScoresGuildScreen(navigation) {
               if (0 !== arr3.length) {
                 let intl3 = tmp37(1114).intl;
                 let stringResult = intl3.string(tmp37(1114).t.GSfOoo);
-                if (first === tmp37(9994).SECTION_INDEX_FAVORITES) {
+                if (first === tmp37(9992).SECTION_INDEX_FAVORITES) {
                   let intl2 = tmp37(1114).intl;
                   stringResult = intl2.string(tmp37(1114).t.mlPMCy);
-                } else if (first === tmp37(9994).SECTION_INDEX_RECENTS) {
+                } else if (first === tmp37(9992).SECTION_INDEX_RECENTS) {
                   let intl = tmp37(1114).intl;
                   stringResult = intl.string(tmp37(1114).t.gKcrqM);
-                } else if (first >= tmp37(9994).SECTION_INDEX_FIRST_NAMED_CATEGORY) {
+                } else if (first >= tmp37(9992).SECTION_INDEX_FIRST_NAMED_CATEGORY) {
                   let namedCategoryFromSection = obj4.getNamedCategoryFromSection(first);
                   let str;
                   if (namedCategoryFromSection != null) {

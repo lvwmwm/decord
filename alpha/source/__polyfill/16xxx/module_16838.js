@@ -1,14 +1,30 @@
 // Module ID: 16838
 // Function ID: 16839
-// Dependencies: [16786, 16787]
+// Dependencies: [16749, 16839]
+// Exports: getSupportedUnits
 
 // Module 16838
-import _mod16786 from "module_16786" /* 16786 */;
-import _mod16787 from "module_16787" /* 16787 */;
+const require = globalThis.__r;
+let _require;
 
-const f69888 = () => 42 !== Object.defineProperty(() => {
 
-}, "prototype", { value: 42, writable: false }).prototype;
-_mod16786 && _mod16787(f69888);
-
-export default _mod16786 && _mod16787(f69888);
+export function getSupportedUnits(locale) {
+  _require = locale;
+  const units = require("module_16839").units;
+  return units.filter((item) => {
+    function isSupported(unit, arg1) {
+      let str = arg1;
+      if (undefined === arg1) {
+        str = "en";
+      }
+      try {
+        const obj = { style: "unit", unit };
+        const memoizedNumberFormat = locale(closure_1_1[0]).createMemoizedNumberFormat(str, obj);
+        return memoizedNumberFormat.resolvedOptions().unit === unit;
+      } catch (err) {
+        return false;
+      }
+    }
+    return isSupported(item, locale);
+  });
+}

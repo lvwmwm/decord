@@ -1,14 +1,14 @@
-// Module ID: 17808
-// Function ID: 17809
+// Module ID: 17867
+// Function ID: 17868
 // Name: QuestDockDragHandle
-// Dependencies: [19, 17, 6272, 12154, 21, 5398, 575, 12198, 1662, 5937, 12153, 7824, 1114, 2]
+// Dependencies: [19, 17, 6272, 12172, 21, 5398, 575, 12216, 1662, 5937, 12171, 7824, 1114, 2]
 
-// Module 17808 (QuestDockDragHandle)
+// Module 17867 (QuestDockDragHandle)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import QuestConstants from "QuestConstants" /* 6272 */;
-import QuestDockConstants from "QuestDockConstants" /* 12154 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 12198 */;
+import QuestDockConstants from "QuestDockConstants" /* 12172 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 12216 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -31,7 +31,7 @@ let tmp2;
 const intl2 = tmp2(1114);
 const spring_spring = tmp2(5937);
 const ActionSheetHeaderBar2 = tmp2(7824);
-const QuestDockUtils = tmp2(12153);
+const QuestDockUtils = tmp2(12171);
 ({ StyleSheet, View: closure_4 } = react_native);
 const QuestDockMode = QuestConstants.QuestDockMode;
 let closure_5 = QuestDockConstants.QUEST_DOCK_MODE_CHANGE_PHYSICS;

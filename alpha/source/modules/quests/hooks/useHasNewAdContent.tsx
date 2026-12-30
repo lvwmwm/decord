@@ -1,15 +1,15 @@
-// Module ID: 9897
-// Function ID: 9898
+// Module ID: 9895
+// Function ID: 9896
 // Name: useHasNewAdContent
-// Dependencies: [32, 9898, 9899, 1088, 504, 9906, 6279, 9917, 5234, 2]
+// Dependencies: [32, 9896, 9897, 1088, 504, 9904, 6279, 9915, 5234, 2]
 // Exports: default
 
-// Module 9897 (useHasNewAdContent)
+// Module 9895 (useHasNewAdContent)
 import DurationsDefault from "Durations" /* 1088 */;
 import AdCreativeType from "AdCreativeType" /* 6279 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import AdContentSeenStore from "AdContentSeenStore" /* 9898 */;
-import QuestStore from "QuestStore" /* 9899 */;
+import AdContentSeenStore from "AdContentSeenStore" /* 9896 */;
+import QuestStore from "QuestStore" /* 9897 */;
 import size from "module_2" /* 2 */;
 
 let quests;
@@ -48,8 +48,8 @@ export default function useHasNewAdContent() {
     return false;
   }, items2);
   let prop = null;
-  const useSelectedTimeRecurringDismissibleContent = stateFromStoresArray(9917).useSelectedTimeRecurringDismissibleContent;
-  stateFromStoresArray(9917);
+  const useSelectedTimeRecurringDismissibleContent = stateFromStoresArray(9915).useSelectedTimeRecurringDismissibleContent;
+  stateFromStoresArray(9915);
   if (stateFromStores) {
     prop = tmp(5234).DismissibleContent.QUEST_HOME_NEW_QUEST_BADGE;
   }

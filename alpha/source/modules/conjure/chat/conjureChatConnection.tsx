@@ -1,17 +1,17 @@
-// Module ID: 8057
-// Function ID: 8058
+// Module ID: 11152
+// Function ID: 11153
 // Name: conjureChatConnection
-// Dependencies: [572, 7984, 1114, 4499, 8058, 7996, 7987, 2]
+// Dependencies: [572, 7986, 1114, 4499, 11065, 8001, 7989, 2]
 // Exports: appendTurnStep, sendFailedStep, sendQueuedMessageAction
 
-// Module 8057 (conjureChatConnection)
+// Module 11152 (conjureChatConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureAgentReaction from "conjureAgentReaction" /* 7984 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7987 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7996 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 8058 */;
+import conjureAgentReaction from "conjureAgentReaction" /* 7986 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7989 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 8001 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 11065 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -152,7 +152,7 @@ let obj2 = {
       const tmp13Result = tmp13(572);
       tmp13Result.dispatch(obj3);
       const obj6 = { message: stringResult };
-      const trackConjureErrored = tmp11(8058).trackConjureErrored;
+      const trackConjureErrored = tmp11(11065).trackConjureErrored;
       ConjureAnalytics;
       const merged = Object.assign(tmp);
       trackConjureErrored(projectId, obj6);
@@ -279,7 +279,7 @@ let obj2 = {
       const tmp13Result = tmp13(572);
       tmp13Result.dispatch(obj3);
       const obj6 = { message: stringResult };
-      const trackConjureErrored = tmp11(8058).trackConjureErrored;
+      const trackConjureErrored = tmp11(11065).trackConjureErrored;
       ConjureAnalytics;
       const merged = Object.assign(tmp);
       trackConjureErrored(projectId, obj6);

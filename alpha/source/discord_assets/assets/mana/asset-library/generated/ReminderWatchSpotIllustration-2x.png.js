@@ -1,8 +1,8 @@
-// Module ID: 12063
-// Function ID: 12064
+// Module ID: 12081
+// Function ID: 12082
 // Dependencies: [2]
 
-// Module 12063
+// Module 12081
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ReminderWatchSpotIllustration-2x.png.js");

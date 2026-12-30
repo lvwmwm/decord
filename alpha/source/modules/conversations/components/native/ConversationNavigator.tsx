@@ -1,18 +1,18 @@
-// Module ID: 12567
-// Function ID: 12568
+// Module ID: 12585
+// Function ID: 12586
 // Name: ConversationNavigator
-// Dependencies: [32, 19, 12563, 12425, 21, 10893, 7535, 12424, 504, 1510, 12568, 12570, 12571, 575, 12577, 12583, 5544, 12562, 2]
+// Dependencies: [32, 19, 12581, 12443, 21, 10891, 7535, 12442, 504, 1510, 12586, 12588, 12589, 575, 12595, 12601, 5544, 12580, 2]
 // Exports: default, openConversationNavigator
 
-// Module 12567 (ConversationNavigator)
+// Module 12585 (ConversationNavigator)
 import Link from "Link" /* 1510 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 12563 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 12425 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 12581 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 12443 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 10893 */;
+import NativeStackView from "NativeStackView" /* 10891 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -20,7 +20,7 @@ let navigation;
 let metroImportAll;
 let metroImportDefault;
 let tmp;
-const ConversationsActionCreators = tmp(12562);
+const ConversationsActionCreators = tmp(12580);
 let _slicedToArray = _slicedToArray_mod;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
 let Navigator = NativeStackView.createNativeStackNavigator();

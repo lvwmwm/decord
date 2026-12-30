@@ -1,15 +1,15 @@
 // Module ID: 6219
 // Function ID: 6220
 // Name: usePremiumTrialOffer
-// Dependencies: [6220, 8806, 15729, 8805, 8804, 2]
+// Dependencies: [6220, 8803, 15806, 8802, 8801, 2]
 // Exports: usePremiumTrialOffer
 
 // Module 6219 (usePremiumTrialOffer)
 import useAndroidAndLegacyIOSPremiumTrialOfferCandidates from "useAndroidAndLegacyIOSPremiumTrialOfferCandidates" /* 6220 */;
-import PaymentGatewayOfferNamesUtils from "PaymentGatewayOfferNamesUtils" /* 8804 */;
-import GenericUserOffersAndroidExperimentDefault from "GenericUserOffersAndroidExperiment" /* 8805 */;
-import usePlayStoreOfferIds from "usePlayStoreOfferIds" /* 8806 */;
-import usePremiumTrialOfferCandidates from "usePremiumTrialOfferCandidates" /* 15729 */;
+import PaymentGatewayOfferNamesUtils from "PaymentGatewayOfferNamesUtils" /* 8801 */;
+import GenericUserOffersAndroidExperimentDefault from "GenericUserOffersAndroidExperiment" /* 8802 */;
+import usePlayStoreOfferIds from "usePlayStoreOfferIds" /* 8803 */;
+import usePremiumTrialOfferCandidates from "usePremiumTrialOfferCandidates" /* 15806 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/hooks/usePremiumTrialOffer.android.tsx");

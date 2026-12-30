@@ -1,21 +1,21 @@
-// Module ID: 12133
-// Function ID: 12134
+// Module ID: 12151
+// Function ID: 12152
 // Name: SummaryStore
-// Dependencies: [32, 5824, 9227, 5250, 5262, 5577, 5302, 6266, 1392, 12134, 9228, 504, 11, 1088, 12135, 572, 12136, 12, 2]
+// Dependencies: [32, 5824, 9224, 5250, 5262, 5577, 5302, 6266, 1392, 12152, 9225, 504, 11, 1088, 12153, 572, 12154, 12, 2]
 
-// Module 12133 (SummaryStore)
+// Module 12151 (SummaryStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import _mod9228 from "module_9228" /* 9228 */;
-import SummaryConstants from "SummaryConstants" /* 12134 */;
-import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 12135 */;
-import Summary from "Summary" /* 12136 */;
+import _mod9225 from "module_9225" /* 9225 */;
+import SummaryConstants from "SummaryConstants" /* 12152 */;
+import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 12153 */;
+import Summary from "Summary" /* 12154 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ExperimentStore from "ExperimentStore" /* 5824 */;
-import QuickSwitcherStore from "QuickSwitcherStore" /* 9227 */;
+import QuickSwitcherStore from "QuickSwitcherStore" /* 9224 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
@@ -30,7 +30,7 @@ let c5, dependencyMap, flag, id, results, startId;
 function handleQuickSwitcherUpdate() {
   results = QuickSwitcherStore.getProps().results;
   const found = results.filter((type) => {
-    const tmp = type.type === _mod9228.AutocompleterResultTypes.TEXT_CHANNEL && 0 === type.record.type;
+    const tmp = type.type === _mod9225.AutocompleterResultTypes.TEXT_CHANNEL && 0 === type.record.type;
     return tmp;
   });
   closure_26 = found.map((record) => record.record.id);

@@ -1,7 +1,7 @@
 // Module ID: 5226
 // Function ID: 5227
 // Name: UserSettings
-// Dependencies: [5227, 1081, 5228, 1071, 5229, 5230, 1229, 1198, 558, 9309, 12, 504, 6066, 8513, 1239, 2]
+// Dependencies: [5227, 1081, 5228, 1071, 5229, 5230, 1229, 1198, 558, 9306, 12, 504, 6066, 8510, 1239, 2]
 // Exports: explicitContentFromProto, explicitContentToProto, goreContentFromProto, goreContentToProto
 
 // Module 5226 (UserSettings)
@@ -13,8 +13,8 @@ import wrappers from "wrappers" /* 1229 */;
 import GuildThemeSourcePreferenceUtils from "GuildThemeSourcePreferenceUtils" /* 1239 */;
 import StickersConstants from "StickersConstants" /* 5229 */;
 import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6066 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8513 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9309 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8510 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9306 */;
 import UserSettingsOverridesStore from "UserSettingsOverridesStore" /* 5227 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import DMSafetyConstants from "DMSafetyConstants" /* 5228 */;

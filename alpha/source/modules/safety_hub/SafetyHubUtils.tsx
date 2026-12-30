@@ -1,19 +1,19 @@
-// Module ID: 8215
-// Function ID: 8216
+// Module ID: 8212
+// Function ID: 8213
 // Name: SafetyHubUtils
-// Dependencies: [502, 8216, 1071, 2178, 6019, 1114, 8217, 1088, 11, 504, 2]
+// Dependencies: [502, 8213, 1071, 2178, 6019, 1114, 8214, 1088, 11, 504, 2]
 // Exports: capitalizeText, getAppealSignalDisplayText, getClassificationAccountStatusExpiration, getClassificationRelativeIncidentTime, getRequestReviewErrorFromCode, getSpoilerFlagsForAttachment, isAppealWindowExpired, isCurrentUserSuspended, isFlaggedContentEmpty, isGuildClassification, mapCtaToNativeData, parseMessageForProps, useIsSuspendedUser
 
-// Module 8215 (SafetyHubUtils)
+// Module 8212 (SafetyHubUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initialized from "get initialized" /* 504 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl5 from "intl" /* 1114 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import MediaFormatTesters from "MediaFormatTesters" /* 6019 */;
-import SafetyHubModels from "SafetyHubModels" /* 8217 */;
+import SafetyHubModels from "SafetyHubModels" /* 8214 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8216 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8213 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

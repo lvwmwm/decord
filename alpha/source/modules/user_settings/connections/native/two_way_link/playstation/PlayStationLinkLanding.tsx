@@ -1,15 +1,15 @@
-// Module ID: 8131
-// Function ID: 8132
+// Module ID: 8128
+// Function ID: 8129
 // Name: PlayStationLinkLanding
-// Dependencies: [19, 8130, 1071, 21, 5398, 1114, 6992, 8101, 1509, 2198, 8132, 8104, 2]
+// Dependencies: [19, 8127, 1071, 21, 5398, 1114, 6992, 8098, 1509, 2198, 8129, 8101, 2]
 // Exports: PlayStationLinkLanding
 
-// Module 8131 (PlayStationLinkLanding)
+// Module 8128 (PlayStationLinkLanding)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
-import PlayStationLinkConstants from "PlayStationLinkConstants" /* 8130 */;
-import _modDef8132 from "module_8132" /* 8132 */;
+import PlayStationLinkConstants from "PlayStationLinkConstants" /* 8127 */;
+import _modDef8129 from "module_8129" /* 8129 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -51,10 +51,10 @@ export function PlayStationLinkLanding(platformType) {
     navigation.push(constants.PRE_CONNECT);
   }, items);
   const memo1 = react.useMemo(() => {
-    const obj = { uri: _modDef8132 };
+    const obj = { uri: _modDef8129 };
     return obj;
   }, []);
-  const TwoWayLinkLanding = navigation(8104).TwoWayLinkLanding;
+  const TwoWayLinkLanding = navigation(8101).TwoWayLinkLanding;
   let intl2 = navigation(1114).intl;
   let intl3 = navigation(1114).intl;
   return <TwoWayLinkLanding platformType={platformType} img={memo1} imgStyle={tmp.image} headerConnect={intl2.string(navigation(1114).t.xAWHOy)} headerReconnect={intl3.string(navigation(1114).t["ZJ/vBh"])} body={formatResult} onNext={callback} valueProps={memo} />;

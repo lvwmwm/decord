@@ -1,18 +1,18 @@
-// Module ID: 19323
-// Function ID: 19324
+// Module ID: 19378
+// Function ID: 19379
 // Name: SoundButton
-// Dependencies: [19, 17, 19317, 21, 1662, 5398, 575, 1383, 7032, 5937, 7799, 13180, 5917, 1089, 5952, 5953, 19324, 19325, 7835, 7862, 19327, 19328, 1114, 5926, 6986, 2]
+// Dependencies: [19, 17, 19372, 21, 1662, 5398, 575, 1383, 7032, 5937, 7799, 13198, 5917, 1089, 5952, 5953, 19379, 19380, 7835, 7862, 19382, 19383, 1114, 5926, 6986, 2]
 
-// Module 19323 (SoundButton)
+// Module 19378 (SoundButton)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import spring_spring from "spring/spring" /* 5937 */;
 import timing_timing from "timing/timing" /* 5952 */;
 import Pressables from "Pressables" /* 7032 */;
 import EmojiDefault from "Emoji" /* 7799 */;
-import getSoundboardEmojiUrlDefault from "getSoundboardEmojiUrl" /* 13180 */;
-import SoundboardStyleConstants from "SoundboardStyleConstants" /* 19317 */;
-import openSoundboardSoundPreviewActionSheetDefault from "openSoundboardSoundPreviewActionSheet" /* 19328 */;
+import getSoundboardEmojiUrlDefault from "getSoundboardEmojiUrl" /* 13198 */;
+import SoundboardStyleConstants from "SoundboardStyleConstants" /* 19372 */;
+import openSoundboardSoundPreviewActionSheetDefault from "openSoundboardSoundPreviewActionSheet" /* 19383 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

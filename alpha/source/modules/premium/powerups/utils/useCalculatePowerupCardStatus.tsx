@@ -1,13 +1,13 @@
-// Module ID: 14033
-// Function ID: 14034
+// Module ID: 14051
+// Function ID: 14052
 // Name: useCalculatePowerupCardStatus
-// Dependencies: [19, 8701, 1114, 2967, 2]
+// Dependencies: [19, 8698, 1114, 2967, 2]
 // Exports: useCalculatePowerupCardStatus
 
-// Module 14033 (useCalculatePowerupCardStatus)
+// Module 14051 (useCalculatePowerupCardStatus)
 import intl4 from "intl" /* 1114 */;
 import _modDef2967 from "module_2967" /* 2967 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8701 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8698 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

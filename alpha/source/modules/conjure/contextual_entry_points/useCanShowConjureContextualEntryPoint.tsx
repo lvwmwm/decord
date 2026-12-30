@@ -1,10 +1,10 @@
-// Module ID: 16272
-// Function ID: 16273
+// Module ID: 16335
+// Function ID: 16336
 // Name: useCanShowConjureContextualEntryPoint
 // Dependencies: [5791, 2]
 // Exports: default
 
-// Module 16272 (useCanShowConjureContextualEntryPoint)
+// Module 16335 (useCanShowConjureContextualEntryPoint)
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5791 */;
 import size from "module_2" /* 2 */;
 

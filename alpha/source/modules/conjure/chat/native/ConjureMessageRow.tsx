@@ -1,23 +1,23 @@
-// Module ID: 19717
-// Function ID: 19718
+// Module ID: 19750
+// Function ID: 19751
 // Name: ConjureMessageRow
-// Dependencies: [19, 17, 1392, 21, 5398, 19658, 19718, 575, 19719, 7983, 7980, 19692, 19633, 19651, 11180, 504, 19721, 19722, 19723, 19693, 19661, 19671, 11272, 19554, 19657, 5926, 1114, 19720, 19724, 19725, 19731, 19732, 19742, 4499, 15195, 19745, 19746, 11287, 19747, 19796, 11162, 19797, 19675, 19799, 19831, 19844, 19737, 19846, 19847, 19848, 19849, 19851, 19543, 19857, 2]
+// Dependencies: [19, 17, 1392, 21, 5398, 19692, 19751, 575, 19752, 7985, 7982, 19725, 15158, 15151, 11200, 504, 19754, 19755, 19756, 19726, 19695, 15161, 11290, 19599, 19691, 5926, 1114, 19753, 19757, 19758, 19764, 19765, 19775, 4499, 15154, 19778, 19779, 11305, 19780, 19829, 11184, 19830, 19708, 19832, 19864, 19877, 19770, 19879, 19880, 19881, 19882, 19884, 15145, 19890, 2]
 
-// Module 19717 (ConjureMessageRow)
+// Module 19750 (ConjureMessageRow)
 import nativeDefault from "native" /* 575 */;
-import conjureChatTurns from "conjureChatTurns" /* 7980 */;
-import ConjureTimelineTree from "ConjureTimelineTree" /* 7983 */;
-import ConjureVersionRestoreConfirm from "ConjureVersionRestoreConfirm" /* 11272 */;
-import ConjureNativeMarkdown from "ConjureNativeMarkdown" /* 11287 */;
-import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19543 */;
-import ConjureDesignFeedback from "ConjureDesignFeedback" /* 19633 */;
-import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19658 */;
-import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19661 */;
-import ConjureTodoAgents from "ConjureTodoAgents" /* 19692 */;
-import conjureNativeChatLayout from "conjureNativeChatLayout" /* 19718 */;
-import ConjureRepliedMessage from "ConjureRepliedMessage" /* 19719 */;
-import ConjureChatRestore from "ConjureChatRestore" /* 19721 */;
-import ConjureActivityBox from "ConjureActivityBox" /* 19747 */;
+import conjureChatTurns from "conjureChatTurns" /* 7982 */;
+import ConjureTimelineTree from "ConjureTimelineTree" /* 7985 */;
+import ConjureVersionRestoreConfirm from "ConjureVersionRestoreConfirm" /* 11290 */;
+import ConjureNativeMarkdown from "ConjureNativeMarkdown" /* 11305 */;
+import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 15145 */;
+import ConjureDesignFeedback from "ConjureDesignFeedback" /* 15158 */;
+import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19692 */;
+import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19695 */;
+import ConjureTodoAgents from "ConjureTodoAgents" /* 19725 */;
+import conjureNativeChatLayout from "conjureNativeChatLayout" /* 19751 */;
+import ConjureRepliedMessage from "ConjureRepliedMessage" /* 19752 */;
+import ConjureChatRestore from "ConjureChatRestore" /* 19754 */;
+import ConjureActivityBox from "ConjureActivityBox" /* 19780 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -44,7 +44,7 @@ let rect;
 let rect1;
 let sum;
 let tmp;
-const conjureQueuedMessage = tmp(19671);
+const conjureQueuedMessage = tmp(15161);
 ({ Pressable: closure_4, View: hasOwnProperty } = react_native);
 let Fragment = Fragment_mod;
 ({ jsx: metroImportDefault, jsxs: metroImportAll, Fragment: c9 } = Fragment);

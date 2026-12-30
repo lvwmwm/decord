@@ -1,10 +1,10 @@
-// Module ID: 8092
-// Function ID: 8093
+// Module ID: 8089
+// Function ID: 8090
 // Name: authorizeConnection
-// Dependencies: [7860, 1071, 572, 5835, 8093, 8128, 8139, 5974, 8153, 2128, 7644, 8155, 8157, 6114, 7858, 2]
+// Dependencies: [7860, 1071, 572, 5835, 8090, 8125, 8136, 5974, 8150, 2128, 7644, 8152, 8154, 6114, 7858, 2]
 // Exports: default
 
-// Module 8092 (authorizeConnection)
+// Module 8089 (authorizeConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import LinkingDefault from "Linking" /* 6114 */;
@@ -41,7 +41,7 @@ export default function authorizeConnection(overrideUrl) {
     const obj15 = overrideUrl(5835);
     obj15.hideActionSheet();
     const items = [_location];
-    const obj16 = overrideUrl(8093);
+    const obj16 = overrideUrl(8090);
     obj16.showModal(items);
     const tmp23 = overrideUrl;
     if (null != onClose) {
@@ -56,7 +56,7 @@ export default function authorizeConnection(overrideUrl) {
           const obj11 = overrideUrl(5835);
           obj11.hideActionSheet();
           const items1 = [_location];
-          const obj12 = overrideUrl(8139);
+          const obj12 = overrideUrl(8136);
           obj12.showModal(items1);
           const tmp15 = overrideUrl;
           if (null != onClose) {
@@ -70,7 +70,7 @@ export default function authorizeConnection(overrideUrl) {
           let obj = { locationStack: items2 };
           items2 = [_location];
           const obj9 = overrideUrl(5974);
-          obj9.pushLazy(onClose(2128)(8153, dependencyMap.paths), obj);
+          obj9.pushLazy(onClose(2128)(8150, dependencyMap.paths), obj);
           const tmp10 = overrideUrl;
           if (null != onClose) {
             const handleModalClose3 = handleModalClose6;
@@ -90,7 +90,7 @@ export default function authorizeConnection(overrideUrl) {
             tmp28Result.hideActionSheet();
             const obj2 = { platformType, location: _location, successRedirect };
             const tmp28Result4 = overrideUrl(5974);
-            tmp28Result4.pushLazy(onClose(2128)(8155, tmp29.paths), obj2);
+            tmp28Result4.pushLazy(onClose(2128)(8152, tmp29.paths), obj2);
             if (null != onClose) {
               const handleModalClose2 = handleModalClose6;
               const tmp28Result5 = overrideUrl(572);
@@ -107,7 +107,7 @@ export default function authorizeConnection(overrideUrl) {
                                   obj.openURL(overrideUrl);
                                 }
                 };
-                const obj3 = onClose(8157);
+                const obj3 = onClose(8154);
                 obj3.handleClick(obj4);
               }
             }
@@ -128,7 +128,7 @@ export default function authorizeConnection(overrideUrl) {
     const obj13 = overrideUrl(5835);
     obj13.hideActionSheet();
     const items3 = [_location];
-    const obj14 = overrideUrl(8128);
+    const obj14 = overrideUrl(8125);
     obj14.showModal(items3, platformType);
     const tmp19 = overrideUrl;
     if (null != onClose) {

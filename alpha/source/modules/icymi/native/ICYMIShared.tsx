@@ -1,10 +1,10 @@
-// Module ID: 19430
-// Function ID: 19431
+// Module ID: 19485
+// Function ID: 19486
 // Name: ICYMIShared
-// Dependencies: [19, 17, 8458, 5250, 5311, 5330, 1392, 1071, 21, 9183, 15126, 6978, 9652, 11618, 7778, 7903, 7574, 6229, 6725, 19391, 1383, 575, 1189, 9034, 6874, 5947, 7032, 5926, 9294, 19431, 8090, 504, 6022, 9190, 5978, 6985, 9189, 13039, 9475, 1114, 19392, 6215, 5917, 5395, 1662, 5952, 8194, 6962, 7889, 6890, 2]
+// Dependencies: [19, 17, 8455, 5250, 5311, 5330, 1392, 1071, 21, 9180, 15199, 6978, 9650, 11636, 7778, 7903, 7574, 6229, 6725, 19446, 1383, 575, 1189, 9031, 6874, 5947, 7032, 5926, 9291, 19486, 8087, 504, 6022, 9187, 5978, 6985, 9186, 13057, 9473, 1114, 19447, 6215, 5917, 5395, 1662, 5952, 8191, 6962, 7889, 6890, 2]
 // Exports: AnnouncementContentPost, GuildEventPost, MessageContentPost, SimplePost, ThreadAsComments, navigateToPost, truncateUsername
 
-// Module 19430 (ICYMIShared)
+// Module 19485 (ICYMIShared)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
@@ -18,20 +18,20 @@ import GuildIcon from "GuildIcon" /* 6874 */;
 import MarkupUtilsDefault from "MarkupUtils" /* 6890 */;
 import ReadStateActionCreators from "ReadStateActionCreators" /* 7778 */;
 import safeTransitionToDefault from "safeTransitionTo" /* 7903 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8194 */;
-import ClipView from "ClipView" /* 9034 */;
-import ICYMIUtils from "ICYMIUtils" /* 9189 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9190 */;
-import openDetailsActionSheet2 from "openDetailsActionSheet" /* 19431 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
+import ClipView from "ClipView" /* 9031 */;
+import ICYMIUtils from "ICYMIUtils" /* 9186 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9187 */;
+import openDetailsActionSheet2 from "openDetailsActionSheet" /* 19486 */;
 import react from "react" /* 19 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8458 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8455 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 19391 */;
+import createICYMIStyles from "createICYMIStyles" /* 19446 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -131,7 +131,7 @@ class GuildContentPost {
     if (!hideTimestamp) {
       const obj8 = { lineClamp: 1, variant: "body-xs/normal", color: "text-muted", children: tmp2Result.getRelativeTimestamp(timestamp) };
       const Text = tmp2(5926).Text;
-      tmp2Result = guild(9294);
+      tmp2Result = guild(9291);
       tmp7Result = tmp7(Text, obj8);
     }
     items1[1] = tmp7Result;
@@ -157,7 +157,7 @@ class GuildContentPost {
         };
         const PressableOpacity = tmp2(7032).PressableOpacity;
         obj10 = { color: nativeDefault.colors.ICON_MUTED, size: "sm" };
-        MoreHorizontalIcon = tmp2(8090).MoreHorizontalIcon;
+        MoreHorizontalIcon = tmp2(8087).MoreHorizontalIcon;
         tmp7Result2 = tmp7(PressableOpacity, obj9);
       }
     }

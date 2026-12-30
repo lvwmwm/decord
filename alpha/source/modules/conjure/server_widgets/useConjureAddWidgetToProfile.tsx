@@ -1,15 +1,15 @@
-// Module ID: 16421
-// Function ID: 16422
+// Module ID: 16484
+// Function ID: 16485
 // Name: useConjureAddWidgetToProfile
-// Dependencies: [5, 32, 19, 8029, 1392, 504, 16422, 5490, 11040, 2]
+// Dependencies: [5, 32, 19, 8041, 1392, 504, 16485, 5490, 11038, 2]
 // Exports: default
 
-// Module 16421 (useConjureAddWidgetToProfile)
+// Module 16484 (useConjureAddWidgetToProfile)
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 8029 */;
+import UserProfileStore from "UserProfileStore" /* 8041 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 

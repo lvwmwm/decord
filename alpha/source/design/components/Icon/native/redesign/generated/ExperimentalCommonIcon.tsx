@@ -1,14 +1,14 @@
-// Module ID: 14479
-// Function ID: 14480
+// Module ID: 14497
+// Function ID: 14498
 // Name: ExperimentalCommonIcon
-// Dependencies: [19, 21, 575, 6121, 14480, 2]
+// Dependencies: [19, 21, 575, 6121, 14498, 2]
 // Exports: ExperimentalCommonIcon
 
-// Module 14479 (ExperimentalCommonIcon)
+// Module 14497 (ExperimentalCommonIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 14480 */;
+import AssetRegistry from "AssetRegistry" /* 14498 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

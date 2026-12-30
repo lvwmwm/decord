@@ -1,19 +1,19 @@
-// Module ID: 17978
-// Function ID: 17979
+// Module ID: 18037
+// Function ID: 18038
 // Name: AccessibilitySetting
-// Dependencies: [32, 19, 1071, 5245, 21, 5234, 9917, 7039, 12393, 1114, 17979, 17981, 2]
+// Dependencies: [32, 19, 1071, 5245, 21, 5234, 9915, 7039, 12411, 1114, 18038, 18040, 2]
 
-// Module 17978 (AccessibilitySetting)
+// Module 18037 (AccessibilitySetting)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9917 */;
-import AccessibilityIcon from "AccessibilityIcon" /* 17979 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9915 */;
+import AccessibilityIcon from "AccessibilityIcon" /* 18038 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 12393 */;
+import SettingBuilders from "SettingBuilders" /* 12411 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -53,7 +53,7 @@ let obj = {
   usePreNavigationAction() {
     let closure_1;
     let first;
-    let obj = first(9917);
+    let obj = first(9915);
     const tmp = _slicedToArray(obj.useSelectedDismissibleContent(items), 2);
     first = tmp[0];
     dependencyMap = tmp3;

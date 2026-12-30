@@ -1,10 +1,10 @@
-// Module ID: 9310
-// Function ID: 9311
+// Module ID: 9307
+// Function ID: 9308
 // Name: useChannelChatUnread
 // Dependencies: [5577, 504, 2]
 // Exports: useChannelChatUnread
 
-// Module 9310 (useChannelChatUnread)
+// Module 9307 (useChannelChatUnread)
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import size from "module_2" /* 2 */;
 
@@ -13,16 +13,16 @@ let _require;
 
 const result = size.fileFinishedImporting("modules/header_bar/useChannelChatUnread.tsx");
 
-export function useChannelChatUnread(channelId) {
-  _require = channelId;
+export function useChannelChatUnread(id) {
+  _require = id;
   let obj = require("get initialized");
   const items = [ReadStateStore];
-  const items1 = [channelId];
+  const items1 = [id];
   return obj.useStateFromStoresObject(items, () => {
     let num;
-    const obj = { hasUnread: null != channelId && ReadStateStore.hasUnread(tmp), mentionCount: num };
+    const obj = { hasUnread: null != id && ReadStateStore.hasUnread(tmp), mentionCount: num };
     num = 0;
-    if (null != channelId) {
+    if (null != id) {
       num = ReadStateStore.getMentionCount(tmp);
     }
     return obj;

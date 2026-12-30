@@ -1,9 +1,9 @@
-// Module ID: 12471
-// Function ID: 12472
+// Module ID: 12489
+// Function ID: 12490
 // Name: SmartSearchConstants
 // Dependencies: [1088, 2]
 
-// Module 12471 (SmartSearchConstants)
+// Module 12489 (SmartSearchConstants)
 import DurationsDefault from "Durations" /* 1088 */;
 import size from "module_2" /* 2 */;
 

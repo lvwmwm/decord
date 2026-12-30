@@ -1,10 +1,10 @@
-// Module ID: 14734
-// Function ID: 14735
+// Module ID: 14752
+// Function ID: 14753
 // Name: getAttachmentUploadAbortAlert
 // Dependencies: [1071, 1114, 6737, 2]
 // Exports: getAttachmentUploadAbortAlertContent
 
-// Module 14734 (getAttachmentUploadAbortAlert)
+// Module 14752 (getAttachmentUploadAbortAlert)
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
 import UploadUtils from "UploadUtils" /* 6737 */;

@@ -1,20 +1,20 @@
-// Module ID: 20822
-// Function ID: 20823
+// Module ID: 20848
+// Function ID: 20849
 // Name: JankNavigationReporter
-// Dependencies: [5544, 18773, 18777, 18778, 5547, 2]
+// Dependencies: [5544, 18828, 18832, 18833, 5547, 2]
 
-// Module 20822 (JankNavigationReporter)
+// Module 20848 (JankNavigationReporter)
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import getJankScreenName from "getJankScreenName" /* 18773 */;
-import react_nativeDefault from "react-native" /* 18777 */;
-import getJankSurfaceName from "getJankSurfaceName" /* 18778 */;
+import getJankScreenName from "getJankScreenName" /* 18828 */;
+import react_nativeDefault from "react-native" /* 18832 */;
+import getJankSurfaceName from "getJankSurfaceName" /* 18833 */;
 import size from "module_2" /* 2 */;
 
 const getJankScreenNameDefault = getJankScreenName;
 
 class JankNavigationReporter {
   constructor() {
-    return Object.assign({ _isAttached: false, _routeKeyAtDispatch: "fileBytes", _screensBeforeDispatch: "AnalyticEvents" });
+    return Object.assign({ _isAttached: false, _routeKeyAtDispatch: "exports", _screensBeforeDispatch: "AnalyticEvents" });
   }
   attach() {
     const self = this;
@@ -116,4 +116,4 @@ const prototype = JankNavigationReporter.prototype;
 const prototype2 = JankNavigationReporter.prototype;
 let result = size.fileFinishedImporting("modules/jank_stats/native/JankNavigationReporter.native.tsx");
 
-export default Object.assign({ _isAttached: false, _routeKeyAtDispatch: "fileBytes", _screensBeforeDispatch: "AnalyticEvents" });
+export default Object.assign({ _isAttached: false, _routeKeyAtDispatch: "exports", _screensBeforeDispatch: "AnalyticEvents" });

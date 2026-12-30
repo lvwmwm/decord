@@ -1,14 +1,14 @@
-// Module ID: 18757
-// Function ID: 18758
+// Module ID: 18812
+// Function ID: 18813
 // Name: useIsHCaptchaModalOpenTracking
-// Dependencies: [19, 18708, 18709, 18705, 5544, 5543, 2]
+// Dependencies: [19, 18763, 18764, 18760, 5544, 5543, 2]
 // Exports: useIsHCaptchaModalOpenTracking
 
-// Module 18757 (useIsHCaptchaModalOpenTracking)
+// Module 18812 (useIsHCaptchaModalOpenTracking)
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18708 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18763 */;
 import react from "react" /* 19 */;
-import RegistrationConstants from "RegistrationConstants" /* 18709 */;
+import RegistrationConstants from "RegistrationConstants" /* 18764 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -21,7 +21,7 @@ export function useIsHCaptchaModalOpenTracking() {
   let constants;
   let constants2;
   let context;
-  context = react.useContext(context(18705).TrackRegistrationContext);
+  context = react.useContext(context(18760).TrackRegistrationContext);
   const items = [context];
   const layoutEffect = react.useLayoutEffect(() => {
     let obj = RootNavigationRef;

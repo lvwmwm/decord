@@ -1,9 +1,9 @@
-// Module ID: 12962
-// Function ID: 12963
+// Module ID: 12980
+// Function ID: 12981
 // Name: DevToolsExperimentsScreen
-// Dependencies: [32, 19, 17, 5824, 502, 5262, 5825, 21, 5398, 575, 12420, 12421, 7519, 7586, 12963, 12, 1189, 11994, 7587, 7592, 6032, 5828, 5835, 7023, 5926, 1257, 12960, 7114, 6030, 7869, 6117, 7819, 7818, 2]
+// Dependencies: [32, 19, 17, 5824, 502, 5262, 5825, 21, 5398, 575, 12438, 12439, 7519, 7586, 12981, 12, 1189, 12012, 7587, 7592, 6032, 5828, 5835, 7023, 5926, 1257, 12978, 7114, 6030, 7869, 6117, 7819, 7818, 2]
 
-// Module 12962 (DevToolsExperimentsScreen)
+// Module 12980 (DevToolsExperimentsScreen)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,7 +14,7 @@ import ExperimentDevToolsUtils from "ExperimentDevToolsUtils" /* 6032 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7818 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7819 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
-import useExperimentAssignments from "useExperimentAssignments" /* 12960 */;
+import useExperimentAssignments from "useExperimentAssignments" /* 12978 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ExperimentStore from "ExperimentStore" /* 5824 */;

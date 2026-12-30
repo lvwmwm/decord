@@ -1,10 +1,10 @@
-// Module ID: 14830
-// Function ID: 14831
+// Module ID: 14849
+// Function ID: 14850
 // Name: BaseEmbeddedAppWebView
-// Dependencies: [32, 5, 19, 5586, 1194, 1071, 21, 5398, 3, 14831, 14832, 8226, 14833, 14383, 1382, 14822, 14834, 14835, 1384, 14836, 563, 5405, 14837, 1259, 5833, 1114, 14843, 14813, 6067, 2]
+// Dependencies: [32, 5, 19, 5586, 1194, 1071, 21, 5398, 3, 14850, 14851, 8223, 14852, 14401, 1382, 14839, 14853, 14854, 1384, 14855, 563, 5405, 14856, 1259, 5833, 1114, 14862, 14864, 14830, 6067, 2]
 // Exports: BaseEmbeddedAppWebView
 
-// Module 14830 (BaseEmbeddedAppWebView)
+// Module 14849 (BaseEmbeddedAppWebView)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,9 +12,10 @@ import intl4 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
-import WebView2 from "WebView" /* 8226 */;
-import getPostMessageJavaScriptDefault from "getPostMessageJavaScript" /* 14813 */;
-import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14831 */;
+import WebView2 from "WebView" /* 8223 */;
+import getPostMessageJavaScriptDefault from "getPostMessageJavaScript" /* 14830 */;
+import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14850 */;
+import embeddedWebViewFocus from "embeddedWebViewFocus" /* 14864 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -76,7 +77,7 @@ function BaseEmbeddedAppWebViewContent(deepLinkQueryParams) {
   const context = safeAreasConfig.useContext(iframeId(onActivityCrash[10]).WebViewContext);
   let tmp5 = onInvalidUrl(safeAreasConfig.useState(false), 2);
   [tmp6, tmp7] = tmp5;
-  const tmp9 = activityUrl(onActivityCrash[28])(tmp6);
+  const tmp9 = activityUrl(onActivityCrash[29])(tmp6);
   jsx = tmp6;
   c11 = tmp7;
   const logger = tmp9;
@@ -315,6 +316,18 @@ function BaseEmbeddedAppWebViewContent(deepLinkQueryParams) {
   const tmp8ResultResult = tmp8Result(obj5);
   closure_18 = tmp42;
   ref = obj2.useRef(null);
+  const items10 = [iframeId];
+  const effect3 = obj2.useEffect(() => {
+    const obj = embeddedWebViewFocus;
+    return obj.registerEmbeddedWebViewFocus(iframeId, () => {
+      const current = ref.current;
+      let focus;
+      if (current != null) {
+        focus = current.requestFocus();
+      }
+      return focus;
+    });
+  }, items10);
   const useCallback = obj2.useCallback;
   let closure_0 = isPipOrGridMode(function*(arg0, value) {
     closure_0 = arg0;
@@ -382,23 +395,23 @@ function BaseEmbeddedAppWebViewContent(deepLinkQueryParams) {
       }
     }
   });
-  const items10 = [memo];
+  const items11 = [memo];
   callback3 = useCallback(function() {
     return closure_0(...arguments);
-  }, items10);
-  let tmp46 = null;
+  }, items11);
+  let tmp47 = null;
   const useSyncIframeColorScheme = tmp2(tmp3[22]).useSyncIframeColorScheme;
   tmp2(tmp3[22]);
   if (null != tmp8ResultResult) {
-    tmp46 = callback3;
+    tmp47 = callback3;
   }
   origin = undefined;
-  const syncIframeColorScheme = useSyncIframeColorScheme(str2, tmp46);
+  const syncIframeColorScheme = useSyncIframeColorScheme(str2, tmp47);
   if (memo1 != null) {
     origin = memo1.origin;
   }
-  const items11 = [rect, isPipOrGridMode, null != tmp8ResultResult, memo, origin, safeAreasConfig, callback3];
-  const effect3 = obj2.useEffect(() => {
+  const items12 = [rect, isPipOrGridMode, null != tmp8ResultResult, memo, origin, safeAreasConfig, callback3];
+  const effect4 = obj2.useEffect(() => {
     let obj2;
     let tmp10;
     let tmp15;
@@ -536,19 +549,19 @@ function BaseEmbeddedAppWebViewContent(deepLinkQueryParams) {
         }
       }
     }
-  }, items11);
-  let tmp50 = null;
+  }, items12);
+  let tmp51 = null;
   if (null != tmp8ResultResult) {
-    tmp50 = null;
+    tmp51 = null;
     if (null != tmp19) {
       const obj7 = { html: null, baseUrl: null };
       ({ html: obj12.html, url: obj12.baseUrl } = tmp19);
       const WebView = tmp2(tmp3[11]).WebView;
       const merged2 = Object.assign(tmp8ResultResult);
-      tmp50 = <WebView style={tmp.webView} ref={ref} source={obj7} originWhitelist={["*"]} overScrollMode="never" scrollEnabled={false} cacheEnabled onError={callback} onLoad={syncIframeColorScheme} onLoadEnd={onLoadEnd} onContentProcessDidTerminate={callback2} onRenderProcessGone={callback1} webViewKey={iframeId} temporaryParentNodeTag={context} messagingWithWebViewKeyEnabled mediaPlaybackRequiresUserAction={false} ignoreSilentHardwareSwitch={ignoreSilentHardwareSwitch} allowsInlineMediaPlayback minimumFontSize={1} bounces={false} allowsProtectedMedia />;
+      tmp51 = <WebView style={tmp.webView} ref={ref} source={obj7} originWhitelist={["*"]} overScrollMode="never" scrollEnabled={false} cacheEnabled onError={callback} onLoad={syncIframeColorScheme} onLoadEnd={onLoadEnd} onContentProcessDidTerminate={callback2} onRenderProcessGone={callback1} webViewKey={iframeId} temporaryParentNodeTag={context} messagingWithWebViewKeyEnabled mediaPlaybackRequiresUserAction={false} ignoreSilentHardwareSwitch={ignoreSilentHardwareSwitch} allowsInlineMediaPlayback minimumFontSize={1} bounces={false} allowsProtectedMedia />;
     }
   }
-  return tmp50;
+  return tmp51;
 }
 const AnalyticEvents = Constants.AnalyticEvents;
 let jsx = Fragment.jsx;

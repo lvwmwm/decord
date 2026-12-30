@@ -1,13 +1,13 @@
-// Module ID: 8032
-// Function ID: 8033
+// Module ID: 8044
+// Function ID: 8045
 // Name: UserProfileWidgetConstants
-// Dependencies: [2174, 8030, 1114, 2737, 2]
+// Dependencies: [2174, 8042, 1114, 2737, 2]
 // Exports: widgetShowsGameDetails, widgetSupportsComment, widgetSupportsTags
 
-// Module 8032 (UserProfileWidgetConstants)
+// Module 8044 (UserProfileWidgetConstants)
 import intl2 from "intl" /* 1114 */;
 import _modDef2737 from "module_2737" /* 2737 */;
-import WidgetType from "WidgetType" /* 8030 */;
+import WidgetType from "WidgetType" /* 8042 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import size from "module_2" /* 2 */;
 

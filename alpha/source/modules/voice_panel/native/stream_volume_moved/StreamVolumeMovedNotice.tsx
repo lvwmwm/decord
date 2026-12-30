@@ -1,20 +1,20 @@
-// Module ID: 20657
-// Function ID: 20658
+// Module ID: 20682
+// Function ID: 20683
 // Name: StreamVolumeMovedNotice
-// Dependencies: [32, 19, 5987, 502, 16371, 12116, 5245, 21, 12117, 504, 9917, 5234, 5988, 7114, 1114, 7023, 2]
+// Dependencies: [32, 19, 5987, 502, 16434, 12134, 5245, 21, 12135, 504, 9915, 5234, 5988, 7114, 1114, 7023, 2]
 // Exports: default
 
-// Module 20657 (StreamVolumeMovedNotice)
+// Module 20682 (StreamVolumeMovedNotice)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl4 from "intl" /* 1114 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5988 */;
-import useSelectedDismissibleContent2 from "useSelectedDismissibleContent" /* 9917 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12116 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12117 */;
-import StreamVolumeMovedStore from "StreamVolumeMovedStore" /* 16371 */;
+import useSelectedDismissibleContent2 from "useSelectedDismissibleContent" /* 9915 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12134 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12135 */;
+import StreamVolumeMovedStore from "StreamVolumeMovedStore" /* 16434 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;

@@ -1,15 +1,15 @@
-// Module ID: 17294
-// Function ID: 17295
+// Module ID: 17355
+// Function ID: 17356
 // Name: AccountAgeGroupAssignedAdultSetting
-// Dependencies: [8661, 1071, 12393, 1114, 3719, 17295, 17290, 2]
+// Dependencies: [8658, 1071, 12411, 1114, 3719, 17356, 17351, 2]
 
-// Module 17294 (AccountAgeGroupAssignedAdultSetting)
+// Module 17355 (AccountAgeGroupAssignedAdultSetting)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef3719 from "module_3719" /* 3719 */;
-import SettingsConstants from "SettingsConstants" /* 8661 */;
-import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 17295 */;
-import SettingBuilders from "SettingBuilders" /* 12393 */;
+import SettingsConstants from "SettingsConstants" /* 8658 */;
+import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 17356 */;
+import SettingBuilders from "SettingBuilders" /* 12411 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

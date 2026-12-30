@@ -1,17 +1,17 @@
-// Module ID: 18532
-// Function ID: 18533
+// Module ID: 18587
+// Function ID: 18588
 // Name: useShopAllCatalogPages
-// Dependencies: [32, 19, 8971, 8526, 1071, 9778, 9782, 504, 559, 8524, 2]
+// Dependencies: [32, 19, 8968, 8523, 1071, 9776, 9780, 504, 559, 8521, 2]
 // Exports: default
 
-// Module 18532 (useShopAllCatalogPages)
+// Module 18587 (useShopAllCatalogPages)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
-import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 9782 */;
+import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 9780 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8971 */;
-import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8526 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8968 */;
+import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8523 */;
 import size from "module_2" /* 2 */;
 
 function getCategoryForCollection(id) {

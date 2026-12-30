@@ -1,10 +1,10 @@
-// Module ID: 10819
-// Function ID: 10820
+// Module ID: 10817
+// Function ID: 10818
 // Name: useFastestListTableRowPlaceholderConfig
 // Dependencies: [19, 5398, 575, 1189, 6269, 7599, 2]
 // Exports: default
 
-// Module 10819 (useFastestListTableRowPlaceholderConfig)
+// Module 10817 (useFastestListTableRowPlaceholderConfig)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import LegacyTokens from "LegacyTokens" /* 6269 */;

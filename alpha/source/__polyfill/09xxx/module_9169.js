@@ -1,20 +1,19 @@
 // Module ID: 9169
 // Function ID: 9170
-// Dependencies: [9165, 9166, 9167, 5560, 9157]
+// Dependencies: [9159, 9170, 5560, 9156, 9154]
 
 // Module 9169
-import normalizeColor2 from "normalizeColor" /* 9157 */;
-import _mod9165 from "module_9165" /* 9165 */;
-import normalizeColor3 from "normalizeColor" /* 9166 */;
-import merged22 from "merged2" /* 9167 */;
+import normalizeColor from "normalizeColor" /* 9154 */;
+import _mod9156 from "module_9156" /* 9156 */;
+import _mod9170 from "module_9170" /* 9170 */;
+import DeprecatedStyleSheetPropType from "DeprecatedStyleSheetPropType" /* 9159 */;
 import "module_5560";
 import module_5560_mod from "module_5560" /* 5560 */;
 
 let module_5560;
-const obj = { resizeMode: module_5560.oneOf(["center", "contain", "cover", "repeat", "stretch"]), backfaceVisibility: module_5560.oneOf(["visible", "hidden"]), backgroundColor: normalizeColor2, borderColor: normalizeColor2, borderWidth: module_5560.number, borderRadius: module_5560.number, overflow: module_5560.oneOf(["visible", "hidden"]), tintColor: normalizeColor2, opacity: module_5560.number, overlayColor: module_5560.string, borderTopLeftRadius: module_5560.number, borderTopRightRadius: module_5560.number, borderBottomLeftRadius: module_5560.number, borderBottomRightRadius: module_5560.number };
-const size = Object.assign(_mod9165);
-const normalizeColor = Object.assign(normalizeColor3);
-const merged2 = Object.assign(merged22);
+let module_9170;
+const obj = { ellipsizeMode: module_5560.oneOf(["head", "middle", "tail", "clip"]), numberOfLines: module_5560.number, textBreakStrategy: module_5560.oneOf(["simple", "highQuality", "balanced"]), onLayout: module_5560.func, onPress: module_5560.func, onLongPress: module_5560.func, pressRetentionOffset: _mod9156, selectable: module_5560.bool, selectionColor: normalizeColor, suppressHighlighting: module_5560.bool, style: module_9170, testID: module_5560.string, nativeID: module_5560.string, allowFontScaling: module_5560.bool, maxFontSizeMultiplier: module_5560.number, accessible: module_5560.bool, adjustsFontSizeToFit: module_5560.bool, minimumFontScale: module_5560.number, disabled: module_5560.bool, dataDetectorType: module_5560.oneOf(["phoneNumber", "link", "email", "none", "all"]) };
+module_9170 = DeprecatedStyleSheetPropType(_mod9170);
 module_5560 = module_5560_mod;
 
 export default obj;

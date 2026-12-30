@@ -1,14 +1,14 @@
-// Module ID: 16285
-// Function ID: 16286
+// Module ID: 16348
+// Function ID: 16349
 // Name: UserProfileOverscrollBanner
-// Dependencies: [19, 17, 21, 1662, 10976, 9084, 1383, 2]
+// Dependencies: [19, 17, 21, 1662, 10974, 9081, 1383, 2]
 // Exports: default
 
-// Module 16285 (UserProfileOverscrollBanner)
+// Module 16348 (UserProfileOverscrollBanner)
 import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import UserProfileBannerDefault from "UserProfileBanner" /* 9084 */;
-import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10976 */;
+import UserProfileBannerDefault from "UserProfileBanner" /* 9081 */;
+import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10974 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1662 from "module_1662" /* 1662 */;

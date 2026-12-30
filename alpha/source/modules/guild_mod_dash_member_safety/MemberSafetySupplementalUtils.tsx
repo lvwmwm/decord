@@ -1,15 +1,15 @@
-// Module ID: 9983
-// Function ID: 9984
+// Module ID: 9981
+// Function ID: 9982
 // Name: MemberSafetySupplementalUtils
-// Dependencies: [5, 1071, 1114, 7644, 9984, 6215, 5405, 1289, 2]
+// Dependencies: [5, 1071, 1114, 7644, 9982, 6215, 5405, 1289, 2]
 // Exports: fetchMemberSupplemental, getIntegrationLabel, getJoinSourceTypeLabel, registerFetchedSupplementals, useGetIntegrationIconString
 
-// Module 9983 (MemberSafetySupplementalUtils)
+// Module 9981 (MemberSafetySupplementalUtils)
 import Constants from "Constants" /* 1071 */;
 import intl11 from "intl" /* 1114 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import PlatformsDefault from "Platforms" /* 7644 */;
-import ConnectionsHooks from "ConnectionsHooks" /* 9984 */;
+import ConnectionsHooks from "ConnectionsHooks" /* 9982 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

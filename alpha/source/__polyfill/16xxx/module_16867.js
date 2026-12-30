@@ -1,9 +1,15 @@
 // Module ID: 16867
 // Function ID: 16868
-// Dependencies: [16855]
+// Dependencies: [16846]
 
 // Module 16867
-import _mod16855 from "module_16855" /* 16855 */;
+import _mod16846 from "module_16846" /* 16846 */;
 
+const tmp = _mod16846.navigator && _mod16846.navigator.userAgent;
+let str = "";
+if (tmp) {
+  const _String = String;
+  str = String(tmp);
+}
 
-export const URLSearchParams = _mod16855.URLSearchParams;
+export default str;

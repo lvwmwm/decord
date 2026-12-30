@@ -1,12 +1,12 @@
-// Module ID: 15938
-// Function ID: 15939
+// Module ID: 16015
+// Function ID: 16016
 // Name: GuildBadgeClover
-// Dependencies: [19, 21, 15906, 8279, 2]
+// Dependencies: [19, 21, 15983, 8276, 2]
 // Exports: GuildBadgeClover
 
-// Module 15938 (GuildBadgeClover)
-import inlineStyles from "inlineStyles" /* 8279 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15906 */;
+// Module 16015 (GuildBadgeClover)
+import inlineStyles from "inlineStyles" /* 8276 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15983 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

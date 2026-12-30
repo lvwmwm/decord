@@ -1,17 +1,17 @@
-// Module ID: 20398
-// Function ID: 20399
+// Module ID: 20423
+// Function ID: 20424
 // Name: LaunchPadPullTab
-// Dependencies: [19, 17, 12389, 13530, 21, 5398, 575, 19548, 1662, 13566, 20399, 5937, 1114, 20311, 16509, 2]
+// Dependencies: [19, 17, 12407, 13548, 21, 5398, 575, 15133, 1662, 13584, 20424, 5937, 1114, 20336, 16572, 2]
 
-// Module 20398 (LaunchPadPullTab)
+// Module 20423 (LaunchPadPullTab)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ChatInputConstants from "ChatInputConstants" /* 13530 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13566 */;
-import useLaunchPadPullTabMinimizedDefault from "useLaunchPadPullTabMinimized" /* 20399 */;
+import ChatInputConstants from "ChatInputConstants" /* 13548 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13584 */;
+import useLaunchPadPullTabMinimizedDefault from "useLaunchPadPullTabMinimized" /* 20424 */;
 import react from "react" /* 19 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 12389 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 12407 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -28,8 +28,8 @@ let size;
 let tmp2;
 let unpackModuleId;
 const _modDef1662 = tmp2(1662);
-const useAnimatedKeyboardHeightDefault = tmp2(19548);
-const showLaunchPadDefault = tmp2(20311);
+const useAnimatedKeyboardHeightDefault = tmp2(15133);
+const showLaunchPadDefault = tmp2(20336);
 const Pressable = react_native.Pressable;
 ({ LAUNCH_PAD_MARGIN: closure_4, LAUNCH_PAD_PULL_TAB_BORDER_RADIUS } = LaunchPadConstants);
 const LAUNCH_PAD_PULL_TAB_HEIGHT = LaunchPadConstants.LAUNCH_PAD_PULL_TAB_HEIGHT;
@@ -190,7 +190,7 @@ const memoResult = react.memo(function LaunchPadPullTab(gestureState) {
   LaunchPadPullTabTsx1.__initData = tmp28;
   const items4 = [closure_16, launchPadSharedState, updaters, sharedValue, launchPadPullTabState, CHAT_INPUT_HEIGHT, tmp8, , , ];
   const useAnimatedReaction = tmp6Result2.useAnimatedReaction;
-  items4[7] = updaters(13566).getWindowDimensionsWorklet;
+  items4[7] = updaters(13584).getWindowDimensionsWorklet;
   items4[8] = LAUNCH_PAD_PULL_TAB_HEIGHT;
   items4[9] = closure_10;
   c0 = undefined;

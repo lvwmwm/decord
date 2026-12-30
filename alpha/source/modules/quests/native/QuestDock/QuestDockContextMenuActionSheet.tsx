@@ -1,10 +1,10 @@
-// Module ID: 12205
-// Function ID: 12206
+// Module ID: 12223
+// Function ID: 12224
 // Name: QuestDockContextMenuActionSheet
-// Dependencies: [5, 19, 6272, 1071, 21, 5835, 12204, 12206, 6279, 10058, 1114, 6275, 9949, 9937, 10039, 7879, 12207, 8423, 10075, 7877, 9944, 12209, 9929, 7107, 9935, 12211, 12212, 9932, 9648, 12213, 12215, 12217, 7152, 8444, 6135, 7869, 10664, 12219, 2]
+// Dependencies: [5, 19, 6272, 1071, 21, 5835, 12222, 12224, 6279, 10056, 1114, 6275, 9947, 9935, 10037, 7879, 12225, 8420, 10073, 7877, 9942, 12227, 9927, 7107, 9933, 12229, 12230, 9930, 9646, 12231, 12233, 12235, 7152, 8441, 6135, 7869, 10662, 12237, 2]
 // Exports: default
 
-// Module 12205 (QuestDockContextMenuActionSheet)
+// Module 12223 (QuestDockContextMenuActionSheet)
 import Constants from "Constants" /* 1071 */;
 import intl9 from "intl" /* 1114 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
@@ -13,17 +13,17 @@ import QuestTypes from "QuestTypes" /* 6275 */;
 import AdCreativeType from "AdCreativeType" /* 6279 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import ActionSheetRow8 from "ActionSheetRow" /* 7879 */;
-import _mod8423 from "module_8423" /* 8423 */;
-import openUserSettings from "openUserSettings" /* 8444 */;
-import QuestUtils from "QuestUtils" /* 9929 */;
-import QuestActionCreators from "QuestActionCreators" /* 9935 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9937 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10039 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 10058 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 10075 */;
-import CircleQuestionIcon from "CircleQuestionIcon" /* 10664 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 12219 */;
+import _mod8420 from "module_8420" /* 8420 */;
+import openUserSettings from "openUserSettings" /* 8441 */;
+import QuestUtils from "QuestUtils" /* 9927 */;
+import QuestActionCreators from "QuestActionCreators" /* 9933 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9935 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9947 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10037 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 10056 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 10073 */;
+import CircleQuestionIcon from "CircleQuestionIcon" /* 10662 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 12237 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -91,7 +91,7 @@ function QuestDockPreviewTools(quest) {
   c3 = undefined;
   c4 = undefined;
   c5 = undefined;
-  let obj = quest(9932);
+  let obj = quest(9930);
   const questPreviewActions = obj.useQuestPreviewActions(quest.id);
   ({ handleComplete: c2, handleProgress: c3, handleResetDismissibilityClick: c4, handleResetStatusClick: c5 } = questPreviewActions);
   let obj2 = { title: intl.string(quest(1114).t["Ape+mm"]), hasIcons: true, children: items };
@@ -107,10 +107,10 @@ function QuestDockPreviewTools(quest) {
     }
   };
   const ActionSheetRow = quest(7879).ActionSheetRow;
-  obj4 = { IconComponent: quest(9648).TrophyIcon };
+  obj4 = { IconComponent: quest(9646).TrophyIcon };
   Icon = quest(7879).ActionSheetRow.Icon;
   obj5 = { text: intl2.string(quest(1114).t.jQEfRT) };
-  FormLabel = quest(8423).FormLabel;
+  FormLabel = quest(8420).FormLabel;
   intl2 = quest(1114).intl;
   items = [closure_7(ActionSheetRow, obj3), , , , , , ];
   const obj6 = {
@@ -123,10 +123,10 @@ function QuestDockPreviewTools(quest) {
     }
   };
   const ActionSheetRow2 = quest(7879).ActionSheetRow;
-  obj7 = { IconComponent: quest(12213).RedoIcon };
+  obj7 = { IconComponent: quest(12231).RedoIcon };
   Icon2 = quest(7879).ActionSheetRow.Icon;
   obj8 = { text: intl3.string(quest(1114).t.cKSLr4) };
-  FormLabel2 = quest(8423).FormLabel;
+  FormLabel2 = quest(8420).FormLabel;
   intl3 = quest(1114).intl;
   items[1] = closure_7(ActionSheetRow2, obj6);
   const obj9 = {
@@ -139,10 +139,10 @@ function QuestDockPreviewTools(quest) {
     }
   };
   const ActionSheetRow3 = quest(7879).ActionSheetRow;
-  obj10 = { IconComponent: quest(12215).UndoIcon };
+  obj10 = { IconComponent: quest(12233).UndoIcon };
   Icon3 = quest(7879).ActionSheetRow.Icon;
   obj11 = { text: intl4.string(quest(1114).t.taqkwK) };
-  FormLabel3 = quest(8423).FormLabel;
+  FormLabel3 = quest(8420).FormLabel;
   intl4 = quest(1114).intl;
   items[2] = closure_7(ActionSheetRow3, obj9);
   const obj12 = {
@@ -155,10 +155,10 @@ function QuestDockPreviewTools(quest) {
     }
   };
   const ActionSheetRow4 = quest(7879).ActionSheetRow;
-  obj13 = { IconComponent: quest(12217).UnsendIcon };
+  obj13 = { IconComponent: quest(12235).UnsendIcon };
   Icon4 = quest(7879).ActionSheetRow.Icon;
   obj14 = { text: intl5.string(quest(1114).t.JF6W66) };
-  FormLabel4 = quest(8423).FormLabel;
+  FormLabel4 = quest(8420).FormLabel;
   intl5 = quest(1114).intl;
   items[3] = closure_7(ActionSheetRow4, obj12);
   const obj15 = {
@@ -176,7 +176,7 @@ function QuestDockPreviewTools(quest) {
   obj16 = { IconComponent: quest(7152).EyeIcon };
   Icon5 = quest(7879).ActionSheetRow.Icon;
   obj17 = { text: intl6.string(quest(1114).t["lL6/zF"]) };
-  FormLabel5 = quest(8423).FormLabel;
+  FormLabel5 = quest(8420).FormLabel;
   intl6 = quest(1114).intl;
   items[4] = closure_7(ActionSheetRow5, obj15);
   const obj18 = {
@@ -199,7 +199,7 @@ function QuestDockPreviewTools(quest) {
   obj19 = { IconComponent: quest(7152).EyeIcon };
   Icon6 = quest(7879).ActionSheetRow.Icon;
   obj20 = { text: intl7.string(quest(1114).t.tx5Ax5) };
-  FormLabel6 = quest(8423).FormLabel;
+  FormLabel6 = quest(8420).FormLabel;
   intl7 = quest(1114).intl;
   items[5] = closure_7(ActionSheetRow6, obj18);
   const obj21 = {
@@ -216,7 +216,7 @@ function QuestDockPreviewTools(quest) {
   obj22 = { IconComponent: quest(6135).CopyIcon };
   Icon7 = quest(7879).ActionSheetRow.Icon;
   obj23 = { text: intl8.string(quest(1114).t.oisrFi) };
-  FormLabel7 = quest(8423).FormLabel;
+  FormLabel7 = quest(8420).FormLabel;
   intl8 = quest(1114).intl;
   items[6] = closure_7(ActionSheetRow7, obj21);
   return closure_8(Group, obj2);
@@ -243,7 +243,7 @@ function QuestDockShareRow(quest) {
   obj2 = { IconComponent: quest(6135).CopyIcon };
   Icon = quest(7879).ActionSheetRow.Icon;
   obj3 = { text: intl.string(quest(1114).t.WqhZss) };
-  FormLabel = quest(8423).FormLabel;
+  FormLabel = quest(8420).FormLabel;
   intl = quest(1114).intl;
   return closure_7(ActionSheetRow, obj);
 }
@@ -274,7 +274,7 @@ function QuestDockDisclosureRow(arg0) {
   obj2 = { IconComponent: CircleQuestionIcon.CircleQuestionIcon };
   Icon = ActionSheetRow8.ActionSheetRow.Icon;
   obj3 = { text: intl.string(intl9.t.GcsZKJ) };
-  FormLabel = _mod8423.FormLabel;
+  FormLabel = _mod8420.FormLabel;
   intl = intl9.intl;
   return closure_7(ActionSheetRow, obj);
 }

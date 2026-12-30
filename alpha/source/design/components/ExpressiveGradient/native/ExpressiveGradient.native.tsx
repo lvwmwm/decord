@@ -1,10 +1,10 @@
-// Module ID: 8219
-// Function ID: 8220
+// Module ID: 8216
+// Function ID: 8217
 // Name: ExpressiveGradient
 // Dependencies: [19, 17, 21, 575, 5917, 671, 5953, 2]
 // Exports: ExpressiveGradient
 
-// Module 8219 (ExpressiveGradient)
+// Module 8216 (ExpressiveGradient)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import useToken from "useToken" /* 5917 */;

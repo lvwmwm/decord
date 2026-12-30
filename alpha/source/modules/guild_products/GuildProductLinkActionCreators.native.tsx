@@ -1,10 +1,10 @@
-// Module ID: 15582
-// Function ID: 15583
+// Module ID: 15657
+// Function ID: 15658
 // Name: GuildProductLinkActionCreators
 // Dependencies: [5834, 1114, 2]
 // Exports: openGuildProductLink
 
-// Module 15582 (GuildProductLinkActionCreators)
+// Module 15657 (GuildProductLinkActionCreators)
 import intl3 from "intl" /* 1114 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
 import size from "module_2" /* 2 */;
