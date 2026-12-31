@@ -1,13 +1,13 @@
-// Module ID: 20534
-// Function ID: 20535
+// Module ID: 20541
+// Function ID: 20542
 // Name: usePanelOpenState
-// Dependencies: [32, 19, 8179, 12136, 1071, 1662, 1715, 12162, 1109, 15083, 5557, 5570, 15076, 10109, 2]
+// Dependencies: [32, 19, 8179, 12251, 1071, 1662, 1715, 12276, 1109, 15164, 5557, 5570, 15157, 10109, 2]
 // Exports: default
 
-// Module 20534 (usePanelOpenState)
+// Module 20541 (usePanelOpenState)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12136 */;
-import CallTransferDockedCall from "CallTransferDockedCall" /* 12162 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12251 */;
+import CallTransferDockedCall from "CallTransferDockedCall" /* 12276 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import VoicePanelStore from "VoicePanelStore" /* 8179 */;

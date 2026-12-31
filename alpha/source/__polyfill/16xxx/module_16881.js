@@ -1,20 +1,37 @@
 // Module ID: 16881
 // Function ID: 16882
-// Dependencies: [16849, 16850, 16882]
+// Dependencies: [16882, 16885, 16867, 16889, 16890, 16886]
 
 // Module 16881
-import _mod16850 from "module_16850" /* 16850 */;
+import _mod16867 from "module_16867" /* 16867 */;
 import _mod16882 from "module_16882" /* 16882 */;
-import getOwnPropertyDescriptor from "module_16849" /* 16849 */;
+import _mod16886 from "module_16886" /* 16886 */;
+import _mod16889 from "module_16889" /* 16889 */;
+import _mod16890 from "module_16890" /* 16890 */;
+import prop from "module_16885" /* 16885 */;
 
-const f70161 = () => {
-  const obj = {
-    get() {
-      return 7;
+let tmp2;
+let closure_2 = _mod16882("wks");
+const _Symbol = _mod16867.Symbol;
+if (prop) {
+  tmp2 = _Symbol.for || _mod16867.Symbol;
+  const tmp3 = _Symbol.for || _mod16867.Symbol;
+} else {
+  tmp2 = _Symbol && _mod16867.Symbol.withoutSetter || _mod16889;
+}
+let closure_3 = tmp2;
+
+export default (arg0) => {
+  if (!_mod16890(closure_2, arg0)) {
+    if (_mod16886) {
+      let tmp6;
+      const tmpResult = _mod16890;
+      if (tmpResult(_mod16867.Symbol, arg0)) {
+        tmp6 = tmp(16867).Symbol[arg0];
+      }
+      closure_2[arg0] = tmp6;
     }
-  };
-  return 7 !== Object.defineProperty(_mod16882("div"), "a", obj).a;
+    tmp6 = closure_3(`Symbol.${arg0}`);
+  }
+  return closure_2[arg0];
 };
-!getOwnPropertyDescriptor && !_mod16850(f70161);
-
-export default !getOwnPropertyDescriptor && !_mod16850(f70161);

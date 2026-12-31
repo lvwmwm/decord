@@ -1,17 +1,17 @@
-// Module ID: 20937
-// Function ID: 20938
+// Module ID: 20944
+// Function ID: 20945
 // Name: DeprecatedModalManager
-// Dependencies: [9447, 10926, 20938, 5244, 1071, 5544, 5543, 5975, 15842, 20939, 20940, 20948, 7786, 20949, 21420, 21422, 2]
+// Dependencies: [9447, 10926, 20945, 5244, 1071, 5544, 5543, 5975, 15869, 20946, 20947, 20955, 7786, 20956, 21427, 21429, 2]
 
-// Module 20937 (DeprecatedModalManager)
+// Module 20944 (DeprecatedModalManager)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import getDeprecatedModalDataDefault from "getDeprecatedModalData" /* 5975 */;
-import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 15842 */;
-import constants from "constants" /* 20939 */;
+import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 15869 */;
+import constants from "constants" /* 20946 */;
 import GuildSettingsStore from "GuildSettingsStore" /* 9447 */;
 import CreateInviteModalStore from "CreateInviteModalStore" /* 10926 */;
-import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 20938 */;
+import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 20945 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 5244 */;
 import Constants from "Constants" /* 1071 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;

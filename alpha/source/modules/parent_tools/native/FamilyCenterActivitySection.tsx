@@ -1,16 +1,16 @@
-// Module ID: 17538
-// Function ID: 17539
+// Module ID: 17559
+// Function ID: 17560
 // Name: FamilyCenterActivitySection
-// Dependencies: [32, 19, 17, 8517, 21, 5398, 575, 13179, 8580, 8583, 17533, 5926, 6116, 1114, 2935, 13175, 17539, 7032, 2]
+// Dependencies: [32, 19, 17, 8517, 21, 5398, 575, 13282, 8580, 8583, 17554, 5926, 6116, 1114, 2935, 13278, 17560, 7032, 2]
 // Exports: default
 
-// Module 17538 (FamilyCenterActivitySection)
+// Module 17559 (FamilyCenterActivitySection)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import useSubscriptionParentalConsentEnabledDefault from "useSubscriptionParentalConsentEnabled" /* 8580 */;
 import FamilyCenterUtils from "FamilyCenterUtils" /* 8583 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 13179 */;
-import useFamilyCenterActivities from "useFamilyCenterActivities" /* 17533 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 13282 */;
+import useFamilyCenterActivities from "useFamilyCenterActivities" /* 17554 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -103,9 +103,9 @@ export default function FamilyCenterActivitySection(displayType) {
   let tmp20Result;
   displayType = displayType.displayType;
   const tmp = closure_13();
-  let obj = displayType(17533);
+  let obj = displayType(17554);
   const actionsForDisplayType = obj.useActionsForDisplayType(displayType);
-  const obj2 = displayType(17533);
+  const obj2 = displayType(17554);
   const actionTotalsForDisplayType = obj2.useActionTotalsForDisplayType(displayType);
   const callback = react.useCallback(() => {
     const presentFailedToast = displayType(closure_2[12]).presentFailedToast;
@@ -113,7 +113,7 @@ export default function FamilyCenterActivitySection(displayType) {
     const intl = displayType(closure_2[13]).intl;
     presentFailedToast(intl.string(loadMore(closure_2[14]).Wu8BK2));
   }, []);
-  const obj3 = displayType(13175);
+  const obj3 = displayType(13278);
   const familyCenterActions = obj3.useFamilyCenterActions({ onError: callback });
   const loadMore = familyCenterActions.loadMore;
   const isMoreLoading = familyCenterActions.isMoreLoading;

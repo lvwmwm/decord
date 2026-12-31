@@ -1,10 +1,10 @@
-// Module ID: 15478
-// Function ID: 15479
+// Module ID: 15504
+// Function ID: 15505
 // Name: getHeaderTextForInvite
 // Dependencies: [1114, 2]
 // Exports: getHeaderTextForInvite
 
-// Module 15478 (getHeaderTextForInvite)
+// Module 15504 (getHeaderTextForInvite)
 import intl2 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

@@ -2,7 +2,7 @@
 // Function ID: 5557
 // Name: conjurePageRoutes
 // Dependencies: [1071, 5256, 5557, 5570, 2]
-// Exports: conjureAppProjectId, conjureAppRoute, conjureOpenProjectId, conjurePageProjectId, conjurePageRoute, conjureServerHomeRoute, conjureServerProjectRoute, isConjureAppPath, isConjurePagePath
+// Exports: conjureAppProjectId, conjureAppRoute, conjureOpenProjectId, conjurePageProjectId, conjurePageRoute, conjureServerHomeRoute, conjureServerProjectRoute, isConjurePagePath
 
 // Module 5556 (conjurePageRoutes)
 import Constants from "Constants" /* 1071 */;
@@ -39,11 +39,6 @@ export function conjureAppRoute(arg0) {
 export function isConjurePagePath(pathname) {
   const obj = matchPathCompat;
   const obj2 = { path: items, exact: true };
-  return null != obj.matchPath(pathname, obj2);
-}
-export function isConjureAppPath(pathname) {
-  const obj = matchPathCompat;
-  const obj2 = { path: hasOwnProperty, exact: true };
   return null != obj.matchPath(pathname, obj2);
 }
 export const CONJURE_SERVER_PROJECT_PATH = CHANNELResult;

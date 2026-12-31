@@ -1,10 +1,10 @@
-// Module ID: 11695
-// Function ID: 11696
+// Module ID: 11859
+// Function ID: 11860
 // Name: StickerPickerListRow
-// Dependencies: [19, 17, 1392, 5229, 11557, 1230, 21, 5398, 575, 671, 6986, 1383, 5226, 5837, 5838, 6721, 11681, 6327, 11460, 11696, 1245, 7032, 2]
+// Dependencies: [19, 17, 1392, 5229, 11724, 1230, 21, 5398, 575, 671, 6986, 1383, 5226, 5837, 5838, 6721, 11846, 6327, 11654, 11860, 1245, 7032, 2]
 // Exports: default
 
-// Module 11695 (StickerPickerListRow)
+// Module 11859 (StickerPickerListRow)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1230 */;
@@ -17,7 +17,7 @@ import LockIcon from "LockIcon" /* 6986 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1392 */;
-import StickerPickerConstants from "StickerPickerConstants" /* 11557 */;
+import StickerPickerConstants from "StickerPickerConstants" /* 11724 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -32,7 +32,7 @@ let metroImportAll;
 let obj2;
 let obj3;
 let tmp;
-const StickerSendability = tmp(11681);
+const StickerSendability = tmp(11846);
 function StickerItemLockedOverlay() {
   let obj2;
   const tmp = closure_10();
@@ -210,7 +210,7 @@ export default function StickerPickerListRow(stickers) {
           let tmp16 = dependencyMap;
           ({ isOpaque, isDisabled, isLocked } = rowTraitsResult);
           let push2 = items.push;
-          obj5 = stickers(11460);
+          obj5 = stickers(11654);
           let push2Result = push2(obj2);
           tmp12 = dependencyMap;
         } else {
@@ -247,7 +247,7 @@ export default function StickerPickerListRow(stickers) {
             }
       };
       obj7 = { rowContentWidth: containerWidth, rowContentPaddingVertical, itemSize: STICKER_SIZE, items };
-      return closure_8(isSectionNitroLocked(11696), obj6);
+      return closure_8(isSectionNitroLocked(11860), obj6);
     } catch (tmp23) {
       const tmp25 = isSectionNitroLocked(1245);
       const obj8 = { message: "Error in StickerPickerListRowNativeComponent", category: "sticker", data: obj9 };

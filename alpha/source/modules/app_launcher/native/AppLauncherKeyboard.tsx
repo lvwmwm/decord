@@ -1,10 +1,10 @@
-// Module ID: 13585
-// Function ID: 13586
+// Module ID: 13680
+// Function ID: 13681
 // Name: AppLauncherKeyboard
-// Dependencies: [19, 17, 1071, 5245, 13586, 21, 5398, 575, 12805, 12804, 12251, 5909, 13587, 1662, 13596, 1715, 5431, 7162, 13597, 1383, 5786, 1634, 1507, 1635, 5919, 13631, 11225, 13634, 2]
+// Dependencies: [19, 17, 1071, 5245, 13681, 21, 5398, 575, 12917, 12916, 12370, 5909, 13682, 1662, 13691, 1715, 5431, 7162, 13692, 1383, 5786, 1634, 1507, 1635, 5919, 13726, 11227, 13729, 2]
 // Exports: setAppLauncherA11yFocusReturnRef
 
-// Module 13585 (AppLauncherKeyboard)
+// Module 13680 (AppLauncherKeyboard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -16,9 +16,9 @@ import native from "native" /* 5431 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
 import react_native2 from "react-native" /* 5919 */;
 import BottomSheetModal from "BottomSheetModal" /* 7162 */;
-import PortalKeyboardConstants from "PortalKeyboardConstants" /* 13586 */;
-import completeAppLauncherOnboardingDefault from "completeAppLauncherOnboarding" /* 13596 */;
-import AppLauncherOnboardingLayerDefault from "AppLauncherOnboardingLayer" /* 13597 */;
+import PortalKeyboardConstants from "PortalKeyboardConstants" /* 13681 */;
+import completeAppLauncherOnboardingDefault from "completeAppLauncherOnboarding" /* 13691 */;
+import AppLauncherOnboardingLayerDefault from "AppLauncherOnboardingLayer" /* 13692 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -182,11 +182,11 @@ const memoResult = react.memo(function AppLauncherKeyboard(context) {
       if (1 === arg1) {
         let current;
         if (arg2 === BottomSheetModal.ANIMATION_SOURCE.KEYBOARD) {
-          current = tmp7(12804).AppLauncherBottomSheetExpandReason.KEYBOARD;
+          current = tmp7(12916).AppLauncherBottomSheetExpandReason.KEYBOARD;
         } else if (arg2 === BottomSheetModal.ANIMATION_SOURCE.GESTURE) {
-          current = tmp7(12804).AppLauncherBottomSheetExpandReason.GESTURE;
+          current = tmp7(12916).AppLauncherBottomSheetExpandReason.GESTURE;
         } else if (arg2 !== BottomSheetModal.ANIMATION_SOURCE.USER) {
-          current = tmp7(12804).AppLauncherBottomSheetExpandReason.OTHER;
+          current = tmp7(12916).AppLauncherBottomSheetExpandReason.OTHER;
         } else {
           current = ref1.current;
         }

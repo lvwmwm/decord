@@ -1,8 +1,8 @@
-// Module ID: 15057
-// Function ID: 15058
+// Module ID: 15138
+// Function ID: 15139
 // Dependencies: [2]
 
-// Module 15057
+// Module 15138
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ExperimentalJoinStreamAbstractUI-2x.png.js");

@@ -1,10 +1,10 @@
-// Module ID: 15979
-// Function ID: 15980
+// Module ID: 16006
+// Function ID: 16007
 // Name: GuildTagActionCreators
 // Dependencies: [5, 1392, 1071, 1289, 572, 2]
 // Exports: adoptGuildIdentity
 
-// Module 15979 (GuildTagActionCreators)
+// Module 16006 (GuildTagActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

@@ -1,10 +1,10 @@
-// Module ID: 12765
-// Function ID: 12766
+// Module ID: 12877
+// Function ID: 12878
 // Name: ChannelDetailsUtils
 // Dependencies: [10882, 1092, 2]
 // Exports: getChannelDetailsButtons, navigateToChannelDetailsScreen
 
-// Module 12765 (ChannelDetailsUtils)
+// Module 12877 (ChannelDetailsUtils)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10882 */;
 import size from "module_2" /* 2 */;

@@ -1,13 +1,13 @@
-// Module ID: 15970
-// Function ID: 15971
+// Module ID: 15997
+// Function ID: 15998
 // Name: NsfwGateGuildSettingsActionSheet
-// Dependencies: [19, 21, 15971, 7877, 7818, 7879, 1114, 5835, 7787, 15972, 2]
+// Dependencies: [19, 21, 15998, 7877, 7818, 7879, 1114, 5835, 7787, 15999, 2]
 // Exports: default
 
-// Module 15970 (NsfwGateGuildSettingsActionSheet)
+// Module 15997 (NsfwGateGuildSettingsActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7787 */;
-import GuildActionSheetActions from "GuildActionSheetActions" /* 15972 */;
+import GuildActionSheetActions from "GuildActionSheetActions" /* 15999 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -25,7 +25,7 @@ export default function NsfwGateGuildSettingsActionSheet(guild) {
   let obj3;
   let obj4;
   guild = guild.guild;
-  let obj = guild(15971);
+  let obj = guild(15998);
   const messageRequestPrivacyOption = obj.useMessageRequestPrivacyOption({ guild });
   let obj2 = { header: closure_3(guild(7818).BottomSheetTitleHeader, obj3), children: closure_4(Group, obj4) };
   const ActionSheet = guild(7877).ActionSheet;
@@ -43,7 +43,7 @@ export default function NsfwGateGuildSettingsActionSheet(guild) {
   };
   const ActionSheetRow = guild(7879).ActionSheetRow;
   intl = guild(1114).intl;
-  items = [closure_3(ActionSheetRow, obj5), closure_3(guild(15972).RestrictedGuildPrivacyOption, { guild }), messageRequestPrivacyOption, ];
+  items = [closure_3(ActionSheetRow, obj5), closure_3(guild(15999).RestrictedGuildPrivacyOption, { guild }), messageRequestPrivacyOption, ];
   const obj6 = {
     variant: "danger",
     label: intl2.string(guild(1114).t.J2TBi3),

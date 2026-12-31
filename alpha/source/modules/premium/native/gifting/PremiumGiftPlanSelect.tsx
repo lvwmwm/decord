@@ -1,7 +1,7 @@
 // Module ID: 10678
 // Function ID: 10679
 // Name: PremiumGiftPlanSelect
-// Dependencies: [32, 19, 17, 9095, 9829, 1394, 1071, 21, 5398, 575, 671, 1509, 1637, 1503, 10679, 5909, 7057, 504, 10699, 8980, 10677, 10700, 10704, 9322, 1662, 1189, 5952, 10711, 10702, 7862, 10712, 10746, 10135, 1114, 7107, 6122, 14453, 5953, 7109, 5926, 2]
+// Dependencies: [32, 19, 17, 9095, 9829, 1394, 1071, 21, 5398, 575, 671, 1509, 1637, 1503, 10679, 5909, 7057, 504, 10699, 8980, 10677, 10700, 10704, 9322, 1662, 1189, 5952, 10711, 10702, 7862, 10712, 10746, 10135, 1114, 7107, 6122, 14535, 5953, 7109, 5926, 2]
 // Exports: default
 
 // Module 10678 (PremiumGiftPlanSelect)
@@ -481,7 +481,7 @@ export default function PremiumGiftPlanSelect(shouldUseDMWishlistGiftingDesign) 
     const tmp58 = currentIndex;
     tmp59 = c7;
     if (tmp57Result) {
-      const obj32 = { style: tmp13.avatar, guildId: "isArray", size: null != nextTier ? AvatarSizes.LARGE_48 : AvatarSizes.XLARGE, user: recipientUser };
+      const obj32 = { style: tmp13.avatar, guildId: "DARK", size: null != nextTier ? AvatarSizes.LARGE_48 : AvatarSizes.XLARGE, user: recipientUser };
       const Avatar = tmp(tmp2[25]).Avatar;
       AvatarSizes = tmp(tmp2[25]).AvatarSizes;
       tmp57Result = tmp57(Avatar, obj32);

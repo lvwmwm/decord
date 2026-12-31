@@ -1,10 +1,10 @@
-// Module ID: 19630
-// Function ID: 19631
+// Module ID: 19649
+// Function ID: 19650
 // Name: conjureProjectActions
-// Dependencies: [5, 8052, 8005, 5552, 19631, 6116, 5852, 1114, 4499, 19632, 7869, 6117, 6135, 11182, 19633, 7989, 2]
+// Dependencies: [5, 8052, 8005, 5552, 19650, 6116, 5852, 1114, 4499, 19651, 7869, 6117, 6135, 11184, 19652, 7989, 2]
 // Exports: canUnpublishConjureUserApp, copyConjureProjectId, deleteConjureProject, exportConjureProject, importConjureProject
 
-// Module 19630 (conjureProjectActions)
+// Module 19649 (conjureProjectActions)
 import intl4 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -12,8 +12,8 @@ import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import CopyIcon from "CopyIcon" /* 6135 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7989 */;
-import conjureRemoveApp from "conjureRemoveApp" /* 11182 */;
-import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19633 */;
+import conjureRemoveApp from "conjureRemoveApp" /* 11184 */;
+import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19652 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 8052 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;

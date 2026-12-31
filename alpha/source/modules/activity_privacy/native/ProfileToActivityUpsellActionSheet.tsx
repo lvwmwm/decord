@@ -1,13 +1,13 @@
-// Module ID: 17487
-// Function ID: 17488
+// Module ID: 17508
+// Function ID: 17509
 // Name: ProfileToActivityUpsellActionSheet
-// Dependencies: [19, 21, 17486, 5226, 5835, 17488, 2]
+// Dependencies: [19, 21, 17507, 5226, 5835, 17509, 2]
 // Exports: default
 
-// Module 17487 (ProfileToActivityUpsellActionSheet)
+// Module 17508 (ProfileToActivityUpsellActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 17486 */;
+import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 17507 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 11331
-// Function ID: 11332
+// Module ID: 11333
+// Function ID: 11334
 // Name: conjureModelSettingsConnection
 // Dependencies: [572, 8001, 2]
 // Exports: sendModelSettings
 
-// Module 11331 (conjureModelSettingsConnection)
+// Module 11333 (conjureModelSettingsConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import conjureProjectSockets from "conjureProjectSockets" /* 8001 */;
 import size from "module_2" /* 2 */;

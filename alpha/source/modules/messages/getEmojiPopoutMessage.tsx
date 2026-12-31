@@ -1,10 +1,10 @@
-// Module ID: 11626
-// Function ID: 11627
+// Module ID: 11791
+// Function ID: 11792
 // Name: getEmojiPopoutMessage
 // Dependencies: [6875, 1071, 1114, 4755, 2198, 2]
 // Exports: getEmojiPopoutData
 
-// Module 11626 (getEmojiPopoutMessage)
+// Module 11791 (getEmojiPopoutMessage)
 import Constants from "Constants" /* 1071 */;
 import intl12 from "intl" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;

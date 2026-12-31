@@ -1,16 +1,16 @@
-// Module ID: 19642
-// Function ID: 19643
+// Module ID: 19661
+// Function ID: 19662
 // Name: ConjureProjectHeaderTitle
-// Dependencies: [19, 17, 5262, 21, 5398, 575, 5554, 504, 5926, 1114, 4499, 15292, 11321, 11280, 6874, 2]
+// Dependencies: [19, 17, 5262, 21, 5398, 575, 5554, 504, 5926, 1114, 4499, 15318, 11323, 11282, 6874, 2]
 // Exports: default
 
-// Module 19642 (ConjureProjectHeaderTitle)
+// Module 19661 (ConjureProjectHeaderTitle)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import GuildIconDefault from "GuildIcon" /* 6874 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11321 */;
-import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15292 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11323 */;
+import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15318 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import Fragment from "Fragment" /* 21 */;
@@ -101,7 +101,7 @@ export default function ConjureProjectHeaderTitle(onPress) {
     const obj8 = { style: tmp.subtitleRow, children: items5 };
     if (null == result) {
       const obj9 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED, accessible: false };
-      const UserIcon = tmp5(11280).UserIcon;
+      const UserIcon = tmp5(11282).UserIcon;
       tmp18Result = tmp18(UserIcon, obj9);
     } else {
       tmp18Result = null;

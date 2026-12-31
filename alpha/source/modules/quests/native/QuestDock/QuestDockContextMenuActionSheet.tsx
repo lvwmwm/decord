@@ -1,10 +1,10 @@
-// Module ID: 12223
-// Function ID: 12224
+// Module ID: 12342
+// Function ID: 12343
 // Name: QuestDockContextMenuActionSheet
-// Dependencies: [5, 19, 6272, 1071, 21, 5835, 12222, 12224, 6279, 10056, 1114, 6275, 9947, 9935, 10037, 7879, 12225, 8420, 10073, 7877, 9942, 12227, 9927, 7107, 9933, 12229, 12230, 9930, 9646, 12231, 12233, 12235, 7152, 8441, 6135, 7869, 10662, 12237, 2]
+// Dependencies: [5, 19, 6272, 1071, 21, 5835, 12341, 12343, 6279, 10056, 1114, 6275, 9947, 9935, 10037, 7879, 12344, 8420, 10073, 7877, 9942, 12346, 9927, 7107, 9933, 12348, 12349, 9930, 9646, 12350, 12352, 12354, 7152, 8441, 6135, 7869, 10662, 12356, 2]
 // Exports: default
 
-// Module 12223 (QuestDockContextMenuActionSheet)
+// Module 12342 (QuestDockContextMenuActionSheet)
 import Constants from "Constants" /* 1071 */;
 import intl9 from "intl" /* 1114 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
@@ -23,7 +23,7 @@ import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10037 */;
 import QuestCopyUtils from "QuestCopyUtils" /* 10056 */;
 import QuestPlatformUtils from "QuestPlatformUtils" /* 10073 */;
 import CircleQuestionIcon from "CircleQuestionIcon" /* 10662 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 12237 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 12356 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -123,7 +123,7 @@ function QuestDockPreviewTools(quest) {
     }
   };
   const ActionSheetRow2 = quest(7879).ActionSheetRow;
-  obj7 = { IconComponent: quest(12231).RedoIcon };
+  obj7 = { IconComponent: quest(12350).RedoIcon };
   Icon2 = quest(7879).ActionSheetRow.Icon;
   obj8 = { text: intl3.string(quest(1114).t.cKSLr4) };
   FormLabel2 = quest(8420).FormLabel;
@@ -139,7 +139,7 @@ function QuestDockPreviewTools(quest) {
     }
   };
   const ActionSheetRow3 = quest(7879).ActionSheetRow;
-  obj10 = { IconComponent: quest(12233).UndoIcon };
+  obj10 = { IconComponent: quest(12352).UndoIcon };
   Icon3 = quest(7879).ActionSheetRow.Icon;
   obj11 = { text: intl4.string(quest(1114).t.taqkwK) };
   FormLabel3 = quest(8420).FormLabel;
@@ -155,7 +155,7 @@ function QuestDockPreviewTools(quest) {
     }
   };
   const ActionSheetRow4 = quest(7879).ActionSheetRow;
-  obj13 = { IconComponent: quest(12235).UnsendIcon };
+  obj13 = { IconComponent: quest(12354).UnsendIcon };
   Icon4 = quest(7879).ActionSheetRow.Icon;
   obj14 = { text: intl5.string(quest(1114).t.JF6W66) };
   FormLabel4 = quest(8420).FormLabel;

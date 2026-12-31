@@ -1,13 +1,13 @@
-// Module ID: 13616
-// Function ID: 13617
+// Module ID: 13711
+// Function ID: 13712
 // Name: AppsBanner
-// Dependencies: [19, 21, 13614, 1114, 2]
+// Dependencies: [19, 21, 13709, 1114, 2]
 // Exports: default
 
-// Module 13616 (AppsBanner)
+// Module 13711 (AppsBanner)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
-import BannerBaseDefault from "BannerBase" /* 13614 */;
+import BannerBaseDefault from "BannerBase" /* 13709 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

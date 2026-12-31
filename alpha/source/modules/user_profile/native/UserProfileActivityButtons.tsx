@@ -1,10 +1,10 @@
-// Module ID: 16421
-// Function ID: 16422
+// Module ID: 16444
+// Function ID: 16445
 // Name: UserProfileActivityButtons
-// Dependencies: [5, 19, 5249, 5250, 7642, 5767, 5262, 7977, 5330, 5340, 5302, 7976, 5591, 1071, 7953, 21, 5398, 575, 7835, 5320, 563, 16422, 6069, 16423, 9569, 5940, 1114, 6997, 5835, 5974, 11216, 10844, 1189, 8888, 12818, 6114, 16424, 9092, 5544, 8177, 9324, 7644, 1419, 8089, 8441, 9006, 11263, 1384, 8154, 2]
+// Dependencies: [5, 19, 5249, 5250, 7642, 5767, 5262, 7977, 5330, 5340, 5302, 7976, 5591, 1071, 7953, 21, 5398, 575, 7835, 5320, 563, 16445, 6069, 16446, 9569, 5940, 1114, 6997, 5835, 5974, 11218, 10844, 1189, 8888, 12930, 6114, 16447, 9092, 5544, 8177, 9324, 7644, 1419, 8089, 8441, 9006, 11265, 1384, 8154, 2]
 // Exports: ConnectPlatformButton, CustomActivityButton, JoinActivityButton, JoinGameActivityButton, PlayOnSpotifyButton, VoiceChannelButtons, WatchActivityButton
 
-// Module 16421 (UserProfileActivityButtons)
+// Module 16444 (UserProfileActivityButtons)
 import Fragment from "Fragment" /* 21 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
@@ -21,10 +21,10 @@ import authorizeConnectionDefault from "authorizeConnection" /* 8089 */;
 import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8177 */;
 import isStreamingDefault from "isStreaming" /* 9092 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9324 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 11216 */;
-import getActivityChannelIdDefault from "getActivityChannelId" /* 16422 */;
-import getActivityJoinability from "getActivityJoinability" /* 16423 */;
-import getStreamURLDefault from "getStreamURL" /* 16424 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 11218 */;
+import getActivityChannelIdDefault from "getActivityChannelId" /* 16445 */;
+import getActivityJoinability from "getActivityJoinability" /* 16446 */;
+import getStreamURLDefault from "getStreamURL" /* 16447 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;

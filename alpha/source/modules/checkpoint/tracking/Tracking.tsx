@@ -1,14 +1,14 @@
-// Module ID: 13203
-// Function ID: 13204
+// Module ID: 13306
+// Function ID: 13307
 // Name: Tracking
-// Dependencies: [1071, 1259, 5786, 13204, 2]
+// Dependencies: [1071, 1259, 5786, 13307, 2]
 // Exports: trackCheckpoint2026CardClicked, trackCheckpoint2026CardSaveClicked, trackCheckpoint2026CardShareClicked, trackCheckpoint2026CardShared, trackCheckpoint2026CharacterChoiceSelected, trackCheckpoint2026CharacterSaveClicked, trackCheckpoint2026CharacterShareClicked, trackCheckpoint2026Closed, trackCheckpoint2026Completed, trackCheckpoint2026GiftCTAClicked, trackCheckpoint2026MuteToggled, trackCheckpoint2026ScreenshotTaken, trackCheckpoint2026SidekickMessageSent, trackCheckpoint2026Started, trackCheckpoint2026StepViewed
 
-// Module 13203 (Tracking)
+// Module 13306 (Tracking)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
-import CheckpointSessionAnalyticsManagerDefault from "CheckpointSessionAnalyticsManager" /* 13204 */;
+import CheckpointSessionAnalyticsManagerDefault from "CheckpointSessionAnalyticsManager" /* 13307 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

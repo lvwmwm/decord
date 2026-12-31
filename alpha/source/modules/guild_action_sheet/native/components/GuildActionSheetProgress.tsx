@@ -1,13 +1,13 @@
-// Module ID: 16054
-// Function ID: 16055
+// Module ID: 16081
+// Function ID: 16082
 // Name: GuildActionSheetProgress
-// Dependencies: [19, 21, 5398, 575, 14007, 7025, 16055, 2]
+// Dependencies: [19, 21, 5398, 575, 14096, 7025, 16082, 2]
 // Exports: default
 
-// Module 16054 (GuildActionSheetProgress)
+// Module 16081 (GuildActionSheetProgress)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import GuildProgressUtils from "GuildProgressUtils" /* 14007 */;
+import GuildProgressUtils from "GuildProgressUtils" /* 14096 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

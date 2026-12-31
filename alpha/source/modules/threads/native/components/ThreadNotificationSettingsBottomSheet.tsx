@@ -1,10 +1,10 @@
-// Module ID: 12043
-// Function ID: 12044
+// Module ID: 12160
+// Function ID: 12161
 // Name: ThreadNotificationSettingsBottomSheet
-// Dependencies: [1113, 21, 11391, 7877, 7818, 1114, 7112, 8446, 7115, 2]
+// Dependencies: [1113, 21, 11585, 7877, 7818, 1114, 7112, 8446, 7115, 2]
 // Exports: default
 
-// Module 12043 (ThreadNotificationSettingsBottomSheet)
+// Module 12160 (ThreadNotificationSettingsBottomSheet)
 import Fragment from "Fragment" /* 21 */;
 import ThreadConstants from "ThreadConstants" /* 1113 */;
 import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8446 */;
@@ -21,7 +21,7 @@ export default function ThreadNotificationsBottomSheet(channel) {
   let intl;
   let intl2;
   channel = channel.channel;
-  let obj = channel(11391);
+  let obj = channel(11585);
   const threadNotificationSetting = obj.useThreadNotificationSetting(channel);
   const ActionSheet = channel(7877).ActionSheet;
   ({ title: intl.string(channel(1114).t.h850Ss) });

@@ -1,9 +1,9 @@
-// Module ID: 21421
-// Function ID: 21422
+// Module ID: 21428
+// Function ID: 21429
 // Name: NotificationSettingChannelOverrides
-// Dependencies: [32, 19, 17, 5253, 7779, 5340, 1392, 1071, 21, 5398, 575, 504, 7519, 7780, 6023, 6798, 1114, 5407, 7586, 7023, 7035, 6921, 10817, 7587, 1189, 12012, 7592, 2]
+// Dependencies: [32, 19, 17, 5253, 7779, 5340, 1392, 1071, 21, 5398, 575, 504, 7519, 7780, 6023, 6798, 1114, 5407, 7586, 7023, 7035, 6921, 10817, 7587, 1189, 12129, 7592, 2]
 
-// Module 21421 (NotificationSettingChannelOverrides)
+// Module 21428 (NotificationSettingChannelOverrides)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;

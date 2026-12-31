@@ -1,14 +1,14 @@
-// Module ID: 19319
-// Function ID: 19320
+// Module ID: 19338
+// Function ID: 19339
 // Name: MobilePhoneShareIcon
-// Dependencies: [19, 21, 575, 6121, 19320, 2]
+// Dependencies: [19, 21, 575, 6121, 19339, 2]
 // Exports: MobilePhoneShareIcon
 
-// Module 19319 (MobilePhoneShareIcon)
+// Module 19338 (MobilePhoneShareIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 19320 */;
+import AssetRegistry from "AssetRegistry" /* 19339 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 15531
-// Function ID: 15532
+// Module ID: 15557
+// Function ID: 15558
 // Name: InAppReportsWidgetPreviewElement
-// Dependencies: [19, 17, 21, 5398, 575, 9074, 8043, 15532, 5926, 1114, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 9074, 8043, 15558, 5926, 1114, 2]
 // Exports: default
 
-// Module 15531 (InAppReportsWidgetPreviewElement)
+// Module 15557 (InAppReportsWidgetPreviewElement)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -40,7 +40,7 @@ export default function WidgetPreview(widget) {
     if (widget.games.length > 0) {
       const obj2 = { userId, widget, disableInteraction: true, cardStyle: items };
       items = [tmp3.card, tmp.card];
-      tmp5 = React3(tmp4(15532).WidgetSection, obj2);
+      tmp5 = React3(tmp4(15558).WidgetSection, obj2);
     }
   }
   let tmp7 = null;

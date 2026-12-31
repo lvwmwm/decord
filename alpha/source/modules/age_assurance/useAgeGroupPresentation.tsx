@@ -1,10 +1,10 @@
-// Module ID: 17341
-// Function ID: 17342
+// Module ID: 17362
+// Function ID: 17363
 // Name: useAgeGroupPresentation
 // Dependencies: [1071, 8207, 2198, 6063, 6095, 1114, 2]
 // Exports: handleOpenAgeGatedContentArticle, handleShowAgeVerification, useAgeGroupValueLabel
 
-// Module 17341 (useAgeGroupPresentation)
+// Module 17362 (useAgeGroupPresentation)
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;

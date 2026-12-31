@@ -1,13 +1,13 @@
-// Module ID: 21199
-// Function ID: 21200
+// Module ID: 21206
+// Function ID: 21207
 // Name: openLinkGameOrganizationChannelActionSheet
-// Dependencies: [21185, 5835, 21200, 2128, 2]
+// Dependencies: [21192, 5835, 21207, 2128, 2]
 // Exports: default
 
-// Module 21199 (openLinkGameOrganizationChannelActionSheet)
+// Module 21206 (openLinkGameOrganizationChannelActionSheet)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21185 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21192 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = GameOrganizationsConstants.LINK_GAME_ORGANIZATION_CHANNEL_ACTION_SHEET_KEY;
@@ -15,5 +15,5 @@ const result = size.fileFinishedImporting("modules/game_organizations/native/Lin
 
 export default function openLinkGameOrganizationChannelActionSheet(arg0) {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(21200, dependencyMap.paths), closure_3, arg0);
+  obj.openLazy(asyncRequire(21207, dependencyMap.paths), closure_3, arg0);
 };

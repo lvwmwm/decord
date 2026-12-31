@@ -1,25 +1,25 @@
-// Module ID: 19287
-// Function ID: 19288
+// Module ID: 19306
+// Function ID: 19307
 // Name: ConjureYouBarButton
-// Dependencies: [19, 12207, 21, 5398, 575, 15112, 1510, 19197, 7862, 15124, 15129, 19288, 15122, 11168, 2]
+// Dependencies: [19, 12327, 21, 5398, 575, 15193, 1510, 19216, 7862, 15201, 15203, 19307, 15199, 11170, 2]
 
-// Module 19287 (ConjureYouBarButton)
+// Module 19306 (ConjureYouBarButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import YouBarConstants from "YouBarConstants" /* 12207 */;
-import useConjureWandStatusDefault from "useConjureWandStatus" /* 15112 */;
-import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 15124 */;
-import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 15129 */;
-import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19197 */;
-import YouBarButtonDefault from "YouBarButton" /* 19288 */;
+import YouBarConstants from "YouBarConstants" /* 12327 */;
+import useConjureWandStatusDefault from "useConjureWandStatus" /* 15193 */;
+import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 15201 */;
+import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 15203 */;
+import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19216 */;
+import YouBarButtonDefault from "YouBarButton" /* 19307 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
 let tmp2;
-const ConjureWorkingWandDefault = tmp2(15122);
+const ConjureWorkingWandDefault = tmp2(15199);
 const YOU_BAR_BUTTON_ICON_SIZE = YouBarConstants.YOU_BAR_BUTTON_ICON_SIZE;
 const jsx = Fragment.jsx;
 let obj = { icon: { width: YOU_BAR_BUTTON_ICON_SIZE, height: YOU_BAR_BUTTON_ICON_SIZE }, badge: obj2 };
@@ -60,7 +60,7 @@ const memoResult = react.memo(function ConjureYouBarButton(hasNameplate) {
   } else {
     const obj4 = { size: "custom", style: tmp.icon, color: str };
     str = undefined;
-    const MagicWandIcon = tmp5(11168).MagicWandIcon;
+    const MagicWandIcon = tmp5(11170).MagicWandIcon;
     if (hasNameplate) {
       str = "white";
     }

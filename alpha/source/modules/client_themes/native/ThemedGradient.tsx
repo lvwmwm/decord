@@ -285,7 +285,7 @@ function CustomThemesGradient(arg0) {
   let theme;
   let wide;
   let width;
-  const f101968 = function(item) {
+  const f102005 = function(item) {
     let b;
     let g;
     let r;
@@ -374,7 +374,7 @@ function CustomThemesGradient(arg0) {
   ({ mixColorOverride: c2, theme: c3 } = obj);
   let mapped = colors2;
   if (mix2) {
-    mapped = colors2.map(f101968);
+    mapped = colors2.map(f102005);
   }
   let obj2 = mapped;
   if (1 === mapped.length) {
@@ -402,7 +402,7 @@ function CustomThemesGradient(arg0) {
     ({ mixColorOverride: c2, theme: c3 } = obj3);
     let mapped1 = colors3;
     if (mix3) {
-      mapped1 = colors3.map(f101968);
+      mapped1 = colors3.map(f102005);
     }
     let tmp9 = mapped1;
     if (1 === mapped1.length) {

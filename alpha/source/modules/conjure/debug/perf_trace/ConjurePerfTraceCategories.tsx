@@ -1,12 +1,12 @@
-// Module ID: 19942
-// Function ID: 19943
+// Module ID: 19954
+// Function ID: 19955
 // Name: ConjurePerfTraceCategories
-// Dependencies: [19943, 19944, 2]
+// Dependencies: [19955, 19956, 2]
 // Exports: perfTraceCategorySet
 
-// Module 19942 (ConjurePerfTraceCategories)
-import ConjurePerfTraceAgentCategories from "ConjurePerfTraceAgentCategories" /* 19943 */;
-import ConjurePerfTraceLaunchCategories from "ConjurePerfTraceLaunchCategories" /* 19944 */;
+// Module 19954 (ConjurePerfTraceCategories)
+import ConjurePerfTraceAgentCategories from "ConjurePerfTraceAgentCategories" /* 19955 */;
+import ConjurePerfTraceLaunchCategories from "ConjurePerfTraceLaunchCategories" /* 19956 */;
 import size from "module_2" /* 2 */;
 
 const obj = { agent: ConjurePerfTraceAgentCategories.AGENT_CATEGORY_SET, launch: ConjurePerfTraceLaunchCategories.LAUNCH_CATEGORY_SET };

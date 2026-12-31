@@ -1,10 +1,10 @@
-// Module ID: 14205
-// Function ID: 14206
+// Module ID: 14288
+// Function ID: 14289
 // Name: GuildDirectoryNicknameUpsellModal
-// Dependencies: [5, 32, 19, 17, 5262, 14195, 21, 5398, 7109, 575, 504, 7519, 7788, 6079, 6874, 5926, 1114, 7135, 1189, 5940, 14196, 14204, 7051, 7535, 6885, 2]
+// Dependencies: [5, 32, 19, 17, 5262, 14278, 21, 5398, 7109, 575, 504, 7519, 7788, 6079, 6874, 5926, 1114, 7135, 1189, 5940, 14279, 14287, 7051, 7535, 6885, 2]
 // Exports: default
 
-// Module 14205 (GuildDirectoryNicknameUpsellModal)
+// Module 14288 (GuildDirectoryNicknameUpsellModal)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
@@ -15,7 +15,7 @@ import reactDefault from "react" /* 6885 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
 import NavigatorConstants from "NavigatorConstants" /* 7109 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7519 */;
-import Constants from "Constants" /* 14195 */;
+import Constants from "Constants" /* 14278 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

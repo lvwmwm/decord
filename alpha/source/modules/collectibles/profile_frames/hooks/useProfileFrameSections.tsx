@@ -1,10 +1,10 @@
-// Module ID: 17287
-// Function ID: 17288
+// Module ID: 17308
+// Function ID: 17309
 // Name: useProfileFrameSections
 // Dependencies: [32, 19, 8522, 8538, 1073, 563, 8534, 1114, 8895, 2]
 // Exports: default
 
-// Module 17287 (useProfileFrameSections)
+// Module 17308 (useProfileFrameSections)
 import react from "react" /* 19 */;
 import intl4 from "intl" /* 1114 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 8534 */;

@@ -1,10 +1,10 @@
-// Module ID: 16592
-// Function ID: 16593
+// Module ID: 16613
+// Function ID: 16614
 // Name: WideBannerDismissibleContentVersion
 // Dependencies: [8564, 1073, 8552, 2]
 // Exports: getWideBannerDismissibleContentVersion
 
-// Module 16592 (WideBannerDismissibleContentVersion)
+// Module 16613 (WideBannerDismissibleContentVersion)
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import ShopBlockType from "ShopBlockType" /* 8552 */;
 import CollectiblesShopHomeStore from "CollectiblesShopHomeStore" /* 8564 */;

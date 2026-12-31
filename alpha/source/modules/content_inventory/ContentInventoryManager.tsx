@@ -1,22 +1,22 @@
-// Module ID: 21441
-// Function ID: 21442
+// Module ID: 21448
+// Function ID: 21449
 // Name: ContentInventoryManager
-// Dependencies: [5, 5981, 7642, 6239, 6846, 13200, 9176, 9183, 1071, 1088, 12, 16511, 572, 16236, 21442, 7786, 2]
+// Dependencies: [5, 5981, 7642, 6239, 6846, 13303, 9176, 9183, 1071, 1088, 12, 16532, 572, 16263, 21449, 7786, 2]
 
-// Module 21441 (ContentInventoryManager)
+// Module 21448 (ContentInventoryManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ContentInventoryConstants from "ContentInventoryConstants" /* 9183 */;
-import ContentInventoryExperiments from "ContentInventoryExperiments" /* 16236 */;
-import ContentInventoryHttpApi from "ContentInventoryHttpApi" /* 16511 */;
-import ContentInventoryFeature from "ContentInventoryFeature" /* 21442 */;
+import ContentInventoryExperiments from "ContentInventoryExperiments" /* 16263 */;
+import ContentInventoryHttpApi from "ContentInventoryHttpApi" /* 16532 */;
+import ContentInventoryFeature from "ContentInventoryFeature" /* 21449 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;
 import IdleStore from "IdleStore" /* 6239 */;
 import WindowStore from "WindowStore" /* 6846 */;
-import ContentInventoryPersistedStore from "ContentInventoryPersistedStore" /* 13200 */;
+import ContentInventoryPersistedStore from "ContentInventoryPersistedStore" /* 13303 */;
 import ContentInventoryStore from "ContentInventoryStore" /* 9176 */;
 import module_12 from "module_12" /* 12 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;

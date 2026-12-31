@@ -1,10 +1,10 @@
-// Module ID: 19644
-// Function ID: 19645
+// Module ID: 19663
+// Function ID: 19664
 // Name: useConjureStartPublish
-// Dependencies: [5, 19, 8061, 5552, 8005, 11086, 19645, 11057, 12949, 8040, 19649, 2]
+// Dependencies: [5, 19, 8061, 5552, 8005, 11088, 19664, 11059, 13060, 8040, 19668, 2]
 // Exports: default
 
-// Module 19644 (useConjureStartPublish)
+// Module 19663 (useConjureStartPublish)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8061 */;
@@ -13,7 +13,7 @@ import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c4, c7, dependencyMap, disabled, entryPoint, project, projectId, publishOptions, publishStatus;
+let _require, c4, c7, dependencyMap, disabled, entryPoint, project, publishOptions, publishStatus;
 
 function publishNow() {
   return obj(...arguments);
@@ -97,15 +97,15 @@ obj = function _startConjurePublish() {
     let closure_2;
     let obj11;
     let obj6;
-    function reviewBlocked(id, busy) {
+    function reviewBlocked(projectId, busy) {
       let approvalPendingResult = true === busy.busy;
       if (!approvalPendingResult) {
         obj = closure_1_0(closure_1_1[5]);
-        approvalPendingResult = obj.approvalPending(id);
+        approvalPendingResult = obj.approvalPending(projectId);
       }
       if (!approvalPendingResult) {
         const obj2 = closure_1_0(closure_1_1[5]);
-        approvalPendingResult = obj2.isConjureProjectPublishing(id);
+        approvalPendingResult = obj2.isConjureProjectPublishing(projectId);
       }
       return approvalPendingResult;
     }

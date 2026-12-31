@@ -1,16 +1,17 @@
-// Module ID: 11187
-// Function ID: 11188
+// Module ID: 11189
+// Function ID: 11190
 // Name: useConjureSettingPickerOptions
-// Dependencies: [19, 2174, 5250, 5329, 5311, 5305, 5262, 5330, 5340, 5600, 1392, 5552, 1071, 1083, 504, 7906, 5335, 1114, 4499, 6801, 11162, 6023, 6022, 2]
-// Exports: conjureChannelBotAccessWarningText, conjureSettingPickedIds, default, useConjureChannelBotAccessWarning, useConjureSettingsGuildId, withPickCap, withSavedPicks
+// Dependencies: [19, 2174, 5250, 5329, 5311, 5305, 5262, 5330, 5340, 5600, 1392, 5552, 8005, 1071, 1083, 504, 7906, 5335, 1114, 4499, 11073, 6801, 11164, 6023, 6022, 2]
+// Exports: conjureBotCanAccessChannel, conjureChannelBotAccessWarningText, conjureSettingPickedIds, conjureSettingsBotApplicationId, default, useConjureChannelBotAccessWarning, useConjureSettingsGuildId, withPickCap, withSavedPicks
 
-// Module 11187 (useConjureSettingPickerOptions)
-import intl3 from "intl" /* 1114 */;
+// Module 11189 (useConjureSettingPickerOptions)
+import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import ConjureUtils from "ConjureUtils" /* 7906 */;
-import react from "react" /* 19 */;
+import useIsConjureProjectLive from "useIsConjureProjectLive" /* 11073 */;
+import react_mod from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
@@ -22,45 +23,19 @@ import RelationshipStore from "RelationshipStore" /* 5340 */;
 import StreamerModeStore from "StreamerModeStore" /* 5600 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, closure_5, dependencyMap, guild, importDefault, sortedRoles;
+let _require, channel, dependencyMap, importDefault;
 
 let Permissions;
-let closure_16;
-function conjureBotCanAccessChannel(channel, arg1, stateFromStores, isMemberResult) {
-  if (channel.type !== constants.GUILD_VOICE) {
-    if (channel.type !== constants.GUILD_STAGE_VOICE) {
-      let VIEW_CHANNEL;
-      if (channel.type !== constants.GUILD_CATEGORY) {
-        VIEW_CHANNEL = closure_18;
-      }
-      if (null != stateFromStores) {
-        const tmp4 = isMemberResult;
-        if (tmp4) {
-          const obj3 = { permission: VIEW_CHANNEL, user: stateFromStores, context: channel };
-          const obj2 = PermissionUtilsAll;
-          return obj2.can(obj3);
-        }
-      }
-      let deny;
-      if (channel.permissionOverwrites[arg1] != null) {
-        deny = tmp6.deny;
-      }
-      if (deny == null) {
-        deny = BigFlagUtils.EMPTY_FLAG;
-      }
-      const obj = BigFlagUtils;
-      return !obj.hasAny(deny, VIEW_CHANNEL);
-    }
-  }
-  VIEW_CHANNEL = Permissions.VIEW_CHANNEL;
-}
-({ ChannelTypes: closure_16, Permissions } = Constants);
-let closure_18 = BigFlagUtils.combine(Permissions.VIEW_CHANNEL, Permissions.SEND_MESSAGES);
+let closure_17;
+let react = react_mod;
+({ ChannelTypes: closure_17, Permissions } = Constants);
+let closure_19 = BigFlagUtils.combine(Permissions.VIEW_CHANNEL, Permissions.SEND_MESSAGES);
 let result = size.fileFinishedImporting("modules/conjure/settings/useConjureSettingPickerOptions.tsx");
 
 export default function useConjureSettingPickerOptions(guildId, type) {
@@ -106,14 +81,14 @@ export default function useConjureSettingPickerOptions(guildId, type) {
   }
   const conjureGuildRoles = useConjureGuildRoles(tmp6);
   let tmp9 = null;
-  const useConjureGuildMemberUsers = tmp(tmp2[20]).useConjureGuildMemberUsers;
-  tmp(stateFromStores1[20]);
+  const useConjureGuildMemberUsers = tmp(tmp2[22]).useConjureGuildMemberUsers;
+  tmp(stateFromStores1[22]);
   if ("user" === type.type) {
     tmp9 = guildId;
   }
   const conjureGuildMemberUsers = useConjureGuildMemberUsers(tmp9);
   const items4 = [StreamerModeStore];
-  const tmpResult2 = tmp(stateFromStores1[14]);
+  const tmpResult2 = tmp(stateFromStores1[15]);
   const stateFromStores2 = tmpResult2.useStateFromStores(items4, () => StreamerModeStore.hidePersonalInformation);
   const items5 = [stateFromStores, , , , , , , ];
   ({ channel_filter: arr6[1], type: arr6[2] } = type);
@@ -135,7 +110,7 @@ export default function useConjureSettingPickerOptions(guildId, type) {
           mapped = result.map((id) => {
             let obj2;
             const obj = { id: id.id, label: obj2.computeChannelName(id, closure_1_14, closure_1_12) };
-            obj2 = guildId(stateFromStores1[21]);
+            obj2 = guildId(stateFromStores1[23]);
             return obj;
           });
         }
@@ -146,10 +121,10 @@ export default function useConjureSettingPickerOptions(guildId, type) {
         return conjureGuildMemberUsers.map((id) => {
           let obj3;
           let obj4;
-          const obj = closure_0(stateFromStores1[20]);
+          const obj = closure_0(stateFromStores1[22]);
           const result = obj.conjureMemberUsername(id, stateFromStores2);
           const obj2 = { id: id.id, label: obj3.getName(closure_1_0, null, id) };
-          obj3 = closure_0(stateFromStores1[22]);
+          obj3 = closure_0(stateFromStores1[24]);
           if ("" === result) {
             obj4 = {};
           } else {
@@ -244,179 +219,178 @@ export function useConjureSettingsGuildId(projectId, flag) {
     return obj.conjureSettingsGuildId(ConjureProjectStore.getProject(projectId), flag);
   }, items1);
 }
-export { conjureBotCanAccessChannel };
-export function conjureChannelBotAccessWarningText(str) {
-  let trimmed;
-  if (str != null) {
-    trimmed = str.trim();
-  }
-  if (null != trimmed) {
-    let formatToPlainStringResult;
-    if ("" !== trimmed) {
-      const intl2 = intl3.intl;
-      const obj = { botName: trimmed };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef4499["6u+3yl"], obj);
+export function conjureBotCanAccessChannel(type, user, arg2) {
+  if ("view" !== arg2) {
+    let VIEW_CHANNEL;
+    if (type.type !== constants.GUILD_CATEGORY) {
+      VIEW_CHANNEL = closure_19;
     }
-    return formatToPlainStringResult;
+    const obj2 = { permission: VIEW_CHANNEL, user, context: type };
+    const obj = PermissionUtilsAll;
+    return obj.can(obj2);
   }
-  const intl = intl3.intl;
-  formatToPlainStringResult = intl.string(_modDef4499.BudgU2);
+  VIEW_CHANNEL = Permissions.VIEW_CHANNEL;
 }
-export function useConjureChannelBotAccessWarning(projectId, guildId, isPreview, memo) {
-  let member;
-  let stateFromStores1;
+export function conjureChannelBotAccessWarningText(arg0) {
+  let BudgU2;
+  let num = arg1;
+  if (arg1 === undefined) {
+    num = 1;
+  }
+  const count = Math.max(1, num);
+  const intl = intl2.intl;
+  const formatToPlainString = intl.formatToPlainString;
+  if ("view" === arg0) {
+    BudgU2 = _modDef4499.TTkpzz;
+  } else {
+    BudgU2 = _modDef4499.BudgU2;
+  }
+  return formatToPlainString(BudgU2, { count });
+}
+export function conjureSettingsBotApplicationId(preview_guild_id, arg1, arg2) {
+  if (arg1) {
+    let application_id;
+    if (null != preview_guild_id.preview_application_id) {
+      application_id = preview_guild_id.preview_application_id;
+    }
+    return application_id;
+  }
+  application_id = preview_guild_id.application_id;
+}
+export function useConjureChannelBotAccessWarning(projectId, guildId, isPreview, memo, channel_access) {
+  let constants2;
+  let stateFromStores;
   _require = projectId;
   importDefault = guildId;
   let closure_2 = isPreview;
   dependencyMap = memo;
+  react = channel_access;
   let tmp = _require;
   let tmp2 = dependencyMap;
   let obj = require("get initialized");
-  let items = [ConjureProjectStore, closure_5];
-  const items1 = [isPreview, projectId];
-  const stateFromStores = obj.useStateFromStores(items, () => {
-    const project = ConjureProjectStore.getProject(projectId);
-    if (null == project) {
+  let items = [ConjureProjectStore, ConjurePublishStatusStore, stateFromStores];
+  const items1 = [channel_access, isPreview, projectId];
+  stateFromStores = obj.useStateFromStores(items, () => {
+    if (null == channel_access) {
       return null;
     } else {
-      let prop = null;
-      if (isPreview) {
-        prop = project.preview_application_id;
-      }
-      if (prop == null) {
-        prop = project.application_id;
-      }
-      const application = ApplicationStore.getApplication(prop);
-      let id;
-      if (application != null) {
-        const bot = application.bot;
-        if (bot != null) {
-          id = bot.id;
+      const project = ConjureProjectStore.getProject(projectId);
+      if (null == project) {
+        return null;
+      } else {
+        const publishStatus = ConjurePublishStatusStore.getPublishStatus(project.id);
+        let publishState;
+        if (publishStatus != null) {
+          publishState = publishStatus.publishState;
         }
+        if (publishState == null) {
+          publishState = null;
+        }
+        let tmp6 = isPreview;
+        const obj = useIsConjureProjectLive;
+        obj.isConjureProjectLive(project, publishState);
+        if (isPreview) {
+          tmp6 = null != project.preview_guild_id;
+        }
+        if (tmp6) {
+          tmp6 = project.preview_guild_id !== project.guild_id;
+        }
+        if (isPreview) {
+          let application_id;
+          if (null != project.preview_application_id) {
+            application_id = project.preview_application_id;
+          }
+          const application = ApplicationStore.getApplication(application_id);
+          let id;
+          if (application != null) {
+            const bot = application.bot;
+            if (bot != null) {
+              id = bot.id;
+            }
+          }
+          if (id == null) {
+            id = application_id;
+          }
+          return id;
+        }
+        application_id = project.application_id;
       }
-      if (id == null) {
-        id = prop;
-      }
-      return id;
     }
   }, items1);
-  const tmp4 = memo.length > 0;
-  closure_5 = tmp4;
+  let tmp4 = null != channel_access;
+  if (tmp4) {
+    tmp4 = memo.length > 0;
+  }
+  let closure_6 = tmp4;
   const items2 = [stateFromStores, guildId, tmp4];
-  const effect = stateFromStores.useEffect(() => {
-    const tmp = closure_5 && null != guildId && null != stateFromStores && !GuildMemberStore.isMember(guildId, stateFromStores);
+  const effect = react.useEffect(() => {
+    const tmp = closure_6 && null != guildId && null != stateFromStores && !GuildMemberStore.isMember(guildId, stateFromStores);
     if (tmp) {
       const items = [stateFromStores];
       const obj = GuildActionCreatorsDefault;
       const membersById = obj.requestMembersById(guildId, items);
     }
   }, items2);
-  const items3 = [stateFromStores1, GuildMemberStore, GuildRoleStore, GuildStore];
-  const items4 = [stateFromStores, memo, guildId];
-  const obj2 = require("get initialized");
-  stateFromStores1 = obj2.useStateFromStores(items3, () => {
-    if (null != closure_1) {
-      const obj = memo;
-      if (0 !== memo.length) {
-        let tmp2 = guild;
-        guild = guild.getGuild(tmp);
-        sortedRoles = sortedRoles.getSortedRoles(tmp);
-        let closure_0 = null != stateFromStores && member.isMember(tmp, tmp6);
-        const isMemberResult = null != stateFromStores && member.isMember(tmp, tmp6);
-        return obj.some((item) => {
-          const channel = ChannelStore.getChannel(item);
-          const tmp2 = null != channel && !conjureBotCanAccessChannel(channel, guildId, stateFromStores, closure_0);
-          return tmp2;
-        });
+  const items3 = [closure_6, GuildMemberStore, GuildRoleStore, GuildStore];
+  const items4 = [stateFromStores, channel_access, memo, guildId];
+  let formatToPlainStringResult;
+  const tmpResult = tmp(504);
+  if (tmpResult.useStateFromStores(items3, () => {
+    const f134497 = (item) => {
+      channel = channel.getChannel(item);
+      let tmp2 = null != channel;
+      if (tmp2) {
+        if ("view" !== channel_access) {
+          let VIEW_CHANNEL;
+          if (channel.type !== constants.GUILD_CATEGORY) {
+            VIEW_CHANNEL = closure_2_19;
+          }
+          const obj2 = { permission: VIEW_CHANNEL, user: tmp3, context: channel };
+          const obj = isPreview(memo[17]);
+          tmp2 = !obj.can(obj2);
+        }
+        VIEW_CHANNEL = constants2.VIEW_CHANNEL;
       }
-    }
-    return false;
-  }, items4);
-  const items5 = [ConjureProjectStore, closure_5, UserStore];
-  const items6 = [stateFromStores, isPreview, stateFromStores1, projectId];
-  const obj3 = require("get initialized");
-  let str = obj3.useStateFromStores(items5, () => {
-    const tmp = stateFromStores1;
+      return tmp2;
+    };
+    let tmp = null != channel_access;
     if (tmp) {
-      const project = ConjureProjectStore.getProject(projectId);
-      if (null == project) {
-        return null;
+      let tmp2 = guildId;
+      tmp = null != guildId;
+    }
+    if (tmp) {
+      const tmp3 = stateFromStores;
+      tmp = null != stateFromStores;
+    }
+    if (tmp) {
+      tmp = 0 !== memo.length;
+    }
+    if (tmp) {
+      const guild = GuildStore.getGuild(guildId);
+      const sortedRoles = GuildRoleStore.getSortedRoles(guildId);
+      tmp = GuildMemberStore.isMember(guildId, stateFromStores) && memo.some(f134497);
+      const someResult = GuildMemberStore.isMember(guildId, stateFromStores) && memo.some(f134497);
+    }
+    return tmp;
+  }, items4)) {
+    if (null != channel_access) {
+      let BudgU2;
+      let num2 = memo.length;
+      if (num2 === undefined) {
+        num2 = 1;
+      }
+      const _Math = Math;
+      const bound = Math.max(1, num2);
+      const intl = tmp(1114).intl;
+      const formatToPlainString = intl.formatToPlainString;
+      if ("view" === channel_access) {
+        BudgU2 = _modDef4499.TTkpzz;
       } else {
-        let prop = null;
-        if (isPreview) {
-          prop = project.preview_application_id;
-        }
-        let application_id = prop;
-        if (prop == null) {
-          application_id = project.application_id;
-        }
-        const application = ApplicationStore.getApplication(application_id);
-        let user = null;
-        if (null != stateFromStores) {
-          user = UserStore.getUser(tmp10);
-        }
-        const str = project.name;
-        const trimmed = str.trim();
-        let tmp14 = null;
-        if ("" !== trimmed) {
-          let combined = trimmed;
-          if (null != prop) {
-            combined = trimmed;
-            if (prop !== project.application_id) {
-              const _HermesInternal = HermesInternal;
-              combined = "" + trimmed + " (Preview)";
-            }
-          }
-          tmp14 = combined;
-        }
-        let username;
-        if (user != null) {
-          username = user.username;
-        }
-        if (username == null) {
-          let username1;
-          if (application != null) {
-            const bot = application.bot;
-            if (bot != null) {
-              username1 = bot.username;
-            }
-          }
-          username = username1;
-        }
-        if (username == null) {
-          let name;
-          if (application != null) {
-            name = application.name;
-          }
-          username = name;
-        }
-        if (username == null) {
-          username = tmp14;
-        }
-        return username;
+        BudgU2 = _modDef4499.BudgU2;
       }
-    } else {
-      return null;
+      let obj2 = { count: bound };
+      formatToPlainStringResult = formatToPlainString(BudgU2, obj2);
     }
-  }, items6);
-  let tmp7;
-  if (stateFromStores1) {
-    let trimmed;
-    if (str != null) {
-      trimmed = str.trim();
-    }
-    if (null != trimmed) {
-      let formatToPlainStringResult;
-      if ("" !== trimmed) {
-        const intl2 = tmp(1114).intl;
-        const obj4 = { botName: trimmed };
-        formatToPlainStringResult = intl2.formatToPlainString(_modDef4499["6u+3yl"], obj4);
-      }
-      tmp7 = formatToPlainStringResult;
-    }
-    const intl = tmp(1114).intl;
-    const tmp10 = importDefault;
-    formatToPlainStringResult = intl.string(_modDef4499.BudgU2);
   }
-  return tmp7;
+  return formatToPlainStringResult;
 }

@@ -1,9 +1,9 @@
-// Module ID: 18650
-// Function ID: 18651
+// Module ID: 18669
+// Function ID: 18670
 // Name: CollectiblesShopViewAllCategoryItems
-// Dependencies: [5, 32, 19, 17, 5929, 8968, 6205, 1073, 1071, 21, 5398, 575, 1509, 504, 18651, 2196, 9747, 10330, 7862, 9763, 18652, 1114, 5926, 5940, 18594, 10630, 7835, 1637, 17733, 1662, 5937, 5943, 1259, 8574, 8940, 10770, 18653, 18613, 18645, 2]
+// Dependencies: [5, 32, 19, 17, 5929, 8968, 6205, 1073, 1071, 21, 5398, 575, 1509, 504, 18670, 2196, 9747, 10330, 7862, 9763, 18671, 1114, 5926, 5940, 18613, 10630, 7835, 1637, 17754, 1662, 5937, 5943, 1259, 8574, 8940, 10770, 18672, 18632, 18664, 2]
 
-// Module 18650 (CollectiblesShopViewAllCategoryItems)
+// Module 18669 (CollectiblesShopViewAllCategoryItems)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import spring_spring from "spring/spring" /* 5937 */;

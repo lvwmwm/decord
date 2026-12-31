@@ -1,16 +1,16 @@
-// Module ID: 20022
-// Function ID: 20023
+// Module ID: 20034
+// Function ID: 20035
 // Name: SearchHistoryRow
-// Dependencies: [5, 19, 17, 5250, 5577, 1392, 9305, 21, 5398, 575, 12518, 7032, 7107, 20008, 12509, 20020, 5926, 7588, 563, 20021, 8051, 8191, 20019, 20023, 20036, 1114, 2]
+// Dependencies: [5, 19, 17, 5250, 5577, 1392, 9305, 21, 5398, 575, 12634, 7032, 7107, 20020, 12625, 20032, 5926, 7588, 563, 20033, 8051, 8191, 20031, 20035, 20048, 1114, 2]
 
-// Module 20022 (SearchHistoryRow)
+// Module 20034 (SearchHistoryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import UserActionCreators from "UserActionCreators" /* 8051 */;
 import SearchConstants from "SearchConstants" /* 9305 */;
-import TrackingDefault from "Tracking" /* 12509 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12518 */;
+import TrackingDefault from "Tracking" /* 12625 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12634 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -46,7 +46,7 @@ function SearchHistoryTextRow(searchContext) {
   const searchHistoryItem = searchContext.searchHistoryItem;
   const tmp = closure_12();
   dependencyMap = tmp;
-  let obj = searchContext(20008);
+  let obj = searchContext(20020);
   const onPressSearchHistoryText = obj.useOnPressSearchHistoryText({ searchContext });
   const items = [onPressSearchHistoryText, searchContext, , , ];
   ({ tags: arr[2], text: arr[3], type: arr[4] } = searchHistoryItem);
@@ -59,7 +59,7 @@ function SearchHistoryTextRow(searchContext) {
   let obj2 = { style: tmp.textContainer, children: items1 };
   const tags = searchHistoryItem.tags;
   let mapped;
-  const SearchListRow = searchContext(20020).SearchListRow;
+  const SearchListRow = searchContext(20032).SearchListRow;
   const tmp7 = closure_11;
   if (tags != null) {
     mapped = tags.map((children) => {

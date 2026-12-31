@@ -1,9 +1,9 @@
-// Module ID: 16290
-// Function ID: 16291
+// Module ID: 16317
+// Function ID: 16318
 // Name: ProgramCurrentState
 // Dependencies: [2]
 
-// Module 16290 (ProgramCurrentState)
+// Module 16317 (ProgramCurrentState)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ProgramCurrentState.tsx");

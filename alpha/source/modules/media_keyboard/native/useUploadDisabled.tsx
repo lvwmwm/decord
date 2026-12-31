@@ -1,10 +1,10 @@
-// Module ID: 13782
-// Function ID: 13783
+// Module ID: 13877
+// Function ID: 13878
 // Name: useUploadDisabled
 // Dependencies: [8449, 5330, 8456, 1071, 504, 8632, 2]
 // Exports: default
 
-// Module 13782 (useUploadDisabled)
+// Module 13877 (useUploadDisabled)
 import DraftStore from "DraftStore" /* 8449 */;
 import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8632 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

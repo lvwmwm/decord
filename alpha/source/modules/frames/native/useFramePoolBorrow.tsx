@@ -1,11 +1,11 @@
-// Module ID: 12947
-// Function ID: 12948
+// Module ID: 13058
+// Function ID: 13059
 // Name: useFramePoolBorrow
-// Dependencies: [32, 19, 12192, 2]
+// Dependencies: [32, 19, 12306, 2]
 // Exports: default
 
-// Module 12947 (useFramePoolBorrow)
-import FramePoolManagerDefault from "FramePoolManager" /* 12192 */;
+// Module 13058 (useFramePoolBorrow)
+import FramePoolManagerDefault from "FramePoolManager" /* 12306 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

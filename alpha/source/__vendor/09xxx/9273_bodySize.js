@@ -60,14 +60,14 @@ export function bodySize(size) {
 }
 export function sendXMLHttpRequest(request, arg1) {
   let _true;
-  const f1328612 = () => {
+  const f1329552 = () => {
     const items = [...arguments];
     const tmp2 = c3;
     if (!tmp2) {
       try {
         const items1 = [];
         HermesBuiltin.arraySpread(items1, items, 0);
-        HermesBuiltin.apply(f98863, items1, undefined);
+        HermesBuiltin.apply(f98900, items1, undefined);
       } catch (tmp10) {
         abortController.abort();
         fail(tmp10);
@@ -114,7 +114,7 @@ export function sendXMLHttpRequest(request, arg1) {
     c6 = true;
     closure_1.onResponse(arg0, arg1, arg2);
   }
-  const f98860 = (httpStatusCode) => {
+  const f98897 = (httpStatusCode) => {
     httpStatusCode = httpStatusCode.httpStatusCode;
     const nitroHeaders = new request(closure_1[2]).NitroHeaders(httpStatusCode.allHeadersAsList);
     const obj = {};
@@ -128,7 +128,7 @@ export function sendXMLHttpRequest(request, arg1) {
       throw new TypeError("Trying to call a non-function");
     }
   };
-  let f132861 = f1328612;
+  let f132955 = f1329552;
   let c9 = null;
   let responseType = request.responseType;
   let tmp2 = "arraybuffer" === responseType;
@@ -143,7 +143,7 @@ export function sendXMLHttpRequest(request, arg1) {
       closure_1.onProgress(c9);
     }
   }
-  const f98862 = (arg0) => {
+  const f98899 = (arg0) => {
     const tmp = closure_1_6;
     if (tmp) {
       const tmp2 = closure_1_10;
@@ -155,11 +155,11 @@ export function sendXMLHttpRequest(request, arg1) {
   };
   let c13 = false;
   let c14 = 0;
-  const f98863 = (byteLength) => {
+  const f98900 = (byteLength) => {
     c9 = null;
     c13 = true;
     closure_14 = closure_14 + byteLength.byteLength;
-    const responseType = f98863.responseType;
+    const responseType = f98900.responseType;
     let tmp2 = "arraybuffer" === responseType;
     onChunk = onChunk.onChunk;
     const _Uint8Array = Uint8Array;
@@ -173,9 +173,9 @@ export function sendXMLHttpRequest(request, arg1) {
     const _Uint8Array1 = new _Uint8Array(substr);
     onChunk(_Uint8Array1, closure_14);
   };
-  f132861 = f1328612;
+  f132955 = f1329552;
   function onData(buf2stringResult) {
-    f132861(buf2stringResult);
+    f132955(buf2stringResult);
     return !c3;
   }
   const str2 = request.method;

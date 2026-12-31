@@ -1,10 +1,10 @@
-// Module ID: 15955
-// Function ID: 15956
+// Module ID: 15982
+// Function ID: 15983
 // Name: ShareScreen
-// Dependencies: [5, 32, 19, 17, 13932, 15956, 5253, 5250, 5330, 1392, 1071, 9221, 9222, 21, 5398, 575, 1114, 15957, 15959, 11971, 12, 504, 15960, 15961, 9223, 15962, 15958, 1259, 9245, 5966, 1383, 9208, 10186, 15321, 2128, 5848, 15963, 7058, 9282, 7032, 15964, 1189, 1634, 14380, 7575, 15967, 2]
+// Dependencies: [5, 32, 19, 17, 14021, 15983, 5253, 5250, 5330, 1392, 1071, 9221, 9222, 21, 5398, 575, 1114, 15984, 15986, 11457, 12, 504, 15987, 15988, 9223, 15989, 15985, 1259, 9245, 5966, 1383, 9208, 10186, 15347, 2128, 5848, 15990, 7058, 9282, 7032, 15991, 1189, 1634, 14463, 7575, 15994, 2]
 // Exports: default
 
-// Module 15955 (ShareScreen)
+// Module 15982 (ShareScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
@@ -12,14 +12,14 @@ import native from "native" /* 1189 */;
 import Pressables from "Pressables" /* 7032 */;
 import ForwardConstants from "ForwardConstants" /* 9221 */;
 import UserRowConstants from "UserRowConstants" /* 9222 */;
-import EditableShareAttachmentsDefault from "EditableShareAttachments" /* 15957 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15959 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15963 */;
+import EditableShareAttachmentsDefault from "EditableShareAttachments" /* 15984 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15986 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15990 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13932 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15956 */;
+import MultiAccountStore from "MultiAccountStore" /* 14021 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15983 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

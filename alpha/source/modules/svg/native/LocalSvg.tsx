@@ -1,10 +1,10 @@
-// Module ID: 15879
-// Function ID: 15880
+// Module ID: 15906
+// Function ID: 15907
 // Name: LocalSvg
 // Dependencies: [5, 32, 19, 17, 21, 1150, 8276, 2]
 // Exports: default
 
-// Module 15879 (LocalSvg)
+// Module 15906 (LocalSvg)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

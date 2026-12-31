@@ -268,7 +268,7 @@ export const KeyboardProvider = (enabled) => {
       KeyboardController.preload();
     }
   }, items13);
-  const obj11 = { ref: tmp3, enabled, navigationBarTranslucent: tmp35, statusBarTranslucent: tmp34 || statusBarTranslucent, preserveEdgeToEdge: tmp34, style: container.container, onKeyboardMoveReanimated: animatedKeyboardHandler, onKeyboardMoveStart: "Boolean", onKeyboardMove: tmp13, onKeyboardMoveInteractive: tmp13, onKeyboardMoveEnd: tmp13, onFocusedInputLayoutChangedReanimated: focusedInputLayoutHandler, children };
+  const obj11 = { ref: tmp3, enabled, navigationBarTranslucent: tmp35, statusBarTranslucent: tmp34 || statusBarTranslucent, preserveEdgeToEdge: tmp34, style: container.container, onKeyboardMoveReanimated: animatedKeyboardHandler, onKeyboardMoveStart: "y", onKeyboardMove: tmp13, onKeyboardMoveInteractive: tmp13, onKeyboardMoveEnd: tmp13, onFocusedInputLayoutChangedReanimated: focusedInputLayoutHandler, children };
   tmp34 = closure_12;
   tmp35 = closure_12;
   const obj10 = { value: tmp11, children: items14 };

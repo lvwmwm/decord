@@ -1,13 +1,13 @@
-// Module ID: 13808
-// Function ID: 13809
+// Module ID: 13897
+// Function ID: 13898
 // Name: useVoiceMessageTooltip
-// Dependencies: [19, 13546, 13809, 6067, 1114, 8946, 2]
+// Dependencies: [19, 13647, 13898, 6067, 1114, 8946, 2]
 // Exports: default
 
-// Module 13808 (useVoiceMessageTooltip)
+// Module 13897 (useVoiceMessageTooltip)
 import intl2 from "intl" /* 1114 */;
 import react from "react" /* 19 */;
-import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 13546 */;
+import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 13647 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -23,7 +23,7 @@ export default function useVoiceMessageTooltip() {
   let visible;
   let obj = react;
   const ref = react.useRef(null);
-  targetBottomInset = targetBottomInset(13809)().targetBottomInset;
+  targetBottomInset = targetBottomInset(13898)().targetBottomInset;
   let tmp3 = targetBottomInset(6067)(targetBottomInset);
   if (tmp3 == null) {
     tmp3 = targetBottomInset;

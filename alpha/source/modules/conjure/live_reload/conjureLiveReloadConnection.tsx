@@ -1,10 +1,10 @@
-// Module ID: 11075
-// Function ID: 11076
+// Module ID: 11077
+// Function ID: 11078
 // Name: conjureLiveReloadConnection
 // Dependencies: [572, 8001, 2]
 // Exports: sendLiveReload
 
-// Module 11075 (conjureLiveReloadConnection)
+// Module 11077 (conjureLiveReloadConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import conjureProjectSockets from "conjureProjectSockets" /* 8001 */;
 import size from "module_2" /* 2 */;

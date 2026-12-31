@@ -25,13 +25,14 @@ export function parseConjureViewsStatus(views) {
   let flatMapResult2;
   let obj2;
   let tmp6;
-  const f96240 = (item) => typeof item === "string";
+  const f96277 = (item) => typeof item === "string";
   if (Array.isArray(views.views)) {
     let found;
     let flatMapResult1;
     let found1;
     let obj5;
     let obj7;
+    let obj9;
     const _Set = Set;
     const self = this;
     const self2 = this;
@@ -84,7 +85,7 @@ export function parseConjureViewsStatus(views) {
     const missing_views = views.missing_views;
     let _Array = Array;
     if (Array.isArray(missing_views)) {
-      found = missing_views.filter(f96240);
+      found = missing_views.filter(f96277);
     } else {
       found = [];
     }
@@ -132,7 +133,7 @@ export function parseConjureViewsStatus(views) {
     const prop = views.views_without_app_channel;
     const _Array3 = Array;
     if (Array.isArray(prop)) {
-      found1 = prop.filter(f96240);
+      found1 = prop.filter(f96277);
     } else {
       found1 = [];
     }
@@ -199,7 +200,7 @@ export function parseConjureViewsStatus(views) {
       const prop1 = views.renamable_app_channel_ids;
       const _Array6 = Array;
       if (Array.isArray(prop1)) {
-        found2 = prop1.filter(f96240);
+        found2 = prop1.filter(f96277);
       } else {
         found2 = [];
       }
@@ -221,6 +222,13 @@ export function parseConjureViewsStatus(views) {
       obj7 = {};
     }
     const merged2 = Object.assign(obj7);
+    if (typeof views.requested_app_launcher === "boolean") {
+      obj9 = { requestedAppLauncher: views.requested_app_launcher };
+      const obj8 = { requestedAppLauncher: views.requested_app_launcher };
+    } else {
+      obj9 = {};
+    }
+    const merged3 = Object.assign(obj9);
     return obj;
   } else {
     let tmp = null;
@@ -232,12 +240,12 @@ export function sameConjureViewsStatus(views1, views) {
   if (null != views1) {
     let isEqualResult;
     if (null != views) {
-      isEqualResult = views1.placed === views.placed;
+      isEqualResult = views1.placed === views.placed && views1.requestedAppLauncher === views.requestedAppLauncher;
       if (isEqualResult) {
         const missingViews = views1.missingViews;
         const missingViews1 = views.missingViews;
-        const tmp = missingViews.length === missingViews1.length && missingViews.every((item, index) => item === suggestedSurfaces1[index]);
-        isEqualResult = tmp;
+        let tmp2 = missingViews.length === missingViews1.length && missingViews.every((item, index) => item === suggestedSurfaces1[index]);
+        isEqualResult = tmp2;
       }
       if (isEqualResult) {
         let prop = views1.renamableAppChannelIds;

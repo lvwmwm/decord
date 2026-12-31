@@ -1,28 +1,28 @@
-// Module ID: 12162
-// Function ID: 12163
+// Module ID: 12276
+// Function ID: 12277
 // Name: CallTransferDockedCall
-// Dependencies: [12163, 12165, 12166, 12167, 1456, 504, 2]
+// Dependencies: [12277, 12279, 12280, 12281, 1456, 504, 2]
 // Exports: getDockCandidate, getDockedCall, useDockedSessionId, useIsHeldElsewhere, useRemoteControlsSessionId
 
-// Module 12162 (CallTransferDockedCall)
+// Module 12276 (CallTransferDockedCall)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
-import MobileRTCV2Experiment2 from "MobileRTCV2Experiment" /* 12165 */;
-import CallTransferExperiment3 from "CallTransferExperiment" /* 12166 */;
-import CallTransferSession from "CallTransferSession" /* 12167 */;
-import CallTransferStore from "CallTransferStore" /* 12163 */;
+import MobileRTCV2Experiment2 from "MobileRTCV2Experiment" /* 12279 */;
+import CallTransferExperiment3 from "CallTransferExperiment" /* 12280 */;
+import CallTransferSession from "CallTransferSession" /* 12281 */;
+import CallTransferStore from "CallTransferStore" /* 12277 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f105542 = () => {
+const f105889 = () => {
   const CallTransferExperiment = CallTransferExperiment3.CallTransferExperiment;
   let tmp5 = null;
   const obj = { location: CallTransferDock };
   const tmp = channelId;
   const tmp4 = CallTransferDock;
   if (CallTransferExperiment.getConfig(obj, CallTransferExperiment3.NO_EXPOSURE).enabled) {
-    const MobileRTCV2Experiment = tmp2(12165).MobileRTCV2Experiment;
+    const MobileRTCV2Experiment = tmp2(12279).MobileRTCV2Experiment;
     let otherDeviceCall = null;
     const obj2 = { location: tmp4 };
     if (MobileRTCV2Experiment.getConfig(obj2, CallTransferExperiment3.NO_EXPOSURE).enabled) {
@@ -62,7 +62,7 @@ export function getDockedCall(channelId) {
   const obj = { location: CallTransferDock };
   const tmp3 = CallTransferDock;
   if (CallTransferExperiment.getConfig(obj, CallTransferExperiment3.NO_EXPOSURE).enabled) {
-    const MobileRTCV2Experiment = tmp(12165).MobileRTCV2Experiment;
+    const MobileRTCV2Experiment = tmp(12279).MobileRTCV2Experiment;
     let otherDeviceCall = null;
     const obj2 = { location: tmp3 };
     if (MobileRTCV2Experiment.getConfig(obj2, CallTransferExperiment3.NO_EXPOSURE).enabled) {
@@ -78,13 +78,13 @@ export function useDockedSessionId(channelId) {
   _require = channelId;
   items = [channelId];
   const obj = require("get initialized");
-  return obj.useStateFromStores(items, f105542, items);
+  return obj.useStateFromStores(items, f105889, items);
 }
 export function useIsHeldElsewhere(channelId) {
   _require = channelId;
   let obj = require("get initialized");
   items = [channelId];
-  return null != obj.useStateFromStores(items, f105542, items);
+  return null != obj.useStateFromStores(items, f105889, items);
 }
 export function useRemoteControlsSessionId(channelId) {
   _require = channelId;
@@ -96,7 +96,7 @@ export function useRemoteControlsSessionId(channelId) {
     const obj = { location: CallTransferDock };
     const tmp = channelId;
     if (CallTransferExperiment.getConfig(obj, CallTransferExperiment3.NO_EXPOSURE).enabled) {
-      const MobileRTCV2Experiment = tmp2(12165).MobileRTCV2Experiment;
+      const MobileRTCV2Experiment = tmp2(12279).MobileRTCV2Experiment;
       let otherDeviceCall = null;
       const obj2 = { location: CallTransferDock };
       if (MobileRTCV2Experiment.getConfig(obj2, CallTransferExperiment3.NO_EXPOSURE).enabled) {
@@ -113,7 +113,7 @@ export function useRemoteControlsSessionId(channelId) {
     if (null != sessionId) {
       tmp8 = null;
       if (CallTransferStore.supportsRemoteControls(sessionId)) {
-        const CallTransferExperiment2 = tmp2(12166).CallTransferExperiment;
+        const CallTransferExperiment2 = tmp2(12280).CallTransferExperiment;
         tmp8 = null;
         const obj3 = { location: CallTransferDock };
         if (CallTransferExperiment2.getConfig(obj3, CallTransferExperiment3.NO_EXPOSURE).remoteControls) {

@@ -1,9 +1,9 @@
-// Module ID: 19410
-// Function ID: 19411
+// Module ID: 19429
+// Function ID: 19430
 // Name: ForYouItems
-// Dependencies: [5, 32, 19, 17, 5399, 2174, 5250, 5262, 1392, 19404, 1071, 6078, 21, 5398, 5926, 575, 5959, 19409, 1114, 1410, 8781, 8627, 11976, 11715, 8417, 504, 8765, 1189, 14169, 19411, 1509, 6150, 6186, 9290, 1259, 15456, 11636, 12623, 6117, 12646, 2128, 5835, 19412, 6142, 19406, 5407, 7874, 19413, 19414, 11, 7032, 1383, 19415, 9291, 16559, 1510, 5226, 9306, 19425, 19426, 19427, 19428, 19429, 19435, 674, 19436, 19437, 1258, 19408, 9066, 12159, 7793, 19438, 2]
+// Dependencies: [5, 32, 19, 17, 5399, 2174, 5250, 5262, 1392, 19423, 1071, 6078, 21, 5398, 5926, 575, 5959, 19428, 1114, 1410, 8781, 8627, 11462, 11879, 8417, 504, 8765, 1189, 14253, 19430, 1509, 6150, 6186, 9290, 1259, 15482, 11801, 12739, 6117, 12762, 2128, 5835, 19431, 6142, 19425, 5407, 7874, 19432, 19433, 11, 7032, 1383, 19434, 9291, 16580, 1510, 5226, 9306, 19444, 19445, 19446, 19447, 19448, 19454, 674, 19455, 19456, 1258, 19427, 9066, 12273, 7793, 19457, 2]
 
-// Module 19410 (ForYouItems)
+// Module 19429 (ForYouItems)
 import nativeDefault from "native" /* 575 */;
 import _mod674 from "module_674" /* 674 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
@@ -15,17 +15,17 @@ import PushNotificationConstants from "PushNotificationConstants" /* 6078 */;
 import parseURLDefault from "parseURL" /* 6150 */;
 import handleSupportedURLDefault from "handleSupportedURL" /* 6186 */;
 import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9290 */;
-import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 14169 */;
-import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 19408 */;
-import ForYouMentionPlaceholder from "ForYouMentionPlaceholder" /* 19409 */;
-import ForYouReadSectionHeader from "ForYouReadSectionHeader" /* 19425 */;
-import ForYouRecentActivitySectionHeader from "ForYouRecentActivitySectionHeader" /* 19426 */;
-import ForYouHoistedItemsHeader from "ForYouHoistedItemsHeader" /* 19427 */;
-import ForYouSuggestedFriendsSectionHeaderDefault from "ForYouSuggestedFriendsSectionHeader" /* 19428 */;
-import ForYouSuggestedFriendRowDefault from "ForYouSuggestedFriendRow" /* 19429 */;
-import ForYouShowAllRow from "ForYouShowAllRow" /* 19435 */;
-import ForYouUnreadClearedState from "ForYouUnreadClearedState" /* 19436 */;
-import ForYouLoadMore from "ForYouLoadMore" /* 19437 */;
+import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 14253 */;
+import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 19427 */;
+import ForYouMentionPlaceholder from "ForYouMentionPlaceholder" /* 19428 */;
+import ForYouReadSectionHeader from "ForYouReadSectionHeader" /* 19444 */;
+import ForYouRecentActivitySectionHeader from "ForYouRecentActivitySectionHeader" /* 19445 */;
+import ForYouHoistedItemsHeader from "ForYouHoistedItemsHeader" /* 19446 */;
+import ForYouSuggestedFriendsSectionHeaderDefault from "ForYouSuggestedFriendsSectionHeader" /* 19447 */;
+import ForYouSuggestedFriendRowDefault from "ForYouSuggestedFriendRow" /* 19448 */;
+import ForYouShowAllRow from "ForYouShowAllRow" /* 19454 */;
+import ForYouUnreadClearedState from "ForYouUnreadClearedState" /* 19455 */;
+import ForYouLoadMore from "ForYouLoadMore" /* 19456 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -35,7 +35,7 @@ import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
-import NotificationCenterStore from "NotificationCenterStore" /* 19404 */;
+import NotificationCenterStore from "NotificationCenterStore" /* 19423 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -298,9 +298,9 @@ function ForYouMessagePreviewV2(item) {
     Icon = tmp4(1189).Icon;
     const tmp32 = closure_23;
     if (constants4.ATTACHMENT === ATTACHMENT) {
-      tmp34 = guild_id(11976);
+      tmp34 = guild_id(11462);
     } else if (constants4.STICKER === ATTACHMENT) {
-      tmp34 = guild_id(11715);
+      tmp34 = guild_id(11879);
     } else {
       tmp34 = null;
       if (constants4.VOICE_MESSAGE === ATTACHMENT) {

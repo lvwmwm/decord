@@ -1,10 +1,10 @@
-// Module ID: 18790
-// Function ID: 18791
+// Module ID: 18809
+// Function ID: 18810
 // Name: RegistrationBailoutButton
 // Dependencies: [19, 21, 5398, 1189, 1114, 2]
 // Exports: default
 
-// Module 18790 (RegistrationBailoutButton)
+// Module 18809 (RegistrationBailoutButton)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;

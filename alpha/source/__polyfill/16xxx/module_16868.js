@@ -1,20 +1,17 @@
 // Module ID: 16868
 // Function ID: 16869
-// Dependencies: [16853]
+// Dependencies: [16867]
 
 // Module 16868
-import _mod16853 from "module_16853" /* 16853 */;
+import _mod16867 from "module_16867" /* 16867 */;
 
-let _window = 0;
-let closure_1 = Math.random();
-let closure_2 = _mod16853((1).toString);
 
-export default (arg0) => {
-  let _window;
-  let str = "";
-  if (undefined !== arg0) {
-    str = arg0;
+export default (arg0, value) => {
+  try {
+    const obj = { value, configurable: true, writable: true };
+    defineProperty(_mod16867, arg0, obj);
+  } catch (err) {
+    _mod16867[arg0] = value;
   }
-  _window = _window + 1;
-  return `Symbol(${str}` + ")_" + closure_2(_window + closure_1, 36);
+  return value;
 };

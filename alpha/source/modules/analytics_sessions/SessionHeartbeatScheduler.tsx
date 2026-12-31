@@ -1,7 +1,7 @@
 // Module ID: 6238
 // Function ID: 6239
 // Name: SessionHeartbeatScheduler
-// Dependencies: [5, 5981, 502, 6239, 5595, 1071, 1088, 3, 10041, 15780, 15781, 1245, 8470, 15782, 1259, 15783, 510, 9940, 1358, 572, 504, 1273, 2]
+// Dependencies: [5, 5981, 502, 6239, 5595, 1071, 1088, 3, 10041, 15807, 15808, 1245, 8470, 15809, 1259, 15810, 510, 9940, 1358, 572, 504, 1273, 2]
 // Exports: getActiveSessionUnsafe, initSessionHeartbeatScheduler
 
 // Module 6238 (SessionHeartbeatScheduler)
@@ -12,8 +12,8 @@ import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import Clickstream from "Clickstream" /* 8470 */;
 import SessionUtils from "SessionUtils" /* 9940 */;
-import MonotonicClock from "MonotonicClock" /* 15781 */;
-import SkippedClientHeartbeatUtil from "SkippedClientHeartbeatUtil" /* 15783 */;
+import MonotonicClock from "MonotonicClock" /* 15808 */;
+import SkippedClientHeartbeatUtil from "SkippedClientHeartbeatUtil" /* 15810 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -21,7 +21,7 @@ import IdleStore from "IdleStore" /* 6239 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import Constants from "Constants" /* 1071 */;
 import react_native from "react-native" /* 10041 */;
-import SessionRouteUtils from "SessionRouteUtils" /* 15780 */;
+import SessionRouteUtils from "SessionRouteUtils" /* 15807 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -145,7 +145,7 @@ function isActive() {
   return items.length > 0;
 }
 function scheduleHeartbeatTracking() {
-  const f130845 = () => {
+  const f130939 = () => {
     trackHeartbeat();
     obj = {
       type: "interval",
@@ -181,8 +181,8 @@ function scheduleHeartbeatTracking() {
       SentryUtilsDefault;
       addBreadcrumb(obj3);
       const _setTimeout = setTimeout;
-      user = { type: "timeout", id: setTimeout(f130845, num) };
-      const obj4 = { type: "timeout", id: setTimeout(f130845, num) };
+      user = { type: "timeout", id: setTimeout(f130939, num) };
+      const obj4 = { type: "timeout", id: setTimeout(f130939, num) };
     }
   } else {
     let flag = false;

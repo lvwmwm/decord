@@ -1,10 +1,10 @@
-// Module ID: 15958
-// Function ID: 15959
+// Module ID: 15985
+// Function ID: 15986
 // Name: ShareUtils
 // Dependencies: [5, 8449, 5403, 6736, 6117, 6139, 10183, 8474, 6734, 8828, 10169, 6229, 2]
 // Exports: getSharedAttachmentUploadItem, sendShareMessage, showInformationToast
 
-// Module 15958 (ShareUtils)
+// Module 15985 (ShareUtils)
 import MessageConstants from "MessageConstants" /* 5403 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6139 */;

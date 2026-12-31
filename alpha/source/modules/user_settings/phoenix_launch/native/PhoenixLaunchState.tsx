@@ -1,13 +1,13 @@
-// Module ID: 14520
-// Function ID: 14521
+// Module ID: 14601
+// Function ID: 14602
 // Name: PhoenixLaunchState
-// Dependencies: [5, 19, 3, 1261, 14521, 14522, 1266, 14523, 2]
+// Dependencies: [5, 19, 3, 1261, 14602, 14603, 1266, 14604, 2]
 // Exports: getPhoenixInstallState, resetPhoenixRollout, setShouldLaunchPhoenix, storePhoenixRollout, useIsPhoenixInstalled, useIsPhoenixRolloutForced, useShouldLaunchPhoenix
 
-// Module 14520 (PhoenixLaunchState)
+// Module 14601 (PhoenixLaunchState)
 import LoggerDefault from "Logger" /* 3 */;
-import react_nativeDefault from "react-native" /* 14521 */;
-import LaunchClient2 from "LaunchClient" /* 14522 */;
+import react_nativeDefault from "react-native" /* 14602 */;
+import LaunchClient2 from "LaunchClient" /* 14603 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import module_1261 from "module_1261" /* 1261 */;

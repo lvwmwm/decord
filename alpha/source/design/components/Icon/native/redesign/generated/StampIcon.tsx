@@ -1,14 +1,14 @@
-// Module ID: 12699
-// Function ID: 12700
+// Module ID: 12813
+// Function ID: 12814
 // Name: StampIcon
-// Dependencies: [19, 21, 575, 6121, 12700, 2]
+// Dependencies: [19, 21, 575, 6121, 12814, 2]
 // Exports: StampIcon
 
-// Module 12699 (StampIcon)
+// Module 12813 (StampIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 12700 */;
+import AssetRegistry from "AssetRegistry" /* 12814 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

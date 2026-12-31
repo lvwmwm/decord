@@ -1,13 +1,13 @@
-// Module ID: 15256
-// Function ID: 15257
+// Module ID: 15282
+// Function ID: 15283
 // Name: useAppChannelSoundButton
-// Dependencies: [19, 5579, 5580, 5581, 14371, 504, 12200, 12201, 2]
+// Dependencies: [19, 5579, 5580, 5581, 14454, 504, 12320, 12321, 2]
 // Exports: default
 
-// Module 15256 (useAppChannelSoundButton)
+// Module 15282 (useAppChannelSoundButton)
 import FramesConstants from "FramesConstants" /* 5580 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import useFrameBySurfaceDefault from "useFrameBySurface" /* 14371 */;
+import useFrameBySurfaceDefault from "useFrameBySurface" /* 14454 */;
 import react from "react" /* 19 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import size from "module_2" /* 2 */;

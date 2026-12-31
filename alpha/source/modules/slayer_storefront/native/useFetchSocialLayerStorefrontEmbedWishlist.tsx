@@ -1,10 +1,10 @@
-// Module ID: 12454
-// Function ID: 12455
+// Module ID: 12571
+// Function ID: 12572
 // Name: useFetchSocialLayerStorefrontEmbedWishlist
 // Dependencies: [19, 8041, 8986, 502, 1392, 504, 8995, 8993, 8992, 2]
 // Exports: useFetchSocialLayerStorefrontEmbedWishlist
 
-// Module 12454 (useFetchSocialLayerStorefrontEmbedWishlist)
+// Module 12571 (useFetchSocialLayerStorefrontEmbedWishlist)
 import WishlistFetchSource from "WishlistFetchSource" /* 8992 */;
 import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8993 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
@@ -18,7 +18,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require;
 
-let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "data", wishlist: "app", updatedAt: "overlay", storedUpdatedAt: "profile_widget", fetching: "bot", error: "automod" };
+let closure_8 = { user: "isArray", profile: "formatToPlainString", wishlistId: "data", wishlist: "2026-11-mobile-voice-message-playback-speed", updatedAt: "user", storedUpdatedAt: null, fetching: null, error: "Daily limit" };
 const result = size.fileFinishedImporting("modules/slayer_storefront/native/useFetchSocialLayerStorefrontEmbedWishlist.tsx");
 
 export function useFetchSocialLayerStorefrontEmbedWishlist(arg0) {

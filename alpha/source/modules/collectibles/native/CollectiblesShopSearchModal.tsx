@@ -1,13 +1,13 @@
-// Module ID: 18626
-// Function ID: 18627
+// Module ID: 18645
+// Function ID: 18646
 // Name: CollectiblesShopSearchModal
-// Dependencies: [19, 21, 18624, 18625, 18627, 2]
+// Dependencies: [19, 21, 18643, 18644, 18646, 2]
 // Exports: default
 
-// Module 18626 (CollectiblesShopSearchModal)
+// Module 18645 (CollectiblesShopSearchModal)
 import Fragment from "Fragment" /* 21 */;
-import CollectiblesShopSearchActionCreatorsDefault from "CollectiblesShopSearchActionCreators" /* 18625 */;
-import CollectiblesShopSearchDefault from "CollectiblesShopSearch" /* 18627 */;
+import CollectiblesShopSearchActionCreatorsDefault from "CollectiblesShopSearchActionCreators" /* 18644 */;
+import CollectiblesShopSearchDefault from "CollectiblesShopSearch" /* 18646 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -18,7 +18,7 @@ export default function _default(shopSessionId) {
   let isMobileShopSearchEnabled;
   shopSessionId = shopSessionId.shopSessionId;
   let tmp = dependencyMap;
-  let obj = isMobileShopSearchEnabled(18624);
+  let obj = isMobileShopSearchEnabled(18643);
   isMobileShopSearchEnabled = obj.useIsMobileShopSearchEnabled("collectibles_shop_search_screen", { autoTrackExposure: false });
   const items = [isMobileShopSearchEnabled];
   const effect = react.useEffect(() => {

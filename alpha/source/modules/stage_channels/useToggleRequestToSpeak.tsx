@@ -1,10 +1,10 @@
-// Module ID: 14930
-// Function ID: 14931
+// Module ID: 15011
+// Function ID: 15012
 // Name: useToggleRequestToSpeak
 // Dependencies: [32, 19, 502, 504, 6016, 6249, 8207, 6063, 8183, 2]
 // Exports: default
 
-// Module 14930 (useToggleRequestToSpeak)
+// Module 15011 (useToggleRequestToSpeak)
 import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6016 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6063 */;
 import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6249 */;

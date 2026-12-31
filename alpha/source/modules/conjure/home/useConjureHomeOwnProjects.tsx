@@ -1,11 +1,11 @@
-// Module ID: 15117
-// Function ID: 15118
+// Module ID: 11543
+// Function ID: 11544
 // Name: useConjureHomeOwnProjects
-// Dependencies: [7981, 5552, 504, 15115, 15116, 7982, 15118, 2]
+// Dependencies: [7981, 5552, 504, 11544, 11541, 7982, 11542, 2]
 // Exports: default, useConjureProjectsByActivity
 
-// Module 15117 (useConjureHomeOwnProjects)
-import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 15116 */;
+// Module 11543 (useConjureHomeOwnProjects)
+import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 11541 */;
 import ConjureChatStore from "ConjureChatStore" /* 7981 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import size from "module_2" /* 2 */;
@@ -17,12 +17,12 @@ const result = size.fileFinishedImporting("modules/conjure/home/useConjureHomeOw
 
 export default function useConjureHomeOwnProjects() {
   let ownedProjects;
-  const f111668 = () => ownedProjects.getOwnedProjects();
-  let obj = f111668(504);
-  return obj.useStateFromStoresArray(f111668(15115).CONJURE_RAIL_ACTIVITY_STORES, () => {
+  const f103962 = () => ownedProjects.getOwnedProjects();
+  let obj = f103962(504);
+  return obj.useStateFromStoresArray(f103962(11544).CONJURE_RAIL_ACTIVITY_STORES, () => {
     let messages;
     const sortConjureProjectsByActivity = conjureHomeProjectOrder.sortConjureProjectsByActivity;
-    const arr = f111668();
+    const arr = f103962();
     return sortConjureProjectsByActivity(arr.map((id) => {
       let conjureTurnStartedAtResult;
       let obj2;
@@ -50,7 +50,7 @@ export function useConjureProjectsByActivity(getListedConjureProjects, items) {
   return obj.useStateFromStoresArray(require("conjureRailActivity").CONJURE_RAIL_ACTIVITY_STORES, () => {
     let messages;
     const sortConjureProjectsByActivity = conjureHomeProjectOrder.sortConjureProjectsByActivity;
-    const arr = f111668();
+    const arr = f103962();
     return sortConjureProjectsByActivity(arr.map((id) => {
       let conjureTurnStartedAtResult;
       let obj2;

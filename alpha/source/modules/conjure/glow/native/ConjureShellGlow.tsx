@@ -1,29 +1,24 @@
-// Module ID: 16336
-// Function ID: 16337
+// Module ID: 19747
+// Function ID: 19748
 // Name: ConjureShellGlow
-// Dependencies: [32, 19, 17, 5399, 1194, 21, 1383, 575, 671, 16337, 504, 5406, 8276, 5398, 1662, 5952, 5953, 16338, 7091, 2]
-// Exports: ConjureProfileGlow, default
+// Dependencies: [32, 19, 17, 5399, 1194, 21, 1383, 575, 671, 5398, 504, 5406, 1662, 5952, 5953, 19748, 7091, 2]
+// Exports: default
 
-// Module 16336 (ConjureShellGlow)
-import get_initialized from "get initialized" /* 504 */;
+// Module 19747 (ConjureShellGlow)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import timing_timing from "timing/timing" /* 5952 */;
-import inlineStyles from "inlineStyles" /* 8276 */;
-import _mod16337 from "module_16337" /* 16337 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import Fragment from "Fragment" /* 21 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1383 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
-const require = globalThis.__r;
-const inlineStylesDefault = inlineStyles;
 let set, set2, set3;
 
 let c10;
@@ -35,11 +30,8 @@ let tmp5;
 let unpackModuleId;
 let react = react_mod;
 ({ StyleSheet: hasOwnProperty, View: metroRequire } = react_native);
-({ jsx: c9, jsxs: c10, Fragment: unpackModuleId } = Fragment);
-let PlatformUtils = PlatformUtils_mod;
+({ jsx: c9, Fragment: c10, jsxs: unpackModuleId } = Fragment);
 let closure_12 = PlatformUtils.isAndroid();
-let c13 = "rgb(225, 240, 255)";
-let c14 = "rgb(120, 60, 200)";
 let items = [{ code: "(function pulseAt_ConjureShellGlowTsx1(progress){let[PULSE_KEYFRAMES]=this.__closure;for(let i=1;i<PULSE_KEYFRAMES.length;i++){const[t1,v1]=PULSE_KEYFRAMES[i];if(progress<=t1){const[t0,v0]=PULSE_KEYFRAMES[i-1];const span=t1-t0;const local=span>0?(progress-t0)/span:1;return v0+(v1-v0)*local;}}return 1;})" }, ];
 let items1 = [[0, 1], [0.09, 0.95], [0.17, 0.98], [0.29, 0.86], [0.37, 0.94], [0.48, 1], [0.56, 0.92], [0.64, 0.96], [0.76, 0.89], [0.84, 0.99], [1, 1]];
 items[1] = items1;
@@ -50,7 +42,7 @@ function pulseAt(arg0) {
   let tmp4;
   let tmp7;
   let tmp8;
-  num = 1;
+  let num = 1;
   let num2 = 1;
   if (1 < _undefined.length) {
     [first, tmp4] = _undefined[num2];
@@ -78,28 +70,12 @@ const start = { x: 0.5, y: 0 };
 const end = { x: 0.5, y: 1 };
 const start2 = { x: 0, y: 0.5 };
 const end2 = { x: 1, y: 0.5 };
-let closure_22 = _mod16337.CELL - 2 * _mod16337.CORNER;
-const first = _mod16337.TILES[0];
-const combined = first.concat(_mod16337.TILES[1]);
-const mapped = combined.map((item) => {
-  let x;
-  let y;
-  ({ x, y } = item);
-  const sum = x + _mod16337.CORNER;
-  return "M" + sum + " " + y + _mod16337.CORNER + "h" + closure_22 + "v" + closure_22 + "h-" + closure_22 + "Z";
-});
-const d = mapped.join("");
-PlatformUtils = PlatformUtils_mod;
-let num = 1;
-if (PlatformUtils.isIOS()) {
-  num = 4;
-}
-let closure_25 = createStyles.createStyles((height) => ({ root: { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, overflow: "hidden", zIndex: 0 }, band: { position: "absolute", left: 0, right: 0, bottom: 0, height }, sweep: { position: "absolute", top: 0, bottom: 0, left: 0, width: "200%" }, fill: { flex: 1 }, ditherClip: { position: "absolute", left: 0, right: 0, bottom: 0, height, overflow: "hidden" }, ditherField: { position: "absolute", left: 0, right: 0, bottom: 0, height } }));
-let closure_26 = { code: "(function ConjureShellGlowTsx2(){let[lift,pulseAt,pulse,bandHeight]=this.__closure;const scale=lift.get()*pulseAt(pulse.get());return{transform:[{translateY:bandHeight*(1-scale)/2},{scaleY:scale}]};})" };
-let closure_27 = { code: "(function ConjureShellGlowTsx3(){let[chromaMix,layerAlpha,driftBase,width]=this.__closure;return{opacity:(1-chromaMix.get())*layerAlpha,transform:[{translateX:-driftBase.get()*width}]};})" };
-let closure_28 = { code: "(function ConjureShellGlowTsx4(){let[chromaMix,layerAlpha,driftChroma,width]=this.__closure;return{opacity:chromaMix.get()*layerAlpha,transform:[{translateX:-driftChroma.get()*width}]};})" };
-let closure_29 = { code: "(function ConjureShellGlowTsx5(){let[ANDROID,ditherReveal,lift,pulseAt,pulse,bandHeight]=this.__closure;if(!ANDROID)return{opacity:ditherReveal.get()};const scale=lift.get()*pulseAt(pulse.get());return{opacity:scale>0.001?1:0,transform:[{translateY:(1-scale)*bandHeight}]};})" };
-let closure_30 = { code: "(function ConjureShellGlowTsx6(){let[ANDROID,lift,pulseAt,pulse,bandHeight]=this.__closure;if(!ANDROID)return{};const scale=lift.get()*pulseAt(pulse.get());return{transform:[{translateY:-(1-scale)*bandHeight}]};})" };
+let closure_20 = createStyles.createStyles((height) => ({ root: { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, overflow: "hidden", zIndex: 0 }, band: { position: "absolute", left: 0, right: 0, bottom: 0, height }, sweep: { position: "absolute", top: 0, bottom: 0, left: 0, width: "200%" }, fill: { flex: 1 }, ditherClip: { position: "absolute", left: 0, right: 0, bottom: 0, height, overflow: "hidden" }, ditherField: { position: "absolute", left: 0, right: 0, bottom: 0, height } }));
+let closure_21 = { code: "(function ConjureShellGlowTsx2(){let[lift,pulseAt,pulse,bandHeight]=this.__closure;const scale=lift.get()*pulseAt(pulse.get());return{transform:[{translateY:bandHeight*(1-scale)/2},{scaleY:scale}]};})" };
+let closure_22 = { code: "(function ConjureShellGlowTsx3(){let[chromaMix,layerAlpha,driftBase,width]=this.__closure;return{opacity:(1-chromaMix.get())*layerAlpha,transform:[{translateX:-driftBase.get()*width}]};})" };
+let closure_23 = { code: "(function ConjureShellGlowTsx4(){let[chromaMix,layerAlpha,driftChroma,width]=this.__closure;return{opacity:chromaMix.get()*layerAlpha,transform:[{translateX:-driftChroma.get()*width}]};})" };
+let closure_24 = { code: "(function ConjureShellGlowTsx5(){let[ANDROID,ditherReveal,lift,pulseAt,pulse,bandHeight]=this.__closure;if(!ANDROID)return{opacity:ditherReveal.get()};const scale=lift.get()*pulseAt(pulse.get());return{opacity:scale>0.001?1:0,transform:[{translateY:(1-scale)*bandHeight}]};})" };
+let closure_25 = { code: "(function ConjureShellGlowTsx6(){let[ANDROID,lift,pulseAt,pulse,bandHeight]=this.__closure;if(!ANDROID)return{};const scale=lift.get()*pulseAt(pulse.get());return{transform:[{translateY:-(1-scale)*bandHeight}]};})" };
 let size = size_mod;
 let result = size.fileFinishedImporting("modules/conjure/glow/native/ConjureShellGlow.tsx");
 
@@ -121,6 +97,7 @@ export default function ConjureShellGlow(thinking) {
   let obj10;
   let obj20;
   let obj8;
+  let str;
   let tmp10;
   let tmp25;
   let tmp26;
@@ -156,7 +133,7 @@ export default function ConjureShellGlow(thinking) {
   let tmp71;
   thinking = thinking.thinking;
   ({ bandHeight, backgroundColor } = thinking);
-  num = thinking.bleedBottom;
+  let num = thinking.bleedBottom;
   if (num === undefined) {
     num = 0;
   }
@@ -171,7 +148,7 @@ export default function ConjureShellGlow(thinking) {
   let sharedValue1;
   let sharedValue4;
   let sharedValue5;
-  let tmp = closure_25(bandHeight);
+  let tmp = closure_20(bandHeight);
   let tmp2 = thinking;
   let tmp3 = flag;
   let obj = thinking(flag[10]);
@@ -240,37 +217,37 @@ export default function ConjureShellGlow(thinking) {
     });
   }, []);
   let num3 = 0;
-  const useSharedValue = tmp2(tmp3[14]).useSharedValue;
-  tmp2(tmp3[14]);
+  const useSharedValue = tmp2(tmp3[12]).useSharedValue;
+  tmp2(tmp3[12]);
   if (thinking) {
     num3 = 1;
   }
   sharedValue = useSharedValue(num3);
   let num4 = 0;
-  const useSharedValue2 = tmp2(tmp3[14]).useSharedValue;
-  tmp2(tmp3[14]);
+  const useSharedValue2 = tmp2(tmp3[12]).useSharedValue;
+  tmp2(tmp3[12]);
   if (thinking) {
     num4 = 1;
   }
   sharedValue2 = useSharedValue2(num4);
   let num5 = 0;
-  const useSharedValue3 = tmp2(tmp3[14]).useSharedValue;
-  tmp2(tmp3[14]);
+  const useSharedValue3 = tmp2(tmp3[12]).useSharedValue;
+  tmp2(tmp3[12]);
   if (thinking) {
     num5 = 1;
   }
   sharedValue3 = useSharedValue3(num5);
-  const tmp2Result13 = tmp2(tmp3[14]);
+  const tmp2Result13 = tmp2(tmp3[12]);
   sharedValue1 = tmp2Result13.useSharedValue(0);
-  const tmp2Result14 = tmp2(tmp3[14]);
+  const tmp2Result14 = tmp2(tmp3[12]);
   sharedValue4 = tmp2Result14.useSharedValue(0);
-  const tmp2Result15 = tmp2(tmp3[14]);
+  const tmp2Result15 = tmp2(tmp3[12]);
   sharedValue5 = tmp2Result15.useSharedValue(0);
   const items4 = [sharedValue2, sharedValue3, sharedValue, thinking];
   const effect = obj4.useEffect(() => {
     const Easing = _mod1662.Easing;
     const bezierResult = Easing.bezier(0.4, 0, 0.2, 1);
-    num = 0;
+    let num = 0;
     set = sharedValue.set;
     const withTiming = timing_timing.withTiming;
     timing_timing;
@@ -328,9 +305,9 @@ export default function ConjureShellGlow(thinking) {
         Easing2 = _mod1662.Easing;
         set2(withRepeat2(withTiming2(1, obj2), -1, true));
         fn = () => {
-          const obj = thinking(flag[14]);
+          const obj = thinking(flag[12]);
           obj.cancelAnimation(sharedValue4);
-          const obj2 = thinking(flag[14]);
+          const obj2 = thinking(flag[12]);
           obj2.cancelAnimation(sharedValue5);
         };
       }
@@ -356,7 +333,7 @@ export default function ConjureShellGlow(thinking) {
           flag = false;
           const result1 = set(withRepeat(withTiming(1, obj), -1, false));
           fn = () => {
-            const obj = thinking(flag[14]);
+            const obj = thinking(flag[12]);
             return obj.cancelAnimation(sharedValue1);
           };
         }
@@ -369,7 +346,7 @@ export default function ConjureShellGlow(thinking) {
     const obj3 = timing_timing;
     set2(obj3.withTiming(0, { duration: 700 }));
   }, items6);
-  const items7 = [closure_26, sharedValue, , , ];
+  const items7 = [closure_21, sharedValue, , , ];
   items7[2] = pulseAt;
   items7[3] = sharedValue1;
   items7[4] = bandHeight;
@@ -378,7 +355,7 @@ export default function ConjureShellGlow(thinking) {
   let c2;
   let c3;
   [tmp25, tmp26, tmp27, tmp28, tmp29] = items7;
-  const tmp2Result16 = tmp2(tmp3[14]);
+  const tmp2Result16 = tmp2(tmp3[12]);
   class ConjureShellGlowTsx2 {
     constructor() {
       let items;
@@ -397,13 +374,13 @@ export default function ConjureShellGlow(thinking) {
   ConjureShellGlowTsx2.__workletHash = 632311534862;
   ConjureShellGlowTsx2.__initData = tmp25;
   const animatedStyle = tmp2Result16.useAnimatedStyle(ConjureShellGlowTsx2);
-  const items9 = [closure_27, sharedValue2, num2, sharedValue4, tmp10];
+  const items9 = [closure_22, sharedValue2, num2, sharedValue4, tmp10];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
   [tmp31, tmp32, tmp33, tmp34, tmp35] = items9;
-  const tmp2Result17 = tmp2(tmp3[14]);
+  const tmp2Result17 = tmp2(tmp3[12]);
   class ConjureShellGlowTsx3 {
     constructor() {
       let items;
@@ -418,13 +395,13 @@ export default function ConjureShellGlow(thinking) {
   ConjureShellGlowTsx3.__workletHash = 17164869251802;
   ConjureShellGlowTsx3.__initData = tmp31;
   const animatedStyle1 = tmp2Result17.useAnimatedStyle(ConjureShellGlowTsx3);
-  const items11 = [closure_28, sharedValue2, num2, sharedValue5, tmp10];
+  const items11 = [closure_23, sharedValue2, num2, sharedValue5, tmp10];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
   [tmp37, tmp38, tmp39, tmp40, tmp41] = items11;
-  const tmp2Result18 = tmp2(tmp3[14]);
+  const tmp2Result18 = tmp2(tmp3[12]);
   class ConjureShellGlowTsx4 {
     constructor() {
       let items;
@@ -439,7 +416,7 @@ export default function ConjureShellGlow(thinking) {
   ConjureShellGlowTsx4.__workletHash = 6789154933248;
   ConjureShellGlowTsx4.__initData = tmp37;
   const animatedStyle2 = tmp2Result18.useAnimatedStyle(ConjureShellGlowTsx4);
-  const items13 = [closure_29, closure_12, sharedValue3, sharedValue, tmp24, sharedValue1, bandHeight];
+  const items13 = [closure_24, closure_12, sharedValue3, sharedValue, tmp24, sharedValue1, bandHeight];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -447,7 +424,7 @@ export default function ConjureShellGlow(thinking) {
   react = undefined;
   c5 = undefined;
   [tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50] = items13;
-  const tmp2Result19 = tmp2(tmp3[14]);
+  const tmp2Result19 = tmp2(tmp3[12]);
   class ConjureShellGlowTsx5 {
     constructor() {
       let items;
@@ -473,14 +450,14 @@ export default function ConjureShellGlow(thinking) {
   ConjureShellGlowTsx5.__workletHash = 16633530326461;
   ConjureShellGlowTsx5.__initData = tmp44;
   const animatedStyle3 = tmp2Result19.useAnimatedStyle(ConjureShellGlowTsx5);
-  const items15 = [closure_30, closure_12, sharedValue, tmp24, sharedValue1, bandHeight];
+  const items15 = [closure_25, closure_12, sharedValue, tmp24, sharedValue1, bandHeight];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
   react = undefined;
   [tmp52, tmp53, tmp54, tmp55, tmp56, tmp57] = items15;
-  const tmp2Result20 = tmp2(tmp3[14]);
+  const tmp2Result20 = tmp2(tmp3[12]);
   class ConjureShellGlowTsx6 {
     constructor() {
       let items;
@@ -505,29 +482,33 @@ export default function ConjureShellGlow(thinking) {
   ConjureShellGlowTsx6.__initData = tmp52;
   const animatedStyle4 = tmp2Result20.useAnimatedStyle(ConjureShellGlowTsx6);
   const obj5 = { style: tmp.fill, colors, locations, start, end };
-  const tmp64 = sharedValue1(backgroundColor(tmp3[16]), obj5);
+  const tmp64 = sharedValue1(backgroundColor(tmp3[14]), obj5);
   const obj6 = { children: items18 };
-  const obj7 = { style: items17, children: sharedValue1(backgroundColor(tmp3[16]), obj8) };
+  const obj7 = { style: items17, children: sharedValue1(backgroundColor(tmp3[14]), obj8) };
   items17 = [tmp.sweep, animatedStyle1];
-  const View = backgroundColor(tmp3[14]).View;
+  const View = backgroundColor(tmp3[12]).View;
   obj8 = { style: tmp.fill, colors: memo1.base, start: start2, end: end2 };
   items18 = [sharedValue1(View, obj7), ];
-  const obj9 = { style: items19, children: sharedValue1(backgroundColor(tmp3[16]), obj10) };
+  const obj9 = { style: items19, children: sharedValue1(backgroundColor(tmp3[14]), obj10) };
   items19 = [tmp.sweep, animatedStyle2];
-  const View2 = backgroundColor(tmp3[14]).View;
+  const View2 = backgroundColor(tmp3[12]).View;
   obj10 = { style: tmp.fill, colors: memo1.chroma, start: start2, end: end2 };
   items18[1] = sharedValue1(View2, obj9);
-  const tmp66 = sharedValue4(sharedValue5, obj6);
+  const tmp66 = sharedValue5(sharedValue4, obj6);
   const obj11 = { style: items20, children: sharedValue1(tmp67, size) };
   items20 = [tmp.ditherField, animatedStyle4];
-  const View3 = backgroundColor(tmp3[14]).View;
-  size = { width: tmp10, height: bandHeight, thinking, paused: flag, fill: isThemeDarkResult ? c13 : c14, fillOpacity: num6 };
-  num6 = 0.16;
+  const View3 = backgroundColor(tmp3[12]).View;
+  size = { width: tmp10, height: bandHeight, thinking, paused: flag, fill: str, fillOpacity: num6 };
+  str = "rgb(120, 60, 200)";
   const tmp61 = locations;
   const tmp62 = start;
   const tmp63 = end;
-  const tmp65 = sharedValue4;
-  tmp67 = backgroundColor(tmp3[17]);
+  const tmp65 = sharedValue5;
+  tmp67 = backgroundColor(tmp3[15]);
+  if (isThemeDarkResult) {
+    str = "rgb(225, 240, 255)";
+  }
+  num6 = 0.16;
   if (isThemeDarkResult) {
     num6 = 0.18;
   }
@@ -542,7 +523,7 @@ export default function ConjureShellGlow(thinking) {
   items21[1] = tmp70;
   const obj14 = { style: items22, children: tmp59Result5 };
   items22 = [tmp.band, animatedStyle];
-  const View4 = tmp60(tmp3[14]).View;
+  const View4 = tmp60(tmp3[12]).View;
   if (closure_12) {
     const obj15 = { style: c5.absoluteFill, children: tmp66 };
     tmp59Result5 = tmp59(tmp69, obj15);
@@ -550,7 +531,7 @@ export default function ConjureShellGlow(thinking) {
   } else {
     tmp71 = c5;
     const obj16 = { style: c5.absoluteFill, maskElement: tmp64, children: tmp66 };
-    tmp59Result5 = tmp59(tmp60(tmp3[18]), obj16);
+    tmp59Result5 = tmp59(tmp60(tmp3[16]), obj16);
   }
   items23 = [sharedValue1(View4, obj14), , ];
   let tmp59Result7 = null;
@@ -558,121 +539,22 @@ export default function ConjureShellGlow(thinking) {
     const obj17 = { style: items24, children: tmp59Result6 };
     items24 = [tmp.ditherClip, animatedStyle3];
     tmp59Result6 = tmp59Result;
-    const View5 = tmp60(tmp3[14]).View;
+    const View5 = tmp60(tmp3[12]).View;
     if (!closure_12) {
       const obj18 = { style: tmp71.absoluteFill, maskElement: tmp64, children: tmp59Result };
-      tmp59Result6 = tmp59(tmp60(tmp3[18]), obj18);
+      tmp59Result6 = tmp59(tmp60(tmp3[16]), obj18);
     }
     tmp59Result7 = tmp59(View5, obj17);
   }
   items23[1] = tmp59Result7;
   let tmp59Result8 = null;
   if (closure_12) {
-    const obj19 = { style: items25, children: sharedValue1(backgroundColor(tmp3[16]), obj20) };
+    const obj19 = { style: items25, children: sharedValue1(backgroundColor(tmp3[14]), obj20) };
     items25 = [tmp.band, animatedStyle];
-    const View6 = tmp60(tmp3[14]).View;
+    const View6 = tmp60(tmp3[12]).View;
     obj20 = { style: tmp.fill, colors: memo, locations: tmp61, start: tmp62, end: tmp63 };
     tmp59Result8 = tmp59(View6, obj19);
   }
   items23[2] = tmp59Result8;
   return tmp65(sharedValue, obj13);
 };
-export function ConjureProfileGlow(backgroundColor) {
-  let BG_GRADIENT_CHROMA_GLOW_1;
-  let BG_GRADIENT_CHROMA_GLOW_2;
-  let BG_GRADIENT_MIDNIGHT_BLURPLE_1;
-  let ILLO_PURPLE_30;
-  let ILLO_PURPLE_40;
-  let Path;
-  let items2;
-  let items3;
-  let items4;
-  let items5;
-  let items6;
-  let items8;
-  let items9;
-  let num4;
-  let obj4;
-  let obj7;
-  let theme;
-  let tmp10;
-  let tmp11;
-  let tmp6Result2;
-  let tmp9;
-  let useReducedMotion;
-  backgroundColor = backgroundColor.backgroundColor;
-  let obj = get_initialized;
-  const items = [AccessibilityStore];
-  const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
-  const items1 = [ThemeStore];
-  const obj2 = get_initialized;
-  const stateFromStores1 = obj2.useStateFromStores(items1, () => {
-    const obj = require("design/shared");
-    return obj.isThemeDark(theme.theme);
-  });
-  const unsafe_rawColors = nativeDefault.unsafe_rawColors;
-  if (stateFromStores1) {
-    ({ BG_GRADIENT_MIDNIGHT_BLURPLE_1, BG_GRADIENT_CHROMA_GLOW_1, BG_GRADIENT_CHROMA_GLOW_2 } = unsafe_rawColors);
-    const obj3 = { base: items2, chroma: items3 };
-    items2 = [BG_GRADIENT_MIDNIGHT_BLURPLE_1, unsafe_rawColors.BG_GRADIENT_MIDNIGHT_BLURPLE_2, BG_GRADIENT_MIDNIGHT_BLURPLE_1];
-    items3 = [BG_GRADIENT_CHROMA_GLOW_1, BG_GRADIENT_CHROMA_GLOW_2, unsafe_rawColors.BG_GRADIENT_CHROMA_GLOW_3, BG_GRADIENT_CHROMA_GLOW_2, BG_GRADIENT_CHROMA_GLOW_1];
-    obj4 = obj3;
-  } else {
-    ({ ILLO_PURPLE_30, ILLO_PURPLE_40 } = unsafe_rawColors);
-    const tmp6Result = _modDef671;
-    const hslResult = tmp6Result.hsl(184, 0.8, 0.6);
-    const hexResult = hslResult.hex();
-    const ILLO_PURPLE_402 = unsafe_rawColors.ILLO_PURPLE_40;
-    obj4 = { base: items4, chroma: items5 };
-    items4 = [ILLO_PURPLE_30, ILLO_PURPLE_40, ILLO_PURPLE_30];
-    items5 = [hexResult, ILLO_PURPLE_402, unsafe_rawColors.ILLO_PINK_40, ILLO_PURPLE_402, hexResult];
-  }
-  const obj5 = { style: hasOwnProperty.absoluteFill, pointerEvents: "none", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: authStore(tmp6Result2, size) };
-  [tmp9, tmp10, tmp11] = _slicedToArray(obj4.chroma, 3);
-  size = { width: "100%", height: `${100 * num}%`, children: items9 };
-  _slicedToArray(obj4.chroma, 3);
-  tmp6Result2 = inlineStylesDefault;
-  const Defs = tmp(8276).Defs;
-  const obj6 = { id: "glow", children: items6 };
-  const LinearGradient = tmp(8276).LinearGradient;
-  items6 = [React4(inlineStyles.Stop, { offset: 0, stopColor: tmp9 }), React4(inlineStyles.Stop, { offset: 0.5, stopColor: tmp10 }), React4(inlineStyles.Stop, { offset: 1, stopColor: tmp11 })];
-  const items7 = [authStore(LinearGradient, obj6), , ];
-  const size1 = { id: "pixels", patternUnits: "userSpaceOnUse", width: _mod16337.TILE, height: _mod16337.TILE, children: React4(Path, obj7) };
-  const Pattern = tmp(8276).Pattern;
-  obj7 = { d, fill: "none", stroke: stateFromStores1 ? c13 : c14, strokeOpacity: num4, strokeWidth: 2 * _mod16337.CORNER, strokeLinejoin: "round" };
-  num4 = 0.16;
-  Path = tmp(8276).Path;
-  const tmp13 = metroRequire;
-  const tmp16 = num;
-  if (stateFromStores1) {
-    num4 = 0.18;
-  }
-  const obj8 = { children: items7 };
-  items7[1] = React4(Pattern, size1);
-  const obj9 = { id: "profileFade", x2: "0%", y2: "100%", children: items8 };
-  const LinearGradient2 = tmp(8276).LinearGradient;
-  items8 = [React4(inlineStyles.Stop, { offset: 0, stopColor: backgroundColor }), React4(inlineStyles.Stop, { offset: 0.16, stopColor: backgroundColor, stopOpacity: 0.65 }), React4(inlineStyles.Stop, { offset: 1, stopColor: backgroundColor, stopOpacity: 0 })];
-  items7[2] = authStore(LinearGradient2, obj9);
-  items9 = [authStore(Defs, obj8), , , , ];
-  const tmpResult = PlatformUtils;
-  let isIOSResult = tmpResult.isIOS();
-  if (isIOSResult) {
-    const size2 = { width: "100%", height: "100%", fill: backgroundColor };
-    isIOSResult = tmp12(tmp(8276).Rect, size2);
-  }
-  items9[1] = isIOSResult;
-  let num5 = 0.2;
-  const Rect = tmp(8276).Rect;
-  if (stateFromStores1) {
-    num5 = 0.3;
-  }
-  items9[2] = React4(Rect, { width: "100%", height: "100%", fill: "url(#glow)", fillOpacity: num5 });
-  let tmp12Result = null;
-  if (!stateFromStores) {
-    tmp12Result = tmp12(tmp(8276).Rect, { width: "100%", height: "100%", fill: "url(#pixels)" });
-  }
-  items9[3] = tmp12Result;
-  const size3 = { width: "100%", height: `${100 / tmp16}%`, fill: "url(#profileFade)" };
-  items9[4] = React4(inlineStyles.Rect, size3);
-  return React4(tmp13, obj5);
-}

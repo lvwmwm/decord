@@ -14,23 +14,19 @@ import SortedGuildStore from "SortedGuildStore" /* 6263 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, dependencyMap;
+let _require;
 
 const library = "library";
 let result = size.fileFinishedImporting("modules/conjure/remix/useConjureRemixDestination.tsx");
 
 export default function useConjureRemixDestination(install_scope, arg1, arg2) {
   let closure_0;
-  let closure_1;
   let first;
-  let found;
-  let tmp13;
-  let tmp4Result;
-  _require = arg1;
-  dependencyMap = arg2;
-  const tmp = first(react.useState(null), 2);
-  first = tmp[0];
-  const tmp3 = tmp[1];
+  let result;
+  let tmp10;
+  let tmp3;
+  _require = arg2;
+  [first, tmp3] = react.useState(null);
   let tmp4 = _require;
   let tmp6 = require("get initialized");
   let items = [SortedGuildStore, GuildStore, PermissionStore, ];
@@ -47,7 +43,7 @@ export default function useConjureRemixDestination(install_scope, arg1, arg2) {
       let result = null != guild;
       if (result) {
         let obj = ConjureUtils;
-        result = obj.canStartConjureProject(tmp6, closure_1);
+        result = obj.canStartConjureProject(tmp6, closure_0);
       }
       if (result) {
         let arr = items.push(tmp6);
@@ -56,41 +52,60 @@ export default function useConjureRemixDestination(install_scope, arg1, arg2) {
     }
     return items;
   }, items1);
+  let tmp7 = null;
+  const tmp5 = first;
   if (null != first) {
-    found = stateFromStoresArray.find((id) => id.id === first);
+    let tmp8 = library;
+    tmp7 = null;
+    if (first !== library) {
+      let found = stateFromStoresArray.find((id) => id.id === first);
+      if (found == null) {
+        found = null;
+      }
+      tmp7 = found;
+    }
   }
-  let tmp8 = null;
   if ("guild" === install_scope.install_scope) {
-    let found1 = stateFromStoresArray.find((id) => id.id === closure_0);
-    if (found1 == null) {
-      found1 = stateFromStoresArray[0];
+    let tmp11 = null;
+    if (0 === stateFromStoresArray.length) {
+      tmp11 = library;
     }
-    if (found1 == null) {
-      found1 = null;
-    }
-    tmp8 = found1;
+    tmp10 = tmp11;
+  } else {
+    tmp10 = library;
   }
-  let tmp11 = null;
-  let tmp10 = library;
+  let tmp13 = library;
+  let tmp12 = library;
   if (first !== library) {
-    if (found == null) {
-      found = tmp8;
+    let id;
+    if (tmp7 != null) {
+      id = tmp7.id;
     }
-    tmp11 = found;
+    if (id == null) {
+      id = tmp10;
+    }
+    tmp13 = id;
   }
-  let id;
-  if (tmp11 != null) {
-    id = tmp11.id;
+  let tmp15 = null;
+  if (null != tmp13) {
+    tmp15 = null;
+    if (tmp13 !== tmp12) {
+      tmp15 = tmp7;
+    }
   }
-  if (id == null) {
-    id = null;
+  let id1;
+  if (tmp15 != null) {
+    id1 = tmp15.id;
   }
-  let obj = { guilds: stateFromStoresArray, destination: tmp13, destinationGuild: tmp11, changesType: tmp4Result.conjureCopyChangesType(install_scope, id), setDestination: tmp3 };
-  tmp13 = id;
-  if (id == null) {
-    tmp13 = tmp10;
+  if (id1 == null) {
+    id1 = null;
   }
-  tmp4Result = tmp4(11022);
+  let obj = { guilds: stateFromStoresArray, destination: tmp13, destinationGuild: tmp15, changesType: result, setDestination: tmp3 };
+  result = null != tmp13;
+  if (result) {
+    const tmp4Result = tmp4(tmp5[8]);
+    result = tmp4Result.conjureCopyChangesType(install_scope, id1);
+  }
   return obj;
 };
 export const CONJURE_REMIX_LIBRARY = "library";

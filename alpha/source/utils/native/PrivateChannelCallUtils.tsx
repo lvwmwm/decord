@@ -1,7 +1,7 @@
 // Module ID: 9324
 // Function ID: 9325
 // Name: PrivateChannelCallUtils
-// Dependencies: [5, 19, 5836, 8179, 5250, 5340, 5302, 1392, 1071, 1096, 6748, 21, 6069, 5970, 8178, 1109, 7574, 6074, 5835, 9325, 2128, 5974, 6240, 5834, 1114, 1259, 7862, 6755, 5992, 15252, 5848, 8193, 2]
+// Dependencies: [5, 19, 5836, 8179, 5250, 5340, 5302, 1392, 1071, 1096, 6748, 21, 6069, 5970, 8178, 1109, 7574, 6074, 5835, 9325, 2128, 5974, 6240, 5834, 1114, 1259, 7862, 6755, 5992, 15278, 5848, 8193, 2]
 // Exports: dismissVoiceChannelScreens, getVoiceChannelKey, getVoiceChannelKeyByChannelId, handleJoinCall, handleRedesignGroupDMCall, handleRedesignJoinCall, handleStartCall, hideVoiceChannelActionSheet, isVoiceChannelModalKey, maybeShowAgeGateModal, navigateToVoiceChannel, openChannelCallModal, openGuildVoiceModal, openVoiceChannelActionSheet, showGuardCallAlert
 
 // Module 9324 (PrivateChannelCallUtils)

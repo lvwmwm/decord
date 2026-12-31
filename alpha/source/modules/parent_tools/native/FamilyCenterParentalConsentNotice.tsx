@@ -1,14 +1,14 @@
-// Module ID: 17512
-// Function ID: 17513
+// Module ID: 17533
+// Function ID: 17534
 // Name: FamilyCenterParentalConsentNotice
-// Dependencies: [19, 21, 5398, 575, 17500, 17501, 6114, 5926, 17513, 1114, 2935, 2]
+// Dependencies: [19, 21, 5398, 575, 17521, 17522, 6114, 5926, 17534, 1114, 2935, 2]
 // Exports: default
 
-// Module 17512 (FamilyCenterParentalConsentNotice)
+// Module 17533 (FamilyCenterParentalConsentNotice)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import FamilyCenterInlineWarningNoticeDefault from "FamilyCenterInlineWarningNotice" /* 17513 */;
+import FamilyCenterInlineWarningNoticeDefault from "FamilyCenterInlineWarningNotice" /* 17534 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

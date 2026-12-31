@@ -1,10 +1,10 @@
-// Module ID: 11292
-// Function ID: 11293
+// Module ID: 11294
+// Function ID: 11295
 // Name: TabItem
-// Dependencies: [19, 17, 21, 1662, 5398, 575, 5937, 5926, 1715, 11293, 1383, 1114, 9014, 2]
+// Dependencies: [19, 17, 21, 1662, 5398, 575, 5937, 5926, 1715, 11295, 1383, 1114, 9014, 2]
 // Exports: TabItem
 
-// Module 11292 (TabItem)
+// Module 11294 (TabItem)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
@@ -231,7 +231,7 @@ export function TabItem(arg0) {
   items2[1] = { flexGrow: num };
   const merged1 = Object.assign(merged);
   formatToPlainStringResult = undefined;
-  tmp3Result = index(11293);
+  tmp3Result = index(11295);
   const tmp3Result2 = index(1383);
   if (tmp3Result2.isAndroid()) {
     const intl = tmp3(1114).intl;

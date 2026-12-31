@@ -1,11 +1,11 @@
-// Module ID: 11345
-// Function ID: 11346
+// Module ID: 11347
+// Function ID: 11348
 // Name: ConjureWebSocket
-// Dependencies: [1194, 5405, 11065, 2]
+// Dependencies: [1194, 5405, 11067, 2]
 
-// Module 11345 (ConjureWebSocket)
+// Module 11347 (ConjureWebSocket)
 import shared from "shared" /* 5405 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 11065 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 11067 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import size from "module_2" /* 2 */;
 
@@ -632,7 +632,7 @@ class ConjureWebSocket {
     if (null != this.socket) {
       const _WebSocket = WebSocket;
       if (self.socket.readyState === WebSocket.OPEN) {
-        const obj2 = { platform: obj3.clientPlatform(), build_number: "36121000000000" };
+        const obj2 = { platform: obj3.clientPlatform(), build_number: "36121100000000" };
         obj3 = ConjureAnalytics;
         try {
           const socket = self.socket;

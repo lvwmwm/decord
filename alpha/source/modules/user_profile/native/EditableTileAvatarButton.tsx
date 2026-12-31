@@ -1,10 +1,10 @@
-// Module ID: 17183
-// Function ID: 17184
+// Module ID: 17204
+// Function ID: 17205
 // Name: EditableTileAvatarButton
-// Dependencies: [19, 5399, 21, 1189, 504, 5226, 9079, 1419, 17178, 1114, 17148, 2]
+// Dependencies: [19, 5399, 21, 1189, 504, 5226, 9079, 1419, 17199, 1114, 17169, 2]
 // Exports: default
 
-// Module 17183 (EditableTileAvatarButton)
+// Module 17204 (EditableTileAvatarButton)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1114 */;
@@ -12,8 +12,8 @@ import native from "native" /* 1189 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import RecentAvatarUtils from "RecentAvatarUtils" /* 9079 */;
-import SpinAnimationDefault from "SpinAnimation" /* 17148 */;
-import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 17178 */;
+import SpinAnimationDefault from "SpinAnimation" /* 17169 */;
+import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 17199 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import size from "module_2" /* 2 */;

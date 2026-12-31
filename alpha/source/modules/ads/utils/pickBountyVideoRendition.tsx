@@ -1,10 +1,10 @@
-// Module ID: 17686
-// Function ID: 17687
+// Module ID: 17707
+// Function ID: 17708
 // Name: pickBountyVideoRendition
 // Dependencies: [10045, 38, 2]
 // Exports: pickBountyPreviewUrl, pickBountyVideoRenditionWithFallback
 
-// Module 17686 (pickBountyVideoRendition)
+// Module 17707 (pickBountyVideoRendition)
 import _modDef38 from "module_38" /* 38 */;
 import BountyAspectRatio from "BountyAspectRatio" /* 10045 */;
 import size from "module_2" /* 2 */;

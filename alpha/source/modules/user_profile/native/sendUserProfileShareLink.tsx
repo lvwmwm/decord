@@ -1,10 +1,10 @@
-// Module ID: 16371
-// Function ID: 16372
+// Module ID: 16394
+// Function ID: 16395
 // Name: sendUserProfileShareLink
 // Dependencies: [5, 5250, 5403, 9223, 6229, 8828, 2]
 // Exports: default, resolveUserProfileShareDestinations
 
-// Module 16371 (sendUserProfileShareLink)
+// Module 16394 (sendUserProfileShareLink)
 import MessageConstants from "MessageConstants" /* 5403 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
 import MessageParserDefault from "MessageParser" /* 8828 */;

@@ -1,10 +1,10 @@
-// Module ID: 15418
-// Function ID: 15419
+// Module ID: 15444
+// Function ID: 15445
 // Name: useVirtualCurrencyBalance
 // Dependencies: [9753, 504, 2]
 // Exports: getVirtualCurrencyBalance, useHasEnoughVirtualCurrency, useVirtualCurrencyBalance
 
-// Module 15418 (useVirtualCurrencyBalance)
+// Module 15444 (useVirtualCurrencyBalance)
 import get_initialized from "get initialized" /* 504 */;
 import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9753 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 17134
-// Function ID: 17135
+// Module ID: 17155
+// Function ID: 17156
 // Name: UserProfileUpsellButton
 // Dependencies: [19, 1071, 1394, 21, 5398, 7835, 6218, 1259, 5940, 10192, 1114, 8916, 2]
 // Exports: default
 
-// Module 17134 (UserProfileUpsellButton)
+// Module 17155 (UserProfileUpsellButton)
 import Fragment from "Fragment" /* 21 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;

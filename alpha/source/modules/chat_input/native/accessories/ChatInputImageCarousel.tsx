@@ -1,9 +1,9 @@
-// Module ID: 13780
-// Function ID: 13781
+// Module ID: 13875
+// Function ID: 13876
 // Name: ChatInputImageCarousel
-// Dependencies: [19, 8477, 8449, 8456, 10139, 21, 504, 11930, 2]
+// Dependencies: [19, 8477, 8449, 8456, 10139, 21, 504, 11402, 2]
 
-// Module 13780 (ChatInputImageCarousel)
+// Module 13875 (ChatInputImageCarousel)
 import Fragment from "Fragment" /* 21 */;
 import DraftStore from "DraftStore" /* 8449 */;
 import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10139 */;
@@ -44,7 +44,7 @@ const memoResult = react.memo(function ChatInputImageCarousel(canUpload) {
   let tmp4 = null;
   if (null != stateFromStores) {
     let tmp5 = jsx;
-    tmp4 = jsx(channelId(11930), { attachments: stateFromStores, channelId });
+    tmp4 = jsx(channelId(11402), { attachments: stateFromStores, channelId });
   }
   return tmp4;
 });

@@ -1,20 +1,20 @@
-// Module ID: 19389
-// Function ID: 19390
+// Module ID: 19408
+// Function ID: 19409
 // Name: VoicePanelDockPTTButton
-// Dependencies: [19, 17, 5250, 2140, 12160, 21, 575, 5398, 12135, 1662, 16428, 504, 13960, 13961, 15019, 5952, 5937, 5837, 12123, 19390, 7511, 7190, 1715, 19392, 8273, 1114, 13231, 5999, 19393, 2]
+// Dependencies: [19, 17, 5250, 2140, 12274, 21, 575, 5398, 12250, 1662, 16451, 504, 14049, 14050, 15100, 5952, 5937, 5837, 12238, 19409, 7511, 7190, 1715, 19411, 8273, 1114, 13334, 5999, 19412, 2]
 
-// Module 19389 (VoicePanelDockPTTButton)
+// Module 19408 (VoicePanelDockPTTButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import spring_spring from "spring/spring" /* 5937 */;
 import timing_timing from "timing/timing" /* 5952 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
-import MediaEngineActionCreators from "MediaEngineActionCreators" /* 12123 */;
+import MediaEngineActionCreators from "MediaEngineActionCreators" /* 12238 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12160 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12274 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -132,18 +132,18 @@ const memoResult = react.memo(function VoicePanelDockPTTButton(measureGlowOffset
   const tmp5Result4 = tmp5(dockPTTMeasureHostRef[9]);
   sharedValue4 = tmp5Result4.useSharedValue(0);
   let items2 = [sharedValue, sharedValue3, sharedValue4, useReducedMotion];
-  callback = obj.useCallback((point2) => {
+  callback = obj.useCallback((c9) => {
     let withTimingResult;
     set = sharedValue.set;
     if (useReducedMotion.get()) {
       const tmp2Result = timing_timing;
-      withTimingResult = tmp2Result.withTiming(point2, { duration: 150 });
+      withTimingResult = tmp2Result.withTiming(c9, { duration: 150 });
     } else {
       const tmp2Result2 = spring_spring;
-      withTimingResult = tmp2Result2.withSpring(point2, closure_10);
+      withTimingResult = tmp2Result2.withSpring(c9, closure_10);
     }
     const result = set(withTimingResult);
-    if (0 === point2) {
+    if (0 === c9) {
       let withTimingResult1;
       let withTimingResult2;
       set3 = sharedValue3.set;

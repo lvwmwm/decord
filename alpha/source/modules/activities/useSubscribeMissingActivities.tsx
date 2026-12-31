@@ -1,14 +1,14 @@
-// Module ID: 12413
-// Function ID: 12414
+// Module ID: 12530
+// Function ID: 12531
 // Name: useSubscribeMissingActivities
-// Dependencies: [32, 19, 12414, 5787, 504, 12415, 2]
+// Dependencies: [32, 19, 12531, 5787, 504, 12532, 2]
 // Exports: default
 
-// Module 12413 (useSubscribeMissingActivities)
-import PresenceSubscriptionsActionCreators from "PresenceSubscriptionsActionCreators" /* 12415 */;
+// Module 12530 (useSubscribeMissingActivities)
+import PresenceSubscriptionsActionCreators from "PresenceSubscriptionsActionCreators" /* 12532 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import PresenceSubscriptionsStore from "PresenceSubscriptionsStore" /* 12414 */;
+import PresenceSubscriptionsStore from "PresenceSubscriptionsStore" /* 12531 */;
 import PresenceStore from "PresenceStore" /* 5787 */;
 import size from "module_2" /* 2 */;
 

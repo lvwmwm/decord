@@ -1,17 +1,17 @@
-// Module ID: 14003
-// Function ID: 14004
+// Module ID: 14092
+// Function ID: 14093
 // Name: ChannelAccessInfo
-// Dependencies: [19, 17, 5268, 5311, 5305, 21, 5398, 575, 1114, 504, 9400, 1258, 5926, 7032, 12762, 1189, 5599, 14002, 6980, 9432, 9430, 14004, 2]
+// Dependencies: [19, 17, 5268, 5311, 5305, 21, 5398, 575, 1114, 504, 9400, 1258, 5926, 7032, 12874, 1189, 5599, 14091, 6980, 9432, 9430, 14093, 2]
 // Exports: default
 
-// Module 14003 (ChannelAccessInfo)
+// Module 14092 (ChannelAccessInfo)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
 import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9400 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12762 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12874 */;
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
@@ -163,7 +163,7 @@ export default function ChannelAccessInfo(guild) {
     obj10 = { children: items5 };
     const MEMBERS = constants.MEMBERS;
     const length = existingMembers.length;
-    channel(14002);
+    channel(14091);
     items5 = [renderCounts(MEMBERS, length, 0, tmp2(6980).GroupIcon), ];
     const ROLES = constants.ROLES;
     const length2 = stateFromStoresArray.length;
@@ -173,7 +173,7 @@ export default function ChannelAccessInfo(guild) {
   }
   const obj11 = { children: items2 };
   items6 = [tmp13(tmp14, obj3), ];
-  const obj12 = { source: tmp16(14004), size: guild(1189).Icon.Sizes.SMALL };
+  const obj12 = { source: tmp16(14093), size: guild(1189).Icon.Sizes.SMALL };
   const Icon = tmp2(1189).Icon;
   items6[1] = tmp13(Icon, obj12);
   items2[1] = closure_9(PressableOpacity, obj2);

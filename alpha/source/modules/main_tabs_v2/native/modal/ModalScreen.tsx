@@ -1,10 +1,10 @@
-// Module ID: 20276
-// Function ID: 20277
+// Module ID: 20288
+// Function ID: 20289
 // Name: modal/ModalScreen
-// Dependencies: [109, 19, 17, 1071, 21, 5398, 575, 7492, 5355, 20277, 12587, 5974, 5933, 1267, 9954, 17121, 1383, 19675, 2]
+// Dependencies: [109, 19, 17, 1071, 21, 5398, 575, 7492, 5355, 20289, 12703, 5974, 5933, 1267, 9954, 17142, 1383, 19695, 2]
 // Exports: default
 
-// Module 20276 (modal/ModalScreen)
+// Module 20288 (modal/ModalScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7492 */;
@@ -24,7 +24,7 @@ let metroRequire;
 let tmp;
 const useTrackImpressionDefault = tmp(5933);
 const ModalActionCreatorsDefault = tmp(5974);
-const useAppFrameDefault = tmp(12587);
+const useAppFrameDefault = tmp(12703);
 let closure_3 = ["impressionName", "impressionProperties"];
 ({ View: metroRequire, StyleSheet: metroImportDefault } = react_native);
 const NOOP = Constants.NOOP;
@@ -62,7 +62,7 @@ export default function Modal(route) {
     isIpadOSResult = "modal" === presentation;
   }
   if (!isIpadOSResult) {
-    const obj2 = modal(20277);
+    const obj2 = modal(20289);
     isIpadOSResult = obj2.shouldExcludeSafeAreaForModalKey(modal.key);
   }
   const obj3 = { enabled: !isIpadOSResult };
@@ -130,7 +130,7 @@ export default function Modal(route) {
   items1 = [tmp7.content, styles.content];
   const obj8 = { style: items2, collapsable: null == styles.container, children: null };
   items2 = [tmp7.content, styles.body];
-  SafeAreaProvider = tmp12(17121).SafeAreaProvider;
+  SafeAreaProvider = tmp12(17142).SafeAreaProvider;
   const createElement = obj5.createElement;
   const modal2 = modal.modal;
   const merged = Object.assign(tmp9);
@@ -143,7 +143,7 @@ export default function Modal(route) {
   items3[1] = tmp18Result;
   items4 = [closure_10(closure_6, obj7), ];
   const tmp12Result = modal(1383);
-  items4[1] = tmp12Result.isIOS() && closure_9(modal(19675).PortalKeyboardRenderer, { portal: false });
-  tmp12Result.isIOS() && closure_9(modal(19675).PortalKeyboardRenderer, { portal: false });
+  items4[1] = tmp12Result.isIOS() && closure_9(modal(19695).PortalKeyboardRenderer, { portal: false });
+  tmp12Result.isIOS() && closure_9(modal(19695).PortalKeyboardRenderer, { portal: false });
   return closure_9(closure_6, obj6);
 };

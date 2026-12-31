@@ -1,10 +1,10 @@
-// Module ID: 20971
-// Function ID: 20972
+// Module ID: 20978
+// Function ID: 20979
 // Name: GuildSettingsModalModeration
-// Dependencies: [19, 5268, 5262, 5330, 9447, 1071, 21, 5398, 575, 504, 12130, 9446, 5925, 7114, 1114, 2198, 7880, 8270, 5431, 7051, 8093, 7112, 17473, 7115, 5926, 8420, 7576, 1509, 2]
+// Dependencies: [19, 5268, 5262, 5330, 9447, 1071, 21, 5398, 575, 504, 12245, 9446, 5925, 7114, 1114, 2198, 7880, 8270, 5431, 7051, 8093, 7112, 17494, 7115, 5926, 8420, 7576, 1509, 2]
 // Exports: default
 
-// Module 20971 (GuildSettingsModalModeration)
+// Module 20978 (GuildSettingsModalModeration)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
@@ -57,9 +57,9 @@ function GuildSettingsOwnerConfiguredContentLevel(guild) {
   const items = [GuildStore];
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(guild.id));
   const tmp5 = closure_4(stateFromStores);
-  let obj2 = guild(12130);
+  let obj2 = guild(12245);
   const isAgeRestrictedServerSettingVisible = obj2.useIsAgeRestrictedServerSettingVisible(stateFromStores);
-  const obj3 = guild(12130);
+  const obj3 = guild(12245);
   const restrictedServerSettingNotice = obj3.useRestrictedServerSettingNotice(stateFromStores);
   let tmp10Result = null;
   if (isAgeRestrictedServerSettingVisible) {
@@ -185,7 +185,7 @@ class GuildSettingsModalModeration extends PureComponent {
     const TableRadioGroup = self(7112).TableRadioGroup;
     intl = self(1114).intl;
     intl2 = self(1114).intl;
-    let obj2 = self(17473);
+    let obj2 = self(17494);
     const features = guild.features;
     verificationLevelOptions = obj2.generateVerificationLevelOptions(features.has(constants.COMMUNITY));
     return closure_12(TableRadioGroup, obj, "level-section");
@@ -233,7 +233,7 @@ class GuildSettingsModalModeration extends PureComponent {
     BI4ukC = self(1114).t.BI4ukC;
     const features = guild.features;
     obj3 = HelpdeskUtilsDefault;
-    const obj4 = self(17473);
+    const obj4 = self(17494);
     contentFilterOptions = obj4.generateContentFilterOptions(features.has(constants.COMMUNITY));
     return closure_12(TableRadioGroup, obj, "filter-section");
   }

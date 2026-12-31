@@ -1,11 +1,11 @@
-// Module ID: 12501
-// Function ID: 12502
+// Module ID: 12617
+// Function ID: 12618
 // Name: SearchTokenStreamerModeUtils
-// Dependencies: [5600, 1071, 12499, 2]
+// Dependencies: [5600, 1071, 12615, 2]
 // Exports: getValidFilterTokens, isFromUserFilterSupported, isInChannelFilterSupported, isMentionsUserFilterSupported
 
-// Module 12501 (SearchTokenStreamerModeUtils)
-import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 12499 */;
+// Module 12617 (SearchTokenStreamerModeUtils)
+import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 12615 */;
 import StreamerModeStore from "StreamerModeStore" /* 5600 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

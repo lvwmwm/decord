@@ -1,14 +1,14 @@
-// Module ID: 15470
-// Function ID: 15471
+// Module ID: 15496
+// Function ID: 15497
 // Name: CustomActivityLinkUtils
-// Dependencies: [5, 15471, 1071, 15473, 1289, 572, 12430, 5490, 2]
+// Dependencies: [5, 15497, 1071, 15499, 1289, 572, 12547, 5490, 2]
 // Exports: getCustomActivityLinkParams, getCustomActivityLinkSession, getOrFetchCustomActivityLink
 
-// Module 15470 (CustomActivityLinkUtils)
+// Module 15496 (CustomActivityLinkUtils)
 import Constants from "Constants" /* 1071 */;
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import CustomActivityLinksStore from "CustomActivityLinksStore" /* 15471 */;
+import CustomActivityLinksStore from "CustomActivityLinksStore" /* 15497 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -182,7 +182,7 @@ obj = function _getCustomActivityLinkParams() {
           } else if (1 === tmp3) {
             c6 = 0;
             c7 = 3;
-            return { value: { customId: "isArray" }, done: true };
+            return { value: { customId: "DARK" }, done: true };
           } else if (arg0 === 1) {
             c7 = 3;
             throw value;
@@ -193,7 +193,7 @@ obj = function _getCustomActivityLinkParams() {
           } else {
             custom_id = value;
             if (null == custom_id) {
-              obj = { customId: "isArray" };
+              obj = { customId: "DARK" };
             } else {
               obj = { customId: custom_id.custom_id };
             }
@@ -242,7 +242,7 @@ function loadCustomActivityLink(id, linkId) {
           } else {
             dependencyMap = closure_11;
             const signal = abortController.signal;
-            const tmp16Result = tmp16(12430);
+            const tmp16Result = tmp16(12547);
             const result1 = tmp16Result.queueMessageLinkFetch(signal(function*(arg0, value) {
               let closure_1;
               if (c3 === 2) {

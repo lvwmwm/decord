@@ -1,13 +1,13 @@
-// Module ID: 21480
-// Function ID: 21481
+// Module ID: 21487
+// Function ID: 21488
 // Name: AVErrorCameraSendLowFPS
-// Dependencies: [502, 2140, 5595, 1088, 21466, 5812, 21463, 2]
+// Dependencies: [502, 2140, 5595, 1088, 21473, 5812, 21470, 2]
 
-// Module 21480 (AVErrorCameraSendLowFPS)
+// Module 21487 (AVErrorCameraSendLowFPS)
 import DurationsDefault from "Durations" /* 1088 */;
 import AVError from "AVError" /* 5812 */;
-import AVErrorContext from "AVErrorContext" /* 21463 */;
-import AVErrorUtils from "AVErrorUtils" /* 21466 */;
+import AVErrorContext from "AVErrorContext" /* 21470 */;
+import AVErrorUtils from "AVErrorUtils" /* 21473 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;

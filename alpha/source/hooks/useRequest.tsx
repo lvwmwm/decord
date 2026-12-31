@@ -1,10 +1,10 @@
-// Module ID: 13762
-// Function ID: 13763
+// Module ID: 13857
+// Function ID: 13858
 // Name: useRequest
 // Dependencies: [5, 32, 19, 1114, 6080, 2]
 // Exports: default
 
-// Module 13762 (useRequest)
+// Module 13857 (useRequest)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

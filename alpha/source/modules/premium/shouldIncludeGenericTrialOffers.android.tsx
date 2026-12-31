@@ -1,10 +1,10 @@
-// Module ID: 15805
-// Function ID: 15806
+// Module ID: 15832
+// Function ID: 15833
 // Name: shouldIncludeGenericTrialOffers
 // Dependencies: [8802, 2]
 // Exports: shouldIncludeGenericTrialOffers
 
-// Module 15805 (shouldIncludeGenericTrialOffers)
+// Module 15832 (shouldIncludeGenericTrialOffers)
 import GenericUserOffersAndroidExperiment from "GenericUserOffersAndroidExperiment" /* 8802 */;
 import size from "module_2" /* 2 */;
 

@@ -1,7 +1,7 @@
 // Module ID: 9927
 // Function ID: 9928
 // Name: QuestUtils
-// Dependencies: [5, 19, 9928, 6272, 1071, 21, 5835, 9929, 2128, 15092, 10051, 15100, 15108, 9905, 9933, 6275, 6117, 1114, 7048, 9922, 9942, 10109, 5544, 8441, 1383, 6114, 575, 15109, 8098, 5848, 5852, 5543, 1510, 2]
+// Dependencies: [5, 19, 9928, 6272, 1071, 21, 5835, 9929, 2128, 15173, 10051, 15181, 15189, 9905, 9933, 6275, 6117, 1114, 7048, 9922, 9942, 10109, 5544, 8441, 1383, 6114, 575, 15190, 8098, 5848, 5852, 5543, 1510, 2]
 // Exports: dismissOverlayScreens, getPrimaryCtaIcon, handleRewardClaimThenView, isHeroVideoSupported, openDiscordQuestsFAQ, openQuestHome, openRewardDetailsBottomSheet, showQuestUnavailableAlert
 
 // Module 9927 (QuestUtils)
@@ -20,8 +20,8 @@ import getQuestLogger from "getQuestLogger" /* 9905 */;
 import QuestActionCreators from "QuestActionCreators" /* 9933 */;
 import utils_QuestUtils from "utils/QuestUtils" /* 9942 */;
 import QuestRewardUtils from "QuestRewardUtils" /* 10051 */;
-import QuestOrbsRewardModal from "QuestOrbsRewardModal" /* 15100 */;
-import openQuestCollectibleRewardModal from "openQuestCollectibleRewardModal" /* 15108 */;
+import QuestOrbsRewardModal from "QuestOrbsRewardModal" /* 15181 */;
+import openQuestCollectibleRewardModal from "openQuestCollectibleRewardModal" /* 15189 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9928 */;
@@ -49,7 +49,7 @@ function openRewardClaimBottomSheet(arg0) {
   let sourceQuestContent;
   ({ questId, questContent, questContentPosition, sourceQuestContent } = arg0);
   obj = ActionSheetActionCreatorsDefault;
-  return obj.openLazy(asyncRequire(15092, dependencyMap.paths), metroRequire, { questId, questContent, questContentPosition, sourceQuestContent });
+  return obj.openLazy(asyncRequire(15173, dependencyMap.paths), metroRequire, { questId, questContent, questContentPosition, sourceQuestContent });
 }
 function viewReward(quest) {
   let onSuccess;
@@ -65,7 +65,7 @@ function viewReward(quest) {
     const id = quest.id;
     const obj2 = { questId: id, questContent, questContentPosition, sourceQuestContent };
     const obj7 = ActionSheetActionCreatorsDefault;
-    obj7.openLazy(asyncRequire(15092, tmp2.paths), metroRequire, obj2);
+    obj7.openLazy(asyncRequire(15173, tmp2.paths), metroRequire, obj2);
   } else {
     const tmpResult = QuestRewardUtils;
     if (tmpResult.hasVirtualCurrencyReward(quest.config)) {
@@ -392,7 +392,7 @@ export function getPrimaryCtaIcon(quest, arg1) {
       const features2 = quest.config.features;
       if (features2.includes(tmp3.CLOUD_GAMING_ACTIVITY)) {
         const obj3 = { size: "sm", style: obj2, color: nativeDefault.colors.WHITE };
-        const CloudIcon = tmp(15109).CloudIcon;
+        const CloudIcon = tmp(15190).CloudIcon;
         tmp5Result = tmp5(CloudIcon, obj3);
       } else {
         const obj4 = { size: "sm", style: obj2, color: nativeDefault.colors.WHITE };

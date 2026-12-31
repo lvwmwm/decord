@@ -222,11 +222,11 @@ obj = function _applyBackgroundOptionLive() {
       }
       await "JSON";
       flag = track.track;
-      const tmp14 = track;
+      const tmp22 = track;
       if (flag === undefined) {
         flag = true;
       }
-      location = tmp14.location;
+      location = tmp22.location;
       return "formatToPlainString";
     })();
     iter.next();

@@ -1,13 +1,13 @@
-// Module ID: 16429
-// Function ID: 16430
+// Module ID: 16452
+// Function ID: 16453
 // Name: useUserProfileActivity
-// Dependencies: [19, 9001, 2140, 5787, 5603, 504, 10830, 16430, 8884, 9003, 9002, 2]
+// Dependencies: [19, 9001, 2140, 5787, 5603, 504, 10830, 16453, 8884, 9003, 9002, 2]
 // Exports: default
 
-// Module 16429 (useUserProfileActivity)
+// Module 16452 (useUserProfileActivity)
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 5603 */;
-import UserProfileStackedActivityCardUtils from "UserProfileStackedActivityCardUtils" /* 16430 */;
+import UserProfileStackedActivityCardUtils from "UserProfileStackedActivityCardUtils" /* 16453 */;
 import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 9001 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import PresenceStore from "PresenceStore" /* 5787 */;
@@ -55,7 +55,7 @@ export default function useUserProfileActivity(arg0) {
     if (stateFromStores2 != null) {
       const entries = stateFromStores2.entries;
       found = entries.filter((extra) => {
-        const f147049 = (item) => {
+        const f147176 = (item) => {
           let result = null != item;
           if (result) {
             const obj = userProfileLiveActivities(closure_2_2[10]);
@@ -71,8 +71,8 @@ export default function useUserProfileActivity(arg0) {
           let result;
           const tmpResult = closure_2_0(stateFromStores2[9]);
           if (tmpResult.isListenedSessionEntry(extra)) {
-            result = extra.extra.entries.length > 0 && !userProfileLiveActivities.some(f147049);
-            const tmp7 = extra.extra.entries.length > 0 && !userProfileLiveActivities.some(f147049);
+            result = extra.extra.entries.length > 0 && !userProfileLiveActivities.some(f147176);
+            const tmp7 = extra.extra.entries.length > 0 && !userProfileLiveActivities.some(f147176);
           } else {
             const tmpResult3 = closure_2_0(stateFromStores2[9]);
             if (tmpResult3.isWatchedMediaEntry(extra)) {

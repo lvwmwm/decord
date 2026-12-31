@@ -1,10 +1,10 @@
-// Module ID: 19665
-// Function ID: 19666
+// Module ID: 19685
+// Function ID: 19686
 // Name: ConjureNativePreview
-// Dependencies: [5, 32, 19, 17, 5579, 502, 5250, 5577, 2127, 19591, 5552, 8005, 1071, 5580, 21, 5398, 575, 7025, 5926, 19666, 8038, 504, 8009, 14371, 8069, 7836, 2160, 7989, 8039, 10108, 7519, 19667, 12942, 1114, 4499, 5940, 15262, 19668, 12946, 12194, 19670, 19672, 9074, 6215, 8983, 8045, 15604, 15591, 19673, 11045, 8191, 7778, 12124, 1383, 19675, 11047, 8140, 5553, 2]
+// Dependencies: [5, 32, 19, 17, 5579, 502, 5250, 5577, 2127, 19610, 5552, 8005, 1071, 5580, 21, 5398, 575, 7025, 5926, 19686, 8038, 504, 8009, 14454, 8069, 7836, 2160, 7989, 8039, 10108, 7519, 19687, 13053, 1114, 4499, 5940, 15288, 19688, 13057, 12308, 19690, 19692, 9074, 6215, 8983, 8045, 15630, 15617, 19693, 11047, 8191, 7778, 12239, 1383, 19695, 11049, 8140, 5553, 2]
 // Exports: default
 
-// Module 19665 (ConjureNativePreview)
+// Module 19685 (ConjureNativePreview)
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -22,13 +22,13 @@ import ConjurePlatformUtils from "ConjurePlatformUtils" /* 8069 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9074 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 10108 */;
-import conjurePausedPreviewViews from "conjurePausedPreviewViews" /* 11047 */;
-import restartFrames from "restartFrames" /* 15262 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15591 */;
-import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19666 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19667 */;
-import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19672 */;
-import ConjureProfileWidgetActionButtonDefault from "ConjureProfileWidgetActionButton" /* 19673 */;
+import conjurePausedPreviewViews from "conjurePausedPreviewViews" /* 11049 */;
+import restartFrames from "restartFrames" /* 15288 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15617 */;
+import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19686 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19687 */;
+import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19692 */;
+import ConjureProfileWidgetActionButtonDefault from "ConjureProfileWidgetActionButton" /* 19693 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -38,7 +38,7 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
-import conjureDesignFeedbackStore from "conjureDesignFeedbackStore" /* 19591 */;
+import conjureDesignFeedbackStore from "conjureDesignFeedbackStore" /* 19610 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
 import Constants from "Constants" /* 1071 */;
@@ -680,14 +680,14 @@ function PreviewBot(projectId) {
   } else {
     const obj6 = { style: tmp.dm, children: items8 };
     const obj7 = { guildId, channelId: stateFromStores.id, chatInputRef: tmp19, screenIndex: "conjure-preview", alwaysRespectKeyboard: true, disableGradient: true, hideSafeAreaBottom: true };
-    items8 = [closure_24(previewApplicationId(12124), obj7, stateFromStores.id), ];
+    items8 = [closure_24(previewApplicationId(12239), obj7, stateFromStores.id), ];
     let tmp30Result = null;
     const tmp28 = closure_25;
     const tmp29 = stateFromStores1;
     const tmp30 = closure_24;
     const tmp7Result4 = projectId(1383);
     if (tmp7Result4.isAndroid()) {
-      tmp30Result = tmp30(tmp7(19675).PortalKeyboardRenderer, { portal: true });
+      tmp30Result = tmp30(tmp7(19695).PortalKeyboardRenderer, { portal: true });
     }
     items8[1] = tmp30Result;
     tmp28Result = tmp28(tmp29, obj6);

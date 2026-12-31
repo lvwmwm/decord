@@ -1,10 +1,10 @@
-// Module ID: 19664
-// Function ID: 19665
+// Module ID: 19684
+// Function ID: 19685
 // Name: AppChannelGradient
 // Dependencies: [19, 17, 21, 5398, 575, 1637, 5917, 10818, 2]
 // Exports: default
 
-// Module 19664 (AppChannelGradient)
+// Module 19684 (AppChannelGradient)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;

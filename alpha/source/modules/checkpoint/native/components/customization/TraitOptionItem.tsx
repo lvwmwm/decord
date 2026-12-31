@@ -1,10 +1,10 @@
-// Module ID: 13506
-// Function ID: 13507
+// Module ID: 13609
+// Function ID: 13610
 // Name: TraitOptionItem
 // Dependencies: [17, 6339, 21, 575, 6707, 5398, 6340, 8916, 8276, 6386, 6122, 5432, 2]
 // Exports: default
 
-// Module 13506 (TraitOptionItem)
+// Module 13609 (TraitOptionItem)
 import nativeDefault from "native" /* 575 */;
 import react_native from "react-native" /* 5432 */;
 import FastImageDefault from "FastImage" /* 6122 */;

@@ -1,10 +1,10 @@
-// Module ID: 19023
-// Function ID: 19024
+// Module ID: 19042
+// Function ID: 19043
 // Name: handleFavoritesGuildAddSuggestedChannel
 // Dependencies: [5, 9223, 11000, 1114, 2]
 // Exports: default
 
-// Module 19023 (handleFavoritesGuildAddSuggestedChannel)
+// Module 19042 (handleFavoritesGuildAddSuggestedChannel)
 import formatResults from "formatResults" /* 9223 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

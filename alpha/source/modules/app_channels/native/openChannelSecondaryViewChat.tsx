@@ -22,7 +22,7 @@ let hasOwnProperty;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-const f98965 = (item) => {
+const f99002 = (item) => {
   const obj = NavigationRouteUtils;
   const result = obj.coerceChannelSecondaryViewChatRoute(item);
   let channelId;
@@ -31,7 +31,7 @@ const f98965 = (item) => {
   }
   return channelId === id;
 };
-const f98966 = () => {
+const f99003 = () => {
   const obj = RootNavigationRef;
   const rootNavigationRef = obj.getRootNavigationRef();
   if (rootNavigationRef != null) {
@@ -52,7 +52,7 @@ function dismissChannelSecondaryViewChat(id) {
     num = -1;
     if (rootNavigationRef1.isReady()) {
       const routes = rootNavigationRef1.getRootState().routes;
-      num = routes.findIndex(f98965);
+      num = routes.findIndex(f99002);
     }
   }
   if (null != rootNavigationRef) {
@@ -93,7 +93,7 @@ export default function openChannelSecondaryViewChat(guildId, channelId) {
     closure_6(channelId);
   } else {
     const obj3 = require("RootNavigationRef");
-    const result = obj3.runWhenRootNavigationReady(f98966);
+    const result = obj3.runWhenRootNavigationReady(f99003);
   }
 };
 export function getChannelSecondaryViewChatIndex(channelId) {
@@ -105,7 +105,7 @@ export function getChannelSecondaryViewChatIndex(channelId) {
     num = -1;
     if (rootNavigationRef.isReady()) {
       const routes = rootNavigationRef.getRootState().routes;
-      num = routes.findIndex(f98965);
+      num = routes.findIndex(f99002);
     }
   }
   return num;
@@ -126,7 +126,7 @@ export function presentChannelSecondaryViewChat(guildId, channelId) {
     closure_6(channelId);
   } else {
     const obj2 = require("RootNavigationRef");
-    const result = obj2.runWhenRootNavigationReady(f98966);
+    const result = obj2.runWhenRootNavigationReady(f99003);
   }
 }
 export { dismissChannelSecondaryViewChat };

@@ -1,7 +1,7 @@
 // Module ID: 10623
 // Function ID: 10624
 // Name: PremiumMarketingButtonActions
-// Dependencies: [9829, 1394, 1071, 9838, 10624, 6188, 8793, 10627, 10676, 7862, 8521, 8441, 14482, 10643, 14517, 2]
+// Dependencies: [9829, 1394, 1071, 9838, 10624, 6188, 8793, 10627, 10676, 7862, 8521, 8441, 14563, 10643, 14598, 2]
 // Exports: getButtonActionHandler
 
 // Module 10623 (PremiumMarketingButtonActions)
@@ -16,8 +16,8 @@ import navigateToSocialLayerStorefrontDefault from "navigateToSocialLayerStorefr
 import showMarketingMomentRewardScreen from "showMarketingMomentRewardScreen" /* 10627 */;
 import openProfileSettings from "openProfileSettings" /* 10643 */;
 import utils_openGiftModal from "utils/openGiftModal" /* 10676 */;
-import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14482 */;
-import openPhoenixSettings from "openPhoenixSettings" /* 14517 */;
+import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14563 */;
+import openPhoenixSettings from "openPhoenixSettings" /* 14598 */;
 import PromotionsStore from "PromotionsStore" /* 9829 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

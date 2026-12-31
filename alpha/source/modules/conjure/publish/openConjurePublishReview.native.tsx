@@ -1,12 +1,12 @@
-// Module ID: 19649
-// Function ID: 19650
+// Module ID: 19668
+// Function ID: 19669
 // Name: openConjurePublishReview
-// Dependencies: [5552, 8005, 12949, 19650, 2]
+// Dependencies: [5552, 8005, 13060, 19669, 2]
 // Exports: openConjurePublishChanges, openConjurePublishReview
 
-// Module 19649 (openConjurePublishReview)
-import conjurePublishReview from "conjurePublishReview" /* 12949 */;
-import showConjurePublishSheetDefault from "showConjurePublishSheet" /* 19650 */;
+// Module 19668 (openConjurePublishReview)
+import conjurePublishReview from "conjurePublishReview" /* 13060 */;
+import showConjurePublishSheetDefault from "showConjurePublishSheet" /* 19669 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
 import size from "module_2" /* 2 */;

@@ -1,14 +1,14 @@
-// Module ID: 13226
-// Function ID: 13227
+// Module ID: 13329
+// Function ID: 13330
 // Name: useCheckpointCompositeRevealStyle
-// Dependencies: [19, 13216, 1662, 5952, 2]
+// Dependencies: [19, 13319, 1662, 5952, 2]
 // Exports: default
 
-// Module 13226 (useCheckpointCompositeRevealStyle)
+// Module 13329 (useCheckpointCompositeRevealStyle)
 import _mod1662 from "module_1662" /* 1662 */;
 import timing_timing from "timing/timing" /* 5952 */;
 import react_mod from "react" /* 19 */;
-import CheckpointTransitionConstants from "CheckpointTransitionConstants" /* 13216 */;
+import CheckpointTransitionConstants from "CheckpointTransitionConstants" /* 13319 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

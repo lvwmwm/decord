@@ -1,10 +1,10 @@
-// Module ID: 18066
-// Function ID: 18067
+// Module ID: 18087
+// Function ID: 18088
 // Name: DisplayNameStylesColorPickerSheet
-// Dependencies: [32, 19, 17, 18055, 1071, 21, 5398, 575, 8909, 10672, 18056, 1114, 1089, 5837, 5835, 13073, 1259, 7819, 18051, 3491, 5940, 18060, 2]
+// Dependencies: [32, 19, 17, 18076, 1071, 21, 5398, 575, 8909, 10672, 18077, 1114, 1089, 5837, 5835, 13177, 1259, 7819, 18072, 3491, 5940, 18081, 2]
 // Exports: default
 
-// Module 18066 (DisplayNameStylesColorPickerSheet)
+// Module 18087 (DisplayNameStylesColorPickerSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -12,11 +12,11 @@ import _modDef3491 from "module_3491" /* 3491 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import HapticUtils from "HapticUtils" /* 5837 */;
 import useDisplayNameStylesEffectDefaultColorsDefault from "useDisplayNameStylesEffectDefaultColors" /* 10672 */;
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 13073 */;
-import DisplayNameStylesSheetHeaderDefault from "DisplayNameStylesSheetHeader" /* 18051 */;
-import DisplayNameStylesColorPickerConstants from "DisplayNameStylesColorPickerConstants" /* 18055 */;
-import useColorPresetsWithA11yLabelsDefault from "useColorPresetsWithA11yLabels" /* 18056 */;
-import DisplayNameStylesCustomColorButtonDefault from "DisplayNameStylesCustomColorButton" /* 18060 */;
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 13177 */;
+import DisplayNameStylesSheetHeaderDefault from "DisplayNameStylesSheetHeader" /* 18072 */;
+import DisplayNameStylesColorPickerConstants from "DisplayNameStylesColorPickerConstants" /* 18076 */;
+import useColorPresetsWithA11yLabelsDefault from "useColorPresetsWithA11yLabels" /* 18077 */;
+import DisplayNameStylesCustomColorButtonDefault from "DisplayNameStylesCustomColorButton" /* 18081 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

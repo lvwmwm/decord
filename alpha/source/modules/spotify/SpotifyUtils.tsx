@@ -1,15 +1,15 @@
-// Module ID: 11264
-// Function ID: 11265
+// Module ID: 11266
+// Function ID: 11267
 // Name: SpotifyUtils
-// Dependencies: [5, 2148, 7955, 7952, 7953, 1071, 1088, 7644, 7954, 11263, 2]
+// Dependencies: [5, 2148, 7955, 7952, 7953, 1071, 1088, 7644, 7954, 11265, 2]
 // Exports: ensureSpotifyPlayable, ensureSpotifyPremium, getSpotifyMetadataFromActivity, isSpotifyPlayable, isSpotifyPremium
 
-// Module 11264 (SpotifyUtils)
+// Module 11266 (SpotifyUtils)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import PlatformsDefault from "Platforms" /* 7644 */;
 import SpotifyActionCreators from "SpotifyActionCreators" /* 7954 */;
-import UserActivityActionCreators from "UserActivityActionCreators" /* 11263 */;
+import UserActivityActionCreators from "UserActivityActionCreators" /* 11265 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import RunningGameStore from "RunningGameStore" /* 2148 */;
 import SpotifyProtocolStore from "SpotifyProtocolStore" /* 7955 */;

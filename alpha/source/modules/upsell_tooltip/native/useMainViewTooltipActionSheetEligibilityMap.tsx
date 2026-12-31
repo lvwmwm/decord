@@ -1,19 +1,19 @@
-// Module ID: 20406
-// Function ID: 20407
+// Module ID: 20417
+// Function ID: 20418
 // Name: useMainViewTooltipActionSheetEligibilityMap
-// Dependencies: [32, 20356, 9829, 1234, 5244, 7839, 1394, 1081, 1088, 504, 20407, 1634, 8800, 6219, 20408, 10618, 9833, 18448, 10697, 10702, 7934, 5234, 20409, 20410, 20411, 20354, 20412, 18070, 20413, 20393, 7842, 7841, 2]
+// Dependencies: [32, 20367, 9829, 1234, 5244, 7839, 1394, 1081, 1088, 504, 20418, 1634, 8800, 6219, 20419, 10618, 9833, 18467, 10697, 10702, 7934, 5234, 20420, 20421, 20422, 20365, 20423, 18091, 20424, 20404, 7842, 7841, 2]
 // Exports: useMainViewTooltipActionSheetMap
 
-// Module 20406 (useMainViewTooltipActionSheetEligibilityMap)
+// Module 20417 (useMainViewTooltipActionSheetEligibilityMap)
 import get_initialized from "get initialized" /* 504 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ApplicationAccountLinkingConstants from "ApplicationAccountLinkingConstants" /* 7839 */;
-import MainViewTooltipActionSheetsDisabledExperimentDefault from "MainViewTooltipActionSheetsDisabledExperiment" /* 20407 */;
-import useGiftingPromotionAssetsReadyDefault from "useGiftingPromotionAssetsReady" /* 20409 */;
-import useLaunchAccountLinkingCampaignDefault from "useLaunchAccountLinkingCampaign" /* 20412 */;
+import MainViewTooltipActionSheetsDisabledExperimentDefault from "MainViewTooltipActionSheetsDisabledExperiment" /* 20418 */;
+import useGiftingPromotionAssetsReadyDefault from "useGiftingPromotionAssetsReady" /* 20420 */;
+import useLaunchAccountLinkingCampaignDefault from "useLaunchAccountLinkingCampaign" /* 20423 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GooglePlayPriceChangeStore from "GooglePlayPriceChangeStore" /* 20356 */;
+import GooglePlayPriceChangeStore from "GooglePlayPriceChangeStore" /* 20367 */;
 import PromotionsStore from "PromotionsStore" /* 9829 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 5244 */;
@@ -37,14 +37,14 @@ const MarketingSurfaceType = tmp(9833);
 const usePromotionMarketingSurface = tmp(10618);
 const GiftPromotionReminderExperiment2 = tmp(10697);
 const GiftingBadgesUtils = tmp(10702);
-const CustomTypingIndicatorNewPresetsExperiment = tmp(18070);
-const MobileBottomSheetCopy = tmp(18448);
-const RobloxConnectionCoachmark = tmp(20354);
-const bloonsTDBattlesUpsellExperiment2 = tmp(20393);
-const PremiumTrialOfferActionSheetKillSwitchExperiment2 = tmp(20408);
-const useNitroFileUploadMarketingEligible = tmp(20410);
-const useEclairMarketingEligible = tmp(20411);
-const useHexagonCampaignExpirySheetEligibility = tmp(20413);
+const CustomTypingIndicatorNewPresetsExperiment = tmp(18091);
+const MobileBottomSheetCopy = tmp(18467);
+const RobloxConnectionCoachmark = tmp(20365);
+const bloonsTDBattlesUpsellExperiment2 = tmp(20404);
+const PremiumTrialOfferActionSheetKillSwitchExperiment2 = tmp(20419);
+const useNitroFileUploadMarketingEligible = tmp(20421);
+const useEclairMarketingEligible = tmp(20422);
+const useHexagonCampaignExpirySheetEligibility = tmp(20424);
 let closure_8 = ApplicationAccountLinkingConstants.ApplicationAccountLinkingConstants;
 ({ SubscriptionTrials: c9, PREMIUM_TIER_0_LIKELIHOOD_TRIAL_ID, PREMIUM_TIER_2_HFU_TWO_WEEK_TRIAL_ID, PREMIUM_TIER_2_LIKELIHOOD_TRIAL_ID, PREMIUM_TIER_2_REACTIVATION_TRIAL_ID } = PremiumConstants);
 const UserSettingsTypes = UserSettingsConstants.UserSettingsTypes;
@@ -88,7 +88,7 @@ export function useMainViewTooltipActionSheetMap() {
   let tmp8;
   let tmp9;
   let token;
-  const f124213 = () => {
+  const f124317 = () => {
     const items = [, ];
     ({ shouldShowGooglePlayPriceChange: arr[0], priceChangeRecord: arr[1] } = GooglePlayPriceChangeStore);
     return items;
@@ -114,8 +114,8 @@ export function useMainViewTooltipActionSheetMap() {
   }
   const items2 = [GooglePlayPriceChangeStore];
   const tmpResult21 = get_initialized;
-  [tmp8, tmp9] = tmpResult21.useStateFromStoresArray(items2, f124213);
-  _slicedToArray(tmpResult21.useStateFromStoresArray(items2, f124213), 2);
+  [tmp8, tmp9] = tmpResult21.useStateFromStoresArray(items2, f124317);
+  _slicedToArray(tmpResult21.useStateFromStoresArray(items2, f124317), 2);
   const tmpResult22 = usePremiumDiscountOffer;
   const premiumDiscountOffer = tmpResult22.usePremiumDiscountOffer();
   const tmpResult23 = usePremiumTrialOffer;

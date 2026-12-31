@@ -1,29 +1,29 @@
-// Module ID: 13474
-// Function ID: 13475
+// Module ID: 13577
+// Function ID: 13578
 // Name: CheckpointServersStatsScreen
-// Dependencies: [32, 19, 17, 13205, 6339, 21, 5398, 575, 13448, 13233, 504, 13442, 13443, 13444, 13475, 1114, 3683, 13440, 3715, 10997, 13476, 13438, 13477, 13479, 6874, 2]
+// Dependencies: [32, 19, 17, 13308, 6339, 21, 5398, 575, 13551, 13336, 504, 13545, 13546, 13547, 13578, 1114, 3683, 13543, 3715, 10997, 13579, 13541, 13580, 13582, 6874, 2]
 // Exports: default
 
-// Module 13474 (CheckpointServersStatsScreen)
+// Module 13577 (CheckpointServersStatsScreen)
 import nativeDefault from "native" /* 575 */;
 import _modDef3683 from "module_3683" /* 3683 */;
 import _modDef3715 from "module_3715" /* 3715 */;
 import GuildIconDefault from "GuildIcon" /* 6874 */;
-import CheckpointHeaderButton from "CheckpointHeaderButton" /* 13233 */;
-import CheckpointScreen from "CheckpointScreen" /* 13438 */;
-import CheckpointTextDefault from "CheckpointText" /* 13440 */;
-import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 13442 */;
-import _modDef13443 from "module_13443" /* 13443 */;
-import _modDef13444 from "module_13444" /* 13444 */;
-import useIsCheckpointWide from "useIsCheckpointWide" /* 13448 */;
-import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 13475 */;
-import CheckpointGuildStatsDefault from "CheckpointGuildStats" /* 13476 */;
-import CheckpointRankTagDefault from "CheckpointRankTag" /* 13477 */;
-import CheckpointTruncatedTextDefault from "CheckpointTruncatedText" /* 13479 */;
+import CheckpointHeaderButton from "CheckpointHeaderButton" /* 13336 */;
+import CheckpointScreen from "CheckpointScreen" /* 13541 */;
+import CheckpointTextDefault from "CheckpointText" /* 13543 */;
+import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 13545 */;
+import _modDef13546 from "module_13546" /* 13546 */;
+import _modDef13547 from "module_13547" /* 13547 */;
+import useIsCheckpointWide from "useIsCheckpointWide" /* 13551 */;
+import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 13578 */;
+import CheckpointGuildStatsDefault from "CheckpointGuildStats" /* 13579 */;
+import CheckpointRankTagDefault from "CheckpointRankTag" /* 13580 */;
+import CheckpointTruncatedTextDefault from "CheckpointTruncatedText" /* 13582 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CheckpointStore from "CheckpointStore" /* 13205 */;
+import CheckpointStore from "CheckpointStore" /* 13308 */;
 import CheckpointConstants from "CheckpointConstants" /* 6339 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -292,7 +292,7 @@ export default function CheckpointServersStatsScreen() {
   ({ container: arr2[0], globalContainer: arr2[1] } = tmp);
   obj11 = { style: tmp.header, children: items6 };
   const obj12 = { style: tmp.globalHeading, children: items5 };
-  const obj13 = { animatedUri: _modDef13443, staticUri: _modDef13444, style: tmp.globe };
+  const obj13 = { animatedUri: _modDef13546, staticUri: _modDef13547, style: tmp.globe };
   let tmp7 = CheckpointApngPlayerDefault;
   items5 = [closure_9(tmp7, obj13), ];
   const obj14 = { isStepHeading: true, children: stringResult2.toLocaleUpperCase() };

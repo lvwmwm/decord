@@ -1,9 +1,9 @@
-// Module ID: 12207
-// Function ID: 12208
+// Module ID: 12327
+// Function ID: 12328
 // Name: YouBarConstants
 // Dependencies: [17, 575, 1189, 2]
 
-// Module 12207 (YouBarConstants)
+// Module 12327 (YouBarConstants)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;

@@ -1,15 +1,15 @@
-// Module ID: 17831
-// Function ID: 17832
+// Module ID: 17852
+// Function ID: 17853
 // Name: VideoQuestModalContentCompleted
-// Dependencies: [19, 17, 21, 5398, 575, 17805, 17800, 10046, 17829, 17796, 10628, 9930, 1662, 5937, 9942, 9209, 10056, 15104, 12216, 9111, 9066, 7791, 5925, 5926, 1114, 17821, 17822, 5940, 17789, 7032, 11462, 6275, 6122, 12970, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 17826, 17821, 10046, 17850, 17817, 10628, 9930, 1662, 5937, 9942, 9209, 10056, 15185, 12336, 9111, 9066, 7791, 5925, 5926, 1114, 17842, 17843, 5940, 17810, 7032, 11656, 6275, 6122, 13080, 2]
 
-// Module 17831 (VideoQuestModalContentCompleted)
+// Module 17852 (VideoQuestModalContentCompleted)
 import nativeDefault from "native" /* 575 */;
 import QuestTypes from "QuestTypes" /* 6275 */;
 import showShareActionSheet2 from "showShareActionSheet" /* 9209 */;
 import AssetUtils from "AssetUtils" /* 10046 */;
 import QuestCopyUtils from "QuestCopyUtils" /* 10056 */;
-import QuestProgressIndicator from "QuestProgressIndicator" /* 17805 */;
+import QuestProgressIndicator from "QuestProgressIndicator" /* 17826 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

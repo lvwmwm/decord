@@ -1,10 +1,10 @@
-// Module ID: 19684
-// Function ID: 19685
+// Module ID: 19704
+// Function ID: 19705
 // Name: ConjurePreviewPresenceChip
-// Dependencies: [19, 17, 21, 5398, 575, 19043, 5978, 19042, 16404, 1114, 4499, 5599, 15292, 1189, 5926, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 19062, 5978, 19061, 16427, 1114, 4499, 5599, 15318, 1189, 5926, 2]
 // Exports: default
 
-// Module 19684 (ConjurePreviewPresenceChip)
+// Module 19704 (ConjurePreviewPresenceChip)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;

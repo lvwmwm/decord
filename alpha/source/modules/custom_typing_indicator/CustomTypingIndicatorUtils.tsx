@@ -1,10 +1,10 @@
-// Module ID: 13551
-// Function ID: 13552
+// Module ID: 13651
+// Function ID: 13652
 // Name: CustomTypingIndicatorUtils
 // Dependencies: [5929, 6284, 5349, 8899, 5250, 6263, 1392, 1071, 1395, 1405, 4501, 5344, 5348, 1414, 1114, 1083, 5335, 504, 2]
 // Exports: getCustomTypingIndicatorAnimationLabel, getCustomTypingIndicatorSuggestionMessage, getCustomTypingIndicatorSuggestionPresets, getCustomTypingIndicatorSuggestionWithNameMessage, getRandomCustomTypingIndicatorAnimation, getRandomCustomTypingIndicatorSuggestion, getSurpriseMeEmojiPool, getViewableCustomTypingIndicatorConfig, pickRandomCustomTypingIndicatorEmojis, useCurrentCustomTypingIndicatorConfig, useIsPreviewingOwnTypingIndicator
 
-// Module 13551 (CustomTypingIndicatorUtils)
+// Module 13651 (CustomTypingIndicatorUtils)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;

@@ -1,12 +1,12 @@
-// Module ID: 12742
-// Function ID: 12743
+// Module ID: 12854
+// Function ID: 12855
 // Name: getGroupDMRecipientLimit
-// Dependencies: [1392, 12743, 1071, 12744, 2]
+// Dependencies: [1392, 12855, 1071, 12856, 2]
 // Exports: default
 
-// Module 12742 (getGroupDMRecipientLimit)
-import GroupDMConstants from "GroupDMConstants" /* 12743 */;
-import PremiumPerkGates from "PremiumPerkGates" /* 12744 */;
+// Module 12854 (getGroupDMRecipientLimit)
+import GroupDMConstants from "GroupDMConstants" /* 12855 */;
+import PremiumPerkGates from "PremiumPerkGates" /* 12856 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

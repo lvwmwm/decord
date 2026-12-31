@@ -1,14 +1,14 @@
-// Module ID: 15848
-// Function ID: 15849
+// Module ID: 15875
+// Function ID: 15876
 // Name: MobileOnboardingFrictionExperiment
-// Dependencies: [15847, 1392, 5607, 1456, 15849, 1634, 11, 2]
+// Dependencies: [15874, 1392, 5607, 1456, 15876, 1634, 11, 2]
 
-// Module 15848 (MobileOnboardingFrictionExperiment)
+// Module 15875 (MobileOnboardingFrictionExperiment)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
 import TimeUtils from "TimeUtils" /* 5607 */;
-import MobileOnboardingFrictionShared from "MobileOnboardingFrictionShared" /* 15849 */;
-import ParentalConsentStore from "ParentalConsentStore" /* 15847 */;
+import MobileOnboardingFrictionShared from "MobileOnboardingFrictionShared" /* 15876 */;
+import ParentalConsentStore from "ParentalConsentStore" /* 15874 */;
 import UserStore from "UserStore" /* 1392 */;
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;

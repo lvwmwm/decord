@@ -1,10 +1,10 @@
-// Module ID: 19579
-// Function ID: 19580
+// Module ID: 19598
+// Function ID: 19599
 // Name: PrunePreviewStore
 // Dependencies: [32, 560, 2]
 // Exports: clearAllPrunePreviews, getPrunePreview, getPrunePreviewKey, setPrunePreview, usePrunePreview
 
-// Module 19579 (PrunePreviewStore)
+// Module 19598 (PrunePreviewStore)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;

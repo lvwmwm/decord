@@ -1,23 +1,23 @@
-// Module ID: 19332
-// Function ID: 19333
+// Module ID: 19351
+// Function ID: 19352
 // Name: VoicePanelDockStatusDisplay
-// Dependencies: [32, 19, 17, 8202, 5250, 5591, 19333, 12160, 21, 5926, 5398, 575, 1662, 1114, 3619, 19334, 5952, 5937, 5431, 1715, 19337, 19359, 12135, 504, 2]
+// Dependencies: [32, 19, 17, 8202, 5250, 5591, 19352, 12274, 21, 5926, 5398, 575, 1662, 1114, 3619, 19353, 5952, 5937, 5431, 1715, 19356, 19378, 12250, 504, 2]
 
-// Module 19332 (VoicePanelDockStatusDisplay)
+// Module 19351 (VoicePanelDockStatusDisplay)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import spring_spring from "spring/spring" /* 5937 */;
 import timing_timing from "timing/timing" /* 5952 */;
-import VoicePanelDockStatusViews from "VoicePanelDockStatusViews" /* 19334 */;
+import VoicePanelDockStatusViews from "VoicePanelDockStatusViews" /* 19353 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import CallStore from "CallStore" /* 8202 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import VoiceStateStore from "VoiceStateStore" /* 5591 */;
-import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 19333 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12160 */;
+import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 19352 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12274 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -740,7 +740,7 @@ const memoResult = react.memo(function VoicePanelDockStatusDisplay() {
   let tmp13;
   let tmp14;
   let tmp19;
-  const f120811 = () => {
+  const f120929 = () => {
     let items;
     if ("channel" === obj6.kind) {
       items = [];
@@ -839,8 +839,8 @@ const memoResult = react.memo(function VoicePanelDockStatusDisplay() {
   }
   const tmp15 = first(obj.useState(() => ({ status: obj6, enter: null })), 2);
   first = tmp15[0];
-  [arr7, tmp19] = first(obj.useState(f120811), 2);
-  first(obj.useState(f120811), 2);
+  [arr7, tmp19] = first(obj.useState(f120929), 2);
+  first(obj.useState(f120929), 2);
   const tmp20 = first(obj.useState(() => {
     map = new Map();
     return map;

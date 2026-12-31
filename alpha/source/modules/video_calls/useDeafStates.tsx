@@ -1,10 +1,10 @@
-// Module ID: 15019
-// Function ID: 15020
+// Module ID: 15100
+// Function ID: 15101
 // Name: useDeafStates
 // Dependencies: [502, 2140, 5591, 504, 2]
 // Exports: default, getDeafStates
 
-// Module 15019 (useDeafStates)
+// Module 15100 (useDeafStates)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import VoiceStateStore from "VoiceStateStore" /* 5591 */;

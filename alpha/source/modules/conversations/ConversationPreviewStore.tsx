@@ -1,13 +1,13 @@
-// Module ID: 16221
-// Function ID: 16222
+// Module ID: 16248
+// Function ID: 16249
 // Name: ConversationPreviewStore
-// Dependencies: [12444, 8612, 5972, 1460, 572, 2]
+// Dependencies: [12561, 8612, 5972, 1460, 572, 2]
 
-// Module 16221 (ConversationPreviewStore)
+// Module 16248 (ConversationPreviewStore)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import LRUCacheDefault from "LRUCache" /* 1460 */;
 import ConversationConstants from "ConversationConstants" /* 5972 */;
-import ConversationConsumerStore from "ConversationConsumerStore" /* 12444 */;
+import ConversationConsumerStore from "ConversationConsumerStore" /* 12561 */;
 import ConversationStore from "ConversationStore" /* 8612 */;
 import size from "module_2" /* 2 */;
 

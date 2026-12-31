@@ -1,10 +1,10 @@
-// Module ID: 13759
-// Function ID: 13760
+// Module ID: 13854
+// Function ID: 13855
 // Name: usePollDurationOptions
 // Dependencies: [8631, 1114, 2]
 // Exports: default
 
-// Module 13759 (usePollDurationOptions)
+// Module 13854 (usePollDurationOptions)
 import intl8 from "intl" /* 1114 */;
 import PollsConstants from "PollsConstants" /* 8631 */;
 import size from "module_2" /* 2 */;

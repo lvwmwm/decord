@@ -1,7 +1,7 @@
 // Module ID: 9827
 // Function ID: 9828
 // Name: YouBannerDecorations
-// Dependencies: [19, 17, 2200, 1392, 5245, 1394, 21, 1363, 575, 5398, 9828, 6221, 7934, 5234, 1114, 504, 8998, 9072, 9894, 9895, 9922, 9923, 9926, 9927, 6275, 15111, 15119, 15191, 15193, 8916, 10947, 15121, 5953, 2]
+// Dependencies: [19, 17, 2200, 1392, 5245, 1394, 21, 1363, 575, 5398, 9828, 6221, 7934, 5234, 1114, 504, 8998, 9072, 9894, 9895, 9922, 9923, 9926, 9927, 6275, 15192, 15196, 15217, 15219, 8916, 10947, 15198, 5953, 2]
 // Exports: getFloatingNavBottomMargin, useHasSettingsBadge
 
 // Module 9827 (YouBannerDecorations)
@@ -167,28 +167,28 @@ const memoResult = react.memo(function YouBannerDecorations(navigateToSettings) 
     obj.openQuestHome(obj2);
   }, items3);
   if ("you_screen" === placement) {
-    tmp25 = closure_10(tmp5(15111), {}, "conjure");
+    tmp25 = closure_10(tmp5(15192), {}, "conjure");
   }
   const items4 = [tmp25, , , , ];
   let tmp27 = null;
   if (isEligibleForQuests) {
-    let obj2 = { IconComponent: tmp2(15191).QuestsIcon, accessibilityLabel: intl.string(tmp2(1114).t.JALI2K), onPress: callback2, showRedDot: showBadge };
-    const tmp5Result = tmp5(15119);
+    let obj2 = { IconComponent: tmp2(15217).QuestsIcon, accessibilityLabel: intl.string(tmp2(1114).t.JALI2K), onPress: callback2, showRedDot: showBadge };
+    const tmp5Result = tmp5(15196);
     intl = tmp2(1114).intl;
     tmp27 = closure_10(tmp5Result, obj2, "quests");
   }
   items4[1] = tmp27;
-  items4[2] = closure_10(tmp5(15193), { shopButtonRef, navigateToShop }, "shop");
+  items4[2] = closure_10(tmp5(15219), { shopButtonRef, navigateToShop }, "shop");
   const obj3 = { IconComponent: navigateToSettings(8916).NitroWheelIcon, accessibilityLabel: intl2.string(navigateToSettings(1114).t.Ipxkog), label: intl3.string(navigateToSettings(1114).t.Ipxkog), onPress: callback1 };
-  const tmp5Result4 = tmp5(15119);
+  const tmp5Result4 = tmp5(15196);
   intl2 = tmp2(1114).intl;
   intl3 = tmp2(1114).intl;
   items4[3] = closure_10(tmp5Result4, obj3, "nitro");
   const obj4 = { ref: settingsButtonRef, IconComponent: navigateToSettings(10947).SettingsIcon, accessibilityLabel: intl4.string(navigateToSettings(1114).t["3D5yo/"]), onPress: callback, showRedDot: tmp12, testID: "you_tab_settings_button" };
-  const tmp5Result5 = tmp5(15119);
+  const tmp5Result5 = tmp5(15196);
   intl4 = tmp2(1114).intl;
   items4[4] = closure_10(tmp5Result5, obj4, "settings");
-  const obj5 = { style: tmp11.buttonsFloating, pointerEvents: "box-none", children: closure_10(navigateToSettings(15121).YouScreenNavIconMeasurer, { children: found }, tmp) };
+  const obj5 = { style: tmp11.buttonsFloating, pointerEvents: "box-none", children: closure_10(navigateToSettings(15198).YouScreenNavIconMeasurer, { children: found }, tmp) };
   found = items4.filter((item) => null != item);
   const obj6 = { style: tmp11.containerFloatingWrap, pointerEvents: "box-none", children: items5 };
   const obj7 = { style: tmp11.containerFloatingGradient, pointerEvents: "none" };

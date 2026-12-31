@@ -1,15 +1,15 @@
-// Module ID: 12740
-// Function ID: 12741
+// Module ID: 12852
+// Function ID: 12853
 // Name: openGroupDMAddMembers
-// Dependencies: [5250, 1392, 12741, 12742, 12746, 12747, 6116, 5543, 2]
+// Dependencies: [5250, 1392, 12853, 12854, 12858, 12859, 6116, 5543, 2]
 // Exports: default, showGroupDMAddMembersRoadblock
 
-// Module 12740 (openGroupDMAddMembers)
+// Module 12852 (openGroupDMAddMembers)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
-import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12741 */;
-import getGroupDMRecipientLimitDefault from "getGroupDMRecipientLimit" /* 12742 */;
-import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12747 */;
+import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12853 */;
+import getGroupDMRecipientLimitDefault from "getGroupDMRecipientLimit" /* 12854 */;
+import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12859 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
@@ -36,7 +36,7 @@ function getGroupDMAddMembersAction(id, CHANNEL_TEXT_AREA) {
       }
       const obj = { memberCount: num + 1, recipientLimit: getGroupDMRecipientLimitDefault(), audience: getGroupDMNitroAudience(premiumType, flag), showUpsell: tmp5Result.getConfig(obj2).enabled };
       premiumType = undefined;
-      getGroupDMNitroAudience = tmp2(12741).getGroupDMNitroAudience;
+      getGroupDMNitroAudience = tmp2(12853).getGroupDMNitroAudience;
       GroupDMNitroUpsellModel;
       const tmp5 = importDefault;
       if (currentUser != null) {
@@ -50,7 +50,7 @@ function getGroupDMAddMembersAction(id, CHANNEL_TEXT_AREA) {
         flag = false;
       }
       obj2 = { location: CHANNEL_TEXT_AREA };
-      tmp5Result = tmp5(12746);
+      tmp5Result = tmp5(12858);
       return getGroupDMAddMembersEntryAction(obj);
     }
   }

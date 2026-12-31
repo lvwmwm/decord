@@ -1,9 +1,9 @@
-// Module ID: 21528
-// Function ID: 21529
+// Module ID: 21535
+// Function ID: 21536
 // Name: CapGuildConstants
 // Dependencies: [2]
 
-// Module 21528 (CapGuildConstants)
+// Module 21535 (CapGuildConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/cap/entrypoints/CapGuildConstants.tsx");

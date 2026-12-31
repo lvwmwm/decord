@@ -1,20 +1,20 @@
-// Module ID: 19983
-// Function ID: 19984
+// Module ID: 19995
+// Function ID: 19996
 // Name: ConjureAppChannelBottomBar
-// Dependencies: [19, 17, 1071, 21, 575, 1383, 5398, 1510, 7907, 14398, 7908, 11048, 6023, 13708, 1114, 4499, 9307, 15256, 14846, 15289, 9308, 14369, 7055, 7107, 8011, 7032, 5926, 10249, 13518, 6962, 1189, 9296, 2]
+// Dependencies: [19, 17, 1071, 21, 575, 1383, 5398, 1510, 7907, 14481, 7908, 11050, 6023, 13803, 1114, 4499, 9307, 15282, 14927, 15315, 9308, 14452, 7055, 7107, 8011, 7032, 5926, 10249, 11372, 6962, 1189, 9296, 2]
 // Exports: default, getBottomBarDefaultHeight
 
-// Module 19983 (ConjureAppChannelBottomBar)
+// Module 19995 (ConjureAppChannelBottomBar)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Pressables from "Pressables" /* 7032 */;
 import openChannelSecondaryViewChatDefault from "openChannelSecondaryViewChat" /* 9308 */;
-import ArrowsUpDownIcon from "ArrowsUpDownIcon" /* 13708 */;
-import closeAndExitAppChannelDefault from "closeAndExitAppChannel" /* 14369 */;
-import conjureHeaderOverlayBridge from "conjureHeaderOverlayBridge" /* 14846 */;
-import openConjureAppChannelSheetDefault from "openConjureAppChannelSheet" /* 15289 */;
+import ArrowsUpDownIcon from "ArrowsUpDownIcon" /* 13803 */;
+import closeAndExitAppChannelDefault from "closeAndExitAppChannel" /* 14452 */;
+import conjureHeaderOverlayBridge from "conjureHeaderOverlayBridge" /* 14927 */;
+import openConjureAppChannelSheetDefault from "openConjureAppChannelSheet" /* 15315 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;

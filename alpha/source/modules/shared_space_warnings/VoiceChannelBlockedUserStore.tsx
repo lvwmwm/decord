@@ -1,12 +1,12 @@
-// Module ID: 16291
-// Function ID: 16292
+// Module ID: 16318
+// Function ID: 16319
 // Name: VoiceChannelBlockedUserStore
-// Dependencies: [5340, 5591, 16292, 504, 572, 2]
+// Dependencies: [5340, 5591, 16319, 504, 572, 2]
 
-// Module 16291 (VoiceChannelBlockedUserStore)
+// Module 16318 (VoiceChannelBlockedUserStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import handleBlockedOrIgnoredUserVoiceChannelJoinDefault from "handleBlockedOrIgnoredUserVoiceChannelJoin" /* 16292 */;
+import handleBlockedOrIgnoredUserVoiceChannelJoinDefault from "handleBlockedOrIgnoredUserVoiceChannelJoin" /* 16319 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import size from "module_2" /* 2 */;

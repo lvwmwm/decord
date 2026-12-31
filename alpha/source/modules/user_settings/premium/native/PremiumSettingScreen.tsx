@@ -1,10 +1,10 @@
-// Module ID: 17623
-// Function ID: 17624
+// Module ID: 17644
+// Function ID: 17645
 // Name: PremiumSettingScreen
 // Dependencies: [19, 21, 7530, 1509, 7527, 10452, 2]
 // Exports: default
 
-// Module 17623 (PremiumSettingScreen)
+// Module 17644 (PremiumSettingScreen)
 import Fragment from "Fragment" /* 21 */;
 import useNavigation from "useNavigation" /* 1509 */;
 import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7527 */;

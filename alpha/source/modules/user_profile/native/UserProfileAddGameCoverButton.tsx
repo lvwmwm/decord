@@ -1,14 +1,14 @@
-// Module ID: 15582
-// Function ID: 15583
+// Module ID: 15608
+// Function ID: 15609
 // Name: UserProfileAddGameCoverButton
-// Dependencies: [19, 21, 5398, 15533, 575, 7032, 15537, 1114, 10271, 2]
+// Dependencies: [19, 21, 5398, 15559, 575, 7032, 15563, 1114, 10271, 2]
 // Exports: default
 
-// Module 15582 (UserProfileAddGameCoverButton)
+// Module 15608 (UserProfileAddGameCoverButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15533 */;
-import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 15537 */;
+import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15559 */;
+import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 15563 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

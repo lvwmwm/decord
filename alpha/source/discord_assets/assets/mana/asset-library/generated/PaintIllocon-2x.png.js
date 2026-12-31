@@ -1,8 +1,8 @@
-// Module ID: 14272
-// Function ID: 14273
+// Module ID: 14355
+// Function ID: 14356
 // Dependencies: [2]
 
-// Module 14272
+// Module 14355
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/PaintIllocon-2x.png.js");

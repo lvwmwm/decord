@@ -1,10 +1,10 @@
-// Module ID: 14751
-// Function ID: 14752
+// Module ID: 14832
+// Function ID: 14833
 // Name: UserSettingsGiftingBadgeProgress
-// Dependencies: [32, 19, 17, 9095, 21, 5398, 575, 7835, 7862, 504, 8980, 5926, 1114, 3031, 10702, 10703, 5940, 13182, 10676, 14467, 13518, 2]
+// Dependencies: [32, 19, 17, 9095, 21, 5398, 575, 7835, 7862, 504, 8980, 5926, 1114, 3031, 10702, 10703, 5940, 13285, 10676, 11513, 11372, 2]
 // Exports: default
 
-// Module 14751 (UserSettingsGiftingBadgeProgress)
+// Module 14832 (UserSettingsGiftingBadgeProgress)
 import nativeDefault from "native" /* 575 */;
 import _modDef3031 from "module_3031" /* 3031 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
@@ -305,7 +305,7 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     };
     const Button = tmp7(5940).Button;
     obj19 = { size: "sm", color: nativeDefault.unsafe_rawColors.WHITE };
-    GiftIcon = tmp7(13182).GiftIcon;
+    GiftIcon = tmp7(13285).GiftIcon;
     intl4 = tmp7(1114).intl;
     items5[1] = closure_9(Button, obj18);
     const obj20 = { style: tmp.divider };
@@ -323,9 +323,9 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     items6 = [closure_9(Text2, obj22), ];
     const tmp20 = closure_5;
     if (tmp11Result) {
-      ChevronSmallDownIcon = tmp7(14467).ChevronSmallUpIcon;
+      ChevronSmallDownIcon = tmp7(11513).ChevronSmallUpIcon;
     } else {
-      ChevronSmallDownIcon = tmp7(13518).ChevronSmallDownIcon;
+      ChevronSmallDownIcon = tmp7(11372).ChevronSmallDownIcon;
     }
     const obj23 = { color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT };
     items6[1] = closure_9(ChevronSmallDownIcon, obj23);

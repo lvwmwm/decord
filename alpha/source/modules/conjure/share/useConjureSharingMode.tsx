@@ -1,10 +1,10 @@
-// Module ID: 11084
-// Function ID: 11085
+// Module ID: 11086
+// Function ID: 11087
 // Name: useConjureSharingMode
-// Dependencies: [5, 32, 19, 5552, 1114, 4499, 504, 11081, 11082, 7989, 5553, 2]
+// Dependencies: [5, 32, 19, 5552, 1114, 4499, 504, 11083, 11084, 7989, 5553, 2]
 // Exports: default
 
-// Module 11084 (useConjureSharingMode)
+// Module 11086 (useConjureSharingMode)
 import intl7 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5552 */;

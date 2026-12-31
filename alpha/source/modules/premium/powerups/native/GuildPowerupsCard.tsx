@@ -1,10 +1,10 @@
-// Module ID: 14103
-// Function ID: 14104
+// Module ID: 14190
+// Function ID: 14191
 // Name: GuildPowerupsCard
 // Dependencies: [19, 17, 21, 5398, 671, 575, 7025, 2]
 // Exports: default
 
-// Module 14103 (GuildPowerupsCard)
+// Module 14190 (GuildPowerupsCard)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

@@ -1,10 +1,10 @@
-// Module ID: 17265
-// Function ID: 17266
+// Module ID: 17286
+// Function ID: 17287
 // Name: UserProfileDisplayNameStylesEditButton
-// Dependencies: [32, 19, 17, 1071, 5245, 21, 5398, 575, 1509, 9915, 5234, 8907, 6713, 10671, 1403, 17266, 1259, 1114, 17180, 1189, 8917, 10668, 3491, 17269, 17204, 17271, 2]
+// Dependencies: [32, 19, 17, 1071, 5245, 21, 5398, 575, 1509, 9915, 5234, 8907, 6713, 10671, 1403, 17287, 1259, 1114, 17201, 1189, 8917, 10668, 3491, 17290, 17225, 17292, 2]
 // Exports: default
 
-// Module 17265 (UserProfileDisplayNameStylesEditButton)
+// Module 17286 (UserProfileDisplayNameStylesEditButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,8 +15,8 @@ import _modDef3491 from "module_3491" /* 3491 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8917 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10668 */;
-import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 17180 */;
-import DisplayNameStylesColorSwatchDefault from "DisplayNameStylesColorSwatch" /* 17269 */;
+import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 17201 */;
+import DisplayNameStylesColorSwatchDefault from "DisplayNameStylesColorSwatch" /* 17290 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;

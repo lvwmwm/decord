@@ -1,10 +1,10 @@
-// Module ID: 20353
-// Function ID: 20354
+// Module ID: 20364
+// Function ID: 20365
 // Name: GiftingPromotionCoachmark
-// Dependencies: [19, 17, 5399, 9829, 1071, 5245, 21, 5398, 575, 504, 10707, 10697, 10708, 6067, 5835, 7835, 7862, 10676, 14525, 6114, 7819, 6122, 10710, 5926, 5940, 13182, 1114, 2]
+// Dependencies: [19, 17, 5399, 9829, 1071, 5245, 21, 5398, 575, 504, 10707, 10697, 10708, 6067, 5835, 7835, 7862, 10676, 14606, 6114, 7819, 6122, 10710, 5926, 5940, 13285, 1114, 2]
 // Exports: default
 
-// Module 20353 (GiftingPromotionCoachmark)
+// Module 20364 (GiftingPromotionCoachmark)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
@@ -133,8 +133,8 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
     obj2.openGiftModal(obj3);
   }, items3);
   let helpArticle;
-  const getHelpArticleLinkProps = tmp2(14525).getHelpArticleLinkProps;
-  tmp2(14525);
+  const getHelpArticleLinkProps = tmp2(14606).getHelpArticleLinkProps;
+  tmp2(14606);
   if (null != coachmarkComponent) {
     if ("helpArticle" in coachmarkComponent) {
       helpArticle = coachmarkComponent.helpArticle;
@@ -191,7 +191,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
     const obj12 = { grow: true, icon: closure_11(GiftIcon, obj13), text: intl.string(tmp2(1114).t.Ve9Ge6), onPress: callback };
     const Button = tmp2(5940).Button;
     obj13 = { size: "sm", color: nativeDefault.colors.WHITE };
-    GiftIcon = tmp2(13182).GiftIcon;
+    GiftIcon = tmp2(13285).GiftIcon;
     intl = tmp2(1114).intl;
     items4[3] = closure_11(Button, obj12);
     tmp26Result2 = tmp26(BottomSheet, obj2);

@@ -1,12 +1,12 @@
-// Module ID: 17863
-// Function ID: 17864
+// Module ID: 17884
+// Function ID: 17885
 // Name: useQuestDockAnimatedBorderRadius
-// Dependencies: [19, 1662, 12218, 2]
+// Dependencies: [19, 1662, 12337, 2]
 // Exports: default
 
-// Module 17863 (useQuestDockAnimatedBorderRadius)
+// Module 17884 (useQuestDockAnimatedBorderRadius)
 import _mod1662 from "module_1662" /* 1662 */;
-import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 12218 */;
+import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 12337 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

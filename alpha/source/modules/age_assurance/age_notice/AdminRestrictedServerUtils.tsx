@@ -1,10 +1,10 @@
-// Module ID: 12130
-// Function ID: 12131
+// Module ID: 12245
+// Function ID: 12246
 // Name: AdminRestrictedServerUtils
 // Dependencies: [5268, 5330, 6072, 1071, 8207, 6063, 6095, 504, 6094, 1114, 3751, 6073, 8514, 2]
 // Exports: useAdminRestrictedServerGate, useIsAgeRestrictedServerSettingVisible, useRestrictedServerSettingNotice
 
-// Module 12130 (AdminRestrictedServerUtils)
+// Module 12245 (AdminRestrictedServerUtils)
 import Constants from "Constants" /* 1071 */;
 import _modDef3751 from "module_3751" /* 3751 */;
 import GuildRecord from "GuildRecord" /* 5268 */;

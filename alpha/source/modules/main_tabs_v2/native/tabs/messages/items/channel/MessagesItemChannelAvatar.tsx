@@ -1,9 +1,9 @@
-// Module ID: 18858
-// Function ID: 18859
+// Module ID: 18877
+// Function ID: 18878
 // Name: MessagesItemChannelAvatar
-// Dependencies: [19, 5399, 502, 5787, 13049, 1392, 5963, 21, 5398, 575, 1189, 504, 10255, 2]
+// Dependencies: [19, 5399, 502, 5787, 13154, 1392, 5963, 21, 5398, 575, 1189, 504, 10255, 2]
 
-// Module 18858 (MessagesItemChannelAvatar)
+// Module 18877 (MessagesItemChannelAvatar)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5963 */;
@@ -12,7 +12,7 @@ import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import PresenceStore from "PresenceStore" /* 5787 */;
-import TypingStore from "TypingStore" /* 13049 */;
+import TypingStore from "TypingStore" /* 13154 */;
 import UserStore from "UserStore" /* 1392 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

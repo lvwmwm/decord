@@ -1,18 +1,19 @@
-// Module ID: 12931
-// Function ID: 12932
+// Module ID: 13043
+// Function ID: 13044
 // Name: ConjureAppProfileSheet
-// Dependencies: [19, 17, 5302, 21, 5398, 575, 5835, 12930, 12932, 12459, 12933, 6868, 5925, 6986, 5926, 1114, 4499, 12934, 7877, 12927, 12938, 12939, 12955, 12956, 2]
+// Dependencies: [19, 17, 5302, 21, 5398, 575, 5835, 13042, 13044, 12576, 13045, 6868, 5925, 6986, 5926, 1114, 4499, 13046, 7877, 13039, 11484, 13050, 11355, 13066, 11548, 2]
 // Exports: default
 
-// Module 12931 (ConjureAppProfileSheet)
+// Module 13043 (ConjureAppProfileSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12459 */;
-import useConjureSharedProjectFrameDefault from "useConjureSharedProjectFrame" /* 12927 */;
-import openConjureAppProfileSheet from "openConjureAppProfileSheet" /* 12930 */;
-import ConjureAppProfileDefault from "ConjureAppProfile" /* 12934 */;
-import ConjureAppProfileActionsDefault from "ConjureAppProfileActions" /* 12956 */;
+import ConjureAppProfileCreatorDefault from "ConjureAppProfileCreator" /* 11355 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12576 */;
+import useConjureSharedProjectFrameDefault from "useConjureSharedProjectFrame" /* 13039 */;
+import openConjureAppProfileSheet from "openConjureAppProfileSheet" /* 13042 */;
+import ConjureAppProfileDefault from "ConjureAppProfile" /* 13046 */;
+import ConjureAppProfileActionsDefault from "ConjureAppProfileActions" /* 13066 */;
 import react from "react" /* 19 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import Fragment from "Fragment" /* 21 */;
@@ -44,9 +45,10 @@ function ReadyProfileSheetContent(arg0) {
   let ref;
   let shared;
   let ticket;
-  let tmp14Result;
-  let tmp17Result;
-  let tmp17Result2;
+  let tmp15Result;
+  let tmp18Result;
+  let tmp18Result2;
+  let tmp6Result;
   ({ shared, guildId, channelId } = arg0);
   _require = undefined;
   importDefault = undefined;
@@ -80,34 +82,36 @@ function ReadyProfileSheetContent(arg0) {
   }, items);
   if (null != tmp5) {
     const obj2 = { style: tmp.state, children: closure_6(require("ActivityIndicator/ActivityIndicator").ActivityIndicator, {}) };
-    tmp14Result = closure_6(View, obj2);
+    tmp15Result = closure_6(View, obj2);
   } else {
     const obj3 = { accessibilityViewIsModal: true, onAccessibilityEscape: hideSheet, children: items1 };
     const obj4 = { shared, guildId, channelId, ticket, onClose: hideSheet };
-    items1 = [closure_6(tmp3(12939), obj4), ];
-    const obj5 = { application: shared.application, coverURL: null, onCoverError, onClose: hideSheet, types: [], hasFullDescription: true, originalCreator: tmp17Result, actions: closure_7(Stack, obj7), footer: tmp17Result2 };
-    tmp17Result = null;
-    const tmp15 = View;
+    items1 = [closure_6(tmp3(13050), obj4), ];
+    const obj5 = { application: shared.application, coverURL: null, onCoverError, onClose: hideSheet, types: [], hasFullDescription: true, originalCreator: tmp18Result, actions: closure_7(Stack, obj7), footer: tmp18Result2 };
+    tmp18Result = null;
+    const tmp16 = View;
     const tmp3Result = ConjureAppProfileDefault;
     if (null != originalCreator) {
       const obj6 = { originalCreator, guildId, onClose: hideSheet };
-      tmp17Result = tmp17(tmp6(12955).ConjureAppOriginalCreator, obj6);
+      tmp18Result = tmp18(tmp6(11355).ConjureAppOriginalCreator, obj6);
     }
     obj7 = { spacing: nativeDefault.space.PX_16, children: items2 };
     Stack = tmp6(5925).Stack;
     const obj8 = { shared };
-    items2 = [closure_6(tmp6(12939).ConjureShareIncludes, obj8), ];
+    items2 = [closure_6(tmp6(13050).ConjureShareIncludes, obj8), ];
     const obj9 = { remixProject: null, editProject: null, guildId, linkRemix, onClose: hideSheet };
     items2[1] = closure_6(ConjureAppProfileActionsDefault, obj9);
-    tmp17Result2 = null;
+    tmp18Result2 = null;
     if (null != creator) {
-      const obj10 = { creator, isCopy: null != originalCreator, guildId, onClose: hideSheet };
-      tmp17Result2 = tmp17(tmp3(12955), obj10);
+      const obj10 = { creator, guildId, surface: tmp6Result.getConjureContextualComposerSurfaceForProject(shared.project, guildId), onClose: hideSheet };
+      const tmp3Result2 = ConjureAppProfileCreatorDefault;
+      tmp6Result = require("conjureContextualComposerSurface");
+      tmp18Result2 = tmp18(tmp3Result2, obj10);
     }
     items1[1] = closure_6(tmp3Result, obj5);
-    tmp14Result = tmp14(tmp15, obj3);
+    tmp15Result = tmp15(tmp16, obj3);
   }
-  return tmp14Result;
+  return tmp15Result;
 }
 const View = react_native.View;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);

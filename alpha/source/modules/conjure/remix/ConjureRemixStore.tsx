@@ -38,8 +38,8 @@ class ConjureRemixStore extends Store {
   isSetupCompleted(arg0) {
     return set1.has(arg0);
   }
-  getSourceLive(projectId) {
-    return map3.get(projectId);
+  getSourceLive(arg0) {
+    return map3.get(arg0);
   }
   isStarting(arg0) {
     return set.has(arg0);

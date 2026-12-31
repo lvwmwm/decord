@@ -1,18 +1,18 @@
-// Module ID: 11340
-// Function ID: 11341
+// Module ID: 11343
+// Function ID: 11344
 // Name: conjureCopyPlan
-// Dependencies: [8052, 1114, 4499, 11341, 11022, 11071, 11342, 11343, 2]
-// Exports: conjureCopyAutoPublishes, conjureCopyChangesMaxLength, conjureCopyConversionMessage, conjureCopyKeepsUpdates, conjureCopySubmitLabel, sendConjureCopyFirstMessage
+// Dependencies: [8052, 1114, 4499, 11344, 11022, 11073, 11342, 11345, 2]
+// Exports: conjureCopyAutoPublishes, conjureCopyChangesMaxLength, conjureCopyConversionMessage, conjureCopyKeepsUpdates, sendConjureCopyFirstMessage
 
-// Module 11340 (conjureCopyPlan)
+// Module 11343 (conjureCopyPlan)
 import intl3 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 8052 */;
 import ConjureRemix from "ConjureRemix" /* 11022 */;
-import useIsConjureProjectLive from "useIsConjureProjectLive" /* 11071 */;
-import conjureUserMessageLimit from "conjureUserMessageLimit" /* 11341 */;
+import useIsConjureProjectLive from "useIsConjureProjectLive" /* 11073 */;
 import conjureMoveSettling from "conjureMoveSettling" /* 11342 */;
-import startConjureScopeMigration from "startConjureScopeMigration" /* 11343 */;
+import conjureUserMessageLimit from "conjureUserMessageLimit" /* 11344 */;
+import startConjureScopeMigration from "startConjureScopeMigration" /* 11345 */;
 import size from "module_2" /* 2 */;
 
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;
@@ -49,9 +49,9 @@ export function conjureCopyConversionMessage(arg0, arg1) {
   }
   return combined;
 }
-export function conjureCopyChangesMaxLength() {
-  let str = arg0;
-  if (arg0 === undefined) {
+export function conjureCopyChangesMaxLength(name) {
+  let str = name;
+  if (name === undefined) {
     str = "";
   }
   let str2 = str;
@@ -104,7 +104,7 @@ export function conjureCopyKeepsUpdates(c0, c1, c4, c3) {
   }
   return tmp;
 }
-export function conjureCopyAutoPublishes(c0, c1, c4, c3, arg4) {
+export function conjureCopyAutoPublishes(c0, c1, c4, c3) {
   let str = c3;
   if (c3 === undefined) {
     str = "";
@@ -127,41 +127,6 @@ export function conjureCopyAutoPublishes(c0, c1, c4, c3, arg4) {
     tmp7 = null == c1 || isConjureProjectLiveResult;
   }
   return tmp7;
-}
-export function conjureCopySubmitLabel(hasChanges) {
-  let autoPublishes;
-  let changesType;
-  let keepsUpdates;
-  let serverId;
-  let stringResult;
-  let flag = hasChanges.hasChanges;
-  ({ autoPublishes, keepsUpdates, serverId, changesType } = hasChanges);
-  if (flag === undefined) {
-    flag = false;
-  }
-  const intl = intl3.intl;
-  const string = intl.string;
-  if (autoPublishes) {
-    let HC4Z7C;
-    if (null != serverId) {
-      HC4Z7C = _modDef4499.eayJhs;
-    } else {
-      HC4Z7C = _modDef4499.HC4Z7C;
-    }
-    stringResult = string(HC4Z7C);
-  } else if (keepsUpdates) {
-    stringResult = string(_modDef4499.XWgAfc);
-  } else {
-    if (changesType) {
-      let v9GD0lR;
-      if (!flag) {
-        v9GD0lR = _modDef4499["9GD0lR"];
-      }
-      stringResult = string(v9GD0lR);
-    }
-    v9GD0lR = _modDef4499["xMU5+Y"];
-  }
-  return stringResult;
 }
 export function sendConjureCopyFirstMessage(c0, projectId, c1, c3) {
   let str = c3;

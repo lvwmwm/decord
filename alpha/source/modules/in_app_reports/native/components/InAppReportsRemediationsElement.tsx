@@ -1,10 +1,10 @@
-// Module ID: 15627
-// Function ID: 15628
+// Module ID: 15654
+// Function ID: 15655
 // Name: InAppReportsRemediationsElement
 // Dependencies: [19, 17, 21, 5398, 575, 7114, 1114, 2]
 // Exports: default
 
-// Module 15627 (InAppReportsRemediationsElement)
+// Module 15654 (InAppReportsRemediationsElement)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

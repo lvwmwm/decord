@@ -1,10 +1,10 @@
-// Module ID: 20031
-// Function ID: 20032
+// Module ID: 20043
+// Function ID: 20044
 // Name: getLayoutStyles
 // Dependencies: [575, 1189, 6874, 7845, 2]
 // Exports: default
 
-// Module 20031 (getLayoutStyles)
+// Module 20043 (getLayoutStyles)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import GuildIcon from "GuildIcon" /* 6874 */;

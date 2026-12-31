@@ -1,12 +1,12 @@
-// Module ID: 15105
-// Function ID: 15106
+// Module ID: 15186
+// Function ID: 15187
 // Name: OrbsRewardBackground
-// Dependencies: [32, 19, 5399, 2127, 21, 504, 1091, 6122, 15106, 9142, 15107, 2]
+// Dependencies: [32, 19, 5399, 2127, 21, 504, 1091, 6122, 15187, 9142, 15188, 2]
 // Exports: OrbsRewardBackground
 
-// Module 15105 (OrbsRewardBackground)
+// Module 15186 (OrbsRewardBackground)
 import FastImageDefault from "FastImage" /* 6122 */;
-import _modDef15106 from "module_15106" /* 15106 */;
+import _modDef15187 from "module_15187" /* 15187 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -19,7 +19,7 @@ let dependencyMap, importDefault;
 let metroImportAll;
 let metroImportDefault;
 let tmp15;
-const _modDef15107 = tmp15(15107);
+const _modDef15188 = tmp15(15188);
 let _slicedToArray = _slicedToArray_mod;
 let react = react_mod;
 let Fragment = Fragment_mod;
@@ -72,7 +72,7 @@ export function OrbsRewardBackground(arg0) {
   }, items2);
   const Fragment = obj3.Fragment;
   const obj4 = { source: obj5, style, resizeMode: "cover", onLoad: callback };
-  obj5 = { uri: _modDef15106 };
+  obj5 = { uri: _modDef15187 };
   const tmp16 = FastImageDefault;
   const children = [closure_7(tmp16, obj4), ];
   let tmp14Result = !stateFromStores && stateFromStores1 === ACTIVE;
@@ -80,7 +80,7 @@ export function OrbsRewardBackground(arg0) {
   const tmp14 = closure_7;
   if (tmp14Result) {
     const obj6 = { source: obj7, style, resizeMode: "cover", onLoad: callback1, disableFocus: true, playInBackground: true, preventsDisplaySleepDuringVideoPlayback: false };
-    obj7 = { uri: _modDef15107 };
+    obj7 = { uri: _modDef15188 };
     const VideoComponent = tmp(9142).VideoComponent;
     tmp14Result = tmp14(VideoComponent, obj6);
   }

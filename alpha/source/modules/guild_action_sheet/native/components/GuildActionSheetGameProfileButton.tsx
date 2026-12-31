@@ -1,17 +1,17 @@
-// Module ID: 16052
-// Function ID: 16053
+// Module ID: 16079
+// Function ID: 16080
 // Name: GuildActionSheetGameProfileButton
-// Dependencies: [19, 21, 9599, 9608, 16050, 16051, 8273, 1114, 8099, 5835, 16053, 16027, 2]
+// Dependencies: [19, 21, 9599, 9608, 16077, 16078, 8273, 1114, 8099, 5835, 16080, 16054, 2]
 // Exports: default
 
-// Module 16052 (GuildActionSheetGameProfileButton)
+// Module 16079 (GuildActionSheetGameProfileButton)
 import Fragment from "Fragment" /* 21 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9599 */;
-import GuildActionSheetUtils from "GuildActionSheetUtils" /* 16027 */;
-import GuildActionSheetAnalyticsUtils from "GuildActionSheetAnalyticsUtils" /* 16050 */;
-import GuildActionSheetTypes from "GuildActionSheetTypes" /* 16051 */;
-import GameProfilesServerPreviewExperiment from "GameProfilesServerPreviewExperiment" /* 16053 */;
+import GuildActionSheetUtils from "GuildActionSheetUtils" /* 16054 */;
+import GuildActionSheetAnalyticsUtils from "GuildActionSheetAnalyticsUtils" /* 16077 */;
+import GuildActionSheetTypes from "GuildActionSheetTypes" /* 16078 */;
+import GameProfilesServerPreviewExperiment from "GameProfilesServerPreviewExperiment" /* 16080 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

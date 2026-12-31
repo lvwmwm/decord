@@ -1,10 +1,10 @@
-// Module ID: 12482
-// Function ID: 12483
+// Module ID: 12598
+// Function ID: 12599
 // Name: handleMessagesTapImage
-// Dependencies: [5340, 1392, 9112, 12480, 12483, 9109, 6114, 6347, 6023, 6921, 12484, 12485, 9103, 2]
+// Dependencies: [5340, 1392, 9112, 12596, 12599, 9109, 6114, 6347, 6023, 6921, 12600, 12601, 9103, 2]
 // Exports: handleMessagesTapImage
 
-// Module 12482 (handleMessagesTapImage)
+// Module 12598 (handleMessagesTapImage)
 import LinkingDefault from "Linking" /* 6114 */;
 import MediaSourceUtil from "MediaSourceUtil" /* 9109 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -124,9 +124,9 @@ export function handleMessagesTapImage(tapImageData) {
           noCarousel = flattenSourceResult.noCarousel;
         }
         if (true !== noCarousel) {
-          const tmp19Result8 = tmp19(12484);
+          const tmp19Result8 = tmp19(12600);
           if (tmp19Result8.getIsMediaViewerChannelMediaEnabled("handleMessagesTapImage")) {
-            const tmp19Result9 = tmp19(12485);
+            const tmp19Result9 = tmp19(12601);
             const result1 = tmp19Result9.openChannelMediaModal(obj4, message, messageChannel);
           }
         }

@@ -1,15 +1,15 @@
-// Module ID: 12674
-// Function ID: 12675
+// Module ID: 12790
+// Function ID: 12791
 // Name: EditAttachmentActionSheet
-// Dependencies: [5, 32, 19, 6334, 5403, 1071, 11973, 21, 8909, 9110, 1410, 1114, 5407, 6229, 7877, 7818, 5925, 575, 5926, 7621, 7022, 5940, 2]
+// Dependencies: [5, 32, 19, 6334, 5403, 1071, 11459, 21, 8909, 9110, 1410, 1114, 5407, 6229, 7877, 7818, 5925, 575, 5926, 7621, 7022, 5940, 2]
 // Exports: default
 
-// Module 12674 (EditAttachmentActionSheet)
+// Module 12790 (EditAttachmentActionSheet)
 import Constants from "Constants" /* 1071 */;
 import MessageConstants from "MessageConstants" /* 5403 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import react2 from "react" /* 8909 */;
-import AttachmentConstants from "AttachmentConstants" /* 11973 */;
+import AttachmentConstants from "AttachmentConstants" /* 11459 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

@@ -1,10 +1,10 @@
-// Module ID: 12382
-// Function ID: 12383
+// Module ID: 12499
+// Function ID: 12500
 // Name: useGiftSubscriptionAgreement
-// Dependencies: [5, 32, 19, 6180, 12377, 2]
+// Dependencies: [5, 32, 19, 6180, 12494, 2]
 // Exports: default
 
-// Module 12382 (useGiftSubscriptionAgreement)
+// Module 12499 (useGiftSubscriptionAgreement)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

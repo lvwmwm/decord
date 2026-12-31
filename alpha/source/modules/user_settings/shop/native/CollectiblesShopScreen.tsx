@@ -1,21 +1,21 @@
-// Module ID: 18581
-// Function ID: 18582
+// Module ID: 18600
+// Function ID: 18601
 // Name: CollectiblesShopScreen
-// Dependencies: [19, 1073, 21, 7530, 18582, 14586, 18583, 7862, 2]
+// Dependencies: [19, 1073, 21, 7530, 18601, 14667, 18602, 7862, 2]
 // Exports: default
 
-// Module 18581 (CollectiblesShopScreen)
+// Module 18600 (CollectiblesShopScreen)
 import Fragment from "Fragment" /* 21 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7530 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import useGiftCardMobileConsumptionHalfsheet from "useGiftCardMobileConsumptionHalfsheet" /* 14586 */;
-import useShopOrientationLock from "useShopOrientationLock" /* 18582 */;
+import useGiftCardMobileConsumptionHalfsheet from "useGiftCardMobileConsumptionHalfsheet" /* 14667 */;
+import useShopOrientationLock from "useShopOrientationLock" /* 18601 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const CollectiblesShopV22 = tmp(18583);
+const CollectiblesShopV22 = tmp(18602);
 const constants = CollectiblesShopConstants.CollectiblesMobileShopScreen;
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/user_settings/shop/native/CollectiblesShopScreen.tsx");

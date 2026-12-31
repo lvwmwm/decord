@@ -1,23 +1,23 @@
-// Module ID: 19647
-// Function ID: 19648
+// Module ID: 19666
+// Function ID: 19667
 // Name: useConjurePublishChannelNames
-// Dependencies: [32, 5329, 5262, 5330, 5340, 1392, 5552, 11155, 8005, 1071, 560, 8040, 6023, 11158, 19648, 11157, 19646, 504, 12, 2]
+// Dependencies: [32, 5329, 5262, 5330, 5340, 1392, 5552, 11157, 8005, 1071, 560, 8040, 6023, 11160, 19667, 11159, 19665, 504, 12, 2]
 // Exports: clearConjurePublishChannelEdits, clearInvalidConjurePublishChannelEdits, default, readConjurePublishChannelRenames, setConjurePublishChannelEdit, useConjurePublishChannelEditState
 
-// Module 19647 (useConjurePublishChannelNames)
+// Module 19666 (useConjurePublishChannelNames)
 import Constants from "Constants" /* 1071 */;
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5552 */;
 import conjureAppInServer from "conjureAppInServer" /* 8040 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 11157 */;
-import conjureAppChannelNameDefault from "conjureAppChannelName" /* 11158 */;
-import conjurePublishChanges from "conjurePublishChanges" /* 19646 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 11159 */;
+import conjureAppChannelNameDefault from "conjureAppChannelName" /* 11160 */;
+import conjurePublishChanges from "conjurePublishChanges" /* 19665 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 11155 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 11157 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
@@ -26,7 +26,7 @@ const require = globalThis.__r;
 const ConjureProjectStore = ConjureProjectStore2;
 let _require, changed, editsByProjectId, map, set;
 
-const f121855 = (isObfuscated) => {
+const f121976 = (isObfuscated) => {
   let canResult = !isObfuscated.isObfuscated();
   isObfuscated.isObfuscated();
   if (canResult) {
@@ -37,10 +37,10 @@ const f121855 = (isObfuscated) => {
   }
   return canResult;
 };
-const f121856 = (id) => {
+const f121977 = (id) => {
   let obj2;
   const obj = { id: id.id, name: obj2.computeChannelName(id, closure_1_8, closure_1_7) };
-  obj2 = closure_1_0(closure_1_2[12]);
+  obj2 = id(closure_1_2[12]);
   return obj;
 };
 function computeChannelNames(stateFromStores, views, app_channels, arg3, arg4) {
@@ -234,7 +234,7 @@ export default function useConjurePublishChannelNames(arg0, views, viewPlacement
   let closure_0;
   let existing;
   let renames;
-  const f121870 = (proposedName) => {
+  const f121991 = (proposedName) => {
     let state;
     let value;
     const items = [proposedName.proposedName, ];
@@ -293,8 +293,8 @@ export default function useConjurePublishChannelNames(arg0, views, viewPlacement
             if (PermissionStore.can(Permissions.MANAGE_CHANNELS, guild)) {
               const obj = conjureAppInServer;
               const result = obj.findConjureAppChannels(guild.id, project.application_id);
-              const found = result.filter(f121855);
-              mapped = found.map(f121856);
+              const found = result.filter(f121976);
+              mapped = found.map(f121977);
             }
           }
           tmp6 = mapped;
@@ -348,14 +348,14 @@ export default function useConjurePublishChannelNames(arg0, views, viewPlacement
       }
       return obj;
     }),
-    added: new Map(added.map(f121870)),
+    added: new Map(added.map(f121991)),
     blocked,
     changed: null != renames && renames.length > 0,
     viewPlacement,
     renames
   };
   blocked = tmp2.blocked;
-  new Map(added.map(f121870));
+  new Map(added.map(f121991));
   return obj2;
 };
 export function setConjurePublishChannelEdit(arg0, arg1, arg2) {
@@ -441,8 +441,8 @@ export function readConjurePublishChannelRenames(c0) {
               if (PermissionStore.can(Permissions.MANAGE_CHANNELS, guild)) {
                 const tmp27Result = tmp27(8040);
                 const result2 = tmp27Result.findConjureAppChannels(guild.id, project1.application_id);
-                const found = result2.filter(f121855);
-                mapped1 = found.map(f121856);
+                const found = result2.filter(f121976);
+                mapped1 = found.map(f121977);
               }
             }
             tmp10 = mapped1;
@@ -509,8 +509,8 @@ export function clearInvalidConjurePublishChannelEdits(arg0) {
               if (PermissionStore.can(Permissions.MANAGE_CHANNELS, guild)) {
                 const tmp27Result = tmp27(8040);
                 const result2 = tmp27Result.findConjureAppChannels(guild.id, project1.application_id);
-                const found = result2.filter(f121855);
-                mapped1 = found.map(f121856);
+                const found = result2.filter(f121976);
+                mapped1 = found.map(f121977);
               }
             }
             tmp10 = mapped1;
@@ -555,11 +555,10 @@ export function clearInvalidConjurePublishChannelEdits(arg0) {
     }
   }
 }
-export function useConjurePublishChannelEditState(arg0) {
-  let closure_0;
-  _require = arg0;
+export function useConjurePublishChannelEditState(id) {
+  _require = id;
   let tmp = closure_15((arg0) => {
-    let tmp = arg0.editsByProjectId[closure_0];
+    let tmp = arg0.editsByProjectId[id];
     if (tmp == null) {
       tmp = closure_14;
     }
@@ -569,12 +568,12 @@ export function useConjurePublishChannelEditState(arg0) {
   let tmp3 = dependencyMap;
   let obj = require("get initialized");
   const items = [ConjureProjectStore, GuildStore, GuildChannelStore, PermissionStore, UserStore, RelationshipStore];
-  const items1 = [arg0, tmp];
+  const items1 = [id, tmp];
   const stateFromStores = obj.useStateFromStores(items, () => {
     let constants;
     let tmp = null;
     if (0 !== Object.keys(closure_1).length) {
-      const project = ConjureProjectStore.getProject(closure_0);
+      const project = ConjureProjectStore.getProject(id);
       let install_scope;
       if (project != null) {
         install_scope = project.install_scope;
@@ -592,8 +591,8 @@ export function useConjurePublishChannelEditState(arg0) {
               if (PermissionStore.can(Permissions.MANAGE_CHANNELS, guild)) {
                 let obj = conjureAppInServer;
                 const result = obj.findConjureAppChannels(guild.id, project.application_id);
-                const found = result.filter(f121855);
-                mapped = found.map(f121856);
+                const found = result.filter(f121976);
+                mapped = found.map(f121977);
               }
             }
             tmp6 = mapped;
@@ -607,16 +606,16 @@ export function useConjurePublishChannelEditState(arg0) {
   }, items1, require("module_12").isEqual);
   let obj2 = require("get initialized");
   const items2 = [ConjurePublishStatusStore];
-  const items3 = [arg0];
-  const stateFromStores1 = obj2.useStateFromStores(items2, () => ConjurePublishStatusStore.getPublishStatus(closure_0), items3);
+  const items3 = [id];
+  const stateFromStores1 = obj2.useStateFromStores(items2, () => ConjurePublishStatusStore.getPublishStatus(id), items3);
   const items4 = [ConjureProjectStore];
-  const items5 = [arg0];
+  const items5 = [id];
   const obj3 = require("get initialized");
-  const stateFromStores2 = obj3.useStateFromStores(items4, () => ConjureProjectStore.getProject(closure_0), items5);
+  const stateFromStores2 = obj3.useStateFromStores(items4, () => ConjureProjectStore.getProject(id), items5);
   const items6 = [ConjurePendingViewPlacementStore];
-  const items7 = [arg0];
+  const items7 = [id];
   const obj4 = require("get initialized");
-  const stateFromStores3 = obj4.useStateFromStores(items6, () => ConjurePendingViewPlacementStore.getPending(closure_0), items7);
+  const stateFromStores3 = obj4.useStateFromStores(items6, () => ConjurePendingViewPlacementStore.getPending(id), items7);
   if (0 === Object.keys(tmp).length) {
     return { changed: false, blocked: false };
   } else {

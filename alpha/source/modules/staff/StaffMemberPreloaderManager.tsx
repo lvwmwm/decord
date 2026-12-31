@@ -1,10 +1,10 @@
-// Module ID: 20921
-// Function ID: 20922
+// Module ID: 20928
+// Function ID: 20929
 // Name: StaffMemberPreloaderManager
-// Dependencies: [7786, 20922, 2]
+// Dependencies: [7786, 20929, 2]
 
-// Module 20921 (StaffMemberPreloaderManager)
-import StaffMemberPreloader from "StaffMemberPreloader" /* 20922 */;
+// Module 20928 (StaffMemberPreloaderManager)
+import StaffMemberPreloader from "StaffMemberPreloader" /* 20929 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 

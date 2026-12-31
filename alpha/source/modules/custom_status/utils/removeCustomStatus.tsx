@@ -1,11 +1,11 @@
-// Module ID: 15373
-// Function ID: 15374
+// Module ID: 15399
+// Function ID: 15400
 // Name: removeCustomStatus
-// Dependencies: [15371, 2]
+// Dependencies: [15397, 2]
 // Exports: default
 
-// Module 15373 (removeCustomStatus)
-import setCustomStatusDefault from "setCustomStatus" /* 15371 */;
+// Module 15399 (removeCustomStatus)
+import setCustomStatusDefault from "setCustomStatus" /* 15397 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/custom_status/utils/removeCustomStatus.tsx");

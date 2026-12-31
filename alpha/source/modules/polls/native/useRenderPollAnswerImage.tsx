@@ -1,10 +1,10 @@
-// Module ID: 13771
-// Function ID: 13772
+// Module ID: 13866
+// Function ID: 13867
 // Name: useRenderPollAnswerImage
-// Dependencies: [32, 19, 17, 8449, 8456, 1395, 21, 504, 13765, 6122, 7799, 5347, 1419, 2]
+// Dependencies: [32, 19, 17, 8449, 8456, 1395, 21, 504, 13860, 6122, 7799, 5347, 1419, 2]
 // Exports: default
 
-// Module 13771 (useRenderPollAnswerImage)
+// Module 13866 (useRenderPollAnswerImage)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import EmojiConstants from "EmojiConstants" /* 1395 */;
@@ -55,7 +55,7 @@ export default function useRenderPollAnswerImage(arg0, arg1, mediaAttachmentStat
       status = mediaAttachmentState.status;
     }
   }
-  const tmp8 = status === tmp(13765).PollMediaUploadAttachmentStatus.PREPARING;
+  const tmp8 = status === tmp(13860).PollMediaUploadAttachmentStatus.PREPARING;
   closure_7 = tmp8;
   let obj3 = {
     renderImage: obj2.useMemo(() => {

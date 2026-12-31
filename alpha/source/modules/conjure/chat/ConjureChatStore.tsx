@@ -21,8 +21,8 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let set3, set4, set5;
 
-const f96116 = (disposition) => "queued" === disposition.disposition;
-const f96117 = (disposition) => {
+const f96153 = (disposition) => "queued" === disposition.disposition;
+const f96154 = (disposition) => {
   if ("queued" !== disposition.disposition) {
     return disposition;
   } else {
@@ -30,7 +30,7 @@ const f96117 = (disposition) => {
     return _objectWithoutProperties(disposition, closure_1_4);
   }
 };
-const f96118 = (kind) => "preview_ready" === kind.kind;
+const f96155 = (kind) => "preview_ready" === kind.kind;
 function withoutDisposition(disposition) {
   if (null == disposition.disposition) {
     return disposition;
@@ -151,7 +151,7 @@ function releaseQueued(projectId, arg1) {
         let everyResult = null != tmp24 && "assistant" === tmp24.role && null == tmp24.turn_id;
         if (everyResult) {
           const steps = tmp24.steps;
-          everyResult = steps.every(f96118);
+          everyResult = steps.every(f96155);
         }
         if (everyResult) {
           const obj3 = conjureChatTurns;
@@ -458,7 +458,7 @@ function isUnclaimedPlaceholder(role) {
   let everyResult = null != role && "assistant" === role.role && null == role.turn_id;
   if (everyResult) {
     const steps = role.steps;
-    everyResult = steps.every(f96118);
+    everyResult = steps.every(f96155);
   }
   if (everyResult) {
     const obj = conjureChatTurns;
@@ -510,7 +510,7 @@ function nextTurnPlaceholder(value4, findIndexResult) {
   let everyResult = null != tmp9 && "assistant" === tmp9.role && null == tmp9.turn_id;
   if (everyResult) {
     const steps = tmp9.steps;
-    everyResult = steps.every(f96118);
+    everyResult = steps.every(f96155);
   }
   if (everyResult) {
     const obj3 = conjureChatTurns;
@@ -982,8 +982,8 @@ let obj = {
           let tmp8 = items1;
           if (!result1) {
             let mapped = items1;
-            if (items1.some(f96116)) {
-              mapped = items1.map(f96117);
+            if (items1.some(f96153)) {
+              mapped = items1.map(f96154);
             }
             const push = mapped.push;
             const obj3 = { ts: timestamp };
@@ -1013,7 +1013,7 @@ let obj = {
         let everyResult = null != tmp23 && "assistant" === tmp23.role && null == tmp23.turn_id;
         if (everyResult) {
           const steps = tmp23.steps;
-          everyResult = steps.every(f96118);
+          everyResult = steps.every(f96155);
         }
         if (everyResult) {
           const tmp20Result = conjureChatTurns;
@@ -1322,7 +1322,7 @@ let obj = {
             let everyResult = null != tmp82 && "assistant" === tmp82.role && null == tmp82.turn_id;
             if (everyResult) {
               const steps = tmp82.steps;
-              everyResult = steps.every(f96118);
+              everyResult = steps.every(f96155);
             }
             if (everyResult) {
               const obj17 = conjureChatTurns;
@@ -1560,7 +1560,7 @@ let obj = {
             let everyResult = null != tmp14 && "assistant" === tmp14.role && null == tmp14.turn_id;
             if (everyResult) {
               const steps = tmp14.steps;
-              everyResult = steps.every(f96118);
+              everyResult = steps.every(f96155);
             }
             if (everyResult) {
               const obj5 = conjureChatTurns;
@@ -1920,8 +1920,8 @@ let obj = {
           flag = tmp10;
         }
         let mapped = value2;
-        if (value2.some(f96116)) {
-          mapped = value2.map(f96117);
+        if (value2.some(f96153)) {
+          mapped = value2.map(f96154);
         }
         if (flag) {
           const push = mapped.push;

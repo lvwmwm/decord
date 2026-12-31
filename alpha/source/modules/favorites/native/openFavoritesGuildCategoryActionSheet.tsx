@@ -1,10 +1,10 @@
-// Module ID: 18933
-// Function ID: 18934
+// Module ID: 18952
+// Function ID: 18953
 // Name: openFavoritesGuildCategoryActionSheet
-// Dependencies: [5835, 18934, 2128, 2]
+// Dependencies: [5835, 18953, 2128, 2]
 // Exports: default
 
-// Module 18933 (openFavoritesGuildCategoryActionSheet)
+// Module 18952 (openFavoritesGuildCategoryActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import size from "module_2" /* 2 */;
 
@@ -20,5 +20,5 @@ export default function openFavoritesGuildCategoryActionSheet(categoryId) {
       obj.hideActionSheet(combined);
     }
   };
-  obj.openLazy(combined(2128)(18934, dependencyMap.paths), combined, obj2);
+  obj.openLazy(combined(2128)(18953, dependencyMap.paths), combined, obj2);
 };

@@ -1,10 +1,10 @@
-// Module ID: 17818
-// Function ID: 17819
+// Module ID: 17839
+// Function ID: 17840
 // Name: useVideoQuestCaptions
-// Dependencies: [32, 19, 10046, 1289, 17819, 2]
+// Dependencies: [32, 19, 10046, 1289, 17840, 2]
 // Exports: useVideoQuestCaptions
 
-// Module 17818 (useVideoQuestCaptions)
+// Module 17839 (useVideoQuestCaptions)
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

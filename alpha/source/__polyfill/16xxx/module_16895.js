@@ -1,18 +1,27 @@
 // Module ID: 16895
 // Function ID: 16896
-// Dependencies: [16896]
+// Dependencies: [16893, 16867]
 
 // Module 16895
-import _mod16896 from "module_16896" /* 16896 */;
+import _mod16867 from "module_16867" /* 16867 */;
+import _mod16893 from "module_16893" /* 16893 */;
 
 
-export default (arg0) => {
-  let num = 0;
-  {
-    num = 0;
-    if (0 !== +arg0) {
-      num = _mod16896(tmp);
+export default function(arg0, arg1) {
+  let tmp3;
+  if (arguments.length < 2) {
+    const tmp7 = _mod16867[arg0];
+    let tmp8;
+    if (_mod16893(tmp7)) {
+      tmp8 = tmp7;
+    }
+    tmp3 = tmp8;
+  } else {
+    tmp3 = _mod16867[arg0];
+    const tmp = require;
+    if (tmp3) {
+      tmp3 = tmp(16867)[arg0][arg1];
     }
   }
-  return num;
+  return tmp3;
 };

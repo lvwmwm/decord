@@ -1,16 +1,16 @@
-// Module ID: 19079
-// Function ID: 19080
+// Module ID: 19098
+// Function ID: 19099
 // Name: PremiumRoleUnavailableImage
-// Dependencies: [19, 17, 21, 19080, 19081, 5398, 575, 6122, 7123, 2]
+// Dependencies: [19, 17, 21, 19099, 19100, 5398, 575, 6122, 7123, 2]
 // Exports: PremiumRoleUnavailableImage
 
-// Module 19079 (PremiumRoleUnavailableImage)
+// Module 19098 (PremiumRoleUnavailableImage)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import react_native2 from "react-native" /* 7123 */;
-import _modDef19080 from "module_19080" /* 19080 */;
-import _modDef19081 from "module_19081" /* 19081 */;
+import _modDef19099 from "module_19099" /* 19099 */;
+import _modDef19100 from "module_19100" /* 19100 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -22,11 +22,11 @@ let rect;
 const View = react_native.View;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19080 };
+let obj2 = { uri: _modDef19099 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef19080 };
+let obj3 = { uri: _modDef19099 };
 obj[2] = obj3;
-let obj4 = { uri: _modDef19081 };
+let obj4 = { uri: _modDef19100 };
 obj[3] = obj4;
 const obj5 = { image: { width: 311, height: 205.5 }, box: rect };
 rect = { position: "absolute", top: 0, left: 0, right: 0, height: 180, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };

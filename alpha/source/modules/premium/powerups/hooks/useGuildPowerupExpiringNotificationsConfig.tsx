@@ -1,16 +1,16 @@
-// Module ID: 14092
-// Function ID: 14093
+// Module ID: 14179
+// Function ID: 14180
 // Name: useGuildPowerupExpiringNotificationsConfig
-// Dependencies: [14093, 14094, 1114, 3555, 8617, 2967, 2]
+// Dependencies: [14180, 14181, 1114, 3555, 8617, 2967, 2]
 // Exports: default
 
-// Module 14092 (useGuildPowerupExpiringNotificationsConfig)
+// Module 14179 (useGuildPowerupExpiringNotificationsConfig)
 import intl4 from "intl" /* 1114 */;
 import _modDef2967 from "module_2967" /* 2967 */;
 import _modDef3555 from "module_3555" /* 3555 */;
 import Powerups from "Powerups" /* 8617 */;
-import useGetExpiringGuildPowerupsDefault from "useGetExpiringGuildPowerups" /* 14093 */;
-import useGameServerGetExpiringEntitlementsDefault from "useGameServerGetExpiringEntitlements" /* 14094 */;
+import useGetExpiringGuildPowerupsDefault from "useGetExpiringGuildPowerups" /* 14180 */;
+import useGameServerGetExpiringEntitlementsDefault from "useGameServerGetExpiringEntitlements" /* 14181 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useGuildPowerupExpiringNotificationsConfig.tsx");

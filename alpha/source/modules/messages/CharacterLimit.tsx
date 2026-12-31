@@ -1,10 +1,10 @@
-// Module ID: 13027
-// Function ID: 13028
+// Module ID: 13132
+// Function ID: 13133
 // Name: CharacterLimit
 // Dependencies: [10674, 2]
 // Exports: getSafeCharacterLimitBoundary, measureCharacterLimit
 
-// Module 13027 (CharacterLimit)
+// Module 13132 (CharacterLimit)
 import _modDef10674 from "module_10674" /* 10674 */;
 import size from "module_2" /* 2 */;
 

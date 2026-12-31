@@ -1,10 +1,10 @@
-// Module ID: 15411
-// Function ID: 15412
+// Module ID: 15437
+// Function ID: 15438
 // Name: ProductDetailsActionSheetPurchaseSection
-// Dependencies: [32, 19, 17, 5399, 8538, 1073, 1071, 10635, 1394, 21, 5398, 575, 15412, 504, 5953, 8273, 13182, 5835, 14421, 1114, 6122, 9750, 9768, 9060, 5946, 1509, 7835, 5974, 15413, 2128, 8521, 15420, 1074, 15421, 10628, 8957, 5926, 5941, 2121, 8924, 15381, 2183, 8534, 8533, 9751, 10329, 8920, 15423, 9749, 10634, 15424, 15425, 1637, 5940, 15426, 1245, 1383, 6163, 5834, 2]
+// Dependencies: [32, 19, 17, 5399, 8538, 1073, 1071, 10635, 1394, 21, 5398, 575, 15438, 504, 5953, 8273, 13285, 5835, 14503, 1114, 6122, 9750, 9768, 9060, 5946, 1509, 7835, 5974, 15439, 2128, 8521, 15446, 1074, 15447, 10628, 8957, 5926, 5941, 2121, 8924, 15407, 2183, 8534, 8533, 9751, 10329, 8920, 15449, 9749, 10634, 15450, 15451, 1637, 5940, 15452, 1245, 1383, 6163, 5834, 2]
 // Exports: default
 
-// Module 15411 (ProductDetailsActionSheetPurchaseSection)
+// Module 15437 (ProductDetailsActionSheetPurchaseSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1114 */;
@@ -22,7 +22,7 @@ import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import OrbsIcon from "OrbsIcon" /* 8957 */;
 import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10628 */;
 import MainTabsConstants from "MainTabsConstants" /* 10635 */;
-import openGiftModal from "openGiftModal" /* 14421 */;
+import openGiftModal from "openGiftModal" /* 14503 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -246,7 +246,7 @@ function VCButton(balance) {
         }
       }
     };
-    obj2.pushLazy(asyncRequire(15413, dependencyMap.paths), obj3, ORB_CHECKOUT_MODAL);
+    obj2.pushLazy(asyncRequire(15439, dependencyMap.paths), obj3, ORB_CHECKOUT_MODAL);
   }, items);
   if (null == price) {
     return null;

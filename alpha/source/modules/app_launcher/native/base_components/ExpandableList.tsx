@@ -1,10 +1,10 @@
-// Module ID: 13661
-// Function ID: 13662
+// Module ID: 13756
+// Function ID: 13757
 // Name: ExpandableList
 // Dependencies: [32, 19, 17, 21, 5398, 6067, 1662, 5952, 6862, 7023, 1114, 5926, 2]
 // Exports: default
 
-// Module 13661 (ExpandableList)
+// Module 13756 (ExpandableList)
 import react_native from "react-native" /* 17 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import timing_timing from "timing/timing" /* 5952 */;
@@ -51,7 +51,7 @@ export default function ExpandableList(onExpand) {
   let tmp21;
   let tmp22;
   let tmp23;
-  const f136126 = (fn, index) => {
+  const f136355 = (fn, index) => {
     const isLastRow = closure_1 && index === memo1.length - 1;
     return fn({ isLastRow });
   };
@@ -169,7 +169,7 @@ export default function ExpandableList(onExpand) {
     onLayout: function handleCollapsedListLayout(nativeEvent) {
       const result = sharedValue.set(nativeEvent.nativeEvent.layout.height);
     },
-    children: memo.map(f136126)
+    children: memo.map(f136355)
   };
   View = _modDef1662.View;
   const tmp26 = metroImportAll;
@@ -187,7 +187,7 @@ export default function ExpandableList(onExpand) {
         },
       accessibilityElementsHidden: !first,
       importantForAccessibility: "no-hide-descendants",
-      children: memo1.map(f136126)
+      children: memo1.map(f136355)
     };
     tmp27Result = tmp27(tmp28, obj7);
   }

@@ -1,10 +1,10 @@
-// Module ID: 20014
-// Function ID: 20015
+// Module ID: 20026
+// Function ID: 20027
 // Name: usePlaceholderStyles
 // Dependencies: [5399, 9305, 1503, 504, 1662, 5952, 1189, 2]
 // Exports: useFullscreenPlaceholderCount, usePlaceholderAnimatedStyle
 
-// Module 20014 (usePlaceholderStyles)
+// Module 20026 (usePlaceholderStyles)
 import get_initialized from "get initialized" /* 504 */;
 import native from "native" /* 1189 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;

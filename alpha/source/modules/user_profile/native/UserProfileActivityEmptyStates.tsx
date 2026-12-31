@@ -1,9 +1,9 @@
-// Module ID: 16512
-// Function ID: 16513
+// Module ID: 16533
+// Function ID: 16534
 // Name: UserProfileActivityEmptyStates
 // Dependencies: [32, 19, 17, 1071, 21, 1114, 5398, 575, 5926, 6022, 12, 8191, 5835, 5940, 8441, 2]
 
-// Module 16512 (UserProfileActivityEmptyStates)
+// Module 16533 (UserProfileActivityEmptyStates)
 import _mod12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;

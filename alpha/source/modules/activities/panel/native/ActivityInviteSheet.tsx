@@ -1,10 +1,10 @@
-// Module ID: 20495
-// Function ID: 20496
+// Module ID: 20502
+// Function ID: 20503
 // Name: ActivityInviteSheet
-// Dependencies: [32, 19, 17, 10989, 10938, 1071, 6038, 1082, 21, 5398, 575, 10934, 7835, 7862, 5835, 5978, 10927, 11261, 504, 10940, 6039, 7819, 7818, 1114, 1189, 10941, 7587, 20496, 2]
+// Dependencies: [32, 19, 17, 10989, 10938, 1071, 6038, 1082, 21, 5398, 575, 10934, 7835, 7862, 5835, 5978, 10927, 11263, 504, 10940, 6039, 7819, 7818, 1114, 1189, 10941, 7587, 20503, 2]
 // Exports: default
 
-// Module 20495 (ActivityInviteSheet)
+// Module 20502 (ActivityInviteSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -233,7 +233,7 @@ export default function ActivityInviteSheet(activity) {
       tmp17Result2 = tmp17(EmptyState, obj9);
     } else {
       const obj10 = { data: stateFromStores, error: tmp6, getSendState: callback, onInviteSent: callback2, onPressAvatar: callback1 };
-      tmp17Result2 = tmp17(tmp2(20496), obj10);
+      tmp17Result2 = tmp17(tmp2(20503), obj10);
     }
     const obj11 = { children: items4 };
     items4[1] = tmp17Result2;

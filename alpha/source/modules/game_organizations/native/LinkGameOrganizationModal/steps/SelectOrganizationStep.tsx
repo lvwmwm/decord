@@ -1,17 +1,17 @@
-// Module ID: 21193
-// Function ID: 21194
+// Module ID: 21200
+// Function ID: 21201
 // Name: SelectOrganizationStep
-// Dependencies: [19, 21185, 21, 1509, 12879, 8215, 8217, 5925, 575, 21190, 1114, 2771, 21194, 12889, 5940, 21197, 2]
+// Dependencies: [19, 21192, 21, 1509, 12991, 8215, 8217, 5925, 575, 21197, 1114, 2771, 21201, 13001, 5940, 21204, 2]
 // Exports: SelectOrganizationStep
 
-// Module 21193 (SelectOrganizationStep)
+// Module 21200 (SelectOrganizationStep)
 import nativeDefault from "native" /* 575 */;
 import _modDef2771 from "module_2771" /* 2771 */;
-import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12879 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21185 */;
-import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 21190 */;
-import LinkableGameOrganizationListDefault from "LinkableGameOrganizationList" /* 21194 */;
-import getLinkGameOrganizationSteps from "getLinkGameOrganizationSteps" /* 21197 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12991 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21192 */;
+import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 21197 */;
+import LinkableGameOrganizationListDefault from "LinkableGameOrganizationList" /* 21201 */;
+import getLinkGameOrganizationSteps from "getLinkGameOrganizationSteps" /* 21204 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -69,7 +69,7 @@ export function SelectOrganizationStep(arg0) {
   items[1] = closure_4(tmp7, obj5);
   items1 = [tmp5(ModalContent, obj7), ];
   const obj8 = { children: closure_4(Button, obj9) };
-  const ModalFooter = tmp(12889).ModalFooter;
+  const ModalFooter = tmp(13001).ModalFooter;
   obj9 = {
     text: intl3.string(tmp(1114).t["3PatSz"]),
     size: "lg",

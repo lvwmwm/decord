@@ -1,10 +1,10 @@
-// Module ID: 21101
-// Function ID: 21102
+// Module ID: 21108
+// Function ID: 21109
 // Name: useGuildSettingsAppIntegration
 // Dependencies: [9447, 504, 2]
 // Exports: default
 
-// Module 21101 (useGuildSettingsAppIntegration)
+// Module 21108 (useGuildSettingsAppIntegration)
 import GuildSettingsStore from "GuildSettingsStore" /* 9447 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// Module ID: 12089
-// Function ID: 12090
+// Module ID: 12204
+// Function ID: 12205
 // Name: ThemeDarkIcon
-// Dependencies: [19, 21, 575, 6121, 12090, 2]
+// Dependencies: [19, 21, 575, 6121, 12205, 2]
 // Exports: ThemeDarkIcon
 
-// Module 12089 (ThemeDarkIcon)
+// Module 12204 (ThemeDarkIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 12090 */;
+import AssetRegistry from "AssetRegistry" /* 12205 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,18 +1,18 @@
-// Module ID: 19572
-// Function ID: 19573
+// Module ID: 19591
+// Function ID: 19592
 // Name: GuildSettingsModalMembersWithTabs
-// Dependencies: [19, 17, 5262, 5330, 1392, 21, 5398, 575, 9066, 19034, 504, 7943, 1114, 19573, 19574, 19581, 5771, 1509, 10249, 19576, 8093, 9489, 9481, 11291, 14154, 2]
+// Dependencies: [19, 17, 5262, 5330, 1392, 21, 5398, 575, 9066, 19053, 504, 7943, 1114, 19592, 19593, 19600, 5771, 1509, 10249, 19595, 8093, 9489, 9481, 11293, 14241, 2]
 
-// Module 19572 (GuildSettingsModalMembersWithTabs)
+// Module 19591 (GuildSettingsModalMembersWithTabs)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5771 */;
 import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7943 */;
 import ContextMenu2 from "ContextMenu" /* 10249 */;
-import MemberSafetyPageTypes from "MemberSafetyPageTypes" /* 19573 */;
-import GuildSettingsModalMembersDefault from "GuildSettingsModalMembers" /* 19574 */;
-import GuildSettingsModalMemberApplicationsDefault from "GuildSettingsModalMemberApplications" /* 19581 */;
+import MemberSafetyPageTypes from "MemberSafetyPageTypes" /* 19592 */;
+import GuildSettingsModalMembersDefault from "GuildSettingsModalMembers" /* 19593 */;
+import GuildSettingsModalMemberApplicationsDefault from "GuildSettingsModalMemberApplications" /* 19600 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
@@ -27,7 +27,7 @@ let c9;
 let metroImportAll;
 let obj2;
 let tmp2;
-const showMembersManagementActionSheet = tmp2(19576);
+const showMembersManagementActionSheet = tmp2(19595);
 const View = react_native.View;
 ({ jsx: metroImportAll, jsxs: c9 } = Fragment);
 let obj = { container: obj2, content: { flex: 1 }, tabContainer: { marginTop: 12, minHeight: 32 } };

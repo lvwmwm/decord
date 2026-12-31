@@ -1,16 +1,16 @@
-// Module ID: 16333
-// Function ID: 16334
+// Module ID: 16360
+// Function ID: 16361
 // Name: ConjureBotProfileFooter
-// Dependencies: [32, 19, 17, 5836, 21, 5398, 575, 1383, 5964, 5835, 1637, 7822, 5431, 8983, 15364, 5947, 16334, 5940, 1114, 11346, 4499, 12971, 16336, 12955, 2]
+// Dependencies: [32, 19, 17, 5836, 21, 5398, 575, 1383, 5964, 5835, 1637, 7822, 5431, 8983, 15390, 5947, 16361, 5940, 11170, 1114, 11348, 4499, 13081, 11355, 2]
 // Exports: default
 
-// Module 16333 (ConjureBotProfileFooter)
+// Module 16360 (ConjureBotProfileFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11346 */;
-import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12971 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11348 */;
+import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 13081 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5836 */;
@@ -32,23 +32,25 @@ function closeProfile() {
 const View = react_native.View;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
 let closure_9 = createStyles.createStyles((arg0, backgroundColor, fontScale) => {
+  let PX_32;
   let bound;
-  let maxResult;
+  let max;
   let obj5;
-  const obj = { backgroundColor, borderTopColor: "transparent", borderTopWidth: 1, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_16, paddingBottom: bound };
+  let tmp3Result;
+  const obj = { backgroundColor, borderTopColor: nativeDefault.colors.BORDER_SUBTLE, borderTopWidth: 1, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12, paddingBottom: bound };
   const obj2 = PlatformUtils;
   if (obj2.isIOS()) {
     const _Math = Math;
-    bound = Math.max(arg0, tmp(575).space.PX_4);
+    bound = Math.max(arg0, tmp(575).space.PX_12);
   } else {
-    bound = arg0 + tmp(575).space.PX_4;
+    bound = arg0 + tmp(575).space.PX_12;
   }
-  const obj3 = { footer: obj, inline: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 }, creator: obj5, inlineCreator: { flex: 1 } };
-  obj5 = { minHeight: maxResult + 2 * nativeDefault.space.PX_12 };
+  const obj3 = { footer: obj, inline: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 }, creator: obj5, inlineCreator: { flex: 1, minWidth: 0 } };
+  obj5 = { minHeight: max(PX_32, 2 * tmp3Result.scaleTextLineHeight("body-xs/normal", fontScale)), justifyContent: "center" };
+  max = Math.max;
   ({ flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 });
-  const PX_24 = tmp(575).space.PX_24;
-  const tmp3Result = useScaledTextLineHeight;
-  maxResult = max(PX_24, tmp3Result.scaleTextLineHeight("body-sm/normal", fontScale));
+  PX_32 = tmp(575).space.PX_32;
+  tmp3Result = useScaledTextLineHeight;
   return obj3;
 });
 const result = size.fileFinishedImporting("modules/conjure/bot_profile/native/ConjureBotProfileFooter.tsx");
@@ -59,7 +61,7 @@ export default function ConjureBotProfileFooter(guildId) {
   let editProject;
   let intl;
   let intl2;
-  let items1;
+  let items2;
   let primaryColor;
   let secondaryColor;
   let theme;
@@ -96,24 +98,26 @@ export default function ConjureBotProfileFooter(guildId) {
     let tmp11;
     ({ creator, editProject } = tmp10);
     remixProject = tmp10.remixProject;
-    const originalCreator = tmp10.originalCreator;
     if (null != editProject) {
       const obj3 = {
-        variant: "secondary-overlay",
+        size: "sm",
+        variant: "secondary",
         grow: fontScale > 1.2,
-        text: intl2.string(tmp3(tmp2[18]).t.bt75uw),
+        icon: closure_7(tmp3(tmp2[18]).MagicWandIcon, { size: "xs" }),
+        text: intl2.string(tmp3(tmp2[19]).t.bt75uw),
         onPress() {
               openConjureProjectInBuilderDefault(editProject);
             }
       };
       const Button2 = tmp3(tmp2[17]).Button;
-      intl2 = tmp3(tmp2[18]).intl;
+      intl2 = tmp3(tmp2[19]).intl;
       tmp11 = closure_7(Button2, obj3);
     } else {
       tmp11 = null;
       if (null != remixProject) {
         const obj4 = {
-          variant: "secondary-overlay",
+          size: "sm",
+          variant: "primary",
           grow: fontScale > 1.2,
           text: intl.string(require("module_4499").XWgAfc),
           onPress() {
@@ -140,7 +144,7 @@ export default function ConjureBotProfileFooter(guildId) {
                 }
         };
         const Button = tmp3(tmp2[17]).Button;
-        intl = tmp3(tmp2[18]).intl;
+        intl = tmp3(tmp2[19]).intl;
         tmp11 = closure_7(Button, obj4);
       }
     }
@@ -151,23 +155,20 @@ export default function ConjureBotProfileFooter(guildId) {
     if (inlineCreator) {
       inline = tmp9.inline;
     }
-    const obj5 = { style: items, children: items1 };
+    const obj5 = { style: items, children: items2 };
     items[1] = inline;
-    const obj6 = { backgroundColor: tmp7 };
-    items1 = [closure_7(tmp3(tmp2[22]).ConjureProfileGlow, obj6), , ];
-    const items2 = [tmp9.creator, ];
+    const items1 = [tmp9.creator, ];
     if (inlineCreator) {
       inlineCreator = tmp9.inlineCreator;
     }
-    const obj7 = { style: items2, children: tmp16Result };
-    items2[1] = inlineCreator;
+    const obj6 = { style: items1, children: tmp16Result };
+    items1[1] = inlineCreator;
     tmp16Result = null != creator;
     if (tmp16Result) {
-      const obj8 = { creator, isCopy: null != originalCreator, guildId, onClose: closeProfile, showDivider: false };
-      tmp16Result = tmp16(tmp(tmp2[23]), obj8);
+      const obj7 = { creator, guildId, surface: "bot", onClose: closeProfile, showDivider: false };
+      tmp16Result = tmp16(tmp(tmp2[23]), obj7);
     }
-    items1[1] = closure_7(View, obj7);
-    items1[2] = tmp11;
+    items2 = [closure_7(View, obj6), tmp11];
     return tmp14(View, obj5);
   }
 };

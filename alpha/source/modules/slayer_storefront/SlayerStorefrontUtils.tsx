@@ -476,7 +476,7 @@ export function getPrimaryCarouselItemInfo(tenantMetadata, id) {
         let obj3;
         const first = tenantMetadata.tenantMetadata.socialLayer.carouselItems[0];
         if (null == first.labelIconAssetId) {
-          obj3 = { primaryIconAsset: "channelId", primaryIconLabel: "guildId" };
+          obj3 = { primaryIconAsset: "AnalyticEvents", primaryIconLabel: "Symbol" };
         } else {
           const toURLSafe = URLUtilsDefault.toURLSafe;
           URLUtilsDefault;
@@ -488,7 +488,7 @@ export function getPrimaryCarouselItemInfo(tenantMetadata, id) {
       }
     }
   }
-  return { primaryIconAsset: "channelId", primaryIconLabel: "guildId" };
+  return { primaryIconAsset: "AnalyticEvents", primaryIconLabel: "Symbol" };
 }
 export function getGameItemThumbnailUrl(value2) {
   let obj = arg1;

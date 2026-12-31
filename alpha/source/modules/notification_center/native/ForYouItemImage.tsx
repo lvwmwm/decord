@@ -1,9 +1,9 @@
-// Module ID: 19415
-// Function ID: 19416
+// Module ID: 19434
+// Function ID: 19435
 // Name: ForYouItemImage
-// Dependencies: [19, 17, 5268, 5262, 1392, 19416, 21, 5398, 575, 9290, 10976, 19417, 19418, 19419, 19420, 6122, 19421, 1189, 19422, 19423, 7835, 504, 7032, 5978, 9082, 19424, 5926, 2]
+// Dependencies: [19, 17, 5268, 5262, 1392, 19435, 21, 5398, 575, 9290, 10976, 19436, 19437, 19438, 19439, 6122, 19440, 1189, 19441, 19442, 7835, 504, 7032, 5978, 9082, 19443, 5926, 2]
 
-// Module 19415 (ForYouItemImage)
+// Module 19434 (ForYouItemImage)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,7 +14,7 @@ import profile_customization_ProfileCustomizationUtils from "profile_customizati
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
-import Constants from "Constants" /* 19416 */;
+import Constants from "Constants" /* 19435 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 16723
-// Function ID: 16724
+// Module ID: 16744
+// Function ID: 16745
 // Name: RoleDot
 // Dependencies: [19, 17, 21, 5398, 575, 1383, 5947, 6900, 5953, 1258, 2]
 // Exports: RoleDot
 
-// Module 16723 (RoleDot)
+// Module 16744 (RoleDot)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;

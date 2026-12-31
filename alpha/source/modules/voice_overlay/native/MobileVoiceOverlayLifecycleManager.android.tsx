@@ -1,18 +1,18 @@
-// Module ID: 17070
-// Function ID: 17071
+// Module ID: 17091
+// Function ID: 17092
 // Name: MobileVoiceOverlayLifecycleManager
-// Dependencies: [5250, 5329, 5262, 2140, 5330, 5595, 5340, 6247, 1392, 5591, 14951, 1071, 17071, 17072, 17073, 17074, 8094, 15239, 17075, 17076, 8440, 1114, 17077, 14974, 11533, 6023, 6270, 1259, 5786, 2130, 2]
+// Dependencies: [5250, 5329, 5262, 2140, 5330, 5595, 5340, 6247, 1392, 5591, 15032, 1071, 17092, 17093, 17094, 17095, 8094, 15265, 17096, 17097, 8440, 1114, 17098, 15055, 11700, 6023, 6270, 1259, 5786, 2130, 2]
 
-// Module 17070 (MobileVoiceOverlayLifecycleManager)
+// Module 17091 (MobileVoiceOverlayLifecycleManager)
 import intl12 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
 import useChannelName from "useChannelName" /* 6023 */;
 import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6270 */;
-import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11533 */;
-import MobileVoiceOverlayActionCreatorsDefault from "MobileVoiceOverlayActionCreators" /* 14974 */;
-import react_nativeDefault from "react-native" /* 17077 */;
+import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11700 */;
+import MobileVoiceOverlayActionCreatorsDefault from "MobileVoiceOverlayActionCreators" /* 15055 */;
+import react_nativeDefault from "react-native" /* 17098 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
@@ -22,7 +22,7 @@ import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SpeakingStore from "SpeakingStore" /* 6247 */;
 import UserStore from "UserStore" /* 1392 */;
 import VoiceStateStore from "VoiceStateStore" /* 5591 */;
-import MobileVoiceOverlayStore from "MobileVoiceOverlayStore" /* 14951 */;
+import MobileVoiceOverlayStore from "MobileVoiceOverlayStore" /* 15032 */;
 import Constants from "Constants" /* 1071 */;
 import "AssetRegistry";
 import AssetRegistry from "AssetRegistry" /* 8440 */;

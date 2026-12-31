@@ -1,10 +1,10 @@
-// Module ID: 18446
-// Function ID: 18447
+// Module ID: 18465
+// Function ID: 18466
 // Name: useCampaignDismissibleContent
 // Dependencies: [32, 5, 19, 1234, 5231, 11016, 504, 9880, 2]
 // Exports: default
 
-// Module 18446 (useCampaignDismissibleContent)
+// Module 18465 (useCampaignDismissibleContent)
 import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9880 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -157,7 +157,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
                         return obj3;
                       } else if (c0 !== ref.current) {
                         c1 = 3;
-                        const obj4 = { value: { v: "isArray" }, done: true };
+                        const obj4 = { value: { v: "DARK" }, done: true };
                         return obj4;
                       } else if (closure_1_5.some((content) => content.content === closure_0)) {
                         c2 = 1;

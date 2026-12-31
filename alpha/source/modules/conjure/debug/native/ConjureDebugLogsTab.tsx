@@ -1,15 +1,15 @@
-// Module ID: 19950
-// Function ID: 19951
+// Module ID: 19962
+// Function ID: 19963
 // Name: ConjureDebugLogsTab
-// Dependencies: [32, 19, 17, 8058, 21, 5398, 575, 19951, 13518, 7889, 5926, 19940, 1114, 4499, 7032, 7025, 1637, 504, 9481, 19952, 9482, 7587, 19954, 19955, 7793, 2]
+// Dependencies: [32, 19, 17, 8058, 21, 5398, 575, 19963, 11372, 7889, 5926, 19952, 1114, 4499, 7032, 7025, 1637, 504, 9481, 19964, 9482, 7587, 19966, 19967, 7793, 2]
 // Exports: default
 
-// Module 19950 (ConjureDebugLogsTab)
+// Module 19962 (ConjureDebugLogsTab)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureDebugJson from "ConjureDebugJson" /* 19951 */;
-import ConjureDebugLabels from "ConjureDebugLabels" /* 19952 */;
+import ConjureDebugJson from "ConjureDebugJson" /* 19963 */;
+import ConjureDebugLabels from "ConjureDebugLabels" /* 19964 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ConjureDebugLogStore from "ConjureDebugLogStore" /* 8058 */;
@@ -68,7 +68,7 @@ let closure_11 = react.memo(function LogRow(entry) {
     str = "text-feedback-critical";
   }
   if (expanded) {
-    ChevronSmallRightIcon = tmp3(13518).ChevronSmallDownIcon;
+    ChevronSmallRightIcon = tmp3(11372).ChevronSmallDownIcon;
     tmp6 = tmp3;
   } else {
     ChevronSmallRightIcon = tmp3(7889).ChevronSmallRightIcon;
@@ -77,7 +77,7 @@ let closure_11 = react.memo(function LogRow(entry) {
   let obj = { style: tmp.row, children: items2 };
   const obj2 = { style: tmp.rowHead, children: items1 };
   const Text = tmp6(5926).Text;
-  const tmp6Result = tmp6(19940);
+  const tmp6Result = tmp6(19952);
   let ts = tmp6Result.formatClockTime(entry.ts);
   if (ts == null) {
     ts = entry.ts;

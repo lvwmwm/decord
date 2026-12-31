@@ -1,10 +1,10 @@
-// Module ID: 14112
-// Function ID: 14113
+// Module ID: 14199
+// Function ID: 14200
 // Name: useGameServerFeaturedGameNames
 // Dependencies: [8699, 9574, 1114, 3555, 2]
 // Exports: default
 
-// Module 14112 (useGameServerFeaturedGameNames)
+// Module 14199 (useGameServerFeaturedGameNames)
 import _modDef3555 from "module_3555" /* 3555 */;
 import useGame from "useGame" /* 9574 */;
 import GameServerConstants from "GameServerConstants" /* 8699 */;

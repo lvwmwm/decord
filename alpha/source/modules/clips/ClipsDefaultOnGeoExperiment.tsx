@@ -1,9 +1,9 @@
-// Module ID: 21434
-// Function ID: 21435
+// Module ID: 21441
+// Function ID: 21442
 // Name: ClipsDefaultOnGeoExperiment
 // Dependencies: [1456, 2]
 
-// Module 21434 (ClipsDefaultOnGeoExperiment)
+// Module 21441 (ClipsDefaultOnGeoExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

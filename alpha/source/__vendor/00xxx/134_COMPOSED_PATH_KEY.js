@@ -70,8 +70,8 @@ export function setStopPropagationFlag(bubbles, arg1) {
 export function getTarget(arg0) {
   return arg0[SymbolResult7];
 }
-export function setTarget(bubbles, upload) {
-  bubbles[SymbolResult7] = upload;
+export function setTarget(ref, upload) {
+  ref[SymbolResult7] = upload;
 }
 export function setEventInitTimeStamp(arg0, timeStamp) {
   if (typeof timeStamp === "number") {

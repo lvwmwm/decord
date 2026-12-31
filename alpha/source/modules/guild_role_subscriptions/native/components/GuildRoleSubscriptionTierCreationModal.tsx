@@ -1,18 +1,18 @@
-// Module ID: 21371
-// Function ID: 21372
+// Module ID: 21378
+// Function ID: 21379
 // Name: GuildRoleSubscriptionTierCreationModal
-// Dependencies: [5, 32, 19, 21361, 17908, 21, 17929, 6116, 1114, 21372, 21357, 21373, 2]
+// Dependencies: [5, 32, 19, 21368, 17929, 21, 17950, 6116, 1114, 21379, 21364, 21380, 2]
 // Exports: default
 
-// Module 21371 (GuildRoleSubscriptionTierCreationModal)
+// Module 21378 (GuildRoleSubscriptionTierCreationModal)
 import Fragment from "Fragment" /* 21 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17929 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17950 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 21361 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17908 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 21368 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17929 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
@@ -125,9 +125,9 @@ export default function GuildRoleSubscriptionTierCreationModal(guildId) {
     ({ DETAILS: arr[0], CHANNEL_BENEFITS: arr[1], INTANGIBLE_BENEFITS: arr[2], DESIGN: arr[3], CONFIRMATION: arr[4] } = obj);
     return items;
   }, []);
-  const EditStateContextProvider = guildId(21372).EditStateContextProvider;
+  const EditStateContextProvider = guildId(21379).EditStateContextProvider;
   let obj3 = { guildId, children: null };
-  const RoleSubscriptionSettingsDisabledContextProvider = guildId(21357).RoleSubscriptionSettingsDisabledContextProvider;
+  const RoleSubscriptionSettingsDisabledContextProvider = guildId(21364).RoleSubscriptionSettingsDisabledContextProvider;
   let obj4 = {
     guildId,
     modalKey,

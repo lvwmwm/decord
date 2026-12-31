@@ -1,7 +1,7 @@
 // Module ID: 5605
 // Function ID: 5606
 // Name: RTCConnection
-// Dependencies: [5, 5606, 5616, 5617, 5618, 5619, 502, 5250, 5262, 2140, 5595, 5622, 5697, 1392, 5591, 1071, 5698, 5699, 5603, 5700, 559, 5607, 5627, 5701, 5702, 1245, 3, 5703, 5704, 5705, 1273, 5707, 5716, 5710, 5717, 1485, 1383, 5212, 1384, 572, 2139, 1410, 5719, 14, 5720, 5721, 5722, 5723, 5724, 5725, 5726, 5727, 5728, 1259, 5404, 5729, 5671, 5730, 5732, 5745, 5741, 5746, 5747, 2183, 5748, 5750, 5751, 5624, 5752, 5808, 5809, 5812, 5813, 5814, 5816, 5765, 5778, 5819, 5821, 5832, 5833, 1114, 551, 5760, 16575, 1254, 2]
+// Dependencies: [5, 5606, 5616, 5617, 5618, 5619, 502, 5250, 5262, 2140, 5595, 5622, 5697, 1392, 5591, 1071, 5698, 5699, 5603, 5700, 559, 5607, 5627, 5701, 5702, 1245, 3, 5703, 5704, 5705, 1273, 5707, 5716, 5710, 5717, 1485, 1383, 5212, 1384, 572, 2139, 1410, 5719, 14, 5720, 5721, 5722, 5723, 5724, 5725, 5726, 5727, 5728, 1259, 5404, 5729, 5671, 5730, 5732, 5745, 5741, 5746, 5747, 2183, 5748, 5750, 5751, 5624, 5752, 5808, 5809, 5812, 5813, 5814, 5816, 5765, 5778, 5819, 5821, 5832, 5833, 1114, 551, 5760, 16596, 1254, 2]
 
 // Module 5605 (RTCConnection)
 import LoggerDefault from "Logger" /* 3 */;
@@ -48,7 +48,7 @@ import ThermalUtilsDefault from "ThermalUtils" /* 5819 */;
 import BandwidthEstimationExperimentDefault from "BandwidthEstimationExperiment" /* 5821 */;
 import DaveMessageValidator from "DaveMessageValidator" /* 5832 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
-import E2eLatencyMeasurementExperiment2 from "E2eLatencyMeasurementExperiment" /* 16575 */;
+import E2eLatencyMeasurementExperiment2 from "E2eLatencyMeasurementExperiment" /* 16596 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import DeviceFrecencyStore from "DeviceFrecencyStore" /* 5606 */;
 import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5616 */;
@@ -2674,16 +2674,16 @@ class RTCConnection extends TypedEventEmitter {
       }
       if (type === constants2.GUILD_STAGE_VOICE) {
         if (!self._videoEncoderFallbackSuppressed) {
-          const logger = tmp.logger;
-          logger.info("Suppressing video encoder fallback: stage channel");
+          const logger2 = tmp.logger;
+          logger2.info("Suppressing video encoder fallback: stage channel");
           self._videoEncoderFallbackSuppressed = true;
         }
       } else {
         const found = codecs.filter((type) => "video" === type.type);
         const mapped = found.map((name) => name.name);
-        const logger2 = tmp.logger;
+        const logger = tmp.logger;
         const _HermesInternal = HermesInternal;
-        logger2.info("The originally selected video encoder is not working, fallback to the other available encoders: " + mapped.join(","));
+        logger.info("The originally selected video encoder is not working, fallback to the other available encoders: " + mapped.join(","));
         obj = { codecs };
         socket.updateSession(obj);
       }
@@ -2696,16 +2696,16 @@ class RTCConnection extends TypedEventEmitter {
       }
       if (type === constants2.GUILD_STAGE_VOICE) {
         if (!self._videoDecoderFallbackSuppressed) {
-          const logger = tmp.logger;
-          logger.info("Suppressing video decoder fallback: stage channel");
+          const logger2 = tmp.logger;
+          logger2.info("Suppressing video decoder fallback: stage channel");
           self._videoDecoderFallbackSuppressed = true;
         }
       } else {
         const found = codecs.filter((type) => "video" === type.type);
         const mapped = found.map((name) => name.name);
-        const logger2 = tmp.logger;
+        const logger = tmp.logger;
         const _HermesInternal = HermesInternal;
-        logger2.info("The originally selected video decoder is not working, fallback to the other available decoders: " + mapped.join(","));
+        logger.info("The originally selected video decoder is not working, fallback to the other available decoders: " + mapped.join(","));
         obj = { codecs };
         socket.updateSession(obj);
       }

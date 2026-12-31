@@ -1,10 +1,10 @@
-// Module ID: 19700
-// Function ID: 19701
+// Module ID: 19718
+// Function ID: 19719
 // Name: useConjureIncompleteAppNotice
-// Dependencies: [32, 19, 5262, 11342, 11086, 504, 1114, 4499, 2]
+// Dependencies: [32, 19, 5262, 11342, 11088, 504, 1114, 4499, 2]
 // Exports: default
 
-// Module 19700 (useConjureIncompleteAppNotice)
+// Module 19718 (useConjureIncompleteAppNotice)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -25,7 +25,7 @@ export default function useConjureIncompleteAppNotice(projectId1) {
   let tmp2 = dependencyMap;
   const obj = require("conjureMoveSettling");
   const conjureMoveSettlingState = obj.useConjureMoveSettlingState(projectId1);
-  const tmp5 = guildId(11086)(projectId1);
+  const tmp5 = guildId(11088)(projectId1);
   guildId = undefined;
   if (tmp5 != null) {
     guildId = tmp5.guildId;

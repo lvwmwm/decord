@@ -1,10 +1,10 @@
-// Module ID: 14924
-// Function ID: 14925
+// Module ID: 15005
+// Function ID: 15006
 // Name: ChannelCallNavigatorIcon
 // Dependencies: [19, 17, 10120, 1071, 21, 5398, 575, 7032, 5405, 5912, 1189, 2]
 // Exports: default
 
-// Module 14924 (ChannelCallNavigatorIcon)
+// Module 15005 (ChannelCallNavigatorIcon)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import shared from "shared" /* 5405 */;

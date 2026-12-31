@@ -1,10 +1,10 @@
-// Module ID: 16426
-// Function ID: 16427
+// Module ID: 16449
+// Function ID: 16450
 // Name: VoicePanelStreamPreview
-// Dependencies: [32, 19, 17, 5987, 502, 21, 1662, 5940, 5398, 575, 15062, 504, 5988, 5952, 15055, 6122, 5926, 1114, 2]
+// Dependencies: [32, 19, 17, 5987, 502, 21, 1662, 5940, 5398, 575, 15143, 504, 5988, 5952, 15136, 6122, 5926, 1114, 2]
 // Exports: VoicePanelStreamPreview
 
-// Module 16426 (VoicePanelStreamPreview)
+// Module 16449 (VoicePanelStreamPreview)
 import nativeDefault from "native" /* 575 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5988 */;
@@ -79,7 +79,7 @@ export function VoicePanelStreamPreview(stream) {
   let tmp = closure_14();
   let tmp2 = previewUrl;
   let guildId;
-  const tmp4 = previewUrl(15062);
+  const tmp4 = previewUrl(15143);
   if (stream != null) {
     guildId = stream.guildId;
   }
@@ -162,7 +162,7 @@ export function VoicePanelStreamPreview(stream) {
       if (!isLoading) {
         tmp23 = null;
         if (!stateFromStores) {
-          const obj4 = { style: closure_5.absoluteFill, children: closure_9(stream(15055).ExperimentalJoinStreamAbstractUI, { width: "100%", height: "100%", resizeMode: "cover" }) };
+          const obj4 = { style: closure_5.absoluteFill, children: closure_9(stream(15136).ExperimentalJoinStreamAbstractUI, { width: "100%", height: "100%", resizeMode: "cover" }) };
           tmp23 = closure_9(closure_6, obj4);
         }
       }

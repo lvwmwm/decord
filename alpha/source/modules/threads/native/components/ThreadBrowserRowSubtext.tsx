@@ -1,10 +1,10 @@
-// Module ID: 20099
-// Function ID: 20100
+// Module ID: 20111
+// Function ID: 20112
 // Name: ThreadBrowserRowSubtext
-// Dependencies: [19, 17, 5399, 5311, 1392, 8455, 1071, 1082, 21, 5398, 575, 504, 8486, 6900, 6801, 5926, 1114, 5599, 13057, 6712, 11, 1189, 8765, 8645, 2]
+// Dependencies: [19, 17, 5399, 5311, 1392, 8455, 1071, 1082, 21, 5398, 575, 504, 8486, 6900, 6801, 5926, 1114, 5599, 11518, 6712, 11, 1189, 8765, 8645, 2]
 // Exports: ThreadSubtext
 
-// Module 20099 (ThreadBrowserRowSubtext)
+// Module 20111 (ThreadBrowserRowSubtext)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -52,7 +52,7 @@ function MessageContent(arg0) {
   c4 = undefined;
   let roleStyle;
   let tmp = closure_13();
-  let obj = message(13057);
+  let obj = message(11518);
   items = [message.author.id];
   const subscribeGuildMembers = obj.useSubscribeGuildMembers({ [thread.guild_id]: items }, "ThreadBrowserRowSubtext");
   const items1 = [UserStore];

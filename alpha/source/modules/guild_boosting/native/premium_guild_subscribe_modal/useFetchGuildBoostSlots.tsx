@@ -1,10 +1,10 @@
-// Module ID: 14124
-// Function ID: 14125
+// Module ID: 14211
+// Function ID: 14212
 // Name: useFetchGuildBoostSlots
 // Dependencies: [5, 32, 19, 8688, 2127, 504, 1091, 10459, 8690, 2]
 // Exports: default
 
-// Module 14124 (useFetchGuildBoostSlots)
+// Module 14211 (useFetchGuildBoostSlots)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

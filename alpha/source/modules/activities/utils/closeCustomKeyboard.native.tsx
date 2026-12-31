@@ -1,10 +1,10 @@
-// Module ID: 11256
-// Function ID: 11257
+// Module ID: 11258
+// Function ID: 11259
 // Name: closeCustomKeyboard
 // Dependencies: [5992, 2]
 // Exports: default
 
-// Module 11256 (closeCustomKeyboard)
+// Module 11258 (closeCustomKeyboard)
 import ChatInputUtils from "ChatInputUtils" /* 5992 */;
 import size from "module_2" /* 2 */;
 

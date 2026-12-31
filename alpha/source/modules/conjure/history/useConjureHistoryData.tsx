@@ -1,13 +1,13 @@
-// Module ID: 11294
-// Function ID: 11295
+// Module ID: 11296
+// Function ID: 11297
 // Name: useConjureHistoryData
-// Dependencies: [32, 19, 11295, 11297, 11298, 11289, 2]
+// Dependencies: [32, 19, 11297, 11299, 11300, 11291, 2]
 // Exports: default, useHistoryLoad
 
-// Module 11294 (useConjureHistoryData)
-import ConjureHistoryFormat from "ConjureHistoryFormat" /* 11289 */;
-import conjureHistoryRequests from "conjureHistoryRequests" /* 11295 */;
-import ConjureRestorePanelOp from "ConjureRestorePanelOp" /* 11298 */;
+// Module 11296 (useConjureHistoryData)
+import ConjureHistoryFormat from "ConjureHistoryFormat" /* 11291 */;
+import conjureHistoryRequests from "conjureHistoryRequests" /* 11297 */;
+import ConjureRestorePanelOp from "ConjureRestorePanelOp" /* 11300 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -15,7 +15,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let c0, importDefault, map;
 
-const f103392 = () => {
+const f103453 = () => {
   _undefined2(null);
   _undefined((arg0) => arg0 + 1);
 };
@@ -80,7 +80,7 @@ export default function useConjureHistoryData(arg0) {
       c0 = true;
     };
   }, items2);
-  const callback1 = obj4.useCallback(f103392, []);
+  const callback1 = obj4.useCallback(f103453, []);
   if (null != tmp8) {
     if (tmp8.load === callback) {
       let state = tmp8.state;
@@ -131,7 +131,7 @@ export default function useConjureHistoryData(arg0) {
         c0 = true;
       };
     }, items4);
-    const callback3 = obj.useCallback(f103392, []);
+    const callback3 = obj.useCallback(f103453, []);
     if (null != tmp16) {
       let state1;
       if (tmp16.load === callback2) {
@@ -180,7 +180,7 @@ export default function useConjureHistoryData(arg0) {
           c0 = true;
         };
       }, items6);
-      const callback5 = obj.useCallback(f103392, []);
+      const callback5 = obj.useCallback(f103453, []);
       if (null != tmp24) {
         let state4;
         if (tmp24.load === callback4) {
@@ -229,7 +229,7 @@ export default function useConjureHistoryData(arg0) {
             c0 = true;
           };
         }, items8);
-        const callback7 = obj.useCallback(f103392, []);
+        const callback7 = obj.useCallback(f103453, []);
         if (null != tmp32) {
           let state5;
           if (tmp32.load === callback6) {
@@ -358,7 +358,7 @@ export function useHistoryLoad(callback) {
       c0 = true;
     };
   }, items);
-  callback = react.useCallback(f103392, []);
+  callback = react.useCallback(f103453, []);
   if (null != tmp4) {
     if (tmp4.load === callback) {
       const state = tmp4.state;

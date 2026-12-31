@@ -1,10 +1,10 @@
-// Module ID: 16185
-// Function ID: 16186
+// Module ID: 16212
+// Function ID: 16213
 // Name: rateLimit
 // Dependencies: [2]
 // Exports: default
 
-// Module 16185 (rateLimit)
+// Module 16212 (rateLimit)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/rateLimit.tsx");

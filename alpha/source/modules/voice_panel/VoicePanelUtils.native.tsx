@@ -1,12 +1,12 @@
-// Module ID: 12094
-// Function ID: 12095
+// Module ID: 12209
+// Function ID: 12210
 // Name: VoicePanelUtils
-// Dependencies: [5250, 5595, 8179, 563, 12095, 2]
+// Dependencies: [5250, 5595, 8179, 563, 12210, 2]
 // Exports: useIsAnyVoicePanelOpen, useIsVoicePanelFullscreen, useIsVoicePanelMounted, useIsVoicePanelOpen, useIsVoicePanelShowing
 
-// Module 12094 (VoicePanelUtils)
+// Module 12209 (VoicePanelUtils)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12095 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12210 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import VoicePanelStore from "VoicePanelStore" /* 8179 */;

@@ -1,10 +1,10 @@
-// Module ID: 15782
-// Function ID: 15783
+// Module ID: 15809
+// Function ID: 15810
 // Name: ClientHeartbeatPiggyback
 // Dependencies: [2148, 2]
 // Exports: getClientHeartbeatPiggybackProperties
 
-// Module 15782 (ClientHeartbeatPiggyback)
+// Module 15809 (ClientHeartbeatPiggyback)
 import RunningGameStore from "RunningGameStore" /* 2148 */;
 import size from "module_2" /* 2 */;
 

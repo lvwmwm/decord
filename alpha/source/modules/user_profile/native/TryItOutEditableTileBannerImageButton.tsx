@@ -1,13 +1,13 @@
-// Module ID: 17251
-// Function ID: 17252
+// Module ID: 17272
+// Function ID: 17273
 // Name: TryItOutEditableTileBannerImageButton
-// Dependencies: [19, 8899, 8041, 21, 8998, 504, 9082, 9079, 17189, 17179, 2]
+// Dependencies: [19, 8899, 8041, 21, 8998, 504, 9082, 9079, 17210, 17200, 2]
 // Exports: default
 
-// Module 17251 (TryItOutEditableTileBannerImageButton)
+// Module 17272 (TryItOutEditableTileBannerImageButton)
 import Fragment from "Fragment" /* 21 */;
 import useDisplayProfileDefault from "useDisplayProfile" /* 8998 */;
-import EditableTileBannerImageButtonDefault from "EditableTileBannerImageButton" /* 17189 */;
+import EditableTileBannerImageButtonDefault from "EditableTileBannerImageButton" /* 17210 */;
 import react from "react" /* 19 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
 import UserProfileStore from "UserProfileStore" /* 8041 */;
@@ -49,6 +49,6 @@ export default function TryItOutEditableTileBannerImageButton(user) {
   obj4 = { userId: user.id, image: tryItOutAvatar };
   const userProfileBannerColor = useUserProfileBannerColor(obj2);
   EditableTileBannerImageButtonDefault;
-  const obj6 = user(17179);
+  const obj6 = user(17200);
   return <tmp5 displayProfile={tmp} bannerChange={tryItOutBanner} bannerColor={userProfileBannerColor} accessibilityValue={obj6.getBannerAccessibleValue(tryItOutBanner, currentProfileBanner)} onPress={onPress} />;
 };

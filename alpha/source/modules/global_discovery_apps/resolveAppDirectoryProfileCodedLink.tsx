@@ -1,10 +1,10 @@
-// Module ID: 20860
-// Function ID: 20861
+// Module ID: 20867
+// Function ID: 20868
 // Name: resolveAppDirectoryProfileCodedLink
-// Dependencies: [5, 2174, 7836, 13623, 2]
+// Dependencies: [5, 2174, 7836, 13718, 2]
 // Exports: default
 
-// Module 20860 (resolveAppDirectoryProfileCodedLink)
+// Module 20867 (resolveAppDirectoryProfileCodedLink)
 import ApplicationActionCreators from "ApplicationActionCreators" /* 7836 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;

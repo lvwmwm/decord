@@ -1,10 +1,10 @@
-// Module ID: 12975
-// Function ID: 12976
+// Module ID: 13083
+// Function ID: 13084
 // Name: ExperimentEmbed
-// Dependencies: [19, 17, 502, 5825, 6038, 21, 8618, 6030, 12438, 12439, 5420, 12976, 12977, 12978, 8620, 12979, 6032, 5835, 5828, 7819, 7818, 12980, 12437, 2]
+// Dependencies: [19, 17, 502, 5825, 6038, 21, 8618, 6030, 12555, 12556, 5420, 13084, 13085, 13086, 8620, 13087, 6032, 5835, 5828, 7819, 7818, 13088, 12554, 2]
 // Exports: createExperimentEmbed, default
 
-// Module 12975 (ExperimentEmbed)
+// Module 13083 (ExperimentEmbed)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import themes from "themes" /* 5420 */;
@@ -14,11 +14,11 @@ import ExperimentDevToolsUtils from "ExperimentDevToolsUtils" /* 6032 */;
 import Constants from "Constants" /* 6038 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8618 */;
 import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8620 */;
-import useCodedLinksExperimentEmbeds from "useCodedLinksExperimentEmbeds" /* 12437 */;
-import useLegacyExperiments from "useLegacyExperiments" /* 12438 */;
-import useApexExperiments from "useApexExperiments" /* 12439 */;
-import useExperimentAssignments from "useExperimentAssignments" /* 12978 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12979 */;
+import useCodedLinksExperimentEmbeds from "useCodedLinksExperimentEmbeds" /* 12554 */;
+import useLegacyExperiments from "useLegacyExperiments" /* 12555 */;
+import useApexExperiments from "useApexExperiments" /* 12556 */;
+import useExperimentAssignments from "useExperimentAssignments" /* 13086 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13087 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
@@ -239,9 +239,9 @@ export function createExperimentEmbed(url, arg1) {
   resolveAssetSource = Image.resolveAssetSource;
   const tmp4Result10 = themes;
   if (tmp4Result10.isThemeDark(arg1)) {
-    tmpResult = tmp(12976);
+    tmpResult = tmp(13084);
   } else {
-    tmpResult = tmp(12977);
+    tmpResult = tmp(13085);
   }
   return obj7;
 }

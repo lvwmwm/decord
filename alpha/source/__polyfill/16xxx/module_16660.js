@@ -1,13 +1,12 @@
 // Module ID: 16660
 // Function ID: 16661
-// Dependencies: [16649]
+// Dependencies: [16658]
 
 // Module 16660
-import _mod16649 from "module_16649" /* 16649 */;
+import _mod16658 from "module_16658" /* 16658 */;
 
 
-export default (arg0, arg1, arg2) => {
-  const obj = new _mod16649(arg0, arg2);
-  const tmp = new _mod16649(arg1, arg2);
-  return obj.intersects(tmp, arg2);
+export default (arr, arg1) => {
+  let closure_0 = arg1;
+  return arr.sort((arg0, arg1) => _mod16658(arg1, arg0, closure_0));
 };

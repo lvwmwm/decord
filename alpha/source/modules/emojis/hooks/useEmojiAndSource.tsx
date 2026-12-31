@@ -1,10 +1,10 @@
-// Module ID: 11624
-// Function ID: 11625
+// Module ID: 11789
+// Function ID: 11790
 // Name: useEmojiAndSource
 // Dependencies: [5, 32, 19, 5262, 6284, 6875, 1071, 5347, 563, 2]
 // Exports: useEmojiAndSource
 
-// Module 11624 (useEmojiAndSource)
+// Module 11789 (useEmojiAndSource)
 import Constants from "Constants" /* 1071 */;
 import EmojiTypes from "EmojiTypes" /* 5347 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

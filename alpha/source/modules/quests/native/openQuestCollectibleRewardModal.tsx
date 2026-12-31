@@ -1,10 +1,10 @@
-// Module ID: 15108
-// Function ID: 15109
+// Module ID: 15189
+// Function ID: 15190
 // Name: openQuestCollectibleRewardModal
 // Dependencies: [1392, 6272, 21, 5398, 575, 504, 10051, 9930, 5926, 1114, 9905, 10628, 2]
 // Exports: openQuestCollectibleRewardModal
 
-// Module 15108 (openQuestCollectibleRewardModal)
+// Module 15189 (openQuestCollectibleRewardModal)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;

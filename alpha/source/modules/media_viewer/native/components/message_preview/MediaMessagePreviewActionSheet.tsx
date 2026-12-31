@@ -1,9 +1,9 @@
-// Module ID: 15340
-// Function ID: 15341
+// Module ID: 15366
+// Function ID: 15367
 // Name: MediaMessagePreviewActionSheet
-// Dependencies: [19, 21, 5226, 11527, 5835, 1100, 7869, 6116, 8492, 7877, 7879, 12073, 1114, 11928, 11646, 2]
+// Dependencies: [19, 21, 5226, 11694, 5835, 1100, 7869, 6116, 8492, 7877, 7879, 11489, 1114, 12092, 11811, 2]
 
-// Module 15340 (MediaMessagePreviewActionSheet)
+// Module 15366 (MediaMessagePreviewActionSheet)
 import router_utils from "router_utils" /* 1100 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;

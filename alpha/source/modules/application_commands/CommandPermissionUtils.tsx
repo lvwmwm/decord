@@ -1,10 +1,10 @@
-// Module ID: 11235
-// Function ID: 11236
+// Module ID: 11237
+// Function ID: 11238
 // Name: CommandPermissionUtils
-// Dependencies: [5253, 5262, 6896, 1071, 11236, 10171, 8485, 2126, 1083, 8071, 38, 8483, 8484, 2]
+// Dependencies: [5253, 5262, 6896, 1071, 11238, 10171, 8485, 2126, 1083, 8071, 38, 8483, 8484, 2]
 // Exports: computeAllowedForChannel, hasAccess
 
-// Module 11235 (CommandPermissionUtils)
+// Module 11237 (CommandPermissionUtils)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;

@@ -1,10 +1,10 @@
-// Module ID: 15695
-// Function ID: 15696
+// Module ID: 15722
+// Function ID: 15723
 // Name: conjurePreviewPresenceConnection
 // Dependencies: [572, 8001, 2]
 // Exports: sendConjurePreviewActivity
 
-// Module 15695 (conjurePreviewPresenceConnection)
+// Module 15722 (conjurePreviewPresenceConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import conjureProjectSockets from "conjureProjectSockets" /* 8001 */;
 import size from "module_2" /* 2 */;

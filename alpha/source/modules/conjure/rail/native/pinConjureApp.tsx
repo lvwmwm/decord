@@ -1,17 +1,17 @@
-// Module ID: 11040
-// Function ID: 11041
+// Module ID: 11042
+// Function ID: 11043
 // Name: pinConjureApp
-// Dependencies: [5, 8008, 5552, 8000, 6117, 1114, 4499, 7995, 11041, 11043, 2128, 11044, 11045, 11048, 7908, 5966, 2]
+// Dependencies: [5, 8008, 5552, 8000, 6117, 1114, 4499, 7995, 11043, 11045, 2128, 11046, 11047, 11050, 7908, 5966, 2]
 // Exports: openConjurePinnedAppNative, pinConjureApp
 
-// Module 11040 (pinConjureApp)
+// Module 11042 (pinConjureApp)
 import _modDef4499 from "module_4499" /* 4499 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import conjureLegacyPinnedApps from "conjureLegacyPinnedApps" /* 7995 */;
 import ConjureRailActionCreators from "ConjureRailActionCreators" /* 8000 */;
-import PinUprightIcon from "PinUprightIcon" /* 11041 */;
-import conjurePinnedAppUnread from "conjurePinnedAppUnread" /* 11044 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 11045 */;
+import PinUprightIcon from "PinUprightIcon" /* 11043 */;
+import conjurePinnedAppUnread from "conjurePinnedAppUnread" /* 11046 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 11047 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConjurePreviewSurfaceOrderStore from "ConjurePreviewSurfaceOrderStore" /* 8008 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -232,30 +232,30 @@ export function pinConjureApp(id, name) {
     if ("limit_reached" !== pinConjureAppToRailResult) {
       if (null != name) {
         let formatToPlainStringResult;
-        let tmp6;
+        let tmp10;
         if (name.trim().length > 0) {
-          const intl2 = tmp(1114).intl;
+          const intl3 = tmp(1114).intl;
           const obj2 = { name };
-          formatToPlainStringResult = intl2.formatToPlainString(_modDef4499.hGbAQf, obj2);
-          tmp6 = importDefault;
+          formatToPlainStringResult = intl3.formatToPlainString(_modDef4499.hGbAQf, obj2);
+          tmp10 = importDefault;
         }
         const obj3 = { text: formatToPlainStringResult, icon: PinUprightIcon.PinUprightIcon };
-        const open = tmp6(6117).open;
-        tmp6(6117);
-        open("CONJURE_RAIL_APP_PINNED", obj3);
+        const open2 = tmp10(6117).open;
+        tmp10(6117);
+        open2("CONJURE_RAIL_APP_PINNED", obj3);
       }
-      const intl = tmp(1114).intl;
-      tmp6 = importDefault;
-      formatToPlainStringResult = intl.string(_modDef4499.hVSN9B);
+      const intl2 = tmp(1114).intl;
+      tmp10 = importDefault;
+      formatToPlainStringResult = intl2.string(_modDef4499.hVSN9B);
     } else {
       const obj4 = { text: formatToPlainString(prop, obj5), variant: "critical" };
-      const open2 = ToastActionCreatorsDefault.open;
+      const open = ToastActionCreatorsDefault.open;
       ToastActionCreatorsDefault;
-      const intl3 = tmp(1114).intl;
-      formatToPlainString = intl3.formatToPlainString;
+      const intl = tmp(1114).intl;
+      formatToPlainString = intl.formatToPlainString;
       obj5 = { limit: conjureLegacyPinnedApps.MAX_PINNED_CONJURE_APPS };
       prop = _modDef4499["+Z5gW5"];
-      open2("CONJURE_RAIL_APP_PIN_LIMIT", obj4);
+      open("CONJURE_RAIL_APP_PIN_LIMIT", obj4);
     }
   }
 }

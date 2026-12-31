@@ -1,9 +1,9 @@
-// Module ID: 12271
-// Function ID: 12272
+// Module ID: 12390
+// Function ID: 12391
 // Name: LikelyAtoWarningBanner
-// Dependencies: [19, 10881, 12272, 1071, 1081, 21, 5398, 575, 12273, 12274, 5974, 11449, 8189, 6114, 12275, 1114, 12278, 2128, 5926, 12288, 2]
+// Dependencies: [19, 10881, 12391, 1071, 1081, 21, 5398, 575, 12392, 12393, 5974, 11643, 8189, 6114, 12394, 1114, 12397, 2128, 5926, 12407, 2]
 
-// Module 12271 (LikelyAtoWarningBanner)
+// Module 12390 (LikelyAtoWarningBanner)
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
@@ -14,12 +14,12 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import LinkingDefault from "Linking" /* 6114 */;
 import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8189 */;
 import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10881 */;
-import MuteSettingsUtils from "MuteSettingsUtils" /* 11449 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 12273 */;
-import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 12274 */;
-import LikelyAtoMoreTipsModalActionItemsDefault from "LikelyAtoMoreTipsModalActionItems" /* 12288 */;
+import MuteSettingsUtils from "MuteSettingsUtils" /* 11643 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 12392 */;
+import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 12393 */;
+import LikelyAtoMoreTipsModalActionItemsDefault from "LikelyAtoMoreTipsModalActionItems" /* 12407 */;
 import react_mod from "react" /* 19 */;
-import Constants from "Constants" /* 12272 */;
+import Constants from "Constants" /* 12391 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -113,7 +113,7 @@ class LikelyAtoWarningBanner {
           learnMore: authStore(Text, obj3)
         };
         ModalActionCreatorsDefault;
-        const tmp2 = asyncRequire(12278, dependencyMap.paths);
+        const tmp2 = asyncRequire(12397, dependencyMap.paths);
         intl = intl5.intl;
         obj2 = {
           senderId,

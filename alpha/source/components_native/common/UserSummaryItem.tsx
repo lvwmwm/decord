@@ -1,10 +1,10 @@
-// Module ID: 12567
-// Function ID: 12568
+// Module ID: 12683
+// Function ID: 12684
 // Name: UserSummaryItem
 // Dependencies: [19, 17, 5311, 21, 5398, 575, 1189, 504, 1419, 6022, 1114, 5926, 2]
 // Exports: default
 
-// Module 12567 (UserSummaryItem)
+// Module 12683 (UserSummaryItem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

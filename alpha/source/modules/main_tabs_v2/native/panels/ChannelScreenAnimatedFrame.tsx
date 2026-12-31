@@ -1,10 +1,10 @@
-// Module ID: 18825
-// Function ID: 18826
+// Module ID: 18844
+// Function ID: 18845
 // Name: ChannelScreenAnimatedFrame
 // Dependencies: [19, 17, 21, 5398, 575, 1637, 1662, 9299, 2]
 // Exports: default
 
-// Module 18825 (ChannelScreenAnimatedFrame)
+// Module 18844 (ChannelScreenAnimatedFrame)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;

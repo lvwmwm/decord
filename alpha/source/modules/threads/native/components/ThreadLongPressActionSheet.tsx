@@ -1,10 +1,10 @@
-// Module ID: 18939
-// Function ID: 18940
+// Module ID: 18958
+// Function ID: 18959
 // Name: ThreadLongPressActionSheet
-// Dependencies: [19, 5250, 5262, 5577, 5591, 5332, 1071, 21, 11366, 1114, 11367, 11369, 7152, 7778, 11017, 6129, 8446, 11356, 9310, 6144, 10850, 11517, 6986, 10248, 8444, 6131, 11360, 11371, 5835, 11448, 2128, 9464, 11373, 12042, 504, 7949, 12, 9323, 6023, 5226, 12045, 6874, 1189, 7877, 12046, 7879, 11928, 7869, 6116, 2]
+// Dependencies: [19, 5250, 5262, 5577, 5591, 5332, 1071, 21, 11560, 1114, 11561, 11563, 7152, 7778, 11017, 6129, 8446, 11550, 9310, 6144, 10850, 11684, 6986, 10248, 8444, 6131, 11554, 11565, 5835, 11642, 2128, 9464, 11567, 12159, 504, 7949, 12, 9323, 6023, 5226, 12162, 6874, 1189, 7877, 12163, 7879, 12092, 7869, 6116, 2]
 // Exports: default
 
-// Module 18939 (ThreadLongPressActionSheet)
+// Module 18958 (ThreadLongPressActionSheet)
 import _modDef12 from "module_12" /* 12 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
@@ -69,7 +69,7 @@ function ThreadLongPressActionSheetConnected(channel) {
   const items2 = [ReadStateStore];
   const obj3 = channel(504);
   const stateFromStores1 = obj3.useStateFromStores(items2, () => ReadStateStore.hasUnreadOrMentions(channel.id));
-  const obj4 = channel(11369);
+  const obj4 = channel(11563);
   const canMarkChannelUnread = obj4.useCanMarkChannelUnread(channel);
   const obj5 = channel(7949);
   const canManageThread = obj5.useCanManageThread(channel);
@@ -92,7 +92,7 @@ function ThreadLongPressActionSheetConnected(channel) {
   const tmp15 = onClose(6023)(channel);
   const DeveloperMode = channel(5226).DeveloperMode;
   let setting = DeveloperMode.useSetting();
-  const tmp17 = onClose(12045)(channel);
+  const tmp17 = onClose(12162)(channel);
   if (null != stateFromStores) {
     const obj11 = { guild: stateFromStores, size: tmp(6874).GuildIconSizes.LARGE };
     const tmp13Result = onClose(6874);
@@ -113,7 +113,7 @@ function ThreadLongPressActionSheetConnected(channel) {
     }
   }
   const obj13 = { sectionKey: "mark-as-read", buttons: [] };
-  const MarkChannelUnreadExperiment = tmp(11366).MarkChannelUnreadExperiment;
+  const MarkChannelUnreadExperiment = tmp(11560).MarkChannelUnreadExperiment;
   if (MarkChannelUnreadExperiment.getConfig({ location: "thread_action_sheet" }).enabled) {
     if (!stateFromStores1) {
       if (canMarkChannelUnread) {
@@ -121,7 +121,7 @@ function ThreadLongPressActionSheetConnected(channel) {
         const push = buttons.push;
         const obj14 = {
           label: intl.string(tmp(1114).t.RpE9k7),
-          IconComponent: tmp(11367).ChatMarkUnreadIcon,
+          IconComponent: tmp(11561).ChatMarkUnreadIcon,
           onPress() {
                   onClose(paths[11])(channel.id);
                 }
@@ -172,7 +172,7 @@ function ThreadLongPressActionSheetConnected(channel) {
         }
         const obj18 = {
           label: stringResult,
-          IconComponent: tmp(11356).GroupPlusIcon,
+          IconComponent: tmp(11550).GroupPlusIcon,
           onPress() {
                   const obj = onClose(paths[16]);
                   obj.joinThread(channel, "Context Menu");
@@ -261,7 +261,7 @@ function ThreadLongPressActionSheetConnected(channel) {
             string6Result = string6(t6["jeyb/W"]);
           }
           obj22.label = string6Result;
-          obj22.IconComponent = tmp(11517).LockUnlockedIcon;
+          obj22.IconComponent = tmp(11684).LockUnlockedIcon;
           obj22.onPress = function onPress() {
             const obj = onClose(paths[16]);
             obj.unlockThread(channel);
@@ -351,7 +351,7 @@ function ThreadLongPressActionSheetConnected(channel) {
           string8Result1 = string8(t8.bUUd8q);
         }
         obj26.label = string8Result1;
-        obj26.IconComponent = tmp(11371).BellSlashIcon;
+        obj26.IconComponent = tmp(11565).BellSlashIcon;
         obj26.onPress = function onPress() {
           const openLazy = onClose(paths[28]).openLazy;
           onClose(paths[28]);
@@ -366,7 +366,7 @@ function ThreadLongPressActionSheetConnected(channel) {
       const push11 = buttons9.push;
       const obj27 = {
         label: intl12.string(tmp(1114).t.h850Ss),
-        IconComponent: tmp(11373).ChannelNotificationIcon,
+        IconComponent: tmp(11567).ChannelNotificationIcon,
         onPress() {
               const obj = channel(paths[33]);
               const result = obj.showThreadNotificationsBottomSheet(channel);
@@ -383,7 +383,7 @@ function ThreadLongPressActionSheetConnected(channel) {
           onClose();
         }
       }, items7);
-      const obj28 = { header: tmp18(tmp(12046).ActionSheetIconHeader, obj29), children: items8 };
+      const obj28 = { header: tmp18(tmp(12163).ActionSheetIconHeader, obj29), children: items8 };
       const ActionSheet = tmp(7877).ActionSheet;
       obj29 = { title: tmp15, icon: tmp19 };
       items8 = [
@@ -441,7 +441,7 @@ function ThreadLongPressActionSheetConnected(channel) {
                 }
         };
         ActionSheetRow = tmp(7879).ActionSheetRow;
-        obj32 = { IconComponent: tmp(11928).IdIcon };
+        obj32 = { IconComponent: tmp(12092).IdIcon };
         Icon = tmp(7879).ActionSheetRow.Icon;
         intl13 = tmp(1114).intl;
         let str = "developer-actions";

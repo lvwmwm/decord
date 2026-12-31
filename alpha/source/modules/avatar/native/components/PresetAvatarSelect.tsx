@@ -1,24 +1,24 @@
-// Module ID: 15864
-// Function ID: 15865
+// Module ID: 15891
+// Function ID: 15892
 // Name: PresetAvatarSelect
-// Dependencies: [19, 17, 21, 15865, 15866, 15867, 15868, 15869, 15870, 15871, 15872, 1150, 1114, 5398, 575, 5926, 7032, 6122, 2]
+// Dependencies: [19, 17, 21, 15892, 15893, 15894, 15895, 15896, 15897, 15898, 15899, 1150, 1114, 5398, 575, 5926, 7032, 6122, 2]
 // Exports: default, getDefaultAvatar
 
-// Module 15864 (PresetAvatarSelect)
+// Module 15891 (PresetAvatarSelect)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import react_nativeDefault from "react-native" /* 1150 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import Pressables from "Pressables" /* 7032 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15865 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 15866 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 15867 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 15868 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 15869 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 15870 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 15871 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 15872 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15892 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 15893 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 15894 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 15895 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 15896 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 15897 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 15898 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 15899 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,10 +1,10 @@
-// Module ID: 15430
-// Function ID: 15431
+// Module ID: 15456
+// Function ID: 15457
 // Name: useHandleBuyNow
-// Dependencies: [5, 32, 19, 1071, 3, 14428, 8521, 5835, 10628, 1634, 9807, 5214, 6117, 1114, 2]
+// Dependencies: [5, 32, 19, 1071, 3, 14510, 8521, 5835, 10628, 1634, 9807, 5214, 6117, 1114, 2]
 // Exports: default, useHandleBuyNow
 
-// Module 15430 (useHandleBuyNow)
+// Module 15456 (useHandleBuyNow)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -106,7 +106,7 @@ function useHandleBuyNow(product) {
     },
     orderId
   };
-  const tmp3 = onBuySettled(14428)(obj);
+  const tmp3 = onBuySettled(14510)(obj);
   react = tmp3;
   let obj2 = {
     handleBuyNow: react.useCallback(isBuying(function*(arg0, value) {

@@ -1,10 +1,10 @@
-// Module ID: 11234
-// Function ID: 11235
+// Module ID: 11236
+// Function ID: 11237
 // Name: ApplicationCommandQueryApi
-// Dependencies: [32, 19, 5262, 10166, 6896, 1071, 8483, 10172, 504, 10174, 1258, 2126, 10171, 11235, 8485, 2]
+// Dependencies: [32, 19, 5262, 10166, 6896, 1071, 8483, 10172, 504, 10174, 1258, 2126, 10171, 11237, 8485, 2]
 // Exports: executeQuery, getCachedApplicationSection, getCachedCommand, getCachedResults, getChangeKeys, useAccessibleCommandsForApplication, useCachedResults, useCommand, useDiscovery, useQuery
 
-// Module 11234 (ApplicationCommandQueryApi)
+// Module 11236 (ApplicationCommandQueryApi)
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import Server from "Server" /* 2126 */;
@@ -13,7 +13,7 @@ import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8483 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8485 */;
 import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10172 */;
 import ApplicationCommandBuiltIns from "ApplicationCommandBuiltIns" /* 10174 */;
-import CommandPermissionUtils from "CommandPermissionUtils" /* 11235 */;
+import CommandPermissionUtils from "CommandPermissionUtils" /* 11237 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -568,7 +568,7 @@ export function useCommand(arg0, commandId) {
         }
       }
     }
-    return { command: "channelId", application: "guildId" };
+    return { command: "AnalyticEvents", application: "Symbol" };
   }, items);
 }
 export { useCommandsForApplication };

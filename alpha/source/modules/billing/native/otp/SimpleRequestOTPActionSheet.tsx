@@ -1,10 +1,10 @@
-// Module ID: 18431
-// Function ID: 18432
+// Module ID: 18450
+// Function ID: 18451
 // Name: SimpleRequestOTPActionSheet
-// Dependencies: [5, 32, 19, 17, 1392, 6795, 1071, 1394, 21, 3, 1637, 10679, 504, 12388, 8521, 2117, 10330, 14428, 5835, 5834, 8534, 5925, 5926, 7025, 5940, 10777, 1273, 10491, 7819, 10770, 2]
+// Dependencies: [5, 32, 19, 17, 1392, 6795, 1071, 1394, 21, 3, 1637, 10679, 504, 12505, 8521, 2117, 10330, 14510, 5835, 5834, 8534, 5925, 5926, 7025, 5940, 10777, 1273, 10491, 7819, 10770, 2]
 // Exports: default
 
-// Module 18431 (SimpleRequestOTPActionSheet)
+// Module 18450 (SimpleRequestOTPActionSheet)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
@@ -42,7 +42,7 @@ function GiftPurchaseSKUView(selectedSkuId) {
   let obj7;
   let tmp16;
   let tmp17;
-  const f118435 = () => {
+  const f118553 = () => {
     let items;
     if (null == c5) {
       items = ["Loading...", "Loading..."];
@@ -130,7 +130,7 @@ function GiftPurchaseSKUView(selectedSkuId) {
   let obj3 = selectedSkuId(504);
   let items = [closure_8];
   const stateFromStores = obj3.useStateFromStores(items, () => SKUStore.get(selectedSkuId));
-  let obj4 = selectedSkuId(12388);
+  let obj4 = selectedSkuId(12505);
   const fetchCollectiblesProduct = obj4.useFetchCollectiblesProduct(selectedSkuId);
   const product = fetchCollectiblesProduct.product;
   react = product;
@@ -280,10 +280,10 @@ function GiftPurchaseSKUView(selectedSkuId) {
     giftParams: obj7
   };
   obj7 = { isGift: true, options: { recipient_id: giftRecipientId, custom_message: giftMessage, gift_style: giftStyle } };
-  closure_8 = tmp(14428)(obj6);
+  closure_8 = tmp(14510)(obj6);
   const items5 = [product];
-  [tmp16, tmp17] = tmp3(obj.useMemo(f118435, items5), 2);
-  tmp3(obj.useMemo(f118435, items5), 2);
+  [tmp16, tmp17] = tmp3(obj.useMemo(f118553, items5), 2);
+  tmp3(obj.useMemo(f118553, items5), 2);
   if (!isFetching) {
     isFetching = first;
   }

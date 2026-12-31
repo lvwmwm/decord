@@ -1,21 +1,20 @@
-// Module ID: 16501
-// Function ID: 16502
+// Module ID: 16523
+// Function ID: 16524
 // Name: UserProfileWidgetOptionConjureButton
-// Dependencies: [19, 17, 21, 5398, 575, 5835, 16502, 11168, 5926, 1114, 4499, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 11357, 11170, 5926, 1114, 4499, 2]
 // Exports: default
 
-// Module 16501 (UserProfileWidgetOptionConjureButton)
+// Module 16523 (UserProfileWidgetOptionConjureButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import MagicWandIcon2 from "MagicWandIcon" /* 11168 */;
+import MagicWandIcon2 from "MagicWandIcon" /* 11170 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
-const require = globalThis.__r;
 let dependencyMap;
 
 let hasOwnProperty;
@@ -42,9 +41,7 @@ export default function UserProfileWidgetOptionConjureButton(arg0) {
   dependencyMap = closure_7();
   let obj = {
     onPress: react.useCallback(() => {
-      const obj = require("ActionSheetActionCreators");
-      const obj2 = { content: closure_1_5(padding(button[6]), {}), key: require("ConjureCustomWidgetSheet").CONJURE_CUSTOM_WIDGET_SHEET_KEY, stackingBehavior: "stack" };
-      obj.showActionSheet(obj2);
+      padding(button[5])({ surface: "profile_widget", guildId: null });
     }, []),
     accessibilityRole: "button",
     style(pressed) {

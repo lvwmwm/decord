@@ -1,15 +1,15 @@
-// Module ID: 13075
-// Function ID: 13076
+// Module ID: 13179
+// Function ID: 13180
 // Name: ColorBlock
-// Dependencies: [19, 17, 21, 5398, 575, 1089, 7032, 5395, 1189, 12557, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 1089, 7032, 5395, 1189, 12673, 2]
 
-// Module 13075 (ColorBlock)
+// Module 13179 (ColorBlock)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12557 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12673 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

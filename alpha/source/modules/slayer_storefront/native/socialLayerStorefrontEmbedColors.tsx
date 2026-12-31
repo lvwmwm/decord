@@ -1,9 +1,9 @@
-// Module ID: 15494
-// Function ID: 15495
+// Module ID: 15520
+// Function ID: 15521
 // Name: socialLayerStorefrontEmbedColors
 // Dependencies: [5398, 575, 2]
 
-// Module 15494 (socialLayerStorefrontEmbedColors)
+// Module 15520 (socialLayerStorefrontEmbedColors)
 import nativeDefault from "native" /* 575 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

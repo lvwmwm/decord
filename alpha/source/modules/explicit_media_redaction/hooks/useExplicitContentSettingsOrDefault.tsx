@@ -1,10 +1,10 @@
-// Module ID: 17461
-// Function ID: 17462
+// Module ID: 17482
+// Function ID: 17483
 // Name: useExplicitContentSettingsOrDefault
 // Dependencies: [1234, 563, 8509, 8513, 2]
 // Exports: useExplicitContentSettingOrDefault, useGoreContentSettingOrDefault
 
-// Module 17461 (useExplicitContentSettingsOrDefault)
+// Module 17482 (useExplicitContentSettingsOrDefault)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8509 */;
 import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8513 */;

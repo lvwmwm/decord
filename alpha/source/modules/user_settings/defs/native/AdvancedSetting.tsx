@@ -1,13 +1,13 @@
-// Module ID: 18253
-// Function ID: 18254
+// Module ID: 18274
+// Function ID: 18275
 // Name: AdvancedSetting
-// Dependencies: [1071, 12411, 1114, 10947, 18254, 2]
+// Dependencies: [1071, 12528, 1114, 10947, 18275, 2]
 
-// Module 18253 (AdvancedSetting)
+// Module 18274 (AdvancedSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import SettingsIcon from "SettingsIcon" /* 10947 */;
-import SettingBuilders from "SettingBuilders" /* 12411 */;
+import SettingBuilders from "SettingBuilders" /* 12528 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

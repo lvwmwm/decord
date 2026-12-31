@@ -1,8 +1,8 @@
-// Module ID: 14617
-// Function ID: 14618
+// Module ID: 14698
+// Function ID: 14699
 // Dependencies: [2]
 
-// Module 14617
+// Module 14698
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/illustrations/img_tier_0_marketing_emojis-3x.png.js");

@@ -1,18 +1,18 @@
-// Module ID: 17510
-// Function ID: 17511
+// Module ID: 17531
+// Function ID: 17532
 // Name: FamilyCenterLockedParent
-// Dependencies: [19, 17, 8517, 21, 5398, 575, 8207, 6063, 17505, 17511, 17506, 8271, 5926, 6258, 5940, 1114, 3751, 2935, 2]
+// Dependencies: [19, 17, 8517, 21, 5398, 575, 8207, 6063, 17526, 17532, 17527, 8271, 5926, 6258, 5940, 1114, 3751, 2935, 2]
 // Exports: default
 
-// Module 17510 (FamilyCenterLockedParent)
+// Module 17531 (FamilyCenterLockedParent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3751 from "module_3751" /* 3751 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6063 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8207 */;
 import FamilyCenterConstants from "FamilyCenterConstants" /* 8517 */;
-import useUserAgeGroupDefault from "useUserAgeGroup" /* 17505 */;
-import useSelectedTabDefault from "useSelectedTab" /* 17506 */;
+import useUserAgeGroupDefault from "useUserAgeGroup" /* 17526 */;
+import useSelectedTabDefault from "useSelectedTab" /* 17527 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -50,7 +50,7 @@ export default function FamilyCenterLockedParent(showDisconnect) {
   let handleTabChange;
   const tmp = closure_8();
   const tmp4 = useUserAgeGroupDefault();
-  const obj = handleTabChange(17511);
+  const obj = handleTabChange(17532);
   const parentAgeLockoutCopy = obj.getParentAgeLockoutCopy("teen" === tmp4);
   ({ title, description } = parentAgeLockoutCopy);
   handleTabChange = useSelectedTabDefault().handleTabChange;

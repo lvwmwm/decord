@@ -1,10 +1,10 @@
-// Module ID: 19027
-// Function ID: 19028
+// Module ID: 19046
+// Function ID: 19047
 // Name: GuildActionRows
-// Dependencies: [19, 17, 9996, 5577, 5963, 7632, 6267, 21, 5398, 575, 12542, 7934, 5234, 563, 9992, 5974, 12541, 2128, 13888, 13832, 1114, 16572, 2]
+// Dependencies: [19, 17, 9996, 5577, 5963, 7632, 6267, 21, 5398, 575, 12658, 7934, 5234, 563, 9992, 5974, 12657, 2128, 13977, 13921, 1114, 16593, 2]
 // Exports: GuildRolesAndChannelsRow
 
-// Module 19027 (GuildActionRows)
+// Module 19046 (GuildActionRows)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -37,7 +37,7 @@ export function GuildRolesAndChannelsRow(guild) {
   const selected = guild.selected;
   let id;
   const tmp = closure_10();
-  const tmp4 = id(12542)(guild);
+  const tmp4 = id(12658)(guild);
   const tmp2 = id;
   id = guild.id;
   let obj = guild(7934);
@@ -52,11 +52,11 @@ export function GuildRolesAndChannelsRow(guild) {
   const callback = react.useCallback(() => {
     const obj = ModalActionCreatorsDefault;
     const obj2 = { guildId: id };
-    obj.pushLazy(asyncRequire(12541, dependencyMap.paths), obj2, closure_7);
+    obj.pushLazy(asyncRequire(12657, dependencyMap.paths), obj2, closure_7);
   }, items2);
-  let SELECTED = guild(13888).ChannelModes.DEFAULT;
+  let SELECTED = guild(13977).ChannelModes.DEFAULT;
   if (selected) {
-    SELECTED = tmp5(13888).ChannelModes.SELECTED;
+    SELECTED = tmp5(13977).ChannelModes.SELECTED;
   }
   let tmp10 = !result;
   if (result) {
@@ -67,9 +67,9 @@ export function GuildRolesAndChannelsRow(guild) {
   }
   let tmp11 = null;
   if (tmp10) {
-    tmp11 = <View style={tmp.channelInfoContainer}>{jsx(guild(13832).NewBadge, {})}</View>;
+    tmp11 = <View style={tmp.channelInfoContainer}>{jsx(guild(13921).NewBadge, {})}</View>;
   }
-  tmp2(13888);
+  tmp2(13977);
   const intl = tmp5(1114).intl;
   const string = intl.string;
   const t = tmp5(1114).t;
@@ -78,7 +78,7 @@ export function GuildRolesAndChannelsRow(guild) {
   } else {
     stringResult = string(t.et6wav);
   }
-  const BaseChannelName = tmp5(13888).BaseChannelName;
+  const BaseChannelName = tmp5(13977).BaseChannelName;
   const intl2 = tmp5(1114).intl;
   const string2 = intl2.string;
   const t2 = tmp5(1114).t;
@@ -87,7 +87,7 @@ export function GuildRolesAndChannelsRow(guild) {
   } else {
     string2(t2.et6wav);
   }
-  ({ mode: SELECTED, IconComponent: guild(16572).ChannelListMagnifyingGlassIcon });
-  const BaseChannelIcon = tmp5(13888).BaseChannelIcon;
+  ({ mode: SELECTED, IconComponent: guild(16593).ChannelListMagnifyingGlassIcon });
+  const BaseChannelIcon = tmp5(13977).BaseChannelIcon;
   return <tmp2Result onPress={callback} style={tmp.container} accessible accessibilityLabel={stringResult} accessibilityState={{ selected }} mode={SELECTED} name={null} icon={null} channelInfo={tmp11} />;
 }

@@ -1,16 +1,16 @@
-// Module ID: 19171
-// Function ID: 19172
+// Module ID: 19190
+// Function ID: 19191
 // Name: GuildsBar
-// Dependencies: [19, 21, 5398, 19172, 19180, 18999, 19250, 12464, 7190, 6877, 7609, 19251, 2]
+// Dependencies: [19, 21, 5398, 19191, 19199, 19018, 19269, 12580, 7190, 6877, 7609, 19270, 2]
 
-// Module 19171 (GuildsBar)
+// Module 19190 (GuildsBar)
 import NativeViewDefault from "NativeView" /* 6877 */;
 import FastListDefault from "FastList" /* 7609 */;
-import StartupProfilerDefault from "StartupProfiler" /* 12464 */;
-import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18999 */;
-import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 19172 */;
-import useGuildsBarPropsDefault from "useGuildsBarProps" /* 19180 */;
-import reactDefault from "react" /* 19250 */;
+import StartupProfilerDefault from "StartupProfiler" /* 12580 */;
+import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 19018 */;
+import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 19191 */;
+import useGuildsBarPropsDefault from "useGuildsBarProps" /* 19199 */;
+import reactDefault from "react" /* 19269 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -19,7 +19,7 @@ import size from "module_2" /* 2 */;
 let closure_4;
 let hasOwnProperty;
 let tmp2;
-const GuildsBarDragPreviewDefault = tmp2(19251);
+const GuildsBarDragPreviewDefault = tmp2(19270);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let closure_6 = createStyles.createStyles({ wrapper: { position: "relative", overflow: "visible", flex: 1 } });
 const memoResult = react.memo(function GuildsBar(enableHome) {
@@ -53,7 +53,7 @@ const memoResult = react.memo(function GuildsBar(enableHome) {
     const result = obj.registerGuildVisibilityMethod(fastListRef);
   }, items);
   reactDefault(listProps.chunkBase, fastListRef);
-  let obj = { profile: fastListRef(12464).Profiles.Guilds, children: closure_4(GestureDetector, obj2) };
+  let obj = { profile: fastListRef(12580).Profiles.Guilds, children: closure_4(GestureDetector, obj2) };
   const tmp9 = StartupProfilerDefault;
   obj2 = { gesture, children: tmp10(tmp11, obj3) };
   GestureDetector = fastListRef(7190).GestureDetector;

@@ -1,10 +1,10 @@
-// Module ID: 13153
-// Function ID: 13154
+// Module ID: 13256
+// Function ID: 13257
 // Name: AppealIngestionPolicySummary
 // Dependencies: [19, 17, 21, 5398, 575, 8212, 5395, 5926, 1114, 2]
 // Exports: default
 
-// Module 13153 (AppealIngestionPolicySummary)
+// Module 13256 (AppealIngestionPolicySummary)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;

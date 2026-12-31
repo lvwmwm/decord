@@ -1,10 +1,10 @@
-// Module ID: 17835
-// Function ID: 17836
+// Module ID: 17856
+// Function ID: 17857
 // Name: QuestBottomSheetHeader
-// Dependencies: [32, 19, 17, 1392, 21, 5398, 575, 9930, 9944, 12212, 504, 10051, 9942, 17836, 1114, 17791, 6275, 17795, 12215, 5909, 5919, 5926, 7032, 8087, 2]
+// Dependencies: [32, 19, 17, 1392, 21, 5398, 575, 9930, 9944, 12332, 504, 10051, 9942, 17857, 1114, 17812, 6275, 17816, 12335, 5909, 5919, 5926, 7032, 8087, 2]
 // Exports: default
 
-// Module 17835 (QuestBottomSheetHeader)
+// Module 17856 (QuestBottomSheetHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react_native2 from "react-native" /* 5919 */;
@@ -50,9 +50,9 @@ export default function QuestBottomSheetHeader(onNavigateAway) {
   onNavigateAway = onNavigateAway.onNavigateAway;
   let tmp = closure_9();
   let tmp2 = isScreenReaderEnabled;
-  let obj = isScreenReaderEnabled(17795);
+  let obj = isScreenReaderEnabled(17816);
   const questCreative = obj.useQuestCreative(quest);
-  let obj2 = isScreenReaderEnabled(12215);
+  let obj2 = isScreenReaderEnabled(12335);
   let closure_2;
   let gameTitle;
   let c4;
@@ -91,7 +91,7 @@ export default function QuestBottomSheetHeader(onNavigateAway) {
     const obj2 = { quest };
     return obj.hasStreamOnDesktopTask(obj2);
   }, items);
-  const tmp2Result13 = tmp2(12212);
+  const tmp2Result13 = tmp2(12332);
   hasWatchVideoOnMobileTasks = tmp2Result13.useHasWatchVideoOnMobileTasks(quest.config);
   const items1 = [UserStore];
   const tmp2Result14 = tmp2(504);
@@ -101,7 +101,7 @@ export default function QuestBottomSheetHeader(onNavigateAway) {
   const tmp2Result16 = tmp2(9942);
   const isSponsoredPlayQuestResult = tmp2Result16.isSponsoredPlayQuest(quest);
   c11 = isSponsoredPlayQuestResult;
-  const tmp2Result17 = tmp2(17836);
+  const tmp2Result17 = tmp2(17857);
   const questJoinServerBarCopy = tmp2Result17.useQuestJoinServerBarCopy(quest);
   title = undefined;
   if (questJoinServerBarCopy != null) {

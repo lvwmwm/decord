@@ -1,12 +1,12 @@
-// Module ID: 20474
-// Function ID: 20475
+// Module ID: 12315
+// Function ID: 12316
 // Name: conjureAppPictureInPictureLayout
-// Dependencies: [12137, 2154, 2]
+// Dependencies: [12252, 2154, 2]
 // Exports: clampToBounds, getCloseTargetCenter, getPictureInPictureBounds, getPictureInPictureSize, getSnappedPosition, getStackOffsets, getStackedPosition, isOverCloseTarget
 
-// Module 20474 (conjureAppPictureInPictureLayout)
+// Module 12315 (conjureAppPictureInPictureLayout)
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2154 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 12137 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 12252 */;
 import size_mod from "module_2" /* 2 */;
 
 let tmp10;
@@ -38,10 +38,10 @@ clamp.__workletHash = 7077800748984;
 clamp.__initData = tmp2;
 const items1 = [{ code: "(function getPictureInPictureSize_conjureAppPictureInPictureLayoutTsx2(windowWidth,orientationLock){let[PICTURE_IN_PICTURE_WIDTH_RATIO,EmbeddedActivityOrientationLockState]=this.__closure;const width=Math.round(windowWidth*PICTURE_IN_PICTURE_WIDTH_RATIO);const height=Math.round(orientationLock===EmbeddedActivityOrientationLockState.LANDSCAPE?width*9/16:width*16/9);return{width:width,height:height};})" }, 0.3, EmbeddedActivityOrientationLockState.EmbeddedActivityOrientationLockState];
 [tmp3, tmp4, tmp5] = items1;
-function getPictureInPictureSize(windowWidth, stateFromStores) {
+function getPictureInPictureSize(width, stateFromStores) {
   let result;
   let round;
-  const rounded = Math.round(windowWidth * c0);
+  const rounded = Math.round(width * c0);
   size = { width: rounded, height: round(result) };
   const _Math = Math;
   round = Math.round;
@@ -78,8 +78,8 @@ getPictureInPictureBounds.__workletHash = 11032575723639;
 getPictureInPictureBounds.__initData = tmp6;
 const items5 = [{ code: "(function clampToBounds_conjureAppPictureInPictureLayoutTsx4(point,bounds){let[clamp]=this.__closure;return{x:clamp(point.x,bounds.minX,bounds.maxX),y:clamp(point.y,bounds.minY,bounds.maxY)};})" }, clamp];
 [tmp8, tmp9] = items5;
-function clampToBounds(arg0, minX) {
-  const point = { x: _undefined(arg0.x, minX.minX, minX.maxX), y: _undefined(arg0.y, minX.minY, minX.maxY) };
+function clampToBounds(value, minX) {
+  const point = { x: _undefined(value.x, minX.minX, minX.maxX), y: _undefined(value.y, minX.minY, minX.maxY) };
   return point;
 }
 const items6 = [tmp9];
@@ -141,9 +141,9 @@ export const CLOSE_TARGET_HIT_RADIUS = 64;
 export { getPictureInPictureSize };
 export { getPictureInPictureBounds };
 export { clampToBounds };
-export function getStackOffsets(stateFromStoresArray) {
+export function getStackOffsets(mapped1) {
   let closure_0 = 0;
-  return stateFromStoresArray.map((item) => {
+  return mapped1.map((item) => {
     closure_0 = closure_0 + (item + 8);
     return closure_0;
   });

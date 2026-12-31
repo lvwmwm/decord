@@ -1,14 +1,14 @@
-// Module ID: 12073
-// Function ID: 12074
+// Module ID: 11489
+// Function ID: 11490
 // Name: ChatArrowRightIcon
-// Dependencies: [19, 21, 575, 6121, 12074, 2]
+// Dependencies: [19, 21, 575, 6121, 11490, 2]
 // Exports: ChatArrowRightIcon
 
-// Module 12073 (ChatArrowRightIcon)
+// Module 11489 (ChatArrowRightIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 12074 */;
+import AssetRegistry from "AssetRegistry" /* 11490 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

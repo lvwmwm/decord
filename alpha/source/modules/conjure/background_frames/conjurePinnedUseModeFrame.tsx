@@ -1,14 +1,14 @@
-// Module ID: 12176
-// Function ID: 12177
+// Module ID: 12290
+// Function ID: 12291
 // Name: conjurePinnedUseModeFrame
-// Dependencies: [19, 12175, 8009, 5583, 8037, 2]
+// Dependencies: [19, 12289, 8009, 5583, 8037, 2]
 // Exports: clearConjurePinnedUseModeFrame, getConjurePinnedUseModeProjectId, isLeftPinnedUseModeFrame, setConjurePinnedUseModeFrame, useConjurePinnedUseModeVersion
 
-// Module 12176 (conjurePinnedUseModeFrame)
+// Module 12290 (conjurePinnedUseModeFrame)
 import isConjureApplicationDefault from "isConjureApplication" /* 5583 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 8009 */;
 import react from "react" /* 19 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12175 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12289 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

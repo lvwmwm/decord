@@ -1,15 +1,15 @@
-// Module ID: 11348
-// Function ID: 11349
+// Module ID: 11350
+// Function ID: 11351
 // Name: publishConjureCopy
-// Dependencies: [5, 502, 5262, 5330, 5552, 1071, 11097, 7989, 7992, 11027, 11086, 11052, 11088, 1114, 4499, 572, 11064, 11349, 11028, 2]
+// Dependencies: [5, 502, 5262, 5330, 5552, 1071, 11099, 7989, 7992, 11029, 11088, 11054, 11090, 1114, 4499, 572, 11066, 11351, 11030, 2]
 // Exports: publishConjureCopy, resolveConjureCopyDestination
 
-// Module 11348 (publishConjureCopy)
+// Module 11350 (publishConjureCopy)
 import Constants from "Constants" /* 1071 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7989 */;
-import openConjureDestination from "openConjureDestination" /* 11028 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 11097 */;
-import pickPrimaryRemixDestination2 from "pickPrimaryRemixDestination" /* 11349 */;
+import openConjureDestination from "openConjureDestination" /* 11030 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 11099 */;
+import pickPrimaryRemixDestination2 from "pickPrimaryRemixDestination" /* 11351 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildStore from "GuildStore" /* 5262 */;

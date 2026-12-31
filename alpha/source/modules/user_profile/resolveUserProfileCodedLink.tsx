@@ -1,10 +1,10 @@
-// Module ID: 20857
-// Function ID: 20858
+// Module ID: 20864
+// Function ID: 20865
 // Name: resolveUserProfileCodedLink
-// Dependencies: [5, 5250, 8041, 1088, 559, 572, 8995, 1289, 12428, 5490, 12430, 2]
+// Dependencies: [5, 5250, 8041, 1088, 559, 572, 8995, 1289, 12545, 5490, 12547, 2]
 // Exports: default
 
-// Module 20857 (resolveUserProfileCodedLink)
+// Module 20864 (resolveUserProfileCodedLink)
 import BackoffDefault from "Backoff" /* 559 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import maybeFetchUserProfile from "maybeFetchUserProfile" /* 8995 */;

@@ -1,10 +1,10 @@
-// Module ID: 12841
-// Function ID: 12842
+// Module ID: 12953
+// Function ID: 12954
 // Name: canUseStreamSetting
 // Dependencies: [1394, 2183, 8687, 2]
 // Exports: default
 
-// Module 12841 (canUseStreamSetting)
+// Module 12953 (canUseStreamSetting)
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
 import GuildBoostingUtils from "GuildBoostingUtils" /* 8687 */;

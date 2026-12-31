@@ -1,10 +1,10 @@
-// Module ID: 11938
-// Function ID: 11939
+// Module ID: 11409
+// Function ID: 11410
 // Name: MediaKeyboardUtils
-// Dependencies: [5, 1196, 5250, 8449, 5302, 8456, 1633, 1071, 6748, 6735, 10183, 6745, 6747, 6755, 1259, 6749, 6736, 1383, 5355, 11939, 1109, 10676, 5919, 11964, 11480, 12, 2]
+// Dependencies: [5, 1196, 5250, 8449, 5302, 8456, 1633, 1071, 6748, 6735, 10183, 6745, 6747, 6755, 1259, 6749, 6736, 1383, 5355, 11410, 1109, 10676, 5919, 11438, 11439, 12, 2]
 // Exports: addAttachmentForCommand, addImagesFromPicker, animatedIndexThreshold, cropResultToUploadItem, getMediaKeyboardDraftType, handleCameraDialog, handleSelectGift, handleSelectThread, handleViewAllDialog, mediaNodeToUploadItem
 
-// Module 11938 (MediaKeyboardUtils)
+// Module 11409 (MediaKeyboardUtils)
 import _modDef12 from "module_12" /* 12 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -17,7 +17,7 @@ import NativePermissionConstants from "NativePermissionConstants" /* 6748 */;
 import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6755 */;
 import DraftStore from "DraftStore" /* 8449 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10183 */;
-import showMediaKeyboardActionSheet from "showMediaKeyboardActionSheet" /* 11939 */;
+import showMediaKeyboardActionSheet from "showMediaKeyboardActionSheet" /* 11410 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -43,7 +43,7 @@ let tmp;
 let tmp4;
 let unpackModuleId;
 const DeviceUtils = tmp(5355);
-const f105148 = (item) => {
+const f103758 = (item) => {
   obj = { origin };
   const merged = Object.assign(item);
   return obj;
@@ -362,7 +362,7 @@ function addImagesFromPicker(id, items, IMAGE_PICKER) {
       }
       return tmp2;
     });
-    const mapped = found.map(f105148);
+    const mapped = found.map(f103758);
     const obj2 = { files: mapped, channelId: id, draftType: DraftType.ChannelMessage };
     const obj3 = UploadAttachmentActionCreatorsDefault;
     obj3.addFiles(obj2);
@@ -648,7 +648,7 @@ function showSimpleMediaKeyboard(channel) {
               }
               return tmp2;
             });
-            const mapped = found.map(f105148);
+            const mapped = found.map(f103758);
             const obj2 = { files: mapped, channelId: id, draftType: DraftType.ChannelMessage };
             const obj3 = UploadAttachmentActionCreatorsDefault;
             obj3.addFiles(obj2);
@@ -705,7 +705,7 @@ function showSimpleMediaKeyboard(channel) {
               }
               return tmp2;
             });
-            const mapped = found.map(f105148);
+            const mapped = found.map(f103758);
             const obj2 = { files: mapped, channelId: id, draftType: DraftType.ChannelMessage };
             const obj3 = UploadAttachmentActionCreatorsDefault;
             obj3.addFiles(obj2);
@@ -853,7 +853,7 @@ function showSimpleMediaKeyboard(channel) {
               }
               return tmp2;
             });
-            const mapped = found.map(f105148);
+            const mapped = found.map(f103758);
             const obj2 = { files: mapped, channelId: id, draftType: DraftType.ChannelMessage };
             const obj3 = UploadAttachmentActionCreatorsDefault;
             obj3.addFiles(obj2);
@@ -1110,7 +1110,7 @@ export function handleSelectThread(channel, chatInput) {
       const current2 = chatInput.current;
       current2.blur();
     }
-    const tmp7Result = tmp7(11964);
+    const tmp7Result = tmp7(11438);
     const result = tmp7Result.navigateToThreadCreation(channel, "Plus Button");
   }
 }

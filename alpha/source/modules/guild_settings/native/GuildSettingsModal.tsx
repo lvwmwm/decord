@@ -1,17 +1,17 @@
-// Module ID: 20949
-// Function ID: 20950
+// Module ID: 20956
+// Function ID: 20957
 // Name: GuildSettingsModal
-// Dependencies: [32, 19, 5262, 9447, 1071, 21, 18966, 9446, 1267, 1114, 7051, 20950, 20962, 20971, 20972, 20991, 21010, 21015, 21028, 21042, 21057, 21070, 21084, 21086, 20241, 20253, 21094, 21098, 21099, 21131, 21132, 21133, 20255, 18967, 21134, 21135, 21159, 21180, 2771, 21184, 21222, 21225, 21228, 13090, 13103, 13109, 21229, 21237, 21238, 21263, 21285, 21351, 21352, 21366, 21403, 21406, 21407, 21410, 21418, 21419, 1637, 6885, 504, 7535, 2]
+// Dependencies: [32, 19, 5262, 9447, 1071, 21, 18985, 9446, 1267, 1114, 7051, 20957, 20969, 20978, 20979, 20998, 21017, 21022, 21035, 21049, 21064, 21077, 21091, 21093, 20253, 20265, 21101, 21105, 21106, 21138, 21139, 21140, 20267, 18986, 21141, 21142, 21166, 21187, 2771, 21191, 21229, 21232, 21235, 13194, 13207, 13213, 21236, 21244, 21245, 21270, 21292, 21358, 21359, 21373, 21410, 21413, 21414, 21417, 21425, 21426, 1637, 6885, 504, 7535, 2]
 // Exports: default
 
-// Module 20949 (GuildSettingsModal)
+// Module 20956 (GuildSettingsModal)
 import Fragment from "Fragment" /* 21 */;
 import intl47 from "intl" /* 1114 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import _modDef2771 from "module_2771" /* 2771 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9446 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18966 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18985 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;

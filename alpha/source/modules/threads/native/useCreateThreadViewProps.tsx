@@ -1,11 +1,11 @@
-// Module ID: 12255
-// Function ID: 12256
+// Module ID: 12374
+// Function ID: 12375
 // Name: useCreateThreadViewProps
-// Dependencies: [5250, 11521, 563, 2]
+// Dependencies: [5250, 11688, 563, 2]
 // Exports: default
 
-// Module 12255 (useCreateThreadViewProps)
-import useGetThreadDraftSettingsDefault from "useGetThreadDraftSettings" /* 11521 */;
+// Module 12374 (useCreateThreadViewProps)
+import useGetThreadDraftSettingsDefault from "useGetThreadDraftSettings" /* 11688 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
 

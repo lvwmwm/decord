@@ -1,7 +1,7 @@
 // Module ID: 1245
 // Function ID: 1246
 // Name: SentryUtils
-// Dependencies: [17, 3, 1246, 674, 16686, 673, 1382, 2]
+// Dependencies: [17, 3, 1246, 674, 16707, 673, 1382, 2]
 
 // Module 1245 (SentryUtils)
 import LoggerDefault from "Logger" /* 3 */;
@@ -243,7 +243,7 @@ let obj = {
             if (str != null) {
               formatted = str.toLowerCase();
             }
-            obj = { type: "y", event_id: timestamp.event_id, timestamp: result, level: formatted, tags: tmp4, extra: Object.assign({}, obj.extra, obj5) };
+            obj = { type: "Array", event_id: timestamp.event_id, timestamp: result, level: formatted, tags: tmp4, extra: Object.assign({}, obj.extra, obj5) };
             const origin = timestamp.origin;
             let tmp3 = typeof origin === "string";
             if (typeof origin === "string") {

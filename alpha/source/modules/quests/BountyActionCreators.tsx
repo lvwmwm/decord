@@ -1,10 +1,10 @@
-// Module ID: 12230
-// Function ID: 12231
+// Module ID: 12349
+// Function ID: 12350
 // Name: BountyActionCreators
 // Dependencies: [5, 9931, 5740, 9932, 9897, 6272, 1071, 1088, 3, 572, 6279, 10044, 9914, 6080, 6238, 9939, 1289, 6275, 10042, 10043, 9941, 10039, 2]
 // Exports: claimBountyReward, dismissAdContent, fetchBountyPreview, fetchQuestBarCreativePreview, fetchQuestHomeBounties, resetCreativePreviewDeliveryState, resetPreviewDeliveryStateLookback, setBountyVideoProgress
 
-// Module 12230 (BountyActionCreators)
+// Module 12349 (BountyActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

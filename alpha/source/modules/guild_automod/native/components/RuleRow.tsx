@@ -1,14 +1,14 @@
-// Module ID: 20982
-// Function ID: 20983
+// Module ID: 20989
+// Function ID: 20990
 // Name: RuleRow
-// Dependencies: [19, 17, 13122, 21, 5398, 575, 20983, 5926, 5917, 20985, 20980, 20977, 5940, 1114, 7023, 2]
+// Dependencies: [19, 17, 13226, 21, 5398, 575, 20990, 5926, 5917, 20992, 20987, 20984, 5940, 1114, 7023, 2]
 // Exports: default
 
-// Module 20982 (RuleRow)
+// Module 20989 (RuleRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Constants from "Constants" /* 13122 */;
-import getActionInfo from "getActionInfo" /* 20983 */;
+import Constants from "Constants" /* 13226 */;
+import getActionInfo from "getActionInfo" /* 20990 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -85,7 +85,7 @@ export default function RuleRow(triggerType) {
   const token = obj.useToken(nativeDefault.modules.mobile.TABLE_ROW_LABEL_TEXT_STYLE);
   const obj2 = triggerType(5917);
   const token1 = obj2.useToken(nativeDefault.modules.mobile.TABLE_ROW_LABEL_COLOR);
-  const obj3 = triggerType(20985);
+  const obj3 = triggerType(20992);
   const ruleInfo = obj3.getRuleInfo(triggerType, rule);
   if (null == ruleInfo) {
     return null;
@@ -94,14 +94,14 @@ export default function RuleRow(triggerType) {
     let tmp16Result;
     ({ headerText, headerSubtext, icon, descriptionText } = ruleInfo);
     if (null != rule) {
-      const tmp2Result = triggerType(20980);
+      const tmp2Result = triggerType(20987);
       const ruleActionsInOrder = tmp2Result.getRuleActionsInOrder(rule);
       mapped = ruleActionsInOrder.map((actionType) => {
         const obj = { actionType: actionType.type, action: actionType, triggerType };
         return hasOwnProperty(ActionPill, obj, actionType.type);
       });
     } else {
-      const tmp2Result2 = triggerType(20977);
+      const tmp2Result2 = triggerType(20984);
       const availableActionTypes = tmp2Result2.getAvailableActionTypes(triggerType);
       mapped = availableActionTypes.map((actionType) => {
         const obj = { actionType, triggerType };

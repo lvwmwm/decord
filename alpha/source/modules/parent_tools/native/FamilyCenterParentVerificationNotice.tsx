@@ -1,10 +1,10 @@
-// Module ID: 17514
-// Function ID: 17515
+// Module ID: 17535
+// Function ID: 17536
 // Name: FamilyCenterParentVerificationNotice
-// Dependencies: [17, 21, 5398, 575, 8207, 6063, 17505, 8579, 17511, 8270, 2]
+// Dependencies: [17, 21, 5398, 575, 8207, 6063, 17526, 8579, 17532, 8270, 2]
 // Exports: default
 
-// Module 17514 (FamilyCenterParentVerificationNotice)
+// Module 17535 (FamilyCenterParentVerificationNotice)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,8 +12,8 @@ import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 606
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8207 */;
 import InlineNotice2 from "InlineNotice" /* 8270 */;
 import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8579 */;
-import useUserAgeGroupDefault from "useUserAgeGroup" /* 17505 */;
-import FamilyCenterAgeConfirmationCopy from "FamilyCenterAgeConfirmationCopy" /* 17511 */;
+import useUserAgeGroupDefault from "useUserAgeGroup" /* 17526 */;
+import FamilyCenterAgeConfirmationCopy from "FamilyCenterAgeConfirmationCopy" /* 17532 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 

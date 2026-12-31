@@ -1,10 +1,9 @@
 // Module ID: 16896
 // Function ID: 16897
-// Dependencies: []
+// Dependencies: [16874]
 
 // Module 16896
-const tmp = Math.trunc || (function trunc(arg0) {
-  return 0 < +arg0 ? floor : ceil(+arg0);
-});
+import _mod16874 from "module_16874" /* 16874 */;
 
-export default tmp;
+
+export default _mod16874({}.isPrototypeOf);

@@ -1,19 +1,18 @@
-// Module ID: 16507
-// Function ID: 16508
+// Module ID: 16528
+// Function ID: 16529
 // Name: ConjureCustomWidgetAddOption
-// Dependencies: [19, 17, 21, 5398, 575, 16500, 9925, 5835, 16502, 8422, 11168, 1114, 4499, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 11363, 9925, 11357, 8422, 11170, 1114, 4499, 2]
 // Exports: default
 
-// Module 16507 (ConjureCustomWidgetAddOption)
+// Module 16528 (ConjureCustomWidgetAddOption)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
 import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9925 */;
-import MagicWandIcon from "MagicWandIcon" /* 11168 */;
-import ConjureCustomWidget from "ConjureCustomWidget" /* 16500 */;
-import ConjureCustomWidgetSheet from "ConjureCustomWidgetSheet" /* 16502 */;
+import MagicWandIcon from "MagicWandIcon" /* 11170 */;
+import openConjureContextualComposerDefault from "openConjureContextualComposer" /* 11357 */;
+import ConjureCustomWidget from "ConjureCustomWidget" /* 11363 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -31,9 +30,9 @@ export default function ConjureCustomWidgetAddOption() {
   let intl;
   let intl2;
   const tmp = closure_7();
-  let obj = ConjureCustomWidget;
+  const obj = ConjureCustomWidget;
   const canConjureCustomWidget = obj.useCanConjureCustomWidget(ConjureCustomWidgetAddOption_str);
-  let obj2 = ConjureMobileExperiment;
+  const obj2 = ConjureMobileExperiment;
   const isConjureMobileEnabled = obj2.useIsConjureMobileEnabled(canConjureCustomWidget, ConjureCustomWidgetAddOption_str);
   let tmp7 = null;
   if (isConjureMobileEnabled) {

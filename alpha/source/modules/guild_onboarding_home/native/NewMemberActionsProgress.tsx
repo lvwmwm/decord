@@ -1,10 +1,10 @@
-// Module ID: 19029
-// Function ID: 19030
+// Module ID: 19048
+// Function ID: 19049
 // Name: NewMemberActionsProgress
-// Dependencies: [19, 17, 5311, 7939, 8468, 5256, 5317, 21, 5398, 575, 5953, 563, 1410, 7032, 1100, 5926, 1114, 1189, 14004, 2]
+// Dependencies: [19, 17, 5311, 7939, 8468, 5256, 5317, 21, 5398, 575, 5953, 563, 1410, 7032, 1100, 5926, 1114, 1189, 14093, 2]
 // Exports: NewMemberActionsProgress
 
-// Module 19029 (NewMemberActionsProgress)
+// Module 19048 (NewMemberActionsProgress)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;

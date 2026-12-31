@@ -1,10 +1,10 @@
-// Module ID: 15597
-// Function ID: 15598
+// Module ID: 15623
+// Function ID: 15624
 // Name: UserProfileApplicationWidgetHeroImage
 // Dependencies: [19, 17, 1071, 21, 5398, 7091, 5953, 6122, 2]
 // Exports: default
 
-// Module 15597 (UserProfileApplicationWidgetHeroImage)
+// Module 15623 (UserProfileApplicationWidgetHeroImage)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;

@@ -1,17 +1,17 @@
-// Module ID: 19687
-// Function ID: 19688
+// Module ID: 19707
+// Function ID: 19708
 // Name: ConjureEditorOpenChannelPill
-// Dependencies: [19, 17, 21, 5398, 575, 9280, 1114, 4499, 15292, 5926, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 9280, 1114, 4499, 15318, 5926, 2]
 // Exports: default
 
-// Module 19687 (ConjureEditorOpenChannelPill)
+// Module 19707 (ConjureEditorOpenChannelPill)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import ArrowAngleRightUpIcon from "ArrowAngleRightUpIcon" /* 9280 */;
-import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15292 */;
+import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15318 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

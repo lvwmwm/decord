@@ -1,10 +1,10 @@
-// Module ID: 15377
-// Function ID: 15378
+// Module ID: 15403
+// Function ID: 15404
 // Name: useCustomStatusActivityForUser
 // Dependencies: [502, 5787, 504, 9075, 5788, 2]
 // Exports: default
 
-// Module 15377 (useCustomStatusActivityForUser)
+// Module 15403 (useCustomStatusActivityForUser)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import PresenceStore from "PresenceStore" /* 5787 */;
 import size from "module_2" /* 2 */;

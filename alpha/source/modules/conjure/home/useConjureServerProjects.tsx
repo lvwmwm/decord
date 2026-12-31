@@ -1,10 +1,10 @@
-// Module ID: 19927
-// Function ID: 19928
+// Module ID: 19939
+// Function ID: 19940
 // Name: useConjureServerProjects
-// Dependencies: [5552, 1114, 4499, 15117, 5554, 504, 2]
+// Dependencies: [5552, 1114, 4499, 11543, 5554, 504, 2]
 // Exports: conjureHomeYourProjectsTitle, default
 
-// Module 19927 (useConjureServerProjects)
+// Module 19939 (useConjureServerProjects)
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import conjureServerProject from "conjureServerProject" /* 5554 */;

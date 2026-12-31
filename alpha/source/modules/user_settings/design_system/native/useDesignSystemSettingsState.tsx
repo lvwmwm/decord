@@ -1,9 +1,9 @@
-// Module ID: 18502
-// Function ID: 18503
+// Module ID: 18521
+// Function ID: 18522
 // Name: useDesignSystemSettingsState
 // Dependencies: [560, 2]
 
-// Module 18502 (useDesignSystemSettingsState)
+// Module 18521 (useDesignSystemSettingsState)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

@@ -2,7 +2,7 @@
 // Function ID: 8001
 // Name: ConjureRailActionCreators
 // Dependencies: [1234, 502, 7994, 1081, 7995, 5231, 572, 1100, 5556, 2]
-// Exports: openConjurePinnedApp, pinConjureAppToRail, subscribeConjurePinnedAppBotChat, subscribeConjurePinnedAppEdit, unpinConjureAppFromRail
+// Exports: openConjurePinnedApp, pinConjureAppToRail, subscribeConjurePinnedAppBotChat, unpinConjureAppFromRail
 
 // Module 8000 (ConjureRailActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -19,50 +19,49 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _null, _require;
 
-function emit(arg0) {
-  c1 = arg0;
-  for (const item10006 of set1) {
-    let item10006Result = item10006(arg0);
-    continue;
-  }
-}
-function clear(arg0) {
-  const tmp = null != arg0 && c1 !== arg0;
-  if (!tmp) {
-    c1 = null;
-  }
-}
-function subscribe(arg0, fn) {
-  let closure_0;
-  set1 = arg0;
-  c1 = fn;
-  if (null == arg0) {
-    return () => {
-
-    };
-  } else {
-    if (c1 === arg0) {
-      c1 = null;
-      fn();
-    }
-    function listener(arg0) {
-      if (arg0 === closure_0) {
-        _null = null;
-        _null();
-      }
-    }
-    set1.add(listener);
-    return () => {
-      set1.delete(listener);
-    };
-  }
-}
 const UserSettingsTypes = UserSettingsConstants.UserSettingsTypes;
 let set = new Set();
-let closure_7 = { emit, clear, subscribe };
-let set1 = new Set();
 let c1 = null;
-let closure_8 = { emit, clear, subscribe };
+let closure_7 = {
+  emit(arg0) {
+    c1 = arg0;
+    for (const item10006 of set) {
+      let item10006Result = item10006(arg0);
+      continue;
+    }
+  },
+  clear(arg0) {
+    const tmp = null != arg0 && c1 !== arg0;
+    if (!tmp) {
+      c1 = null;
+    }
+  },
+  subscribe(arg0, fn) {
+    let closure_0;
+    set = arg0;
+    c1 = fn;
+    if (null == arg0) {
+      return () => {
+
+      };
+    } else {
+      if (c1 === arg0) {
+        c1 = null;
+        fn();
+      }
+      function listener(arg0) {
+        if (arg0 === closure_0) {
+          _null = null;
+          _null();
+        }
+      }
+      set.add(listener);
+      return () => {
+        set.delete(listener);
+      };
+    }
+  }
+};
 let result = size.fileFinishedImporting("modules/conjure/rail/ConjureRailActionCreators.tsx");
 
 export function pinConjureAppToRail(id) {
@@ -131,34 +130,21 @@ export function unpinConjureAppFromRail(item) {
     }, UserSettingsProtoActionCreators.UserSettingsDelay.INFREQUENT_USER_ACTION);
   }
 }
-export function openConjurePinnedApp(arg0, edit) {
-  edit = undefined;
-  if (edit != null) {
-    edit = edit.edit;
+export function openConjurePinnedApp(arg0, openBotChat) {
+  openBotChat = undefined;
+  if (openBotChat != null) {
+    openBotChat = openBotChat.openBotChat;
   }
-  if (true === edit) {
-    closure_8.clear();
+  if (true === openBotChat) {
     closure_7.emit(arg0);
   } else {
     closure_7.clear(arg0);
-    let openBotChat;
-    if (edit != null) {
-      openBotChat = edit.openBotChat;
-    }
-    if (true === openBotChat) {
-      closure_8.emit(arg0);
-    } else {
-      closure_8.clear(arg0);
-    }
   }
   const transitionTo = router_utils.transitionTo;
   router_utils;
   const obj = conjurePageRoutes;
   transitionTo(obj.conjureAppRoute(arg0));
 }
-export function subscribeConjurePinnedAppEdit(arg0, arg1) {
-  return closure_7.subscribe(arg0, arg1);
-}
 export function subscribeConjurePinnedAppBotChat(arg0, arg1) {
-  return closure_8.subscribe(arg0, arg1);
+  return closure_7.subscribe(arg0, arg1);
 }

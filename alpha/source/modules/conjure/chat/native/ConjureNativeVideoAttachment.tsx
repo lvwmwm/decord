@@ -1,12 +1,12 @@
-// Module ID: 19759
-// Function ID: 19760
+// Module ID: 19780
+// Function ID: 19781
 // Name: ConjureNativeVideoAttachment
-// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 19760, 11211, 9143, 1114, 4499, 8140, 5926, 11167, 11309, 6137, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 19781, 11213, 9143, 1114, 4499, 8140, 5926, 11169, 11311, 6137, 2]
 // Exports: default
 
-// Module 19759 (ConjureNativeVideoAttachment)
+// Module 19780 (ConjureNativeVideoAttachment)
 import nativeDefault from "native" /* 575 */;
-import openConjureNativeImages from "openConjureNativeImages" /* 11211 */;
+import openConjureNativeImages from "openConjureNativeImages" /* 11213 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

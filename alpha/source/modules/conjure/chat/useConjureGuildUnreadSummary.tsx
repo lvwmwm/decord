@@ -1,10 +1,10 @@
-// Module ID: 19036
-// Function ID: 19037
+// Module ID: 19055
+// Function ID: 19056
 // Name: useConjureGuildUnreadSummary
 // Dependencies: [19, 5577, 5552, 6267, 504, 7997, 7989, 2]
 // Exports: default
 
-// Module 19036 (useConjureGuildUnreadSummary)
+// Module 19055 (useConjureGuildUnreadSummary)
 import ReadStateConstants from "ReadStateConstants" /* 6267 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7989 */;
 import react from "react" /* 19 */;

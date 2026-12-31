@@ -1,10 +1,10 @@
-// Module ID: 20742
-// Function ID: 20743
+// Module ID: 20749
+// Function ID: 20750
 // Name: AutomodRemovedContentSheet
 // Dependencies: [19, 17, 1071, 21, 8588, 5398, 575, 1114, 6336, 7877, 7818, 10257, 5926, 2]
 // Exports: default
 
-// Module 20742 (AutomodRemovedContentSheet)
+// Module 20749 (AutomodRemovedContentSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

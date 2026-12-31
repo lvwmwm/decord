@@ -1,10 +1,10 @@
-// Module ID: 20226
-// Function ID: 20227
+// Module ID: 20238
+// Function ID: 20239
 // Name: AddModeratorsActionSheet
 // Dependencies: [5, 32, 19, 17, 5262, 8186, 21, 5398, 575, 504, 6023, 6244, 2126, 9401, 6116, 5835, 7819, 7818, 1114, 5940, 9443, 5257, 2]
 // Exports: default
 
-// Module 20226 (AddModeratorsActionSheet)
+// Module 20238 (AddModeratorsActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

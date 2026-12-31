@@ -1,10 +1,10 @@
-// Module ID: 15321
-// Function ID: 15322
+// Module ID: 15347
+// Function ID: 15348
 // Name: DestinationFailedAlertModal
-// Dependencies: [19, 17, 5250, 5262, 5787, 5340, 1392, 1082, 21, 5398, 575, 6023, 10255, 1189, 5926, 504, 5599, 14373, 5852, 5852, 1114, 2]
+// Dependencies: [19, 17, 5250, 5262, 5787, 5340, 1392, 1082, 21, 5398, 575, 6023, 10255, 1189, 5926, 504, 5599, 14456, 5852, 5852, 1114, 2]
 // Exports: default
 
-// Module 15321 (DestinationFailedAlertModal)
+// Module 15347 (DestinationFailedAlertModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
@@ -61,7 +61,7 @@ function FailedUserRow(user) {
   let tmp9Result = null;
   if (null != user) {
     const obj3 = { style: tmp.row, children: items2 };
-    const obj4 = { user, guildId: "Boolean", status: tmp13, isMobileOnline: tmp6, isVROnline: tmp7, size: user(1189).AvatarSizes.XSMALL, avatarDecoration: user.avatarDecoration, autoStatusCutout: null };
+    const obj4 = { user, guildId: "y", status: tmp13, isMobileOnline: tmp6, isVROnline: tmp7, size: user(1189).AvatarSizes.XSMALL, avatarDecoration: user.avatarDecoration, autoStatusCutout: "MediaEngineStore go live" };
     tmp13 = null;
     const Avatar = tmp2(1189).Avatar;
     const tmp10 = View;
@@ -96,9 +96,9 @@ function FailedChannelRow(channel) {
     return getGuild(guild_id);
   });
   const obj2 = { style: tmp.row, children: items1 };
-  const obj3 = { "aria-label": "", guild: stateFromStores, channel, size: channel(14373).GuildIconWithChannelTypeSizes.SMALL_32 };
+  const obj3 = { "aria-label": "", guild: stateFromStores, channel, size: channel(14456).GuildIconWithChannelTypeSizes.SMALL_32 };
   const tmp3 = useChannelNameDefault(channel);
-  const GuildIconWithChannelType = channel(14373).GuildIconWithChannelType;
+  const GuildIconWithChannelType = channel(14456).GuildIconWithChannelType;
   items1 = [closure_10(GuildIconWithChannelType, obj3), ];
   const obj4 = { style: tmp.label, variant: "body-md/medium", lineClamp: 1, ellipsizeMode: "tail", children: tmp3 };
   items1[1] = closure_10(channel(5926).Text, obj4);

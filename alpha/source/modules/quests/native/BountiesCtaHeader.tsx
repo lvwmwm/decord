@@ -1,9 +1,9 @@
-// Module ID: 17737
-// Function ID: 17738
+// Module ID: 17758
+// Function ID: 17759
 // Name: BountiesCtaHeader
-// Dependencies: [109, 19, 17, 5399, 9896, 6272, 21, 575, 5945, 5398, 504, 9142, 17714, 10046, 5940, 1114, 5926, 17724, 6279, 9936, 6275, 9947, 17659, 17661, 17738, 17739, 1189, 17740, 17741, 5431, 17272, 15097, 2]
+// Dependencies: [109, 19, 17, 5399, 9896, 6272, 21, 575, 5945, 5398, 504, 9142, 17735, 10046, 5940, 1114, 5926, 17745, 6279, 9936, 6275, 9947, 17680, 17682, 17759, 17760, 1189, 17761, 17762, 5431, 17293, 15178, 2]
 
-// Module 17737 (BountiesCtaHeader)
+// Module 17758 (BountiesCtaHeader)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -16,12 +16,12 @@ import common_Video from "common/Video" /* 9142 */;
 import AnalyticsActions from "AnalyticsActions" /* 9936 */;
 import AnalyticsTypes from "AnalyticsTypes" /* 9947 */;
 import AssetUtils from "AssetUtils" /* 10046 */;
-import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17659 */;
-import BountiesModalTypes from "BountiesModalTypes" /* 17661 */;
-import _modDef17714 from "module_17714" /* 17714 */;
-import openBountiesNuxPromoSheetDefault from "openBountiesNuxPromoSheet" /* 17724 */;
-import BountiesBannerBackgroundDefault from "BountiesBannerBackground" /* 17738 */;
-import _modDef17739 from "module_17739" /* 17739 */;
+import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17680 */;
+import BountiesModalTypes from "BountiesModalTypes" /* 17682 */;
+import _modDef17735 from "module_17735" /* 17735 */;
+import openBountiesNuxPromoSheetDefault from "openBountiesNuxPromoSheet" /* 17745 */;
+import BountiesBannerBackgroundDefault from "BountiesBannerBackground" /* 17759 */;
+import _modDef17760 from "module_17760" /* 17760 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -50,10 +50,10 @@ function StarfieldBackground(isInView) {
   const obj = get_initialized;
   let stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   const obj2 = { source: obj3, poster: result, posterResizeMode: "cover", style: metroRequire.absoluteFillObject, resizeMode: "cover", muted: true, disableFocus: true, preventsDisplaySleepDuringVideoPlayback: false, paused: stateFromStores, importantForAccessibility: "no-hide-descendants" };
-  obj3 = { uri: _modDef17714 };
+  obj3 = { uri: _modDef17735 };
   const VideoComponent = common_Video.VideoComponent;
   const obj4 = AssetUtils;
-  result = obj4.convertVideoToFirstFrameImageWithMediaProxy(_modDef17714);
+  result = obj4.convertVideoToFirstFrameImageWithMediaProxy(_modDef17735);
   const tmp2 = authStore2;
   if (!stateFromStores) {
     stateFromStores = !isInView;
@@ -158,7 +158,7 @@ function BountiesCtaHeaderInner(bounties) {
   }
   let obj3 = { style: items3, children: closure_13(tmp11, obj4) };
   items3[1] = headerRoundedBottom;
-  obj4 = { uri: _modDef17739, isInView, style: items4, children: items5 };
+  obj4 = { uri: _modDef17760, isInView, style: items4, children: items5 };
   items4 = [tmp.header, tmp7Result && tmp.headerWithFooter, ];
   let headerRoundedBottom2 = tmp9Result2;
   tmp11 = BountiesBannerBackgroundDefault;

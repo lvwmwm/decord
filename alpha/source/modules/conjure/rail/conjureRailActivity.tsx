@@ -1,13 +1,13 @@
-// Module ID: 15115
-// Function ID: 15116
+// Module ID: 11544
+// Function ID: 11545
 // Name: conjureRailActivity
-// Dependencies: [32, 19, 1234, 5577, 7981, 5552, 8005, 15116, 7998, 7997, 504, 2]
+// Dependencies: [32, 19, 1234, 5577, 7981, 5552, 8005, 11541, 7998, 7997, 504, 2]
 // Exports: isConjureProjectWorking, readConjureProjectPriority, useConjureRailTabActivity
 
-// Module 15115 (conjureRailActivity)
+// Module 11544 (conjureRailActivity)
 import conjureUnread from "conjureUnread" /* 7997 */;
 import conjureProjectMute from "conjureProjectMute" /* 7998 */;
-import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 15116 */;
+import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 11541 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
@@ -95,9 +95,9 @@ export function readConjureProjectPriority(id) {
         let UNREAD;
         const tmpResult2 = conjureUnread;
         if (tmpResult2.getConjureProjectMentionCount(id) > 0) {
-          UNREAD = tmp(15116).ConjureProjectPriority.NEEDS_INPUT;
+          UNREAD = tmp(11541).ConjureProjectPriority.NEEDS_INPUT;
         } else {
-          UNREAD = tmp(15116).ConjureProjectPriority.UNREAD;
+          UNREAD = tmp(11541).ConjureProjectPriority.UNREAD;
         }
         IDLE = UNREAD;
       } else {
@@ -117,10 +117,10 @@ export function readConjureProjectPriority(id) {
             publishing = publishStatus.publishing;
           }
           if (true !== publishing) {
-            IDLE = tmp(15116).ConjureProjectPriority.IDLE;
+            IDLE = tmp(11541).ConjureProjectPriority.IDLE;
           }
         }
-        IDLE = tmp(15116).ConjureProjectPriority.WORKING;
+        IDLE = tmp(11541).ConjureProjectPriority.WORKING;
       }
     }
     return IDLE;

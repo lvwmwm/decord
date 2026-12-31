@@ -1,15 +1,15 @@
-// Module ID: 14967
-// Function ID: 14968
+// Module ID: 15048
+// Function ID: 15049
 // Name: trackSoundPlayed
-// Dependencies: [2148, 5250, 5595, 5302, 6911, 1071, 1394, 14968, 6913, 1259, 2]
+// Dependencies: [2148, 5250, 5595, 5302, 6911, 1071, 1394, 15049, 6913, 1259, 2]
 // Exports: default
 
-// Module 14967 (trackSoundPlayed)
+// Module 15048 (trackSoundPlayed)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import SoundboardConstants from "SoundboardConstants" /* 6911 */;
 import SoundboardTypes from "SoundboardTypes" /* 6913 */;
-import isKnownNitroPremiumSoundDefault from "isKnownNitroPremiumSound" /* 14968 */;
+import isKnownNitroPremiumSoundDefault from "isKnownNitroPremiumSound" /* 15049 */;
 import RunningGameStore from "RunningGameStore" /* 2148 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;

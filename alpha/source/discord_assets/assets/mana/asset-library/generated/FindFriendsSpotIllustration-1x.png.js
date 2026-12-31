@@ -1,8 +1,8 @@
-// Module ID: 14228
-// Function ID: 14229
+// Module ID: 14311
+// Function ID: 14312
 // Dependencies: [2]
 
-// Module 14228
+// Module 14311
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/FindFriendsSpotIllustration-1x.png.js");

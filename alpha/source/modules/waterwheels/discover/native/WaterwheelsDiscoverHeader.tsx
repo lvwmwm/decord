@@ -1,16 +1,16 @@
-// Module ID: 19145
-// Function ID: 19146
+// Module ID: 19164
+// Function ID: 19165
 // Name: WaterwheelsDiscoverHeader
-// Dependencies: [19, 17, 9188, 21, 575, 5398, 5837, 19146, 5537, 504, 15541, 8273, 1114, 2773, 8098, 6122, 5926, 2]
+// Dependencies: [19, 17, 9188, 21, 575, 5398, 5837, 19165, 5537, 504, 15567, 8273, 1114, 2773, 8098, 6122, 5926, 2]
 // Exports: default
 
-// Module 19145 (WaterwheelsDiscoverHeader)
+// Module 19164 (WaterwheelsDiscoverHeader)
 import nativeDefault from "native" /* 575 */;
 import HapticUtils from "HapticUtils" /* 5837 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import GameControllerIcon2 from "GameControllerIcon" /* 8098 */;
-import useGameRecordsDefault from "useGameRecords" /* 15541 */;
-import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 19146 */;
+import useGameRecordsDefault from "useGameRecords" /* 15567 */;
+import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 19165 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import InterestPickerSessionStore from "InterestPickerSessionStore" /* 9188 */;

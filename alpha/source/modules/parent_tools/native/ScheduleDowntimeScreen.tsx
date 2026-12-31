@@ -1,10 +1,10 @@
-// Module ID: 17579
-// Function ID: 17580
+// Module ID: 17600
+// Function ID: 17601
 // Name: ScheduleDowntimeScreen
-// Dependencies: [5, 32, 19, 17, 1392, 1071, 21, 5835, 9380, 2128, 5398, 575, 8270, 1114, 2935, 1509, 7530, 11386, 563, 17580, 17581, 6116, 6142, 5926, 7114, 7880, 7023, 7791, 5940, 2]
+// Dependencies: [5, 32, 19, 17, 1392, 1071, 21, 5835, 9380, 2128, 5398, 575, 8270, 1114, 2935, 1509, 7530, 11580, 563, 17601, 17602, 6116, 6142, 5926, 7114, 7880, 7023, 7791, 5940, 2]
 // Exports: default
 
-// Module 17579 (ScheduleDowntimeScreen)
+// Module 17600 (ScheduleDowntimeScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl11 from "intl" /* 1114 */;
@@ -12,7 +12,7 @@ import asyncRequire from "asyncRequire" /* 2128 */;
 import _modDef2935 from "module_2935" /* 2935 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import InlineNotice2 from "InlineNotice" /* 8270 */;
-import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 11386 */;
+import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 11580 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -546,7 +546,7 @@ export default function ScheduleDowntimeScreen() {
       arrow: true,
       onPress: function handleStartTimePress() {
           const intl = intl11.intl;
-          const f138927 = (first1) => {
+          const f139043 = (first1) => {
             closure_1_12(first1);
             obj = closure_2_0(rule[17]);
             const result = (obj.timeToMinutes(first1) + 540) % 1440;

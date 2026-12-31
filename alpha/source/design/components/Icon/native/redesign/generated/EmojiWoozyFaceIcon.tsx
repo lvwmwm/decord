@@ -1,14 +1,14 @@
-// Module ID: 18113
-// Function ID: 18114
+// Module ID: 18134
+// Function ID: 18135
 // Name: EmojiWoozyFaceIcon
-// Dependencies: [19, 21, 575, 6121, 18114, 2]
+// Dependencies: [19, 21, 575, 6121, 18135, 2]
 // Exports: EmojiWoozyFaceIcon
 
-// Module 18113 (EmojiWoozyFaceIcon)
+// Module 18134 (EmojiWoozyFaceIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 18114 */;
+import AssetRegistry from "AssetRegistry" /* 18135 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

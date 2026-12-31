@@ -1,12 +1,12 @@
-// Module ID: 13094
-// Function ID: 13095
+// Module ID: 13198
+// Function ID: 13199
 // Name: GuildDisableCommunicationModal
-// Dependencies: [19, 21, 10888, 10890, 1114, 6022, 13095, 2]
+// Dependencies: [19, 21, 10888, 10890, 1114, 6022, 13199, 2]
 // Exports: default
 
-// Module 13094 (GuildDisableCommunicationModal)
+// Module 13198 (GuildDisableCommunicationModal)
 import Fragment from "Fragment" /* 21 */;
-import GuildDisableCommunicationDefault from "GuildDisableCommunication" /* 13095 */;
+import GuildDisableCommunicationDefault from "GuildDisableCommunication" /* 13199 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

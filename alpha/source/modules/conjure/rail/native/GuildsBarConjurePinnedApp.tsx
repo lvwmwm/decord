@@ -1,9 +1,9 @@
-// Module ID: 19202
-// Function ID: 19203
+// Module ID: 19221
+// Function ID: 19222
 // Name: GuildsBarConjurePinnedApp
-// Dependencies: [19, 5302, 5552, 21, 5398, 575, 5917, 19182, 11322, 11044, 504, 19185, 11040, 5835, 19203, 1114, 6122, 1419, 11324, 2]
+// Dependencies: [19, 5302, 5552, 21, 5398, 575, 5917, 19201, 11324, 11046, 504, 19204, 11042, 5835, 19222, 1114, 6122, 1419, 11326, 2]
 
-// Module 19202 (GuildsBarConjurePinnedApp)
+// Module 19221 (GuildsBarConjurePinnedApp)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
@@ -84,7 +84,7 @@ function GuildsBarConjurePinnedAppItem(project) {
     ({ application_id: obj7.applicationId, name: obj7.name } = project);
     tmp11Result = tmp11(tmp4(tmp3[18]), obj9);
   }
-  return <tmp4Result circle={false} selected={tmp13} unread={hasUnread} styles={guildsBarAnimatedWrapperStyles} label={name} overState="y" config={memo} cutouts={cutouts} externalChildren={badge}>{tmp11Result}</tmp4Result>;
+  return <tmp4Result circle={false} selected={tmp13} unread={hasUnread} styles={guildsBarAnimatedWrapperStyles} label={name} overState="Array" config={memo} cutouts={cutouts} externalChildren={badge}>{tmp11Result}</tmp4Result>;
 }
 const jsx = Fragment.jsx;
 let obj = { icon: size };

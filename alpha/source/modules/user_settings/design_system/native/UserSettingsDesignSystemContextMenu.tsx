@@ -1,10 +1,10 @@
-// Module ID: 18524
-// Function ID: 18525
+// Module ID: 18543
+// Function ID: 18544
 // Name: UserSettingsDesignSystemContextMenu
-// Dependencies: [19, 17, 21, 14358, 7630, 8650, 12562, 6145, 18525, 18526, 12557, 5398, 575, 12, 10249, 5940, 7025, 5926, 2]
+// Dependencies: [19, 17, 21, 14441, 7630, 8650, 12678, 6145, 18544, 18545, 12673, 5398, 575, 12, 10249, 5940, 7025, 5926, 2]
 // Exports: default
 
-// Module 18524 (UserSettingsDesignSystemContextMenu)
+// Module 18543 (UserSettingsDesignSystemContextMenu)
 import _mod12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
@@ -13,11 +13,11 @@ import AssetRegistryDefault from "AssetRegistry" /* 6145 */;
 import Card_Card from "Card/Card" /* 7025 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 7630 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 8650 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 12557 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 12562 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 14358 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 18525 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 18526 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 12673 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 12678 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 14441 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 18544 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 18545 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -72,7 +72,7 @@ function DemoContextMenu(align) {
           let str;
           const obj = {
             label: length[index % length.length],
-            IconComponent: "Array",
+            IconComponent: "isArray",
             iconSource: length2[index % length2.length],
             variant: str,
             action() {
@@ -99,7 +99,7 @@ function DemoContextMenu(align) {
         let str;
         const obj = {
           label: length[index % length.length],
-          IconComponent: "Array",
+          IconComponent: "isArray",
           iconSource: length2[index % length2.length],
           variant: str,
           action() {

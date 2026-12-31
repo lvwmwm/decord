@@ -1,10 +1,10 @@
-// Module ID: 16341
-// Function ID: 16342
+// Module ID: 16364
+// Function ID: 16365
 // Name: useUserProfileBannerHeight
 // Dependencies: [7888, 1503, 2]
 // Exports: default
 
-// Module 16341 (useUserProfileBannerHeight)
+// Module 16364 (useUserProfileBannerHeight)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import Constants from "Constants" /* 7888 */;
 import size from "module_2" /* 2 */;

@@ -1,9 +1,9 @@
-// Module ID: 12521
-// Function ID: 12522
+// Module ID: 12637
+// Function ID: 12638
 // Name: SearchMemberTabStore
 // Dependencies: [5250, 1071, 9225, 5335, 6800, 504, 572, 2]
 
-// Module 12521 (SearchMemberTabStore)
+// Module 12637 (SearchMemberTabStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

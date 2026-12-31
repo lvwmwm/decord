@@ -1,14 +1,14 @@
-// Module ID: 15154
-// Function ID: 15155
+// Module ID: 11492
+// Function ID: 11493
 // Name: StopIcon
-// Dependencies: [19, 21, 575, 6121, 15155, 2]
+// Dependencies: [19, 21, 575, 6121, 11493, 2]
 // Exports: StopIcon
 
-// Module 15154 (StopIcon)
+// Module 11492 (StopIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 15155 */;
+import AssetRegistry from "AssetRegistry" /* 11493 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

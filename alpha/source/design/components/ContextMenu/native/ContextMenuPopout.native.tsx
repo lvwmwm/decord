@@ -1,10 +1,10 @@
-// Module ID: 16110
-// Function ID: 16111
+// Module ID: 16137
+// Function ID: 16138
 // Name: ContextMenuPopout
-// Dependencies: [32, 19, 17, 21, 5398, 575, 10250, 5431, 7519, 1503, 1383, 6872, 6871, 5952, 1662, 5937, 1715, 10251, 7190, 5920, 5926, 16108, 5909, 5910, 1114, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 10250, 5431, 7519, 1503, 1383, 6872, 6871, 5952, 1662, 5937, 1715, 10251, 7190, 5920, 5926, 16135, 5909, 5910, 1114, 2]
 // Exports: ContextMenuPopout
 
-// Module 16110 (ContextMenuPopout)
+// Module 16137 (ContextMenuPopout)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _modDef1662 from "module_1662" /* 1662 */;

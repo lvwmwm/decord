@@ -1,10 +1,10 @@
-// Module ID: 15557
-// Function ID: 15558
+// Module ID: 15583
+// Function ID: 15584
 // Name: useWidgetGamePress
 // Dependencies: [9599, 9608, 2]
 // Exports: default
 
-// Module 15557 (useWidgetGamePress)
+// Module 15583 (useWidgetGamePress)
 import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9599 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9608 */;
 import size from "module_2" /* 2 */;

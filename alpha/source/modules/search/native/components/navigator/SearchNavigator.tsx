@@ -1,17 +1,17 @@
-// Module ID: 20269
-// Function ID: 20270
+// Module ID: 20281
+// Function ID: 20282
 // Name: SearchNavigator
-// Dependencies: [19, 9304, 20009, 1071, 21, 10891, 7535, 12509, 12586, 20270, 9283, 20264, 20265, 12588, 12589, 1363, 12601, 2]
+// Dependencies: [19, 9304, 20021, 1071, 21, 10891, 7535, 12625, 12702, 20282, 9283, 20276, 20277, 12704, 12705, 1363, 12717, 2]
 
-// Module 20269 (SearchNavigator)
+// Module 20281 (SearchNavigator)
 import Constants from "Constants" /* 1071 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
 import TrackingConstants from "TrackingConstants" /* 9304 */;
-import TrackingDefault from "Tracking" /* 12509 */;
-import AppFrameContainerDefault from "AppFrameContainer" /* 12586 */;
-import ConversationNavigatorHeader from "ConversationNavigatorHeader" /* 12589 */;
-import SearchNavigatorConstants from "SearchNavigatorConstants" /* 20009 */;
-import SearchNavigatorPreviewHeaderDefault from "SearchNavigatorPreviewHeader" /* 20264 */;
+import TrackingDefault from "Tracking" /* 12625 */;
+import AppFrameContainerDefault from "AppFrameContainer" /* 12702 */;
+import ConversationNavigatorHeader from "ConversationNavigatorHeader" /* 12705 */;
+import SearchNavigatorConstants from "SearchNavigatorConstants" /* 20021 */;
+import SearchNavigatorPreviewHeaderDefault from "SearchNavigatorPreviewHeader" /* 20276 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import NativeStackView from "NativeStackView" /* 10891 */;
@@ -93,7 +93,7 @@ const memoResult = react.memo(function SearchNavigator(route) {
   };
   items1[1] = closure_7(closure_9.Screen, obj6);
   const obj7 = {
-    name: searchContext(12588).ConversationNavigatorScreens.FOCUS,
+    name: searchContext(12704).ConversationNavigatorScreens.FOCUS,
     options(arg0) {
       let route;
       ({ route, navigation } = arg0);

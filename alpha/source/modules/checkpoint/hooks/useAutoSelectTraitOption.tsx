@@ -1,10 +1,10 @@
-// Module ID: 13513
-// Function ID: 13514
+// Module ID: 13616
+// Function ID: 13617
 // Name: useAutoSelectTraitOption
 // Dependencies: [19, 6340, 6386, 2]
 // Exports: useAutoSelectTraitOption
 
-// Module 13513 (useAutoSelectTraitOption)
+// Module 13616 (useAutoSelectTraitOption)
 import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6340 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

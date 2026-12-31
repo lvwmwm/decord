@@ -1,10 +1,10 @@
-// Module ID: 17316
-// Function ID: 17317
+// Module ID: 17337
+// Function ID: 17338
 // Name: SettingRenderer
-// Dependencies: [32, 109, 19, 17, 2199, 17315, 5262, 12412, 21, 5398, 575, 1189, 7023, 504, 1509, 17317, 1114, 10766, 6874, 17319, 17320, 5926, 7881, 7880, 5412, 7112, 7115, 7869, 6116, 14959, 5837, 5838, 7025, 5925, 2034, 1383, 14960, 7032, 5940, 5917, 17321, 2027, 2]
+// Dependencies: [32, 109, 19, 17, 2199, 17336, 5262, 12529, 21, 5398, 575, 1189, 7023, 504, 1509, 17338, 1114, 10766, 6874, 17340, 17341, 5926, 7881, 7880, 5412, 7112, 7115, 7869, 6116, 15040, 5837, 5838, 7025, 5925, 2034, 1383, 15041, 7032, 5940, 5917, 17342, 2027, 2]
 // Exports: renderSettingItem, renderSettingSearchResultItem, renderSettingSearchResultPlaceholderItem
 
-// Module 17316 (SettingRenderer)
+// Module 17337 (SettingRenderer)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -21,18 +21,18 @@ import TableRadioRow from "TableRadioRow" /* 7115 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import FormSwitch from "FormSwitch" /* 7881 */;
 import ClydeIcon from "ClydeIcon" /* 10766 */;
-import VolumeSliderDefault from "VolumeSlider" /* 14959 */;
-import SettingRendererUtils from "SettingRendererUtils" /* 17317 */;
-import useHighlightSettingItem from "useHighlightSettingItem" /* 17319 */;
-import SettingListItemHighlightDefault from "SettingListItemHighlight" /* 17320 */;
-import Tracking from "Tracking" /* 17321 */;
+import VolumeSliderDefault from "VolumeSlider" /* 15040 */;
+import SettingRendererUtils from "SettingRendererUtils" /* 17338 */;
+import useHighlightSettingItem from "useHighlightSettingItem" /* 17340 */;
+import SettingListItemHighlightDefault from "SettingListItemHighlight" /* 17341 */;
+import Tracking from "Tracking" /* 17342 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _objectWithoutProperties_mod from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 17315 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 17336 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import SettingRendererConstants from "SettingRendererConstants" /* 12412 */;
+import SettingRendererConstants from "SettingRendererConstants" /* 12529 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -619,7 +619,7 @@ let closure_26 = react.memo(function StaticSetting(arg0) {
   let trailing;
   const tmp = trailing;
   ({ setting, useTitle } = arg0);
-  let obj = trailing(17319);
+  let obj = trailing(17340);
   let highlightSettingItem = obj.useHighlightSettingItem(setting);
   let obj2 = trailing(504);
   const items = [LocaleStore];

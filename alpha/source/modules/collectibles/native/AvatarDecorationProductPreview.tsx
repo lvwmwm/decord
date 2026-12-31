@@ -1,10 +1,10 @@
-// Module ID: 15395
-// Function ID: 15396
+// Module ID: 15421
+// Function ID: 15422
 // Name: AvatarDecorationProductPreview
 // Dependencies: [19, 17, 21, 5398, 8924, 8906, 1114, 1189, 2]
 // Exports: default
 
-// Module 15395 (AvatarDecorationProductPreview)
+// Module 15421 (AvatarDecorationProductPreview)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
@@ -31,7 +31,7 @@ export default function AvatarDecorationProductPreview(product) {
   if (null != firstAvatarDecoration) {
     const intl = tmp2(1114).intl;
     const obj4 = { a11y_text: firstAvatarDecoration.label };
-    ({ user: currentUser, guildId: "isArray", size: native.AvatarSizes.GIFT_START, avatarDecoration: firstAvatarDecoration, animate: null });
+    ({ user: currentUser, guildId: "DARK", size: native.AvatarSizes.GIFT_START, avatarDecoration: firstAvatarDecoration, animate: null });
     const Avatar = tmp2(1189).Avatar;
     tmp5 = <View style={tmp.fullSizePreview} pointerEvents="box-none" accessibilityLabel={intl.formatToPlainString(intl2.t.Do2lxE, obj4)} accessibilityRole="image" accessible>{null}</View>;
   }

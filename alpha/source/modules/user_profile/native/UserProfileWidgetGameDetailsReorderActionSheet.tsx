@@ -1,19 +1,19 @@
-// Module ID: 15551
-// Function ID: 15552
+// Module ID: 15577
+// Function ID: 15578
 // Name: UserProfileWidgetGameDetailsReorderActionSheet
-// Dependencies: [32, 19, 17, 502, 21, 15545, 15552, 15553, 15565, 1114, 1662, 11031, 15568, 15569, 15570, 575, 15573, 15574, 504, 15539, 8043, 15579, 2]
+// Dependencies: [32, 19, 17, 502, 21, 15571, 15578, 15579, 15591, 1114, 1662, 11033, 15594, 15595, 15596, 575, 15599, 15600, 504, 15565, 8043, 15605, 2]
 // Exports: default
 
-// Module 15551 (UserProfileWidgetGameDetailsReorderActionSheet)
+// Module 15577 (UserProfileWidgetGameDetailsReorderActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
-import WidgetUtils from "WidgetUtils" /* 11031 */;
-import useGameCoverLayoutDefault from "useGameCoverLayout" /* 15545 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15553 */;
-import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard" /* 15565 */;
-import ReorderUtils from "ReorderUtils" /* 15568 */;
-import getSortableReorderIndices from "getSortableReorderIndices" /* 15573 */;
+import WidgetUtils from "WidgetUtils" /* 11033 */;
+import useGameCoverLayoutDefault from "useGameCoverLayout" /* 15571 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15579 */;
+import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard" /* 15591 */;
+import ReorderUtils from "ReorderUtils" /* 15594 */;
+import getSortableReorderIndices from "getSortableReorderIndices" /* 15599 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -24,7 +24,7 @@ const UserProfileWidgetDraggableCardDefault = UserProfileWidgetDraggableCard;
 let importDefault, map;
 
 let tmp;
-const UserProfileGameDetailsRowDefault = tmp(15552);
+const UserProfileGameDetailsRowDefault = tmp(15578);
 function getGameMovedAnnouncement(from, to) {
   const intl = intl2.intl;
   const obj = { from, to };

@@ -1,10 +1,10 @@
-// Module ID: 17505
-// Function ID: 17506
+// Module ID: 17526
+// Function ID: 17527
 // Name: useUserAgeGroup
 // Dependencies: [8516, 504, 2]
 // Exports: default
 
-// Module 17505 (useUserAgeGroup)
+// Module 17526 (useUserAgeGroup)
 import get_initialized from "get initialized" /* 504 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8516 */;
 import size from "module_2" /* 2 */;

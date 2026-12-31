@@ -1,10 +1,10 @@
-// Module ID: 17440
-// Function ID: 17441
+// Module ID: 17461
+// Function ID: 17462
 // Name: IgnoredUserRow
-// Dependencies: [5, 19, 1392, 21, 8194, 7835, 1114, 5978, 7023, 1189, 17437, 5940, 504, 8051, 2]
+// Dependencies: [5, 19, 1392, 21, 8194, 7835, 1114, 5978, 7023, 1189, 17458, 5940, 504, 8051, 2]
 // Exports: default
 
-// Module 17440 (IgnoredUserRow)
+// Module 17461 (IgnoredUserRow)
 import Fragment from "Fragment" /* 21 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8194 */;

@@ -1,14 +1,14 @@
-// Module ID: 20973
-// Function ID: 20974
+// Module ID: 20980
+// Function ID: 20981
 // Name: AutomodStore
-// Dependencies: [32, 5, 19, 13122, 1071, 1261, 20974, 1266, 13127, 6079, 5314, 2]
+// Dependencies: [32, 5, 19, 13226, 1071, 1261, 20981, 1266, 13231, 6079, 5314, 2]
 // Exports: getRuleCountByTriggerType, useAutomodRulesList, useAutomodRulesLoadFailed, useSyncAutomodRules, useSyncAutomodRulesEffect
 
-// Module 20973 (AutomodStore)
+// Module 20980 (AutomodStore)
 import Constants from "Constants" /* 1071 */;
 import _slicedToArray2 from "_slicedToArray" /* 5314 */;
-import Constants2 from "Constants" /* 13122 */;
-import SystemRulesUtils from "SystemRulesUtils" /* 20974 */;
+import Constants2 from "Constants" /* 13226 */;
+import SystemRulesUtils from "SystemRulesUtils" /* 20981 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -18,7 +18,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require, c0, c1, c6, c7, closure_5;
 
-const f125775 = (arg0) => {
+const f125869 = (arg0) => {
   const items = [, ];
   ({ syncRules: arr[0], fetching: arr[1] } = arg0);
   return items;
@@ -252,7 +252,7 @@ export function useSyncAutomodRules(arg0) {
   let first;
   let closure_0 = arg0;
   [first, closure_1] = react.useState(false);
-  const tmp3 = _slicedToArray(withEqualityFn(f125775, _slicedToArray2.shallow), 2);
+  const tmp3 = _slicedToArray(withEqualityFn(f125869, _slicedToArray2.shallow), 2);
   const first1 = tmp3[0];
   let closure_3 = tmp5;
   const items = [first, ];
@@ -337,7 +337,7 @@ export function useSyncAutomodRulesEffect(arg0) {
   let tmp8;
   _require = arg0;
   [first, closure_1] = react.useState(false);
-  [first1, tmp5] = withEqualityFn(f125775, require("_slicedToArray").shallow);
+  [first1, tmp5] = withEqualityFn(f125869, require("_slicedToArray").shallow);
   let closure_3 = tmp5;
   let items = [first, ];
   const items1 = [arg0, tmp5, first1];

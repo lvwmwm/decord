@@ -1,9 +1,9 @@
-// Module ID: 18755
-// Function ID: 18756
+// Module ID: 18774
+// Function ID: 18775
 // Name: VEVOOPropBlurEffectName
-// Dependencies: [32, 19, 5913, 21, 5398, 18751, 8420, 7881, 5914, 2]
+// Dependencies: [32, 19, 5913, 21, 5398, 18770, 8420, 7881, 5914, 2]
 
-// Module 18755 (VEVOOPropBlurEffectName)
+// Module 18774 (VEVOOPropBlurEffectName)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import VEVOOStore from "VEVOOStore" /* 5913 */;

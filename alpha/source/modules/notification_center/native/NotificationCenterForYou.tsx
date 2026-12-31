@@ -1,10 +1,10 @@
-// Module ID: 19403
-// Function ID: 19404
+// Module ID: 19422
+// Function ID: 19423
 // Name: NotificationCenterForYou
-// Dependencies: [32, 19, 17, 9286, 5577, 1392, 9289, 19404, 1071, 10635, 6267, 21, 9290, 1510, 5543, 5226, 1503, 9306, 19405, 504, 19407, 18869, 6052, 11, 9291, 6150, 1091, 6069, 12, 1259, 19406, 19408, 5933, 1267, 19409, 19410, 2]
+// Dependencies: [32, 19, 17, 9286, 5577, 1392, 9289, 19423, 1071, 10635, 6267, 21, 9290, 1510, 5543, 5226, 1503, 9306, 19424, 504, 19426, 18888, 6052, 11, 9291, 6150, 1091, 6069, 12, 1259, 19425, 19427, 5933, 1267, 19428, 19429, 2]
 // Exports: NotificationCenterForYou
 
-// Module 19403 (NotificationCenterForYou)
+// Module 19422 (NotificationCenterForYou)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -15,15 +15,15 @@ import parseURLDefault from "parseURL" /* 6150 */;
 import ReadStateConstants from "ReadStateConstants" /* 6267 */;
 import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9290 */;
 import NotificationCenterUtils from "NotificationCenterUtils" /* 9291 */;
-import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 19406 */;
-import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 19408 */;
+import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 19425 */;
+import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 19427 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9286 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import UserStore from "UserStore" /* 1392 */;
 import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9289 */;
-import NotificationCenterStore from "NotificationCenterStore" /* 19404 */;
+import NotificationCenterStore from "NotificationCenterStore" /* 19423 */;
 import MainTabsConstants from "MainTabsConstants" /* 10635 */;
 import size from "module_2" /* 2 */;
 
@@ -189,7 +189,7 @@ export const NotificationCenterForYou = (panelVariant) => {
     let arr7;
     let arr8;
     let ref2;
-    const f147674 = (id, id2) => {
+    const f147802 = (id, id2) => {
       const obj = arr8(items2[23]);
       return -1 * obj.compare(id.id, id2.id);
     };
@@ -287,9 +287,9 @@ export const NotificationCenterForYou = (panelVariant) => {
           current3.add(kind.id);
         }
       });
-      const sorted = items1.sort(f147674);
-      const sorted1 = items2.sort(f147674);
-      const sorted2 = items3.sort(f147674);
+      const sorted = items1.sort(f147802);
+      const sorted1 = items2.sort(f147802);
+      const sorted2 = items3.sort(f147802);
       let obj = currentNavigationRouteName(setting[28]);
       const tmp20 = memo(obj.partition(items1, (type) => {
         const tmp = type.type === id(items2[12]).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS && type.acked;

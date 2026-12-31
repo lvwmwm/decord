@@ -1,12 +1,12 @@
-// Module ID: 16543
-// Function ID: 16544
+// Module ID: 16564
+// Function ID: 16565
 // Name: useProfileWishlistReadState
-// Dependencies: [32, 19, 8986, 8041, 504, 8050, 16544, 2]
+// Dependencies: [32, 19, 8986, 8041, 504, 8050, 16565, 2]
 // Exports: default
 
-// Module 16543 (useProfileWishlistReadState)
+// Module 16564 (useProfileWishlistReadState)
 import ProfileReadStateSection from "ProfileReadStateSection" /* 8050 */;
-import ProfileReadStateActionCreators from "ProfileReadStateActionCreators" /* 16544 */;
+import ProfileReadStateActionCreators from "ProfileReadStateActionCreators" /* 16565 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import WishlistStore from "WishlistStore" /* 8986 */;

@@ -1,15 +1,15 @@
-// Module ID: 13645
-// Function ID: 13646
+// Module ID: 13740
+// Function ID: 13741
 // Name: RecommendationsBanner
-// Dependencies: [19, 17, 1411, 1071, 21, 5398, 12804, 13637, 13608, 6122, 8998, 9081, 1419, 8881, 2]
+// Dependencies: [19, 17, 1411, 1071, 21, 5398, 12916, 13732, 13703, 6122, 8998, 9081, 1419, 8881, 2]
 
-// Module 13645 (RecommendationsBanner)
+// Module 13740 (RecommendationsBanner)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import useAvatarColorDefault from "useAvatarColor" /* 8881 */;
 import useDisplayProfileDefault from "useDisplayProfile" /* 8998 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13608 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13703 */;
 import react from "react" /* 19 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import Constants from "Constants" /* 1071 */;
@@ -37,9 +37,9 @@ let closure_10 = react.memo(function RecommendationBannerEmbedded(applicationId)
   importDefault = undefined;
   applicationId = applicationId.applicationId;
   const tmp = dependencyMap;
-  let obj = heroMediaDimensions(12804);
+  let obj = heroMediaDimensions(12916);
   const width = obj.useRequiredAppLauncherContext().width;
-  let obj2 = heroMediaDimensions(13637);
+  let obj2 = heroMediaDimensions(13732);
   heroMediaDimensions = obj2.useHeroMediaDimensions({ width });
   let obj3 = { applicationId, size: heroMediaDimensions.width, names: ["embedded_cover"] };
   const tmp4 = useEmbeddedActivityBackgroundDefault(obj3);

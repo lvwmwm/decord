@@ -1,10 +1,10 @@
-// Module ID: 15125
-// Function ID: 15126
+// Module ID: 11540
+// Function ID: 11541
 // Name: useConjureProjectGroups
-// Dependencies: [19, 6263, 1392, 7981, 5552, 504, 7982, 15116, 15118, 15117, 15126, 15127, 2]
+// Dependencies: [19, 6263, 1392, 7981, 5552, 504, 7982, 11541, 11542, 11543, 11545, 11546, 2]
 // Exports: default, useConjureProjectActivityTimes
 
-// Module 15125 (useConjureProjectGroups)
+// Module 11540 (useConjureProjectGroups)
 import react from "react" /* 19 */;
 import SortedGuildStore from "SortedGuildStore" /* 6263 */;
 import UserStore from "UserStore" /* 1392 */;

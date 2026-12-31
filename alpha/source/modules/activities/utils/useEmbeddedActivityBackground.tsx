@@ -1,10 +1,10 @@
-// Module ID: 13608
-// Function ID: 13609
+// Module ID: 13703
+// Function ID: 13704
 // Name: useEmbeddedActivityBackground
 // Dependencies: [32, 19, 7973, 2]
 // Exports: default
 
-// Module 13608 (useEmbeddedActivityBackground)
+// Module 13703 (useEmbeddedActivityBackground)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;

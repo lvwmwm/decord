@@ -1,7 +1,7 @@
 // Module ID: 9325
 // Function ID: 9326
 // Name: VoiceActionSheet
-// Dependencies: [19, 17, 5596, 21, 5398, 7835, 7862, 504, 5543, 9324, 9326, 9327, 7877, 9334, 9337, 15233, 5912, 15236, 2]
+// Dependencies: [19, 17, 5596, 21, 5398, 7835, 7862, 504, 5543, 9324, 9326, 9327, 7877, 9334, 9337, 15259, 5912, 15262, 2]
 // Exports: default
 
 // Module 9325 (VoiceActionSheet)
@@ -27,8 +27,8 @@ let tmp2;
 const VisualEffectViewDefault = tmp2(5912);
 const NUFVoiceChannelsTemplateDefault = tmp2(9334);
 const GuildEventVoiceBannerDefault = tmp2(9337);
-const VoiceEmptyStateDefault = tmp2(15233);
-const VoiceMemberListDefault = tmp2(15236);
+const VoiceEmptyStateDefault = tmp2(15259);
+const VoiceMemberListDefault = tmp2(15262);
 ({ View: closure_4, StyleSheet } = react_native);
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 let createStyles = createStyles_mod;

@@ -1,9 +1,9 @@
-// Module ID: 19075
-// Function ID: 19076
+// Module ID: 19094
+// Function ID: 19095
 // Name: UnknownChannel
-// Dependencies: [19, 5963, 6267, 21, 5398, 575, 6117, 1114, 6139, 6023, 10879, 18940, 2]
+// Dependencies: [19, 5963, 6267, 21, 5398, 575, 6117, 1114, 6139, 6023, 10879, 18959, 2]
 
-// Module 19075 (UnknownChannel)
+// Module 19094 (UnknownChannel)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -13,7 +13,7 @@ import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6139 */;
 import ReadStateConstants from "ReadStateConstants" /* 6267 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10879 */;
-import ChannelItemDefault from "ChannelItem" /* 18940 */;
+import ChannelItemDefault from "ChannelItem" /* 18959 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

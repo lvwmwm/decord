@@ -1,10 +1,10 @@
-// Module ID: 11935
-// Function ID: 11936
+// Module ID: 11406
+// Function ID: 11407
 // Name: useSetMediaPostThumbnail
 // Dependencies: [19, 8449, 8456, 563, 6736, 10183, 7862, 5835, 2]
 // Exports: default
 
-// Module 11935 (useSetMediaPostThumbnail)
+// Module 11406 (useSetMediaPostThumbnail)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import DraftStore from "DraftStore" /* 8449 */;

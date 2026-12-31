@@ -1,10 +1,10 @@
-// Module ID: 16383
-// Function ID: 16384
+// Module ID: 16406
+// Function ID: 16407
 // Name: AddOrOpenAppButton
-// Dependencies: [5, 32, 19, 10166, 1071, 1508, 21, 13700, 12982, 5835, 7869, 13686, 6116, 1384, 13070, 9766, 1114, 5940, 575, 7836, 8191, 5992, 1635, 1259, 2]
+// Dependencies: [5, 32, 19, 10166, 1071, 1508, 21, 13795, 13090, 5835, 7869, 13781, 6116, 1384, 13174, 9766, 1114, 5940, 575, 7836, 8191, 5992, 1635, 1259, 2]
 // Exports: default
 
-// Module 16383 (AddOrOpenAppButton)
+// Module 16406 (AddOrOpenAppButton)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1508 */;
@@ -12,9 +12,9 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835
 import ToastUtils from "ToastUtils" /* 6116 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10166 */;
-import ApplicationUtils from "ApplicationUtils" /* 12982 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13686 */;
-import useIsAppDMDefault from "useIsAppDM" /* 13700 */;
+import ApplicationUtils from "ApplicationUtils" /* 13090 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13781 */;
+import useIsAppDMDefault from "useIsAppDM" /* 13795 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -42,7 +42,7 @@ function AddAppButton(application) {
     let tmp6;
     let obj2 = guildId(1384);
     if (!obj2.isDiscordUrl(customInstallUrl)) {
-      let PlusSmallIcon = application(13070).LinkExternalSmallIcon;
+      let PlusSmallIcon = application(13174).LinkExternalSmallIcon;
       tmp6 = application;
     }
     const items1 = [application];

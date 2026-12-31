@@ -1,10 +1,10 @@
-// Module ID: 13675
-// Function ID: 13676
+// Module ID: 13770
+// Function ID: 13771
 // Name: getPrimaryAppCommand
 // Dependencies: [5, 19, 5250, 10166, 2126, 10172, 10170, 8071, 2]
 // Exports: default, isPrimaryAppCommandUsableInAppDM, useGetPrimaryAppCommand, useIsPrimaryAppCommandUsableInAppDM, useQueryForPrimaryAppCommand
 
-// Module 13675 (getPrimaryAppCommand)
+// Module 13770 (getPrimaryAppCommand)
 import Server from "Server" /* 2126 */;
 import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8071 */;
 import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexActionCreators" /* 10170 */;

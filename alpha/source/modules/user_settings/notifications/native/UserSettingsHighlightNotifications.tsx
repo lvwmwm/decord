@@ -1,10 +1,10 @@
-// Module ID: 18224
-// Function ID: 18225
+// Module ID: 18245
+// Function ID: 18246
 // Name: UserSettingsHighlightNotifications
 // Dependencies: [19, 5262, 6263, 6266, 1071, 21, 7787, 7782, 504, 6874, 7880, 8420, 2]
 // Exports: default
 
-// Module 18224 (UserSettingsHighlightNotifications)
+// Module 18245 (UserSettingsHighlightNotifications)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import GuildIconDefault from "GuildIcon" /* 6874 */;

@@ -1,10 +1,10 @@
-// Module ID: 18234
-// Function ID: 18235
+// Module ID: 18255
+// Function ID: 18256
 // Name: FriendOnlineNotificationUtils
 // Dependencies: [5343, 1071, 5226, 1259, 2]
 // Exports: onFriendOnlineNotificationSettingsChanged, onNotifyFriendsOnComeOnlineSettingsChanged
 
-// Module 18234 (FriendOnlineNotificationUtils)
+// Module 18255 (FriendOnlineNotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserSettings from "UserSettings" /* 5226 */;

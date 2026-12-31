@@ -1,8 +1,8 @@
-// Module ID: 19441
-// Function ID: 19442
+// Module ID: 19460
+// Function ID: 19461
 // Dependencies: [2]
 
-// Module 19441
+// Module 19460
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/MailboxSpotIllustration-2x.png.js");

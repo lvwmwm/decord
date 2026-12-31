@@ -1,10 +1,10 @@
-// Module ID: 20699
-// Function ID: 20700
+// Module ID: 20706
+// Function ID: 20707
 // Name: updateDynamicSuperProperties
 // Dependencies: [6238, 1267, 10062, 2]
 // Exports: updateDynamicSuperProperties
 
-// Module 20699 (updateDynamicSuperProperties)
+// Module 20706 (updateDynamicSuperProperties)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6238 */;
 import DiscordAppStateDefault from "DiscordAppState" /* 10062 */;

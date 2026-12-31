@@ -1,10 +1,10 @@
-// Module ID: 15519
-// Function ID: 15520
+// Module ID: 15545
+// Function ID: 15546
 // Name: transformStickers
 // Dependencies: [6721, 8680, 8625, 1114, 2]
 // Exports: default
 
-// Module 15519 (transformStickers)
+// Module 15545 (transformStickers)
 import intl3 from "intl" /* 1114 */;
 import StickersUtils from "StickersUtils" /* 6721 */;
 import getAccessibilityLabelOrCheapFallbackUnsafe2 from "getAccessibilityLabelOrCheapFallbackUnsafe" /* 8625 */;

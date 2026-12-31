@@ -1,9 +1,9 @@
-// Module ID: 13228
-// Function ID: 13229
+// Module ID: 13331
+// Function ID: 13332
 // Name: CheckpointShareCardContext
 // Dependencies: [19, 6364, 6362, 2]
 
-// Module 13228 (CheckpointShareCardContext)
+// Module 13331 (CheckpointShareCardContext)
 import CheckpointCardColorPalette from "CheckpointCardColorPalette" /* 6362 */;
 import react from "react" /* 19 */;
 import CheckpointCardColors from "CheckpointCardColors" /* 6364 */;

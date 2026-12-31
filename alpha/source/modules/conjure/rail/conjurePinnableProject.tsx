@@ -1,15 +1,15 @@
-// Module ID: 11048
-// Function ID: 11049
+// Module ID: 11050
+// Function ID: 11051
 // Name: conjurePinnableProject
 // Dependencies: [5553, 8011, 2]
 // Exports: canPinConjureProjectToRail, projectHasBotSurface, projectHasFrameSurface, projectHasOverlaySurface, projectHasProfileWidgetSurface, resolvePinnedAppLandingMode, resolvePinnedProjectLandingMode
 
-// Module 11048 (conjurePinnableProject)
+// Module 11050 (conjurePinnableProject)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import conjurePreviewTargets from "conjurePreviewTargets" /* 8011 */;
 import size from "module_2" /* 2 */;
 
-const f102344 = (item) => set.has(item);
+const f102399 = (item) => set.has(item);
 const items = [ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL, ConjureProjectTypes.ConjureSupportedSurface.VOICE_CHANNEL, ConjureProjectTypes.ConjureSupportedSurface.ACTIVITY];
 const set = new Set(items);
 const items1 = [ConjureProjectTypes.ConjureSupportedSurface.BOT, ConjureProjectTypes.ConjureSupportedSurface.APPLICATION_COMMANDS];
@@ -21,12 +21,12 @@ export function projectHasFrameSurface(supported_surfaces) {
   if (tmp2) {
     supported_surfaces = supported_surfaces.supported_surfaces;
     let closure_0 = tmp;
-    let tmp3 = null != supported_surfaces && supported_surfaces.some(f102344);
+    let tmp3 = null != supported_surfaces && supported_surfaces.some(f102399);
     if (!tmp3) {
       const preview_supported_surfaces = supported_surfaces.preview_supported_surfaces;
       closure_0 = tmp;
-      tmp3 = null != preview_supported_surfaces && preview_supported_surfaces.some(f102344);
-      null != preview_supported_surfaces && preview_supported_surfaces.some(f102344);
+      tmp3 = null != preview_supported_surfaces && preview_supported_surfaces.some(f102399);
+      null != preview_supported_surfaces && preview_supported_surfaces.some(f102399);
     }
     tmp2 = tmp3;
   }
@@ -37,12 +37,12 @@ export function projectHasBotSurface(project) {
   if (tmp2) {
     const supported_surfaces = project.supported_surfaces;
     let closure_0 = tmp;
-    let tmp3 = null != supported_surfaces && supported_surfaces.some(f102344);
+    let tmp3 = null != supported_surfaces && supported_surfaces.some(f102399);
     if (!tmp3) {
       const preview_supported_surfaces = project.preview_supported_surfaces;
       closure_0 = tmp;
-      tmp3 = null != preview_supported_surfaces && preview_supported_surfaces.some(f102344);
-      null != preview_supported_surfaces && preview_supported_surfaces.some(f102344);
+      tmp3 = null != preview_supported_surfaces && preview_supported_surfaces.some(f102399);
+      null != preview_supported_surfaces && preview_supported_surfaces.some(f102399);
     }
     tmp2 = tmp3;
   }
@@ -103,12 +103,12 @@ export function canPinConjureProjectToRail(project, arg1) {
       if (tmp7) {
         const supported_surfaces = project.supported_surfaces;
         let closure_0 = tmp12;
-        let tmp5 = null != supported_surfaces && supported_surfaces.some(f102344);
+        let tmp5 = null != supported_surfaces && supported_surfaces.some(f102399);
         if (!tmp5) {
           const preview_supported_surfaces = project.preview_supported_surfaces;
           closure_0 = tmp12;
-          tmp5 = null != preview_supported_surfaces && preview_supported_surfaces.some(f102344);
-          null != preview_supported_surfaces && preview_supported_surfaces.some(f102344);
+          tmp5 = null != preview_supported_surfaces && preview_supported_surfaces.some(f102399);
+          null != preview_supported_surfaces && preview_supported_surfaces.some(f102399);
         }
         tmp7 = tmp5;
       }
@@ -117,12 +117,12 @@ export function canPinConjureProjectToRail(project, arg1) {
         if (tmp9) {
           const supported_surfaces2 = project.supported_surfaces;
           closure_0 = tmp8;
-          let tmp10 = null != supported_surfaces2 && supported_surfaces2.some(f102344);
+          let tmp10 = null != supported_surfaces2 && supported_surfaces2.some(f102399);
           if (!tmp10) {
             const preview_supported_surfaces2 = project.preview_supported_surfaces;
             closure_0 = tmp8;
-            tmp10 = null != preview_supported_surfaces2 && preview_supported_surfaces2.some(f102344);
-            null != preview_supported_surfaces2 && preview_supported_surfaces2.some(f102344);
+            tmp10 = null != preview_supported_surfaces2 && preview_supported_surfaces2.some(f102399);
+            null != preview_supported_surfaces2 && preview_supported_surfaces2.some(f102399);
           }
           tmp9 = tmp10;
         }
@@ -153,12 +153,12 @@ export function resolvePinnedProjectLandingMode(project, arr) {
   if (tmp2) {
     const supported_surfaces = project.supported_surfaces;
     let closure_0 = tmp;
-    let tmp3 = null != supported_surfaces && supported_surfaces.some(f102344);
+    let tmp3 = null != supported_surfaces && supported_surfaces.some(f102399);
     if (!tmp3) {
       const preview_supported_surfaces = project.preview_supported_surfaces;
       closure_0 = tmp;
-      tmp3 = null != preview_supported_surfaces && preview_supported_surfaces.some(f102344);
-      null != preview_supported_surfaces && preview_supported_surfaces.some(f102344);
+      tmp3 = null != preview_supported_surfaces && preview_supported_surfaces.some(f102399);
+      null != preview_supported_surfaces && preview_supported_surfaces.some(f102399);
     }
     tmp2 = tmp3;
   }
@@ -166,12 +166,12 @@ export function resolvePinnedProjectLandingMode(project, arr) {
   if (tmp6) {
     const supported_surfaces2 = project.supported_surfaces;
     closure_0 = tmp5;
-    let tmp7 = null != supported_surfaces2 && supported_surfaces2.some(f102344);
+    let tmp7 = null != supported_surfaces2 && supported_surfaces2.some(f102399);
     if (!tmp7) {
       const preview_supported_surfaces2 = project.preview_supported_surfaces;
       closure_0 = tmp5;
-      tmp7 = null != preview_supported_surfaces2 && preview_supported_surfaces2.some(f102344);
-      null != preview_supported_surfaces2 && preview_supported_surfaces2.some(f102344);
+      tmp7 = null != preview_supported_surfaces2 && preview_supported_surfaces2.some(f102399);
+      null != preview_supported_surfaces2 && preview_supported_surfaces2.some(f102399);
     }
     tmp6 = tmp7;
   }

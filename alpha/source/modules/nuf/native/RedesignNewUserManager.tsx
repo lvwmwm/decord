@@ -1,14 +1,14 @@
-// Module ID: 15841
-// Function ID: 15842
+// Module ID: 15868
+// Function ID: 15869
 // Name: RedesignNewUserManager
-// Dependencies: [5, 14215, 502, 5244, 5980, 15842, 5544, 5543, 15845, 7786, 10925, 15846, 5974, 15854, 2128, 1383, 2]
+// Dependencies: [5, 14298, 502, 5244, 5980, 15869, 5544, 5543, 15872, 7786, 10925, 15873, 5974, 15881, 2128, 1383, 2]
 
-// Module 15841 (RedesignNewUserManager)
+// Module 15868 (RedesignNewUserManager)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 15842 */;
+import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 15869 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ContactSyncModalStore from "ContactSyncModalStore" /* 14215 */;
+import ContactSyncModalStore from "ContactSyncModalStore" /* 14298 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 5244 */;
 import NewUserStore from "NewUserStore" /* 5980 */;
@@ -19,7 +19,7 @@ let c4, c5;
 
 let closure_4;
 let hasOwnProperty;
-const f113040 = (item) => {
+const f113181 = (item) => {
   const obj = closure_1_0(closure_1_2[7]);
   const coerceModalRouteResult = obj.coerceModalRoute(item);
   let key;
@@ -47,7 +47,7 @@ function isNewUserModalInStack() {
   null == rootNavigationRef || !rootNavigationRef.isReady();
   if (someResult) {
     const routes = rootNavigationRef.getRootState().routes;
-    someResult = routes.some(f113040);
+    someResult = routes.some(f113181);
   }
   return someResult;
 }
@@ -86,7 +86,7 @@ class RedesignNewUserManager extends AutomaticLifecycleManager {
         const tmp5 = null == rootNavigationRef || !rootNavigationRef.isReady();
         if (someResult) {
           const routes = rootNavigationRef.getRootState().routes;
-          someResult = routes.some(f113040);
+          someResult = routes.some(f113181);
         }
         if (!someResult) {
           let str = "nuf-verification-gate";
@@ -263,7 +263,7 @@ class RedesignNewUserManager extends AutomaticLifecycleManager {
           null == rootNavigationRef || !rootNavigationRef.isReady();
           if (someResult) {
             const routes = rootNavigationRef.getRootState().routes;
-            someResult = routes.some(f113040);
+            someResult = routes.some(f113181);
           }
           if (!someResult) {
             require.startOnboarding();

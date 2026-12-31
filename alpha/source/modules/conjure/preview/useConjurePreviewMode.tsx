@@ -1,10 +1,10 @@
-// Module ID: 19597
-// Function ID: 19598
+// Module ID: 19616
+// Function ID: 19617
 // Name: useConjurePreviewMode
-// Dependencies: [32, 19, 502, 504, 19598, 11097, 7836, 12248, 8010, 8011, 8009, 5581, 8039, 2]
+// Dependencies: [32, 19, 502, 504, 19617, 11099, 7836, 12367, 8010, 8011, 8009, 5581, 8039, 2]
 // Exports: useConjurePreviewMode
 
-// Module 19597 (useConjurePreviewMode)
+// Module 19616 (useConjurePreviewMode)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 8009 */;
 import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 8010 */;
@@ -39,7 +39,7 @@ export function useConjurePreviewMode(applicationId) {
   let tmp22;
   let tmp23;
   let view;
-  const f121684 = () => ({ appId: applicationId, order, settled: previewSurfaceOrderReady });
+  const f121805 = () => ({ appId: applicationId, order, settled: previewSurfaceOrderReady });
   applicationId = applicationId.applicationId;
   ({ previewApplicationId, declaredActivity, previewSupportedSurfaces } = applicationId);
   let flag = applicationId.mainCardOnly;
@@ -121,8 +121,8 @@ export function useConjurePreviewMode(applicationId) {
   first3 = tmp2Result6[0];
   [tmp19, tmp20] = tmp2(obj.useState(applicationId), 2);
   tmp2(obj.useState(applicationId), 2);
-  [tmp22, tmp23] = tmp2(obj.useState(f121684), 2);
-  tmp2(obj.useState(f121684), 2);
+  [tmp22, tmp23] = tmp2(obj.useState(f121805), 2);
+  tmp2(obj.useState(f121805), 2);
   if (tmp19 !== applicationId) {
     tmp20(applicationId);
     const obj2 = { appId: applicationId, order, settled: previewSurfaceOrderReady };

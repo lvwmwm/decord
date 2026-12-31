@@ -1,9 +1,9 @@
-// Module ID: 13813
-// Function ID: 13814
+// Module ID: 13902
+// Function ID: 13903
 // Name: ChatInputAccessibilityDivider
 // Dependencies: [19, 17, 21, 5909, 1383, 1114, 2]
 
-// Module 13813 (ChatInputAccessibilityDivider)
+// Module 13902 (ChatInputAccessibilityDivider)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;

@@ -1,10 +1,10 @@
-// Module ID: 19173
-// Function ID: 19174
+// Module ID: 19192
+// Function ID: 19193
 // Name: GuildsBarDnDStore
 // Dependencies: [6263, 1261, 1662, 1266, 1245, 5314, 2]
 // Exports: useFolderBGHeightOffset, useItemDragState
 
-// Module 19173 (GuildsBarDnDStore)
+// Module 19192 (GuildsBarDnDStore)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import react_native from "react-native" /* 1266 */;
 import _slicedToArray from "_slicedToArray" /* 5314 */;
@@ -29,7 +29,7 @@ const withEqualityFn = module_1261.createWithEqualityFn((arg0, arg1) => {
   _require = arg0;
   let closure_1 = arg1;
   obj = {
-    dragSpecs: "Boolean",
+    dragSpecs: "y",
     overSpecs: "exports",
     dropSpecs: "AnalyticEvents",
     dragRegion: obj2.makeMutable({ min: 0, max: 0 }),
@@ -37,7 +37,7 @@ const withEqualityFn = module_1261.createWithEqualityFn((arg0, arg1) => {
     dragDropInProgress: obj4.makeMutable(false),
     listInsets: obj5.makeMutable({ start: 0, end: 0 }),
     scrollPosition: obj6.makeMutable(0),
-    windowSize: "context-not-initialized",
+    windowSize: -956300868,
     setStateShallow(obj) {
       closure_0 = obj;
       const tmp = closure_1();
@@ -77,7 +77,7 @@ const withEqualityFn = module_1261.createWithEqualityFn((arg0, arg1) => {
       } else {
         const obj4 = dropSpecs(tmp2[3]);
         obj4.batchUpdates(() => {
-          const obj = { dropSpecs, dragSpecs: "t", overSpecs: "JSON" };
+          const obj = { dropSpecs, dragSpecs: "t", overSpecs: "default" };
           return dropSpecs(obj);
         });
         const _clearTimeout = clearTimeout;
@@ -108,7 +108,7 @@ const withEqualityFn = module_1261.createWithEqualityFn((arg0, arg1) => {
       obj.addBreadcrumb(obj2);
       if (null != dropSpecs) {
         const obj4 = react_native;
-        obj4.batchUpdates(() => closure_1_0({ dropSpecs: "isArray" }));
+        obj4.batchUpdates(() => closure_1_0({ dropSpecs: "DARK" }));
         const _clearTimeout = clearTimeout;
         clearTimeout(c5);
         if (null == dragSpecs) {

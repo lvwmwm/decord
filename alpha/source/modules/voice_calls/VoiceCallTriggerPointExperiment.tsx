@@ -1,9 +1,9 @@
-// Module ID: 20766
-// Function ID: 20767
+// Module ID: 20773
+// Function ID: 20774
 // Name: VoiceCallTriggerPointExperiment
 // Dependencies: [5825, 5822, 2]
 
-// Module 20766 (VoiceCallTriggerPointExperiment)
+// Module 20773 (VoiceCallTriggerPointExperiment)
 import ExperimentConstants from "ExperimentConstants" /* 5825 */;
 import createExperiment from "module_5822" /* 5822 */;
 import size from "module_2" /* 2 */;

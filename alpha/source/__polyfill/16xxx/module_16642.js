@@ -1,9 +1,21 @@
 // Module ID: 16642
 // Function ID: 16643
-// Dependencies: [16634]
+// Dependencies: []
 
 // Module 16642
-import _mod16634 from "module_16634" /* 16634 */;
+let closure_0 = Object.freeze({ loose: true });
+let closure_1 = Object.freeze({});
 
-
-export default (arg0, arg1, arg2) => 0 === _mod16634(arg0, arg1, arg2);
+export default (arg0) => {
+  let tmp2;
+  let tmp = arg0;
+  if (tmp) {
+    if (typeof tmp !== "object") {
+      tmp = closure_0;
+    }
+    tmp2 = tmp;
+  } else {
+    tmp2 = closure_1;
+  }
+  return tmp2;
+};

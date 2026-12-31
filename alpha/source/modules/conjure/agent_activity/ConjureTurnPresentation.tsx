@@ -1,10 +1,10 @@
-// Module ID: 19779
-// Function ID: 19780
+// Module ID: 19800
+// Function ID: 19801
 // Name: ConjureTurnPresentation
 // Dependencies: [7985, 2]
 // Exports: resolveAttachmentHost, resolveTurnPresentation, turnLeadsWithStretch
 
-// Module 19779 (ConjureTurnPresentation)
+// Module 19800 (ConjureTurnPresentation)
 import ConjureTimelineTree from "ConjureTimelineTree" /* 7985 */;
 import size from "module_2" /* 2 */;
 

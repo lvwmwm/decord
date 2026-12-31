@@ -1,9 +1,9 @@
-// Module ID: 16312
-// Function ID: 16313
+// Module ID: 16339
+// Function ID: 16340
 // Name: TwitchApplicationRecord
 // Dependencies: [2151, 1114, 7644, 2]
 
-// Module 16312 (TwitchApplicationRecord)
+// Module 16339 (TwitchApplicationRecord)
 import intl2 from "intl" /* 1114 */;
 import PlatformsDefault from "Platforms" /* 7644 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;

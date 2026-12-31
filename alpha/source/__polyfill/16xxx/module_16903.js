@@ -1,50 +1,26 @@
 // Module ID: 16903
 // Function ID: 16904
-// Dependencies: [16872, 16904, 16847, 16900]
+// Dependencies: [16892, 16867]
 
 // Module 16903
-import _mod16847 from "module_16847" /* 16847 */;
-import _mod16872 from "module_16872" /* 16872 */;
-import defineProperty2 from "defineProperty2" /* 16900 */;
-import _mod16904 from "module_16904" /* 16904 */;
+import _mod16867 from "module_16867" /* 16867 */;
+import module_16892 from "module_16892" /* 16892 */;
 
+let _moduleResult = module_16892(_mod16867.document);
+if (_moduleResult) {
+  const _module1 = module_16892;
+  _moduleResult = _module1(_mod16867.document.createElement);
+}
+let c2 = _moduleResult;
 
-export default (arg0, arg1, value, arg3) => {
-  const obj = arg3 || {};
-  let flag = obj.enumerable;
-  let name = arg1;
-  const tmp = arg1;
-  if (undefined !== obj.name) {
-    name = obj.name;
-  }
-  if (_mod16872(value)) {
-    _mod16904(value, name, obj);
-  }
-  if (obj.global) {
-    if (flag) {
-      arg0[arg1] = value;
-    } else {
-      _mod16847(arg1, value);
-    }
+export default (arg0) => {
+  let element;
+  const tmp = c2;
+  if (tmp) {
+    const _document = _mod16867.document;
+    element = _document.createElement(arg0);
   } else {
-    try {
-      if (obj.unsafe) {
-        if (arg0[arg1]) {
-          flag = true;
-        }
-      } else {
-        delete tmp5[tmp];
-      }
-    } catch (err) {
-    }
-    const tmp6 = flag;
-    if (tmp6) {
-      arg0[arg1] = value;
-    } else {
-      const obj2 = { value, enumerable: false, configurable: !obj.nonConfigurable, writable: !obj.nonWritable };
-      const tmp2Result = defineProperty2;
-      tmp2Result.f(arg0, arg1, obj2);
-    }
+    element = {};
   }
-  return arg0;
+  return element;
 };

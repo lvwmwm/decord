@@ -1,10 +1,10 @@
-// Module ID: 20880
-// Function ID: 20881
+// Module ID: 20887
+// Function ID: 20888
 // Name: AppStoreConsentReinstatement
 // Dependencies: [5, 6054, 1392, 3, 8394, 1383, 8406, 8407, 2]
 // Exports: beginAppStoreConsentReinstatement, cancelAppStoreConsentReinstatement, settleAppStoreConsentReinstatement
 
-// Module 20880 (AppStoreConsentReinstatement)
+// Module 20887 (AppStoreConsentReinstatement)
 import LoggerDefault from "Logger" /* 3 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8394 */;
@@ -24,7 +24,7 @@ function isStillCurrentUser(arg0) {
   return id === arg0;
 }
 function getConsentSession() {
-  const f125512 = (arg0) => {
+  const f125606 = (arg0) => {
     let closure_1_1 = arg0;
   };
   const currentUser = UserStore.getCurrentUser();
@@ -65,11 +65,11 @@ function getConsentSession() {
         reinstatement: null,
         settled: false,
         cancelled: false,
-        cancellation: new Promise(f125512),
+        cancellation: new Promise(f125606),
         cancel
       };
       _null = obj;
-      const promise2 = new Promise(f125512);
+      const promise2 = new Promise(f125606);
       const obj3 = AppStoreAgeSignalReport;
       let result = obj3.isAppStoreAgeSignalLaunchPending();
       const tmp18 = require;

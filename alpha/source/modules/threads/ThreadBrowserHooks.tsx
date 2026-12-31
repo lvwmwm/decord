@@ -1,16 +1,16 @@
-// Module ID: 14347
-// Function ID: 14348
+// Module ID: 14430
+// Function ID: 14431
 // Name: ThreadBrowserHooks
-// Dependencies: [32, 19, 14348, 5250, 5330, 5577, 6331, 8447, 5332, 1082, 8486, 504, 12, 1258, 11, 8446, 9318, 2]
+// Dependencies: [32, 19, 14431, 5250, 5330, 5577, 6331, 8447, 5332, 1082, 8486, 504, 12, 1258, 11, 8446, 9318, 2]
 // Exports: useActiveGuildThreads, useActiveThreadIds, useActiveThreads, useArchivedThreads, useTrackThreadBrowserTab
 
-// Module 14347 (ThreadBrowserHooks)
+// Module 14430 (ThreadBrowserHooks)
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1082 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8446 */;
 import ForumActionCreatorsDefault from "ForumActionCreators" /* 9318 */;
-import ReportToModChannelStore from "ReportToModChannelStore" /* 14348 */;
+import ReportToModChannelStore from "ReportToModChannelStore" /* 14431 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

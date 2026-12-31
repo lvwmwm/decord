@@ -1,10 +1,10 @@
-// Module ID: 12892
-// Function ID: 12893
+// Module ID: 13004
+// Function ID: 13005
 // Name: GameOrganizationJoinOutcomeModal
-// Dependencies: [19, 17, 12032, 21, 5398, 5974, 12893, 8215, 8217, 5925, 575, 12894, 5926, 12898, 12889, 5940, 12878, 12880, 1267, 7535, 7051, 12725, 2]
+// Dependencies: [19, 17, 12149, 21, 5398, 5974, 13005, 8215, 8217, 5925, 575, 13006, 5926, 13010, 13001, 5940, 12990, 12992, 1267, 7535, 7051, 12839, 2]
 // Exports: default
 
-// Module 12892 (GameOrganizationJoinOutcomeModal)
+// Module 13004 (GameOrganizationJoinOutcomeModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
@@ -14,12 +14,12 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
 import ModalScreen2 from "ModalScreen" /* 8215 */;
 import ModalContent2 from "ModalContent" /* 8217 */;
-import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12878 */;
-import useTrackGameOrganizationInviteJoinImpressionDefault from "useTrackGameOrganizationInviteJoinImpression" /* 12880 */;
-import useGameOrganizationJoinOutcomeDefault from "useGameOrganizationJoinOutcome" /* 12893 */;
-import HighFiveSpotIllustration from "HighFiveSpotIllustration" /* 12894 */;
+import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12990 */;
+import useTrackGameOrganizationInviteJoinImpressionDefault from "useTrackGameOrganizationInviteJoinImpression" /* 12992 */;
+import useGameOrganizationJoinOutcomeDefault from "useGameOrganizationJoinOutcome" /* 13005 */;
+import HighFiveSpotIllustration from "HighFiveSpotIllustration" /* 13006 */;
 import react from "react" /* 19 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12032 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12149 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -31,7 +31,7 @@ let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
 let tmp2;
-const GameOrganizationJoinOutcomeChecklistDefault = tmp2(12898);
+const GameOrganizationJoinOutcomeChecklistDefault = tmp2(13010);
 function closeGameOrganizationJoinOutcomeModal() {
   const obj = ModalActionCreatorsDefault;
   obj.popWithKey(hasOwnProperty);
@@ -74,7 +74,7 @@ function GameOrganizationJoinOutcomeScreen(arg0) {
   items[1] = metroImportDefault(Stack2, obj3);
   items2 = [metroRequire(ModalContent, obj7), ];
   const obj8 = { children: metroRequire(components_Button_Button.Button, obj9) };
-  const ModalFooter = tmp6(12889).ModalFooter;
+  const ModalFooter = tmp6(13001).ModalFooter;
   obj9 = { text: cta.text, size: "lg", onPress: cta.action, disabled: isWaitingForGuild, loading: isWaitingForGuild };
   items2[1] = metroRequire(ModalFooter, obj8);
   return metroImportDefault(ModalScreen, obj6);
@@ -115,5 +115,5 @@ export default function GameOrganizationJoinOutcomeModal(code) {
     return obj;
   }, items);
   let obj3 = { screens: navigatorScreens, initialRouteName: constants2.OUTCOME, gradientColor: "purple" };
-  return closure_6(code(12725).Modal, obj3);
+  return closure_6(code(12839).Modal, obj3);
 };

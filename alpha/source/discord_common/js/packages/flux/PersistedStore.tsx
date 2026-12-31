@@ -14,7 +14,7 @@ import size from "module_2" /* 2 */;
 
 let closure_3 = ["_state", "_version"];
 const Store = Store2.Store;
-let closure_6 = { _state: "channelId", _version: "guildId" };
+let closure_6 = { _state: "AnalyticEvents", _version: "Symbol" };
 let c7 = null;
 const logger = new logger_Logger.Logger("PersistedStore");
 let c9 = false;

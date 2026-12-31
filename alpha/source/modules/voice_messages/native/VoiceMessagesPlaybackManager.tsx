@@ -1,10 +1,10 @@
-// Module ID: 17090
-// Function ID: 17091
+// Module ID: 17111
+// Function ID: 17112
 // Name: VoiceMessagesPlaybackManager
-// Dependencies: [17, 2200, 5399, 5422, 1249, 17091, 1194, 5302, 13547, 5927, 5398, 575, 12470, 2130, 572, 17092, 38, 12469, 1114, 5850, 1383, 2]
+// Dependencies: [17, 2200, 5399, 5422, 1249, 17112, 1194, 5302, 13648, 5927, 5398, 575, 12586, 2130, 572, 17113, 38, 12585, 1114, 5850, 1383, 2]
 // Exports: handleVoiceMessageDeleted, pauseCurrentAudioPlayer, playCurrentAudioPlayer
 
-// Module 17090 (VoiceMessagesPlaybackManager)
+// Module 17111 (VoiceMessagesPlaybackManager)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -13,11 +13,11 @@ import PlatformUtils from "PlatformUtils" /* 1383 */;
 import IntlLoaderStore from "IntlLoaderStore" /* 2200 */;
 import react_nativeDefault from "react-native" /* 5850 */;
 import TextVariants from "TextVariants" /* 5927 */;
-import VoiceMessagePlaybackSpeed from "VoiceMessagePlaybackSpeed" /* 12469 */;
-import react_nativeDefault2 from "react-native" /* 12470 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 13547 */;
-import MediaPlaybackStore2 from "MediaPlaybackStore" /* 17091 */;
-import MediaPlaybackActionCreators from "MediaPlaybackActionCreators" /* 17092 */;
+import VoiceMessagePlaybackSpeed from "VoiceMessagePlaybackSpeed" /* 12585 */;
+import react_nativeDefault2 from "react-native" /* 12586 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 13648 */;
+import MediaPlaybackStore2 from "MediaPlaybackStore" /* 17112 */;
+import MediaPlaybackActionCreators from "MediaPlaybackActionCreators" /* 17113 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5422 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
@@ -85,7 +85,7 @@ class VoiceMessagesPlaybackManager extends LifecycleManager {
       const json = JSON.stringify(obj3);
       if (json !== require.playbackRateConfiguration) {
         require.playbackRateConfiguration = json;
-        const configurePlaybackRate = tmp(12470).configurePlaybackRate;
+        const configurePlaybackRate = tmp(12586).configurePlaybackRate;
         react_nativeDefault2;
         if (configurePlaybackRate != null) {
           const result = configurePlaybackRate(obj3);

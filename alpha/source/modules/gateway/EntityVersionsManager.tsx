@@ -1,9 +1,9 @@
-// Module ID: 20792
-// Function ID: 20793
+// Module ID: 20799
+// Function ID: 20800
 // Name: EntityVersionsManager
 // Dependencies: [6284, 6325, 5250, 5305, 5262, 5981, 3, 7786, 572, 504, 10010, 1254, 11, 2]
 
-// Module 20792 (EntityVersionsManager)
+// Module 20799 (EntityVersionsManager)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;

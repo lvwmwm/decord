@@ -1,14 +1,14 @@
-// Module ID: 20606
-// Function ID: 20607
+// Module ID: 20613
+// Function ID: 20614
 // Name: VoicePanelSystemUIManager
-// Dependencies: [32, 19, 5578, 12136, 12134, 5593, 21, 12135, 1266, 1383, 551, 1662, 10149, 1715, 10135, 10137, 2]
+// Dependencies: [32, 19, 5578, 12251, 12249, 5593, 21, 12250, 1266, 1383, 551, 1662, 10149, 1715, 10135, 10137, 2]
 
-// Module 20606 (VoicePanelSystemUIManager)
+// Module 20613 (VoicePanelSystemUIManager)
 import react_native from "react-native" /* 1266 */;
 import CallConstants from "CallConstants" /* 5593 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12134 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12135 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12136 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12249 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12250 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12251 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;

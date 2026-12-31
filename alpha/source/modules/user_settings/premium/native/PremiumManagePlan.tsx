@@ -1,10 +1,10 @@
-// Module ID: 14648
-// Function ID: 14649
+// Module ID: 14729
+// Function ID: 14730
 // Name: PremiumManagePlan
-// Dependencies: [5, 32, 19, 17, 7021, 2180, 1392, 2184, 2187, 2188, 8570, 2127, 6205, 1071, 6152, 1394, 21, 3, 5398, 575, 1509, 7032, 7055, 5926, 1114, 7835, 10546, 7862, 504, 5431, 5405, 1091, 6157, 6885, 10491, 10553, 1259, 10543, 10552, 2183, 38, 6194, 6122, 14649, 14650, 10517, 10355, 10354, 8812, 5940, 10511, 10551, 6982, 10548, 10327, 10560, 8271, 2198, 7025, 5953, 1189, 8790, 1637, 14594, 8569, 5935, 7917, 8810, 14597, 10621, 5265, 5911, 14651, 7527, 7531, 10557, 14627, 2]
+// Dependencies: [5, 32, 19, 17, 7021, 2180, 1392, 2184, 2187, 2188, 8570, 2127, 6205, 1071, 6152, 1394, 21, 3, 5398, 575, 1509, 7032, 7055, 5926, 1114, 7835, 10546, 7862, 504, 5431, 5405, 1091, 6157, 6885, 10491, 10553, 1259, 10543, 10552, 2183, 38, 6194, 6122, 14730, 14731, 10517, 10355, 10354, 8812, 5940, 10511, 10551, 6982, 10548, 10327, 10560, 8271, 2198, 7025, 5953, 1189, 8790, 1637, 14675, 8569, 5935, 7917, 8810, 14678, 10621, 5265, 5911, 14732, 7527, 7531, 10557, 14708, 2]
 // Exports: default
 
-// Module 14648 (PremiumManagePlan)
+// Module 14729 (PremiumManagePlan)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -34,8 +34,8 @@ import PremiumBillingInfoDefault from "PremiumBillingInfo" /* 10551 */;
 import PremiumManagementUtils from "PremiumManagementUtils" /* 10553 */;
 import PremiumAccountCreditDefault from "PremiumAccountCredit" /* 10557 */;
 import PremiumNitroHomeUtils from "PremiumNitroHomeUtils" /* 10621 */;
-import useFPDurationLeftDefault from "useFPDurationLeft" /* 14597 */;
-import PremiumFeaturesTableDefault from "PremiumFeaturesTable" /* 14627 */;
+import useFPDurationLeftDefault from "useFPDurationLeft" /* 14678 */;
+import PremiumFeaturesTableDefault from "PremiumFeaturesTable" /* 14708 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -730,7 +730,7 @@ export default function PremiumManagePlan() {
   let items9;
   let tmp10;
   let tmp11;
-  const f110935 = () => {
+  const f111274 = () => {
     const items = [SubscriptionStore.getPremiumTypeSubscription(), SubscriptionStore.hasFetchedSubscriptions()];
     return items;
   };
@@ -738,7 +738,7 @@ export default function PremiumManagePlan() {
   const rect = useSafeAreaInsetsDefault();
   const top = rect.top;
   const bottom = rect.bottom;
-  let obj = navigation(14594);
+  let obj = navigation(14675);
   const youBarSettingsOutsideSafeAreaTop = obj.useYouBarSettingsOutsideSafeAreaTop();
   let obj2 = navigation(1509);
   navigation = obj2.useNavigation();
@@ -752,8 +752,8 @@ export default function PremiumManagePlan() {
   const stateFromStores = obj4.useStateFromStores(items1, () => SubscriptionPlanStore.isLoadedForPremiumSKUs());
   const items2 = [SubscriptionStore];
   const obj5 = navigation(504);
-  [tmp10, tmp11] = obj5.useStateFromStoresArray(items2, f110935);
-  _slicedToArray(obj5.useStateFromStoresArray(items2, f110935), 2);
+  [tmp10, tmp11] = obj5.useStateFromStoresArray(items2, f111274);
+  _slicedToArray(obj5.useStateFromStoresArray(items2, f111274), 2);
   const items3 = [UserStore];
   const obj6 = navigation(504);
   const stateFromStores1 = obj6.useStateFromStores(items3, () => currentUser.getCurrentUser());
@@ -773,7 +773,7 @@ export default function PremiumManagePlan() {
   const obj8 = navigation(8810);
   let isInReverseTrial = obj8.useIsInReverseTrial();
   const tmp15 = useFPDurationLeftDefault;
-  const tmp15Result = tmp15(tmp12.endsAt, navigation(14597).CountDownMessageTypes.SHORT_TIME);
+  const tmp15Result = tmp15(tmp12.endsAt, navigation(14678).CountDownMessageTypes.SHORT_TIME);
   const obj9 = navigation(2183);
   const unactivatedFractionalPremiumDurationString = obj9.getUnactivatedFractionalPremiumDurationString(tmp12);
   if (null !== tmp10) {
@@ -846,7 +846,7 @@ export default function PremiumManagePlan() {
   items7[1] = { paddingTop: num2, paddingBottom: bottom };
   items8 = [closure_28(ManagePlanHeader, {}), ];
   const obj11 = { style: tmp.contentContainer, children: items9 };
-  items9 = [closure_28(tmp2(14651), {}), , , , , , , ];
+  items9 = [closure_28(tmp2(14732), {}), , , , , , , ];
   let tmp29Result = tmp23;
   if (tmp29Result) {
     const obj12 = { subscription: tmp10, fractionalPremiumInfo: tmp12, isPremiumGroup: result, premiumGroupRole };

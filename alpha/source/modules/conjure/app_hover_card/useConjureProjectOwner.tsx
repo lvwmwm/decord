@@ -1,10 +1,10 @@
-// Module ID: 14406
-// Function ID: 14407
+// Module ID: 11025
+// Function ID: 11026
 // Name: useConjureProjectOwner
-// Dependencies: [5, 32, 19, 1392, 12462, 504, 5553, 2]
+// Dependencies: [5, 32, 19, 1392, 11026, 504, 5553, 2]
 // Exports: default
 
-// Module 14406 (useConjureProjectOwner)
+// Module 11025 (useConjureProjectOwner)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -18,7 +18,7 @@ const result = size.fileFinishedImporting("modules/conjure/app_hover_card/useCon
 export default function useConjureProjectOwner(owner_user_id, arg1) {
   let closure_2;
   let first;
-  const f110391 = () => {
+  const f102329 = () => {
     let _false;
     function requestUser(arg0) {
       return obj(...arguments);
@@ -93,7 +93,7 @@ export default function useConjureProjectOwner(owner_user_id, arg1) {
       }
     }
   };
-  const f110392 = () => {
+  const f102330 = () => {
     let tmp2 = null;
     if (null != conjureOriginalOwnerId) {
       user = user.getUser(tmp);
@@ -118,21 +118,21 @@ export default function useConjureProjectOwner(owner_user_id, arg1) {
   let obj2 = react;
   [first, closure_2] = react.useState(null);
   const items = [arg1, owner_user_id];
-  const effect = react.useEffect(f110391, items);
+  const effect = react.useEffect(f102329, items);
   let obj3 = owner_user_id(504);
   const items1 = [UserStore];
   const items2 = [owner_user_id];
-  const stateFromStores = obj3.useStateFromStores(items1, f110392, items2);
+  const stateFromStores = obj3.useStateFromStores(items1, f102330, items2);
   dependencyMap = arg1;
   const tmp5Result = _slicedToArray(obj2.useState(null), 2);
   closure_2 = tmp5Result[1];
   const items3 = [arg1, conjureOriginalOwnerId];
   const first1 = tmp5Result[0];
-  const effect1 = obj2.useEffect(f110391, items3);
+  const effect1 = obj2.useEffect(f102329, items3);
   const items4 = [UserStore];
   const items5 = [conjureOriginalOwnerId];
   const tmp2Result = tmp2(504);
-  const stateFromStores1 = tmp2Result.useStateFromStores(items4, f110392, items5);
+  const stateFromStores1 = tmp2Result.useStateFromStores(items4, f102330, items5);
   let closure_3 = tmp16;
   const items6 = [stateFromStores, stateFromStores1, tmp11, tmp16];
   return obj2.useMemo(() => ({ owner: stateFromStores, originalOwner: stateFromStores1, isSettled: closure_1 && closure_3 }), items6);

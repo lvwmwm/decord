@@ -1,7 +1,7 @@
 // Module ID: 8923
 // Function ID: 8924
 // Name: ProductDetailsActionSheet
-// Dependencies: [32, 19, 17, 8522, 1073, 1071, 1082, 21, 3, 5398, 575, 5945, 5431, 5405, 1114, 7152, 2121, 8924, 5978, 8922, 8533, 8925, 8926, 8927, 7835, 7862, 8939, 8944, 8940, 5933, 1267, 1259, 504, 8945, 8953, 8954, 8534, 8956, 8957, 8959, 8971, 7162, 8972, 9063, 9065, 15401, 15410, 1189, 15411, 15428, 7819, 9773, 8910, 9747, 10329, 12012, 5940, 15431, 8920, 2]
+// Dependencies: [32, 19, 17, 8522, 1073, 1071, 1082, 21, 3, 5398, 575, 5945, 5431, 5405, 1114, 7152, 2121, 8924, 5978, 8922, 8533, 8925, 8926, 8927, 7835, 7862, 8939, 8944, 8940, 5933, 1267, 1259, 504, 8945, 8953, 8954, 8534, 8956, 8957, 8959, 8971, 7162, 8972, 9063, 9065, 15427, 15436, 1189, 15437, 15454, 7819, 9773, 8910, 9747, 10329, 12129, 5940, 15457, 8920, 2]
 // Exports: default
 
 // Module 8923 (ProductDetailsActionSheet)
@@ -117,7 +117,7 @@ function ProductDetailsActionSheetContent(product) {
   let tmp55;
   let tmp57;
   let type;
-  const f97958 = () => {
+  const f97995 = () => {
     let tmp;
     if (closure_6) {
       const first = require.items[0];
@@ -258,8 +258,8 @@ function ProductDetailsActionSheetContent(product) {
   }, items3);
   const tmp39 = product.type === require("CollectiblesItemType").CollectiblesItemType.BUNDLE;
   closure_6 = tmp39;
-  [type, c7] = selectedProduct(obj2.useState(f97958), 2);
-  selectedProduct(obj2.useState(f97958), 2);
+  [type, c7] = selectedProduct(obj2.useState(f97995), 2);
+  selectedProduct(obj2.useState(f97995), 2);
   const tmp41 = c5((type) => {
     _undefined(type);
     _undefined2(type.type);
@@ -525,7 +525,7 @@ function ManagedProductDetailsActionSheetInner(skuId) {
     }
   }
   if ("error" === state) {
-    const obj7 = { Illustration: tmp(12012).NoResults, body: intl.string(tmp(1114).t.eAn6z2), children: closure_14(Button, obj8) };
+    const obj7 = { Illustration: tmp(12129).NoResults, body: intl.string(tmp(1114).t.eAn6z2), children: closure_14(Button, obj8) };
     const EmptyState = tmp(1189).EmptyState;
     intl = tmp(1114).intl;
     obj8 = { text: intl2.string(tmp(1114).t["+hivLW"]), onPress: retry };
@@ -535,7 +535,7 @@ function ManagedProductDetailsActionSheetInner(skuId) {
     tmp10 = closure_14;
   } else {
     tmp10 = closure_14;
-    tmp11 = closure_14(tmp5(15431), {});
+    tmp11 = closure_14(tmp5(15457), {});
   }
 }
 function ProductDetailsActionSheetWithOrderCTX(skuId) {

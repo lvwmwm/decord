@@ -1,10 +1,10 @@
-// Module ID: 18428
-// Function ID: 18429
+// Module ID: 18447
+// Function ID: 18448
 // Name: DevSettingsActions
 // Dependencies: [5929, 572, 2]
 // Exports: clearAll, toggle
 
-// Module 18428 (DevSettingsActions)
+// Module 18447 (DevSettingsActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DevSettingsStore from "DevSettingsStore" /* 5929 */;
 import size from "module_2" /* 2 */;

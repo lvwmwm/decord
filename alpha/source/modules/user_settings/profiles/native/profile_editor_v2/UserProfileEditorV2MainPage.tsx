@@ -1,20 +1,20 @@
-// Module ID: 17197
-// Function ID: 17198
+// Module ID: 17218
+// Function ID: 17219
 // Name: UserProfileEditorV2MainPage
-// Dependencies: [19, 17, 10644, 8899, 8041, 5311, 5262, 1392, 1081, 1071, 21, 5398, 575, 7519, 11974, 8901, 17198, 17142, 17199, 1114, 8902, 17200, 17205, 504, 16027, 2183, 5599, 17211, 8998, 2]
+// Dependencies: [19, 17, 10644, 8899, 8041, 5311, 5262, 1392, 1081, 1071, 21, 5398, 575, 7519, 11460, 8901, 17219, 17163, 17220, 1114, 8902, 17221, 17226, 504, 16054, 2183, 5599, 17232, 8998, 2]
 // Exports: default
 
-// Module 17197 (UserProfileEditorV2MainPage)
+// Module 17218 (UserProfileEditorV2MainPage)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7519 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8902 */;
-import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11974 */;
-import useProfileEditorBadgesDefault from "useProfileEditorBadges" /* 17142 */;
-import useScrollToUserProfileEditFormSectionDefault from "useScrollToUserProfileEditFormSection" /* 17198 */;
-import UserProfileEditFormTextFieldDefault from "UserProfileEditFormTextField" /* 17199 */;
-import UserProfilePrimaryGuildEditButtonDefault from "UserProfilePrimaryGuildEditButton" /* 17200 */;
-import UserProfileBadgesEditButtonDefault from "UserProfileBadgesEditButton" /* 17205 */;
+import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11460 */;
+import useProfileEditorBadgesDefault from "useProfileEditorBadges" /* 17163 */;
+import useScrollToUserProfileEditFormSectionDefault from "useScrollToUserProfileEditFormSection" /* 17219 */;
+import UserProfileEditFormTextFieldDefault from "UserProfileEditFormTextField" /* 17220 */;
+import UserProfilePrimaryGuildEditButtonDefault from "UserProfilePrimaryGuildEditButton" /* 17221 */;
+import UserProfileBadgesEditButtonDefault from "UserProfileBadgesEditButton" /* 17226 */;
 import react from "react" /* 19 */;
 import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10644 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
@@ -282,7 +282,7 @@ function GuildProfileFields(user) {
   const items1 = [UserProfileStore];
   const obj3 = user(504);
   const stateFromStores1 = obj3.useStateFromStores(items1, () => UserProfileStore.getGuildMemberProfile(user.id, id));
-  const obj4 = user(16027);
+  const obj4 = user(16054);
   const canEditNickname = obj4.useGuildActionSheetPermissions(guild).canEditNickname;
   const obj6 = { style: tmp.fields, children: items2 };
   const obj5 = id(2183);
@@ -302,7 +302,7 @@ function GuildProfileFields(user) {
     maxLength,
     disabled: tmp15
   };
-  const tmp13 = id(17199);
+  const tmp13 = id(17220);
   intl = user(1114).intl;
   const nick = errors.nick;
   first = undefined;
@@ -339,7 +339,7 @@ function GuildProfileFields(user) {
     autoCorrect: false,
     disabled
   };
-  const tmp8Result3 = id(17199);
+  const tmp8Result3 = id(17220);
   intl2 = tmp2(1114).intl;
   const pronouns = errors.pronouns;
   first1 = undefined;
@@ -385,7 +385,7 @@ function GuildProfileFields(user) {
       numberOfLines: 5,
       disabled
     };
-    const tmp8Result4 = id(17199);
+    const tmp8Result4 = id(17220);
     intl4 = tmp2(1114).intl;
     const bio = errors.bio;
     first2 = undefined;
@@ -461,7 +461,7 @@ export default function UserProfileEditorV2MainPage(arg0) {
   const items6 = [stateFromStores1];
   const obj4 = require("get initialized");
   const stateFromStores3 = obj4.useStateFromStores(items5, () => UserProfileSettingsStore.getPendingChanges(stateFromStores1), items6);
-  const tmp6 = stateFromStores1(17211)(stateFromStores1);
+  const tmp6 = stateFromStores1(17232)(stateFromStores1);
   stateFromStores1(8998);
   if (stateFromStores != null) {
     const id = stateFromStores.id;

@@ -1,9 +1,9 @@
-// Module ID: 20924
-// Function ID: 20925
+// Module ID: 20931
+// Function ID: 20932
 // Name: SubscriptionManager
 // Dependencies: [5, 1392, 2184, 2188, 8570, 1394, 7786, 2117, 6157, 8573, 2]
 
-// Module 20924 (SubscriptionManager)
+// Module 20931 (SubscriptionManager)
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2117 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;

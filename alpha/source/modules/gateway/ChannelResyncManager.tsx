@@ -1,9 +1,9 @@
-// Module ID: 20759
-// Function ID: 20760
+// Module ID: 20766
+// Function ID: 20767
 // Name: ChannelResyncManager
 // Dependencies: [5, 502, 5250, 6265, 5262, 5981, 1071, 5256, 3, 1088, 7786, 1259, 572, 10011, 1410, 2]
 
-// Module 20759 (ChannelResyncManager)
+// Module 20766 (ChannelResyncManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;

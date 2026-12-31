@@ -1,16 +1,16 @@
-// Module ID: 20259
-// Function ID: 20260
+// Module ID: 20271
+// Function ID: 20272
 // Name: ChannelSettingsEditForumTag
-// Dependencies: [32, 19, 17, 6284, 5250, 1395, 21, 5398, 575, 1509, 504, 5926, 1114, 9318, 8093, 5925, 7114, 7023, 7032, 11996, 7799, 1419, 9723, 1189, 7146, 7880, 5834, 2]
+// Dependencies: [32, 19, 17, 6284, 5250, 1395, 21, 5398, 575, 1509, 504, 5926, 1114, 9318, 8093, 5925, 7114, 7023, 7032, 12113, 7799, 1419, 9723, 1189, 7146, 7880, 5834, 2]
 // Exports: default
 
-// Module 20259 (ChannelSettingsEditForumTag)
+// Module 20271 (ChannelSettingsEditForumTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
 import ForumActionCreatorsDefault from "ForumActionCreators" /* 9318 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11996 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 12113 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6284 */;
@@ -269,7 +269,7 @@ export default function ChannelSettingsEditForumTag(channelId) {
       };
       setOptions(obj);
     } else {
-      setOptions({ headerRight: "isArray" });
+      setOptions({ headerRight: "DARK" });
     }
   }, items5);
   const obj5 = { style: tmp.container, children: null };

@@ -1,10 +1,10 @@
-// Module ID: 11513
-// Function ID: 11514
+// Module ID: 11680
+// Function ID: 11681
 // Name: useNativeForumPostHandlers
-// Dependencies: [19, 5836, 5250, 5340, 1392, 8451, 11514, 1071, 1113, 8630, 6023, 6921, 1384, 9207, 1499, 9103, 1383, 5837, 5838, 8448, 5966, 38, 5992, 11515, 11984, 11983, 2]
+// Dependencies: [19, 5836, 5250, 5340, 1392, 8451, 11681, 1071, 1113, 8630, 6023, 6921, 1384, 9207, 1499, 9103, 1383, 5837, 5838, 8448, 5966, 38, 5992, 11682, 12101, 12100, 2]
 // Exports: default
 
-// Module 11513 (useNativeForumPostHandlers)
+// Module 11680 (useNativeForumPostHandlers)
 import _modDef38 from "module_38" /* 38 */;
 import ThreadConstants from "ThreadConstants" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -17,15 +17,15 @@ import utils_ChannelUtils from "utils/ChannelUtils" /* 6921 */;
 import Tracking from "Tracking" /* 8448 */;
 import MessageReactionsTypes from "MessageReactionsTypes" /* 8630 */;
 import openMediaModal from "openMediaModal" /* 9103 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11983 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11984 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 12100 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 12101 */;
 import react from "react" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5836 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8451 */;
-import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 11514 */;
+import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 11681 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -172,7 +172,7 @@ export default function useNativeForumPostHandlers(threadId) {
         if (!tmp2) {
           const obj2 = ChatInputUtils;
           obj2.dismissKeyboard();
-          tmp6(11515)(channel, channel1);
+          tmp6(11682)(channel, channel1);
         }
       }
     }

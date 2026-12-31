@@ -1,10 +1,10 @@
-// Module ID: 13593
-// Function ID: 13594
+// Module ID: 13688
+// Function ID: 13689
 // Name: useCanShowAppLauncherOnboarding
-// Dependencies: [32, 5250, 5767, 1392, 13594, 13595, 6896, 1088, 504, 11, 5234, 9915, 7934, 2]
+// Dependencies: [32, 5250, 5767, 1392, 13689, 13690, 6896, 1088, 504, 11, 5234, 9915, 7934, 2]
 // Exports: default
 
-// Module 13593 (useCanShowAppLauncherOnboarding)
+// Module 13688 (useCanShowAppLauncherOnboarding)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6896 */;
@@ -12,8 +12,8 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5767 */;
 import UserStore from "UserStore" /* 1392 */;
-import AppLauncherOnboardingPersistedStore from "AppLauncherOnboardingPersistedStore" /* 13594 */;
-import AppLauncherOnboardingStore from "AppLauncherOnboardingStore" /* 13595 */;
+import AppLauncherOnboardingPersistedStore from "AppLauncherOnboardingPersistedStore" /* 13689 */;
+import AppLauncherOnboardingStore from "AppLauncherOnboardingStore" /* 13690 */;
 import size from "module_2" /* 2 */;
 
 const BuiltInSectionId = ApplicationCommandConstants.BuiltInSectionId;

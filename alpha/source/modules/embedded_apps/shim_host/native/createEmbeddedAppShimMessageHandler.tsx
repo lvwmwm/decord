@@ -1,11 +1,11 @@
-// Module ID: 14831
-// Function ID: 14832
+// Module ID: 14912
+// Function ID: 14913
 // Name: createEmbeddedAppShimMessageHandler
-// Dependencies: [14832, 14833, 2]
+// Dependencies: [14913, 14914, 2]
 // Exports: createEmbeddedAppShimMessageHandler
 
-// Module 14831 (createEmbeddedAppShimMessageHandler)
-import bridgeProtocol from "bridgeProtocol" /* 14833 */;
+// Module 14912 (createEmbeddedAppShimMessageHandler)
+import bridgeProtocol from "bridgeProtocol" /* 14914 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty, map;

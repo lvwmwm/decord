@@ -1,17 +1,17 @@
-// Module ID: 21098
-// Function ID: 21099
+// Module ID: 21105
+// Function ID: 21106
 // Name: GuildSettingsModalIntegrationPlatform
-// Dependencies: [19, 17, 9447, 1071, 21, 5398, 575, 21028, 21000, 7644, 6122, 1419, 5405, 7114, 7023, 7880, 1114, 9446, 5834, 5958, 5917, 1509, 504, 6215, 8441, 2198, 8420, 5925, 5926, 7576, 2]
+// Dependencies: [19, 17, 9447, 1071, 21, 5398, 575, 21035, 21007, 7644, 6122, 1419, 5405, 7114, 7023, 7880, 1114, 9446, 5834, 5958, 5917, 1509, 504, 6215, 8441, 2198, 8420, 5925, 5926, 7576, 2]
 // Exports: default
 
-// Module 21098 (GuildSettingsModalIntegrationPlatform)
+// Module 21105 (GuildSettingsModalIntegrationPlatform)
 import nativeDefault from "native" /* 575 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
 import AlertDefault from "Alert" /* 5958 */;
 import PlatformsDefault from "Platforms" /* 7644 */;
 import openUserSettings from "openUserSettings" /* 8441 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9446 */;
-import GuildSettingsModalIntegrations from "GuildSettingsModalIntegrations" /* 21028 */;
+import GuildSettingsModalIntegrations from "GuildSettingsModalIntegrations" /* 21035 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GuildSettingsStore from "GuildSettingsStore" /* 9447 */;
@@ -39,7 +39,7 @@ const shared = tmp(5405);
 const TableRow2 = tmp(7023);
 const TableRowGroup2 = tmp(7114);
 const TableSwitchRow2 = tmp(7880);
-const IntegrationTypes = tmp(21000);
+const IntegrationTypes = tmp(21007);
 ({ ActivityIndicator: closure_4, View: hasOwnProperty } = react_native);
 ({ GuildSettingsSections: metroImportDefault, HelpdeskArticles: metroImportAll, PlatformTypes: c9, UserSettingsSections: c10 } = Constants);
 ({ jsx: unpackModuleId, jsxs: closure_12, Fragment: map1 } = Fragment);

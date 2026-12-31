@@ -1,16 +1,16 @@
-// Module ID: 17446
-// Function ID: 17447
+// Module ID: 17467
+// Function ID: 17468
 // Name: SensitiveContentFiltersScreen
-// Dependencies: [19, 8658, 21, 1114, 17447, 12411, 17313, 2]
+// Dependencies: [19, 8658, 21, 1114, 17468, 12528, 17334, 2]
 // Exports: default
 
-// Module 17446 (SensitiveContentFiltersScreen)
+// Module 17467 (SensitiveContentFiltersScreen)
 import Fragment from "Fragment" /* 21 */;
 import intl5 from "intl" /* 1114 */;
 import SettingsConstants from "SettingsConstants" /* 8658 */;
-import SettingBuilders from "SettingBuilders" /* 12411 */;
-import SettingLayoutDefault from "SettingLayout" /* 17313 */;
-import SettingsScreenNotices from "SettingsScreenNotices" /* 17447 */;
+import SettingBuilders from "SettingBuilders" /* 12528 */;
+import SettingLayoutDefault from "SettingLayout" /* 17334 */;
+import SettingsScreenNotices from "SettingsScreenNotices" /* 17468 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

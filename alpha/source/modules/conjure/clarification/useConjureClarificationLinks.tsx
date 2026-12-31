@@ -1,12 +1,12 @@
-// Module ID: 19865
-// Function ID: 19866
+// Module ID: 19878
+// Function ID: 19879
 // Name: useConjureClarificationLinks
-// Dependencies: [5, 32, 19, 5552, 19707, 11283, 504, 5553, 11320, 2]
+// Dependencies: [5, 32, 19, 5552, 19725, 11285, 504, 5553, 11322, 2]
 // Exports: default
 
-// Module 19865 (useConjureClarificationLinks)
+// Module 19878 (useConjureClarificationLinks)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import conjureLinkedAppData from "conjureLinkedAppData" /* 11320 */;
+import conjureLinkedAppData from "conjureLinkedAppData" /* 11322 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

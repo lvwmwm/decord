@@ -1,17 +1,17 @@
-// Module ID: 16376
-// Function ID: 16377
+// Module ID: 16399
+// Function ID: 16400
 // Name: ShopThisLookMarketingCoachmark
-// Dependencies: [19, 17, 5245, 7888, 21, 5398, 16377, 16365, 1114, 12002, 2]
+// Dependencies: [19, 17, 5245, 7888, 21, 5398, 16400, 16388, 1114, 12119, 2]
 // Exports: default
 
-// Module 16376 (ShopThisLookMarketingCoachmark)
+// Module 16399 (ShopThisLookMarketingCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1114 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
 import Constants from "Constants" /* 7888 */;
-import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 16365 */;
-import BumpingFistsSpotIllustration from "BumpingFistsSpotIllustration" /* 16377 */;
+import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 16388 */;
+import BumpingFistsSpotIllustration from "BumpingFistsSpotIllustration" /* 16400 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

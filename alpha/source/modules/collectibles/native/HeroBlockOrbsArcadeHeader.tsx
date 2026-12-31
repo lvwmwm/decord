@@ -1,10 +1,10 @@
-// Module ID: 18602
-// Function ID: 18603
+// Module ID: 18621
+// Function ID: 18622
 // Name: HeroBlockOrbsArcadeHeader
-// Dependencies: [32, 19, 17, 5399, 9928, 1071, 21, 575, 10046, 18603, 5398, 9927, 6277, 8276, 5917, 671, 5395, 504, 17740, 1510, 5947, 9142, 6122, 18604, 5953, 5926, 1114, 5940, 6215, 5405, 5431, 2]
+// Dependencies: [32, 19, 17, 5399, 9928, 1071, 21, 575, 10046, 18622, 5398, 9927, 6277, 8276, 5917, 671, 5395, 504, 17761, 1510, 5947, 9142, 6122, 18623, 5953, 5926, 1114, 5940, 6215, 5405, 5431, 2]
 // Exports: default
 
-// Module 18602 (HeroBlockOrbsArcadeHeader)
+// Module 18621 (HeroBlockOrbsArcadeHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import shared from "shared" /* 5405 */;
@@ -15,7 +15,7 @@ import QuestContent from "QuestContent" /* 6277 */;
 import inlineStyles from "inlineStyles" /* 8276 */;
 import QuestUtils from "QuestUtils" /* 9927 */;
 import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9928 */;
-import _modDef18603 from "module_18603" /* 18603 */;
+import _modDef18622 from "module_18622" /* 18622 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -218,7 +218,7 @@ function HeroBlockOrbsArcadeHeaderContent(bleedsOntoPage) {
         preventsDisplaySleepDuringVideoPlayback: false,
         importantForAccessibility: "no-hide-descendants"
       };
-      obj9 = { uri: require("module_18603") };
+      obj9 = { uri: require("module_18622") };
       const VideoComponent = tmp2(tmp3[21]).VideoComponent;
       tmp28 = !isInView;
       if (isInView) {
@@ -278,7 +278,7 @@ function HeroBlockOrbsArcadeHeaderContent(bleedsOntoPage) {
     return closure_11(fontScale, obj5);
   }
   const obj21 = { source: obj22, style: tmp.image, accessible: false };
-  obj22 = { uri: require("module_18604") };
+  obj22 = { uri: require("module_18623") };
   const tmp4Result = require("FastImage");
   tmp26Result = tmp26(tmp4Result, obj21);
 }
@@ -290,7 +290,7 @@ const QuestHomeSection = QuestHomeNavigationStore.QuestHomeSection;
 ({ jsx: c10, jsxs: unpackModuleId, Fragment: closure_12 } = Fragment);
 let c13 = 289;
 const PX_16 = nativeDefault.space.PX_16;
-const metadata = AssetUtils.convertVideoToFirstFrameImageWithMediaProxy(_modDef18603);
+const metadata = AssetUtils.convertVideoToFirstFrameImageWithMediaProxy(_modDef18622);
 const PX_48 = nativeDefault.space.PX_48;
 const ellipse = { cx: 85.5, cy: 267.5, rx: 329, ry: 217, rotation: 63 };
 const ellipse2 = { cx: 67, cy: 231, rx: 185, ry: 155 };

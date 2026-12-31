@@ -1,21 +1,21 @@
-// Module ID: 12416
-// Function ID: 12417
+// Module ID: 12533
+// Function ID: 12534
 // Name: MessagesHooks
-// Dependencies: [32, 19, 17, 12368, 10139, 6265, 5262, 5787, 504, 12, 558, 7836, 1258, 6036, 12417, 11983, 12418, 2]
+// Dependencies: [32, 19, 17, 12485, 10139, 6265, 5262, 5787, 504, 12, 558, 7836, 1258, 6036, 12534, 12100, 12535, 2]
 // Exports: useChatUpdatesQueue, useFetchMessageApplications, useFetchVoiceChannelInviteStartTimes, useMessageAuthorActivities, useMessagesLifecycle, useMessagesState, useScrollState
 
-// Module 12416 (MessagesHooks)
+// Module 12533 (MessagesHooks)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import shallowEqual from "shallowEqual" /* 558 */;
 import InviteTypeUtils from "InviteTypeUtils" /* 6036 */;
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7836 */;
 import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10139 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11983 */;
-import ChatUpdatesQueueDefault from "ChatUpdatesQueue" /* 12418 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 12100 */;
+import ChatUpdatesQueueDefault from "ChatUpdatesQueue" /* 12535 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 12368 */;
+import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 12485 */;
 import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6265 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PresenceStore from "PresenceStore" /* 5787 */;
@@ -128,7 +128,7 @@ export function useFetchVoiceChannelInviteStartTimes(stateFromStores4) {
             result = VoiceChannelStartTimeStore.hasRequestedStartTimes(tmp8);
           }
           if (!result) {
-            let tmp4Result = tmp4(12417);
+            let tmp4Result = tmp4(12534);
             let channelInfo = tmp4Result.fetchChannelInfo(tmp8);
           }
         }

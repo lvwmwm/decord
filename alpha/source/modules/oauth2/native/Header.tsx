@@ -1,10 +1,10 @@
-// Module ID: 15680
-// Function ID: 15681
+// Module ID: 15707
+// Function ID: 15708
 // Name: Header
 // Dependencies: [19, 17, 1071, 21, 5398, 575, 1419, 1189, 5926, 9496, 1410, 1114, 2]
 // Exports: default
 
-// Module 15680 (Header)
+// Module 15707 (Header)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

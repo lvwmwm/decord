@@ -1,10 +1,10 @@
-// Module ID: 19200
-// Function ID: 19201
+// Module ID: 19219
+// Function ID: 19220
 // Name: useFavoritesGuildUnreads
 // Dependencies: [6330, 5332, 5250, 9286, 5330, 5577, 6266, 504, 11, 2]
 // Exports: default
 
-// Module 19200 (useFavoritesGuildUnreads)
+// Module 19219 (useFavoritesGuildUnreads)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6330 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;

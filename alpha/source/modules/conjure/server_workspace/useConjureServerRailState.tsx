@@ -1,11 +1,11 @@
-// Module ID: 19037
-// Function ID: 19038
+// Module ID: 19056
+// Function ID: 19057
 // Name: useConjureServerRailState
-// Dependencies: [19, 6266, 5552, 15115, 504, 1456, 5554, 5791, 7997, 15163, 2]
+// Dependencies: [19, 6266, 5552, 11544, 504, 1456, 5554, 5791, 7997, 11516, 2]
 // Exports: default, useConjureServerOtherActiveUsers, useConjureServerProjectIds
 
-// Module 19037 (useConjureServerRailState)
-import conjureRailActivity2 from "conjureRailActivity" /* 15115 */;
+// Module 19056 (useConjureServerRailState)
+import conjureRailActivity2 from "conjureRailActivity" /* 11544 */;
 import react from "react" /* 19 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -116,6 +116,6 @@ export function useConjureServerOtherActiveUsers(id) {
       return [];
     }
   }), items2);
-  let obj = memo(15163);
+  let obj = memo(11516);
   return obj.useConjureOtherActiveUsersForProjects(stateFromStoresArray, id, { subscribePresence: true });
 }

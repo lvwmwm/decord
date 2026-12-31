@@ -1,16 +1,16 @@
-// Module ID: 17865
-// Function ID: 17866
+// Module ID: 17886
+// Function ID: 17887
 // Name: QuestDockContentCollapsed
-// Dependencies: [19, 17, 6272, 12172, 21, 5398, 12216, 1662, 5937, 2]
+// Dependencies: [19, 17, 6272, 12286, 21, 5398, 12336, 1662, 5937, 2]
 
-// Module 17865 (QuestDockContentCollapsed)
+// Module 17886 (QuestDockContentCollapsed)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import spring_spring from "spring/spring" /* 5937 */;
 import QuestConstants from "QuestConstants" /* 6272 */;
-import QuestDockConstants from "QuestDockConstants" /* 12172 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 12216 */;
+import QuestDockConstants from "QuestDockConstants" /* 12286 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 12336 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

@@ -1,9 +1,9 @@
-// Module ID: 12290
-// Function ID: 12291
+// Module ID: 12409
+// Function ID: 12410
 // Name: RestrictionConfirmationConstants
 // Dependencies: [2]
 
-// Module 12290 (RestrictionConfirmationConstants)
+// Module 12409 (RestrictionConfirmationConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/relationships/native/RestrictionConfirmationConstants.tsx");

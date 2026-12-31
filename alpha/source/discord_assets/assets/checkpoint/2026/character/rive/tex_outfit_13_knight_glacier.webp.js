@@ -1,8 +1,8 @@
-// Module ID: 13386
-// Function ID: 13387
+// Module ID: 13489
+// Function ID: 13490
 // Dependencies: [2]
 
-// Module 13386
+// Module 13489
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_13_knight_glacier.webp.js");

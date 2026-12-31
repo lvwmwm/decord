@@ -1,26 +1,18 @@
 // Module ID: 16918
 // Function ID: 16919
-// Dependencies: [16919, 16923, 16926]
+// Dependencies: [16916]
 
 // Module 16918
-import _mod16919 from "module_16919" /* 16919 */;
-import _mod16923 from "module_16923" /* 16923 */;
-import _mod16926 from "module_16926" /* 16926 */;
+import _mod16916 from "module_16916" /* 16916 */;
 
-const obj = {};
-const _URL = _mod16919.URL;
-_URL.install(obj);
-const _URLSearchParams = _mod16919.URLSearchParams;
-_URLSearchParams.install(obj);
-({ URL: exports.URL, URLSearchParams: exports.URLSearchParams } = obj);
 
-export const parseURL = _mod16923.parseURL;
-export const basicURLParse = _mod16923.basicURLParse;
-export const serializeURL = _mod16923.serializeURL;
-export const serializeHost = _mod16923.serializeHost;
-export const serializeInteger = _mod16923.serializeInteger;
-export const serializeURLOrigin = _mod16923.serializeURLOrigin;
-export const setTheUsername = _mod16923.setTheUsername;
-export const setThePassword = _mod16923.setThePassword;
-export const cannotHaveAUsernamePasswordPort = _mod16923.cannotHaveAUsernamePasswordPort;
-export const percentDecode = _mod16926.percentDecode;
+export default (arg0, arg1) => {
+  let tmp3;
+  const tmp = _mod16916(arg0);
+  if (tmp < 0) {
+    tmp3 = max(tmp + arg1, 0);
+  } else {
+    tmp3 = min(tmp, arg1);
+  }
+  return tmp3;
+};

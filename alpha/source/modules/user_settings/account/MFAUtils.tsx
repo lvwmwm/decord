@@ -1,10 +1,10 @@
-// Module ID: 17396
-// Function ID: 17397
+// Module ID: 17417
+// Function ID: 17418
 // Name: account/MFAUtils
 // Dependencies: [5262, 5330, 1392, 1071, 1114, 563, 7498, 2]
 // Exports: getSMSBackupDisabledMessage, use2FARemoveDisableReason, useIsMFAEnabled, useMFAAvailability
 
-// Module 17396 (account/MFAUtils)
+// Module 17417 (account/MFAUtils)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import intl4 from "intl" /* 1114 */;
 import MFAUtils from "MFAUtils" /* 7498 */;

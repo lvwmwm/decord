@@ -1,10 +1,10 @@
-// Module ID: 15440
-// Function ID: 15441
+// Module ID: 15466
+// Function ID: 15467
 // Name: CollectiblesEditUserProfileListItems
-// Dependencies: [19, 17, 1392, 1073, 21, 5398, 575, 7032, 5837, 5838, 1189, 8917, 5926, 1114, 7835, 8521, 5835, 15441, 8953, 504, 2183, 8919, 8534, 2]
+// Dependencies: [19, 17, 1392, 1073, 21, 5398, 575, 7032, 5837, 5838, 1189, 8917, 5926, 1114, 7835, 8521, 5835, 15467, 8953, 504, 2183, 8919, 8534, 2]
 // Exports: EditCollectiblesListItemNone, EditCollectiblesListItemProduct, EditCollectiblesListItemShop
 
-// Module 15440 (CollectiblesEditUserProfileListItems)
+// Module 15466 (CollectiblesEditUserProfileListItems)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -139,7 +139,7 @@ export function EditCollectiblesListItemShop(analyticsSource) {
     children: items1
   };
   const merged1 = Object.assign(merged);
-  let obj2 = { source: analyticsLocations(15441), size: analyticsSource(1189).IconSizes.LARGE };
+  let obj2 = { source: analyticsLocations(15467), size: analyticsSource(1189).IconSizes.LARGE };
   const Icon = analyticsSource(1189).Icon;
   items1 = [closure_7(Icon, obj2), , ];
   let obj3 = { variant: "body-sm/medium", color: "mobile-text-heading-primary", style: tmp2.optionCellText, children: intl.string(analyticsSource(1114).t.pWG4ze) };

@@ -1,9 +1,9 @@
-// Module ID: 18699
-// Function ID: 18700
+// Module ID: 18718
+// Function ID: 18719
 // Name: DoubleTapEmojiSetting
-// Dependencies: [5, 19, 8658, 1071, 1395, 21, 5398, 575, 5226, 8652, 1419, 7799, 11996, 1259, 7862, 11999, 12411, 1114, 2]
+// Dependencies: [5, 19, 8658, 1071, 1395, 21, 5398, 575, 5226, 8652, 1419, 7799, 12113, 1259, 7862, 12116, 12528, 1114, 2]
 
-// Module 18699 (DoubleTapEmojiSetting)
+// Module 18718 (DoubleTapEmojiSetting)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -17,7 +17,7 @@ import SettingsConstants from "SettingsConstants" /* 8658 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
-import SettingBuilders from "SettingBuilders" /* 12411 */;
+import SettingBuilders from "SettingBuilders" /* 12528 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

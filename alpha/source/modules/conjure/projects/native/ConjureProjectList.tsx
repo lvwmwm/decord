@@ -1,10 +1,10 @@
-// Module ID: 19923
-// Function ID: 19924
+// Module ID: 19936
+// Function ID: 19937
 // Name: ConjureProjectList
-// Dependencies: [5, 32, 19, 17, 5262, 21, 575, 5398, 1662, 5952, 6862, 7587, 1114, 4499, 14467, 13518, 5926, 19924, 19925, 7058, 9300, 5917, 5537, 1637, 1383, 504, 19038, 19926, 15138, 15133, 1509, 19927, 5937, 5943, 15127, 19600, 19910, 19918, 19928, 19930, 5835, 11020, 19626, 8273, 7588, 13017, 5940, 7989, 6868, 10818, 15132, 10766, 7039, 6131, 19932, 13812, 5910, 15136, 2]
+// Dependencies: [5, 32, 19, 17, 5262, 21, 575, 5398, 1662, 5952, 6862, 7587, 1114, 4499, 11513, 11372, 5926, 19937, 19938, 7058, 9300, 5917, 5537, 1637, 1383, 504, 19057, 11368, 11367, 11359, 1509, 19939, 5937, 5943, 11546, 19619, 19923, 19931, 19940, 19942, 5835, 11020, 19645, 8273, 7588, 11487, 5940, 7989, 6868, 10818, 15206, 10766, 7039, 6131, 19944, 13901, 5910, 11389, 2]
 // Exports: default
 
-// Module 19923 (ConjureProjectList)
+// Module 19936 (ConjureProjectList)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
@@ -14,11 +14,11 @@ import timing_timing from "timing/timing" /* 5952 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7989 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9300 */;
 import ConjureRemixSheet from "ConjureRemixSheet" /* 11020 */;
-import filterConjureProjectsByName from "filterConjureProjectsByName" /* 15127 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19600 */;
-import useConjureCollapsedProjectsDefault from "useConjureCollapsedProjects" /* 19924 */;
-import ConjureServerProjectRowDefault from "ConjureServerProjectRow" /* 19925 */;
-import ConjureWorkVibeyardLinkSheet from "ConjureWorkVibeyardLinkSheet" /* 19930 */;
+import filterConjureProjectsByName from "filterConjureProjectsByName" /* 11546 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19619 */;
+import useConjureCollapsedProjectsDefault from "useConjureCollapsedProjects" /* 19937 */;
+import ConjureServerProjectRowDefault from "ConjureServerProjectRow" /* 19938 */;
+import ConjureWorkVibeyardLinkSheet from "ConjureWorkVibeyardLinkSheet" /* 19942 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -62,11 +62,11 @@ const _modDef1662 = tmp9(1662);
 const springPresets = tmp2(5943);
 const timingPresets = tmp2(6862);
 const ThemedGradientDefault = tmp9(10818);
-const ConjureProjectListGradientDefault = tmp9(15132);
-const useAnimatedKeyboardHeightDefault = tmp9(15133);
-const ConjureHomePromptComposerDefault = tmp9(15136);
-const useConjureServerProjectsDefault = tmp9(19927);
-const ConjureHomeFeaturedProjectsDefault = tmp9(19932);
+const useAnimatedKeyboardHeightDefault = tmp9(11359);
+const ConjureHomePromptComposerDefault = tmp9(11389);
+const ConjureProjectListGradientDefault = tmp9(15206);
+const useConjureServerProjectsDefault = tmp9(19939);
+const ConjureHomeFeaturedProjectsDefault = tmp9(19944);
 function ExpandingSearchBar(open) {
   let SearchBar;
   let intl;
@@ -158,10 +158,10 @@ function ShowMoreToggle(expanded) {
   const tmp = closure_15();
   let closure_0 = tmp;
   if (expanded) {
-    ChevronSmallDownIcon = tmp2(14467).ChevronSmallUpIcon;
+    ChevronSmallDownIcon = tmp2(11513).ChevronSmallUpIcon;
     tmp4 = tmp2;
   } else {
-    ChevronSmallDownIcon = tmp2(13518).ChevronSmallDownIcon;
+    ChevronSmallDownIcon = tmp2(11372).ChevronSmallDownIcon;
     tmp4 = tmp2;
   }
   const obj = {
@@ -415,12 +415,12 @@ export default function ConjureProjectList(guildId) {
   }
   let result = null != stateFromStores;
   if (result) {
-    const tmpResult12 = tmp(19038);
+    const tmpResult12 = tmp(19057);
     result = tmpResult12.isConjureStaffOnlyServer(stateFromStores);
   }
-  const isConjureEligibleGuild = tmp(19926).isConjureEligibleGuild;
-  tmp(19926);
-  const tmpResult14 = tmp(15138);
+  const isConjureEligibleGuild = tmp(11368).isConjureEligibleGuild;
+  tmp(11368);
+  const tmpResult14 = tmp(11367);
   result1 = isConjureEligibleGuild(tmpResult14.useConjureEligibleGuilds("ConjureProjectList"), guildId);
   [tmp20, c4] = tmp4(obj2.useState(0), 2);
   let num = 0;
@@ -872,7 +872,7 @@ export default function ConjureProjectList(guildId) {
       items30[1] = tmp88Result11;
       items31 = [ref1(sharedValue, obj12), , , , ];
       const obj30 = { title: tmpResult20.conjureHomeYourProjectsTitle(guildId), titleLineClamp: 1, projects: memo, onOpen: callback7, onMore: callback14, onShowLess: callback4 };
-      tmpResult20 = tmp(19927);
+      tmpResult20 = tmp(19939);
       items31[1] = tmp88(first2, obj30);
       const obj31 = { title: intl9.string(_modDef4499["0A2hXa"]), projects: memo1, onOpen: callback7, onMore: callback14, onShowLess: callback4 };
       intl9 = tmp(1114).intl;
@@ -904,7 +904,7 @@ export default function ConjureProjectList(guildId) {
       items35 = [tmp8.bottomStack, animatedStyle1];
       const View2 = _modDef1662.View;
       const obj37 = { scrimBase: gradientValue };
-      items36 = [tmp88(tmp(13812).ChatInputScrimGradient, obj37), ];
+      items36 = [tmp88(tmp(13901).ChatInputScrimGradient, obj37), ];
       const obj38 = { style: tmp22.scrimSpacer };
       items36[1] = tmp88(sharedValue, obj38);
       items22[2] = ref1(View2, obj36);

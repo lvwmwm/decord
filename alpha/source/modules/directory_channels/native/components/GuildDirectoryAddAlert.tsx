@@ -1,10 +1,10 @@
-// Module ID: 13862
-// Function ID: 13863
+// Module ID: 13951
+// Function ID: 13952
 // Name: GuildDirectoryAddAlert
 // Dependencies: [19, 17, 21, 5398, 575, 5958, 1114, 6874, 5926, 2]
 // Exports: default
 
-// Module 13862 (GuildDirectoryAddAlert)
+// Module 13951 (GuildDirectoryAddAlert)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;

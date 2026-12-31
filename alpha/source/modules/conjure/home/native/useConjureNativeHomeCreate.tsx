@@ -1,13 +1,13 @@
-// Module ID: 15139
-// Function ID: 15140
+// Module ID: 11390
+// Function ID: 11391
 // Name: useConjureNativeHomeCreate
-// Dependencies: [32, 19, 1510, 15140, 15143, 15142, 2]
+// Dependencies: [32, 19, 1510, 11391, 11394, 11393, 2]
 // Exports: default
 
-// Module 15139 (useConjureNativeHomeCreate)
-import conjurePendingNativeCreate from "conjurePendingNativeCreate" /* 15140 */;
-import ConjureHomeTypes from "ConjureHomeTypes" /* 15142 */;
-import ConjureChatActionCreators from "ConjureChatActionCreators" /* 15143 */;
+// Module 11390 (useConjureNativeHomeCreate)
+import conjurePendingNativeCreate from "conjurePendingNativeCreate" /* 11391 */;
+import ConjureHomeTypes from "ConjureHomeTypes" /* 11393 */;
+import ConjureChatActionCreators from "ConjureChatActionCreators" /* 11394 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -16,7 +16,7 @@ let result = size.fileFinishedImporting("modules/conjure/home/native/useConjureN
 
 export default function useConjureNativeHomeCreate(guildId) {
   let _undefined;
-  let c7;
+  let c8;
   let items3;
   let tmp4;
   guildId = guildId.guildId;
@@ -24,6 +24,7 @@ export default function useConjureNativeHomeCreate(guildId) {
   if (modelSettings === undefined) {
     modelSettings = null;
   }
+  const composePrompt = guildId.composePrompt;
   const onCreated = guildId.onCreated;
   const onResetComposer = guildId.onResetComposer;
   const onRestoreComposer = guildId.onRestoreComposer;
@@ -31,23 +32,23 @@ export default function useConjureNativeHomeCreate(guildId) {
   if (flag === undefined) {
     flag = true;
   }
-  c7 = undefined;
-  const context = onResetComposer.useContext(guildId(modelSettings[2]).NavigationContext);
-  let tmp3 = onCreated(onResetComposer.useState(false), 2);
-  [tmp4, c7] = tmp3;
-  const ref = onResetComposer.useRef(false);
-  const ref2 = onResetComposer.useRef(false);
-  const ref3 = onResetComposer.useRef(false);
-  const ref4 = onResetComposer.useRef(null);
-  const ref5 = onResetComposer.useRef(onResetComposer);
-  const ref6 = onResetComposer.useRef(onRestoreComposer);
+  c8 = undefined;
+  const context = onCreated.useContext(guildId(modelSettings[2]).NavigationContext);
+  let tmp3 = composePrompt(onCreated.useState(false), 2);
+  [tmp4, c8] = tmp3;
+  const ref = onCreated.useRef(false);
+  const ref2 = onCreated.useRef(false);
+  const ref3 = onCreated.useRef(false);
+  const ref4 = onCreated.useRef(null);
+  const ref5 = onCreated.useRef(onResetComposer);
+  const ref6 = onCreated.useRef(onRestoreComposer);
   const items = [onResetComposer, onRestoreComposer];
-  const layoutEffect = onResetComposer.useLayoutEffect(() => {
+  const layoutEffect = onCreated.useLayoutEffect(() => {
     ref5.current = onResetComposer;
     ref6.current = onRestoreComposer;
   }, items);
   const items1 = [flag, context];
-  const callback = onResetComposer.useCallback(() => {
+  const callback = onCreated.useCallback(() => {
     if (ref.current) {
       const tmp = flag;
       if (tmp) {
@@ -65,14 +66,14 @@ export default function useConjureNativeHomeCreate(guildId) {
             tmp6 = currentResult;
           }
           if (tmp6) {
-            const tmp3Result = tmp3(15140);
+            const tmp3Result = tmp3(11391);
             const result1 = tmp3Result.clearRestoredNativeHomeDraft(result);
           }
         }
       }
     }
   }, items1);
-  const callback1 = onResetComposer.useCallback(() => {
+  const callback1 = onCreated.useCallback(() => {
     if (ref3.current) {
       tmp.current = false;
       if (null != ref4.current) {
@@ -90,10 +91,10 @@ export default function useConjureNativeHomeCreate(guildId) {
       }
     }
   }, []);
-  const effect = onResetComposer.useEffect(() => {
+  const effect = onCreated.useEffect(() => {
     ref.current = true;
     return () => {
-      closure_1_8.current = false;
+      closure_1_9.current = false;
       if (null != ref.current) {
         const _clearTimeout = clearTimeout;
         clearTimeout(ref.current);
@@ -102,7 +103,7 @@ export default function useConjureNativeHomeCreate(guildId) {
     };
   }, []);
   const items2 = [context, callback1, callback];
-  const effect1 = onResetComposer.useEffect(() => {
+  const effect1 = onCreated.useEffect(() => {
     let focused;
     callback();
     const obj = guildId(modelSettings[3]);
@@ -138,7 +139,7 @@ export default function useConjureNativeHomeCreate(guildId) {
   }, items2);
   let obj = {
     sending: tmp4,
-    handleSend: onResetComposer.useCallback((str, files) => {
+    handleSend: onCreated.useCallback((str, files) => {
       if (ref2.current) {
         return Promise.resolve(false);
       } else {
@@ -146,23 +147,26 @@ export default function useConjureNativeHomeCreate(guildId) {
         _undefined(true);
         const obj = ConjureChatActionCreators;
         obj.setComposerDraft(ConjureHomeTypes.CONJURE_HOME_DRAFT_KEY, "");
-        ({ guildId, modelSettings, prompt: str.trim(), files });
+        const trimmed = str.trim();
         const startPendingNativeCreate = conjurePendingNativeCreate.startPendingNativeCreate;
         conjurePendingNativeCreate;
-        const tmp4 = _undefined;
+        const tmp3 = _undefined;
+        if (null != composePrompt) {
+          const tmp13 = composePrompt(trimmed);
+        }
         if (ref.current) {
           ref3.current = true;
-          onCreated(tmp12);
+          onCreated(tmp15);
           const _setTimeout = setTimeout;
           ref4.current = setTimeout(callback1, 8000);
         } else {
           ref2.current = false;
-          tmp4(false);
+          tmp3(false);
         }
         return Promise.resolve(false);
       }
     }, items3)
   };
-  items3 = [guildId, modelSettings, onCreated, callback1];
+  items3 = [guildId, modelSettings, composePrompt, onCreated, callback1];
   return obj;
 };

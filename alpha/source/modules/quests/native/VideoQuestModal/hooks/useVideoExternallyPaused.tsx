@@ -1,10 +1,10 @@
-// Module ID: 17830
-// Function ID: 17831
+// Module ID: 17851
+// Function ID: 17852
 // Name: useVideoExternallyPaused
 // Dependencies: [5836, 10251, 5543, 10101, 504, 5848, 1383, 2]
 // Exports: useVideoExternallyPaused
 
-// Module 17830 (useVideoExternallyPaused)
+// Module 17851 (useVideoExternallyPaused)
 import get_initialized from "get initialized" /* 504 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;

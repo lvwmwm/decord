@@ -1,9 +1,9 @@
-// Module ID: 12210
-// Function ID: 12211
+// Module ID: 12330
+// Function ID: 12331
 // Name: ConnectivityIndicatorStateStore
-// Dependencies: [9955, 502, 6334, 5302, 2127, 1071, 3, 12211, 504, 1485, 572, 2]
+// Dependencies: [9955, 502, 6334, 5302, 2127, 1071, 3, 12331, 504, 1485, 572, 2]
 
-// Module 12210 (ConnectivityIndicatorStateStore)
+// Module 12330 (ConnectivityIndicatorStateStore)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -60,7 +60,7 @@ function updateState() {
           } else if (tmp10.CONNECTING === UNKNOWN) {
             const obj4 = { state: obj.WAITING_FOR_NETWORK, delayMs: tmp26 };
             if (CacheStore.hasCache()) {
-              const obj17 = state(12211);
+              const obj17 = state(12331);
               let num2 = obj17.getConfig({ location: "ConnectivityIndicatorStateStore" }).timeoutMs;
               if (num2 == null) {
                 num2 = 10000;
@@ -85,7 +85,7 @@ function updateState() {
           } else if (tmp10.CONNECTING === UNKNOWN) {
             const obj8 = { state: obj.WAITING_FOR_NETWORK, delayMs: tmp21 };
             if (CacheStore.hasCache()) {
-              const obj12 = state(12211);
+              const obj12 = state(12331);
               let num = obj12.getConfig({ location: "ConnectivityIndicatorStateStore" }).timeoutMs;
               if (num == null) {
                 num = 10000;

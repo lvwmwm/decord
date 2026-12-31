@@ -1,10 +1,11 @@
-// Module ID: 20472
-// Function ID: 20473
+// Module ID: 12318
+// Function ID: 12319
 // Name: useScreenNameSharedValue
 // Dependencies: [19, 5544, 1662, 2]
-// Exports: default
+// Exports: default, getCurrentScreenName
 
-// Module 20472 (useScreenNameSharedValue)
+// Module 12318 (useScreenNameSharedValue)
+import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -16,11 +17,11 @@ let result = size.fileFinishedImporting("modules/panels/morphable/native/useScre
 export default function useScreenNameSharedValue() {
   let sharedValue;
   let tmp3;
+  const useSharedValue = sharedValue(1662).useSharedValue;
+  sharedValue(1662);
   let obj = sharedValue(5544);
   let rootNavigationRef = obj.getRootNavigationRef();
   let isReadyResult;
-  const useSharedValue = sharedValue(1662).useSharedValue;
-  sharedValue(1662);
   if (rootNavigationRef != null) {
     isReadyResult = rootNavigationRef.isReady();
   }
@@ -68,3 +69,26 @@ export default function useScreenNameSharedValue() {
   }, items);
   return sharedValue;
 };
+export function getCurrentScreenName() {
+  let tmp2;
+  const obj = RootNavigationRef;
+  const rootNavigationRef = obj.getRootNavigationRef();
+  let isReadyResult;
+  if (rootNavigationRef != null) {
+    isReadyResult = rootNavigationRef.isReady();
+  }
+  if (true === isReadyResult) {
+    const currentRoute = rootNavigationRef.getCurrentRoute();
+    let name;
+    if (currentRoute != null) {
+      name = currentRoute.name;
+    }
+    if (name == null) {
+      name = unknown;
+    }
+    tmp2 = name;
+  } else {
+    tmp2 = unknown;
+  }
+  return tmp2;
+}

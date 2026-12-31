@@ -1,15 +1,15 @@
-// Module ID: 19818
-// Function ID: 19819
+// Module ID: 19839
+// Function ID: 19840
 // Name: BeeIllocon
-// Dependencies: [19, 21, 19819, 19820, 19821, 7123, 6122, 2]
+// Dependencies: [19, 21, 19840, 19841, 19842, 7123, 6122, 2]
 
-// Module 19818 (BeeIllocon)
+// Module 19839 (BeeIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import react_native from "react-native" /* 7123 */;
-import _modDef19819 from "module_19819" /* 19819 */;
-import _modDef19820 from "module_19820" /* 19820 */;
-import _modDef19821 from "module_19821" /* 19821 */;
+import _modDef19840 from "module_19840" /* 19840 */;
+import _modDef19841 from "module_19841" /* 19841 */;
+import _modDef19842 from "module_19842" /* 19842 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -38,13 +38,13 @@ class BeeIllocon {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19819 };
+let obj2 = { uri: _modDef19840 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef19820 };
-({ uri: _modDef19820 });
-obj[3] = { uri: _modDef19821 };
+obj[2] = { uri: _modDef19841 };
+({ uri: _modDef19841 });
+obj[3] = { uri: _modDef19842 };
 BeeIllocon.asset = { kind: "illocon", width: 64, height: 64 };
-({ uri: _modDef19821 });
+({ uri: _modDef19842 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BeeIllocon.native.tsx");
 

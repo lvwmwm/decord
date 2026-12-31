@@ -1,10 +1,10 @@
-// Module ID: 17548
-// Function ID: 17549
+// Module ID: 17569
+// Function ID: 17570
 // Name: useLoadTeenSettings
-// Dependencies: [19, 17532, 8519, 2]
+// Dependencies: [19, 17553, 8519, 2]
 // Exports: default
 
-// Module 17548 (useLoadTeenSettings)
+// Module 17569 (useLoadTeenSettings)
 import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8519 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

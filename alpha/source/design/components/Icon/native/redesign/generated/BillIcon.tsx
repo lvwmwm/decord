@@ -1,14 +1,14 @@
-// Module ID: 13691
-// Function ID: 13692
+// Module ID: 13786
+// Function ID: 13787
 // Name: BillIcon
-// Dependencies: [19, 21, 575, 6121, 13692, 2]
+// Dependencies: [19, 21, 575, 6121, 13787, 2]
 // Exports: BillIcon
 
-// Module 13691 (BillIcon)
+// Module 13786 (BillIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 13692 */;
+import AssetRegistry from "AssetRegistry" /* 13787 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

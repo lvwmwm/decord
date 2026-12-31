@@ -1,14 +1,14 @@
-// Module ID: 18309
-// Function ID: 18310
+// Module ID: 18330
+// Function ID: 18331
 // Name: BeakerIcon
-// Dependencies: [19, 21, 575, 6121, 18310, 2]
+// Dependencies: [19, 21, 575, 6121, 18331, 2]
 // Exports: BeakerIcon
 
-// Module 18309 (BeakerIcon)
+// Module 18330 (BeakerIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 18310 */;
+import AssetRegistry from "AssetRegistry" /* 18331 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

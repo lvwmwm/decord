@@ -1,10 +1,10 @@
-// Module ID: 18291
-// Function ID: 18292
+// Module ID: 18312
+// Function ID: 18313
 // Name: UserSettingsStartupTimings
-// Dependencies: [5, 32, 19, 17, 1365, 1071, 21, 5398, 575, 5926, 10027, 1637, 11475, 504, 9, 9954, 9209, 7793, 5925, 7114, 7022, 1366, 7023, 12970, 2]
+// Dependencies: [5, 32, 19, 17, 1365, 1071, 21, 5398, 575, 5926, 10027, 1637, 11669, 504, 9, 9954, 9209, 7793, 5925, 7114, 7022, 1366, 7023, 13080, 2]
 // Exports: default
 
-// Module 18291 (UserSettingsStartupTimings)
+// Module 18312 (UserSettingsStartupTimings)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,8 +13,8 @@ import Text_Text from "Text/Text" /* 5926 */;
 import TableCheckboxRow from "TableCheckboxRow" /* 7022 */;
 import TableRow4 from "TableRow" /* 7023 */;
 import TableRowGroup6 from "TableRowGroup" /* 7114 */;
-import serializeAppStartLogsDefault from "serializeAppStartLogs" /* 11475 */;
-import ShareIcon from "ShareIcon" /* 12970 */;
+import serializeAppStartLogsDefault from "serializeAppStartLogs" /* 11669 */;
+import ShareIcon from "ShareIcon" /* 13080 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

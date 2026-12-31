@@ -1,9 +1,9 @@
-// Module ID: 20126
-// Function ID: 20127
+// Module ID: 20138
+// Function ID: 20139
 // Name: ChannelDetailsTopic
-// Dependencies: [32, 19, 17, 1392, 10882, 1071, 21, 5398, 1383, 20127, 1662, 5937, 6890, 7019, 7032, 5926, 1114, 5953, 504, 5599, 6014, 2]
+// Dependencies: [32, 19, 17, 1392, 10882, 1071, 21, 5398, 1383, 20139, 1662, 5937, 6890, 7019, 7032, 5926, 1114, 5953, 504, 5599, 6014, 2]
 
-// Module 20126 (ChannelDetailsTopic)
+// Module 20138 (ChannelDetailsTopic)
 import Constants from "Constants" /* 1071 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
 import ChannelUtils from "ChannelUtils" /* 6014 */;
@@ -345,7 +345,7 @@ let obj = { hidden: { flex: 1, flexGrow: 1, position: "absolute", opacity: 0 }, 
 createStyles = createStyles.createStyles;
 let obj2 = null;
 if (!PlatformUtils.isAndroid()) {
-  obj2 = { lineHeight: "isArray" };
+  obj2 = { lineHeight: "DARK" };
 }
 obj3 = { paddingVertical: 5 };
 let merged = Object.assign(obj2);

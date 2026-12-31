@@ -23,7 +23,7 @@ let obj2 = {
   channelType: "AnalyticEvents",
   numMediaItems: "t",
   hasMediaOptions: "unicodeVersion",
-  source: null,
+  source: "JSON",
   incrementableActions: fromEntries(values.map((item) => {
     const items = [item, 0];
     return items;

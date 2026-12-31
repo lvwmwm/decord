@@ -1,10 +1,10 @@
-// Module ID: 15148
-// Function ID: 15149
+// Module ID: 11399
+// Function ID: 11400
 // Name: createConjureProject
-// Dependencies: [5, 8052, 7989, 11338, 2]
+// Dependencies: [5, 8052, 7989, 11340, 2]
 // Exports: default
 
-// Module 15148 (createConjureProject)
+// Module 11399 (createConjureProject)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 8052 */;
 import size from "module_2" /* 2 */;

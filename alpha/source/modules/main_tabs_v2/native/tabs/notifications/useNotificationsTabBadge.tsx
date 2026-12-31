@@ -1,10 +1,10 @@
-// Module ID: 17168
-// Function ID: 17169
+// Module ID: 17189
+// Function ID: 17190
 // Name: useNotificationsTabBadge
 // Dependencies: [19, 9289, 504, 9290, 2]
 // Exports: default
 
-// Module 17168 (useNotificationsTabBadge)
+// Module 17189 (useNotificationsTabBadge)
 import react from "react" /* 19 */;
 import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9289 */;
 import size from "module_2" /* 2 */;

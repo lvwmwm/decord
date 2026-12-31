@@ -1,17 +1,17 @@
-// Module ID: 17175
-// Function ID: 17176
+// Module ID: 17196
+// Function ID: 17197
 // Name: EditNameplateActionSheet
-// Dependencies: [32, 19, 17, 8538, 2119, 5311, 1071, 21, 5398, 575, 8909, 7835, 7862, 1259, 8902, 8906, 7819, 7818, 1114, 8918, 8910, 504, 17176, 15437, 8907, 17177, 15442, 15443, 8919, 9035, 5953, 10666, 2]
+// Dependencies: [32, 19, 17, 8538, 2119, 5311, 1071, 21, 5398, 575, 8909, 7835, 7862, 1259, 8902, 8906, 7819, 7818, 1114, 8918, 8910, 504, 17197, 15463, 8907, 17198, 15468, 15469, 8919, 9035, 5953, 10666, 2]
 // Exports: default
 
-// Module 17175 (EditNameplateActionSheet)
+// Module 17196 (EditNameplateActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import NameplateRecord from "NameplateRecord" /* 2119 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8902 */;
 import useShopProductItems from "useShopProductItems" /* 8906 */;
-import EditNameplateSection from "EditNameplateSection" /* 17177 */;
+import EditNameplateSection from "EditNameplateSection" /* 17198 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8538 */;

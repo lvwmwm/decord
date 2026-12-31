@@ -1,11 +1,11 @@
-// Module ID: 11071
-// Function ID: 11072
+// Module ID: 11073
+// Function ID: 11074
 // Name: useIsConjureProjectLive
-// Dependencies: [8005, 11057, 504, 2]
+// Dependencies: [8005, 11059, 504, 2]
 // Exports: default, isConjureProjectLive
 
-// Module 11071 (useIsConjureProjectLive)
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11057 */;
+// Module 11073 (useIsConjureProjectLive)
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11059 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
 import size from "module_2" /* 2 */;
 
@@ -51,7 +51,7 @@ export default function useIsConjureProjectLive(id) {
       stateFromStores = null;
     }
     if (null != stateFromStores) {
-      const tmp2Result = tmp2(11057);
+      const tmp2Result = tmp2(11059);
       isConjureLiveResult = tmp2Result.isConjureLive(stateFromStores);
     } else {
       const supported_surfaces = id.supported_surfaces;
@@ -68,14 +68,14 @@ export default function useIsConjureProjectLive(id) {
   }
   return flag;
 };
-export function isConjureProjectLive(id, publishState) {
-  if (null == id) {
+export function isConjureProjectLive(project, publishState) {
+  if (null == project) {
     return false;
   } else {
     let isConjureLiveResult;
     let tmp4 = publishState;
     if (publishState == null) {
-      const publishStatus = ConjurePublishStatusStore.getPublishStatus(id.id);
+      const publishStatus = ConjurePublishStatusStore.getPublishStatus(project.id);
       publishState = undefined;
       if (publishStatus != null) {
         publishState = publishStatus.publishState;
@@ -89,7 +89,7 @@ export function isConjureProjectLive(id, publishState) {
       const obj = ConjurePublishTypes;
       isConjureLiveResult = obj.isConjureLive(tmp4);
     } else {
-      const supported_surfaces = id.supported_surfaces;
+      const supported_surfaces = project.supported_surfaces;
       let num;
       if (supported_surfaces != null) {
         num = supported_surfaces.length;

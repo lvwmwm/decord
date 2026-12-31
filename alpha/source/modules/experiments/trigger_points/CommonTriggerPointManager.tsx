@@ -1,11 +1,11 @@
-// Module ID: 20762
-// Function ID: 20763
+// Module ID: 20769
+// Function ID: 20770
 // Name: CommonTriggerPointManager
-// Dependencies: [7786, 20763, 20313, 2]
+// Dependencies: [7786, 20770, 20325, 2]
 
-// Module 20762 (CommonTriggerPointManager)
-import OpenUserSettingsTriggerPoint2 from "OpenUserSettingsTriggerPoint" /* 20313 */;
-import VoiceCallTriggerPoint2 from "VoiceCallTriggerPoint" /* 20763 */;
+// Module 20769 (CommonTriggerPointManager)
+import OpenUserSettingsTriggerPoint2 from "OpenUserSettingsTriggerPoint" /* 20325 */;
+import VoiceCallTriggerPoint2 from "VoiceCallTriggerPoint" /* 20770 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 

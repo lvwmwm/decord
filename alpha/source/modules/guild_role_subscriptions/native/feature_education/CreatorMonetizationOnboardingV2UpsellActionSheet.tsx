@@ -1,10 +1,10 @@
-// Module ID: 19085
-// Function ID: 19086
+// Module ID: 19104
+// Function ID: 19105
 // Name: CreatorMonetizationOnboardingV2UpsellActionSheet
-// Dependencies: [19, 17, 1071, 5245, 21, 5398, 7819, 5926, 1114, 6122, 19086, 5940, 9446, 2]
+// Dependencies: [19, 17, 1071, 5245, 21, 5398, 7819, 5926, 1114, 6122, 19105, 5940, 9446, 2]
 // Exports: default
 
-// Module 19085 (CreatorMonetizationOnboardingV2UpsellActionSheet)
+// Module 19104 (CreatorMonetizationOnboardingV2UpsellActionSheet)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
@@ -14,7 +14,7 @@ import components_Button_Button from "components/Button/Button" /* 5940 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7819 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9446 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19086 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19105 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

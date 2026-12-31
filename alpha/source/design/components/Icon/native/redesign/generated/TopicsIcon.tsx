@@ -1,14 +1,14 @@
-// Module ID: 12813
-// Function ID: 12814
+// Module ID: 12925
+// Function ID: 12926
 // Name: TopicsIcon
-// Dependencies: [19, 21, 575, 6121, 12814, 2]
+// Dependencies: [19, 21, 575, 6121, 12926, 2]
 // Exports: TopicsIcon
 
-// Module 12813 (TopicsIcon)
+// Module 12925 (TopicsIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 12814 */;
+import AssetRegistry from "AssetRegistry" /* 12926 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// Module ID: 20868
-// Function ID: 20869
+// Module ID: 20875
+// Function ID: 20876
 // Name: ArrowsLeftRightIcon
-// Dependencies: [19, 21, 575, 6121, 20869, 2]
+// Dependencies: [19, 21, 575, 6121, 20876, 2]
 // Exports: ArrowsLeftRightIcon
 
-// Module 20868 (ArrowsLeftRightIcon)
+// Module 20875 (ArrowsLeftRightIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 20869 */;
+import AssetRegistry from "AssetRegistry" /* 20876 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

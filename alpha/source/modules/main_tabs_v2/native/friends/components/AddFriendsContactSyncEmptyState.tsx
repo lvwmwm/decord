@@ -1,18 +1,18 @@
-// Module ID: 20157
-// Function ID: 20158
+// Module ID: 20169
+// Function ID: 20170
 // Name: AddFriendsContactSyncEmptyState
-// Dependencies: [19, 17, 21, 5398, 575, 20158, 5926, 1114, 14218, 5940, 14214, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 20170, 5926, 1114, 14301, 5940, 14297, 2]
 // Exports: default
 
-// Module 20157 (AddFriendsContactSyncEmptyState)
+// Module 20169 (AddFriendsContactSyncEmptyState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 14214 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 14218 */;
-import CompassSpotIllustration from "CompassSpotIllustration" /* 20158 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 14297 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 14301 */;
+import CompassSpotIllustration from "CompassSpotIllustration" /* 20170 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

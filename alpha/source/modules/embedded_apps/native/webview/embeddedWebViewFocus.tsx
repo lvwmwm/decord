@@ -1,10 +1,10 @@
-// Module ID: 14864
-// Function ID: 14865
+// Module ID: 14945
+// Function ID: 14946
 // Name: embeddedWebViewFocus
 // Dependencies: [2]
 // Exports: registerEmbeddedWebViewFocus, requestEmbeddedWebViewFocus
 
-// Module 14864 (embeddedWebViewFocus)
+// Module 14945 (embeddedWebViewFocus)
 import size from "module_2" /* 2 */;
 
 let map = new Map();

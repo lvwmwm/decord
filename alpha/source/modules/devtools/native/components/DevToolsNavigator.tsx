@@ -1,16 +1,16 @@
-// Module ID: 17123
-// Function ID: 17124
+// Module ID: 17144
+// Function ID: 17145
 // Name: DevToolsNavigator
-// Dependencies: [19, 17, 21, 10891, 7535, 17124, 9283, 18492, 13115, 5926, 575, 18306, 17317, 5835, 5974, 5976, 2]
+// Dependencies: [19, 17, 21, 10891, 7535, 17145, 9283, 18511, 13219, 5926, 575, 18327, 17338, 5835, 5974, 5976, 2]
 // Exports: navigateToDevTools
 
-// Module 17123 (DevToolsNavigator)
+// Module 17144 (DevToolsNavigator)
 import react_native from "react-native" /* 17 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import Types from "Types" /* 5976 */;
 import HeaderShared from "HeaderShared" /* 9283 */;
-import SettingHookHarnessDefault from "SettingHookHarness" /* 17124 */;
+import SettingHookHarnessDefault from "SettingHookHarness" /* 17145 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import NativeStackView from "NativeStackView" /* 10891 */;
@@ -23,7 +23,7 @@ let closure_4;
 let hasOwnProperty;
 let metroRequire;
 let tmp6;
-const DevToolsContentDefault = tmp6(18492);
+const DevToolsContentDefault = tmp6(18511);
 const View = react_native.View;
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: metroRequire } = Fragment);
 let Navigator = NativeStackView.createNativeStackNavigator();
@@ -94,8 +94,8 @@ let closure_8 = react.memo(function DevToolsNavigator(screenKey) {
   };
   items1[0] = tmp5(tmp7.Screen, obj4);
   const obj5 = {};
-  let merged = Object.assign(tmp(18306).DevToolsScreens);
-  let merged1 = Object.assign(tmp(18306).PerformanceTestingScreens);
+  let merged = Object.assign(tmp(18327).DevToolsScreens);
+  let merged1 = Object.assign(tmp(18327).PerformanceTestingScreens);
   const entries1 = entries(obj5);
   items1[1] = entries1.map((item) => {
     let tmp;
@@ -113,7 +113,7 @@ let closure_8 = react.memo(function DevToolsNavigator(screenKey) {
     }
     return tmp3;
   });
-  let tmpResult = tmp(17317);
+  let tmpResult = tmp(17338);
   const designSystemScreens = tmpResult.getDesignSystemScreens();
   items1[2] = designSystemScreens.map((item) => {
     let tmp;

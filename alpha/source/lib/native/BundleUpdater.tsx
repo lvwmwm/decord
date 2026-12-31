@@ -1,9 +1,9 @@
-// Module ID: 11479
-// Function ID: 11480
+// Module ID: 11673
+// Function ID: 11674
 // Name: BundleUpdater
 // Dependencies: [5, 17, 1071, 3, 1383, 81, 2128, 6179, 1259, 6162, 2]
 
-// Module 11479 (BundleUpdater)
+// Module 11673 (BundleUpdater)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;

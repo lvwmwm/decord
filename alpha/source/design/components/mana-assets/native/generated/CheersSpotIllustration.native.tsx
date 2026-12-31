@@ -1,14 +1,14 @@
-// Module ID: 19154
-// Function ID: 19155
+// Module ID: 19173
+// Function ID: 19174
 // Name: CheersSpotIllustration
-// Dependencies: [19, 21, 19155, 19156, 19157, 7123, 6122, 2]
+// Dependencies: [19, 21, 19174, 19175, 19176, 7123, 6122, 2]
 
-// Module 19154 (CheersSpotIllustration)
+// Module 19173 (CheersSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7123 */;
-import _modDef19155 from "module_19155" /* 19155 */;
-import _modDef19156 from "module_19156" /* 19156 */;
-import _modDef19157 from "module_19157" /* 19157 */;
+import _modDef19174 from "module_19174" /* 19174 */;
+import _modDef19175 from "module_19175" /* 19175 */;
+import _modDef19176 from "module_19176" /* 19176 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class CheersSpotIllustration {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19155 };
+let obj2 = { uri: _modDef19174 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef19156 };
+let obj3 = { uri: _modDef19175 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef19157 };
+obj[3] = { uri: _modDef19176 };
 CheersSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
-({ uri: _modDef19157 });
+({ uri: _modDef19176 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/CheersSpotIllustration.native.tsx");
 

@@ -1,14 +1,14 @@
-// Module ID: 14904
-// Function ID: 14905
+// Module ID: 14985
+// Function ID: 14986
 // Name: MusicSlashIcon
-// Dependencies: [19, 21, 575, 6121, 14905, 2]
+// Dependencies: [19, 21, 575, 6121, 14986, 2]
 // Exports: MusicSlashIcon
 
-// Module 14904 (MusicSlashIcon)
+// Module 14985 (MusicSlashIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 14905 */;
+import AssetRegistry from "AssetRegistry" /* 14986 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

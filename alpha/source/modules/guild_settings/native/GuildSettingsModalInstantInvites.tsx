@@ -1,10 +1,10 @@
-// Module ID: 21222
-// Function ID: 21223
+// Module ID: 21229
+// Function ID: 21230
 // Name: GuildSettingsModalInstantInvites
-// Dependencies: [32, 19, 17, 11383, 8164, 5250, 5262, 9447, 1071, 21, 5398, 575, 1114, 2198, 7022, 5926, 7035, 15754, 13880, 504, 12, 8713, 8711, 5835, 13081, 2128, 6117, 10908, 7575, 1189, 21223, 7793, 7576, 2]
+// Dependencies: [32, 19, 17, 11577, 8164, 5250, 5262, 9447, 1071, 21, 5398, 575, 1114, 2198, 7022, 5926, 7035, 15781, 13969, 504, 12, 8713, 8711, 5835, 13185, 2128, 6117, 10908, 7575, 1189, 21230, 7793, 7576, 2]
 // Exports: default
 
-// Module 21222 (GuildSettingsModalInstantInvites)
+// Module 21229 (GuildSettingsModalInstantInvites)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -15,11 +15,11 @@ import Text_Text from "Text/Text" /* 5926 */;
 import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8711 */;
 import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8713 */;
 import InstantInvite from "InstantInvite" /* 10908 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15754 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15781 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 11383 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 11577 */;
 import InviteRecord from "InviteRecord" /* 8164 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -186,7 +186,7 @@ function GuildSettingsModalInstantInvites(invites) {
         obj2 = GuildAntiRaidUtils;
         const obj4 = { guild, analyticsData: obj };
         const obj3 = ActionSheetActionCreatorsDefault;
-        obj3.openLazy(asyncRequire(13081, dependencyMap.paths), "GuildIncidentActionsActionSheet", obj4);
+        obj3.openLazy(asyncRequire(13185, dependencyMap.paths), "GuildIncidentActionsActionSheet", obj4);
         closure_7(false);
       } catch (tmp16) {
         closure_7(false);

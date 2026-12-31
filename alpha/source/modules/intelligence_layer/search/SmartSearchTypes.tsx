@@ -1,9 +1,9 @@
-// Module ID: 12492
-// Function ID: 12493
+// Module ID: 12608
+// Function ID: 12609
 // Name: SmartSearchTypes
 // Dependencies: [2]
 
-// Module 12492 (SmartSearchTypes)
+// Module 12608 (SmartSearchTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/intelligence_layer/search/SmartSearchTypes.tsx");

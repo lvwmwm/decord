@@ -1,9 +1,9 @@
-// Module ID: 16680
-// Function ID: 16681
+// Module ID: 16701
+// Function ID: 16702
 // Name: VideoCaptureDeviceNoReuse
 // Dependencies: [1456, 2]
 
-// Module 16680 (VideoCaptureDeviceNoReuse)
+// Module 16701 (VideoCaptureDeviceNoReuse)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

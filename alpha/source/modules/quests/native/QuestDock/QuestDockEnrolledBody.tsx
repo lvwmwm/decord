@@ -1,24 +1,24 @@
-// Module ID: 17881
-// Function ID: 17882
+// Module ID: 17902
+// Function ID: 17903
 // Name: QuestDockEnrolledBody
-// Dependencies: [5, 19, 17, 9897, 12170, 6272, 12172, 21, 5398, 575, 12218, 12216, 9111, 12212, 17798, 6275, 17835, 17791, 17796, 12215, 1637, 17793, 12171, 7190, 1662, 17795, 9944, 2]
+// Dependencies: [5, 19, 17, 9897, 12284, 6272, 12286, 21, 5398, 575, 12337, 12336, 9111, 12332, 17819, 6275, 17856, 17812, 17817, 12335, 1637, 17814, 12285, 7190, 1662, 17816, 9944, 2]
 
-// Module 17881 (QuestDockEnrolledBody)
+// Module 17902 (QuestDockEnrolledBody)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import QuestTypes from "QuestTypes" /* 6275 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
-import QuestDockUtils from "QuestDockUtils" /* 12171 */;
-import QuestBottomSheet from "QuestBottomSheet" /* 17791 */;
-import QuestBottomSheetFooterDefault from "QuestBottomSheetFooter" /* 17796 */;
-import QuestBottomSheetHeaderDefault from "QuestBottomSheetHeader" /* 17835 */;
+import QuestDockUtils from "QuestDockUtils" /* 12285 */;
+import QuestBottomSheet from "QuestBottomSheet" /* 17812 */;
+import QuestBottomSheetFooterDefault from "QuestBottomSheetFooter" /* 17817 */;
+import QuestBottomSheetHeaderDefault from "QuestBottomSheetHeader" /* 17856 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import QuestStore from "QuestStore" /* 9897 */;
-import QuestDockStore from "QuestDockStore" /* 12170 */;
+import QuestDockStore from "QuestDockStore" /* 12284 */;
 import QuestConstants from "QuestConstants" /* 6272 */;
-import QuestDockConstants from "QuestDockConstants" /* 12172 */;
+import QuestDockConstants from "QuestDockConstants" /* 12286 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -207,11 +207,11 @@ function JoinServerDockBody(quest) {
   let tmp5Result4;
   let tmpResult;
   quest = quest.quest;
-  const setRestingQuestDockMode = react.useContext(quest(12218).QuestDockExternalCoordinationContext).setRestingQuestDockMode;
+  const setRestingQuestDockMode = react.useContext(quest(12337).QuestDockExternalCoordinationContext).setRestingQuestDockMode;
   const tmp3 = closure_15();
-  const obj = quest(12215);
+  const obj = quest(12335);
   const isQuestDockExpanded = obj.useIsQuestDockExpanded();
-  const width = setRestingQuestDockMode(9111)(react.useContext(quest(12216).QuestDockGestureContext).windowDimensions).width;
+  const width = setRestingQuestDockMode(9111)(react.useContext(quest(12336).QuestDockGestureContext).windowDimensions).width;
   const items = [setRestingQuestDockMode, quest.id];
   ({ left, right } = setRestingQuestDockMode(1637)());
   setRestingQuestDockMode(1637)();
@@ -226,19 +226,19 @@ function JoinServerDockBody(quest) {
   if (null == completedAt) {
     const obj2 = { style: tmp3.footerWrapper, children: closure_12(tmp5Result, obj3, "" + quest.id + ":" + isQuestDockExpanded) };
     obj3 = { quest, width: tmpResult.getQuestDockExpandedWidth(width, left, right), questContent: quest(6275).QuestContent.QUEST_BAR_MOBILE, sourceQuestContent: quest(6275).QuestContent.QUEST_BAR_MOBILE, onNavigateAway: callback };
-    tmp5Result = setRestingQuestDockMode(17793);
+    tmp5Result = setRestingQuestDockMode(17814);
     const _HermesInternal = HermesInternal;
-    tmpResult = quest(12171);
+    tmpResult = quest(12285);
     tmp13 = closure_12(View, obj2);
   } else {
     const obj4 = { children: items1 };
     const obj5 = { style: tmp3.headerWrapper, children: closure_12(tmp5Result3, obj6) };
-    obj6 = { quest, step: quest(17791).QuestBottomSheetStep.TASK_STATUS, withActionSheet: true, location: constants2.QUESTS_BAR_MOBILE, onNavigateAway: callback };
-    tmp5Result3 = setRestingQuestDockMode(17835);
+    obj6 = { quest, step: quest(17812).QuestBottomSheetStep.TASK_STATUS, withActionSheet: true, location: constants2.QUESTS_BAR_MOBILE, onNavigateAway: callback };
+    tmp5Result3 = setRestingQuestDockMode(17856);
     items1 = [closure_12(View, obj5), ];
     const obj7 = { style: tmp3.footerWrapper, children: closure_12(tmp5Result4, obj8) };
-    obj8 = { quest, step: quest(17791).QuestBottomSheetStep.TASK_STATUS, style: tmp3.footer, withSafeArea: false, sourceQuestContent: quest(6275).QuestContent.QUEST_BAR_MOBILE };
-    tmp5Result4 = setRestingQuestDockMode(17796);
+    obj8 = { quest, step: quest(17812).QuestBottomSheetStep.TASK_STATUS, style: tmp3.footer, withSafeArea: false, sourceQuestContent: quest(6275).QuestContent.QUEST_BAR_MOBILE };
+    tmp5Result4 = setRestingQuestDockMode(17817);
     items1[1] = closure_12(View, obj7);
     tmp13 = closure_14(closure_13, obj4);
   }
@@ -258,14 +258,14 @@ function JoinServerDockScrollView(children) {
   let contentScrollOffset;
   children = children.children;
   let tmp = closure_15();
-  const context = react.useContext(contentScrollOffset(12216).QuestDockGestureContext);
+  const context = react.useContext(contentScrollOffset(12336).QuestDockGestureContext);
   contentScrollOffset = context.contentScrollOffset;
   const panGestureRef = context.panGestureRef;
   ({ windowDimensions, minExpandedContentHeight } = context);
   const height = panGestureRef(9111)(windowDimensions).height;
   const tmp6 = panGestureRef(9111)(minExpandedContentHeight);
   const top = panGestureRef(1637)().top;
-  const obj2 = contentScrollOffset(12215);
+  const obj2 = contentScrollOffset(12335);
   const isQuestDockExpanded = obj2.useIsQuestDockExpanded();
   const diff = height - top;
   dependencyMap = tmp9;
@@ -343,10 +343,10 @@ const memoResult = react.memo(function QuestDockEnrolledBody() {
   let minExpandedContentHeight;
   let tmp7Result;
   const tmp = minExpandedContentHeight;
-  let obj = minExpandedContentHeight(17795);
+  let obj = minExpandedContentHeight(17816);
   const questDockQuest = obj.useQuestDockQuest();
   const tmp4 = closure_15();
-  minExpandedContentHeight = react.useContext(minExpandedContentHeight(12216).QuestDockGestureContext).minExpandedContentHeight;
+  minExpandedContentHeight = react.useContext(minExpandedContentHeight(12336).QuestDockGestureContext).minExpandedContentHeight;
   const items = [minExpandedContentHeight];
   const bottom = useSafeAreaInsetsDefault().bottom;
   const items1 = [minExpandedContentHeight];

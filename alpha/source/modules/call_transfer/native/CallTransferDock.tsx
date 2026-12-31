@@ -1,10 +1,10 @@
-// Module ID: 19337
-// Function ID: 19338
+// Module ID: 19356
+// Function ID: 19357
 // Name: CallTransferDock
-// Dependencies: [32, 19, 17, 8179, 5595, 21, 19338, 19340, 19342, 19344, 5398, 575, 504, 12162, 12166, 1114, 3651, 19346, 5407, 16428, 19350, 8273, 19345, 5837, 19358, 2]
+// Dependencies: [32, 19, 17, 8179, 5595, 21, 19357, 19359, 19361, 19363, 5398, 575, 504, 12276, 12280, 1114, 3651, 19365, 5407, 16451, 19369, 8273, 19364, 5837, 19377, 2]
 // Exports: CallTransferAnnouncer, CallTransferButton, CallTransferRemoteControlsButton, TransferMomentIcon, getHeldCallStatus, useCallTransferPanel
 
-// Module 19337 (CallTransferDock)
+// Module 19356 (CallTransferDock)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 575 */;
@@ -12,16 +12,16 @@ import intl6 from "intl" /* 1114 */;
 import _modDef3651 from "module_3651" /* 3651 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import HapticUtils from "HapticUtils" /* 5837 */;
-import CallTransferDockedCall from "CallTransferDockedCall" /* 12162 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 16428 */;
-import ExperimentalBrowserTransferIcon from "ExperimentalBrowserTransferIcon" /* 19338 */;
-import ExperimentalScreenTransferIcon from "ExperimentalScreenTransferIcon" /* 19340 */;
-import ExperimentalLaptopTransferIcon from "ExperimentalLaptopTransferIcon" /* 19342 */;
-import ExperimentalMobilePhoneTransferIcon from "ExperimentalMobilePhoneTransferIcon" /* 19344 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19345 */;
-import CallTransferDevices from "CallTransferDevices" /* 19346 */;
-import useGuardedVoiceJoinDefault from "useGuardedVoiceJoin" /* 19350 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 19358 */;
+import CallTransferDockedCall from "CallTransferDockedCall" /* 12276 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 16451 */;
+import ExperimentalBrowserTransferIcon from "ExperimentalBrowserTransferIcon" /* 19357 */;
+import ExperimentalScreenTransferIcon from "ExperimentalScreenTransferIcon" /* 19359 */;
+import ExperimentalLaptopTransferIcon from "ExperimentalLaptopTransferIcon" /* 19361 */;
+import ExperimentalMobilePhoneTransferIcon from "ExperimentalMobilePhoneTransferIcon" /* 19363 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19364 */;
+import CallTransferDevices from "CallTransferDevices" /* 19365 */;
+import useGuardedVoiceJoinDefault from "useGuardedVoiceJoin" /* 19369 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 19377 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import VoicePanelStore from "VoicePanelStore" /* 8179 */;

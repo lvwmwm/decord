@@ -1,13 +1,13 @@
-// Module ID: 19844
-// Function ID: 19845
+// Module ID: 19863
+// Function ID: 19864
 // Name: conjurePlanWidget
-// Dependencies: [32, 19, 2199, 5552, 11100, 19845, 19846, 11098, 11206, 504, 2]
+// Dependencies: [32, 19, 2199, 5552, 11102, 19864, 19865, 11100, 11208, 504, 2]
 // Exports: useConjurePlanWidget
 
-// Module 19844 (conjurePlanWidget)
-import _mod11100 from "module_11100" /* 11100 */;
-import ApplicationAssetType from "ApplicationAssetType" /* 19845 */;
-import ApplicationAssetVisibility from "ApplicationAssetVisibility" /* 19846 */;
+// Module 19863 (conjurePlanWidget)
+import _mod11102 from "module_11102" /* 11102 */;
+import ApplicationAssetType from "ApplicationAssetType" /* 19864 */;
+import ApplicationAssetVisibility from "ApplicationAssetVisibility" /* 19865 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
@@ -119,19 +119,19 @@ function sampleValues(surfaces, sample_data, arg2) {
       let _String = String;
       let tmp13 = arg2[String(undefined, tmp8)];
       if (null != tmp13) {
-        let obj3 = { type: _mod11100.ResolvedValueType.MEDIA, media: size };
+        let obj3 = { type: _mod11102.ResolvedValueType.MEDIA, media: size };
         size = { url: tmp14, width: v256, height: v256 };
         obj2[tmp7] = obj3;
       }
     } else {
       let obj5;
       if (typeof tmp8 === "number") {
-        let obj4 = { type: _mod11100.ResolvedValueType.NUMBER, value: tmp8 };
+        let obj4 = { type: _mod11102.ResolvedValueType.NUMBER, value: tmp8 };
         let tmp10 = dependencyMap;
         let tmp11 = tmp8;
         obj5 = obj4;
       } else {
-        obj5 = { type: _mod11100.ResolvedValueType.STRING, value: tmp8 };
+        obj5 = { type: _mod11102.ResolvedValueType.STRING, value: tmp8 };
       }
       obj2[tmp7] = obj5;
     }

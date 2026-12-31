@@ -1,21 +1,21 @@
-// Module ID: 19231
-// Function ID: 19232
+// Module ID: 19250
+// Function ID: 19251
 // Name: CheckpointGuildsBarEntrypoint
-// Dependencies: [19, 17, 19173, 6339, 5245, 19170, 21, 1662, 1715, 5398, 575, 19194, 5926, 1114, 3715, 5917, 19182, 13210, 13214, 5543, 19232, 12002, 5953, 15317, 2]
+// Dependencies: [19, 17, 19192, 6339, 5245, 19189, 21, 1662, 1715, 5398, 575, 19213, 5926, 1114, 3715, 5917, 19201, 13313, 13317, 5543, 19251, 12119, 5953, 15343, 2]
 
-// Module 19231 (CheckpointGuildsBarEntrypoint)
+// Module 19250 (CheckpointGuildsBarEntrypoint)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import _modDef3715 from "module_3715" /* 3715 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import CheckpointConstants from "CheckpointConstants" /* 6339 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 19170 */;
-import HomeDrawerShared from "HomeDrawerShared" /* 19194 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19232 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 19189 */;
+import HomeDrawerShared from "HomeDrawerShared" /* 19213 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19251 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 19173 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 19192 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -184,7 +184,7 @@ const memoResult = react.memo(function CheckpointGuildsBarEntrypoint(markAsDismi
   const callback2 = obj3.useCallback(() => {
     coachmark(false);
   }, items8);
-  const obj7 = { selected: false, circle: false, unread: false, styles: memo, overState: "y", config: memo1, label: intl.string(require("module_3715")["8hclXY"]), expandedChildren: closure_10(ExpandedChildren, {}), children: items9 };
+  const obj7 = { selected: false, circle: false, unread: false, styles: memo, overState: "Array", config: memo1, label: intl.string(require("module_3715")["8hclXY"]), expandedChildren: closure_10(ExpandedChildren, {}), children: items9 };
   const tmp3Result = require("GuildsBarAnimatedItemWrapper");
   intl = tmp(tmp2[13]).intl;
   items9 = [, ];

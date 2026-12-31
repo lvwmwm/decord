@@ -1,10 +1,10 @@
-// Module ID: 14486
-// Function ID: 14487
+// Module ID: 14567
+// Function ID: 14568
 // Name: BadgeArtImage
 // Dependencies: [32, 5, 19, 17, 21, 5490, 1088, 5607, 8276, 6122, 2]
 // Exports: default
 
-// Module 14486 (BadgeArtImage)
+// Module 14567 (BadgeArtImage)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import DurationsDefault from "Durations" /* 1088 */;

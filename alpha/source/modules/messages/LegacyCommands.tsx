@@ -1,10 +1,10 @@
-// Module ID: 13022
-// Function ID: 13023
+// Module ID: 13128
+// Function ID: 13129
 // Name: LegacyCommands
 // Dependencies: [32, 6284, 6334, 1071, 5226, 10178, 2077, 8629, 5342, 6229, 5786, 2]
 // Exports: handleLegacyCommands
 
-// Module 13022 (LegacyCommands)
+// Module 13128 (LegacyCommands)
 import UserSettings from "UserSettings" /* 5226 */;
 import ReactionUtils from "ReactionUtils" /* 5342 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;

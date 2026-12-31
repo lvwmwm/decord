@@ -1,10 +1,10 @@
-// Module ID: 15329
-// Function ID: 15330
+// Module ID: 15355
+// Function ID: 15356
 // Name: MediaModalOverlayHeader
-// Dependencies: [19, 17, 9211, 21, 5398, 15326, 9174, 12655, 5543, 1662, 5952, 9215, 9216, 1114, 7107, 1189, 575, 5926, 15330, 10249, 1383, 15331, 8087, 2]
+// Dependencies: [19, 17, 9211, 21, 5398, 15352, 9174, 12771, 5543, 1662, 5952, 9215, 9216, 1114, 7107, 1189, 575, 5926, 15356, 10249, 1383, 15357, 8087, 2]
 // Exports: MediaModalOverlayHeader
 
-// Module 15329 (MediaModalOverlayHeader)
+// Module 15355 (MediaModalOverlayHeader)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _mod1662 from "module_1662" /* 1662 */;
@@ -13,9 +13,9 @@ import timing_timing from "timing/timing" /* 5952 */;
 import MediaShareActions from "MediaShareActions" /* 9174 */;
 import SharePreparingModalConstants from "SharePreparingModalConstants" /* 9211 */;
 import MediaViewerOverlayButtonDefault from "MediaViewerOverlayButton" /* 9216 */;
-import useShouldHideMediaOptionsDefault from "useShouldHideMediaOptions" /* 12655 */;
-import useOverlayLayoutDriver from "useOverlayLayoutDriver" /* 15326 */;
-import MediaViewerOverlayButtonFavoriteGIFDefault from "MediaViewerOverlayButtonFavoriteGIF" /* 15330 */;
+import useShouldHideMediaOptionsDefault from "useShouldHideMediaOptions" /* 12771 */;
+import useOverlayLayoutDriver from "useOverlayLayoutDriver" /* 15352 */;
+import MediaViewerOverlayButtonFavoriteGIFDefault from "MediaViewerOverlayButtonFavoriteGIF" /* 15356 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

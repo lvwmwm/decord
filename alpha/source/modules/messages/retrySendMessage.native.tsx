@@ -1,10 +1,10 @@
-// Module ID: 12668
-// Function ID: 12669
+// Module ID: 12784
+// Function ID: 12785
 // Name: retrySendMessage
-// Dependencies: [5403, 6229, 11227, 6734, 10186, 2]
+// Dependencies: [5403, 6229, 11229, 6734, 10186, 2]
 // Exports: default
 
-// Module 12668 (retrySendMessage)
+// Module 12784 (retrySendMessage)
 import MessageConstants from "MessageConstants" /* 5403 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
 import handleUploadAttachmentErrors from "handleUploadAttachmentErrors" /* 10186 */;

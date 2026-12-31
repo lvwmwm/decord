@@ -1,10 +1,10 @@
-// Module ID: 11045
-// Function ID: 11046
+// Module ID: 11047
+// Function ID: 11048
 // Name: ConjurePreviewActionCreators
-// Dependencies: [5, 5253, 5552, 11046, 1071, 8069, 5553, 572, 8039, 8009, 11047, 1289, 2]
+// Dependencies: [5, 5253, 5552, 11048, 1071, 8069, 5553, 572, 8039, 8009, 11049, 1289, 2]
 // Exports: loadConjurePreviewDm, pauseConjurePreview, reloadConjureAppFrames, reloadConjureProjectFrames, resumeConjurePreview, selectConjureGameCapture, setBuilderPreviewApplicationId, setBuilderPreviewLandscape, setBuilderPreviewMobile, wakeConjurePreview
 
-// Module 11045 (ConjurePreviewActionCreators)
+// Module 11047 (ConjurePreviewActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
@@ -13,10 +13,10 @@ import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 8009 */;
 import leaveFrame from "leaveFrame" /* 8039 */;
 import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8069 */;
-import conjurePausedPreviewViews from "conjurePausedPreviewViews" /* 11047 */;
+import conjurePausedPreviewViews from "conjurePausedPreviewViews" /* 11049 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePreviewPauseStore from "ConjurePreviewPauseStore" /* 11046 */;
+import ConjurePreviewPauseStore from "ConjurePreviewPauseStore" /* 11048 */;
 import size from "module_2" /* 2 */;
 
 function leaveConjureBuilderPreviewFrames(projectId1) {

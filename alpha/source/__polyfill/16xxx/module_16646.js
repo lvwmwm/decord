@@ -1,88 +1,74 @@
 // Module ID: 16646
 // Function ID: 16647
-// Dependencies: [16642, 16643, 16640, 16644, 16641, 16645]
+// Dependencies: []
 
 // Module 16646
-import _mod16640 from "module_16640" /* 16640 */;
-import _mod16641 from "module_16641" /* 16641 */;
-import _mod16642 from "module_16642" /* 16642 */;
-import _mod16643 from "module_16643" /* 16643 */;
-import _mod16644 from "module_16644" /* 16644 */;
-import _mod16645 from "module_16645" /* 16645 */;
-
-
-export default function(version, arg1, version2, arg3) {
-  let tmp13;
-  let tmp13Result;
-  switch (arg1) {
-    case "===":
-    {
-      let version3 = version;
-      if (typeof version === "object") {
-        version3 = version.version;
+const re0 = /^[0-9]+$/;
+const obj = {
+  compareIdentifiers(major, major2) {
+    const isMatch = re0.test(major);
+    const isMatch1 = re0.test(major2);
+    let tmp4 = major2;
+    let tmp5 = major;
+    const tmp3 = isMatch && isMatch1;
+    if (tmp3) {
+      tmp5 = +major;
+      tmp4 = +major2;
+    }
+    let num = 0;
+    if (tmp5 !== tmp4) {
+      let num2;
+      if (!isMatch) {
+        let num3;
+        if (!isMatch1) {
+          let num4 = 1;
+          if (tmp5 < tmp4) {
+            num4 = -1;
+          }
+          num3 = num4;
+        } else {
+          num3 = 1;
+        }
+        num2 = num3;
+      } else {
+        num2 = -1;
       }
-      let version4 = version2;
-      if (typeof version2 === "object") {
-        version4 = version2.version;
+      num = num2;
+    }
+    return num;
+  },
+  rcompareIdentifiers(arg0, arg1) {
+    const isMatch = re0.test(arg1);
+    const isMatch1 = re0.test(arg0);
+    let tmp4 = arg0;
+    let tmp5 = arg1;
+    const tmp3 = isMatch && isMatch1;
+    if (tmp3) {
+      tmp5 = +arg1;
+      tmp4 = +arg0;
+    }
+    let num = 0;
+    if (tmp5 !== tmp4) {
+      let num2;
+      if (!isMatch) {
+        let num3;
+        if (!isMatch1) {
+          let num4 = 1;
+          if (tmp5 < tmp4) {
+            num4 = -1;
+          }
+          num3 = num4;
+        } else {
+          num3 = 1;
+        }
+        num2 = num3;
+      } else {
+        num2 = -1;
       }
-      return version3 === version4;
+      num = num2;
     }
-    case "!==":
-    {
-      if (typeof version === "object") {
-        const versionValue = version.version;
-      }
-      if (typeof version2 === "object") {
-        version2 = version2.version;
-      }
-      return version !== version2;
-    }
-    case "":
-    {
-      tmp13 = _mod16642;
-      tmp13Result = tmp13(version, version2, arg3);
-      return tmp13Result;
-    }
-    case "=":
-    {
-      tmp13 = _mod16642;
-      tmp13Result = tmp13(version, version2, arg3);
-      return tmp13Result;
-    }
-    case "==":
-    {
-      tmp13 = _mod16642;
-      tmp13Result = tmp13(version, version2, arg3);
-      return tmp13Result;
-    }
-    case "!=":
-    {
-      return _mod16643(version, version2, arg3);
-    }
-    case ">":
-    {
-      return _mod16640(version, version2, arg3);
-    }
-    case ">=":
-    {
-      return _mod16644(version, version2, arg3);
-    }
-    case "<":
-    {
-      return _mod16641(version, version2, arg3);
-    }
-    case "<=":
-    {
-      return _mod16645(version, version2, arg3);
-    }
-    default:
-    {
-      const _TypeError = TypeError;
-      const _HermesInternal = HermesInternal;
-      const self = this;
-      const self2 = this;
-      const typeError = new TypeError("Invalid operator: " + arg1);
-      throw typeError;
-    }
+    return num;
   }
 };
+
+export default obj;

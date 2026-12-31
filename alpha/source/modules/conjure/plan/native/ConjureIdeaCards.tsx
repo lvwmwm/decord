@@ -1,17 +1,17 @@
-// Module ID: 19880
-// Function ID: 19881
+// Module ID: 19893
+// Function ID: 19894
 // Name: ConjureIdeaCards
-// Dependencies: [19, 17, 21, 5398, 19751, 5926, 1114, 4499, 7025, 5925, 2]
+// Dependencies: [19, 17, 21, 5398, 19772, 5926, 1114, 4499, 7025, 5925, 2]
 // Exports: default
 
-// Module 19880 (ConjureIdeaCards)
+// Module 19893 (ConjureIdeaCards)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import Card_Card from "Card/Card" /* 7025 */;
-import conjureNativeChatLayout from "conjureNativeChatLayout" /* 19751 */;
+import conjureNativeChatLayout from "conjureNativeChatLayout" /* 19772 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

@@ -1,10 +1,10 @@
-// Module ID: 11223
-// Function ID: 11224
+// Module ID: 11225
+// Function ID: 11226
 // Name: AppLauncherUtils
-// Dependencies: [109, 5, 10166, 2151, 11224, 1071, 6896, 5403, 1114, 2160, 5581, 7909, 11226, 1383, 2126, 8485, 11227, 8828, 6229, 5833, 1419, 11225, 11239, 8483, 11240, 2]
+// Dependencies: [109, 5, 10166, 2151, 11226, 1071, 6896, 5403, 1114, 2160, 5581, 7909, 11228, 1383, 2126, 8485, 11229, 8828, 6229, 5833, 1419, 11227, 11241, 8483, 11242, 2]
 // Exports: appLauncherShowsRecommendations, ensureRecommendationSectionsOnlyContainActivities, executeAppLauncherCommand, formatPrimaryEntryPointCommandName, getApplicationDetails, getConjureProjectId, getEmbeddedActivityConfig, getInstallAppProps, getInstallAppPropsFromProfileApplication, getInstallableApplication, getSectionDescription, getSectionName, getShelfBadgeNameIfActive, isActivityApp, isAppAvailableInAppLauncher, isApplicationAdSupported, isApplicationMonetizedWithIAP, isConjureAppWithoutIcon, isPartnerApplication, isPromotedApplication, isRealApplication
 
-// Module 11223 (AppLauncherUtils)
+// Module 11225 (AppLauncherUtils)
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -16,15 +16,15 @@ import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6896 */;
 import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7909 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8483 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 11225 */;
-import getPlatformDefault from "getPlatform" /* 11226 */;
-import ApplicationDirectoryCollectionItemType from "ApplicationDirectoryCollectionItemType" /* 11239 */;
-import ApplicationInstallUtils from "ApplicationInstallUtils" /* 11240 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 11227 */;
+import getPlatformDefault from "getPlatform" /* 11228 */;
+import ApplicationDirectoryCollectionItemType from "ApplicationDirectoryCollectionItemType" /* 11241 */;
+import ApplicationInstallUtils from "ApplicationInstallUtils" /* 11242 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10166 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
-import AppLauncherStore from "AppLauncherStore" /* 11224 */;
+import AppLauncherStore from "AppLauncherStore" /* 11226 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

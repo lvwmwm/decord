@@ -1,16 +1,16 @@
-// Module ID: 20599
-// Function ID: 20600
+// Module ID: 20606
+// Function ID: 20607
 // Name: VoicePanelGamesSection
-// Dependencies: [19, 21, 9574, 9599, 9608, 1114, 9576, 7023, 20600, 9511, 2]
+// Dependencies: [19, 21, 9574, 9599, 9608, 1114, 9576, 7023, 20607, 9511, 2]
 
-// Module 20599 (VoicePanelGamesSection)
+// Module 20606 (VoicePanelGamesSection)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1114 */;
 import FormComponents from "FormComponents" /* 9511 */;
 import useGame from "useGame" /* 9574 */;
 import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9599 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9608 */;
-import useVoiceChannelGamesDefault from "useVoiceChannelGames" /* 20600 */;
+import useVoiceChannelGamesDefault from "useVoiceChannelGames" /* 20607 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,15 +1,15 @@
-// Module ID: 17000
-// Function ID: 17001
+// Module ID: 17021
+// Function ID: 17022
 // Name: commands/config
-// Dependencies: [6084, 1071, 16985, 7965, 5583, 572, 2]
+// Dependencies: [6084, 1071, 17006, 7965, 5583, 572, 2]
 
-// Module 17000 (commands/config)
+// Module 17021 (commands/config)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import isConjureApplicationDefault from "isConjureApplication" /* 5583 */;
 import RPCErrorDefault from "RPCError" /* 7965 */;
 import Constants_mod from "Constants" /* 6084 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16985 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 17006 */;
 import size from "module_2" /* 2 */;
 
 let RPCCommands;

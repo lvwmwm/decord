@@ -1,10 +1,10 @@
-// Module ID: 11432
-// Function ID: 11433
+// Module ID: 11626
+// Function ID: 11627
 // Name: MarkupReactGameMentionRule
-// Dependencies: [19, 17, 5963, 21, 575, 5398, 5926, 5964, 6998, 11433, 5947, 2161, 1114, 7019, 5925, 2162, 8390, 6122, 9603, 9608, 9574, 2]
+// Dependencies: [19, 17, 5963, 21, 575, 5398, 5926, 5964, 6998, 11627, 5947, 2161, 1114, 7019, 5925, 2162, 8390, 6122, 9603, 9608, 9574, 2]
 // Exports: createFetchingGameMentionRule
 
-// Module 11432 (MarkupReactGameMentionRule)
+// Module 11626 (MarkupReactGameMentionRule)
 import nativeDefault from "native" /* 575 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5963 */;
 import useGame from "useGame" /* 9574 */;
@@ -42,7 +42,7 @@ class MarkupGameMention {
     const muted = state.muted;
     let obj = state(6998);
     const gameMentionData = obj.useGameMentionData(gameId);
-    let obj2 = state(11433);
+    let obj2 = state(11627);
     const previewMentionLayout = obj2.usePreviewMentionLayout();
     let variant;
     const obj3 = state(5947);

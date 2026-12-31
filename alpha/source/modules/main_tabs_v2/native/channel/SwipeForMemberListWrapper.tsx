@@ -1,10 +1,10 @@
-// Module ID: 19986
-// Function ID: 19987
+// Module ID: 19998
+// Function ID: 19999
 // Name: SwipeForMemberListWrapper
-// Dependencies: [32, 19, 17, 9303, 9284, 1071, 21, 3, 5398, 575, 5786, 12168, 5547, 1662, 5935, 6215, 7574, 5992, 12446, 1109, 18822, 9111, 18833, 15083, 5544, 5543, 5920, 1510, 19527, 13954, 18826, 18831, 18828, 7190, 19987, 13541, 19520, 10818, 7827, 19988, 14343, 2]
+// Dependencies: [32, 19, 17, 9303, 9284, 1071, 21, 3, 5398, 575, 5786, 12282, 5547, 1662, 5935, 6215, 7574, 5992, 12563, 1109, 18841, 9111, 18852, 15164, 5544, 5543, 5920, 1510, 19546, 14043, 18845, 18850, 18847, 7190, 19999, 13642, 19539, 10818, 7827, 20000, 14426, 2]
 // Exports: default
 
-// Module 19986 (SwipeForMemberListWrapper)
+// Module 19998 (SwipeForMemberListWrapper)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
@@ -13,7 +13,7 @@ import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import useChatLayout from "useChatLayout" /* 5547 */;
 import ChatInputUtils from "ChatInputUtils" /* 5992 */;
 import react_native from "react-native" /* 9284 */;
-import getJankSurfaceName from "getJankSurfaceName" /* 18833 */;
+import getJankSurfaceName from "getJankSurfaceName" /* 18852 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;

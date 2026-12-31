@@ -1,9 +1,9 @@
-// Module ID: 13896
-// Function ID: 13897
+// Module ID: 13985
+// Function ID: 13986
 // Name: Autocomplete
-// Dependencies: [19, 17, 5262, 5340, 1392, 1071, 11547, 21, 5398, 575, 8420, 504, 5599, 1189, 9495, 7023, 7038, 1114, 8874, 6921, 6023, 5926, 6122, 13897, 11679, 7032, 11460, 12, 6916, 2161, 2162, 8390, 13898, 2]
+// Dependencies: [19, 17, 5262, 5340, 1392, 1071, 11714, 21, 5398, 575, 8420, 504, 5599, 1189, 9495, 7023, 7038, 1114, 8874, 6921, 6023, 5926, 6122, 13986, 11844, 7032, 11654, 12, 6916, 2161, 2162, 8390, 13987, 2]
 
-// Module 13896 (Autocomplete)
+// Module 13985 (Autocomplete)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -20,11 +20,11 @@ import TableRow2 from "TableRow" /* 7023 */;
 import Pressables from "Pressables" /* 7032 */;
 import _mod8420 from "module_8420" /* 8420 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8874 */;
-import StickerDefault from "Sticker" /* 11460 */;
-import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 11547 */;
-import StickersHooks from "StickersHooks" /* 11679 */;
-import ChannelAutocompleteEmojiUpsellDefault from "ChannelAutocompleteEmojiUpsell" /* 13897 */;
-import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13898 */;
+import StickerDefault from "Sticker" /* 11654 */;
+import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 11714 */;
+import StickersHooks from "StickersHooks" /* 11844 */;
+import ChannelAutocompleteEmojiUpsellDefault from "ChannelAutocompleteEmojiUpsell" /* 13986 */;
+import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13987 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;

@@ -1,10 +1,10 @@
-// Module ID: 12429
-// Function ID: 12430
+// Module ID: 12546
+// Function ID: 12547
 // Name: UserProfileEmbedFrameFetches
-// Dependencies: [5, 8522, 12430, 12427, 8521, 2]
+// Dependencies: [5, 8522, 12547, 12544, 8521, 2]
 
-// Module 12429 (UserProfileEmbedFrameFetches)
-import getUserProfileEmbedProfileFrame from "getUserProfileEmbedProfileFrame" /* 12427 */;
+// Module 12546 (UserProfileEmbedFrameFetches)
+import getUserProfileEmbedProfileFrame from "getUserProfileEmbedProfileFrame" /* 12544 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8522 */;
 import size from "module_2" /* 2 */;

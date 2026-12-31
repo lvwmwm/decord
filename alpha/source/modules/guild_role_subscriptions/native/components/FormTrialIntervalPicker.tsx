@@ -1,10 +1,10 @@
-// Module ID: 21377
-// Function ID: 21378
+// Module ID: 21384
+// Function ID: 21385
 // Name: FormTrialIntervalPicker
-// Dependencies: [19, 21, 7023, 1114, 17933, 5835, 9373, 2128, 2]
+// Dependencies: [19, 21, 7023, 1114, 17954, 5835, 9373, 2128, 2]
 // Exports: default
 
-// Module 21377 (FormTrialIntervalPicker)
+// Module 21384 (FormTrialIntervalPicker)
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
@@ -70,7 +70,7 @@ export default function FormTrialIntervalPicker(interval) {
     const intl3 = tmp2(1114).intl;
     stringResult = intl3.string(tmp2(1114).t.WZG1BU);
   } else {
-    const tmp2Result = tmp2(17933);
+    const tmp2Result = tmp2(17954);
     stringResult = tmp2Result.formatPlanIntervalDuration(interval);
   }
   return tmp(TableRow, obj);

@@ -1,10 +1,10 @@
-// Module ID: 14505
-// Function ID: 14506
+// Module ID: 14586
+// Function ID: 14587
 // Name: badgeDetailsCtas
 // Dependencies: [1071, 1073, 5544, 1510, 8980, 1114, 6110, 8441, 8521, 7862, 9927, 6277, 9922, 10676, 2]
 // Exports: getBadgeDetailsCta
 
-// Module 14505 (badgeDetailsCtas)
+// Module 14586 (badgeDetailsCtas)
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl2 from "intl" /* 1114 */;

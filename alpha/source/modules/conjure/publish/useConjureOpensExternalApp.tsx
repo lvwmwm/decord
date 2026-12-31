@@ -1,10 +1,10 @@
-// Module ID: 14405
-// Function ID: 14406
+// Module ID: 14488
+// Function ID: 14489
 // Name: useConjureOpensExternalApp
 // Dependencies: [8005, 504, 2]
 // Exports: default
 
-// Module 14405 (useConjureOpensExternalApp)
+// Module 14488 (useConjureOpensExternalApp)
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
 import size from "module_2" /* 2 */;
 

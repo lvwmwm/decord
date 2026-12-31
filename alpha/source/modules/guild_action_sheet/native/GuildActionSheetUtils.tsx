@@ -1,10 +1,10 @@
-// Module ID: 16027
-// Function ID: 16028
+// Module ID: 16054
+// Function ID: 16055
 // Name: GuildActionSheetUtils
 // Dependencies: [5330, 1071, 504, 2]
 // Exports: useGuildActionSheetPermissions
 
-// Module 16027 (GuildActionSheetUtils)
+// Module 16054 (GuildActionSheetUtils)
 import Constants from "Constants" /* 1071 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import size from "module_2" /* 2 */;

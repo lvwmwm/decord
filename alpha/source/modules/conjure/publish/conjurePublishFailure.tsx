@@ -1,13 +1,13 @@
-// Module ID: 11058
-// Function ID: 11059
+// Module ID: 11060
+// Function ID: 11061
 // Name: conjurePublishFailure
-// Dependencies: [1114, 4499, 11059, 2]
+// Dependencies: [1114, 4499, 11061, 2]
 // Exports: showConjurePublishFailure
 
-// Module 11058 (conjurePublishFailure)
+// Module 11060 (conjurePublishFailure)
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjurePublishBlockedReason from "conjurePublishBlockedReason" /* 11059 */;
+import conjurePublishBlockedReason from "conjurePublishBlockedReason" /* 11061 */;
 import size from "module_2" /* 2 */;
 
 class ConjurePublishWorkerError extends Error {

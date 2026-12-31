@@ -1,26 +1,26 @@
-// Module ID: 18494
-// Function ID: 18495
+// Module ID: 18513
+// Function ID: 18514
 // Name: BuildOverrideActiveSetting
-// Dependencies: [19, 12367, 21, 18308, 504, 12865, 14519, 5925, 18492, 1114, 2472, 5940, 8273, 10947, 12411, 12944, 2]
+// Dependencies: [19, 12484, 21, 18329, 504, 12977, 14600, 5925, 18511, 1114, 2472, 5940, 8273, 10947, 12528, 13055, 2]
 
-// Module 18494 (BuildOverrideActiveSetting)
+// Module 18513 (BuildOverrideActiveSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef2472 from "module_2472" /* 2472 */;
 import SettingsIcon from "SettingsIcon" /* 10947 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12865 */;
-import RefreshIcon from "RefreshIcon" /* 12944 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14519 */;
-import openBuildOverridesSettings from "openBuildOverridesSettings" /* 18308 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12977 */;
+import RefreshIcon from "RefreshIcon" /* 13055 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14600 */;
+import openBuildOverridesSettings from "openBuildOverridesSettings" /* 18329 */;
 import react from "react" /* 19 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 12367 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 12484 */;
 import Fragment from "Fragment" /* 21 */;
-import SettingBuilders from "SettingBuilders" /* 12411 */;
+import SettingBuilders from "SettingBuilders" /* 12528 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
-const f118670 = () => {
+const f118788 = () => {
   const overrides = currentBuildOverride.getCurrentBuildOverride().overrides;
   let tmp;
   if (overrides != null) {
@@ -45,14 +45,14 @@ let obj = {
     let intl2;
     const items = [BuildOverrideStore];
     const obj = get_initialized;
-    const stateFromStores = obj.useStateFromStores(items, f118670);
+    const stateFromStores = obj.useStateFromStores(items, f118788);
     const obj2 = useIsStaffOrDeveloperSettingPredicate;
     const staffOrDeveloperSettingPredicate = obj2.useStaffOrDeveloperSettingPredicate();
     let tmp6Result;
     if (null != stateFromStores) {
       const Stack = tmp(5925).Stack;
       const obj3 = { label: "" + intl.string(_modDef2472.d11XdP) + " ", value: stateFromStores.id };
-      const DevToolsContentSubLabel = tmp(18492).DevToolsContentSubLabel;
+      const DevToolsContentSubLabel = tmp(18511).DevToolsContentSubLabel;
       intl = tmp(1114).intl;
       const _HermesInternal = HermesInternal;
       const items1 = [React3(DevToolsContentSubLabel, obj3), ];
@@ -79,7 +79,7 @@ let obj = {
     let currentBuildOverride;
     const items = [BuildOverrideStore];
     const obj = get_initialized;
-    return null != obj.useStateFromStores(items, f118670);
+    return null != obj.useStateFromStores(items, f118788);
   }
 };
 const createStaticResult = SettingBuilders.createStatic(obj);

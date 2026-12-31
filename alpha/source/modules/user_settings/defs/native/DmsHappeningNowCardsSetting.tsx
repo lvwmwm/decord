@@ -1,13 +1,13 @@
-// Module ID: 18032
-// Function ID: 18033
+// Module ID: 18053
+// Function ID: 18054
 // Name: DmsHappeningNowCardsSetting
-// Dependencies: [8658, 12411, 1114, 5226, 2]
+// Dependencies: [8658, 12528, 1114, 5226, 2]
 
-// Module 18032 (DmsHappeningNowCardsSetting)
+// Module 18053 (DmsHappeningNowCardsSetting)
 import intl2 from "intl" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import SettingsConstants from "SettingsConstants" /* 8658 */;
-import SettingBuilders from "SettingBuilders" /* 12411 */;
+import SettingBuilders from "SettingBuilders" /* 12528 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

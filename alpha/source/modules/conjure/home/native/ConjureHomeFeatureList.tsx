@@ -1,9 +1,9 @@
-// Module ID: 19921
-// Function ID: 19922
+// Module ID: 19934
+// Function ID: 19935
 // Name: ConjureHomeFeatureList
-// Dependencies: [19, 17, 21, 5398, 575, 7851, 5953, 9646, 5926, 8975, 12705, 1114, 4499, 5917, 6144, 11354, 671, 19922, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 7851, 5953, 9646, 5926, 8975, 12819, 1114, 4499, 5917, 6144, 11383, 671, 19935, 2]
 
-// Module 19921 (ConjureHomeFeatureList)
+// Module 19934 (ConjureHomeFeatureList)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import intl3 from "intl" /* 1114 */;
@@ -11,8 +11,8 @@ import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import CircleCheckIcon2 from "CircleCheckIcon" /* 7851 */;
-import ShieldIcon2 from "ShieldIcon" /* 11354 */;
-import RobotIcon2 from "RobotIcon" /* 12705 */;
+import ShieldIcon2 from "ShieldIcon" /* 11383 */;
+import RobotIcon2 from "RobotIcon" /* 12819 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -120,7 +120,7 @@ rect1 = { position: "absolute", top: nativeDefault.space.PX_6, right: nativeDefa
 size11 = { width: nativeDefault.space.PX_12, height: nativeDefault.space.PX_12, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG };
 ({ borderWidth: 2, borderColor: nativeDefault.colors.STATUS_ONLINE, backgroundColor: nativeDefault.colors.BACKGROUND_BRAND });
 size12 = { width: 36, height: nativeDefault.space.PX_4 };
-rect2 = { top: "isArray", bottom: nativeDefault.space.PX_6, left: nativeDefault.space.PX_6 };
+rect2 = { top: "DARK", bottom: nativeDefault.space.PX_6, left: nativeDefault.space.PX_6 };
 size13 = { width: 20, height: nativeDefault.space.PX_4, backgroundColor: nativeDefault.colors.TEXT_OVERLAY_LIGHT };
 ({ flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, padding: nativeDefault.space.PX_6, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_FEEDBACK_CRITICAL, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_CRITICAL });
 ({ flex: 1, gap: nativeDefault.space.PX_6 });

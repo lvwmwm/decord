@@ -1,14 +1,14 @@
-// Module ID: 11640
-// Function ID: 11641
+// Module ID: 11805
+// Function ID: 11806
 // Name: FoodIcon
-// Dependencies: [19, 21, 575, 6121, 11641, 2]
+// Dependencies: [19, 21, 575, 6121, 11806, 2]
 // Exports: FoodIcon
 
-// Module 11640 (FoodIcon)
+// Module 11805 (FoodIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 11641 */;
+import AssetRegistry from "AssetRegistry" /* 11806 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

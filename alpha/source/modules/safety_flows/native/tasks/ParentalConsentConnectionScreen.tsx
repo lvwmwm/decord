@@ -1,10 +1,10 @@
-// Module ID: 21506
-// Function ID: 21507
+// Module ID: 21513
+// Function ID: 21514
 // Name: ParentalConsentConnectionScreen
-// Dependencies: [5, 32, 19, 17, 8516, 1392, 8517, 21, 5398, 575, 21498, 21497, 13175, 5935, 20888, 17522, 8515, 504, 15926, 21507, 21493, 6117, 1114, 3363, 5835, 17521, 2128, 21501, 12889, 5925, 21508, 14391, 21509, 5926, 2935, 15924, 2]
+// Dependencies: [5, 32, 19, 17, 8516, 1392, 8517, 21, 5398, 575, 21505, 21504, 13278, 5935, 20895, 17543, 8515, 504, 15953, 21514, 21500, 6117, 1114, 3363, 5835, 17542, 2128, 21508, 13001, 5925, 21515, 14474, 21516, 5926, 2935, 15951, 2]
 // Exports: default
 
-// Module 21506 (ParentalConsentConnectionScreen)
+// Module 21513 (ParentalConsentConnectionScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
@@ -12,7 +12,7 @@ import asyncRequire from "asyncRequire" /* 2128 */;
 import _modDef3363 from "module_3363" /* 3363 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import FamilyCenterConstants from "FamilyCenterConstants" /* 8517 */;
-import shareGuardianConnectLink from "shareGuardianConnectLink" /* 15926 */;
+import shareGuardianConnectLink from "shareGuardianConnectLink" /* 15953 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -242,7 +242,7 @@ export default function ParentalConsentConnectionScreen() {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     const obj = { linkCode: str2, expiresAt: parsed, onRefresh: getLinkCode, title: intl.string(_modDef3363.dMMSA0), body: intl2.format(_modDef3363["6GaRTu"], obj2) };
     ActionSheetActionCreatorsDefault;
-    const tmp2 = asyncRequire(17521, dependencyMap.paths);
+    const tmp2 = asyncRequire(17542, dependencyMap.paths);
     intl = intl5.intl;
     intl2 = intl5.intl;
     obj2 = { link };

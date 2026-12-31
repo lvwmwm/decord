@@ -1,11 +1,11 @@
-// Module ID: 11562
-// Function ID: 11563
+// Module ID: 11729
+// Function ID: 11730
 // Name: TopEmojisUtils
-// Dependencies: [1392, 6284, 6286, 11563, 2]
+// Dependencies: [1392, 6284, 6286, 11730, 2]
 // Exports: maybeFetchTopEmojisByGuild
 
-// Module 11562 (TopEmojisUtils)
-import TopEmojisActionCreators from "TopEmojisActionCreators" /* 11563 */;
+// Module 11729 (TopEmojisUtils)
+import TopEmojisActionCreators from "TopEmojisActionCreators" /* 11730 */;
 import UserStore from "UserStore" /* 1392 */;
 import EmojiStore from "EmojiStore" /* 6284 */;
 import TopEmojiStore from "TopEmojiStore" /* 6286 */;

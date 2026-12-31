@@ -1,17 +1,17 @@
-// Module ID: 11439
-// Function ID: 11440
+// Module ID: 11633
+// Function ID: 11634
 // Name: usePreviewableMedia
-// Dependencies: [19, 17, 1071, 21, 5398, 5917, 575, 8276, 9650, 11440, 6019, 11208, 6794, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 5917, 575, 8276, 9650, 11634, 6019, 11210, 6794, 2]
 // Exports: usePreviewableMedia
 
-// Module 11439 (usePreviewableMedia)
+// Module 11633 (usePreviewableMedia)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5917 */;
 import MediaFormatTesters from "MediaFormatTesters" /* 6019 */;
 import isForwardMessageDefault from "isForwardMessage" /* 6794 */;
 import inlineStyles from "inlineStyles" /* 8276 */;
 import CirclePlayIcon from "CirclePlayIcon" /* 9650 */;
-import WaveformIcon from "WaveformIcon" /* 11440 */;
+import WaveformIcon from "WaveformIcon" /* 11634 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
@@ -122,7 +122,7 @@ function getBasePreviewableMedia(arg0) {
               obj5.type = tmp13.FILE;
               obj5.media = tmp6;
               let obj6 = { size: "lg", color: nativeDefault.colors.ICON_SUBTLE };
-              let FileIcon = tmp8(11208).FileIcon;
+              let FileIcon = tmp8(11210).FileIcon;
               obj5.icon = metroImportDefault(FileIcon, obj6);
               let str4 = null;
               if (isForward) {

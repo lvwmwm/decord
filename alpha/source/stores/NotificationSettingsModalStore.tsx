@@ -1,9 +1,9 @@
-// Module ID: 20938
-// Function ID: 20939
+// Module ID: 20945
+// Function ID: 20946
 // Name: NotificationSettingsModalStore
 // Dependencies: [5253, 7779, 5329, 5767, 5262, 6266, 1071, 504, 7780, 572, 2]
 
-// Module 20938 (NotificationSettingsModalStore)
+// Module 20945 (NotificationSettingsModalStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;

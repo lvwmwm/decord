@@ -1,10 +1,10 @@
-// Module ID: 13968
-// Function ID: 13969
+// Module ID: 14057
+// Function ID: 14058
 // Name: usePendingGameProfileReturn
 // Dependencies: [32, 19, 2149, 9605, 1071, 504, 9603, 9608, 2]
 // Exports: default
 
-// Module 13968 (usePendingGameProfileReturn)
+// Module 14057 (usePendingGameProfileReturn)
 import Constants from "Constants" /* 1071 */;
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9603 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9608 */;

@@ -1,10 +1,10 @@
-// Module ID: 14034
-// Function ID: 14035
+// Module ID: 14123
+// Function ID: 14124
 // Name: guildTheme
 // Dependencies: [2]
 // Exports: useShouldShowGuildThemeRollback
 
-// Module 14034 (guildTheme)
+// Module 14123 (guildTheme)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/utils/guildTheme.tsx");

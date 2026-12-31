@@ -1,14 +1,14 @@
-// Module ID: 12818
-// Function ID: 12819
+// Module ID: 12930
+// Function ID: 12931
 // Name: UserActivitySpotify
-// Dependencies: [5, 19, 17, 7953, 21, 1382, 1289, 6114, 11264, 5940, 8888, 1114, 1189, 2]
+// Dependencies: [5, 19, 17, 7953, 21, 1382, 1289, 6114, 11266, 5940, 8888, 1114, 1189, 2]
 // Exports: SpotifyPlayButton
 
-// Module 12818 (UserActivitySpotify)
+// Module 12930 (UserActivitySpotify)
 import native from "native" /* 1189 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import react_nativeAll from "react-native" /* 1382 */;
-import SpotifyUtils from "SpotifyUtils" /* 11264 */;
+import SpotifyUtils from "SpotifyUtils" /* 11266 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

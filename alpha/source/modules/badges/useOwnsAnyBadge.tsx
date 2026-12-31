@@ -1,10 +1,10 @@
-// Module ID: 20194
-// Function ID: 20195
+// Module ID: 20206
+// Function ID: 20207
 // Name: useOwnsAnyBadge
 // Dependencies: [1392, 9095, 504, 8998, 9080, 2]
 // Exports: default
 
-// Module 20194 (useOwnsAnyBadge)
+// Module 20206 (useOwnsAnyBadge)
 import useDisplayProfileDefault from "useDisplayProfile" /* 8998 */;
 import useBadgesDefault from "useBadges" /* 9080 */;
 import UserStore from "UserStore" /* 1392 */;

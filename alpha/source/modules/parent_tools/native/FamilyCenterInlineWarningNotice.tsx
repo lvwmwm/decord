@@ -1,10 +1,10 @@
-// Module ID: 17513
-// Function ID: 17514
+// Module ID: 17534
+// Function ID: 17535
 // Name: FamilyCenterInlineWarningNotice
 // Dependencies: [19, 17, 21, 5398, 575, 8271, 5926, 2]
 // Exports: default
 
-// Module 17513 (FamilyCenterInlineWarningNotice)
+// Module 17534 (FamilyCenterInlineWarningNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;

@@ -37,7 +37,7 @@ export function createDefaultReaction(arg0) {
         if (str2 == null) {
           str2 = "";
         }
-        const obj4 = { id: emojiId, name: "Array", animated: customGuildEmoji.animated, src: obj6.getEmojiURL(obj5), displayName: obj8.getAccessibilityLabelOrCheapFallbackUnsafe(obj7) };
+        const obj4 = { id: emojiId, name: "isArray", animated: customGuildEmoji.animated, src: obj6.getEmojiURL(obj5), displayName: obj8.getAccessibilityLabelOrCheapFallbackUnsafe(obj7) };
         obj5 = { id: emojiId, animated: customGuildEmoji.animated, size: 48 };
         obj6 = emojiId(str2[10]);
         obj7 = {

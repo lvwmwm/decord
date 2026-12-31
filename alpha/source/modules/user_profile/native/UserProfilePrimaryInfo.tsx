@@ -1,10 +1,10 @@
-// Module ID: 15378
-// Function ID: 15379
+// Module ID: 15404
+// Function ID: 15405
 // Name: UserProfilePrimaryInfo
-// Dependencies: [32, 19, 17, 9095, 1392, 8979, 7888, 1071, 8616, 9097, 21, 575, 5398, 1383, 15379, 10668, 10669, 9496, 7032, 13518, 5926, 15380, 5544, 15383, 1114, 15385, 8980, 6122, 14485, 8441, 6117, 9080, 9935, 10037, 6275, 9031, 504, 14445, 9093, 14506, 14482, 14487, 15386, 9014, 14338, 8903, 9577, 5599, 2]
+// Dependencies: [32, 19, 17, 9095, 1392, 8979, 7888, 1071, 8616, 9097, 21, 575, 5398, 1383, 15405, 10668, 10669, 9496, 7032, 11372, 5926, 15406, 5544, 15409, 1114, 15411, 8980, 6122, 14566, 8441, 6117, 9080, 9935, 10037, 6275, 9031, 504, 14527, 9093, 14587, 14563, 14568, 15412, 9014, 14421, 8903, 9577, 5599, 2]
 // Exports: default
 
-// Module 15378 (UserProfilePrimaryInfo)
+// Module 15404 (UserProfilePrimaryInfo)
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1071 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
@@ -25,9 +25,9 @@ import captureAdUserAction2 from "captureAdUserAction" /* 9935 */;
 import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10037 */;
 import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10668 */;
 import types from "types" /* 10669 */;
-import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14482 */;
-import BadgeUtils from "BadgeUtils" /* 14487 */;
-import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14506 */;
+import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14563 */;
+import BadgeUtils from "BadgeUtils" /* 14568 */;
+import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14587 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

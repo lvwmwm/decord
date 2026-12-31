@@ -1,7 +1,7 @@
 // Module ID: 10452
 // Function ID: 10453
 // Name: UserSettingsPremium
-// Dependencies: [32, 19, 17, 1392, 2187, 2188, 8570, 2127, 6205, 1071, 1394, 21, 1383, 10453, 8804, 5398, 10454, 1637, 7530, 7835, 7862, 5935, 1259, 504, 1509, 5265, 10455, 10457, 10459, 8573, 10330, 6219, 6218, 10510, 8808, 7527, 7531, 2183, 5214, 10511, 10551, 10557, 10558, 10326, 14600, 10488, 2]
+// Dependencies: [32, 19, 17, 1392, 2187, 2188, 8570, 2127, 6205, 1071, 1394, 21, 1383, 10453, 8804, 5398, 10454, 1637, 7530, 7835, 7862, 5935, 1259, 504, 1509, 5265, 10455, 10457, 10459, 8573, 10330, 6219, 6218, 10510, 8808, 7527, 7531, 2183, 5214, 10511, 10551, 10557, 10558, 10326, 14681, 10488, 2]
 // Exports: default
 
 // Module 10452 (UserSettingsPremium)
@@ -49,7 +49,7 @@ const PremiumSubscriptionDetailsDefault = tmp3(10511);
 const PremiumBillingInfoDefault = tmp3(10551);
 const PremiumAccountCreditDefault = tmp3(10557);
 const PremiumNitroHomeDefault = tmp3(10558);
-const PremiumMarketingPageDefault = tmp3(14600);
+const PremiumMarketingPageDefault = tmp3(14681);
 ({ ActivityIndicator: hasOwnProperty, View: metroRequire, ScrollView: metroImportDefault } = react_native);
 ({ AnalyticEvents: closure_14, AppStates: closure_15, UserSettingsSections: closure_16, USER_SETTINGS_CONTAINER_HORIZONTAL_PADDING } = Constants);
 ({ PremiumTypes: closure_17, PREMIUM_SUBSCRIPTION_APPLICATION: closure_18 } = PremiumConstants);
@@ -79,7 +79,7 @@ export default function UserSettingsPremium(applicationId) {
   let tmp14;
   let tmp34Result;
   let tmp34Result5;
-  const f101387 = () => {
+  const f101424 = () => {
     const items = [premiumTrialOffer.getPremiumTypeSubscription(), premiumTrialOffer.hasFetchedSubscriptions()];
     return items;
   };
@@ -148,8 +148,8 @@ export default function UserSettingsPremium(applicationId) {
   });
   const items3 = [premiumTrialOffer];
   const tmp6Result = applicationId(504);
-  [tmp13, tmp14] = tmp6Result.useStateFromStoresArray(items3, f101387);
-  _slicedToArray(tmp6Result.useStateFromStoresArray(items3, f101387), 2);
+  [tmp13, tmp14] = tmp6Result.useStateFromStoresArray(items3, f101424);
+  _slicedToArray(tmp6Result.useStateFromStoresArray(items3, f101424), 2);
   const tmp6Result13 = applicationId(1509);
   state = tmp6Result13.useNavigation();
   const items4 = [state2];

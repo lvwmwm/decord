@@ -1,10 +1,10 @@
-// Module ID: 11072
-// Function ID: 11073
+// Module ID: 11074
+// Function ID: 11075
 // Name: useConjureProjectSettingsForm
-// Dependencies: [5, 19, 17, 5305, 1071, 21, 5398, 575, 11073, 11148, 11149, 11154, 504, 1114, 4499, 5835, 11160, 2128, 11160, 11161, 5926, 11164, 11166, 7114, 7880, 7023, 11173, 7022, 5553, 11175, 11180, 11183, 2]
+// Dependencies: [5, 19, 17, 5305, 1071, 21, 5398, 575, 11075, 11150, 11151, 11156, 504, 1114, 4499, 5835, 11162, 2128, 11162, 11163, 5926, 11166, 11168, 7114, 7880, 7023, 11175, 7022, 5553, 11177, 11182, 11185, 2]
 // Exports: default
 
-// Module 11072 (useConjureProjectSettingsForm)
+// Module 11074 (useConjureProjectSettingsForm)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,8 +13,8 @@ import asyncRequire from "asyncRequire" /* 2128 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import captureConjureAppCoverDefault from "captureConjureAppCover" /* 11149 */;
-import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 11160 */;
+import captureConjureAppCoverDefault from "captureConjureAppCover" /* 11151 */;
+import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 11162 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
@@ -196,7 +196,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
         return handleSharingModeChange(arg0);
       }
     };
-    const tmp2 = asyncRequire(11160, dependencyMap.paths);
+    const tmp2 = asyncRequire(11162, dependencyMap.paths);
     openLazy(tmp2, ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, obj, "stack");
   }, items4);
   const items5 = [ensureAppInGuild, arg1, handleRoleSelectionChange, selectedRoleIds];

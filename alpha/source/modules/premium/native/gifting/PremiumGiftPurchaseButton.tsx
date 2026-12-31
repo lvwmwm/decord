@@ -1,10 +1,10 @@
-// Module ID: 14459
-// Function ID: 14460
+// Module ID: 14541
+// Function ID: 14542
 // Name: PremiumGiftPurchaseButton
-// Dependencies: [19, 17, 9095, 9829, 1071, 21, 5398, 575, 7519, 1509, 10679, 10461, 504, 9833, 10706, 8980, 10491, 10677, 12388, 1114, 10707, 10709, 2999, 10248, 10711, 10702, 7862, 5926, 5940, 5992, 2]
+// Dependencies: [19, 17, 9095, 9829, 1071, 21, 5398, 575, 7519, 1509, 10679, 10461, 504, 9833, 10706, 8980, 10491, 10677, 12505, 1114, 10707, 10709, 2999, 10248, 10711, 10702, 7862, 5926, 5940, 5992, 2]
 // Exports: default
 
-// Module 14459 (PremiumGiftPurchaseButton)
+// Module 14541 (PremiumGiftPurchaseButton)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ChatInputUtils from "ChatInputUtils" /* 5992 */;
@@ -125,7 +125,7 @@ export default function PremiumGiftPurchaseButton(defaultSelection) {
       setSelectedGiftingPromotionReward(claimableRewards[0]);
     }
   }, items2);
-  const tmp4Result4 = tmp4(12388);
+  const tmp4Result4 = tmp4(12505);
   const product = tmp4Result4.useFetchCollectiblesProduct(selectedGiftingPromotionReward).product;
   const tmp14 = null != product && product.items.length > 0;
   const intl = tmp4(1114).intl;

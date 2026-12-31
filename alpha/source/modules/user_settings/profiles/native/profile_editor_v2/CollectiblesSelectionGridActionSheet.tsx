@@ -1,7 +1,7 @@
 // Module ID: 8908
 // Function ID: 8909
 // Name: CollectiblesSelectionGridActionSheet
-// Dependencies: [32, 19, 8538, 1073, 21, 8909, 7835, 8910, 504, 8521, 5835, 8914, 5909, 8918, 5431, 15432, 15433, 2]
+// Dependencies: [32, 19, 8538, 1073, 21, 8909, 7835, 8910, 504, 8521, 5835, 8914, 5909, 8918, 5431, 15458, 15459, 2]
 // Exports: CollectiblesSelectionGridActionSheet
 
 // Module 8908 (CollectiblesSelectionGridActionSheet)

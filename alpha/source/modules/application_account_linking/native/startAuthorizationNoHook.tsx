@@ -1,10 +1,10 @@
-// Module ID: 12832
-// Function ID: 12833
+// Module ID: 12944
+// Function ID: 12945
 // Name: startAuthorizationNoHook
 // Dependencies: [5, 1071, 7840, 6114, 1259, 2]
 // Exports: startAuthorizationNoHook
 
-// Module 12832 (startAuthorizationNoHook)
+// Module 12944 (startAuthorizationNoHook)
 import Constants from "Constants" /* 1071 */;
 import LinkingDefault from "Linking" /* 6114 */;
 import useAuthorizationApp from "useAuthorizationApp" /* 7840 */;

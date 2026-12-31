@@ -1,9 +1,9 @@
-// Module ID: 19254
-// Function ID: 19255
+// Module ID: 19273
+// Function ID: 19274
 // Name: YouBar
-// Dependencies: [5, 19, 17, 5422, 19255, 5768, 1392, 12207, 1071, 5245, 21, 5398, 575, 12212, 12165, 12159, 12253, 12204, 12208, 12209, 1662, 5937, 9185, 9196, 9923, 19256, 17342, 504, 10852, 19265, 5544, 5837, 1258, 12, 19197, 7862, 19266, 2128, 5543, 12807, 9204, 5234, 1114, 8441, 12168, 7190, 1715, 1189, 19280, 19281, 19282, 19287, 19289, 19291, 13956, 5431, 19292, 19293, 2]
+// Dependencies: [5, 19, 17, 5422, 19274, 5768, 1392, 12327, 1071, 5245, 21, 5398, 575, 12332, 12279, 12273, 12372, 12324, 12328, 12329, 1662, 5937, 9185, 9196, 9923, 19275, 17363, 504, 10852, 19284, 5544, 5837, 1258, 12, 19216, 7862, 19285, 2128, 5543, 12919, 9204, 5234, 1114, 8441, 12282, 7190, 1715, 1189, 19299, 19300, 19301, 19306, 19308, 19310, 14045, 5431, 19311, 19312, 2]
 
-// Module 19254 (YouBar)
+// Module 19273 (YouBar)
 import _mod12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -18,18 +18,18 @@ import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import openUserSettings from "openUserSettings" /* 8441 */;
 import transitionToGuild from "transitionToGuild" /* 9204 */;
-import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12807 */;
-import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19197 */;
-import SurveyInviteStore from "SurveyInviteStore" /* 19255 */;
-import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 19292 */;
-import ConnectionBannerDefault from "ConnectionBanner" /* 19293 */;
+import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12919 */;
+import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19216 */;
+import SurveyInviteStore from "SurveyInviteStore" /* 19274 */;
+import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 19311 */;
+import ConnectionBannerDefault from "ConnectionBanner" /* 19312 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5422 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import UserStore from "UserStore" /* 1392 */;
-import YouBarConstants from "YouBarConstants" /* 12207 */;
+import YouBarConstants from "YouBarConstants" /* 12327 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

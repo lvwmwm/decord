@@ -1,10 +1,10 @@
-// Module ID: 19452
-// Function ID: 19453
+// Module ID: 19471
+// Function ID: 19472
 // Name: ItemDetailsActionSheet
-// Dependencies: [19, 17, 5250, 5262, 9175, 21, 5398, 575, 504, 6023, 7053, 6874, 1189, 9186, 7877, 12046, 19453, 7114, 7023, 2]
+// Dependencies: [19, 17, 5250, 5262, 9175, 21, 5398, 575, 504, 6023, 7053, 6874, 1189, 9186, 7877, 12163, 19472, 7114, 7023, 2]
 // Exports: default
 
-// Module 19452 (ItemDetailsActionSheet)
+// Module 19471 (ItemDetailsActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -31,8 +31,8 @@ const TableRow2 = tmp(7023);
 const TableRowGroup2 = tmp(7114);
 const ActionSheet2 = tmp(7877);
 const ICYMIUtils = tmp(9186);
-const ActionSheetIconHeader2 = tmp(12046);
-const ICYMIContentSettingControl = tmp(19453);
+const ActionSheetIconHeader2 = tmp(12163);
+const ICYMIContentSettingControl = tmp(19472);
 const View = react_native.View;
 ({ jsx: metroImportDefault, Fragment: metroImportAll, jsxs: c9 } = Fragment);
 let obj = { divider: obj2 };

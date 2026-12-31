@@ -1,12 +1,12 @@
-// Module ID: 20051
-// Function ID: 20052
+// Module ID: 20063
+// Function ID: 20064
 // Name: MemberRowPlaceholder
-// Dependencies: [19, 21, 5398, 20045, 2]
+// Dependencies: [19, 21, 5398, 20057, 2]
 // Exports: default
 
-// Module 20051 (MemberRowPlaceholder)
+// Module 20063 (MemberRowPlaceholder)
 import Fragment from "Fragment" /* 21 */;
-import FormRowPlaceholderDefault from "FormRowPlaceholder" /* 20045 */;
+import FormRowPlaceholderDefault from "FormRowPlaceholder" /* 20057 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

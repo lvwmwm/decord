@@ -1,10 +1,10 @@
-// Module ID: 20260
-// Function ID: 20261
+// Module ID: 20272
+// Function ID: 20273
 // Name: ChannelSettingsChangeDefaultForumLayout
-// Dependencies: [32, 19, 17, 5250, 21, 5398, 575, 8444, 7112, 1114, 5259, 7115, 20217, 7629, 5926, 7114, 6122, 20261, 20262, 504, 2]
+// Dependencies: [32, 19, 17, 5250, 21, 5398, 575, 8444, 7112, 1114, 5259, 7115, 20229, 7629, 5926, 7114, 6122, 20273, 20274, 504, 2]
 // Exports: default
 
-// Module 20260 (ChannelSettingsChangeDefaultForumLayout)
+// Module 20272 (ChannelSettingsChangeDefaultForumLayout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6122 */;
@@ -60,7 +60,7 @@ class ChannelSettingsChangeDefaultForumLayout {
     if (tmp3 == null) {
       LIST = tmp7(5259).ForumLayout.LIST;
     }
-    let obj3 = { icon: closure_7(channel(20217).GridSquareIcon, {}), label: intl2.string(channel(1114).t["U+rQfW"]), value: channel(5259).ForumLayout.GRID };
+    let obj3 = { icon: closure_7(channel(20229).GridSquareIcon, {}), label: intl2.string(channel(1114).t["U+rQfW"]), value: channel(5259).ForumLayout.GRID };
     const TableRadioRow = tmp7(7115).TableRadioRow;
     intl2 = tmp7(1114).intl;
     items1 = [closure_7(TableRadioRow, obj3), ];
@@ -81,9 +81,9 @@ class ChannelSettingsChangeDefaultForumLayout {
     const tmp11 = FastImageDefault;
     const tmp9 = closure_7;
     if (tmp3 === channel(5259).ForumLayout.GRID) {
-      tmp10Result = tmp10(20261);
+      tmp10Result = tmp10(20273);
     } else {
-      tmp10Result = tmp10(20262);
+      tmp10Result = tmp10(20274);
     }
     items2[3] = tmp9(tmp11, obj7);
     return closure_8(tmp6, obj);

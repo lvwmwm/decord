@@ -1,18 +1,18 @@
-// Module ID: 11070
-// Function ID: 11071
+// Module ID: 11072
+// Function ID: 11073
 // Name: ConjureSettingsSheet
-// Dependencies: [5, 32, 19, 17, 8052, 8062, 5552, 21, 4499, 5398, 575, 5835, 9066, 504, 11071, 11072, 11186, 11282, 11284, 11285, 11287, 11043, 11288, 2128, 11288, 5940, 1114, 7877, 7818, 11191, 7878, 5926, 7791, 5925, 11314, 11319, 11327, 11329, 11330, 6868, 9481, 11291, 9482, 2]
+// Dependencies: [5, 32, 19, 17, 8052, 8062, 5552, 21, 4499, 5398, 575, 5835, 9066, 504, 11073, 11074, 11188, 11284, 11286, 11287, 11289, 11045, 11290, 2128, 11290, 5940, 1114, 7877, 7818, 11193, 7878, 5926, 7791, 5925, 11316, 11321, 11329, 11331, 11332, 6868, 9481, 11293, 9482, 2]
 // Exports: openConjureProjectSettings
 
-// Module 11070 (ConjureSettingsSheet)
+// Module 11072 (ConjureSettingsSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
-import askConjureToConnectAppDefault from "askConjureToConnectApp" /* 11285 */;
-import openConjureProject from "openConjureProject" /* 11287 */;
-import ConjureHistorySheet from "ConjureHistorySheet" /* 11288 */;
+import askConjureToConnectAppDefault from "askConjureToConnectApp" /* 11287 */;
+import openConjureProject from "openConjureProject" /* 11289 */;
+import ConjureHistorySheet from "ConjureHistorySheet" /* 11290 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -32,7 +32,7 @@ let c9;
 let closure_12;
 let map1;
 let tmp;
-const openConjureHomeScreenDefault = tmp(11043);
+const openConjureHomeScreenDefault = tmp(11045);
 function openLinkedAppSettings(projectId) {
   let obj3;
   obj = ActionSheetActionCreatorsDefault;
@@ -229,7 +229,7 @@ class ConjureSettingsSheet {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
       const obj2 = { projectId, initialTab: "database" };
-      const tmp3 = asyncRequire(11288, dependencyMap.paths);
+      const tmp3 = asyncRequire(11290, dependencyMap.paths);
       openLazy(tmp3, ConjureHistorySheet.CONJURE_HISTORY_SHEET_KEY, obj2);
     }, items8);
     const tmp30 = stateFromStores1(obj.useState(null), 2);

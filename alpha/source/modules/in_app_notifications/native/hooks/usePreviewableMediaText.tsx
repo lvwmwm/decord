@@ -1,12 +1,12 @@
-// Module ID: 11442
-// Function ID: 11443
+// Module ID: 11636
+// Function ID: 11637
 // Name: usePreviewableMediaText
-// Dependencies: [19, 11439, 1114, 2]
+// Dependencies: [19, 11633, 1114, 2]
 // Exports: usePreviewableMediaText
 
-// Module 11442 (usePreviewableMediaText)
+// Module 11636 (usePreviewableMediaText)
 import intl21 from "intl" /* 1114 */;
-import usePreviewableMedia from "usePreviewableMedia" /* 11439 */;
+import usePreviewableMedia from "usePreviewableMedia" /* 11633 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

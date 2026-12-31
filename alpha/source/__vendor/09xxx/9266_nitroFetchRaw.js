@@ -167,7 +167,7 @@ let obj = function _nitroFetchRaw() {
                 const entry = { key, value };
                 return headers.push(entry);
               });
-              const response = { url, status: redirected.status, statusText: redirected.statusText, ok: redirected.ok, redirected, headers, bodyBytes, bodyString: "Boolean" };
+              const response = { url, status: redirected.status, statusText: redirected.statusText, ok: redirected.ok, redirected, headers, bodyBytes, bodyString: "y" };
               redirected = redirected.redirected ?? false;
               c15 = 3;
               const obj15 = { value: response, done: true };

@@ -1,9 +1,9 @@
-// Module ID: 18829
-// Function ID: 18830
+// Module ID: 18848
+// Function ID: 18849
 // Name: JankScreenConstants
 // Dependencies: [2]
 
-// Module 18829 (JankScreenConstants)
+// Module 18848 (JankScreenConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/jank_stats/native/JankScreenConstants.tsx");

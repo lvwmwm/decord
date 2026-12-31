@@ -1,14 +1,14 @@
-// Module ID: 12280
-// Function ID: 12281
+// Module ID: 12399
+// Function ID: 12400
 // Name: SafetyBookletSpotIllustration
-// Dependencies: [19, 21, 12281, 12282, 12283, 7123, 6122, 2]
+// Dependencies: [19, 21, 12400, 12401, 12402, 7123, 6122, 2]
 
-// Module 12280 (SafetyBookletSpotIllustration)
+// Module 12399 (SafetyBookletSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7123 */;
-import _modDef12281 from "module_12281" /* 12281 */;
-import _modDef12282 from "module_12282" /* 12282 */;
-import _modDef12283 from "module_12283" /* 12283 */;
+import _modDef12400 from "module_12400" /* 12400 */;
+import _modDef12401 from "module_12401" /* 12401 */;
+import _modDef12402 from "module_12402" /* 12402 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class SafetyBookletSpotIllustration {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef12281 };
+let obj2 = { uri: _modDef12400 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef12282 };
+let obj3 = { uri: _modDef12401 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef12283 };
+obj[3] = { uri: _modDef12402 };
 SafetyBookletSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
-({ uri: _modDef12283 });
+({ uri: _modDef12402 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/SafetyBookletSpotIllustration.native.tsx");
 

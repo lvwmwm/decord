@@ -1,11 +1,11 @@
-// Module ID: 21196
-// Function ID: 21197
+// Module ID: 21203
+// Function ID: 21204
 // Name: sortGameOrganizationsByLinkability
-// Dependencies: [21195, 2]
+// Dependencies: [21202, 2]
 // Exports: default
 
-// Module 21196 (sortGameOrganizationsByLinkability)
-import getGameOrganizationNotLinkableReasonDefault from "getGameOrganizationNotLinkableReason" /* 21195 */;
+// Module 21203 (sortGameOrganizationsByLinkability)
+import getGameOrganizationNotLinkableReasonDefault from "getGameOrganizationNotLinkableReason" /* 21202 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organizations/sortGameOrganizationsByLinkability.tsx");

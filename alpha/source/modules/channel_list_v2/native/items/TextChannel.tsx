@@ -1,9 +1,9 @@
-// Module ID: 19055
-// Function ID: 19056
+// Module ID: 19074
+// Function ID: 19075
 // Name: TextChannel
-// Dependencies: [19, 17, 5249, 5303, 5250, 5330, 5577, 6266, 5963, 21, 5398, 575, 18941, 6966, 6921, 13888, 504, 6904, 8191, 19056, 5966, 1112, 10879, 18940, 11255, 14399, 19058, 11440, 6023, 9457, 5926, 19060, 19061, 6877, 13889, 9363, 5547, 8273, 7107, 1114, 14369, 2]
+// Dependencies: [19, 17, 5249, 5303, 5250, 5330, 5577, 6266, 5963, 21, 5398, 575, 18960, 6966, 6921, 13977, 1092, 504, 6904, 8191, 19075, 12314, 5966, 1112, 10879, 18959, 11257, 14482, 19077, 11634, 6023, 9457, 5926, 19079, 19080, 6877, 13978, 9363, 5547, 8273, 7107, 1114, 14452, 2]
 
-// Module 19055 (TextChannel)
+// Module 19074 (TextChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import RoutingSourcesDefault from "RoutingSources" /* 1112 */;
@@ -11,8 +11,8 @@ import transitionToChannel2 from "transitionToChannel" /* 5966 */;
 import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6904 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10879 */;
-import closeAndExitAppChannelDefault from "closeAndExitAppChannel" /* 14369 */;
-import preloadChannelAppFrame from "preloadChannelAppFrame" /* 19056 */;
+import closeAndExitAppChannelDefault from "closeAndExitAppChannel" /* 14452 */;
+import preloadChannelAppFrame from "preloadChannelAppFrame" /* 19075 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import GatedChannelStore from "GatedChannelStore" /* 5303 */;
@@ -30,7 +30,9 @@ const require = globalThis.__r;
 let closure_12;
 let closure_14;
 let map1;
+let tmp4;
 let unpackModuleId;
+const AppChannelTransition = tmp4(12314);
 const View = react_native.View;
 ({ CHANNEL_MARGIN_VERTICAL: unpackModuleId, CHANNEL_TITLE_LINE_HEIGHT: closure_12 } = RedesignChannelListConstants);
 ({ jsx: map1, jsxs: closure_14 } = Fragment);
@@ -59,8 +61,6 @@ const memoResult = react.memo(function TextChannel(channel) {
   let BookCheckIcon;
   let WaveformSlashIcon;
   let channelIcon;
-  let combined;
-  let combined1;
   let frameId;
   let hasUnread;
   let isSubscriptionGated;
@@ -68,6 +68,7 @@ const memoResult = react.memo(function TextChannel(channel) {
   let items10;
   let items12;
   let items13;
+  let items5;
   let items6;
   let items7;
   let mentionCount;
@@ -76,8 +77,6 @@ const memoResult = react.memo(function TextChannel(channel) {
   let num;
   let obj13;
   let obj15;
-  let obj18;
-  let obj20;
   let resolvedUnreadSetting;
   let runningLabel;
   let selected;
@@ -87,13 +86,15 @@ const memoResult = react.memo(function TextChannel(channel) {
   channel = channel.channel;
   ({ muted, selected, subtitle, isSuggestedSection } = channel);
   const isRulesChannel = channel.isRulesChannel;
-  const tmp = closure_15(muted, selected);
+  let tmp = closure_15(muted, selected);
   const id = channel.id;
   const guild_id = channel.guild_id;
-  const tmp2 = channel;
-  let tmp3 = id;
-  let obj = channel(id[16]);
-  const items = [ChannelStore, GatedChannelStore, PermissionStore, ReadStateStore, UserGuildSettingsStore, EmbeddedActivitiesStore];
+  let tmp2 = channel;
+  let tmp4 = channel.type === channel(id[16]).ChannelTypes.GUILD_APP;
+  let closure_4 = tmp4;
+  const ref = guild_id.useRef(null);
+  let obj = channel(id[17]);
+  const items = [ChannelStore, GatedChannelStore, PermissionStore, ReadStateStore, UserGuildSettingsStore, ref];
   const items1 = [channel, id];
   const stateFromStoresObject = obj.useStateFromStoresObject(items, () => {
     let isSubscriptionGated;
@@ -124,151 +125,154 @@ const memoResult = react.memo(function TextChannel(channel) {
     return obj2;
   }, items1);
   ({ hasUnread, mentionCount, isSubscriptionGated, needSubscriptionToAccess, resolvedUnreadSetting } = stateFromStoresObject);
-  const items2 = [id, guild_id];
+  const items2 = [id, guild_id, tmp4];
   const embeddedActivitiesCount = stateFromStoresObject.embeddedActivitiesCount;
   const callback = guild_id.useCallback(() => {
     const obj = ChannelActionCreatorsDefault;
     obj.preload(guild_id, id);
     const obj2 = preloadChannelAppFrame;
     const result = obj2.preloadChannelAppFrame(id);
+    const tmp2 = id;
+    const tmp6 = closure_4;
+    if (tmp6) {
+      const tmp4Result = AppChannelTransition;
+      const result1 = tmp4Result.measureAppChannelTransitionOrigin(tmp2, ref.current);
+    }
   }, items2);
-  const items3 = [id, isSuggestedSection];
+  const items3 = [id, tmp4, isSuggestedSection];
   const callback1 = guild_id.useCallback(() => {
-    let tmp4;
+    const tmp = closure_4;
+    if (tmp) {
+      const obj = AppChannelTransition;
+      const result = obj.measureAppChannelTransitionOrigin(id, ref.current);
+    }
+    let tmp9;
     const transitionToChannel = transitionToChannel2.transitionToChannel;
     transitionToChannel2;
-    const tmp3 = id;
+    const tmp8 = id;
     if (isSuggestedSection) {
-      tmp4 = { source: RoutingSourcesDefault.CHANNEL_LIST_SUGGESTED_SECTION };
-      const obj = { source: RoutingSourcesDefault.CHANNEL_LIST_SUGGESTED_SECTION };
+      tmp9 = { source: RoutingSourcesDefault.CHANNEL_LIST_SUGGESTED_SECTION };
+      const obj2 = { source: RoutingSourcesDefault.CHANNEL_LIST_SUGGESTED_SECTION };
     }
-    transitionToChannel(tmp3, tmp4);
+    transitionToChannel(tmp8, tmp9);
   }, items3);
   const items4 = [id];
   const callback2 = guild_id.useCallback(() => {
     const obj = openChannelLongPressActionSheet;
     const result = obj.openChannelLongPressActionSheet(id);
   }, items4);
-  const tmp2Result = tmp2(tmp3[23]);
-  const channelMode = tmp2Result.getChannelMode({ muted, selected, unread: tmp8, resolvedUnreadSetting, mentionCount, locked: false, channel });
-  const tmp2Result8 = tmp2(tmp3[24]);
+  const tmp2Result = tmp2(id[25]);
+  const channelMode = tmp2Result.getChannelMode({ muted, selected, unread: tmp10, resolvedUnreadSetting, mentionCount, locked: false, channel });
+  const tmp2Result8 = tmp2(id[26]);
   const isActivitiesInTextEnabled = tmp2Result8.useIsActivitiesInTextEnabled(id);
-  ({ frameId, runningLabel, userMuted } = isSuggestedSection(tmp3[25])(channel));
-  isSuggestedSection(tmp3[25])(channel);
+  ({ frameId, runningLabel, userMuted } = isSuggestedSection(id[27])(channel));
+  isSuggestedSection(id[27])(channel);
   if (userMuted) {
-    WaveformSlashIcon = tmp2(tmp3[26]).WaveformSlashIcon;
+    WaveformSlashIcon = tmp2(tmp3[28]).WaveformSlashIcon;
   } else {
     WaveformSlashIcon = null;
-    if (tmp13) {
-      WaveformSlashIcon = tmp2(tmp3[27]).WaveformIcon;
+    if (tmp15) {
+      WaveformSlashIcon = tmp2(tmp3[29]).WaveformIcon;
     }
   }
-  const tmp15 = null != runningLabel;
+  const tmp17 = null != runningLabel;
   if (isRulesChannel) {
-    channelIcon = tmp11(tmp3[12]);
+    channelIcon = tmp13(tmp3[12]);
     BookCheckIcon = tmp2(tmp3[13]).BookCheckIcon;
   } else {
-    const tmp2Result9 = tmp2(tmp3[14]);
+    const tmp2Result9 = tmp2(id[14]);
     channelIcon = tmp2Result9.getChannelIcon(channel, { isRulesChannel: false });
-    const tmp2Result10 = tmp2(tmp3[14]);
+    const tmp2Result10 = tmp2(id[14]);
     BookCheckIcon = tmp2Result10.getChannelIconComponent(channel, { isRulesChannel: false });
   }
-  const tmp2Result11 = tmp2(tmp3[15]);
+  const tmp2Result11 = tmp2(id[15]);
   let obj2 = { channel, unread: hasUnread, mentionCount, embeddedActivitiesCount: num, isSubscriptionGated, needSubscriptionToAccess };
   num = 0;
-  const BaseChannelIconResult = tmp2Result11.BaseChannelIcon({ mode: channelMode, source: channelIcon, IconComponent: BookCheckIcon, isChannelLive: tmp15 });
-  const tmp18 = isSuggestedSection(tmp3[28])(channel);
-  const tmp11Result3 = isSuggestedSection(tmp3[29]);
+  const BaseChannelIconResult = tmp2Result11.BaseChannelIcon({ mode: channelMode, source: channelIcon, IconComponent: BookCheckIcon, isChannelLive: tmp17 });
+  const tmp20 = isSuggestedSection(id[30])(channel);
+  const tmp13Result2 = isSuggestedSection(id[31]);
   if (isActivitiesInTextEnabled) {
     num = embeddedActivitiesCount;
   }
-  const tmp11Result1Result = tmp11Result3(obj2);
-  const obj3 = { experimental_useNativeText: true, lineClamp: 1, style: tmp.channelLabelText, children: tmp18 };
-  const Text = tmp2(tmp3[30]).Text;
-  const tmp2Result12 = tmp2(tmp3[15]);
+  const tmp13Result1Result = tmp13Result2(obj2);
+  const obj3 = { experimental_useNativeText: true, lineClamp: 1, style: tmp.channelLabelText, children: tmp20 };
+  const Text = tmp2(tmp3[32]).Text;
+  const tmp2Result12 = tmp2(id[15]);
   const merged = Object.assign(tmp2Result12.useChannelNameTextProps(channelMode));
-  const tmp23 = closure_13(Text, obj3);
-  const items5 = [tmp.row, ];
-  const obj4 = { style: items5, children: items6 };
-  const tmp26 = null != subtitle && tmp.rowWithSubtitle;
-  items5[1] = tmp26;
+  const tmp25 = closure_13(Text, obj3);
+  let tmp28;
+  if (tmp4) {
+    tmp28 = ref;
+  }
+  const obj4 = { ref: tmp28, collapsable: !tmp4 && undefined, style: items5, children: items6 };
+  items5 = [tmp.row, null != subtitle && tmp.rowWithSubtitle];
   items6 = [BaseChannelIconResult, , , ];
-  let tmp24Result = tmp23;
+  let tmp26Result = tmp25;
   if (null != subtitle) {
     const obj5 = { style: tmp.channelLabel, children: items7 };
-    items7 = [tmp23, ];
+    items7 = [tmp25, ];
     const obj6 = { experimental_useNativeText: true, lineClamp: 1, children: tmp2Result14.getChannelSubtitleData(subtitle).subtitle };
-    const Text2 = tmp2(tmp3[30]).Text;
-    const tmp2Result13 = tmp2(tmp3[15]);
+    const Text2 = tmp2(tmp3[32]).Text;
+    const tmp2Result13 = tmp2(id[15]);
     const merged1 = Object.assign(tmp2Result13.getChannelSubtitleTextProps(channelMode));
-    tmp2Result14 = tmp2(tmp3[31]);
+    tmp2Result14 = tmp2(id[33]);
     items7[1] = closure_13(Text2, obj6);
-    tmp24Result = tmp24(tmp25, obj5);
+    tmp26Result = tmp26(tmp27, obj5);
   }
-  items6[1] = tmp24Result;
-  let tmp21Result = null;
+  items6[1] = tmp26Result;
+  let tmp23Result = null;
   if (null != WaveformSlashIcon) {
-    const colors = tmp11(tmp3[11]).colors;
+    const colors = tmp13(tmp3[11]).colors;
     const obj7 = { size: "xs", color: userMuted ? colors.ICON_MUTED : colors.ICON_FEEDBACK_POSITIVE, style: tmp.appSoundIcon };
-    tmp21Result = tmp21(WaveformSlashIcon, obj7);
+    tmp23Result = tmp23(WaveformSlashIcon, obj7);
   }
-  items6[2] = tmp21Result;
-  items6[3] = closure_13(isSuggestedSection(tmp3[32]), { channel, isChannelSelected: selected, muted, isSubscriptionGated, needSubscriptionToAccess, enableActivities: isActivitiesInTextEnabled });
-  const tmp24Result2 = closure_14(View, obj4);
-  const tmp11Result4 = isSuggestedSection(tmp3[33]);
+  items6[2] = tmp23Result;
+  items6[3] = closure_13(isSuggestedSection(id[34]), { channel, isChannelSelected: selected, muted, isSubscriptionGated, needSubscriptionToAccess, enableActivities: isActivitiesInTextEnabled });
+  const tmp26Result2 = closure_14(closure_4, obj4);
   if (null != frameId) {
-    const obj8 = { unread: hasUnread && !muted, resolvedUnreadSetting };
-    const items8 = [closure_13(isSuggestedSection(tmp3[34]), obj8), ];
-    const items9 = [, , ];
-    ({ container: arr10[0], containerWithClose: arr10[1] } = tmp);
-    const obj9 = { style: items9, children: items10 };
-    items9[2] = channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED && tmp.selected;
-    channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED && tmp.selected;
-    let tmp21Result3 = channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED;
-    if (tmp21Result3) {
-      const obj10 = { style: tmp.selectedBorder };
-      tmp21Result3 = tmp21(tmp25, obj10);
-    }
-    items10 = [tmp21Result3, , ];
-    const obj11 = { onPressIn: callback, onPress: callback1, onLongPress: callback2, style: tmp.pressableWithClose, accessible: true, accessibilityRole: "button", accessibilityLabel: combined, accessibilityState: obj13, children: tmp24Result2 };
-    combined = tmp11Result1Result;
-    const AnimatedPressableHighlight = tmp2(tmp3[35]).AnimatedPressableHighlight;
+    let obj18;
     if (null != runningLabel) {
-      const _HermesInternal2 = HermesInternal;
-      combined = "" + tmp11Result1Result + ", " + runningLabel;
-    }
-    const obj12 = { children: items8 };
-    obj13 = { selected };
-    items10[1] = closure_13(AnimatedPressableHighlight, obj11);
-    const obj14 = { style: tmp.appCloseButton, children: closure_13(closure_16, obj15) };
-    obj15 = { channel, frameId };
-    items10[2] = closure_13(View, obj14);
-    items8[1] = closure_14(View, obj9);
-    obj20 = obj12;
-  } else {
-    const obj16 = { unread: hasUnread && !muted, resolvedUnreadSetting };
-    const items11 = [closure_13(isSuggestedSection(tmp3[34]), obj16), ];
-    const obj17 = { onPressIn: callback, onPress: callback1, onLongPress: callback2, style: items12, accessible: true, accessibilityRole: "button", accessibilityLabel: combined1, accessibilityState: obj18, children: items13 };
-    items12 = [tmp.container, ];
-    const AnimatedPressableHighlight2 = tmp2(tmp3[35]).AnimatedPressableHighlight;
-    items12[1] = channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED && tmp.selected;
-    combined1 = tmp11Result1Result;
-    channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED && tmp.selected;
-    if (null != runningLabel) {
+      const obj8 = { unread: hasUnread && !muted, resolvedUnreadSetting };
+      const items8 = [closure_13(isSuggestedSection(tmp3[36]), obj8), ];
+      const items9 = [, , ];
+      ({ container: arr12[0], containerWithClose: arr12[1] } = tmp);
+      const obj9 = { style: items9, children: items10 };
+      items9[2] = channelMode === tmp2(id[15]).ChannelModes.SELECTED && tmp.selected;
+      channelMode === tmp2(id[15]).ChannelModes.SELECTED && tmp.selected;
+      let tmp23Result3 = channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED;
+      if (tmp23Result3) {
+        const obj10 = { style: tmp.selectedBorder };
+        tmp23Result3 = tmp23(tmp27, obj10);
+      }
+      items10 = [tmp23Result3, , ];
+      const obj11 = { children: items8 };
       const _HermesInternal = HermesInternal;
-      combined1 = "" + tmp11Result1Result + ", " + runningLabel;
+      const obj12 = { onPressIn: callback, onPress: callback1, onLongPress: callback2, style: tmp.pressableWithClose, accessible: true, accessibilityRole: "button", accessibilityLabel: "" + tmp13Result1Result + ", " + runningLabel, accessibilityState: obj13, children: tmp26Result2 };
+      const AnimatedPressableHighlight2 = tmp2(tmp3[37]).AnimatedPressableHighlight;
+      obj13 = { selected };
+      items10[1] = closure_13(AnimatedPressableHighlight2, obj12);
+      const obj14 = { style: tmp.appCloseButton, children: closure_13(closure_16, obj15) };
+      obj15 = { channel, frameId };
+      items10[2] = closure_13(closure_4, obj14);
+      items8[1] = closure_14(closure_4, obj9);
+      obj18 = obj11;
     }
-    obj18 = { selected };
-    let tmp21Result4 = channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED;
-    if (tmp21Result4) {
-      const obj19 = { style: tmp.selectedBorder };
-      tmp21Result4 = tmp21(tmp25, obj19);
-    }
-    obj20 = { children: items11 };
-    items13 = [tmp21Result4, tmp24Result2];
-    items11[1] = closure_14(AnimatedPressableHighlight2, obj17);
+    return closure_14(tmp32, obj18);
   }
-  return closure_14(tmp11Result4, obj20);
+  const items11 = [closure_13(isSuggestedSection(tmp3[36]), { unread: tmp10, resolvedUnreadSetting }), ];
+  const obj16 = { onPressIn: callback, onPress: callback1, onLongPress: callback2, style: items12, accessible: true, accessibilityRole: "button", accessibilityLabel: tmp13Result1Result, accessibilityState: { selected }, children: items13 };
+  items12 = [tmp.container, ];
+  const AnimatedPressableHighlight = tmp2(tmp3[37]).AnimatedPressableHighlight;
+  items12[1] = channelMode === tmp2(id[15]).ChannelModes.SELECTED && tmp.selected;
+  channelMode === tmp2(id[15]).ChannelModes.SELECTED && tmp.selected;
+  let tmp23Result4 = channelMode === tmp2(tmp3[15]).ChannelModes.SELECTED;
+  if (tmp23Result4) {
+    const obj17 = { style: tmp.selectedBorder };
+    tmp23Result4 = tmp23(tmp27, obj17);
+  }
+  obj18 = { children: items11 };
+  items13 = [tmp23Result4, tmp26Result2];
+  items11[1] = closure_14(AnimatedPressableHighlight, obj16);
 });
 let closure_16 = react.memo(function AppChannelListCloseButton(arg0) {
   let frameId;

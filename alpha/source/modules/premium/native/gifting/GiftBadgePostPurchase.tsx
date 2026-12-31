@@ -1,10 +1,10 @@
-// Module ID: 14442
-// Function ID: 14443
+// Module ID: 14524
+// Function ID: 14525
 // Name: GiftBadgePostPurchase
-// Dependencies: [19, 17, 9095, 14443, 5245, 21, 5398, 575, 1637, 5974, 5544, 5940, 13182, 1114, 3031, 14444, 5926, 10702, 504, 8980, 14445, 5837, 5838, 9100, 10703, 14446, 7934, 5234, 2]
+// Dependencies: [19, 17, 9095, 14525, 5245, 21, 5398, 575, 1637, 5974, 5544, 5940, 13285, 1114, 3031, 14526, 5926, 10702, 504, 8980, 14527, 5837, 5838, 9100, 10703, 14528, 7934, 5234, 2]
 // Exports: default
 
-// Module 14442 (GiftBadgePostPurchase)
+// Module 14524 (GiftBadgePostPurchase)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,10 +17,10 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7934 */;
 import BadgeId from "BadgeId" /* 8980 */;
 import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9100 */;
-import GiftingBadgeProgressDefault from "GiftingBadgeProgress" /* 14444 */;
+import GiftingBadgeProgressDefault from "GiftingBadgeProgress" /* 14526 */;
 import react from "react" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;
-import GiftingBadgeConstants from "GiftingBadgeConstants" /* 14443 */;
+import GiftingBadgeConstants from "GiftingBadgeConstants" /* 14525 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -34,7 +34,7 @@ let metroRequire;
 let tmp;
 let unpackModuleId;
 const GiftingBadgeIconDefault = tmp(10703);
-const GiftingBadgeLevelUpProgressDefault = tmp(14446);
+const GiftingBadgeLevelUpProgressDefault = tmp(14528);
 function PostPurchaseFooter(onSendGift) {
   let GiftIcon;
   let intl;
@@ -62,7 +62,7 @@ function PostPurchaseFooter(onSendGift) {
   const obj2 = { grow: true, variant: "primary", icon: closure_10(GiftIcon, obj3), text: intl.string(_modDef3031.g86YiI), onPress: callback };
   const Button = onSendGift(5940).Button;
   obj3 = { size: "sm", color: nativeDefault.colors.CONTROL_PRIMARY_TEXT_DEFAULT };
-  GiftIcon = onSendGift(13182).GiftIcon;
+  GiftIcon = onSendGift(13285).GiftIcon;
   intl = onSendGift(1114).intl;
   items1 = [closure_10(Button, obj2), ];
   const obj4 = { grow: true, variant: "secondary", text: intl2.string(_modDef3031["sa/cfM"]), onPress: callback1 };
@@ -137,7 +137,7 @@ function LevelUpScreen(newTier) {
     }
     return true === has_updates && badgeById.current_tier === newTier.key;
   }, items1);
-  const obj3 = newTier(14445);
+  const obj3 = newTier(14527);
   const tmp7 = stateFromStores && obj3.useIsBadgeUnreadStateEnabled({ location: "GiftBadgePostPurchase", hasUnread: stateFromStores });
   importDefault = tmp7;
   const effect = react.useEffect(() => {

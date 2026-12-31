@@ -1,10 +1,10 @@
-// Module ID: 19118
-// Function ID: 19119
+// Module ID: 19137
+// Function ID: 19138
 // Name: GameCommunityMultiGuildUpsellCard
 // Dependencies: [5, 32, 19, 17, 5399, 5331, 5262, 1071, 21, 5398, 575, 504, 1419, 1453, 1503, 9204, 9203, 6801, 6805, 1114, 9031, 6122, 9589, 1189, 5926, 5940, 10249, 8273, 8087, 2]
 // Exports: default
 
-// Module 19118 (GameCommunityMultiGuildUpsellCard)
+// Module 19137 (GameCommunityMultiGuildUpsellCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;

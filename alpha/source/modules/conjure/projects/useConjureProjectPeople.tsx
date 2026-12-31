@@ -1,11 +1,11 @@
-// Module ID: 12938
-// Function ID: 12939
+// Module ID: 11484
+// Function ID: 11485
 // Name: useConjureProjectPeople
-// Dependencies: [19, 1392, 7981, 5553, 504, 12462, 2]
+// Dependencies: [19, 1392, 7981, 5553, 504, 11026, 2]
 // Exports: useConjureProjectPeople
 
-// Module 12938 (useConjureProjectPeople)
-import conjureMessageAuthors from "conjureMessageAuthors" /* 12462 */;
+// Module 11484 (useConjureProjectPeople)
+import conjureMessageAuthors from "conjureMessageAuthors" /* 11026 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureChatStore from "ConjureChatStore" /* 7981 */;

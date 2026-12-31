@@ -1,10 +1,10 @@
-// Module ID: 15538
-// Function ID: 15539
+// Module ID: 15564
+// Function ID: 15565
 // Name: UserProfileAddGameActionSheet
-// Dependencies: [32, 19, 17, 502, 11030, 8979, 21, 5398, 575, 2161, 7023, 2162, 8390, 6122, 13898, 7519, 7586, 504, 15539, 8043, 15540, 9814, 15543, 15541, 15542, 11031, 5407, 1114, 5919, 9094, 9881, 5835, 15537, 7819, 7818, 7587, 6868, 5926, 7592, 2]
+// Dependencies: [32, 19, 17, 502, 11032, 8979, 21, 5398, 575, 2161, 7023, 2162, 8390, 6122, 13987, 7519, 7586, 504, 15565, 8043, 15566, 9814, 15569, 15567, 15568, 11033, 5407, 1114, 5919, 9094, 9881, 5835, 15563, 7819, 7818, 7587, 6868, 5926, 7592, 2]
 // Exports: default
 
-// Module 15538 (UserProfileAddGameActionSheet)
+// Module 15564 (UserProfileAddGameActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -17,13 +17,13 @@ import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8043 */;
 import Constants from "Constants" /* 8979 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9094 */;
 import _extends from "_extends" /* 9881 */;
-import WidgetUtils from "WidgetUtils" /* 11031 */;
-import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13898 */;
-import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 15537 */;
+import WidgetUtils from "WidgetUtils" /* 11033 */;
+import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13987 */;
+import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 15563 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import WidgetStore from "WidgetStore" /* 11030 */;
+import WidgetStore from "WidgetStore" /* 11032 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

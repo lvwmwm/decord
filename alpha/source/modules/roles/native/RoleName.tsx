@@ -1,10 +1,10 @@
-// Module ID: 11163
-// Function ID: 11164
+// Module ID: 11165
+// Function ID: 11166
 // Name: RoleName
 // Dependencies: [19, 17, 5399, 21, 5398, 575, 504, 8645, 1189, 5926, 2]
 // Exports: default
 
-// Module 11163 (RoleName)
+// Module 11165 (RoleName)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;

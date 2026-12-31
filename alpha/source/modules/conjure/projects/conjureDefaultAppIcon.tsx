@@ -1,10 +1,10 @@
-// Module ID: 11326
-// Function ID: 11327
+// Module ID: 11328
+// Function ID: 11329
 // Name: conjureDefaultAppIcon
 // Dependencies: [9580, 10674, 5395, 671, 2]
 // Exports: getConjureDefaultAppIcon, getConjureDefaultAppIconColors
 
-// Module 11326 (conjureDefaultAppIcon)
+// Module 11328 (conjureDefaultAppIcon)
 import _modDef671 from "module_671" /* 671 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
 import GuildProfileConstants from "GuildProfileConstants" /* 9580 */;

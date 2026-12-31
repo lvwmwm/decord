@@ -1,18 +1,18 @@
-// Module ID: 13745
-// Function ID: 13746
+// Module ID: 13840
+// Function ID: 13841
 // Name: AppLauncherUserOption
-// Dependencies: [32, 19, 5399, 21, 5398, 575, 504, 13737, 2027, 5835, 13746, 2128, 13746, 1189, 13740, 10883, 13743, 5926, 2]
+// Dependencies: [32, 19, 5399, 21, 5398, 575, 504, 13832, 2027, 5835, 13841, 2128, 13841, 1189, 13835, 10883, 13838, 5926, 2]
 // Exports: default
 
-// Module 13745 (AppLauncherUserOption)
+// Module 13840 (AppLauncherUserOption)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import AppLauncherSelectOptionFormRowDefault from "AppLauncherSelectOptionFormRow" /* 13737 */;
-import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13740 */;
-import AppLauncherUserListActionSheet from "AppLauncherUserListActionSheet" /* 13746 */;
+import AppLauncherSelectOptionFormRowDefault from "AppLauncherSelectOptionFormRow" /* 13832 */;
+import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13835 */;
+import AppLauncherUserListActionSheet from "AppLauncherUserListActionSheet" /* 13841 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -87,7 +87,7 @@ export default function AppLauncherUserOption(option) {
         },
         onActionSheetDismiss: _slicedToArray
       };
-      const tmp5 = asyncRequire(13746, dependencyMap.paths);
+      const tmp5 = asyncRequire(13841, dependencyMap.paths);
       openLazy(tmp5, AppLauncherUserListActionSheet.APP_LAUNCHER_USER_LIST_ACTION_SHEET_KEY, obj2);
     },
     leading: tmp9Result,
@@ -111,7 +111,7 @@ export default function AppLauncherUserOption(option) {
   }
   if (null != tmp8) {
     const obj5 = { guildId: guild_id, user: tmp8 };
-    tmp9Result2 = tmp9(tmp10(13743), obj5);
+    tmp9Result2 = tmp9(tmp10(13838), obj5);
   } else {
     tmp9Result2 = null;
     if (null != tmp6) {

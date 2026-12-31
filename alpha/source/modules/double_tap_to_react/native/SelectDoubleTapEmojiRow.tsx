@@ -1,16 +1,16 @@
-// Module ID: 13892
-// Function ID: 13893
+// Module ID: 13981
+// Function ID: 13982
 // Name: SelectDoubleTapEmojiRow
-// Dependencies: [19, 17, 5399, 7820, 1395, 21, 5398, 1383, 575, 504, 7032, 7799, 1419, 11570, 1503, 5348, 8652, 11996, 8630, 9723, 2]
+// Dependencies: [19, 17, 5399, 7820, 1395, 21, 5398, 1383, 575, 504, 7032, 7799, 1419, 11737, 1503, 5348, 8652, 12113, 8630, 9723, 2]
 
-// Module 13892 (SelectDoubleTapEmojiRow)
+// Module 13981 (SelectDoubleTapEmojiRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import EmojiDefault from "Emoji" /* 7799 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7820 */;
 import MessageReactionsTypes from "MessageReactionsTypes" /* 8630 */;
-import openEmojiPickerActionSheet2 from "openEmojiPickerActionSheet" /* 11996 */;
+import openEmojiPickerActionSheet2 from "openEmojiPickerActionSheet" /* 12113 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import EmojiConstants from "EmojiConstants" /* 1395 */;
@@ -180,7 +180,7 @@ const memoResult = react.memo(function SelectDoubleTapEmojiRow(selectedEmoji) {
   const obj4 = {
     accessibilityRole: "button",
     onPress() {
-      const obj = { onPressEmoji, channel: "isArray", pickerIntention: metroImportAll.DEFAULT_REACT_EMOJI, reactionType: MessageReactionsTypes.ReactionTypes.NORMAL, startExpanded: null };
+      const obj = { onPressEmoji, channel: "DARK", pickerIntention: metroImportAll.DEFAULT_REACT_EMOJI, reactionType: MessageReactionsTypes.ReactionTypes.NORMAL, startExpanded: null };
       const openEmojiPickerActionSheet = openEmojiPickerActionSheet2.openEmojiPickerActionSheet;
       openEmojiPickerActionSheet2;
       const result = openEmojiPickerActionSheet(obj, "stack");

@@ -1,13 +1,13 @@
-// Module ID: 21047
-// Function ID: 21048
+// Module ID: 21054
+// Function ID: 21055
 // Name: EmojiOverflowActionSheet
-// Dependencies: [5, 19, 17, 21, 5398, 7877, 6122, 1419, 5926, 7114, 7023, 6142, 1114, 11623, 10248, 6079, 6116, 7107, 2]
+// Dependencies: [5, 19, 17, 21, 5398, 7877, 6122, 1419, 5926, 7114, 7023, 6142, 1114, 11788, 10248, 6079, 6116, 7107, 2]
 // Exports: default
 
-// Module 21047 (EmojiOverflowActionSheet)
+// Module 21054 (EmojiOverflowActionSheet)
 import react_native from "react-native" /* 17 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 11623 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 11788 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

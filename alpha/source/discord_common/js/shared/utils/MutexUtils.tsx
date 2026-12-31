@@ -1,10 +1,10 @@
-// Module ID: 17101
-// Function ID: 17102
+// Module ID: 17122
+// Function ID: 17123
 // Name: MutexUtils
 // Dependencies: [2]
 // Exports: createLock, createObservableLock
 
-// Module 17101 (MutexUtils)
+// Module 17122 (MutexUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/utils/MutexUtils.tsx");

@@ -1,18 +1,18 @@
-// Module ID: 18822
-// Function ID: 18823
+// Module ID: 18841
+// Function ID: 18842
 // Name: useMainTabsPanelsGesture
-// Dependencies: [19, 12407, 1383, 18823, 12408, 1637, 1503, 1662, 1715, 5952, 6862, 5937, 18824, 7190, 2]
+// Dependencies: [19, 12524, 1383, 18842, 12525, 1637, 1503, 1662, 1715, 5952, 6862, 5937, 18843, 7190, 2]
 // Exports: default
 
-// Module 18822 (useMainTabsPanelsGesture)
+// Module 18841 (useMainTabsPanelsGesture)
 import _mod1715 from "module_1715" /* 1715 */;
 import timing_timing from "timing/timing" /* 5952 */;
 import timingPresets from "timingPresets" /* 6862 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 12407 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 12524 */;
 import react from "react" /* 19 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1383 */;
-import PanelsConfig from "PanelsConfig" /* 18823 */;
+import PanelsConfig from "PanelsConfig" /* 18842 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -34,17 +34,15 @@ let closure_16 = { code: "(function useMainTabsPanelsGestureTsx10(e){let[isDragg
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/panels/useMainTabsPanelsGesture.tsx");
 
 export default function useMainTabsPanelsGesture(canDrag) {
+  let closeAnimationConfig;
   let foldSeam;
-  let nonSwipeSidePanelClose;
-  let nonSwipeSidePanelOpen;
   let onDragStart;
   let onPreMovement;
   let onVisibilityChange;
+  let openAnimationConfig;
   let openWidth;
   let swipeSidePanelClose;
   let swipeSidePanelOpen;
-  let tmp14;
-  let tmp15;
   let tmp16;
   let tmp17;
   let tmp18;
@@ -57,10 +55,12 @@ export default function useMainTabsPanelsGesture(canDrag) {
   let tmp25;
   let tmp26;
   let tmp27;
-  let tmp30;
-  let tmp31;
+  let tmp28;
+  let tmp29;
   let tmp32;
   let tmp33;
+  let tmp34;
+  let tmp35;
   canDrag = canDrag.canDrag;
   ({ onVisibilityChange, onDragStart } = canDrag);
   ({ onPreMovement, openWidth, foldSeam } = canDrag);
@@ -69,6 +69,7 @@ export default function useMainTabsPanelsGesture(canDrag) {
     foldSeam = null;
   }
   const cancelOnSwipeRightFromStart = canDrag.cancelOnSwipeRightFromStart;
+  ({ openAnimationConfig, closeAnimationConfig } = canDrag);
   openWidth = undefined;
   let sharedValue;
   let sharedValue1;
@@ -160,15 +161,23 @@ export default function useMainTabsPanelsGesture(canDrag) {
     useMainTabsPanelsGestureTsx1.__initData = tmp2;
     scheduleOnUI(useMainTabsPanelsGestureTsx1, openWidth);
   }, items1);
-  ({ nonSwipeSidePanelClose, nonSwipeSidePanelOpen, swipeSidePanelClose, swipeSidePanelOpen } = width);
+  if (closeAnimationConfig == null) {
+    const tmp14 = width;
+    closeAnimationConfig = width.nonSwipeSidePanelClose;
+  }
+  if (openAnimationConfig == null) {
+    const tmp15 = width;
+    openAnimationConfig = width.nonSwipeSidePanelOpen;
+  }
+  ({ swipeSidePanelClose, swipeSidePanelOpen } = width);
   let items2 = [sharedValue1, sharedValue, openWidth, onVisibilityChange, , , , , , , , , , ];
-  const useCallback = cancelOnSwipeRightFromStart.useCallback;
+  const useCallback = obj2.useCallback;
   items2[4] = tmp5(tmp2[8]).scheduleOnRN;
   items2[5] = onPreMovement;
   items2[6] = swipeSidePanelOpen;
-  items2[7] = nonSwipeSidePanelOpen;
+  items2[7] = openAnimationConfig;
   items2[8] = swipeSidePanelClose;
-  items2[9] = nonSwipeSidePanelClose;
+  items2[9] = closeAnimationConfig;
   items2[10] = sharedValue;
   items2[11] = tmp5(tmp2[3]).isTimingConfig;
   items2[12] = tmp5(tmp2[9]).withTiming;
@@ -185,7 +194,7 @@ export default function useMainTabsPanelsGesture(canDrag) {
   let c10;
   let c11;
   let c12;
-  [tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27] = items2;
+  [tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29] = items2;
   function useMainTabsPanelsGestureTsx3(arg0, arg1, velocity, arg3) {
     let tmp12;
     let tmp13;
@@ -245,26 +254,26 @@ export default function useMainTabsPanelsGesture(canDrag) {
       return true;
     }
   }
-  let items3 = [tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27];
+  let items3 = [tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29];
   useMainTabsPanelsGestureTsx3.__closure = items3;
   useMainTabsPanelsGestureTsx3.__workletHash = 13423460951067;
-  useMainTabsPanelsGestureTsx3.__initData = tmp14;
-  let items4 = [onVisibilityChange, onPreMovement, sharedValue, openWidth, swipeSidePanelOpen, nonSwipeSidePanelOpen, swipeSidePanelClose, nonSwipeSidePanelClose];
+  useMainTabsPanelsGestureTsx3.__initData = tmp16;
+  let items4 = [onVisibilityChange, onPreMovement, sharedValue, openWidth, swipeSidePanelOpen, openAnimationConfig, swipeSidePanelClose, closeAnimationConfig];
   callback1 = useCallback(useMainTabsPanelsGestureTsx3, items4);
   const tmp5Result8 = tmp5(tmp2[7]);
   sharedValue4 = tmp5Result8.useSharedValue(false);
   let items5 = [ref, sharedValue2];
-  [tmp30, tmp31] = items5;
+  [tmp32, tmp33] = items5;
   function useMainTabsPanelsGestureTsx4() {
     return _undefined.get();
   }
-  let items6 = [tmp31];
+  let items6 = [tmp33];
   useMainTabsPanelsGestureTsx4.__closure = items6;
   useMainTabsPanelsGestureTsx4.__workletHash = 12109375653834;
-  useMainTabsPanelsGestureTsx4.__initData = tmp30;
+  useMainTabsPanelsGestureTsx4.__initData = tmp32;
   let items7 = [callback, sharedValue4];
   let c0;
-  [tmp32, tmp33] = items7;
+  [tmp34, tmp35] = items7;
   function useMainTabsPanelsGestureTsx5(arg0, arg1) {
     if (arg0 !== arg1) {
       if (!arg0) {
@@ -272,10 +281,10 @@ export default function useMainTabsPanelsGesture(canDrag) {
       }
     }
   }
-  let items8 = [tmp33];
+  let items8 = [tmp35];
   useMainTabsPanelsGestureTsx5.__closure = items8;
   useMainTabsPanelsGestureTsx5.__workletHash = 10653285139228;
-  useMainTabsPanelsGestureTsx5.__initData = tmp32;
+  useMainTabsPanelsGestureTsx5.__initData = tmp34;
   const tmp5Result9 = tmp5(tmp2[7]);
   const animatedReaction = tmp5Result9.useAnimatedReaction(useMainTabsPanelsGestureTsx4, useMainTabsPanelsGestureTsx5);
   const tmp5Result10 = tmp5(tmp2[7]);

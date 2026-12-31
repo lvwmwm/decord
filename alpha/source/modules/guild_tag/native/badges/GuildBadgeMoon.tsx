@@ -1,12 +1,12 @@
-// Module ID: 15988
-// Function ID: 15989
+// Module ID: 16015
+// Function ID: 16016
 // Name: GuildBadgeMoon
-// Dependencies: [19, 21, 15983, 8276, 2]
+// Dependencies: [19, 21, 16010, 8276, 2]
 // Exports: GuildBadgeMoon
 
-// Module 15988 (GuildBadgeMoon)
+// Module 16015 (GuildBadgeMoon)
 import inlineStyles from "inlineStyles" /* 8276 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15983 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 16010 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

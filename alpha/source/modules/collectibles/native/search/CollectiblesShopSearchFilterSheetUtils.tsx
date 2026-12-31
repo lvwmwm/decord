@@ -1,10 +1,10 @@
-// Module ID: 18630
-// Function ID: 18631
+// Module ID: 18649
+// Function ID: 18650
 // Name: CollectiblesShopSearchFilterSheetUtils
 // Dependencies: [1071, 1259, 2]
 // Exports: getFilterToggleCtaName, getHasActiveSearchFilters, trackCollectiblesShopSearchFilterAction
 
-// Module 18630 (CollectiblesShopSearchFilterSheetUtils)
+// Module 18649 (CollectiblesShopSearchFilterSheetUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import size from "module_2" /* 2 */;

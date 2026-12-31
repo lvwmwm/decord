@@ -1,10 +1,10 @@
-// Module ID: 14586
-// Function ID: 14587
+// Module ID: 14667
+// Function ID: 14668
 // Name: useGiftCardMobileConsumptionHalfsheet
-// Dependencies: [32, 19, 14587, 2185, 5245, 1082, 14588, 504, 5234, 9915, 6157, 572, 14589, 2128, 5835, 2]
+// Dependencies: [32, 19, 14668, 2185, 5245, 1082, 14669, 504, 5234, 9915, 6157, 572, 14670, 2128, 5835, 2]
 // Exports: useGiftCardMobileConsumptionHalfsheet
 
-// Module 14586 (useGiftCardMobileConsumptionHalfsheet)
+// Module 14667 (useGiftCardMobileConsumptionHalfsheet)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1082 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
@@ -13,7 +13,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835
 import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6157 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import WalletBalanceStore from "WalletBalanceStore" /* 14587 */;
+import WalletBalanceStore from "WalletBalanceStore" /* 14668 */;
 import PaymentSourceStore from "PaymentSourceStore" /* 2185 */;
 import size from "module_2" /* 2 */;
 
@@ -39,7 +39,7 @@ export function useGiftCardMobileConsumptionHalfsheet() {
   let ref;
   let tmp = enabled;
   let tmp2 = dependencyMap;
-  obj = enabled(14588);
+  obj = enabled(14669);
   enabled = obj.useGiftCardsExperimentConfig({ location: "useGiftCardMobileConsumptionHalfsheet" }).enabled;
   let obj2 = enabled(504);
   let items = [markAsDismissed];
@@ -148,7 +148,7 @@ export function useGiftCardMobileConsumptionHalfsheet() {
         let c0 = false;
         obj = DispatcherDefault;
         const subscription = obj.subscribe("SHOW_ACTION_SHEET", handleShow);
-        const promise = asyncRequire(14589, tmp2.paths);
+        const promise = asyncRequire(14670, tmp2.paths);
         promise.catch(() => {
           const tmp = c0 || Idle !== closure_2_10.Opening;
           if (!tmp) {

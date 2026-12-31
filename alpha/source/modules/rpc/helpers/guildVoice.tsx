@@ -1,10 +1,10 @@
-// Module ID: 16981
-// Function ID: 16982
+// Module ID: 17002
+// Function ID: 17003
 // Name: guildVoice
 // Dependencies: [5250, 5262, 5330, 6084, 1071, 6043, 7965, 2]
 // Exports: getGuildVoiceChannel, isGuildVoiceSocket
 
-// Module 16981 (guildVoice)
+// Module 17002 (guildVoice)
 import OAuth2Scopes from "OAuth2Scopes" /* 6043 */;
 import Constants2 from "Constants" /* 6084 */;
 import RPCErrorDefault from "RPCError" /* 7965 */;

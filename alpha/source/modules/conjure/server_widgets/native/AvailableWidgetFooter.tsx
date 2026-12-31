@@ -1,14 +1,15 @@
-// Module ID: 16487
-// Function ID: 16488
+// Module ID: 16510
+// Function ID: 16511
 // Name: AvailableWidgetFooter
-// Dependencies: [19, 17, 5399, 5329, 5311, 7888, 21, 5398, 575, 504, 8645, 5926, 5978, 1114, 4499, 5599, 6122, 1419, 9204, 5835, 5940, 9766, 2]
+// Dependencies: [5, 19, 17, 5399, 5329, 5311, 7888, 21, 5398, 575, 504, 8645, 11356, 9925, 5490, 11357, 2128, 5926, 1114, 4499, 5978, 5599, 6122, 1419, 9204, 5835, 5940, 9766, 2]
 // Exports: ServerWidgetAttribution, default
 
-// Module 16487 (AvailableWidgetFooter)
+// Module 16510 (AvailableWidgetFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
@@ -16,6 +17,7 @@ import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 59
 import Constants from "Constants" /* 7888 */;
 import transitionToGuild from "transitionToGuild" /* 9204 */;
 import PlusSmallIcon from "PlusSmallIcon" /* 9766 */;
+import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
@@ -24,33 +26,85 @@ import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
-let dependencyMap;
+let c0, c1, dependencyMap;
 
-let metroImportAll;
-let metroImportDefault;
+let c10;
+let c9;
 let obj2;
 let obj3;
 let obj4;
 let obj5;
 let size;
 function CreatorLine(creator) {
-  let format;
-  let name;
+  let Text2;
+  let closure_2;
+  let nick;
   let obj3;
-  let v9Gdk53;
+  let roleStyle;
+  let tmp14;
   creator = creator.creator;
   const guildId = creator.guildId;
   const member = creator.member;
   dependencyMap = undefined;
-  let processColorStringsArray;
-  let roleStyle;
+  function openConjure() {
+    let obj = utils_FunctionUtils;
+    obj.ignoreErrors((async (arg0, value) => {
+      let v3;
+      if (c0 === 2) {
+        c0 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp2 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          const obj2 = { value, done: true };
+          return obj2;
+        } else {
+          return { value: "JSON", done: null };
+        }
+      } else {
+        try {
+          c0 = 2;
+          if (0 === c1) {
+            if (arg0 === 1) {
+              c0 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c0 = 3;
+              const obj3 = { value, done: true };
+              return obj3;
+            } else {
+              c1 = 1;
+              c0 = 1;
+              const obj4 = { value: c0(paths[16])(paths[15], paths.paths), done: false };
+              return obj4;
+            }
+          } else if (arg0 === 1) {
+            c0 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c0 = 3;
+            const obj = { value, done: true };
+            return obj;
+          } else {
+            value.default({ surface: "profile_widget", guildId: null });
+            c0 = 3;
+            return { value: "JSON", done: null };
+          }
+        } catch (tmp7) {
+          c0 = 3;
+          throw tmp7;
+        }
+      }
+    })());
+  }
   let tmp = creator;
-  let tmp2 = dependencyMap;
+  const tmp2 = dependencyMap;
   let obj = creator(504);
-  const items = [roleStyle];
+  const items = [AccessibilityStore];
   const stateFromStores = obj.useStateFromStores(items, () => roleStyle.roleStyle);
   let tmp5 = null;
-  const tmp4 = closure_10;
+  const tmp4 = closure_12;
   if ("username" === stateFromStores) {
     let colorString;
     if (member != null) {
@@ -61,21 +115,39 @@ function CreatorLine(creator) {
     }
     tmp5 = colorString;
   }
-  dependencyMap = tmp4(tmp5);
+  const tmp4Result = tmp4(tmp5);
+  let tmpResult = tmp(8645);
   let colorStrings;
-  const useProcessColorStringsArray = tmp(8645).useProcessColorStringsArray;
-  const tmpResult = tmp(8645);
+  const useProcessColorStringsArray = tmpResult.useProcessColorStringsArray;
   if (member != null) {
     colorStrings = member.colorStrings;
   }
-  processColorStringsArray = useProcessColorStringsArray(colorStrings);
-  const tmpResult3 = tmp(8645);
-  roleStyle = tmpResult3.useIsRoleStyleAndRoleColorsEligibleForERC(guildId, creator.id, stateFromStores, processColorStringsArray);
-  const obj2 = {
-    variant: "body-sm/normal",
-    color: "text-subtle",
-    lineClamp: 1,
-    accessible: true,
+  const processColorStringsArray = useProcessColorStringsArray(colorStrings);
+  const tmpResult4 = tmp(8645);
+  const isRoleStyleAndRoleColorsEligibleForERC = tmpResult4.useIsRoleStyleAndRoleColorsEligibleForERC(guildId, creator.id, stateFromStores, processColorStringsArray);
+  const tmp12 = guildId(11356)(null, "AvailableWidgetFooter");
+  const tmpResult5 = tmp(9925);
+  dependencyMap = tmpResult5.useIsConjureMobileEnabled(tmp12, "AvailableWidgetFooter");
+  const Text = tmp(5926).Text;
+  const intl = tmp(1114).intl;
+  const format = intl.format;
+  let obj2 = {
+    conjureHook(children, arg1) {
+      let tmpResult;
+      if (closure_2) {
+        const obj2 = { variant: "body-sm/normal", color: "text-subtle", accessibilityRole: "button", onPress: openConjure, children };
+        tmpResult = tmp(Text_Text.Text, obj2, arg1);
+      } else {
+        const obj = { children };
+        tmpResult = tmp(react.Fragment, obj, arg1);
+      }
+      return tmpResult;
+    },
+    name: closure_9(Text2, obj3, "name")
+  };
+  const j0iDW9 = guildId(4499).j0iDW9;
+  obj3 = {
+    variant: "body-sm/medium",
     accessibilityRole: "link",
     onPress: function openCreator() {
       let id;
@@ -88,40 +160,29 @@ function CreatorLine(creator) {
       }
       tmp(obj);
     },
-    children: format(v9Gdk53, obj3)
+    style: tmp4Result.name,
+    gradientColors: tmp14,
+    children: nick
   };
-  let Text = tmp(5926).Text;
-  const intl = tmp(1114).intl;
-  format = intl.format;
-  let nick;
-  v9Gdk53 = guildId(4499)["9Gdk53"];
-  const tmp10 = closure_7;
+  tmp14 = undefined;
+  Text2 = tmp(5926).Text;
+  if (isRoleStyleAndRoleColorsEligibleForERC) {
+    tmp14 = processColorStringsArray;
+  }
+  nick = undefined;
   if (member != null) {
     nick = member.nick;
   }
   if (nick == null) {
-    const tmpResult4 = tmp(5599);
-    nick = tmpResult4.getName(creator);
+    const tmpResult6 = tmp(5599);
+    nick = tmpResult6.getName(creator);
   }
-  obj3 = {
-    name: nick,
-    creatorHook(children, arg1) {
-      let tmp2;
-      const obj = { variant: "body-sm/medium", style: name.name, gradientColors: tmp2, children };
-      tmp2 = undefined;
-      const Text = Text_Text.Text;
-      const tmp = metroImportDefault;
-      if (roleStyle) {
-        tmp2 = processColorStringsArray;
-      }
-      return tmp(Text, obj, arg1);
-    }
-  };
-  return tmp10(Text, obj2);
+  let obj4 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, children: format(j0iDW9, obj2) };
+  return closure_9(Text, obj4);
 }
 const View = react_native.View;
 const CARD_PADDING = Constants.CARD_PADDING;
-({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
+({ jsx: c9, jsxs: c10 } = Fragment);
 let createStyles = createStyles_mod;
 let obj = { footer: obj2, server: obj3, copy: obj4, attribution: obj5, avatar: size, lines: { flex: 1 } };
 obj2 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, marginHorizontal: -CARD_PADDING, marginBottom: -CARD_PADDING, marginTop: CARD_PADDING, paddingHorizontal: CARD_PADDING, paddingVertical: nativeDefault.space.PX_12, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderTopWidth: 1, borderStyle: "dashed", borderTopColor: nativeDefault.colors.BORDER_SUBTLE };
@@ -130,9 +191,9 @@ obj3 = { minHeight: nativeDefault.space.PX_48 };
 obj4 = { minHeight: nativeDefault.space.PX_48 };
 obj5 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
 size = { width: nativeDefault.space.PX_32, height: nativeDefault.space.PX_32, borderRadius: nativeDefault.radii.round, flexShrink: 0 };
-let closure_9 = createStyles(obj);
+let closure_11 = createStyles(obj);
 createStyles = createStyles_mod;
-let closure_10 = createStyles.createStyles((arg0) => {
+let closure_12 = createStyles.createStyles((arg0) => {
   let TEXT_SUBTLE = arg0;
   if (arg0 == null) {
     TEXT_SUBTLE = nativeDefault.colors.TEXT_SUBTLE;
@@ -152,17 +213,17 @@ export default function AvailableWidgetFooter(arg0) {
   let onAdd;
   let variant;
   ({ variant, children, onAdd, adding, disabled } = arg0);
-  const tmp = closure_9();
+  const tmp = closure_11();
   const obj = { style: items, children: items1 };
   items = [tmp.footer, tmp[variant]];
   items1 = [, ];
   const obj2 = { style: tmp.lines, children };
-  items1[0] = metroImportDefault(View, obj2);
-  const obj3 = { variant: "primary", size: "sm", icon: metroImportDefault(PlusSmallIcon.PlusSmallIcon, { size: "xs" }), text: intl.string(_modDef4499.j6ztO0), loading: adding, disabled, onPress: onAdd };
+  items1[0] = React4(View, obj2);
+  const obj3 = { variant: "primary", size: "sm", icon: React4(PlusSmallIcon.PlusSmallIcon, { size: "xs" }), text: intl.string(_modDef4499.j6ztO0), loading: adding, disabled, onPress: onAdd };
   const Button = components_Button_Button.Button;
   intl = intl2.intl;
-  items1[1] = metroImportDefault(Button, obj3);
-  return metroImportAll(View, obj);
+  items1[1] = React4(Button, obj3);
+  return authStore(View, obj);
 };
 export function ServerWidgetAttribution(guild) {
   let intl;
@@ -171,7 +232,7 @@ export function ServerWidgetAttribution(guild) {
   let obj7;
   guild = guild.guild;
   const creator = guild.creator;
-  const tmp = closure_9();
+  const tmp = closure_11();
   let id;
   if (creator != null) {
     id = creator.id;
@@ -192,7 +253,7 @@ export function ServerWidgetAttribution(guild) {
     let guildMemberAvatarSource;
     let avatar;
     const tmp11 = id(6122);
-    const tmp9 = closure_7;
+    const tmp9 = closure_9;
     if (stateFromStores != null) {
       avatar = stateFromStores.avatar;
     }
@@ -210,7 +271,7 @@ export function ServerWidgetAttribution(guild) {
   const obj4 = { style: tmp.lines, children: items3 };
   if (tmp14) {
     const obj5 = { creator, guildId: guild.id, member: stateFromStores };
-    tmp14 = closure_7(CreatorLine, obj5);
+    tmp14 = closure_9(CreatorLine, obj5);
   }
   items3 = [tmp14, ];
   const obj6 = {
@@ -235,7 +296,7 @@ export function ServerWidgetAttribution(guild) {
       return arg0;
     }
   };
-  items3[1] = closure_7(Text, obj6);
-  items2[1] = closure_8(View, obj4);
-  return closure_8(View, obj2);
+  items3[1] = closure_9(Text, obj6);
+  items2[1] = closure_10(View, obj4);
+  return closure_10(View, obj2);
 }

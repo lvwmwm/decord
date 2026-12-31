@@ -1,16 +1,16 @@
-// Module ID: 19601
-// Function ID: 19602
+// Module ID: 19620
+// Function ID: 19621
 // Name: useConjurePreviewBot
-// Dependencies: [32, 5, 19, 5262, 5330, 8052, 5552, 1071, 1114, 4499, 7992, 11086, 15699, 5553, 504, 2]
+// Dependencies: [32, 5, 19, 5262, 5330, 8052, 5552, 1071, 1114, 4499, 7992, 11088, 15726, 5553, 504, 2]
 // Exports: conjurePreviewBotInstallFailedMessage, default, retryConjurePreviewBot
 
-// Module 19601 (useConjurePreviewBot)
+// Module 19620 (useConjurePreviewBot)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import conjureBotPermissions from "conjureBotPermissions" /* 7992 */;
-import useConjurePublishAction from "useConjurePublishAction" /* 11086 */;
-import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15699 */;
+import useConjurePublishAction from "useConjurePublishAction" /* 11088 */;
+import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15726 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;

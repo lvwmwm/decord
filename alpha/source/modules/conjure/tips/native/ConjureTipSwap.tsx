@@ -1,10 +1,10 @@
-// Module ID: 19749
-// Function ID: 19750
+// Module ID: 19770
+// Function ID: 19771
 // Name: ConjureTipSwap
 // Dependencies: [19, 21, 1662, 5952, 2]
 // Exports: default
 
-// Module 19749 (ConjureTipSwap)
+// Module 19770 (ConjureTipSwap)
 import Fragment from "Fragment" /* 21 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import timing_timing from "timing/timing" /* 5952 */;

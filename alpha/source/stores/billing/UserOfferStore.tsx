@@ -1,7 +1,7 @@
 // Module ID: 6222
 // Function ID: 6223
 // Name: UserOfferStore
-// Dependencies: [6223, 6224, 8809, 6226, 1392, 8570, 2188, 1394, 1082, 15803, 6228, 12, 504, 1456, 15804, 2183, 15805, 572, 2]
+// Dependencies: [6223, 6224, 8809, 6226, 1392, 8570, 2188, 1394, 1082, 15830, 6228, 12, 504, 1456, 15831, 2183, 15832, 572, 2]
 
 // Module 6222 (UserOfferStore)
 import _modDef12 from "module_12" /* 12 */;
@@ -11,9 +11,9 @@ import Constants from "Constants" /* 1082 */;
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
 import OfferDateUtils from "OfferDateUtils" /* 6228 */;
-import ClearFetchingOfferCacheExperimentDefault from "ClearFetchingOfferCacheExperiment" /* 15803 */;
-import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 15804 */;
-import shouldIncludeGenericTrialOffers from "shouldIncludeGenericTrialOffers" /* 15805 */;
+import ClearFetchingOfferCacheExperimentDefault from "ClearFetchingOfferCacheExperiment" /* 15830 */;
+import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 15831 */;
+import shouldIncludeGenericTrialOffers from "shouldIncludeGenericTrialOffers" /* 15832 */;
 import DiscountRecord from "DiscountRecord" /* 6223 */;
 import ReferralTrialStore from "ReferralTrialStore" /* 6224 */;
 import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8809 */;
@@ -112,7 +112,7 @@ function handleReferralTrialStoreUpdate() {
 ({ ANNUAL_DISCOUNT_IDS: c10, CHURN_DISCOUNT_IDS: unpackModuleId, DISCOUNT_OFFERS_REQUIRES_REMINDER_ROLLOUT: closure_12, SubscriptionPlanInfo: map1, SubscriptionTrials: closure_14, TRIAL_OFFERS_REQUIRES_REMINDER_ROLLOUT: closure_15 } = PremiumConstants);
 const OfferTriggerTypes = Constants.OfferTriggerTypes;
 let closure_17 = performance.now();
-let cooldownExpirationTimestamps = { userOffersLastFetchedAtDate: "isArray", userTrialOffers: {}, userDiscountOffers: {}, userDiscounts: null, isFetching: false, shouldTriggerOffer: null, cooldownExpirationTimestamps: { [OfferTriggerTypes.CHANNEL_OPENED]: 0, [OfferTriggerTypes.JOIN_VOICE_CHANNEL]: 0, [OfferTriggerTypes.PREMIUM_UPSELL_VIEWED]: 0, [OfferTriggerTypes.USER_PROFILE_ACTION]: 0, [OfferTriggerTypes.VIDEO_STREAM_ENDED]: 0 }, availableNudge: null };
+let cooldownExpirationTimestamps = { userOffersLastFetchedAtDate: "DARK", userTrialOffers: {}, userDiscountOffers: {}, userDiscounts: null, isFetching: false, shouldTriggerOffer: null, cooldownExpirationTimestamps: { [OfferTriggerTypes.CHANNEL_OPENED]: 0, [OfferTriggerTypes.JOIN_VOICE_CHANNEL]: 0, [OfferTriggerTypes.PREMIUM_UPSELL_VIEWED]: 0, [OfferTriggerTypes.USER_PROFILE_ACTION]: 0, [OfferTriggerTypes.VIDEO_STREAM_ENDED]: 0 }, availableNudge: null };
 let closure_19 = cooldownExpirationTimestamps;
 let c20 = false;
 const PersistedStore = get_initializedDefault.PersistedStore;

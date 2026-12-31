@@ -1,9 +1,9 @@
-// Module ID: 17097
-// Function ID: 17098
+// Module ID: 17118
+// Function ID: 17119
 // Name: SessionAdManager
 // Dependencies: [502, 1071, 2130, 10041, 5246, 572, 1088, 1245, 9939, 1259, 2]
 
-// Module 17097 (SessionAdManager)
+// Module 17118 (SessionAdManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;

@@ -1,10 +1,10 @@
-// Module ID: 12539
-// Function ID: 12540
+// Module ID: 12655
+// Function ID: 12656
 // Name: handleMessagesTapChannel
-// Dependencies: [5, 5253, 5268, 5250, 5262, 5330, 1071, 9203, 6805, 8159, 7016, 12540, 7903, 6150, 12578, 5971, 9324, 6240, 2]
+// Dependencies: [5, 5253, 5268, 5250, 5262, 5330, 1071, 9203, 6805, 8159, 7016, 12656, 7903, 6150, 12694, 5971, 9324, 6240, 2]
 // Exports: handleMessagesTapChannel
 
-// Module 12539 (handleMessagesTapChannel)
+// Module 12655 (handleMessagesTapChannel)
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
 import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 9203 */;

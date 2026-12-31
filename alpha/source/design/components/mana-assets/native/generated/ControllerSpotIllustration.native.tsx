@@ -1,14 +1,14 @@
-// Module ID: 17651
-// Function ID: 17652
+// Module ID: 17672
+// Function ID: 17673
 // Name: ControllerSpotIllustration
-// Dependencies: [19, 21, 17652, 17653, 17654, 7123, 6122, 2]
+// Dependencies: [19, 21, 17673, 17674, 17675, 7123, 6122, 2]
 
-// Module 17651 (ControllerSpotIllustration)
+// Module 17672 (ControllerSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7123 */;
-import _modDef17652 from "module_17652" /* 17652 */;
-import _modDef17653 from "module_17653" /* 17653 */;
-import _modDef17654 from "module_17654" /* 17654 */;
+import _modDef17673 from "module_17673" /* 17673 */;
+import _modDef17674 from "module_17674" /* 17674 */;
+import _modDef17675 from "module_17675" /* 17675 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class ControllerSpotIllustration {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef17652 };
+let obj2 = { uri: _modDef17673 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef17653 };
+let obj3 = { uri: _modDef17674 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef17654 };
+obj[3] = { uri: _modDef17675 };
 ControllerSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
-({ uri: _modDef17654 });
+({ uri: _modDef17675 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ControllerSpotIllustration.native.tsx");
 

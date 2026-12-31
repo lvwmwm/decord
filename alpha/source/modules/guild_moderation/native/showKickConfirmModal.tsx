@@ -1,10 +1,10 @@
-// Module ID: 13113
-// Function ID: 13114
+// Module ID: 13217
+// Function ID: 13218
 // Name: showKickConfirmModal
-// Dependencies: [5835, 5974, 13114, 2128, 2]
+// Dependencies: [5835, 5974, 13218, 2128, 2]
 // Exports: default
 
-// Module 13113 (showKickConfirmModal)
+// Module 13217 (showKickConfirmModal)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
@@ -16,5 +16,5 @@ export default function showKickConfirmModal(merged) {
   const obj = ActionSheetActionCreatorsDefault;
   obj.hideActionSheet();
   const obj2 = ModalActionCreatorsDefault;
-  obj2.pushLazy(asyncRequire(13114, dependencyMap.paths), merged);
+  obj2.pushLazy(asyncRequire(13218, dependencyMap.paths), merged);
 };

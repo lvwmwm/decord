@@ -1,10 +1,10 @@
-// Module ID: 12922
-// Function ID: 12923
+// Module ID: 13034
+// Function ID: 13035
 // Name: GameOrganizationLinkAccountActionSheet
-// Dependencies: [1392, 21, 504, 11006, 7818, 12923, 7845, 2161, 1189, 1114, 2769, 5940, 9709, 575, 2]
+// Dependencies: [1392, 21, 504, 11006, 7818, 13035, 7845, 2161, 1189, 1114, 2769, 5940, 9709, 575, 2]
 // Exports: default
 
-// Module 12922 (GameOrganizationLinkAccountActionSheet)
+// Module 13034 (GameOrganizationLinkAccountActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,7 +13,7 @@ import getGameMediaRefURL from "getGameMediaRefURL" /* 2161 */;
 import _modDef2769 from "module_2769" /* 2769 */;
 import GameIcon from "GameIcon" /* 7845 */;
 import PromoSheet2 from "PromoSheet" /* 11006 */;
-import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12923 */;
+import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 13035 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 

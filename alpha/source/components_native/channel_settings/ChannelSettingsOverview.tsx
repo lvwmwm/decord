@@ -1,10 +1,10 @@
-// Module ID: 20205
-// Function ID: 20206
+// Module ID: 20217
+// Function ID: 20218
 // Name: ChannelSettingsOverview
-// Dependencies: [5, 19, 17, 5332, 5253, 5268, 8445, 5250, 5329, 5262, 5330, 5577, 20206, 5340, 1392, 20207, 1071, 5256, 8463, 1113, 1082, 21, 5398, 575, 504, 11358, 20208, 1114, 5431, 12, 20209, 5786, 7051, 9283, 8444, 6117, 9406, 9407, 5344, 1410, 5405, 9402, 5834, 5926, 9446, 6023, 5958, 7906, 13104, 20210, 6079, 5544, 20212, 7136, 7621, 1383, 7114, 7880, 6069, 16107, 20213, 10182, 5337, 9408, 20214, 20215, 7112, 7115, 5258, 5260, 2198, 6014, 7023, 7949, 9430, 9464, 12042, 6131, 5259, 20217, 7629, 10909, 20218, 11356, 8446, 6144, 10850, 6986, 11360, 6129, 6142, 5925, 11980, 8273, 9766, 7032, 18976, 8420, 1509, 2]
+// Dependencies: [5, 19, 17, 5332, 5253, 5268, 8445, 5250, 5329, 5262, 5330, 5577, 20218, 5340, 1392, 20219, 1071, 5256, 8463, 1113, 1082, 21, 5398, 575, 504, 11552, 20220, 1114, 5431, 12, 20221, 5786, 7051, 9283, 8444, 6117, 9406, 9407, 5344, 1410, 5405, 9402, 5834, 5926, 9446, 6023, 5958, 7906, 13208, 20222, 6079, 5544, 20224, 7136, 7621, 1383, 7114, 7880, 6069, 16134, 20225, 10182, 5337, 9408, 20226, 20227, 7112, 7115, 5258, 5260, 2198, 6014, 7023, 7949, 9430, 9464, 12159, 6131, 5259, 20229, 7629, 10909, 20230, 11550, 8446, 6144, 10850, 6986, 11554, 6129, 6142, 5925, 12097, 8273, 9766, 7032, 18995, 8420, 1509, 2]
 // Exports: default
 
-// Module 20205 (ChannelSettingsOverview)
+// Module 20217 (ChannelSettingsOverview)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -45,17 +45,17 @@ import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9407 */;
 import AppChannelApplicationSelectorDefault from "AppChannelApplicationSelector" /* 9408 */;
 import ThreadAutoArchive from "ThreadAutoArchive" /* 10182 */;
 import XLargeIcon from "XLargeIcon" /* 10850 */;
-import GroupPlusIcon from "GroupPlusIcon" /* 11356 */;
-import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 11360 */;
-import AvailableForumTagDefault from "AvailableForumTag" /* 11980 */;
-import threadActionSheets from "threadActionSheets" /* 12042 */;
-import TableSliderRow2 from "TableSliderRow" /* 16107 */;
-import ChannelSettingsConstants from "ChannelSettingsConstants" /* 20207 */;
-import SecondsSliderUtils from "SecondsSliderUtils" /* 20208 */;
-import RegionActionCreatorsDefault from "RegionActionCreators" /* 20209 */;
-import ChannelSettingsUtils from "ChannelSettingsUtils" /* 20212 */;
-import ThreadAutoArchiveBottomSheet from "ThreadAutoArchiveBottomSheet" /* 20213 */;
-import VoiceChannelAppSettingDefault from "VoiceChannelAppSetting" /* 20215 */;
+import GroupPlusIcon from "GroupPlusIcon" /* 11550 */;
+import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 11554 */;
+import AvailableForumTagDefault from "AvailableForumTag" /* 12097 */;
+import threadActionSheets from "threadActionSheets" /* 12159 */;
+import TableSliderRow2 from "TableSliderRow" /* 16134 */;
+import ChannelSettingsConstants from "ChannelSettingsConstants" /* 20219 */;
+import SecondsSliderUtils from "SecondsSliderUtils" /* 20220 */;
+import RegionActionCreatorsDefault from "RegionActionCreators" /* 20221 */;
+import ChannelSettingsUtils from "ChannelSettingsUtils" /* 20224 */;
+import ThreadAutoArchiveBottomSheet from "ThreadAutoArchiveBottomSheet" /* 20225 */;
+import VoiceChannelAppSettingDefault from "VoiceChannelAppSetting" /* 20227 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
@@ -66,7 +66,7 @@ import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
-import RegionStore from "RegionStore" /* 20206 */;
+import RegionStore from "RegionStore" /* 20218 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
@@ -130,7 +130,7 @@ class PinImage {
       tmp4 = closure_47(View, obj2);
     }
     const obj4 = { style, children: items1 };
-    items1 = [closure_47(tmp2(11358).PinIcon, {}), tmp4];
+    items1 = [closure_47(tmp2(11552).PinIcon, {}), tmp4];
     return closure_48(View, obj4);
   }
 }
@@ -891,7 +891,7 @@ class ChannelSettingsOverview extends PureComponent {
         const obj = { helperText: stringResult, hasIcons: false, children: numOpens(TableSliderRow, obj2) };
         const TableRowGroup = tmp8(7114).TableRowGroup;
         obj2 = { label: intl3.string(tmp8(1114).t.piZgKF), value: self._cooldown, minValue: 0, maxValue: length.length - 1, onChange: self.handleSlowmodeChange, formatValue: formatSlowmodeCooldown };
-        TableSliderRow = tmp8(16107).TableSliderRow;
+        TableSliderRow = tmp8(16134).TableSliderRow;
         intl3 = tmp8(1114).intl;
         push(numOpens(TableRowGroup, obj, "slowmode-section"));
         return items;
@@ -925,7 +925,7 @@ class ChannelSettingsOverview extends PureComponent {
           tmp5 = tmp;
         }
         const obj = { title: intl2.string(tmp5(1114).t.FGjMZS), description: stringResult, selected: autoArchiveDuration, channel, onSelectDuration: this.handleAutoArchiveDurationChange };
-        const AutoArchiveDurationOptions = tmp5(20213).AutoArchiveDurationOptions;
+        const AutoArchiveDurationOptions = tmp5(20225).AutoArchiveDurationOptions;
         intl2 = tmp5(1114).intl;
         const threadMetadata = channel.threadMetadata;
         autoArchiveDuration = undefined;
@@ -1010,7 +1010,7 @@ class ChannelSettingsOverview extends PureComponent {
         const tmp6 = importDefault;
         const tmp8 = AppChannelApplicationSelectorDefault;
         if (!canManageChannels) {
-          tmp9 = tmp6(20214)(channel);
+          tmp9 = tmp6(20226)(channel);
         }
         return tmp5(tmp8, obj);
       }
@@ -1233,7 +1233,7 @@ class ChannelSettingsOverview extends PureComponent {
         }
         const obj = { description: formatResult, hasIcons: false, children: numOpens(TableSliderRow, obj2) };
         obj2 = { label: intl2.string(intl9.t["/AoSGN"]), value: Math.min(channel.userLimit, tmp), minValue: 0, maxValue: tmp, onChange: this.handleUserLimitChange, formatValue: formatUserLimit };
-        TableSliderRow = tmp3(16107).TableSliderRow;
+        TableSliderRow = tmp3(16134).TableSliderRow;
         intl2 = tmp3(1114).intl;
         const _Math = Math;
         push(numOpens(TableRowGroup, obj, "channel-user-limit"));
@@ -1461,7 +1461,7 @@ class ChannelSettingsOverview extends PureComponent {
       }
       obj3 = { text: stringResult };
       if (channel.defaultForumLayout === self(5259).ForumLayout.GRID) {
-        tmp2Result = tmp2(tmp3(20217).GridSquareIcon, {});
+        tmp2Result = tmp2(tmp3(20229).GridSquareIcon, {});
       } else {
         tmp2Result = tmp2(tmp3(7629).ListViewIcon, {});
       }
@@ -1890,7 +1890,7 @@ class ChannelSettingsOverview extends PureComponent {
           tmp7 = self;
         }
         const TableRowGroup = tmp7(7114).TableRowGroup;
-        const obj2 = { icon: closure_47(tmp7(18976).FolderPlusIcon, {}), label: intl2.string(tmp7(1114).t.vHCZwr), trailing: closure_47(tmp7(7023).TableRow.TrailingText, obj3), arrow: canManageParent, onPress: fn };
+        const obj2 = { icon: closure_47(tmp7(18995).FolderPlusIcon, {}), label: intl2.string(tmp7(1114).t.vHCZwr), trailing: closure_47(tmp7(7023).TableRow.TrailingText, obj3), arrow: canManageParent, onPress: fn };
         const TableRow = tmp7(7023).TableRow;
         intl2 = tmp7(1114).intl;
         fn = undefined;

@@ -1,11 +1,11 @@
-// Module ID: 15180
-// Function ID: 15181
+// Module ID: 11539
+// Function ID: 11540
 // Name: useOrderedConjureTargetGuilds
-// Dependencies: [19, 15125, 2]
+// Dependencies: [19, 11540, 2]
 // Exports: default
 
-// Module 15180 (useOrderedConjureTargetGuilds)
-import useConjureProjectGroupsDefault from "useConjureProjectGroups" /* 15125 */;
+// Module 11539 (useOrderedConjureTargetGuilds)
+import useConjureProjectGroupsDefault from "useConjureProjectGroups" /* 11540 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

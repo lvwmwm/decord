@@ -1,9 +1,9 @@
-// Module ID: 19529
-// Function ID: 19530
+// Module ID: 19548
+// Function ID: 19549
 // Name: StandaloneChannelScreen
-// Dependencies: [19, 17, 5250, 9284, 1071, 5256, 21, 5398, 575, 1637, 504, 5602, 10997, 1114, 5543, 10249, 9285, 7827, 12326, 15276, 9302, 19530, 1510, 12409, 6904, 7938, 6215, 5547, 9299, 12352, 7908, 9308, 1189, 10818, 19535, 14343, 19552, 19571, 19589, 19969, 19664, 19973, 12124, 19986, 19987, 13541, 2]
+// Dependencies: [19, 17, 5250, 9284, 1071, 5256, 21, 5398, 575, 1637, 504, 5602, 10997, 1114, 5543, 10249, 9285, 7827, 12445, 15302, 9302, 19549, 1510, 12526, 6904, 7938, 6215, 5547, 9299, 12471, 7908, 9308, 1189, 10818, 19554, 14426, 19571, 19590, 19608, 19981, 19684, 19985, 12239, 19998, 19999, 13642, 2]
 
-// Module 19529 (StandaloneChannelScreen)
+// Module 19548 (StandaloneChannelScreen)
 import nativeDefault from "native" /* 575 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
@@ -443,16 +443,23 @@ const memoResult = react.memo(function StandaloneChannelScreen(guildId) {
                   result = tmp2Result12.isDMAppChannelOpenedFromPin(stateFromStores.id);
                 }
                 if (tmp22) {
-                  let container;
+                  let container2;
                   if (!result) {
                     fn = () => {
                       const obj = conjureDMAppChannel;
                       return obj.closeDMAppChannel(stateFromStores.id);
                     };
                   }
-                  let tmp45 = null;
-                  const obj12 = { style: memo, children: items9 };
+                  let container = memo;
                   const tmp43 = stateFromStores;
+                  if (stateFromStores.type === navigation.GUILD_APP || tmp22) {
+                    container = memo;
+                    if (!isChatBesideChannelList) {
+                      container = tmp.container;
+                    }
+                  }
+                  let tmp45 = null;
+                  const obj12 = { style: container, children: items9 };
                   if (null != gradientTop) {
                     tmp45 = null;
                     if (!(stateFromStores.type === navigation.GUILD_APP || tmp22)) {
@@ -468,11 +475,11 @@ const memoResult = react.memo(function StandaloneChannelScreen(guildId) {
                   }
                   items9[1] = renderHeaderResult;
                   if (null != gradientTop) {
-                    container = tmp.container;
+                    container2 = tmp.container;
                   } else {
-                    container = contentContainer;
+                    container2 = contentContainer;
                   }
-                  const obj15 = { style: container, children: onBackPress(channelId(isNavigationScreen[41]), obj16) };
+                  const obj15 = { style: container2, children: onBackPress(channelId(isNavigationScreen[41]), obj16) };
                   obj16 = { channel: stateFromStores, headerVisible: !(stateFromStores.type === navigation.GUILD_APP || tmp22), isActive, useBottomNavBar: stateFromStores.type === navigation.GUILD_APP || tmp22, minimizeAppChannel: fn, isNavigationScreen, screenIndex };
                   items9[2] = onBackPress(showCreateThread, obj15);
                   return tmp43(showCreateThread, obj12);

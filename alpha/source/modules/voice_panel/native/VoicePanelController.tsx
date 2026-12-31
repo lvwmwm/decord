@@ -1,18 +1,18 @@
-// Module ID: 20515
-// Function ID: 20516
+// Module ID: 20522
+// Function ID: 20523
 // Name: VoicePanelController
-// Dependencies: [32, 19, 17, 5399, 5249, 5578, 5304, 9133, 14873, 10140, 502, 5250, 2140, 5330, 5595, 5302, 5591, 8179, 12136, 12134, 1071, 5582, 5593, 12137, 21, 20516, 1662, 10149, 1715, 1088, 504, 20517, 13961, 6117, 1114, 9521, 16438, 20518, 5753, 10165, 20519, 1503, 1637, 20523, 12144, 12162, 20524, 12138, 12140, 12, 1273, 1109, 1266, 12221, 12217, 6163, 1259, 12095, 2154, 9172, 10130, 20481, 5431, 20525, 5970, 5992, 5786, 7574, 20526, 20527, 12165, 5320, 20528, 20529, 20534, 20535, 20483, 12146, 12135, 14366, 19337, 2]
+// Dependencies: [32, 19, 17, 5399, 5249, 5578, 5304, 9133, 14954, 10140, 502, 5250, 2140, 5330, 5595, 5302, 5591, 8179, 12251, 12249, 1071, 5582, 5593, 12252, 21, 20523, 1662, 10149, 1715, 1088, 504, 20524, 14050, 6117, 1114, 9521, 16461, 20525, 5753, 10165, 20526, 1503, 1637, 20530, 12258, 12276, 20531, 12253, 11502, 12, 1273, 1109, 1266, 12340, 11504, 6163, 1259, 12210, 2154, 9172, 10130, 20488, 5431, 20532, 5970, 5992, 5786, 7574, 20533, 20534, 12279, 5320, 20535, 20536, 20541, 20542, 20490, 12260, 12250, 14449, 19356, 2]
 // Exports: default
 
-// Module 20515 (VoicePanelController)
+// Module 20522 (VoicePanelController)
 import react_native from "react-native" /* 17 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5320 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
 import CallConstants from "CallConstants" /* 5593 */;
 import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10165 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 12137 */;
-import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 12146 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 12252 */;
+import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 12260 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -20,7 +20,7 @@ import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import ImpersonateStore from "ImpersonateStore" /* 5304 */;
 import AppFreezeStore from "AppFreezeStore" /* 9133 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14873 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14954 */;
 import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10140 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -30,8 +30,8 @@ import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import VoicePanelStore from "VoicePanelStore" /* 8179 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12136 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12134 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12251 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12249 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;

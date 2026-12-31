@@ -1,10 +1,10 @@
-// Module ID: 19491
-// Function ID: 19492
+// Module ID: 19510
+// Function ID: 19511
 // Name: ICYMIMediaMosaic
-// Dependencies: [32, 19, 17, 5399, 5250, 5340, 1392, 9175, 1071, 21, 5398, 575, 6019, 1091, 504, 9142, 1662, 5952, 19492, 6122, 5926, 1114, 8140, 6747, 7032, 9187, 12202, 6992, 19447, 9109, 9180, 1258, 12, 7778, 9103, 6023, 2]
+// Dependencies: [32, 19, 17, 5399, 5250, 5340, 1392, 9175, 1071, 21, 5398, 575, 6019, 1091, 504, 9142, 1662, 5952, 19511, 6122, 5926, 1114, 8140, 6747, 7032, 9187, 12322, 6992, 19466, 9109, 9180, 1258, 12, 7778, 9103, 6023, 2]
 // Exports: default
 
-// Module 19491 (ICYMIMediaMosaic)
+// Module 19510 (ICYMIMediaMosaic)
 import _mod12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,8 +17,8 @@ import MediaSourceUtil from "MediaSourceUtil" /* 9109 */;
 import common_VideoDefault from "common/Video" /* 9142 */;
 import ICYMITypes from "ICYMITypes" /* 9180 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9187 */;
-import ICYMIContext from "ICYMIContext" /* 19447 */;
-import ThumbhashUtils from "ThumbhashUtils" /* 19492 */;
+import ICYMIContext from "ICYMIContext" /* 19466 */;
+import ThumbhashUtils from "ThumbhashUtils" /* 19511 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -677,7 +677,7 @@ export default function ICYMIMediaMosaic(message) {
       analyticsSource: "Channel",
       channelId: message.channel_id,
       contextName: str,
-      contextIcon: "isArray",
+      contextIcon: "DARK",
       originViewOrOriginLayout: ref.current,
       onClose() {
         return _undefined(false);

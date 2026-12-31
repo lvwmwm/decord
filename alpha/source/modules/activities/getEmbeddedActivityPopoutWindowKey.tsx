@@ -1,15 +1,15 @@
-// Module ID: 17014
-// Function ID: 17015
+// Module ID: 17035
+// Function ID: 17036
 // Name: getEmbeddedActivityPopoutWindowKey
-// Dependencies: [2174, 12614, 5249, 5582, 1071, 2160, 5581, 5320, 504, 2]
+// Dependencies: [2174, 12730, 5249, 5582, 1071, 2160, 5581, 5320, 504, 2]
 // Exports: default, getEmbeddedActivityPopoutWindowKeyForApplication, getEmbeddedActivityPopoutWindowKeyForChannel, usePopoutWindowForActivity
 
-// Module 17014 (getEmbeddedActivityPopoutWindowKey)
+// Module 17035 (getEmbeddedActivityPopoutWindowKey)
 import Constants from "Constants" /* 1071 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5320 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 12614 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 12730 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import size from "module_2" /* 2 */;
 

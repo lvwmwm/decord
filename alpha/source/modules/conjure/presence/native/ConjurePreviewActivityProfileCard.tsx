@@ -1,21 +1,21 @@
-// Module ID: 19042
-// Function ID: 19043
+// Module ID: 19061
+// Function ID: 19062
 // Name: ConjurePreviewActivityProfileCard
-// Dependencies: [32, 19, 17, 2174, 11046, 5552, 19041, 21, 5398, 575, 1384, 8154, 1189, 504, 8009, 16404, 16387, 19043, 10838, 9569, 1114, 5553, 4499, 19044, 7887, 5926, 6122, 1419, 8098, 16394, 16397, 16417, 5940, 13070, 19045, 2]
+// Dependencies: [32, 19, 17, 2174, 11048, 5552, 19060, 21, 5398, 575, 1384, 8154, 1189, 504, 8009, 16427, 16410, 19062, 10838, 9569, 1114, 5553, 4499, 19063, 7887, 5926, 6122, 1419, 8098, 16417, 16420, 16440, 5940, 13174, 19064, 2]
 // Exports: default
 
-// Module 19042 (ConjurePreviewActivityProfileCard)
+// Module 19061 (ConjurePreviewActivityProfileCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 8154 */;
-import joinConjurePreviewActivityDefault from "joinConjurePreviewActivity" /* 19044 */;
+import joinConjurePreviewActivityDefault from "joinConjurePreviewActivity" /* 19063 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import ConjurePreviewPauseStore from "ConjurePreviewPauseStore" /* 11046 */;
+import ConjurePreviewPauseStore from "ConjurePreviewPauseStore" /* 11048 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19041 */;
+import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19060 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -36,7 +36,7 @@ let size1;
 let size2;
 let tmp3;
 let unpackModuleId;
-const LinkExternalSmallIcon = tmp3(13070);
+const LinkExternalSmallIcon = tmp3(13174);
 function MaybeLink(href) {
   href = href.href;
   const children = href.children;

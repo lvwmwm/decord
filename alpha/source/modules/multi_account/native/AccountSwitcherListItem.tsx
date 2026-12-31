@@ -1,17 +1,17 @@
-// Module ID: 15966
-// Function ID: 15967
+// Module ID: 15993
+// Function ID: 15994
 // Name: AccountSwitcherListItem
-// Dependencies: [19, 17, 1411, 5600, 1392, 13932, 21, 5398, 504, 7851, 575, 6139, 5926, 1114, 7032, 5432, 1189, 5599, 2]
+// Dependencies: [19, 17, 1411, 5600, 1392, 14021, 21, 5398, 504, 7851, 575, 6139, 5926, 1114, 7032, 5432, 1189, 5599, 2]
 // Exports: default
 
-// Module 15966 (AccountSwitcherListItem)
+// Module 15993 (AccountSwitcherListItem)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import react_native from "react-native" /* 5432 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
-import MultiAccountStore from "MultiAccountStore" /* 13932 */;
+import MultiAccountStore from "MultiAccountStore" /* 14021 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import UserRecord from "UserRecord" /* 1411 */;
@@ -123,7 +123,7 @@ export default function AccountSwitcherListItem(arg0) {
     const merged = Object.assign(sortHandlers);
     items2 = [leading, , ];
     const obj8 = { style: tmp.accountInfo, children: items3 };
-    const obj9 = { user: obj3, guildId: "isArray" };
+    const obj9 = { user: obj3, guildId: "DARK" };
     items3 = [React4(native.Avatar, obj9), ];
     const obj10 = { style: tmp.accountListTag, children: items5 };
     const obj11 = { style: tmp.tagContainer, children: items4 };

@@ -1,8 +1,8 @@
-// Module ID: 13669
-// Function ID: 13670
+// Module ID: 13764
+// Function ID: 13765
 // Dependencies: [2]
 
-// Module 13669
+// Module 13764
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/app_launcher/app_dock_no_permissions_light-3x.png.js");

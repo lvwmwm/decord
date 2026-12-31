@@ -1,21 +1,21 @@
-// Module ID: 13602
-// Function ID: 13603
+// Module ID: 13697
+// Function ID: 13698
 // Name: FrecencySection
-// Dependencies: [32, 19, 17, 5249, 13603, 1071, 21, 5398, 575, 11223, 1258, 7841, 13604, 12804, 504, 11225, 5786, 1662, 5952, 1114, 9497, 13605, 13601, 2126, 9363, 13606, 5926, 10249, 13518, 7032, 13607, 8485, 6122, 13613, 2]
+// Dependencies: [32, 19, 17, 5249, 13698, 1071, 21, 5398, 575, 11225, 1258, 7841, 13699, 12916, 504, 11227, 5786, 1662, 5952, 1114, 9497, 13700, 13696, 2126, 9363, 13701, 5926, 10249, 11372, 7032, 13702, 8485, 6122, 13708, 2]
 // Exports: default
 
-// Module 13602 (FrecencySection)
+// Module 13697 (FrecencySection)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 11223 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 11225 */;
-import FrecencySectionStore2 from "FrecencySectionStore" /* 13603 */;
-import react2 from "react" /* 13604 */;
-import FrecencySectionStoreActionCreators from "FrecencySectionStoreActionCreators" /* 13605 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 11225 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 11227 */;
+import FrecencySectionStore2 from "FrecencySectionStore" /* 13698 */;
+import react2 from "react" /* 13699 */;
+import FrecencySectionStoreActionCreators from "FrecencySectionStoreActionCreators" /* 13700 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -42,7 +42,7 @@ let size1;
 let size2;
 let tmp6;
 let unpackModuleId;
-const ChevronSmallDownIcon = tmp6(13518);
+const ChevronSmallDownIcon = tmp6(11372);
 function Placeholder() {
   let items;
   let items1;
@@ -72,7 +72,7 @@ function FrecentActivityOneClickCTA(context) {
   let onActivityItemSelected;
   let tmp6;
   let tmp7;
-  const f108405 = () => {
+  const f108752 = () => {
     const items = [EmbeddedActivitiesStore.isLaunchingActivity(), ];
     let id;
     const getLaunchState = EmbeddedActivitiesStore.getLaunchState;
@@ -92,8 +92,8 @@ function FrecentActivityOneClickCTA(context) {
   let id = react.useId();
   let items = [EmbeddedActivitiesStore];
   const obj3 = context(handleActivityItemSelected[14]);
-  [tmp6, tmp7] = obj3.useStateFromStoresArray(items, f108405);
-  _slicedToArray(obj3.useStateFromStoresArray(items, f108405), 2);
+  [tmp6, tmp7] = obj3.useStateFromStoresArray(items, f108752);
+  _slicedToArray(obj3.useStateFromStoresArray(items, f108752), 2);
   let isLaunching = null != tmp7;
   const obj4 = context(handleActivityItemSelected[30]);
   const obj5 = { context, applicationId: app.applicationId };
@@ -135,7 +135,7 @@ function FrecentApp(app) {
   if (null == app.section) {
     return null;
   } else {
-    const obj4 = app(13601);
+    const obj4 = app(13696);
     const appLauncherIconSource = obj4.getAppLauncherIconSource(app.section.application);
     let obj = {
       style: disabled ? tmp.appContainerDisabled : tmp.appContainer,
@@ -171,7 +171,7 @@ function FrecentApp(app) {
     }
     items = [tmp3, ];
     const obj3 = { submitting, style: tmp.submittingOverlay };
-    items[1] = closure_11(tmp7(13613).SubmittingOverlay, obj3);
+    items[1] = closure_11(tmp7(13708).SubmittingOverlay, obj3);
     return tmp10(PressableOpacity, obj, app.applicationId);
   }
 }
@@ -282,9 +282,9 @@ export default function FrecencySection(loading) {
         }
         const obj = { num: length, section_name: RECENT_COMMANDS, location: AppLauncherTypes.AppLauncherLocations.HOME };
         if (tmp9 === tmp10.APPS) {
-          RECENT_COMMANDS = tmp5(11225).AppLauncherSectionName.RECENT_APPS;
+          RECENT_COMMANDS = tmp5(11227).AppLauncherSectionName.RECENT_APPS;
         } else {
-          RECENT_COMMANDS = tmp5(11225).AppLauncherSectionName.RECENT_COMMANDS;
+          RECENT_COMMANDS = tmp5(11227).AppLauncherSectionName.RECENT_COMMANDS;
         }
         trackWithMetadata(APP_LAUNCHER_FRECENTS_SEEN, obj);
       }

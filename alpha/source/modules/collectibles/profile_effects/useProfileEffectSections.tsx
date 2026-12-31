@@ -1,10 +1,10 @@
-// Module ID: 17193
-// Function ID: 17194
+// Module ID: 17214
+// Function ID: 17215
 // Name: useProfileEffectSections
 // Dependencies: [32, 19, 8522, 8538, 1073, 563, 8534, 1114, 8895, 2]
 // Exports: default
 
-// Module 17193 (useProfileEffectSections)
+// Module 17214 (useProfileEffectSections)
 import react from "react" /* 19 */;
 import intl4 from "intl" /* 1114 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 8534 */;

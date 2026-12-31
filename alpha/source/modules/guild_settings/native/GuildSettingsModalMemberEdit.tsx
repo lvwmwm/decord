@@ -1,10 +1,10 @@
-// Module ID: 13090
-// Function ID: 13091
+// Module ID: 13194
+// Function ID: 13195
 // Name: GuildSettingsModalMemberEdit
-// Dependencies: [19, 17, 5268, 5306, 5311, 5305, 5262, 5330, 1392, 13091, 1071, 21, 5398, 575, 5335, 12, 7022, 11163, 7023, 1114, 7114, 5431, 8093, 7051, 5599, 5926, 9496, 5318, 8420, 5925, 1189, 7136, 13092, 13093, 6116, 13098, 1509, 504, 38, 13089, 13057, 7576, 13103, 13109, 6885, 7535, 2]
+// Dependencies: [19, 17, 5268, 5306, 5311, 5305, 5262, 5330, 1392, 13195, 1071, 21, 5398, 575, 5335, 12, 7022, 11165, 7023, 1114, 7114, 5431, 8093, 7051, 5599, 5926, 9496, 5318, 8420, 5925, 1189, 7136, 13196, 13197, 6116, 13202, 1509, 504, 38, 13193, 11518, 7576, 13207, 13213, 6885, 7535, 2]
 // Exports: default
 
-// Module 13090 (GuildSettingsModalMemberEdit)
+// Module 13194 (GuildSettingsModalMemberEdit)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
@@ -20,10 +20,10 @@ import ToastUtils from "ToastUtils" /* 6116 */;
 import NavigatorHeader2 from "NavigatorHeader" /* 7051 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 8093 */;
 import BotTagDefault from "BotTag" /* 9496 */;
-import useCanToggleCommunicationDisableOnUser from "useCanToggleCommunicationDisableOnUser" /* 13089 */;
-import GuildSettingsModalMembersActionCreatorsDefault from "GuildSettingsModalMembersActionCreators" /* 13092 */;
-import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 13093 */;
-import TransferOwnershipModalActionCreatorsDefault from "TransferOwnershipModalActionCreators" /* 13098 */;
+import useCanToggleCommunicationDisableOnUser from "useCanToggleCommunicationDisableOnUser" /* 13193 */;
+import GuildSettingsModalMembersActionCreatorsDefault from "GuildSettingsModalMembersActionCreators" /* 13196 */;
+import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 13197 */;
+import TransferOwnershipModalActionCreatorsDefault from "TransferOwnershipModalActionCreators" /* 13202 */;
 import react from "react" /* 19 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -31,7 +31,7 @@ import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;
-import GuildSettingsModalMembersStore from "GuildSettingsModalMembersStore" /* 13091 */;
+import GuildSettingsModalMembersStore from "GuildSettingsModalMembersStore" /* 13195 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

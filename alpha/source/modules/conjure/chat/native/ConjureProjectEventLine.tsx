@@ -1,10 +1,10 @@
-// Module ID: 19765
-// Function ID: 19766
+// Module ID: 19786
+// Function ID: 19787
 // Name: ConjureProjectEventLine
-// Dependencies: [19, 17, 8052, 8061, 21, 5398, 575, 19753, 19695, 5925, 5926, 19766, 19738, 504, 1114, 4499, 19768, 5940, 19770, 2]
+// Dependencies: [19, 17, 8052, 8061, 21, 5398, 575, 19774, 19713, 5925, 5926, 19787, 19759, 504, 1114, 4499, 19789, 5940, 19791, 2]
 // Exports: default
 
-// Module 19765 (ConjureProjectEventLine)
+// Module 19786 (ConjureProjectEventLine)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -12,8 +12,8 @@ import _modDef4499 from "module_4499" /* 4499 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 8052 */;
-import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19695 */;
-import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 19753 */;
+import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19713 */;
+import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 19774 */;
 import react from "react" /* 19 */;
 import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8061 */;
 import Fragment from "Fragment" /* 21 */;
@@ -77,8 +77,8 @@ export default function ConjureProjectEventLine(projectId) {
   }
   const onInputFocusChange = projectId.onInputFocusChange;
   const tmp = closure_10();
-  const tmp4 = askId(19766)(projectId, event, renderMention);
-  const tmp5 = askId(19738)(projectId, event, askId);
+  const tmp4 = askId(19787)(projectId, event, renderMention);
+  const tmp5 = askId(19759)(projectId, event, askId);
   let obj = projectId(504);
   const items = [ConjureManagedCopyStore];
   const items1 = [projectId];
@@ -86,7 +86,7 @@ export default function ConjureProjectEventLine(projectId) {
   const stateFromStores = obj.useStateFromStores(items, () => null != ConjureManagedCopyStore.getCopy(projectId), items1);
   if ("voice_channel_pin" === event.type) {
     const obj2 = { projectId };
-    return closure_7(askId(19768), obj2);
+    return closure_7(askId(19789), obj2);
   } else if ("upstream_update_notice" === event.type) {
     const Stack2 = tmp6(5925).Stack;
     const obj3 = { variant: "body-md/normal", color: "text-default", children: tmp4 };
@@ -109,8 +109,8 @@ export default function ConjureProjectEventLine(projectId) {
     let remixedEventBullets;
     if ("remixed" === event.type) {
       let tmp10 = true === event.copy;
-      const getRemixedEventBullets = projectId(19766).getRemixedEventBullets;
-      projectId(19766);
+      const getRemixedEventBullets = projectId(19787).getRemixedEventBullets;
+      projectId(19787);
       if (!tmp10) {
         tmp10 = stateFromStores;
       }
@@ -135,7 +135,7 @@ export default function ConjureProjectEventLine(projectId) {
       let tmp15Result = null;
       if (null != tmp5) {
         const obj11 = { projectId, kind: "settings", request: tmp5.request, askId, onInputFocusChange };
-        tmp15Result = tmp15(tmp2(19770), obj11);
+        tmp15Result = tmp15(tmp2(19791), obj11);
       }
       const obj12 = { children: items5 };
       items5[1] = tmp15Result;

@@ -1,10 +1,10 @@
-// Module ID: 11921
-// Function ID: 11922
+// Module ID: 12085
+// Function ID: 12086
 // Name: useGuildMemberVerification
-// Dependencies: [19, 12, 11922, 2]
+// Dependencies: [19, 12, 12086, 2]
 // Exports: default
 
-// Module 11921 (useGuildMemberVerification)
+// Module 12085 (useGuildMemberVerification)
 import _mod12 from "module_12" /* 12 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

@@ -1,9 +1,9 @@
-// Module ID: 18818
-// Function ID: 18819
+// Module ID: 18837
+// Function ID: 18838
 // Name: MainTabsNavigatorPanel
-// Dependencies: [32, 19, 17, 1071, 5256, 21, 3, 5398, 575, 18819, 5544, 1510, 5547, 12204, 12446, 12205, 18820, 5992, 18821, 5966, 1109, 18822, 8191, 18825, 1662, 7053, 9301, 12168, 18826, 18827, 7190, 18834, 18835, 19520, 19521, 19522, 20129, 19306, 12169, 2]
+// Dependencies: [32, 19, 17, 1071, 5256, 21, 3, 5398, 575, 18838, 5544, 1510, 5547, 12324, 12563, 12325, 18839, 5992, 18840, 5966, 1109, 12314, 18841, 8191, 18844, 1662, 7053, 9301, 12282, 18845, 18846, 7190, 18853, 18854, 19539, 19540, 19541, 20141, 19325, 12283, 2]
 
-// Module 18818 (MainTabsNavigatorPanel)
+// Module 18837 (MainTabsNavigatorPanel)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
@@ -11,9 +11,9 @@ import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import transitionToChannel from "transitionToChannel" /* 5966 */;
 import ChatInputUtils from "ChatInputUtils" /* 5992 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
-import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18819 */;
-import PanelsNavigationUtils from "PanelsNavigationUtils" /* 18820 */;
-import ChannelScreenAnimatedFrameDefault from "ChannelScreenAnimatedFrame" /* 18825 */;
+import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18838 */;
+import PanelsNavigationUtils from "PanelsNavigationUtils" /* 18839 */;
+import ChannelScreenAnimatedFrameDefault from "ChannelScreenAnimatedFrame" /* 18844 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -38,23 +38,23 @@ let react = react_mod;
 ({ ComponentActions: metroImportAll, ME: c9 } = Constants);
 const isStaticChannelRoute = ChannelConstants.isStaticChannelRoute;
 ({ jsx: unpackModuleId, jsxs: closure_12 } = Fragment);
-const tmp5 = new LoggerDefault("MainTabsNavigatorPanel");
+let tmp5 = new LoggerDefault("MainTabsNavigatorPanel");
 let closure_13 = tmp5;
 let obj = { container: { flex: 1 }, containerBackground: obj2, tabsContainer: { flex: 1 } };
 obj2 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 let closure_14 = createStyles.createStyles(obj);
-let closure_15 = { code: "(function MainTabsNavigatorPanelTsx1(){let[translateX,highestFullyRenderedScreenIndex]=this.__closure;return{opacity:translateX.get()>0&&highestFullyRenderedScreenIndex.get()<1?1:0};})" };
+let closure_15 = { code: "(function MainTabsNavigatorPanelTsx1(){let[translateX,highestFullyRenderedScreenIndex,useGuildAppZoomTransition,maxWidth,interpolate,workletClamp]=this.__closure;const currentTranslateX=translateX.get();const visible=currentTranslateX>0&&highestFullyRenderedScreenIndex.get()<1;if(!useGuildAppZoomTransition){return{opacity:visible?1:0,transform:[{scale:1}]};}const progress=maxWidth>0?Math.max(0,Math.min(1,1-currentTranslateX/maxWidth)):1;return{opacity:visible?1:0,transform:[{scale:interpolate(progress,[0,1],[1,0.94],workletClamp)}]};})" };
 const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
   let SidebarCoachmarkOverlay;
+  let _undefined;
   let c3;
-  let channelId1;
+  let c7;
+  let channelId2;
   let closure_2;
   let closure_4;
   let closure_6;
-  let closure_7;
   let first1;
   let first3;
-  let first4;
   let flag2;
   let isChatBesideChannelList;
   let isChatLockedOpen;
@@ -65,19 +65,26 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
   let items19;
   let obj10;
   let obj9;
+  let prop;
+  let prop1;
   let ref;
+  let tmp18;
   let tmp25;
-  let tmp41;
-  let tmp60;
-  let tmp61;
-  let tmp62;
+  let tmp45;
+  let tmp67;
+  let tmp68;
+  let tmp69;
+  let tmp70;
+  let tmp71;
   let tmp72;
   let tmp73;
-  let tmp78;
-  let tmp79;
-  let tmp81;
+  let tmp83;
+  let tmp84;
+  let tmp89;
+  let tmp91;
+  let tmp93;
   let type1;
-  const f139992 = () => first4;
+  const f140108 = () => first3;
   let flag = showHeaderGradient.showHeaderGradient;
   if (flag === undefined) {
     flag = true;
@@ -89,7 +96,7 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
   react = undefined;
   first1 = undefined;
   closure_6 = undefined;
-  closure_7 = undefined;
+  c7 = undefined;
   let first2;
   let ref2;
   let handleExit;
@@ -109,6 +116,7 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
   const tmp3 = drawerWidth;
   let obj = navigation(drawerWidth[11]);
   navigation = obj.useNavigation();
+  const tmp5 = isChatLockedOpen;
   let tmp6 = isChatLockedOpen(drawerWidth[12])();
   ({ isChatBesideChannelList, isChatLockedOpen } = tmp6);
   let obj2 = navigation(drawerWidth[13]);
@@ -125,7 +133,7 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
   let obj3 = react;
   _slicedToArray = react.useRef(isChatLockedOpen);
   react = react.useRef(false);
-  const items = [isChatLockedOpen];
+  let items = [isChatLockedOpen];
   const layoutEffect = react.useLayoutEffect(() => {
     if (ref.current !== isChatLockedOpen) {
       ref.current = isChatLockedOpen;
@@ -141,7 +149,7 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
       closure_4.current = true;
     }
   }, items);
-  const arr2 = isChatLockedOpen(tmp3[9])(navigation);
+  const arr2 = tmp5(tmp3[9])(navigation);
   const first = arr2[0];
   let type;
   if (first != null) {
@@ -149,10 +157,11 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
   }
   const tmp14 = type === tmp2(tmp3[9]).ChannelScreenType.DEFAULT;
   [first1, closure_6] = obj3.useState(tmp14);
-  [first3, closure_7] = obj3.useState(tmp14);
+  [tmp18, c7] = _slicedToArray(obj3.useState(tmp14), 2);
   first2 = arr2[0];
+  const tmp17 = _slicedToArray(obj3.useState(tmp14), 2);
   ref2 = obj3.useRef(first2);
-  const items1 = [first2];
+  let items1 = [first2];
   const effect = obj3.useEffect(() => {
     ref2.current = first2;
   }, items1);
@@ -185,16 +194,16 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
       navigation.pop(num2);
     }
   }, items2);
-  first4 = undefined;
+  first3 = undefined;
   closure_2 = undefined;
   c3 = undefined;
-  [first4, closure_2] = obj3.useState(() => {
+  [first3, closure_2] = obj3.useState(() => {
     const obj = navigation(drawerWidth[9]);
     return obj.isActiveTabsGuilds(navigation.getState());
   });
-  [tmp25, c3] = obj3.useState(f139992);
+  [tmp25, c3] = obj3.useState(f140108);
   const items3 = [navigation];
-  _slicedToArray(obj3.useState(f139992), 2);
+  _slicedToArray(obj3.useState(f140108), 2);
   const effect1 = obj3.useEffect(() => {
     let addListenerResult1;
     let state;
@@ -216,7 +225,7 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
     if (current != null) {
       addListenerResult = current.addListener("state", handleStateChange);
     }
-    first4 = addListenerResult;
+    first3 = addListenerResult;
     addListenerResult1 = undefined;
     if (current != null) {
       addListenerResult1 = current.addListener("ready", handleStateChange);
@@ -225,17 +234,17 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
     addListenerResult1(tmpResult.isActiveTabsGuilds(obj2.getState()));
     return () => {
       state();
-      if (first4 != null) {
-        first4();
+      if (first3 != null) {
+        first3();
       }
       if (addListenerResult1 != null) {
         addListenerResult1();
       }
     };
   }, items3);
-  const items4 = [first4];
+  const items4 = [first3];
   const effect2 = obj3.useEffect(() => {
-    _undefined(first4);
+    _undefined(first3);
   }, items4);
   let tmp2Result = tmp2(tmp3[18]);
   let tmp30 = isChatBesideChannelList;
@@ -249,7 +258,7 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
     let channelId;
     let guildId;
     closure_6(arg0);
-    closure_7(arg0);
+    _undefined(arg0);
     ref3.current = false;
     if (arg0) {
       if (null != ref2.current) {
@@ -294,7 +303,7 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
   const callback2 = obj3.useCallback((arg0) => {
     const tmp = arg0;
     if (tmp) {
-      closure_7(true);
+      _undefined(true);
     }
   }, []);
   let tmp35 = null != first2;
@@ -308,20 +317,39 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
     tmp35 = first2.type !== tmp2(tmp3[9]).ChannelScreenType.FALLBACK_RENDERED;
   }
   logger = tmp35;
-  let tmp37 = tmp30;
-  const tmp5Result = isChatLockedOpen(tmp3[21]);
-  if (tmp30) {
-    tmp37 = isChatLockedOpen;
+  let channelId;
+  const useIsGuildAppZoomChannel = tmp2(tmp3[21]).useIsGuildAppZoomChannel;
+  tmp2(tmp3[21]);
+  if (first2 != null) {
+    channelId = first2.channelId;
   }
-  const first5 = arr2[0];
-  const obj4 = { canDrag: !tmp37 && tmp35, onVisibilityChange: callback1, onPreMovement: callback2, onDragStart: callback3, startShown: type1 === tmp2(tmp3[9]).ChannelScreenType.DEFAULT, openWidth: tmp41, foldSeam: seam };
+  let showCreateThread;
+  if (first2 != null) {
+    showCreateThread = first2.showCreateThread;
+  }
+  const tmp39 = useIsGuildAppZoomChannel(channelId, showCreateThread) && !isChatBesideChannelList;
+  let tmp41 = tmp30;
+  const tmp5Result = tmp5(tmp3[22]);
+  if (tmp30) {
+    tmp41 = isChatLockedOpen;
+  }
+  const first4 = arr2[0];
+  const obj4 = { canDrag: !tmp41 && tmp35 && !tmp39, onVisibilityChange: callback1, onPreMovement: callback2, onDragStart: callback3, startShown: type1 === tmp2(tmp3[9]).ChannelScreenType.DEFAULT, openWidth: tmp45, foldSeam: seam, openAnimationConfig: prop, closeAnimationConfig: prop1 };
   type1 = undefined;
-  if (first5 != null) {
-    type1 = first5.type;
+  if (first4 != null) {
+    type1 = first4.type;
   }
-  tmp41 = undefined;
+  tmp45 = undefined;
   if (tmp30) {
-    tmp41 = drawerWidth;
+    tmp45 = drawerWidth;
+  }
+  prop = undefined;
+  if (tmp39) {
+    prop = tmp2(tmp3[21]).APP_CHANNEL_ZOOM_OPEN_CONFIG;
+  }
+  prop1 = undefined;
+  if (tmp39) {
+    prop1 = tmp2(tmp3[21]).APP_CHANNEL_ZOOM_CLOSE_CONFIG;
   }
   const tmp5ResultResult = tmp5Result(obj4);
   panelGestureContext = tmp5ResultResult.panelGestureContext;
@@ -372,7 +400,7 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
         }
         const result = set(num4);
         closure_6(tmp6);
-        closure_7(tmp6);
+        _undefined(tmp6);
       } else if (tmp6) {
         if (ref3.current) {
           ref3.current = false;
@@ -388,12 +416,12 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
       }
     }
   }, items8);
-  let channelId;
+  let channelId1;
   const useEffect2 = obj3.useEffect;
   if (first2 != null) {
-    channelId = first2.channelId;
+    channelId1 = first2.channelId;
   }
-  const items9 = [channelId];
+  const items9 = [channelId1];
   const effect21 = useEffect2(() => {
     const firstScreen = ref4.current.firstScreen;
     let type;
@@ -419,15 +447,15 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
   }, items10);
   const items11 = [callback4, first1, isChatLockedOpen, tmp30];
   if (tmp30) {
-    let tmp52;
-    let tmp71Result4;
+    let tmp58;
+    let tmp82Result4;
     if (isChatLockedOpen) {
       let num = 1;
-      tmp52 = arr2.length <= 1;
+      tmp58 = arr2.length <= 1;
     }
-    let tmp53 = first1;
-    if (!tmp53) {
-      tmp53 = tmp25 && isChatLockedOpen;
+    let tmp59 = first1;
+    if (!tmp59) {
+      tmp59 = tmp25 && isChatLockedOpen;
     }
     const items12 = [isChatLockedOpen, tmp30, maxWidth, translateX];
     const memo1 = obj3.useMemo(() => {
@@ -438,51 +466,80 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
       }
       return tmp;
     }, items12);
-    const useSharedValue = tmp2(tmp3[24]).useSharedValue;
+    const useSharedValue = tmp2(tmp3[25]).useSharedValue;
     let num2 = 0;
     let num3 = 0;
-    tmp2(tmp3[24]);
+    tmp2(tmp3[25]);
     if (translateX.get() > 0) {
       num3 = -1;
     }
     const sharedValue = useSharedValue(num3);
-    const items13 = [translateX, translateX, sharedValue];
+    const CLAMP = tmp2(tmp3[25]).Extrapolation.CLAMP;
+    const items13 = [translateX, translateX, sharedValue, tmp39, maxWidth, , ];
+    const useAnimatedStyle = tmp2(tmp3[25]).useAnimatedStyle;
+    tmp2(tmp3[25]);
+    items13[5] = tmp2(tmp3[25]).interpolate;
+    items13[6] = CLAMP;
     let c0;
     let c1;
-    [tmp60, tmp61, tmp62] = items13;
-    const tmp2Result6 = tmp2(tmp3[24]);
+    let c2;
+    c3 = undefined;
+    let c4;
+    let c5;
+    [tmp67, tmp68, tmp69, tmp70, tmp71, tmp72, tmp73] = items13;
     class MainTabsNavigatorPanelTsx1 {
       constructor() {
-        let opacity = 0;
-        if (_undefined.get() > 0) {
-          opacity = 0;
-          if (_undefined2.get() < 1) {
-            opacity = 1;
+        let items;
+        let items1;
+        const value = _undefined.get();
+        const tmp2 = value > 0 && _undefined2.get() < 1;
+        const tmp4 = c2;
+        if (tmp4) {
+          let num4 = 1;
+          if (c3 > 0) {
+            const _Math = Math;
+            const _Math2 = Math;
+            num4 = Math.max(0, Math.min(1, 1 - value / tmp5));
           }
+          let num5 = 0;
+          if (tmp2) {
+            num5 = 1;
+          }
+          const obj2 = { opacity: num5, transform: items };
+          items = [{ scale: _undefined3(num4, [0, 1], [1, 0.94], c5) }];
+          const obj3 = { scale: _undefined3(num4, [0, 1], [1, 0.94], c5) };
+          return obj2;
+        } else {
+          let num2 = 0;
+          if (tmp2) {
+            num2 = 1;
+          }
+          const obj = { opacity: num2, transform: items1 };
+          items1 = [{ scale: 1 }];
+          return obj;
         }
-        return { opacity };
       }
     }
-    const items14 = [tmp61, tmp62];
+    const items14 = [tmp68, tmp69, tmp70, tmp71, tmp72, tmp73];
     MainTabsNavigatorPanelTsx1.__closure = items14;
-    let num4 = 9133325578128;
-    MainTabsNavigatorPanelTsx1.__workletHash = 9133325578128;
-    MainTabsNavigatorPanelTsx1.__initData = tmp60;
-    const animatedStyle = tmp2Result6.useAnimatedStyle(MainTabsNavigatorPanelTsx1);
-    const tmp64 = isChatLockedOpen(tmp3[25])("channel_list_scrim");
-    const tmp2Result7 = tmp2(tmp3[26]);
-    const isCustomThemeActive = tmp2Result7.useIsCustomThemeActive();
+    let num4 = 4121294398312;
+    MainTabsNavigatorPanelTsx1.__workletHash = 4121294398312;
+    MainTabsNavigatorPanelTsx1.__initData = tmp67;
+    const animatedStyle = useAnimatedStyle(MainTabsNavigatorPanelTsx1);
+    const tmp75 = tmp5(tmp3[26])("channel_list_scrim");
+    const tmp2Result9 = tmp2(tmp3[27]);
+    const isCustomThemeActive = tmp2Result9.useIsCustomThemeActive();
     const obj6 = { value: memo, children: items15 };
-    const Provider = tmp5(tmp3[27]).Provider;
-    let tmp68Result = null;
-    const tmp2Result8 = tmp2(tmp3[28]);
-    if (tmp2Result8.isJankScreenReportingEnabled()) {
-      const obj7 = { translateX, maxWidth, channelId: channelId1, showCreateThread: flag2 };
-      channelId1 = undefined;
-      const tmp5Result4 = isChatLockedOpen(tmp3[29]);
-      const tmp68 = isNavigatorPanelsBesideChannelList;
+    const Provider = tmp5(tmp3[28]).Provider;
+    let tmp79Result = null;
+    const tmp2Result10 = tmp2(tmp3[29]);
+    if (tmp2Result10.isJankScreenReportingEnabled()) {
+      const obj7 = { translateX, maxWidth, channelId: channelId2, showCreateThread: flag2 };
+      channelId2 = undefined;
+      const tmp5Result4 = tmp5(tmp3[30]);
+      const tmp79 = isNavigatorPanelsBesideChannelList;
       if (first2 != null) {
-        channelId1 = first2.channelId;
+        channelId2 = first2.channelId;
       }
       flag2 = undefined;
       if (first2 != null) {
@@ -491,83 +548,89 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
       if (flag2 == null) {
         flag2 = false;
       }
-      tmp68Result = tmp68(tmp5Result4, obj7);
+      tmp79Result = tmp79(tmp5Result4, obj7);
     }
-    items15 = [tmp68Result, ];
+    items15 = [tmp79Result, ];
     const items16 = [tmp.container, ];
     let containerBackground = !isCustomThemeActive;
-    const obj8 = { gesture, children: isNavigatorPanelsBesideChannelList(tmp72, obj9) };
-    const GestureDetector = tmp2(tmp3[30]).GestureDetector;
-    tmp72 = first1;
+    const obj8 = { gesture, children: isNavigatorPanelsBesideChannelList(tmp83, obj9) };
+    const GestureDetector = tmp2(tmp3[31]).GestureDetector;
+    tmp83 = first1;
     if (!isCustomThemeActive) {
       containerBackground = tmp.containerBackground;
     }
     items16[1] = containerBackground;
     obj9 = { style: items16, collapsable: false, children: ref3(SidebarCoachmarkOverlay, obj10) };
-    SidebarCoachmarkOverlay = tmp2(tmp3[31]).SidebarCoachmarkOverlay;
-    const obj11 = { style: items17, accessibilityElementsHidden: tmp73, importantForAccessibility: str2, children: items18 };
+    SidebarCoachmarkOverlay = tmp2(tmp3[32]).SidebarCoachmarkOverlay;
+    const obj11 = { style: items17, accessibilityElementsHidden: tmp84, importantForAccessibility: str2, children: items18 };
     items17 = [tmp.tabsContainer, animatedStyle];
     obj10 = { enabled: tmp25, children: items19 };
-    tmp73 = !tmp52;
-    const View = tmp5(tmp3[24]).View;
-    items18 = [isNavigatorPanelsBesideChannelList(tmp5(tmp3[32]), {}), ];
-    let tmp71Result;
-    if (tmp64) {
-      const obj12 = { translateX, maxWidth };
-      tmp71Result = tmp71(tmp2(tmp3[33]).MainTabsContentScrim, obj12);
+    tmp84 = !tmp58;
+    const View = tmp5(tmp3[25]).View;
+    items18 = [isNavigatorPanelsBesideChannelList(tmp5(tmp3[33]), {}), ];
+    let tmp82Result;
+    if (tmp75) {
+      if (!tmp39) {
+        const obj12 = { translateX, maxWidth };
+        tmp82Result = tmp82(tmp2(tmp3[34]).MainTabsContentScrim, obj12);
+      }
     }
-    items18[1] = tmp71Result;
+    items18[1] = tmp82Result;
     items19 = [ref3(View, obj11), , , , ];
-    let tmp71Result3 = null;
+    let tmp82Result3 = null;
     if (flag) {
-      tmp71Result3 = tmp71(tmp5(tmp3[34]), {});
+      tmp82Result3 = tmp82(tmp5(tmp3[35]), {});
     }
-    items19[1] = tmp71Result3;
+    items19[1] = tmp82Result3;
     if (arr2.length > 0) {
-      const obj13 = { screens: arr2, screenStackActive: tmp53, screenStackVisible: tmp78, navigationTTIStackVisible: tmp53, translateX, isDragging, maxWidth, highestFullyRenderedScreenIndex: sharedValue, shouldFreeze: !tmp30, focusChatPressableComponent: tmp51, firstScreenWidth: tmp79, firstScreenFrame: memo1 };
-      tmp78 = tmp53;
-      const tmp5Result5 = isChatLockedOpen(tmp3[35]);
-      if (!tmp53) {
-        tmp78 = tmp30;
+      const obj13 = { screens: arr2, screenStackActive: tmp59, screenStackVisible: tmp89, navigationTTIStackVisible: tmp59, translateX, isDragging, maxWidth, highestFullyRenderedScreenIndex: sharedValue, shouldFreeze: !tmp30, focusChatPressableComponent: tmp57, firstScreenWidth: tmp91, firstScreenFrame: memo1, useFirstScreenZoomTransition: tmp39 };
+      tmp89 = tmp59;
+      const tmp5Result5 = tmp5(tmp3[36]);
+      if (!tmp59) {
+        tmp89 = tmp39 && tmp18;
       }
-      if (!tmp53) {
-        tmp53 = first3;
+      if (!tmp89) {
+        tmp89 = tmp30;
       }
-      tmp79 = undefined;
+      if (!tmp59) {
+        tmp59 = tmp18;
+      }
+      tmp91 = undefined;
       if (tmp30) {
         if (isChatLockedOpen) {
-          tmp79 = tmp8;
+          tmp91 = tmp8;
         }
       }
-      tmp71Result4 = tmp71(tmp5Result5, obj13);
+      tmp82Result4 = tmp82(tmp5Result5, obj13);
     } else {
-      tmp71Result4 = null;
+      tmp82Result4 = null;
       if (tmp30) {
-        tmp71Result4 = null;
+        tmp82Result4 = null;
         if (isChatLockedOpen) {
-          const obj14 = { children: isNavigatorPanelsBesideChannelList(isChatLockedOpen(tmp3[36]), {}) };
+          const obj14 = { children: isNavigatorPanelsBesideChannelList(tmp5(tmp3[37]), {}) };
           const BackgroundChatPortal = tmp2(tmp3[18]).BackgroundChatPortal;
-          tmp71Result4 = tmp71(BackgroundChatPortal, obj14);
+          tmp82Result4 = tmp82(BackgroundChatPortal, obj14);
         }
       }
     }
-    items19[2] = tmp71Result4;
-    items19[3] = isNavigatorPanelsBesideChannelList(isChatLockedOpen(tmp3[37]), { placement: "main-tabs" });
-    const obj15 = { placement: "main-tabs", isChannelOpen: first1, activeChannelId: tmp81 };
-    tmp81 = undefined;
-    const tmp5Result6 = isChatLockedOpen(tmp3[38]);
+    items19[2] = tmp82Result4;
+    items19[3] = isNavigatorPanelsBesideChannelList(tmp5(tmp3[38]), { placement: "main-tabs" });
+    const obj15 = { placement: "main-tabs", isChannelOpen: first1, activeChannelId: tmp93 };
+    tmp93 = undefined;
+    const tmp5Result6 = tmp5(tmp3[39]);
     if (first1) {
-      let channelId2;
+      let num5 = 1;
+      let channelId3;
       if (arr2[arr2.length - 1] != null) {
-        channelId2 = tmp82.channelId;
+        channelId3 = tmp94.channelId;
       }
-      tmp81 = channelId2;
+      tmp93 = channelId3;
     }
     items19[4] = isNavigatorPanelsBesideChannelList(tmp5Result6, obj15);
     items15[1] = isNavigatorPanelsBesideChannelList(GestureDetector, obj8);
     return ref3(Provider, obj6);
   }
-  tmp52 = !first1;
+  tmp58 = !first1;
 });
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/panels/MainTabsNavigatorPanel.tsx");
 

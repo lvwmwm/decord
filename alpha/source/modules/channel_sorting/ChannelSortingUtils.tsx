@@ -1,12 +1,12 @@
-// Module ID: 14397
-// Function ID: 14398
+// Module ID: 14480
+// Function ID: 14481
 // Name: ChannelSortingUtils
-// Dependencies: [5253, 1071, 13935, 7780, 2]
+// Dependencies: [5253, 1071, 14024, 7780, 2]
 // Exports: areTypesInSameSection, getChannelMovePosition, getChannelPlacementUpdates, getChannelStepUpdates, getDropData, getReorderSiblings, getSectionSiblings
 
-// Module 14397 (ChannelSortingUtils)
+// Module 14480 (ChannelSortingUtils)
 import getFlattedChannelListDefault from "getFlattedChannelList" /* 7780 */;
-import DragAndDropUtilsDefault from "DragAndDropUtils" /* 13935 */;
+import DragAndDropUtilsDefault from "DragAndDropUtils" /* 14024 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -18,7 +18,7 @@ let c3;
 let closure_4;
 let hasOwnProperty;
 let metroRequire;
-const f110371 = (channel) => channel.channel.id !== closure_1_6;
+const f110713 = (channel) => channel.channel.id !== closure_1_6;
 function getFirstChannelOfType(arg0, arg1, arg2, arr) {
   let closure_0 = arg1;
   let c1 = -1;
@@ -1005,7 +1005,7 @@ export function getReorderSiblings(listChannel, categories) {
   let found;
   if (listChannel.isCategory()) {
     const _categories = categories._categories;
-    found = _categories.filter(f110371);
+    found = _categories.filter(f110713);
   } else {
     let closure_0 = listChannel;
     const parent_id = listChannel.parent_id ?? closure_6;
@@ -1040,7 +1040,7 @@ export function getChannelStepUpdates(localChannel, channels, arg2) {
   let closure_0 = localChannel;
   if (localChannel.isCategory()) {
     const _categories = channels._categories;
-    found = _categories.filter(f110371);
+    found = _categories.filter(f110713);
   } else {
     closure_0 = localChannel;
     const parent_id = localChannel.parent_id ?? closure_6;
@@ -1084,7 +1084,7 @@ export function getChannelMovePosition(localChannel, channels) {
   let parent_id1;
   if (localChannel.isCategory()) {
     const _categories = channels._categories;
-    found = _categories.filter(f110371);
+    found = _categories.filter(f110713);
   } else {
     let parent_id = localChannel.parent_id;
     let tmp = null;

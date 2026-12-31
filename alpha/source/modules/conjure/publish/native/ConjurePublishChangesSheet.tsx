@@ -1,10 +1,10 @@
-// Module ID: 19663
-// Function ID: 19664
+// Module ID: 19682
+// Function ID: 19683
 // Name: ConjurePublishChangesSheet
-// Dependencies: [5, 19, 17, 21, 12950, 9063, 6139, 6978, 18171, 11354, 1114, 4499, 5398, 575, 5926, 5835, 19650, 9066, 5917, 11086, 19646, 19645, 5953, 671, 7791, 5940, 7877, 7818, 2]
+// Dependencies: [5, 19, 17, 21, 13061, 9063, 6139, 6978, 18192, 11383, 1114, 4499, 5398, 575, 5926, 5835, 19669, 9066, 5917, 11088, 19665, 19683, 19664, 5953, 671, 7791, 5940, 7877, 7818, 2]
 // Exports: default
 
-// Module 19663 (ConjurePublishChangesSheet)
+// Module 19682 (ConjurePublishChangesSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
@@ -14,10 +14,10 @@ import Text_Text from "Text/Text" /* 5926 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6139 */;
 import ImageIcon from "ImageIcon" /* 6978 */;
 import TagIcon from "TagIcon" /* 9063 */;
-import ShieldIcon from "ShieldIcon" /* 11354 */;
-import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12950 */;
-import ImageTextIcon from "ImageTextIcon" /* 18171 */;
-import showConjurePublishSheet from "showConjurePublishSheet" /* 19650 */;
+import ShieldIcon from "ShieldIcon" /* 11383 */;
+import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 13061 */;
+import ImageTextIcon from "ImageTextIcon" /* 18192 */;
+import showConjurePublishSheet from "showConjurePublishSheet" /* 19669 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -187,13 +187,13 @@ export default function ConjurePublishChangesSheet(projectId) {
               if (!tmp16) {
                 const usePublishReviewStatus = c0(closure_1_2[16]).usePublishReviewStatus;
                 if (null == usePublishReviewStatus.getState()[closure_2_2]) {
-                  const tmp4Result = c0(closure_1_2[21]);
+                  const tmp4Result = c0(closure_1_2[22]);
                   if (!tmp4Result.isConjurePublishStarting(tmp6)) {
                     closure_1_13();
                     ({ pendingBotPermissions, viewPlacement, removedAppChannelIds } = conjurePublishChanges);
                     const obj4 = { pendingBotPermissions, viewPlacement, removedAppChannelIds };
                     c1 = 1;
-                    const tmp4Result2 = c0(closure_1_2[21]);
+                    const tmp4Result2 = c0(closure_1_2[22]);
                     c0 = 1;
                     const obj5 = { value: tmp4Result2.publishConjureChanges(closure_2_0, obj4), done: false };
                     return obj5;
@@ -253,7 +253,7 @@ export default function ConjurePublishChangesSheet(projectId) {
   }, items);
   if (tmp12) {
     ({ changes: View, summaryItems, appChannelsLimitCaption: closure_6 } = conjurePublishChanges);
-    const tmp6Result = tmp6(tmp2[16]);
+    const tmp6Result = tmp6(tmp2[21]);
     const hasReviewableChangesResult = tmp6Result.hasReviewableChanges(conjurePublishChanges);
     let tmp16 = hasReviewableChangesResult;
     if (!tmp16) {
@@ -262,8 +262,8 @@ export default function ConjurePublishChangesSheet(projectId) {
     }
     const disabled = tmp10.disabled;
     let obj3 = { pointerEvents: "none", colors: items1, style: tmp4Result.fade };
-    const tmpResult = tmp(tmp2[22]);
-    let obj5 = tmp(tmp2[23])(token);
+    const tmpResult = tmp(tmp2[23]);
+    let obj5 = tmp(tmp2[24])(token);
     items1 = [, ];
     const alphaResult = obj5.alpha(0);
     items1[0] = alphaResult.hex();
@@ -271,9 +271,9 @@ export default function ConjurePublishChangesSheet(projectId) {
     const items2 = [closure_6(tmpResult, obj3), ];
     let obj4 = { bottom: true, style: tmp4Result.footer, children: closure_6(View, obj6) };
     obj6 = { ref, onLayout, children: closure_6(Button, obj8) };
-    const SafeAreaPaddingView = tmp6(tmp2[24]).SafeAreaPaddingView;
+    const SafeAreaPaddingView = tmp6(tmp2[25]).SafeAreaPaddingView;
     let str3 = "secondary";
-    Button = tmp6(tmp2[25]).Button;
+    Button = tmp6(tmp2[26]).Button;
     if (tmp16) {
       str3 = "primary";
     }
@@ -288,9 +288,9 @@ export default function ConjurePublishChangesSheet(projectId) {
     };
     intl2 = tmp6(tmp2[10]).intl;
     items2[1] = closure_6(SafeAreaPaddingView, obj4);
-    const obj9 = { startExpanded: true, header: closure_6(tmp6(tmp2[27]).BottomSheetTitleHeader, obj10), dismissAccessibilityLabel: stringResult, footer: tmp18Result, children: disabled(View, obj11) };
+    const obj9 = { startExpanded: true, header: closure_6(tmp6(tmp2[28]).BottomSheetTitleHeader, obj10), dismissAccessibilityLabel: stringResult, footer: tmp18Result, children: disabled(View, obj11) };
     tmp18Result = disabled(View, obj7);
-    const ActionSheet = tmp6(tmp2[26]).ActionSheet;
+    const ActionSheet = tmp6(tmp2[27]).ActionSheet;
     let tmp20Result = null;
     obj10 = { title: stringResult };
     obj11 = { style: tmp4Result.content, children: items3 };

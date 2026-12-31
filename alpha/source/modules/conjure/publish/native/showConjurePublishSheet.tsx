@@ -1,11 +1,11 @@
-// Module ID: 19650
-// Function ID: 19651
+// Module ID: 19669
+// Function ID: 19670
 // Name: showConjurePublishSheet
-// Dependencies: [5, 8061, 5552, 8005, 560, 19645, 11086, 5835, 19651, 2128, 19646, 12949, 8040, 5544, 11052, 19663, 1114, 4499, 2]
-// Exports: default, hasReviewableChanges
+// Dependencies: [5, 8061, 5552, 8005, 560, 19664, 11088, 5835, 19670, 2128, 19665, 13060, 8040, 5544, 11054, 19682, 1114, 4499, 2]
+// Exports: default
 
-// Module 19650 (showConjurePublishSheet)
-import publishConjureChanges from "publishConjureChanges" /* 19645 */;
+// Module 19669 (showConjurePublishSheet)
+import publishConjureChanges from "publishConjureChanges" /* 19664 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8061 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -16,7 +16,7 @@ import size from "module_2" /* 2 */;
 let c8, c9, closure_6;
 
 let tmp;
-const useConjurePublishAction = tmp(11086);
+const useConjurePublishAction = tmp(11088);
 function publishInProgress(c0) {
   obj = publishConjureChanges;
   let result = obj.isConjurePublishStarting(c0);
@@ -286,8 +286,3 @@ export default function showConjurePublishSheet() {
 export const CONJURE_PUBLISH_SHEET_KEY = "ConjurePublishSheet";
 export const CONJURE_PUBLISH_CHANGES_SHEET_KEY = "ConjurePublishChangesSheet";
 export const usePublishReviewStatus = obj;
-export function hasReviewableChanges(conjurePublishChanges) {
-  const changes = conjurePublishChanges.changes;
-  const someResult = conjurePublishChanges.summaryItems.length > 0 || changes.some((group) => "cant_add" !== group.group);
-  return someResult;
-}

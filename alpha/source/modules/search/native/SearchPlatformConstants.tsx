@@ -1,15 +1,15 @@
-// Module ID: 12504
-// Function ID: 12505
+// Module ID: 12620
+// Function ID: 12621
 // Name: SearchPlatformConstants
-// Dependencies: [6115, 12505, 12507, 8763, 8761, 9794, 2]
+// Dependencies: [6115, 12621, 12623, 8763, 8761, 9794, 2]
 
-// Module 12504 (SearchPlatformConstants)
+// Module 12620 (SearchPlatformConstants)
 import LinkingWhitelist from "LinkingWhitelist" /* 6115 */;
 import FacebookNeutralIcon from "FacebookNeutralIcon" /* 8761 */;
 import InstagramNeutralIcon from "InstagramNeutralIcon" /* 8763 */;
 import YoutubeNeutralIcon from "YoutubeNeutralIcon" /* 9794 */;
-import TiktokNeutralIcon from "TiktokNeutralIcon" /* 12505 */;
-import TwitterNeutralIcon from "TwitterNeutralIcon" /* 12507 */;
+import TiktokNeutralIcon from "TiktokNeutralIcon" /* 12621 */;
+import TwitterNeutralIcon from "TwitterNeutralIcon" /* 12623 */;
 import size from "module_2" /* 2 */;
 
 const items = [{ REGEX: LinkingWhitelist.LINKING_WHITELIST.tiktok.regex, Icon: TiktokNeutralIcon.TiktokNeutralIcon }, , , , ];

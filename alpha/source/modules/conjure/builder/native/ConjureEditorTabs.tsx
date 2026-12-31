@@ -1,15 +1,15 @@
-// Module ID: 19685
-// Function ID: 19686
+// Module ID: 19705
+// Function ID: 19706
 // Name: ConjureEditorTabs
-// Dependencies: [32, 19, 17, 21, 575, 5398, 8011, 7190, 1715, 1383, 1114, 4499, 19686, 15292, 5926, 7091, 5953, 2]
+// Dependencies: [32, 19, 17, 21, 575, 5398, 8011, 7190, 1715, 1383, 1114, 4499, 19706, 15318, 5926, 7091, 5953, 2]
 // Exports: default
 
-// Module 19685 (ConjureEditorTabs)
+// Module 19705 (ConjureEditorTabs)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import _modDef7091 from "module_7091" /* 7091 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
-import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15292 */;
+import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15318 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

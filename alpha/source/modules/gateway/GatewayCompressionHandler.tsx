@@ -1,15 +1,15 @@
-// Module ID: 16161
-// Function ID: 16162
+// Module ID: 16188
+// Function ID: 16189
 // Name: GatewayCompressionHandler
-// Dependencies: [16162, 16164, 3, 16163, 6756, 2]
+// Dependencies: [16189, 16191, 3, 16190, 6756, 2]
 // Exports: getCompressionHandler
 
-// Module 16161 (GatewayCompressionHandler)
+// Module 16188 (GatewayCompressionHandler)
 import LoggerDefault from "Logger" /* 3 */;
 import ProcessArgs2 from "ProcessArgs" /* 6756 */;
-import react_native from "react-native" /* 16162 */;
-import react_native2 from "react-native" /* 16163 */;
-import _mod16164 from "module_16164" /* 16164 */;
+import react_native from "react-native" /* 16189 */;
+import react_native2 from "react-native" /* 16190 */;
+import _mod16191 from "module_16191" /* 16191 */;
 import size from "module_2" /* 2 */;
 
 const items = [];
@@ -103,7 +103,7 @@ class tmp4 extends BaseGatewayCompressionHandler {
     let _inflate;
     let handleFlushEnd;
     const tmp2 = new tmp(arg0, new.target, tmp, this);
-    tmp2._pako = _mod16164;
+    tmp2._pako = _mod16191;
     tmp2._usesZstd = false;
     tmp2._zstdDecoder = null;
     tmp2._zstdStream = null;
@@ -247,7 +247,7 @@ items.push(tmp4);
 class tmp6 extends BaseGatewayCompressionHandler {
   constructor() {
     const applyArgumentsResult = HermesBuiltin.applyArguments(this, new.target);
-    applyArgumentsResult._pako = _mod16164;
+    applyArgumentsResult._pako = _mod16191;
     return applyArgumentsResult;
   }
   static canUse() {

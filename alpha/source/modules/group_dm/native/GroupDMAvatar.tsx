@@ -71,7 +71,7 @@ class FacepileGroupDMAvatar {
       items = [point];
       return obj;
     }, items1);
-    const obj3 = { style: tmp.firstFace, size: pileSizeOverride, guildId: "isArray", cutout: memo1, animate };
+    const obj3 = { style: tmp.firstFace, size: pileSizeOverride, guildId: "DARK", cutout: memo1, animate };
     const Avatar = tmp2(1189).Avatar;
     const tmp10 = View;
     const tmp9 = closure_6;

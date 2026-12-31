@@ -1,10 +1,10 @@
-// Module ID: 17157
-// Function ID: 17158
+// Module ID: 17178
+// Function ID: 17179
 // Name: HexagonCampaignAnalytics
 // Dependencies: [5, 19, 5423, 1071, 9936, 6279, 9947, 9953, 1259, 2]
 // Exports: trackHexagonCampaignContentClicked, trackHexagonCampaignContentViewed, trackHexagonCampaignPerkAction, useTrackHexagonCampaignContentViewed
 
-// Module 17157 (HexagonCampaignAnalytics)
+// Module 17178 (HexagonCampaignAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AdCreativeType from "AdCreativeType" /* 6279 */;

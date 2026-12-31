@@ -1,13 +1,13 @@
-// Module ID: 12306
-// Function ID: 12307
+// Module ID: 12425
+// Function ID: 12426
 // Name: useInappropriateConversationSafetyToolsWarningForChannel
-// Dependencies: [12267, 12268, 12265, 2]
+// Dependencies: [12386, 12387, 12384, 2]
 // Exports: useInappropriateConversationSafetyToolsWarningForChannel
 
-// Module 12306 (useInappropriateConversationSafetyToolsWarningForChannel)
-import useInappropriateConversationWarningsForChannel from "useInappropriateConversationWarningsForChannel" /* 12265 */;
-import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 12267 */;
-import useSafetyAlertsSettingOrDefault from "useSafetyAlertsSettingOrDefault" /* 12268 */;
+// Module 12425 (useInappropriateConversationSafetyToolsWarningForChannel)
+import useInappropriateConversationWarningsForChannel from "useInappropriateConversationWarningsForChannel" /* 12384 */;
+import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 12386 */;
+import useSafetyAlertsSettingOrDefault from "useSafetyAlertsSettingOrDefault" /* 12387 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/self_mod/inappropriate_conversation/hooks/useInappropriateConversationSafetyToolsWarningForChannel.tsx");

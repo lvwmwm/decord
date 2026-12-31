@@ -1,9 +1,9 @@
-// Module ID: 17744
-// Function ID: 17745
+// Module ID: 17765
+// Function ID: 17766
 // Name: QuestHomeOrbShopRewardCardAssetTile
 // Dependencies: [32, 19, 17, 1073, 21, 9730, 575, 5398, 8906, 2121, 9016, 6122, 9736, 1074, 9737, 9028, 9018, 9040, 9056, 9731, 8533, 5395, 5917, 2]
 
-// Module 17744 (QuestHomeOrbShopRewardCardAssetTile)
+// Module 17765 (QuestHomeOrbShopRewardCardAssetTile)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;

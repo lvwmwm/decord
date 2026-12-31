@@ -1,9 +1,9 @@
-// Module ID: 20123
-// Function ID: 20124
+// Module ID: 20135
+// Function ID: 20136
 // Name: ChannelNameHeader
 // Dependencies: [19, 17, 5250, 5262, 5330, 5787, 1392, 1071, 21, 5398, 575, 504, 1189, 6023, 1509, 5966, 7032, 5926, 1114, 6014, 4435, 10255, 6921, 10668, 7835, 5978, 2]
 
-// Module 20123 (ChannelNameHeader)
+// Module 20135 (ChannelNameHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
@@ -60,7 +60,7 @@ function DirectMessageIcon(channel) {
   }, items2);
   let tmp9Result = null;
   if (null != stateFromStores) {
-    const obj2 = { avatarDecoration: stateFromStores.avatarDecoration, user: stateFromStores, guildId: "Boolean", size: channel(1189).AvatarSizes.NORMAL, status: tmp11, isMobileOnline: tmp5, isVROnline: tmp6, statusStyle: tmp.statusStyle };
+    const obj2 = { avatarDecoration: stateFromStores.avatarDecoration, user: stateFromStores, guildId: "y", size: channel(1189).AvatarSizes.NORMAL, status: tmp11, isMobileOnline: tmp5, isVROnline: tmp6, statusStyle: tmp.statusStyle };
     const Avatar = tmp2(1189).Avatar;
     let isSystemUserResult;
     const tmp9 = closure_12;

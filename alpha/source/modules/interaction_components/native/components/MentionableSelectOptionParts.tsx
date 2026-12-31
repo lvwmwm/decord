@@ -1,10 +1,10 @@
-// Module ID: 11279
-// Function ID: 11280
+// Module ID: 11281
+// Function ID: 11282
 // Name: MentionableSelectOptionParts
-// Dependencies: [19, 17, 5305, 5787, 1392, 1071, 21, 5398, 575, 6347, 1189, 7868, 7886, 9430, 9495, 5926, 11280, 1114, 2]
+// Dependencies: [19, 17, 5305, 5787, 1392, 1071, 21, 5398, 575, 6347, 1189, 7868, 7886, 9430, 9495, 5926, 11282, 1114, 2]
 // Exports: mentionableOptionAccessibilityLabel, renderMentionableOptionDescription, renderMentionableOptionIcon, renderMentionableOptionSuffix
 
-// Module 11279 (MentionableSelectOptionParts)
+// Module 11281 (MentionableSelectOptionParts)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -14,7 +14,7 @@ import InteractionComponentTypes from "InteractionComponentTypes" /* 6347 */;
 import RoleIconUtils from "RoleIconUtils" /* 7868 */;
 import RoleIconDefault from "RoleIcon" /* 7886 */;
 import DiscordTagDefault from "DiscordTag" /* 9495 */;
-import UserIcon from "UserIcon" /* 11280 */;
+import UserIcon from "UserIcon" /* 11282 */;
 import react from "react" /* 19 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import PresenceStore from "PresenceStore" /* 5787 */;

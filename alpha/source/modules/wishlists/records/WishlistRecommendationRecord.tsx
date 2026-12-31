@@ -9,24 +9,24 @@ import SKURecord from "SKURecord" /* 2176 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
 import size from "module_2" /* 2 */;
 
-const f95873 = (item) => SKURecord.createFromServer(item);
-const f95874 = (item) => {
+const f95910 = (item) => SKURecord.createFromServer(item);
+const f95911 = (item) => {
   let tmp;
   let tmp2;
   [tmp, tmp2] = item;
   const items = [tmp, tmp2];
   return items;
 };
-const f95875 = (item) => ApplicationRecord.createFromServer(item);
+const f95912 = (item) => ApplicationRecord.createFromServer(item);
 class WishlistRecommendationRecord extends Record {
   constructor(skus) {
     const tmp5 = new WishlistRecommendationRecord(tmp4, tmp3, tmp2, tmp);
     skus = skus.skus;
-    tmp5.skus = skus.map(f95873);
+    tmp5.skus = skus.map(f95910);
     const entries = Object.entries(skus.skus_to_user_and_reason);
-    tmp5.skusToUserAndReason = fromEntries(entries.map(f95874));
+    tmp5.skusToUserAndReason = fromEntries(entries.map(f95911));
     const applications = skus.applications;
-    tmp5.applications = applications.map(f95875);
+    tmp5.applications = applications.map(f95912);
     return tmp5;
   }
   static fromServer(skus) {
@@ -35,13 +35,13 @@ class WishlistRecommendationRecord extends Record {
       const self2 = this;
       const tmp7 = new WishlistRecommendationRecord(tmp4, tmp3, tmp2, tmp);
       skus = skus.skus;
-      tmp7.skus = skus.map(f95873);
+      tmp7.skus = skus.map(f95910);
       const _Object = Object;
       const _Object2 = Object;
       const entries = Object.entries(skus.skus_to_user_and_reason);
-      tmp7.skusToUserAndReason = fromEntries(entries.map(f95874));
+      tmp7.skusToUserAndReason = fromEntries(entries.map(f95911));
       const applications = skus.applications;
-      tmp7.applications = applications.map(f95875);
+      tmp7.applications = applications.map(f95912);
       return tmp7;
     } else {
       throw new TypeError("Trying to call a non-function");

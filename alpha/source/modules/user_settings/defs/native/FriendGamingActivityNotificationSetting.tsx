@@ -1,14 +1,14 @@
-// Module ID: 18235
-// Function ID: 18236
+// Module ID: 18256
+// Function ID: 18257
 // Name: FriendGamingActivityNotificationSetting
-// Dependencies: [8658, 12411, 1114, 5226, 18236, 2]
+// Dependencies: [8658, 12528, 1114, 5226, 18257, 2]
 
-// Module 18235 (FriendGamingActivityNotificationSetting)
+// Module 18256 (FriendGamingActivityNotificationSetting)
 import intl2 from "intl" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import SettingsConstants from "SettingsConstants" /* 8658 */;
-import FriendGamingActivityNotificationUtils from "FriendGamingActivityNotificationUtils" /* 18236 */;
-import SettingBuilders from "SettingBuilders" /* 12411 */;
+import FriendGamingActivityNotificationUtils from "FriendGamingActivityNotificationUtils" /* 18257 */;
+import SettingBuilders from "SettingBuilders" /* 12528 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

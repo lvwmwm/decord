@@ -1,14 +1,14 @@
-// Module ID: 15603
-// Function ID: 15604
+// Module ID: 15629
+// Function ID: 15630
 // Name: UserProfileApplicationWidgetBottomConjureContentLayout
-// Dependencies: [19, 17, 21, 5398, 575, 15593, 11106, 11100, 15595, 15594, 5926, 6122, 8154, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 15619, 11108, 11102, 15621, 15620, 5926, 6122, 8154, 2]
 // Exports: default
 
-// Module 15603 (UserProfileApplicationWidgetBottomConjureContentLayout)
+// Module 15629 (UserProfileApplicationWidgetBottomConjureContentLayout)
 import nativeDefault from "native" /* 575 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 8154 */;
-import _mod11100 from "module_11100" /* 11100 */;
-import ApplicationWidgetMarkupUtils from "ApplicationWidgetMarkupUtils" /* 15595 */;
+import _mod11102 from "module_11102" /* 11102 */;
+import ApplicationWidgetMarkupUtils from "ApplicationWidgetMarkupUtils" /* 15621 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -83,14 +83,14 @@ function ConjureContentItem(showSkeletons) {
   let c8;
   const tmp = c8();
   const tmp2 = fields;
-  let obj = fields(15593);
+  let obj = fields(15619);
   let closure_5 = obj.useEmojiOverflowStyle("body-sm/normal");
-  let obj2 = fields(15593);
+  let obj2 = fields(15619);
   let closure_6 = obj2.useEmojiOverflowStyle("body-xs/normal");
-  const WIDGET_BOTTOM_CONJURE_SINGLE_LINE_LIST = fields(11106).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_SINGLE_LINE_LIST;
-  const WIDGET_BOTTOM_CONJURE_GRID = fields(11106).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_GRID;
+  const WIDGET_BOTTOM_CONJURE_SINGLE_LINE_LIST = fields(11108).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_SINGLE_LINE_LIST;
+  const WIDGET_BOTTOM_CONJURE_GRID = fields(11108).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_GRID;
   const url = fields.url;
-  const items = [fields(11100).ResolvedValueType.STRING];
+  const items = [fields(11102).ResolvedValueType.STRING];
   let iter = resolveFieldValue(url, items);
   let value;
   if (iter != null) {
@@ -99,21 +99,21 @@ function ConjureContentItem(showSkeletons) {
   c7 = value;
   let isSafeConjureItemUrlResult = !disableInteraction;
   if (isSafeConjureItemUrlResult) {
-    let tmp2Result = tmp2(11100);
+    let tmp2Result = tmp2(11102);
     isSafeConjureItemUrlResult = tmp2Result.isSafeConjureItemUrl(value);
   }
   c8 = isSafeConjureItemUrlResult;
   let fieldValue = null;
   if (slots.has("thumbnail")) {
     const thumbnail = fields.thumbnail;
-    const items1 = [tmp2(11100).ResolvedValueType.MEDIA];
+    const items1 = [tmp2(11102).ResolvedValueType.MEDIA];
     fieldValue = resolveFieldValue(thumbnail, items1);
   }
   const current = fields.current;
-  const items2 = [tmp2(11100).ResolvedValueType.NUMBER];
+  const items2 = [tmp2(11102).ResolvedValueType.NUMBER];
   const iter2 = resolveFieldValue(current, items2);
   const max = fields.max;
-  const items3 = [tmp2(11100).ResolvedValueType.NUMBER];
+  const items3 = [tmp2(11102).ResolvedValueType.NUMBER];
   const iter3 = resolveFieldValue(max, items3);
   let isFiniteResult = null != iter2;
   if (isFiniteResult) {
@@ -129,7 +129,7 @@ function ConjureContentItem(showSkeletons) {
       if (Number.isFinite(iter3.value)) {
         num = 0;
         if (iter3.value > 0) {
-          let tmp2Result2 = tmp2(11100);
+          let tmp2Result2 = tmp2(11102);
           num = tmp2Result2.resolveProgressPercentage(iter2, iter3);
         }
       }
@@ -152,7 +152,7 @@ function ConjureContentItem(showSkeletons) {
       tmp13 = closure_5(resolveFieldValue(6122), obj3);
     } else if (showSkeletons) {
       const obj5 = { style: singleThumbnail };
-      tmp13 = closure_5(tmp2(15594).ImageSkeleton, obj5);
+      tmp13 = closure_5(tmp2(15620).ImageSkeleton, obj5);
     } else if (layout === WIDGET_BOTTOM_CONJURE_GRID) {
       const obj6 = { style: tmp.gridThumbnailSpacer };
       tmp13 = closure_5(showSkeletons, obj6);
@@ -175,13 +175,13 @@ function ConjureContentItem(showSkeletons) {
       if ("label" === label) {
         str = "body-sm/normal";
       }
-      const obj = _mod11100;
+      const obj = _mod11102;
       const iter = obj.resolveConjureTextField(fields[label], resolveFieldValue);
       if (null == iter) {
         let tmp15 = null;
         if (showSkeletons) {
           const obj2 = { variant: str };
-          tmp15 = hasOwnProperty(tmp2(15594).TextSkeleton, obj2);
+          tmp15 = hasOwnProperty(tmp2(15620).TextSkeleton, obj2);
         }
         return tmp15;
       } else {
@@ -276,7 +276,7 @@ function ConjureContentItem(showSkeletons) {
     if (null == label) {
       return null;
     } else {
-      const obj4 = _mod11100;
+      const obj4 = _mod11102;
       const iter = obj4.resolveConjureTextField(label, resolveFieldValue);
       const tmp6 = require;
       if (null == iter) {
@@ -289,7 +289,7 @@ function ConjureContentItem(showSkeletons) {
         } else {
           formatResult = iter.value;
         }
-        const tmp6Result = tmp6(15595);
+        const tmp6Result = tmp6(15621);
         const result = tmp6Result.parseApplicationWidgetTextToAST(formatResult);
         const _Array = Array;
         if (Array.isArray(result)) {

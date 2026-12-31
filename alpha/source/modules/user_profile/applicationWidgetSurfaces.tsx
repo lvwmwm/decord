@@ -1,22 +1,22 @@
-// Module ID: 11098
-// Function ID: 11099
+// Module ID: 11100
+// Function ID: 11101
 // Name: applicationWidgetSurfaces
-// Dependencies: [11099, 11100, 2]
+// Dependencies: [11101, 11102, 2]
 // Exports: hasApplicationWidgetCard
 
-// Module 11098 (applicationWidgetSurfaces)
-import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 11099 */;
-import _mod11100 from "module_11100" /* 11100 */;
+// Module 11100 (applicationWidgetSurfaces)
+import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 11101 */;
+import _mod11102 from "module_11102" /* 11102 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/applicationWidgetSurfaces.tsx");
 
-export const hasConjureLayout = _mod11100.hasConjureLayout;
-export const isConjureContent = _mod11100.isConjureBottomLayout;
+export const hasConjureLayout = _mod11102.hasConjureLayout;
+export const isConjureContent = _mod11102.isConjureBottomLayout;
 export function hasApplicationWidgetCard(data) {
   let hasConjureLayoutResult = null != data[ApplicationWidgetConfigSurface.ApplicationWidgetConfigSurface.WIDGET_TOP] && null != data[ApplicationWidgetConfigSurface.ApplicationWidgetConfigSurface.WIDGET_BOTTOM];
   if (!hasConjureLayoutResult) {
-    const tmpResult = _mod11100;
+    const tmpResult = _mod11102;
     hasConjureLayoutResult = tmpResult.hasConjureLayout(data);
   }
   return hasConjureLayoutResult;

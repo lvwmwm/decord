@@ -1,20 +1,20 @@
-// Module ID: 15798
-// Function ID: 15799
+// Module ID: 15825
+// Function ID: 15826
 // Name: PoggermodeStore
-// Dependencies: [502, 5302, 15786, 15787, 1071, 5326, 5246, 15799, 1109, 504, 572, 2]
+// Dependencies: [502, 5302, 15813, 15814, 1071, 5326, 5246, 15826, 1109, 504, 572, 2]
 // Exports: getComboId, isComboing, shouldTrackMessage
 
-// Module 15798 (PoggermodeStore)
+// Module 15825 (PoggermodeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import SecondaryIndexMap from "SecondaryIndexMap" /* 5326 */;
-import PoggermodeUtils from "PoggermodeUtils" /* 15799 */;
+import PoggermodeUtils from "PoggermodeUtils" /* 15826 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15786 */;
-import PoggermodeConstants from "PoggermodeConstants" /* 15787 */;
+import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15813 */;
+import PoggermodeConstants from "PoggermodeConstants" /* 15814 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

@@ -1,14 +1,14 @@
-// Module ID: 15162
-// Function ID: 15163
+// Module ID: 11515
+// Function ID: 11516
 // Name: ConjureCollaboratorChatBar
-// Dependencies: [19, 17, 5399, 5552, 21, 5398, 575, 15163, 504, 7987, 5599, 14159, 1114, 4499, 15164, 1189, 1662, 5926, 7881, 7107, 2]
+// Dependencies: [19, 17, 5399, 5552, 21, 5398, 575, 11516, 504, 7987, 5599, 11517, 1114, 4499, 11521, 1189, 1662, 5926, 7881, 7107, 2]
 // Exports: default
 
-// Module 15162 (ConjureCollaboratorChatBar)
+// Module 11515 (ConjureCollaboratorChatBar)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import conjureAgentHiddenMessages from "conjureAgentHiddenMessages" /* 7987 */;
-import AvatarPile2 from "AvatarPile" /* 15164 */;
+import AvatarPile2 from "AvatarPile" /* 11521 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -60,7 +60,7 @@ export default function ConjureCollaboratorChatBar(projectId) {
   let substr;
   let mapped;
   const tmp = closure_9();
-  arr = arr(15163)(projectId);
+  arr = arr(11516)(projectId);
   let obj = projectId(504);
   const items = [ConjureProjectStore];
   const items1 = [projectId];
@@ -89,7 +89,7 @@ export default function ConjureCollaboratorChatBar(projectId) {
         const obj = projectId(closure_2[10]);
         return obj.getName(item);
       });
-      const tmp4Result = projectId(14159);
+      const tmp4Result = projectId(11517);
       const listSummaryLabel = tmp4Result.getListSummaryLabel(mapped, arr.length);
       const intl = tmp4(1114).intl;
       const obj5 = { users: listSummaryLabel };

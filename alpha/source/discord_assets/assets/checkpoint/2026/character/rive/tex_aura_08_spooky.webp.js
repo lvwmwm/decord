@@ -1,8 +1,8 @@
-// Module ID: 13269
-// Function ID: 13270
+// Module ID: 13372
+// Function ID: 13373
 // Dependencies: [2]
 
-// Module 13269
+// Module 13372
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_aura_08_spooky.webp.js");

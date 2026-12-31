@@ -1,9 +1,9 @@
-// Module ID: 21448
-// Function ID: 21449
+// Module ID: 21455
+// Function ID: 21456
 // Name: NativeExperimentBridgeManager
-// Dependencies: [5, 17, 1249, 2199, 502, 9144, 1383, 12100, 10033, 504, 10032, 1259, 21449, 1289, 7786, 2]
+// Dependencies: [5, 17, 1249, 2199, 502, 9144, 1383, 12215, 10033, 504, 10032, 1259, 21456, 1289, 7786, 2]
 
-// Module 21448 (NativeExperimentBridgeManager)
+// Module 21455 (NativeExperimentBridgeManager)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -11,7 +11,7 @@ import HTTPUtils from "HTTPUtils" /* 1289 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 10032 */;
 import react_nativeDefault from "react-native" /* 10033 */;
-import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21449 */;
+import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21456 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
@@ -23,7 +23,7 @@ import size from "module_2" /* 2 */;
 let c1, c2, result;
 
 let tmp;
-const YYTextReplacementExperiment = tmp(12100);
+const YYTextReplacementExperiment = tmp(12215);
 function initializeExperiments() {
   return obj(...arguments);
 }

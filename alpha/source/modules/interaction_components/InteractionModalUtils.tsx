@@ -1,10 +1,10 @@
-// Module ID: 13010
-// Function ID: 13011
+// Module ID: 13118
+// Function ID: 13119
 // Name: InteractionModalUtils
-// Dependencies: [5, 32, 19, 502, 5250, 8449, 5311, 5768, 8456, 13011, 8863, 1071, 8862, 2126, 1419, 5584, 7914, 504, 6885, 11, 572, 10183, 1114, 38, 6338, 11238, 8866, 6343, 6737, 1289, 1088, 2]
+// Dependencies: [5, 32, 19, 502, 5250, 8449, 5311, 5768, 8456, 13119, 8863, 1071, 8862, 2126, 1419, 5584, 7914, 504, 6885, 11, 572, 10183, 1114, 38, 6338, 11240, 8866, 6343, 6737, 1289, 1088, 2]
 // Exports: useIframeModalState, useIsFirstTextInputInModal, useModalState
 
-// Module 13010 (InteractionModalUtils)
+// Module 13118 (InteractionModalUtils)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,7 +14,7 @@ import Server from "Server" /* 2126 */;
 import DraftStore from "DraftStore" /* 8449 */;
 import ComponentStateContext from "ComponentStateContext" /* 8862 */;
 import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10183 */;
-import InteractionModalStore2 from "InteractionModalStore" /* 13011 */;
+import InteractionModalStore2 from "InteractionModalStore" /* 13119 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -33,7 +33,7 @@ let _require, c0, c1, c5, c6, importDefault, set;
 let tmp5;
 const getURLForApplicationDefault = tmp5(5584);
 function getData(arg0, arr, arg2) {
-  const f107514 = (type) => {
+  const f107873 = (type) => {
     let components;
     let items;
     let mapped;
@@ -46,7 +46,7 @@ function getData(arg0, arr, arg2) {
     let values2;
     type = type.type;
     if (Server.ComponentType.ACTION_ROW === type) {
-      const obj5 = { type: type.type, components: components.map(f107514) };
+      const obj5 = { type: type.type, components: components.map(f107873) };
       components = type.components;
       return obj5;
     } else if (Server.ComponentType.TEXT_INPUT === type) {
@@ -107,7 +107,7 @@ function getData(arg0, arr, arg2) {
               if (Server.ComponentType.TEXT_DISPLAY === type) {
                 return { type: type.type };
               } else if (Server.ComponentType.LABEL === type) {
-                const obj23 = { type: type.type, component: items.map(f107514)[0] };
+                const obj23 = { type: type.type, component: items.map(f107873)[0] };
                 items = [type.component];
                 return obj23;
               } else if (Server.ComponentType.RADIO_GROUP === type) {
@@ -182,7 +182,7 @@ function getData(arg0, arr, arg2) {
   };
   let closure_0 = arg0;
   let closure_1 = arg2;
-  return arr.map(f107514);
+  return arr.map(f107873);
 }
 function getUploadsForModal(id, arg1) {
   let closure_0 = arg1;

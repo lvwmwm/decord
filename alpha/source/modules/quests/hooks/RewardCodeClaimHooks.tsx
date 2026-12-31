@@ -1,10 +1,10 @@
-// Module ID: 15093
-// Function ID: 15094
+// Module ID: 15174
+// Function ID: 15175
 // Name: RewardCodeClaimHooks
 // Dependencies: [5, 32, 19, 9933, 6275, 10071, 9935, 10037, 6279, 9947, 6110, 2]
 // Exports: useClaimOrFetchRewardCode, useClaimRewardCodePrimaryCtaClickHandler, useHandleRedemptionLinkClick
 
-// Module 15093 (RewardCodeClaimHooks)
+// Module 15174 (RewardCodeClaimHooks)
 import QuestTypes from "QuestTypes" /* 6275 */;
 import AdCreativeType from "AdCreativeType" /* 6279 */;
 import QuestActionCreators from "QuestActionCreators" /* 9933 */;

@@ -1,10 +1,10 @@
-// Module ID: 14346
-// Function ID: 14347
+// Module ID: 14429
+// Function ID: 14430
 // Name: ForumChannel
-// Dependencies: [19, 17, 5331, 6331, 5250, 8449, 6242, 13031, 1071, 12160, 1082, 21, 5398, 575, 6011, 9299, 5926, 1114, 9315, 12044, 504, 14347, 13056, 9, 9600, 9608, 7032, 9603, 7845, 5835, 14349, 2128, 5940, 13708, 14350, 9063, 9320, 14351, 6023, 13062, 13030, 14352, 7793, 8448, 10818, 6117, 6139, 7949, 7835, 7862, 6950, 12363, 12326, 12352, 9318, 14355, 8474, 11519, 11553, 5837, 5838, 11551, 6851, 7519, 12159, 12169, 12361, 5945, 14343, 9370, 14358, 13828, 2]
+// Dependencies: [19, 17, 5331, 6331, 5250, 8449, 6242, 13136, 1071, 12274, 1082, 21, 5398, 575, 6011, 9299, 5926, 1114, 9315, 12161, 504, 14430, 13161, 9, 9600, 9608, 7032, 9603, 7845, 5835, 14432, 2128, 5940, 13803, 14433, 9063, 9320, 14434, 6023, 13166, 13135, 14435, 7793, 8448, 10818, 6117, 6139, 7949, 7835, 7862, 6950, 12480, 12445, 12471, 9318, 14438, 8474, 11686, 11720, 5837, 5838, 11718, 6851, 7519, 12273, 12283, 12478, 5945, 14426, 9370, 14441, 13917, 2]
 // Exports: default
 
-// Module 14346 (ForumChannel)
+// Module 14429 (ForumChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1082 */;
@@ -19,12 +19,12 @@ import DraftActionCreatorsDefault from "DraftActionCreators" /* 8474 */;
 import ClientThemesOverrides from "ClientThemesOverrides" /* 9299 */;
 import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9603 */;
 import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9608 */;
-import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 11519 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12160 */;
-import ForumPostDefault from "ForumPost" /* 13030 */;
-import ForumChannelStore from "ForumChannelStore" /* 13031 */;
-import ForumPostPlaceholderDefault from "ForumPostPlaceholder" /* 13062 */;
-import CreateGameInvitePostModalActionCreators from "CreateGameInvitePostModalActionCreators" /* 14355 */;
+import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 11686 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12274 */;
+import ForumPostDefault from "ForumPost" /* 13135 */;
+import ForumChannelStore from "ForumChannelStore" /* 13136 */;
+import ForumPostPlaceholderDefault from "ForumPostPlaceholder" /* 13166 */;
+import CreateGameInvitePostModalActionCreators from "CreateGameInvitePostModalActionCreators" /* 14438 */;
 import react from "react" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5331 */;
 import ActiveThreadsStore from "ActiveThreadsStore" /* 6331 */;
@@ -187,7 +187,7 @@ function SortAndViewOptions(channel) {
         obj.hideActionSheet(combined);
       }
     };
-    obj.openLazy(asyncRequire(14349, dependencyMap.paths), combined, obj2);
+    obj.openLazy(asyncRequire(14432, dependencyMap.paths), combined, obj2);
   }, items);
   const isMediaChannelResult = channel.isMediaChannel();
   const Button = id(5940).Button;
@@ -200,7 +200,7 @@ function SortAndViewOptions(channel) {
   } else {
     stringResult = string(t.xyYt8A);
   }
-  let obj = { variant: "secondary", text: stringResult, onPress: callback, size: "sm", icon: tmp3(tmp4(13708).ArrowsUpDownIcon, { size: "xxs" }) };
+  let obj = { variant: "secondary", text: stringResult, onPress: callback, size: "sm", icon: tmp3(tmp4(13803).ArrowsUpDownIcon, { size: "xxs" }) };
   return closure_15(Button, obj);
 }
 function TagFilter(channel) {
@@ -212,7 +212,7 @@ function TagFilter(channel) {
     onPress: function handlePress() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { channel };
-      obj.openLazy(asyncRequire(14350, dependencyMap.paths), "ForumTagFilterActionSheet", obj2);
+      obj.openLazy(asyncRequire(14433, dependencyMap.paths), "ForumTagFilterActionSheet", obj2);
     },
     size: "sm",
     icon: closure_15(channel(9063).TagIcon, { size: "xxs" })

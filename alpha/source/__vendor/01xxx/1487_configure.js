@@ -106,7 +106,7 @@ function addEventListener(arg0) {
   obj.add(arg0);
   return () => {
     if (closure_2_8) {
-      closure_2_8.remove(f85647);
+      closure_2_8.remove(f85684);
     }
   };
 }
@@ -150,13 +150,13 @@ function useNetInfo(arg0) {
       }
     }
     obj.add(tmp);
-    const f85647 = () => {
+    const f85684 = () => {
       if (closure_2_8) {
-        closure_2_8.remove(f85647);
+        closure_2_8.remove(f85684);
       }
     };
     return () => {
-      if (typeof f85647 === "function") {
+      if (typeof f85684 === "function") {
         if (closure_1_8) {
           closure_1_8.remove(closure_128_0);
         }

@@ -1,7 +1,7 @@
 // Module ID: 8178
 // Function ID: 8179
 // Name: StageChannelActionCreatorExtras
-// Dependencies: [8179, 8180, 6243, 1071, 5835, 8182, 2128, 8416, 8419, 15640, 12095, 1109, 9324, 5543, 5974, 10126, 5978, 8418, 2]
+// Dependencies: [8179, 8180, 6243, 1071, 5835, 8182, 2128, 8416, 8419, 15667, 12210, 1109, 9324, 5543, 5974, 10126, 5978, 8418, 2]
 // Exports: navigateToStage, openEndGuildEventConfirmationModal, openEndStageModal, openStageBlockedUsersSheet, openStageChannelSettings, openStageSettingsSheet, shouldShowBlockedUsers, showChannelChangeConfirmationAlert, showPlatformUserProfile
 
 // Module 8178 (StageChannelActionCreatorExtras)
@@ -14,7 +14,7 @@ import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 59
 import useIsOnStartStageScreenStore from "useIsOnStartStageScreenStore" /* 8180 */;
 import useStageBlockedUsersCount from "useStageBlockedUsersCount" /* 8418 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9324 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12095 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12210 */;
 import VoicePanelStore from "VoicePanelStore" /* 8179 */;
 import StageChannelsConstants from "StageChannelsConstants" /* 6243 */;
 import size from "module_2" /* 2 */;
@@ -73,7 +73,7 @@ export function openStageSettingsSheet(channelId, onOpenRTCDebugOverlay) {
 export function openEndStageModal(channel) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { channel };
-  obj.openLazy(asyncRequire(15640, dependencyMap.paths), metroImportAll, obj2);
+  obj.openLazy(asyncRequire(15667, dependencyMap.paths), metroImportAll, obj2);
 }
 export { openStageChannel };
 export function showPlatformUserProfile(arg0) {

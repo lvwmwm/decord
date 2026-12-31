@@ -1,10 +1,10 @@
-// Module ID: 21049
-// Function ID: 21050
+// Module ID: 21056
+// Function ID: 21057
 // Name: HeaderRow
-// Dependencies: [5, 32, 19, 17, 21043, 1071, 1395, 21, 5398, 575, 9346, 11623, 1259, 1114, 1273, 6747, 5940, 5926, 504, 2]
+// Dependencies: [5, 32, 19, 17, 21050, 1071, 1395, 21, 5398, 575, 9346, 11788, 1259, 1114, 1273, 6747, 5940, 5926, 504, 2]
 // Exports: ConnectedHeaderRow
 
-// Module 21049 (HeaderRow)
+// Module 21056 (HeaderRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,7 +13,7 @@ import Text_Text from "Text/Text" /* 5926 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildSettingsEmojiStore from "GuildSettingsEmojiStore" /* 21043 */;
+import GuildSettingsEmojiStore from "GuildSettingsEmojiStore" /* 21050 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

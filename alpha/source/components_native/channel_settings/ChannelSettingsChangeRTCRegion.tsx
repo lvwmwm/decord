@@ -1,10 +1,10 @@
-// Module ID: 20258
-// Function ID: 20259
+// Module ID: 20270
+// Function ID: 20271
 // Name: ChannelSettingsChangeRTCRegion
-// Dependencies: [717, 19, 5250, 20206, 21, 5398, 575, 5431, 1114, 8444, 7115, 7112, 8420, 504, 38, 2]
+// Dependencies: [717, 19, 5250, 20218, 21, 5398, 575, 5431, 1114, 8444, 7115, 7112, 8420, 504, 38, 2]
 // Exports: default
 
-// Module 20258 (ChannelSettingsChangeRTCRegion)
+// Module 20270 (ChannelSettingsChangeRTCRegion)
 import Fragment from "Fragment" /* 21 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,7 +17,7 @@ import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators"
 import _toArray from "_toArray" /* 717 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import RegionStore from "RegionStore" /* 20206 */;
+import RegionStore from "RegionStore" /* 20218 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 

@@ -1,18 +1,18 @@
-// Module ID: 19775
-// Function ID: 19776
+// Module ID: 19796
+// Function ID: 19797
 // Name: ConjurePublishNoticeLine
-// Dependencies: [19, 21, 19767, 19776, 19777, 5926, 1114, 19704, 11028, 11202, 4499, 5835, 11049, 2]
+// Dependencies: [19, 21, 19788, 19797, 19798, 5926, 1114, 19722, 11030, 11204, 4499, 5835, 11051, 2]
 // Exports: default
 
-// Module 19775 (ConjurePublishNoticeLine)
+// Module 19796 (ConjurePublishNoticeLine)
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import openConjureDestination from "openConjureDestination" /* 11028 */;
-import ConjurePublishNotesSheet from "ConjurePublishNotesSheet" /* 11049 */;
-import useConjurePatchNotesLink from "useConjurePatchNotesLink" /* 11202 */;
-import useConjurePublishedAppNameDefault from "useConjurePublishedAppName" /* 19767 */;
-import useConjurePublishedServerNameDefault from "useConjurePublishedServerName" /* 19776 */;
-import useConjureAutomodSettingsLinkDefault from "useConjureAutomodSettingsLink" /* 19777 */;
+import openConjureDestination from "openConjureDestination" /* 11030 */;
+import ConjurePublishNotesSheet from "ConjurePublishNotesSheet" /* 11051 */;
+import useConjurePatchNotesLink from "useConjurePatchNotesLink" /* 11204 */;
+import useConjurePublishedAppNameDefault from "useConjurePublishedAppName" /* 19788 */;
+import useConjurePublishedServerNameDefault from "useConjurePublishedServerName" /* 19797 */;
+import useConjureAutomodSettingsLinkDefault from "useConjureAutomodSettingsLink" /* 19798 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -134,7 +134,7 @@ export default function ConjurePublishNoticeLine(arg0) {
   const children = [format(publishNoticeMessageResult, obj), ];
   if (null != tmp4.guildId) {
     let obj2 = { guildId: tmp4.guildId, update: notice.update };
-    tmp10 = closure_3(tmp6(19777).ConjureAutomodSettingsLink, obj2);
+    tmp10 = closure_3(tmp6(19798).ConjureAutomodSettingsLink, obj2);
   } else {
     tmp10 = null;
     if (!tmp4.automod) {

@@ -1,22 +1,22 @@
-// Module ID: 20528
-// Function ID: 20529
+// Module ID: 20535
+// Function ID: 20536
 // Name: usePIPAvoidanceSpecs
-// Dependencies: [12136, 12134, 12137, 1662, 15133, 20472, 5917, 575, 10149, 20335, 20473, 12142, 12140, 2]
+// Dependencies: [12251, 12249, 12252, 1662, 11359, 12318, 5917, 575, 10149, 12317, 12319, 12256, 11502, 2]
 // Exports: default
 
-// Module 20528 (usePIPAvoidanceSpecs)
+// Module 20535 (usePIPAvoidanceSpecs)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import useToken from "useToken" /* 5917 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12134 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12136 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 12137 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12140 */;
-import calculateVoicePanelHeaderSpecsDefault from "calculateVoicePanelHeaderSpecs" /* 12142 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 15133 */;
-import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 20335 */;
-import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 20472 */;
-import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 20473 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 11359 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11502 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12249 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12251 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 12252 */;
+import calculateVoicePanelHeaderSpecsDefault from "calculateVoicePanelHeaderSpecs" /* 12256 */;
+import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 12317 */;
+import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 12318 */;
+import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 12319 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

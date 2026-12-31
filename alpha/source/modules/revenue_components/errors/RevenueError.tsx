@@ -1,9 +1,9 @@
-// Module ID: 12386
-// Function ID: 12387
+// Module ID: 12503
+// Function ID: 12504
 // Name: RevenueError
 // Dependencies: [2]
 
-// Module 12386 (RevenueError)
+// Module 12503 (RevenueError)
 import size from "module_2" /* 2 */;
 
 class RevenueError extends Error {

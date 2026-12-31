@@ -1,10 +1,10 @@
-// Module ID: 19778
-// Function ID: 19779
+// Module ID: 19799
+// Function ID: 19800
 // Name: chat/ConjureAwaitingUser
 // Dependencies: [7982, 2]
 // Exports: activeAwaitingUser
 
-// Module 19778 (chat/ConjureAwaitingUser)
+// Module 19799 (chat/ConjureAwaitingUser)
 import conjureChatTurns from "conjureChatTurns" /* 7982 */;
 import size from "module_2" /* 2 */;
 

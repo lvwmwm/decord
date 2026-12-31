@@ -1,10 +1,10 @@
-// Module ID: 16372
-// Function ID: 16373
+// Module ID: 16395
+// Function ID: 16396
 // Name: AddFriendNicknameModal
 // Dependencies: [5, 32, 19, 17, 5340, 1392, 21, 5398, 575, 10903, 504, 1114, 5974, 8194, 6869, 5958, 5926, 7143, 5599, 2]
 // Exports: default
 
-// Module 16372 (AddFriendNicknameModal)
+// Module 16395 (AddFriendNicknameModal)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;

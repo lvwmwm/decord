@@ -1,10 +1,10 @@
-// Module ID: 11206
-// Function ID: 11207
+// Module ID: 11208
+// Function ID: 11209
 // Name: conjureAttachmentRequests
 // Dependencies: [5, 8034, 8035, 2]
 // Exports: deleteStagedAttachment, fetchAttachmentBlob, importAttachmentFromUrl, isAttachmentAvailable, listStoredAttachments, uploadAttachment
 
-// Module 11206 (conjureAttachmentRequests)
+// Module 11208 (conjureAttachmentRequests)
 import conjureWorkerFetch from "conjureWorkerFetch" /* 8034 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

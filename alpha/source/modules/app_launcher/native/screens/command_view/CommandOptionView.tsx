@@ -1,15 +1,15 @@
-// Module ID: 13721
-// Function ID: 13722
+// Module ID: 13816
+// Function ID: 13817
 // Name: CommandOptionView
-// Dependencies: [19, 17, 5399, 21, 2126, 5398, 575, 504, 1662, 13722, 13723, 5926, 13724, 7140, 2]
+// Dependencies: [19, 17, 5399, 21, 2126, 5398, 575, 504, 1662, 13817, 13818, 5926, 13819, 7140, 2]
 // Exports: default
 
-// Module 13721 (CommandOptionView)
+// Module 13816 (CommandOptionView)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import Server from "Server" /* 2126 */;
-import AppLauncherCommandOptionDefault from "AppLauncherCommandOption" /* 13724 */;
+import AppLauncherCommandOptionDefault from "AppLauncherCommandOption" /* 13819 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import Fragment from "Fragment" /* 21 */;
@@ -58,7 +58,7 @@ export default function CommandOptionView(option) {
   const stateFromStores = obj.useStateFromStores(items, () => AccessibilityStore.useReducedMotion);
   const ReduceMotion = option(1662).ReduceMotion;
   const tmp5 = stateFromStores ? ReduceMotion.Always : ReduceMotion.Never;
-  const tmp2Result = option(13722);
+  const tmp2Result = option(13817);
   const optionEnteringAnimation = tmp2Result.useOptionEnteringAnimation();
   let fn = optionEnteringAnimation.registerAnimationCompleteCallback;
   const EnteringAnimation = optionEnteringAnimation.EnteringAnimation;
@@ -85,12 +85,12 @@ export default function CommandOptionView(option) {
     const obj3 = { skipEntering: option.required || isPreSelectedOption, children: closure_5(AwaitAnimationContext, obj4) };
     const LayoutAnimationConfig = tmp2(1662).LayoutAnimationConfig;
     obj4 = { handleQueuedCallback: fn, children: closure_5(View, obj5) };
-    AwaitAnimationContext = tmp2(13723).AwaitAnimationContext;
+    AwaitAnimationContext = tmp2(13818).AwaitAnimationContext;
     obj5 = {
       collapsable: false,
       entering: EnteringAnimation,
-      exiting: option(13722).ExitingAnimation,
-      layout: option(13722).LayoutAnimation,
+      exiting: option(13817).ExitingAnimation,
+      layout: option(13817).LayoutAnimation,
       onLayout(arg0) {
           importDefault(arg0, option);
         },

@@ -1,10 +1,10 @@
-// Module ID: 16398
-// Function ID: 16399
+// Module ID: 16421
+// Function ID: 16422
 // Name: Badges
-// Dependencies: [19, 17, 2199, 21, 575, 5398, 16396, 8884, 5926, 504, 8098, 12759, 16399, 1114, 16401, 16403, 15199, 11462, 9646, 1088, 2]
+// Dependencies: [19, 17, 2199, 21, 575, 5398, 16419, 8884, 5926, 504, 8098, 12871, 16422, 1114, 16424, 16426, 15225, 11656, 9646, 1088, 2]
 // Exports: BadgesContainer, CustomStatusTimestampBadge, GameTimestampBadge, MarathonBadge, NewGameBadge, ResurrectedBadge, StreakBadge, TopGameBadge, TrendingBadge
 
-// Module 16398 (Badges)
+// Module 16421 (Badges)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,12 +13,12 @@ import intl3 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import utils from "utils" /* 8884 */;
 import TrophyIcon from "TrophyIcon" /* 9646 */;
-import RetryIcon from "RetryIcon" /* 11462 */;
-import TimerIcon2 from "TimerIcon" /* 12759 */;
-import FireIcon from "FireIcon" /* 15199 */;
-import NewUserIcon from "NewUserIcon" /* 16399 */;
-import FlashIcon from "FlashIcon" /* 16401 */;
-import TrendingType from "TrendingType" /* 16403 */;
+import RetryIcon from "RetryIcon" /* 11656 */;
+import TimerIcon2 from "TimerIcon" /* 12871 */;
+import FireIcon from "FireIcon" /* 15225 */;
+import NewUserIcon from "NewUserIcon" /* 16422 */;
+import FlashIcon from "FlashIcon" /* 16424 */;
+import TrendingType from "TrendingType" /* 16426 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import Fragment from "Fragment" /* 21 */;
@@ -36,7 +36,7 @@ class ActiveTimestamp {
   constructor(entry) {
     entry = entry.entry;
     const style = entry.style;
-    obj = entry(16396);
+    obj = entry(16419);
     const now = obj.useTimestampTickedNow().now;
     const items = [entry, now];
     const children = react.useMemo(() => {

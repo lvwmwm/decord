@@ -1,10 +1,10 @@
-// Module ID: 17530
-// Function ID: 17531
+// Module ID: 17551
+// Function ID: 17552
 // Name: FamilyCenterModalDataTooltip
-// Dependencies: [19, 17, 8517, 21, 6962, 13180, 6120, 15733, 6964, 8258, 6144, 13182, 5398, 575, 5926, 13178, 1114, 2935, 13179, 8580, 8583, 8215, 8217, 12889, 5940, 5974, 7051, 12725, 2]
+// Dependencies: [19, 17, 8517, 21, 6962, 13283, 6120, 15760, 6964, 8258, 6144, 13285, 5398, 575, 5926, 13281, 1114, 2935, 13282, 8580, 8583, 8215, 8217, 13001, 5940, 5974, 7051, 12839, 2]
 // Exports: default
 
-// Module 17530 (FamilyCenterModalDataTooltip)
+// Module 17551 (FamilyCenterModalDataTooltip)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -18,11 +18,11 @@ import ThreadIcon from "ThreadIcon" /* 6964 */;
 import CreditCardIcon from "CreditCardIcon" /* 8258 */;
 import FamilyCenterConstants from "FamilyCenterConstants" /* 8517 */;
 import useSubscriptionParentalConsentEnabledDefault from "useSubscriptionParentalConsentEnabled" /* 8580 */;
-import Modal2 from "Modal" /* 12725 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 13179 */;
-import PhoneIcon from "PhoneIcon" /* 13180 */;
-import GiftIcon from "GiftIcon" /* 13182 */;
-import ServerGridIcon from "ServerGridIcon" /* 15733 */;
+import Modal2 from "Modal" /* 12839 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 13282 */;
+import PhoneIcon from "PhoneIcon" /* 13283 */;
+import GiftIcon from "GiftIcon" /* 13285 */;
+import ServerGridIcon from "ServerGridIcon" /* 15760 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

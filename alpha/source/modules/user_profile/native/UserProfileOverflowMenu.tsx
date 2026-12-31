@@ -1,10 +1,10 @@
-// Module ID: 16350
-// Function ID: 16351
+// Module ID: 16373
+// Function ID: 16374
 // Name: UserProfileOverflowMenu
-// Dependencies: [32, 19, 17, 5578, 12035, 5250, 5340, 5302, 7888, 1071, 5593, 12032, 21, 504, 12731, 16351, 13495, 12732, 12734, 12739, 16357, 16358, 9093, 7835, 7862, 8998, 16340, 14477, 16359, 16360, 16361, 8201, 5978, 15300, 16367, 1114, 5835, 16368, 8191, 5974, 16372, 2128, 16373, 2769, 12768, 8193, 5226, 7869, 5599, 6116, 2160, 5581, 11223, 13686, 16375, 11168, 1662, 10249, 16365, 8273, 8087, 575, 16376, 2]
+// Dependencies: [32, 19, 17, 5578, 12152, 5250, 5340, 5302, 7888, 1071, 5593, 12149, 21, 504, 12843, 16374, 13598, 12844, 12846, 12851, 16380, 16381, 9093, 7835, 7862, 8998, 16363, 14558, 16382, 16383, 16384, 8201, 5978, 15326, 16390, 1114, 5835, 16391, 8191, 5974, 16395, 2128, 16396, 2769, 12880, 8193, 5226, 7869, 5599, 6116, 2160, 5581, 11225, 13781, 16398, 11170, 1662, 10249, 16388, 8273, 8087, 575, 16399, 2]
 // Exports: default
 
-// Module 16350 (UserProfileOverflowMenu)
+// Module 16373 (UserProfileOverflowMenu)
 import react_native from "react-native" /* 17 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import CallConstants from "CallConstants" /* 5593 */;
@@ -17,19 +17,19 @@ import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import Constants2 from "Constants" /* 7888 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
 import CallActionCreatorsDefault from "CallActionCreators" /* 8193 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12032 */;
-import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12731 */;
-import openGameOrganizationInvitePickerDefault from "openGameOrganizationInvitePicker" /* 12768 */;
-import getApplicationInstallURL2 from "getApplicationInstallURL" /* 13686 */;
-import GuildInviteUtils from "GuildInviteUtils" /* 16351 */;
-import openShopThisLookActionSheet from "openShopThisLookActionSheet" /* 16361 */;
-import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 16365 */;
-import openShareUserProfileModal from "openShareUserProfileModal" /* 16368 */;
-import openUserContextMenuCommandsDefault from "openUserContextMenuCommands" /* 16375 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12149 */;
+import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12843 */;
+import openGameOrganizationInvitePickerDefault from "openGameOrganizationInvitePicker" /* 12880 */;
+import getApplicationInstallURL2 from "getApplicationInstallURL" /* 13781 */;
+import GuildInviteUtils from "GuildInviteUtils" /* 16374 */;
+import openShopThisLookActionSheet from "openShopThisLookActionSheet" /* 16384 */;
+import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 16388 */;
+import openShareUserProfileModal from "openShareUserProfileModal" /* 16391 */;
+import openUserContextMenuCommandsDefault from "openUserContextMenuCommands" /* 16398 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 12035 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 12152 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
@@ -352,7 +352,7 @@ export default function UserProfileOverflowMenu(user) {
               trackUserProfileAction(obj);
               const obj2 = ModalActionCreatorsDefault;
               const obj3 = { userId: id2, showUserProfile: callback1 };
-              obj2.pushLazy(asyncRequire(16372, dependencyMap.paths), obj3);
+              obj2.pushLazy(asyncRequire(16395, dependencyMap.paths), obj3);
               const obj4 = ActionSheetActionCreatorsDefault;
               obj4.hideActionSheet();
             }

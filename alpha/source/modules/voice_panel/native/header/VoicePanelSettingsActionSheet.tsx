@@ -1,9 +1,9 @@
-// Module ID: 19322
-// Function ID: 19323
+// Module ID: 19341
+// Function ID: 19342
 // Name: VoicePanelSettingsActionSheet
-// Dependencies: [19, 21, 5398, 7819, 7162, 7791, 19323, 2]
+// Dependencies: [19, 21, 5398, 7819, 7162, 7791, 19342, 2]
 
-// Module 19322 (VoicePanelSettingsActionSheet)
+// Module 19341 (VoicePanelSettingsActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import BottomSheetModal from "BottomSheetModal" /* 7162 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7791 */;

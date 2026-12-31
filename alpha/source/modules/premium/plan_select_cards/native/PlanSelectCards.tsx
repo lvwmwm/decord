@@ -1,10 +1,10 @@
-// Module ID: 14609
-// Function ID: 14610
+// Module ID: 14690
+// Function ID: 14691
 // Name: PlanSelectCards
-// Dependencies: [19, 17, 1394, 1071, 21, 5398, 575, 10328, 5926, 1114, 10336, 5925, 10449, 7835, 7862, 5431, 5420, 8216, 14610, 5940, 8916, 6188, 10326, 2]
+// Dependencies: [19, 17, 1394, 1071, 21, 5398, 575, 10328, 5926, 1114, 10336, 5925, 10449, 7835, 7862, 5431, 5420, 8216, 14691, 5940, 8916, 6188, 10326, 2]
 // Exports: default
 
-// Module 14609 (PlanSelectCards)
+// Module 14690 (PlanSelectCards)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -144,7 +144,7 @@ function PlanSelectCard(premiumType) {
     const obj7 = { color: "nitro-pink", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, style: tmp.gradient };
     const ExpressiveGradient = tmp5(8216).ExpressiveGradient;
     items = [closure_6(ExpressiveGradient, obj7), ];
-    const obj8 = { style: tmp.wumpus, pointerEvents: "none", children: closure_6(premiumType(14610).NitroWumpusFlightLeft3dIllustration, { accessible: false, width: 320 }) };
+    const obj8 = { style: tmp.wumpus, pointerEvents: "none", children: closure_6(premiumType(14691).NitroWumpusFlightLeft3dIllustration, { accessible: false, width: 320 }) };
     items[1] = closure_6(View, obj8);
     tmp9Result = tmp9(closure_8, obj6);
   }

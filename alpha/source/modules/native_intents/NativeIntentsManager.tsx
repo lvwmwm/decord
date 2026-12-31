@@ -1,15 +1,15 @@
-// Module ID: 21487
-// Function ID: 21488
+// Module ID: 21494
+// Function ID: 21495
 // Name: NativeIntentsManager
-// Dependencies: [32, 5250, 5262, 5330, 5340, 5302, 1392, 1071, 21488, 21489, 6023, 15167, 1419, 1258, 5599, 7786, 2]
+// Dependencies: [32, 5250, 5262, 5330, 5340, 5302, 1392, 1071, 21495, 21496, 6023, 11524, 1419, 1258, 5599, 7786, 2]
 
-// Module 21487 (NativeIntentsManager)
+// Module 21494 (NativeIntentsManager)
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
 import useChannelName from "useChannelName" /* 6023 */;
-import getChannelIcon from "getChannelIcon" /* 15167 */;
-import NativeIntentsExperimentDefault from "NativeIntentsExperiment" /* 21488 */;
-import IntentsBindingsDefault from "IntentsBindings" /* 21489 */;
+import getChannelIcon from "getChannelIcon" /* 11524 */;
+import NativeIntentsExperimentDefault from "NativeIntentsExperiment" /* 21495 */;
+import IntentsBindingsDefault from "IntentsBindings" /* 21496 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;

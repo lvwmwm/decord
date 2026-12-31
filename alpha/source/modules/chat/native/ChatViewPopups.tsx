@@ -1,12 +1,12 @@
-// Module ID: 14192
-// Function ID: 14193
+// Module ID: 14275
+// Function ID: 14276
 // Name: ChatViewPopups
-// Dependencies: [19, 14193, 14197, 14204, 2]
+// Dependencies: [19, 14276, 14280, 14287, 2]
 
-// Module 14192 (ChatViewPopups)
-import useIsHubRealNamePromptShowingDefault from "useIsHubRealNamePromptShowing" /* 14193 */;
-import WelcomeScreenUtils from "WelcomeScreenUtils" /* 14197 */;
-import GuildDirectoryNicknameUpsellModalActionCreatorsDefault from "GuildDirectoryNicknameUpsellModalActionCreators" /* 14204 */;
+// Module 14275 (ChatViewPopups)
+import useIsHubRealNamePromptShowingDefault from "useIsHubRealNamePromptShowing" /* 14276 */;
+import WelcomeScreenUtils from "WelcomeScreenUtils" /* 14280 */;
+import GuildDirectoryNicknameUpsellModalActionCreatorsDefault from "GuildDirectoryNicknameUpsellModalActionCreators" /* 14287 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -22,7 +22,7 @@ class ChatViewPopups {
     importDefault = showWelcomeModal.useRef(false);
     const tmp = useIsHubRealNamePromptShowingDefault(guildId);
     dependencyMap = tmp;
-    let obj = guildId(14197);
+    let obj = guildId(14280);
     showWelcomeModal = obj.useShowWelcomeModal(guildId, channelId);
     const items = [guildId, showWelcomeModal, tmp];
     const effect = showWelcomeModal.useEffect(() => {

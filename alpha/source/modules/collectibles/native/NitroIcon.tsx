@@ -1,10 +1,10 @@
-// Module ID: 15399
-// Function ID: 15400
+// Module ID: 15425
+// Function ID: 15426
 // Name: NitroIcon
 // Dependencies: [19, 21, 8276, 2]
 // Exports: default
 
-// Module 15399 (NitroIcon)
+// Module 15425 (NitroIcon)
 import Fragment from "Fragment" /* 21 */;
 import inlineStylesDefault from "inlineStyles" /* 8276 */;
 import react from "react" /* 19 */;

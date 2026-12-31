@@ -1,18 +1,18 @@
-// Module ID: 19043
-// Function ID: 19044
+// Module ID: 19062
+// Function ID: 19063
 // Name: conjurePreviewPresenceDisplay
-// Dependencies: [19, 502, 1392, 19041, 1071, 1114, 9570, 504, 12462, 2]
+// Dependencies: [19, 502, 1392, 19060, 1071, 1114, 9570, 504, 11026, 2]
 // Exports: getPreviewActivityButtonUrls, getPreviewActivityJoinSecret, getPreviewActivityPartyText, getPreviewActivitySummary, hasPreviewActivityJoin, useConjurePreviewPresences
 
-// Module 19043 (conjurePreviewPresenceDisplay)
+// Module 19062 (conjurePreviewPresenceDisplay)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import hasFlagDefault from "hasFlag" /* 9570 */;
-import conjureMessageAuthors from "conjureMessageAuthors" /* 12462 */;
+import conjureMessageAuthors from "conjureMessageAuthors" /* 11026 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19041 */;
+import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19060 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

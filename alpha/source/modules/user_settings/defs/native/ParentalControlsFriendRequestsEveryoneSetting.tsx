@@ -1,18 +1,18 @@
-// Module ID: 18705
-// Function ID: 18706
+// Module ID: 18724
+// Function ID: 18725
 // Name: ParentalControlsFriendRequestsEveryoneSetting
-// Dependencies: [19, 8516, 8658, 1071, 8582, 17453, 7531, 17457, 12411, 1114, 2]
+// Dependencies: [19, 8516, 8658, 1071, 8582, 17474, 7531, 17478, 12528, 1114, 2]
 
-// Module 18705 (ParentalControlsFriendRequestsEveryoneSetting)
+// Module 18724 (ParentalControlsFriendRequestsEveryoneSetting)
 import intl2 from "intl" /* 1114 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7531 */;
 import SettingsConstants from "SettingsConstants" /* 8658 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17453 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17457 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 17474 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 17478 */;
 import react from "react" /* 19 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8516 */;
 import Constants from "Constants" /* 1071 */;
-import SettingBuilders from "SettingBuilders" /* 12411 */;
+import SettingBuilders from "SettingBuilders" /* 12528 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -29,7 +29,7 @@ let obj = {
     let controlledSetting;
     let obj = controlledSetting(8582);
     const selectedTeenId = obj.useSelectedTeenId();
-    const ParentalControlledFriendSourceFlags = controlledSetting(17453).ParentalControlledFriendSourceFlags;
+    const ParentalControlledFriendSourceFlags = controlledSetting(17474).ParentalControlledFriendSourceFlags;
     controlledSetting = ParentalControlledFriendSourceFlags.useControlledSetting(selectedTeenId);
     const items = [controlledSetting];
     return react.useMemo(() => {

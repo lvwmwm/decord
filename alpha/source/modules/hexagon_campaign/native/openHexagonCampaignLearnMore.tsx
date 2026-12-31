@@ -1,10 +1,10 @@
-// Module ID: 17275
-// Function ID: 17276
+// Module ID: 17296
+// Function ID: 17297
 // Name: openHexagonCampaignLearnMore
 // Dependencies: [5423, 6114, 2]
 // Exports: openHexagonCampaignLearnMore
 
-// Module 17275 (openHexagonCampaignLearnMore)
+// Module 17296 (openHexagonCampaignLearnMore)
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5423 */;
 import LinkingDefault from "Linking" /* 6114 */;
 import size from "module_2" /* 2 */;

@@ -1,16 +1,16 @@
-// Module ID: 19903
-// Function ID: 19904
+// Module ID: 19916
+// Function ID: 19917
 // Name: ConjureCopyBar
-// Dependencies: [19, 17, 21, 5398, 575, 8270, 11184, 12944, 5926, 5940, 1114, 4499, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 8270, 11186, 13055, 5926, 5940, 1114, 4499, 2]
 // Exports: default
 
-// Module 19903 (ConjureCopyBar)
+// Module 19916 (ConjureCopyBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import InlineNotice2 from "InlineNotice" /* 8270 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11184 */;
-import RefreshIcon2 from "RefreshIcon" /* 12944 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11186 */;
+import RefreshIcon2 from "RefreshIcon" /* 13055 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

@@ -1,10 +1,10 @@
-// Module ID: 15337
-// Function ID: 15338
+// Module ID: 15363
+// Function ID: 15364
 // Name: MediaMessagePreview
-// Dependencies: [32, 19, 17, 8451, 8479, 5250, 6334, 9205, 1071, 21, 8588, 8876, 5398, 9137, 10257, 1662, 1715, 575, 15338, 504, 12047, 1114, 11, 15339, 12538, 11983, 8629, 12649, 7190, 12790, 12605, 5966, 2]
+// Dependencies: [32, 19, 17, 8451, 8479, 5250, 6334, 9205, 1071, 21, 8588, 8876, 5398, 9137, 10257, 1662, 1715, 575, 15364, 504, 12164, 1114, 11, 15365, 12654, 12100, 8629, 12765, 7190, 12902, 12721, 5966, 2]
 // Exports: default
 
-// Module 15337 (MediaMessagePreview)
+// Module 15363 (MediaMessagePreview)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,10 +13,10 @@ import _mod1662 from "module_1662" /* 1662 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
 import RowGeneratorDefault from "RowGenerator" /* 8588 */;
 import RowGeneratorTypes from "RowGeneratorTypes" /* 8876 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11983 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12538 */;
-import handleMessagesTapLink from "handleMessagesTapLink" /* 12605 */;
-import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewActionSheet" /* 15339 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 12100 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12654 */;
+import handleMessagesTapLink from "handleMessagesTapLink" /* 12721 */;
+import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewActionSheet" /* 15365 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -364,7 +364,7 @@ export default function MediaMessagePreview(channelId) {
               let obj = handleMessagesTapLink;
               let obj2 = {
                 allowWithinModal: true,
-                chatInputRef: "Boolean",
+                chatInputRef: "y",
                 handleTransitionToThread(arg0, arg1, source) {
                   channel = channel.getChannel(arg1);
                   if (null != channel) {

@@ -1,10 +1,10 @@
-// Module ID: 14969
-// Function ID: 14970
+// Module ID: 15050
+// Function ID: 15051
 // Name: getCurrentVoiceChannel
 // Dependencies: [502, 5250, 5591, 2]
 // Exports: default
 
-// Module 14969 (getCurrentVoiceChannel)
+// Module 15050 (getCurrentVoiceChannel)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import VoiceStateStore from "VoiceStateStore" /* 5591 */;

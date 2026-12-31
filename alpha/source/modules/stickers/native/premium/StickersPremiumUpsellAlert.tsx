@@ -1,19 +1,19 @@
-// Module ID: 11702
-// Function ID: 11703
+// Module ID: 11866
+// Function ID: 11867
 // Name: StickersPremiumUpsellAlert
-// Dependencies: [19, 17, 6205, 1071, 1394, 21, 11703, 1114, 575, 11704, 11705, 5398, 1189, 5926, 10459, 10328, 1503, 7835, 5958, 1259, 10450, 7032, 8094, 6122, 11706, 2]
+// Dependencies: [19, 17, 6205, 1071, 1394, 21, 11867, 1114, 575, 11868, 11869, 5398, 1189, 5926, 10459, 10328, 1503, 7835, 5958, 1259, 10450, 7032, 8094, 6122, 11870, 2]
 // Exports: default
 
-// Module 11702 (StickersPremiumUpsellAlert)
+// Module 11866 (StickersPremiumUpsellAlert)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10450 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11703 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11704 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 11705 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11867 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11868 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 11869 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import IAPStore from "IAPStore" /* 6205 */;
@@ -169,7 +169,7 @@ export default function StickersPremiumUpsellAlert(arg0) {
     },
     children: items2
   };
-  const obj6 = { source: analyticsLocations(11706), style: tmp.imageHeader };
+  const obj6 = { source: analyticsLocations(11870), style: tmp.imageHeader };
   const tmp3Result2 = analyticsLocations(6122);
   items2 = [closure_13(tmp3Result2, obj6), , ];
   const obj7 = { style: tmp.description, variant: "body-md/medium", children: format(TBsJfQ, { monthlyPrice: priceString }) };

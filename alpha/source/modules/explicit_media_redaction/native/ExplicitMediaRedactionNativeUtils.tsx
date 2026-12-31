@@ -1,10 +1,10 @@
-// Module ID: 17462
-// Function ID: 17463
+// Module ID: 17483
+// Function ID: 17484
 // Name: ExplicitMediaRedactionNativeUtils
-// Dependencies: [1392, 6729, 9305, 1198, 1114, 8851, 8207, 6063, 5835, 17463, 2128, 8845, 8850, 2]
+// Dependencies: [1392, 6729, 9305, 1198, 1114, 8851, 8207, 6063, 5835, 17484, 2128, 8845, 8850, 2]
 // Exports: handleSensitiveMediaFilterPress, shouldAgeVerifyForSearchMedia
 
-// Module 17462 (ExplicitMediaRedactionNativeUtils)
+// Module 17483 (ExplicitMediaRedactionNativeUtils)
 import intl4 from "intl" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
@@ -99,7 +99,7 @@ export function handleSensitiveMediaFilterPress(arg0) {
     push3(obj3);
   }
   const obj4 = ActionSheetActionCreatorsDefault;
-  obj4.openLazy(asyncRequire(17463, dependencyMap.paths), closure_4, { title, subtitle, options: items, currentValue });
+  obj4.openLazy(asyncRequire(17484, dependencyMap.paths), closure_4, { title, subtitle, options: items, currentValue });
 }
 export function shouldAgeVerifyForSearchMedia(media, found) {
   if (null == found) {

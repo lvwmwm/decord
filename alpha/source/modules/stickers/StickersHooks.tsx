@@ -1,17 +1,17 @@
-// Module ID: 11679
-// Function ID: 11680
+// Module ID: 11844
+// Function ID: 11845
 // Name: StickersHooks
-// Dependencies: [5, 32, 19, 5262, 5768, 6263, 1392, 6324, 6325, 1071, 504, 11680, 5226, 6721, 9346, 6327, 8687, 1114, 5335, 11663, 11681, 2]
+// Dependencies: [5, 32, 19, 5262, 5768, 6263, 1392, 6324, 6325, 1071, 504, 11845, 5226, 6721, 9346, 6327, 8687, 1114, 5335, 11828, 11846, 2]
 // Exports: useFavoriteStickerIds, useFavoriteStickers, useFetchStickerPack, useFetchStickerPacks, useFilteredStickerPackCategories, useHasSendableSticker, useLatestFrecentStickerIds, useLatestFrecentStickers, useShouldAnimateSticker, useStickerForRenderableSticker, useStickersGrid
 
-// Module 11679 (StickersHooks)
+// Module 11844 (StickersHooks)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import StickersTypes from "StickersTypes" /* 6327 */;
 import StickersUtils from "StickersUtils" /* 6721 */;
-import FrecencyUserSettingsHooks from "FrecencyUserSettingsHooks" /* 11663 */;
-import StickersActionCreators from "StickersActionCreators" /* 11680 */;
+import FrecencyUserSettingsHooks from "FrecencyUserSettingsHooks" /* 11828 */;
+import StickersActionCreators from "StickersActionCreators" /* 11845 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -26,7 +26,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require, c1, dependencyMap, flattenedGuildIds, rowCount, rowIndex, visibleRowIndex;
 
-const f104113 = () => {
+const f104548 = () => {
   const obj = pack_id(dependencyMap[11]);
   const stickerPacks = obj.fetchStickerPacks();
 };
@@ -209,7 +209,7 @@ let result = size.fileFinishedImporting("modules/stickers/StickersHooks.tsx");
 
 export function useFetchStickerPack(pack_id) {
   _require = pack_id;
-  const effect = react.useEffect(f104113, []);
+  const effect = react.useEffect(f104548, []);
   let obj = require("get initialized");
   const items = [StickersStore];
   const stateFromStores = obj.useStateFromStores(items, () => StickersStore.hasLoadedStickerPacks);
@@ -395,7 +395,7 @@ export function useHasSendableSticker() {
   return true;
 }
 export function useFetchStickerPacks() {
-  const effect = react.useEffect(f104113, []);
+  const effect = react.useEffect(f104548, []);
 }
 export function useFavoriteStickerIds() {
   const obj = FrecencyUserSettingsHooks;
@@ -411,7 +411,7 @@ export function useFavoriteStickerIds() {
 }
 export function useFavoriteStickers() {
   let stickerIds;
-  const obj = stickerIds(11663);
+  const obj = stickerIds(11828);
   const favoriteStickers = obj.useFrecencySettings().favoriteStickers;
   const tmp = stickerIds;
   stickerIds = undefined;
@@ -471,7 +471,7 @@ export function useLatestFrecentStickerIds() {
 }
 export function useLatestFrecentStickers() {
   let keys1;
-  const obj = keys1(11663);
+  const obj = keys1(11828);
   const frecencySettings = obj.useFrecencySettings();
   const tmp = keys1;
   keys1 = closure_13;

@@ -1,17 +1,17 @@
-// Module ID: 11154
-// Function ID: 11155
+// Module ID: 11156
+// Function ID: 11157
 // Name: useConjureAppLauncherSetting
-// Dependencies: [32, 19, 5552, 8005, 11155, 504, 11057, 11157, 11159, 2]
+// Dependencies: [32, 19, 5552, 8005, 11157, 504, 11059, 11159, 11161, 2]
 // Exports: default
 
-// Module 11154 (useConjureAppLauncherSetting)
-import conjureViewPlacement from "conjureViewPlacement" /* 11157 */;
-import ConjureViewsActionCreators from "ConjureViewsActionCreators" /* 11159 */;
+// Module 11156 (useConjureAppLauncherSetting)
+import conjureViewPlacement from "conjureViewPlacement" /* 11159 */;
+import ConjureViewsActionCreators from "ConjureViewsActionCreators" /* 11161 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import ConjurePublishStatusStore_mod from "ConjurePublishStatusStore" /* 8005 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 11155 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 11157 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -26,9 +26,9 @@ export default function useConjureAppLauncherSetting(arg0) {
   let closure_8;
   let memo;
   let personal;
+  let requestedAppLauncher;
   let stateFromStores1;
-  let tmp12;
-  let tmp17;
+  let tmp18;
   let views1;
   _require = arg0;
   let tmp = _require;
@@ -83,7 +83,7 @@ export default function useConjureAppLauncherSetting(arg0) {
         let result1 = result;
         const tmp3 = require;
         if (!personal) {
-          const tmp3Result = tmp3(11157);
+          const tmp3Result = tmp3(11159);
           result1 = tmp3Result.withConjureNewViewChannels(result, tmp);
         }
         return result1;
@@ -93,44 +93,54 @@ export default function useConjureAppLauncherSetting(arg0) {
   }, items6);
   const tmp11 = "user" !== stateFromStores && null != memo && null != views1 && views1.length > 0 && memo.appChannels.length > 0;
   if (null != stateFromStores2) {
-    tmp12 = null != stateFromStores2.activity || null != stateFromStores2.voiceChannel;
-    const tmp15 = null != stateFromStores2.activity || null != stateFromStores2.voiceChannel;
+    requestedAppLauncher = null != stateFromStores2.activity || null != stateFromStores2.voiceChannel;
+    const tmp16 = null != stateFromStores2.activity || null != stateFromStores2.voiceChannel;
   } else {
-    if (isConjureLiveResult) {
-      if (null != views) {
-        tmp12 = null != views.mounts.activity || null != views.mounts.voiceChannel;
-        const tmp14 = null != views.mounts.activity || null != views.mounts.voiceChannel;
+    let tmp13;
+    if ("user" !== stateFromStores) {
+      let requestedAppLauncher1;
+      if (views != null) {
+        requestedAppLauncher1 = views.requestedAppLauncher;
+      }
+      if (null != requestedAppLauncher1) {
+        requestedAppLauncher = views.requestedAppLauncher;
       }
     }
-    tmp12 = null != memo;
-    if (tmp12) {
-      tmp12 = null != memo.activity || null != memo.voiceChannel;
-      const tmp13 = null != memo.activity || null != memo.voiceChannel;
+    if (isConjureLiveResult) {
+      if (null != views) {
+        tmp13 = null != views.mounts.activity || null != views.mounts.voiceChannel;
+        const tmp15 = null != views.mounts.activity || null != views.mounts.voiceChannel;
+      }
+      requestedAppLauncher = tmp13;
+    }
+    tmp13 = null != memo;
+    if (tmp13) {
+      tmp13 = null != memo.activity || null != memo.voiceChannel;
+      const tmp14 = null != memo.activity || null != memo.voiceChannel;
     }
   }
-  let closure_7 = tmp12;
-  [tmp17, closure_8] = _slicedToArray(obj5.useState(undefined), 2);
-  let tmp18 = tmp17;
-  const tmp16 = _slicedToArray(obj5.useState(undefined), 2);
-  if (tmp17 == null) {
-    tmp18 = tmp12;
+  [tmp18, closure_8] = views.useState(undefined);
+  let tmp19 = tmp18;
+  _slicedToArray(views.useState(undefined), 2);
+  if (tmp18 == null) {
+    tmp19 = requestedAppLauncher;
   }
-  let closure_9 = tmp18;
-  let closure_10 = tmp19;
-  const items7 = [tmp12];
-  const items8 = [tmp18, tmp11 && undefined !== tmp17 && tmp17 !== tmp12, memo, arg0, views1];
+  requestedAppLauncher = tmp19;
+  let closure_10 = tmp20;
+  const items7 = [requestedAppLauncher];
+  const items8 = [tmp19, tmp11 && undefined !== tmp18 && tmp18 !== requestedAppLauncher, memo, arg0, views1];
   const callback = obj5.useCallback((arg0) => {
     let tmp2;
     const tmp = closure_8;
-    if (arg0 !== closure_7) {
+    if (arg0 !== requestedAppLauncher) {
       tmp2 = arg0;
     }
     return tmp(tmp2);
   }, items7);
   let obj4 = {
     available: tmp11,
-    checked: tmp18,
-    hasEdit: tmp19,
+    checked: tmp19,
+    hasEdit: tmp20,
     onChange: callback,
     submit: obj5.useCallback(() => {
       const tmp = closure_10;
@@ -139,7 +149,7 @@ export default function useConjureAppLauncherSetting(arg0) {
           if (null != views1) {
             let tmp4;
             const obj4 = { activity: null, voiceChannel: null };
-            if (closure_9) {
+            if (requestedAppLauncher) {
               const obj = conjureViewPlacement;
               obj4.activity = obj.conjureViewForSurface("activity", memo, views1);
               const obj2 = conjureViewPlacement;

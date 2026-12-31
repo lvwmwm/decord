@@ -1,14 +1,14 @@
-// Module ID: 11667
-// Function ID: 11668
+// Module ID: 11832
+// Function ID: 11833
 // Name: ChevronLargeLeftIcon
-// Dependencies: [19, 21, 575, 6121, 11668, 2]
+// Dependencies: [19, 21, 575, 6121, 11833, 2]
 // Exports: ChevronLargeLeftIcon
 
-// Module 11667 (ChevronLargeLeftIcon)
+// Module 11832 (ChevronLargeLeftIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 11668 */;
+import AssetRegistry from "AssetRegistry" /* 11833 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

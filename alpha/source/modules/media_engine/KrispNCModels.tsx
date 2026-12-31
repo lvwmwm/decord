@@ -1,9 +1,9 @@
-// Module ID: 16676
-// Function ID: 16677
+// Module ID: 16697
+// Function ID: 16698
 // Name: KrispNCModels
 // Dependencies: [2]
 
-// Module 16676 (KrispNCModels)
+// Module 16697 (KrispNCModels)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_engine/KrispNCModels.tsx");

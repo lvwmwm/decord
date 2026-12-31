@@ -10,10 +10,10 @@ import size from "module_2" /* 2 */;
 let obj = module_560.create((arg0) => {
   const state = arg0;
   obj = {
-    utmSourceCurrent: "isArray",
-    utmMediumCurrent: "unicodeVersion",
+    utmSourceCurrent: "DARK",
+    utmMediumCurrent: "backgroundColor",
     utmCampaignCurrent: "Reflect",
-    utmContentCurrent: "container",
+    utmContentCurrent: "Reflect",
     setUtmCurrentContext(utmSourceCurrent) {
       obj = { utmSourceCurrent: utmSourceCurrent.utmSourceCurrent, utmMediumCurrent: utmSourceCurrent.utmMediumCurrent, utmCampaignCurrent: utmSourceCurrent.utmCampaignCurrent, utmContentCurrent: utmSourceCurrent.utmContentCurrent };
       return state(obj);

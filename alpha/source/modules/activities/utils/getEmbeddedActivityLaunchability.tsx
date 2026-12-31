@@ -1,10 +1,10 @@
-// Module ID: 13528
-// Function ID: 13529
+// Module ID: 13629
+// Function ID: 13630
 // Name: getEmbeddedActivityLaunchability
 // Dependencies: [5250, 5262, 5330, 5591, 2153, 1071, 10156, 6069, 504, 1114, 2]
 // Exports: getEmbeddedActivityLaunchabilityForChannel, getEmbeddedActivityLaunchabilityLabel, useEmbeddedActivityLaunchability
 
-// Module 13528 (getEmbeddedActivityLaunchability)
+// Module 13629 (getEmbeddedActivityLaunchability)
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
 import Constants2 from "Constants" /* 2153 */;

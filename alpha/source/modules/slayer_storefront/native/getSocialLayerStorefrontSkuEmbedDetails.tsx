@@ -1,10 +1,10 @@
-// Module ID: 15493
-// Function ID: 15494
+// Module ID: 15519
+// Function ID: 15520
 // Name: getSocialLayerStorefrontSkuEmbedDetails
 // Dependencies: [17, 1114, 7922, 10767, 2]
 // Exports: getSocialLayerStorefrontSkuEmbedDetails
 
-// Module 15493 (getSocialLayerStorefrontSkuEmbedDetails)
+// Module 15519 (getSocialLayerStorefrontSkuEmbedDetails)
 import react_native from "react-native" /* 17 */;
 import intl3 from "intl" /* 1114 */;
 import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7922 */;

@@ -1,9 +1,9 @@
-// Module ID: 19181
-// Function ID: 19182
+// Module ID: 19200
+// Function ID: 19201
 // Name: GuildsBarGuildFolder
-// Dependencies: [19, 5399, 9286, 5262, 5768, 6263, 19173, 19178, 19170, 21, 5398, 575, 5917, 504, 6874, 5937, 5395, 1089, 1662, 5431, 1715, 6122, 6924, 19182, 19185, 14159, 19192, 1114, 5837, 6801, 6877, 19175, 19193, 2]
+// Dependencies: [19, 5399, 9286, 5262, 5768, 6263, 19192, 19197, 19189, 21, 5398, 575, 5917, 504, 6874, 5937, 5395, 1089, 1662, 5431, 1715, 6122, 6924, 19201, 19204, 11517, 19211, 1114, 5837, 6801, 6877, 19194, 19212, 2]
 
-// Module 19181 (GuildsBarGuildFolder)
+// Module 19200 (GuildsBarGuildFolder)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
@@ -14,16 +14,16 @@ import FastImageDefault from "FastImage" /* 6122 */;
 import SortedGuildStore2 from "SortedGuildStore" /* 6263 */;
 import NativeViewDefault from "NativeView" /* 6877 */;
 import AssetRegistryDefault from "AssetRegistry" /* 6924 */;
-import ListUtils from "ListUtils" /* 14159 */;
-import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 19175 */;
+import ListUtils from "ListUtils" /* 11517 */;
+import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 19194 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9286 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 19173 */;
-import GuildsBarConstants_mod from "guilds_bar/GuildsBarConstants" /* 19178 */;
-import GuildsBarConstants_mod2 from "GuildsBarConstants" /* 19170 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 19192 */;
+import GuildsBarConstants_mod from "guilds_bar/GuildsBarConstants" /* 19197 */;
+import GuildsBarConstants_mod2 from "GuildsBarConstants" /* 19189 */;
 import Fragment_mod from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

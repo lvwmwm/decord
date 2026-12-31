@@ -1,10 +1,10 @@
-// Module ID: 14141
-// Function ID: 14142
+// Module ID: 14228
+// Function ID: 14229
 // Name: useEditableConjureProject
 // Dependencies: [19, 2174, 5311, 5262, 5330, 1392, 5552, 1071, 5791, 11, 9925, 504, 7836, 7989, 1456, 2]
 // Exports: default
 
-// Module 14141 (useEditableConjureProject)
+// Module 14228 (useEditableConjureProject)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5791 */;

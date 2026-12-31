@@ -1,7 +1,7 @@
 // Module ID: 9579
 // Function ID: 9580
 // Name: GuildProfileSheetBody
-// Dependencies: [19, 17, 9416, 9580, 21, 5398, 575, 9417, 504, 7835, 7862, 9418, 9581, 15204, 5940, 1114, 15205, 9582, 2]
+// Dependencies: [19, 17, 9416, 9580, 21, 5398, 575, 9417, 504, 7835, 7862, 9418, 9581, 15230, 5940, 1114, 15231, 9582, 2]
 // Exports: default
 
 // Module 9579 (GuildProfileSheetBody)

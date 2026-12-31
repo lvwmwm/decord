@@ -1,9 +1,9 @@
-// Module ID: 13803
-// Function ID: 13804
+// Module ID: 13892
+// Function ID: 13893
 // Name: ChatInputCover
 // Dependencies: [19, 17, 21, 5909, 1635, 2]
 
-// Module 13803 (ChatInputCover)
+// Module 13892 (ChatInputCover)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

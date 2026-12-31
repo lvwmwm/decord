@@ -1,16 +1,36 @@
 // Module ID: 16849
 // Function ID: 16850
-// Dependencies: [16850]
+// Dependencies: [16770, 16850]
+// Exports: getSupportedCalendars
 
 // Module 16849
-import _mod16850 from "module_16850" /* 16850 */;
+const require = globalThis.__r;
+let _require;
 
 
-export default !_mod16850(() => {
-  const obj = {
-    get() {
-      return 7;
+export function getSupportedCalendars(locale) {
+  _require = locale;
+  const calendars = require("module_16850").calendars;
+  return calendars.filter((item) => {
+    function isSupportedCalendar(item, arg1) {
+      let str = arg1;
+      if (undefined === arg1) {
+        str = "en";
+      }
+      try {
+        const concat = "".concat;
+        const createMemoizedDateTimeFormat = locale(closure_1_1[0]).createMemoizedDateTimeFormat;
+        const combined = "".concat(str, "-u-ca-");
+        const memoizedDateTimeFormat = createMemoizedDateTimeFormat(combined.concat(item));
+        if ("gregory" === item) {
+          if ("gregory" === memoizedDateTimeFormat.resolvedOptions().calendar) {
+            return false;
+          }
+        }
+        return true;
+      } catch (err) {
+      }
     }
-  };
-  return 7 !== Object.defineProperty({}, 1, obj)[1];
-});
+    return isSupportedCalendar(item, locale);
+  });
+}

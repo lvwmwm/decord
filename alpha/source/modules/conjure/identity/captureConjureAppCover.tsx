@@ -1,12 +1,12 @@
-// Module ID: 11149
-// Function ID: 11150
+// Module ID: 11151
+// Function ID: 11152
 // Name: captureConjureAppCover
-// Dependencies: [5, 5552, 5553, 11150, 8034, 1500, 2]
+// Dependencies: [5, 5552, 5553, 11152, 8034, 1500, 2]
 // Exports: default
 
-// Module 11149 (captureConjureAppCover)
+// Module 11151 (captureConjureAppCover)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import conjurePreviewConnection from "conjurePreviewConnection" /* 11150 */;
+import conjurePreviewConnection from "conjurePreviewConnection" /* 11152 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import size from "module_2" /* 2 */;

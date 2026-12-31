@@ -1,10 +1,10 @@
-// Module ID: 18772
-// Function ID: 18773
+// Module ID: 18791
+// Function ID: 18792
 // Name: useIdentityRegistrationStep
-// Dependencies: [5, 32, 19, 18763, 18764, 1071, 1509, 18760, 1114, 18773, 6160, 7495, 18770, 1091, 18762, 1510, 7510, 7504, 8160, 2]
+// Dependencies: [5, 32, 19, 18782, 18783, 1071, 1509, 18779, 1114, 18792, 6160, 7495, 18789, 1091, 18781, 1510, 7510, 7504, 8160, 2]
 // Exports: useIdentityRegistrationStep
 
-// Module 18772 (useIdentityRegistrationStep)
+// Module 18791 (useIdentityRegistrationStep)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7510 */;
@@ -12,8 +12,8 @@ import ValidationUtilsDefault from "ValidationUtils" /* 8160 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18763 */;
-import RegistrationConstants from "RegistrationConstants" /* 18764 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18782 */;
+import RegistrationConstants from "RegistrationConstants" /* 18783 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -171,7 +171,7 @@ export function useIdentityRegistrationStep(REGISTER_IDENTITY, inputMode) {
               sourceState,
               onPhoneTokenReceived(phoneToken) {
                       let obj3;
-                      const obj = { email: "isArray", phone, phoneToken };
+                      const obj = { email: "DARK", phone, phoneToken };
                       closure_3_7(obj);
                       const obj2 = { step: constants.PHONE_VERIFICATION, toStep: obj3.getNextRegistrationTransitionStep(closure_0), actionType: constants2.SUCCESS };
                       obj3 = closure_0(navigation[14]);

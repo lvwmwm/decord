@@ -1,15 +1,15 @@
-// Module ID: 20108
-// Function ID: 20109
+// Module ID: 20120
+// Function ID: 20121
 // Name: NoSearchResultsScreen
-// Dependencies: [19, 12502, 21, 504, 12490, 20104, 12513, 20088, 12510, 12509, 20109, 20074, 1114, 2]
+// Dependencies: [19, 12618, 21, 504, 12606, 20116, 12629, 20100, 12626, 12625, 20121, 20086, 1114, 2]
 // Exports: default
 
-// Module 20108 (NoSearchResultsScreen)
+// Module 20120 (NoSearchResultsScreen)
 import Fragment from "Fragment" /* 21 */;
-import SmartSearchUtils from "SmartSearchUtils" /* 12490 */;
-import TrackingDefault from "Tracking" /* 12509 */;
+import SmartSearchUtils from "SmartSearchUtils" /* 12606 */;
+import TrackingDefault from "Tracking" /* 12625 */;
 import react from "react" /* 19 */;
-import SearchQueryStore from "SearchQueryStore" /* 12502 */;
+import SearchQueryStore from "SearchQueryStore" /* 12618 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

@@ -1,13 +1,13 @@
-// Module ID: 12948
-// Function ID: 12949
+// Module ID: 13059
+// Function ID: 13060
 // Name: conjureShareIncludes
-// Dependencies: [5553, 1114, 4499, 12949, 2]
+// Dependencies: [5553, 1114, 4499, 13060, 2]
 // Exports: default
 
-// Module 12948 (conjureShareIncludes)
+// Module 13059 (conjureShareIncludes)
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import conjurePublishReview from "conjurePublishReview" /* 12949 */;
+import conjurePublishReview from "conjurePublishReview" /* 13060 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/share/conjureShareIncludes.tsx");

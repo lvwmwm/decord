@@ -1,10 +1,10 @@
-// Module ID: 15267
-// Function ID: 15268
+// Module ID: 15293
+// Function ID: 15294
 // Name: showAppChannelReportErrorToast
 // Dependencies: [6116, 1114, 2]
 // Exports: default
 
-// Module 15267 (showAppChannelReportErrorToast)
+// Module 15293 (showAppChannelReportErrorToast)
 import intl2 from "intl" /* 1114 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
 import size from "module_2" /* 2 */;

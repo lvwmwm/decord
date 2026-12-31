@@ -1,10 +1,10 @@
-// Module ID: 15486
-// Function ID: 15487
+// Module ID: 15512
+// Function ID: 15513
 // Name: GuildProfileInvite
-// Dependencies: [32, 2199, 13524, 1071, 6038, 8618, 6827, 5405, 575, 5271, 9584, 9582, 1419, 2163, 2031, 1114, 12924, 9593, 6040, 11, 5309, 7868, 1089, 8592, 8620, 2]
+// Dependencies: [32, 2199, 13625, 1071, 6038, 8618, 6827, 5405, 575, 5271, 9584, 9582, 1419, 2163, 2031, 1114, 13036, 9593, 6040, 11, 5309, 7868, 1089, 8592, 8620, 2]
 // Exports: createGuildProfileInvite
 
-// Module 15486 (GuildProfileInvite)
+// Module 15512 (GuildProfileInvite)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -16,7 +16,7 @@ import Constants2 from "Constants" /* 6038 */;
 import RoleIconUtils from "RoleIconUtils" /* 7868 */;
 import react_native from "react-native" /* 8592 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8618 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 13524 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 13625 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import size from "module_2" /* 2 */;
@@ -147,24 +147,24 @@ export function createGuildProfileInvite(invite, theme) {
   }
   let guildProfileCTAType = null;
   if (null != guildProfileFromInvite) {
-    const tmp5Result13 = tmp5(12924);
+    const tmp5Result13 = tmp5(13036);
     guildProfileCTAType = tmp5Result13.getGuildProfileCTAType(guildProfileFromInvite, invite.code);
   }
-  if (tmp5(12924).CTATypes.IS_MEMBER === guildProfileCTAType) {
+  if (tmp5(13036).CTATypes.IS_MEMBER === guildProfileCTAType) {
     const intl7 = tmp5(1114).intl;
     stringResult = intl7.string(tmp5(1114).t.IRoQXr);
-  } else if (tmp5(12924).CTATypes.HAS_APPLICATION === guildProfileCTAType) {
+  } else if (tmp5(13036).CTATypes.HAS_APPLICATION === guildProfileCTAType) {
     const intl6 = tmp5(1114).intl;
     stringResult = intl6.string(tmp5(1114).t["4yfIDk"]);
-  } else if (tmp5(12924).CTATypes.APPLY_TO_JOIN === guildProfileCTAType) {
+  } else if (tmp5(13036).CTATypes.APPLY_TO_JOIN === guildProfileCTAType) {
     const intl5 = tmp5(1114).intl;
     stringResult = intl5.string(tmp5(1114).t["7XdMW2"]);
-  } else if (tmp5(12924).CTATypes.ACCEPT_ROLES === guildProfileCTAType) {
+  } else if (tmp5(13036).CTATypes.ACCEPT_ROLES === guildProfileCTAType) {
     const intl4 = tmp5(1114).intl;
     stringResult = intl4.string(tmp5(1114).t.MMlhsr);
   } else {
-    if (tmp5(12924).CTATypes.LURK_DISCOVERABLE !== guildProfileCTAType) {
-      const JOIN_VIA_INVITE = tmp5(12924).CTATypes.JOIN_VIA_INVITE;
+    if (tmp5(13036).CTATypes.LURK_DISCOVERABLE !== guildProfileCTAType) {
+      const JOIN_VIA_INVITE = tmp5(13036).CTATypes.JOIN_VIA_INVITE;
     }
     const intl3 = tmp5(1114).intl;
     stringResult = intl3.string(tmp5(1114).t.XpeFYr);

@@ -1,10 +1,10 @@
-// Module ID: 16696
-// Function ID: 16697
+// Module ID: 16717
+// Function ID: 16718
 // Name: IconPill
 // Dependencies: [19, 17, 1082, 21, 5398, 575, 5942, 8437, 2]
 // Exports: default
 
-// Module 16696 (IconPill)
+// Module 16717 (IconPill)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;

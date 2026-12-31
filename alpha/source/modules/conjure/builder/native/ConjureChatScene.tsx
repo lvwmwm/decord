@@ -1,10 +1,10 @@
-// Module ID: 19590
-// Function ID: 19591
+// Module ID: 19609
+// Function ID: 19610
 // Name: ConjureChatScene
-// Dependencies: [5, 32, 19, 17, 5579, 2127, 8052, 19591, 11046, 8008, 7996, 5552, 8064, 8005, 7994, 5256, 5580, 21, 1383, 12156, 1662, 5398, 575, 19592, 1509, 15140, 19593, 1637, 15133, 1651, 1715, 504, 1510, 19594, 7989, 11022, 7836, 11057, 19596, 19597, 11153, 19599, 19600, 5584, 19601, 6117, 5553, 8037, 11342, 11097, 8011, 5837, 19602, 19603, 5952, 5937, 5943, 1189, 8069, 11045, 8036, 19610, 19616, 5835, 11020, 1114, 4499, 12233, 11295, 6116, 11289, 11300, 11288, 19617, 8009, 14371, 19618, 19043, 15262, 19619, 19621, 19626, 19639, 11048, 11028, 11040, 11041, 8038, 15608, 12200, 12201, 12944, 19640, 19642, 19643, 9300, 19664, 5926, 5940, 19665, 19684, 19685, 19687, 19688, 19689, 11086, 11200, 19699, 5544, 5543, 7057, 2]
+// Dependencies: [5, 32, 19, 17, 5579, 2127, 8052, 19610, 11048, 8008, 7996, 5552, 8064, 8005, 7994, 5256, 5580, 21, 1383, 12270, 1662, 5398, 575, 19611, 1509, 11391, 19612, 1637, 11359, 1651, 1715, 504, 1510, 19613, 7989, 11022, 7836, 11059, 19615, 19616, 11155, 19618, 19619, 5584, 19620, 6117, 5553, 8037, 11342, 11099, 8011, 5837, 19621, 19622, 5952, 5937, 5943, 1189, 8069, 11047, 8036, 19629, 19635, 5835, 11020, 1114, 4499, 12352, 11297, 6116, 11291, 11302, 11290, 19636, 8009, 14454, 19637, 19062, 15288, 19638, 19640, 19645, 19658, 11050, 11030, 11042, 11043, 8038, 15634, 12320, 12321, 13055, 19659, 19661, 19662, 9300, 19684, 5926, 5940, 19685, 19704, 19705, 19707, 19708, 19709, 11088, 11202, 19717, 5544, 5543, 7057, 2]
 // Exports: default
 
-// Module 19590 (ConjureChatScene)
+// Module 19609 (ConjureChatScene)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -27,18 +27,18 @@ import releaseConjurePreviewFrame from "releaseConjurePreviewFrame" /* 8036 */;
 import ConjurePlatformUtils from "ConjurePlatformUtils" /* 8069 */;
 import ConjureRemixSheet from "ConjureRemixSheet" /* 11020 */;
 import ConjureRemix from "ConjureRemix" /* 11022 */;
-import PinUprightIcon from "PinUprightIcon" /* 11041 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 11045 */;
-import ConjureHistorySheet from "ConjureHistorySheet" /* 11288 */;
-import AnimatedKeyboardExperiment from "AnimatedKeyboardExperiment" /* 12156 */;
-import RefreshIcon from "RefreshIcon" /* 12944 */;
-import conjurePendingNativeCreate from "conjurePendingNativeCreate" /* 15140 */;
-import restartFrames from "restartFrames" /* 15262 */;
-import InsetFrame from "InsetFrame" /* 19592 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19600 */;
-import ConjureEditorChatSheet from "ConjureEditorChatSheet" /* 19603 */;
-import ConjureProjectMoreSheet from "ConjureProjectMoreSheet" /* 19626 */;
-import ExperimentalDirectSelectIcon from "ExperimentalDirectSelectIcon" /* 19640 */;
+import PinUprightIcon from "PinUprightIcon" /* 11043 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 11047 */;
+import ConjureHistorySheet from "ConjureHistorySheet" /* 11290 */;
+import conjurePendingNativeCreate from "conjurePendingNativeCreate" /* 11391 */;
+import AnimatedKeyboardExperiment from "AnimatedKeyboardExperiment" /* 12270 */;
+import RefreshIcon from "RefreshIcon" /* 13055 */;
+import restartFrames from "restartFrames" /* 15288 */;
+import InsetFrame from "InsetFrame" /* 19611 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19619 */;
+import ConjureEditorChatSheet from "ConjureEditorChatSheet" /* 19622 */;
+import ConjureProjectMoreSheet from "ConjureProjectMoreSheet" /* 19645 */;
+import ExperimentalDirectSelectIcon from "ExperimentalDirectSelectIcon" /* 19659 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -46,8 +46,8 @@ import react_native from "react-native" /* 17 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 8052 */;
-import conjureDesignFeedbackStore from "conjureDesignFeedbackStore" /* 19591 */;
-import ConjurePreviewPauseStore from "ConjurePreviewPauseStore" /* 11046 */;
+import conjureDesignFeedbackStore from "conjureDesignFeedbackStore" /* 19610 */;
+import ConjurePreviewPauseStore from "ConjurePreviewPauseStore" /* 11048 */;
 import ConjurePreviewSurfaceOrderStore from "ConjurePreviewSurfaceOrderStore" /* 8008 */;
 import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7996 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -293,7 +293,7 @@ export default function ConjureChatScene(guildId) {
   let tmp95;
   let top;
   let widgetApplicationId;
-  const f121624 = () => {
+  const f121745 = () => {
     let str = "loaded";
     if (c5) {
       str = "waiting";
@@ -843,11 +843,11 @@ export default function ConjureChatScene(guildId) {
   ref = obj4.useRef(null);
   [tmp91, tmp92] = tmp16(obj4.useState(false), 2);
   tmp16(obj4.useState(false), 2);
-  [tmp94, tmp95] = tmp16(obj4.useState(f121624), 2);
+  [tmp94, tmp95] = tmp16(obj4.useState(f121745), 2);
   c37 = tmp95;
   let tmp96 = "waiting" === tmp94;
   closure_38 = tmp96;
-  tmp16(obj4.useState(f121624), 2);
+  tmp16(obj4.useState(f121745), 2);
   const first4 = tmp16(obj4.useState(projectId1), 2)[0];
   tmp16(obj4.useState(projectId1), 2);
   const tmp84 = pendingNativeCreate;
@@ -1523,8 +1523,8 @@ export default function ConjureChatScene(guildId) {
       type = conjurePreviewOpenDestination.type;
     }
     if ("app_channel" === type) {
-      tmp3 = { onPress, label: "t", IconComponent: "JSON" };
-      const obj2 = { onPress, label: "t", IconComponent: "JSON" };
+      tmp3 = { onPress, label: "t", IconComponent: "default" };
+      const obj2 = { onPress, label: "t", IconComponent: "default" };
     } else if (result3) {
       if (null != stateFromStores) {
         const tmp4 = stateFromStores11;

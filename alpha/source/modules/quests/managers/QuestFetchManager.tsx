@@ -1,9 +1,9 @@
-// Module ID: 21444
-// Function ID: 21445
+// Module ID: 21451
+// Function ID: 21452
 // Name: QuestFetchManager
-// Dependencies: [5, 9897, 1088, 7786, 9922, 1245, 9933, 21445, 2]
+// Dependencies: [5, 9897, 1088, 7786, 9922, 1245, 9933, 21452, 2]
 
-// Module 21444 (QuestFetchManager)
+// Module 21451 (QuestFetchManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import QuestsEligibility from "QuestsEligibility" /* 9922 */;

@@ -1,10 +1,10 @@
-// Module ID: 12427
-// Function ID: 12428
+// Module ID: 12544
+// Function ID: 12545
 // Name: getUserProfileEmbedProfileFrame
 // Dependencies: [8522, 8538, 8529, 2]
 // Exports: getUserProfileEmbedProfileFrame
 
-// Module 12427 (getUserProfileEmbedProfileFrame)
+// Module 12544 (getUserProfileEmbedProfileFrame)
 import ProfileFrameRecord from "ProfileFrameRecord" /* 8529 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8522 */;
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8538 */;

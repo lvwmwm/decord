@@ -1,17 +1,17 @@
-// Module ID: 19578
-// Function ID: 19579
+// Module ID: 19597
+// Function ID: 19598
 // Name: MembersPruneActionSheet
-// Dependencies: [32, 19, 19579, 5262, 5330, 1392, 21, 572, 19580, 7877, 7818, 1114, 7112, 7115, 5926, 5940, 5835, 504, 7943, 2]
+// Dependencies: [32, 19, 19598, 5262, 5330, 1392, 21, 572, 19599, 7877, 7818, 1114, 7112, 7115, 5926, 5940, 5835, 504, 7943, 2]
 // Exports: default
 
-// Module 19578 (MembersPruneActionSheet)
+// Module 19597 (MembersPruneActionSheet)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7943 */;
-import PruneGuildModalActionCreatorsDefault from "PruneGuildModalActionCreators" /* 19580 */;
+import PruneGuildModalActionCreatorsDefault from "PruneGuildModalActionCreators" /* 19599 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import PrunePreviewStore from "PrunePreviewStore" /* 19579 */;
+import PrunePreviewStore from "PrunePreviewStore" /* 19598 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;

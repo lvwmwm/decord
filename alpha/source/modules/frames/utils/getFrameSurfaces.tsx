@@ -1,15 +1,15 @@
-// Module ID: 11222
-// Function ID: 11223
+// Module ID: 11224
+// Function ID: 11225
 // Name: getFrameSurfaces
-// Dependencies: [1071, 11223, 2160, 5581, 7909, 2]
+// Dependencies: [1071, 11225, 2160, 5581, 7909, 2]
 // Exports: canOpenFrame, isFrameApp
 
-// Module 11222 (getFrameSurfaces)
+// Module 11224 (getFrameSurfaces)
 import Constants from "Constants" /* 1071 */;
 import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2160 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7909 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 11223 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 11225 */;
 import size from "module_2" /* 2 */;
 
 let set;

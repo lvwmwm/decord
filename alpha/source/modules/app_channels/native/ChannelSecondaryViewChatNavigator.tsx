@@ -1,10 +1,10 @@
-// Module ID: 20268
-// Function ID: 20269
+// Module ID: 20280
+// Function ID: 20281
 // Name: ChannelSecondaryViewChatNavigator
-// Dependencies: [19, 17, 21, 10891, 5398, 575, 1637, 1383, 5355, 7824, 5926, 1114, 8273, 13518, 11380, 12124, 19675, 5539, 7535, 5431, 12586, 2]
+// Dependencies: [19, 17, 21, 10891, 5398, 575, 1637, 1383, 5355, 7824, 5926, 1114, 8273, 11372, 11574, 12239, 19695, 5539, 7535, 5431, 12702, 2]
 // Exports: default
 
-// Module 20268 (ChannelSecondaryViewChatNavigator)
+// Module 20280 (ChannelSecondaryViewChatNavigator)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -12,10 +12,10 @@ import PlatformUtils from "PlatformUtils" /* 1383 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import DeviceUtils from "DeviceUtils" /* 5355 */;
 import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7824 */;
-import ChannelContainer2 from "ChannelContainer" /* 11380 */;
-import ChatViewDefault from "ChatView" /* 12124 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 13518 */;
-import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19675 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 11372 */;
+import ChannelContainer2 from "ChannelContainer" /* 11574 */;
+import ChatViewDefault from "ChatView" /* 12239 */;
+import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19695 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import NativeStackView from "NativeStackView" /* 10891 */;

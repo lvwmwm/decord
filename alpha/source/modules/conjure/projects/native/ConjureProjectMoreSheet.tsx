@@ -1,23 +1,23 @@
-// Module ID: 19626
-// Function ID: 19627
+// Module ID: 19645
+// Function ID: 19646
 // Name: ConjureProjectMoreSheet
-// Dependencies: [19, 17, 7994, 5552, 21, 5398, 575, 5835, 12938, 15114, 11321, 5926, 1114, 4499, 5599, 7880, 7035, 7023, 7998, 19627, 19616, 19628, 11182, 504, 11048, 19629, 12958, 19634, 11070, 11040, 7877, 7114, 2]
+// Dependencies: [19, 17, 7994, 5552, 21, 5398, 575, 5835, 11484, 15195, 11323, 5926, 1114, 4499, 5599, 7880, 7035, 7023, 7998, 19646, 19635, 19647, 11184, 504, 11050, 19648, 13068, 19653, 11072, 11042, 7877, 7114, 2]
 // Exports: default
 
-// Module 19626 (ConjureProjectMoreSheet)
+// Module 19645 (ConjureProjectMoreSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import UserUtils from "UserUtils" /* 5599 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import pinConjureApp from "pinConjureApp" /* 11040 */;
-import ConjureSettingsSheet from "ConjureSettingsSheet" /* 11070 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11321 */;
-import useConjureProjectPeople from "useConjureProjectPeople" /* 12938 */;
-import openConjureShareSheetDefault from "openConjureShareSheet" /* 12958 */;
-import conjureHomeProjectState from "conjureHomeProjectState" /* 15114 */;
-import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19634 */;
+import pinConjureApp from "pinConjureApp" /* 11042 */;
+import ConjureSettingsSheet from "ConjureSettingsSheet" /* 11072 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11323 */;
+import useConjureProjectPeople from "useConjureProjectPeople" /* 11484 */;
+import openConjureShareSheetDefault from "openConjureShareSheet" /* 13068 */;
+import conjureHomeProjectState from "conjureHomeProjectState" /* 15195 */;
+import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19653 */;
 import react from "react" /* 19 */;
 import ConjurePinnedAppsStore from "ConjurePinnedAppsStore" /* 7994 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -87,10 +87,10 @@ function MoreHeader(project) {
         const intl3 = tmp2(1114).intl;
         const formatToPlainString2 = intl3.formatToPlainString;
         const obj11 = { name: tmp2Result.getName(creator), originalName: tmp2Result3.getName(originalCreator) };
-        const UjN3eF = tmp9(4499).UjN3eF;
+        const LF5BJo = tmp9(4499).LF5BJo;
         tmp2Result = UserUtils;
         tmp2Result3 = UserUtils;
-        formatToPlainString2Result = formatToPlainString2(UjN3eF, obj11);
+        formatToPlainString2Result = formatToPlainString2(LF5BJo, obj11);
       } else {
         const intl2 = tmp2(1114).intl;
         const formatToPlainString = intl2.formatToPlainString;

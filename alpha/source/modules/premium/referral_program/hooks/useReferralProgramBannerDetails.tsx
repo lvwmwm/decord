@@ -1,10 +1,10 @@
-// Module ID: 14560
-// Function ID: 14561
+// Module ID: 14641
+// Function ID: 14642
 // Name: useReferralProgramBannerDetails
 // Dependencies: [5, 19, 1392, 6224, 504, 8051, 2]
 // Exports: useReferralProgramBannerDetails
 
-// Module 14560 (useReferralProgramBannerDetails)
+// Module 14641 (useReferralProgramBannerDetails)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;

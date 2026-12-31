@@ -1,10 +1,10 @@
-// Module ID: 17202
-// Function ID: 17203
+// Module ID: 17223
+// Function ID: 17224
 // Name: UserPrimaryGuildListBottomSheet
-// Dependencies: [32, 19, 17, 8616, 21, 5398, 1383, 575, 8903, 5432, 7023, 5835, 1114, 6874, 12296, 9577, 7116, 15206, 12, 5407, 15209, 15210, 7862, 7877, 7818, 5940, 7587, 7819, 5926, 7793, 8420, 2]
+// Dependencies: [32, 19, 17, 8616, 21, 5398, 1383, 575, 8903, 5432, 7023, 5835, 1114, 6874, 12415, 9577, 7116, 15232, 12, 5407, 15235, 15236, 7862, 7877, 7818, 5940, 7587, 7819, 5926, 7793, 8420, 2]
 // Exports: default
 
-// Module 17202 (UserPrimaryGuildListBottomSheet)
+// Module 17223 (UserPrimaryGuildListBottomSheet)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,8 +15,8 @@ import GuildIconDefault from "GuildIcon" /* 6874 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import _mod8420 from "module_8420" /* 8420 */;
 import GuildTagConstants from "GuildTagConstants" /* 8616 */;
-import GuildTagAnalytics from "GuildTagAnalytics" /* 15209 */;
-import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 15210 */;
+import GuildTagAnalytics from "GuildTagAnalytics" /* 15235 */;
+import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 15236 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -114,7 +114,7 @@ let closure_11 = react.memo(function Item(item) {
   } else {
     tmp11Result = null;
     if (showNoneIcon) {
-      const obj4 = { IconComponent: item(12296).DenyIcon };
+      const obj4 = { IconComponent: item(12415).DenyIcon };
       const Icon = tmp8(7023).TableRow.Icon;
       tmp11Result = tmp11(Icon, obj4);
     }
@@ -202,7 +202,7 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
   first = tmp7[0];
   const tmp9 = tmp7[1];
   ref = react.useRef(null);
-  const tmp6Result = tmp6(15206);
+  const tmp6Result = tmp6(15232);
   const guildTagCreationUpsell = tmp6Result.useGuildTagCreationUpsell(UserPrimaryGuildListBottomSheet_str);
   ({ creatableGuilds: c7, isUpsellVisible } = guildTagCreationUpsell);
   let items = [availableGuilds];

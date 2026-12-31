@@ -1,8 +1,8 @@
-// Module ID: 17239
-// Function ID: 17240
+// Module ID: 17260
+// Function ID: 17261
 // Dependencies: [2]
 
-// Module 17239
+// Module 17260
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/upsells/profiles/headers/neon_space_header.png.js");

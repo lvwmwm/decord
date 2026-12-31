@@ -1,12 +1,12 @@
-// Module ID: 13717
-// Function ID: 13718
+// Module ID: 13812
+// Function ID: 13813
 // Name: ApplicationCommandValidationUtils
-// Dependencies: [13025, 13718, 2]
+// Dependencies: [13130, 13813, 2]
 // Exports: getFirstInvalidOption, validateOptionContentForSend
 
-// Module 13717 (ApplicationCommandValidationUtils)
-import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 13025 */;
-import application_commands_ApplicationCommandValidationUtils from "application_commands/ApplicationCommandValidationUtils" /* 13718 */;
+// Module 13812 (ApplicationCommandValidationUtils)
+import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 13130 */;
+import application_commands_ApplicationCommandValidationUtils from "application_commands/ApplicationCommandValidationUtils" /* 13813 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/application_commands/native/ApplicationCommandValidationUtils.tsx");

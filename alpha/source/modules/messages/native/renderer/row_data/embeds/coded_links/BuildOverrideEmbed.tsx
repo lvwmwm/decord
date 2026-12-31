@@ -1,10 +1,10 @@
-// Module ID: 15489
-// Function ID: 15490
+// Module ID: 15515
+// Function ID: 15516
 // Name: BuildOverrideEmbed
-// Dependencies: [17, 12367, 6038, 8618, 12865, 15490, 1382, 1114, 8592, 575, 5405, 12976, 12977, 15488, 2]
+// Dependencies: [17, 12484, 6038, 8618, 12977, 15516, 1382, 1114, 8592, 575, 5405, 13084, 13085, 15514, 2]
 // Exports: createBuildOverrideEmbed
 
-// Module 15489 (BuildOverrideEmbed)
+// Module 15515 (BuildOverrideEmbed)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
@@ -13,10 +13,10 @@ import shared from "shared" /* 5405 */;
 import Constants from "Constants" /* 6038 */;
 import react_native2 from "react-native" /* 8592 */;
 import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8618 */;
-import BuildOverrideStore2 from "BuildOverrideStore" /* 12367 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12865 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15488 */;
-import validateBuildOverrideDefault from "validateBuildOverride" /* 15490 */;
+import BuildOverrideStore2 from "BuildOverrideStore" /* 12484 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12977 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15514 */;
+import validateBuildOverrideDefault from "validateBuildOverride" /* 15516 */;
 import size from "module_2" /* 2 */;
 
 const BuildOverrideStore = BuildOverrideStore2;
@@ -142,9 +142,9 @@ export function createBuildOverrideEmbed(code, arg1) {
     resolveAssetSource = Image.resolveAssetSource;
     const tmp20Result = shared;
     if (tmp20Result.isThemeDark(arg1)) {
-      tmpResult2 = tmp(12976);
+      tmpResult2 = tmp(13084);
     } else {
-      tmpResult2 = tmp(12977);
+      tmpResult2 = tmp(13085);
     }
   }
 }

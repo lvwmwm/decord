@@ -1,14 +1,14 @@
-// Module ID: 16463
-// Function ID: 16464
+// Module ID: 16486
+// Function ID: 16487
 // Name: GameDiversityTier9LargeBadge
-// Dependencies: [19, 21, 16464, 16465, 16466, 7123, 6122, 2]
+// Dependencies: [19, 21, 16487, 16488, 16489, 7123, 6122, 2]
 
-// Module 16463 (GameDiversityTier9LargeBadge)
+// Module 16486 (GameDiversityTier9LargeBadge)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7123 */;
-import _modDef16464 from "module_16464" /* 16464 */;
-import _modDef16465 from "module_16465" /* 16465 */;
-import _modDef16466 from "module_16466" /* 16466 */;
+import _modDef16487 from "module_16487" /* 16487 */;
+import _modDef16488 from "module_16488" /* 16488 */;
+import _modDef16489 from "module_16489" /* 16489 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class GameDiversityTier9LargeBadge {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef16464 };
+let obj2 = { uri: _modDef16487 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef16465 };
+let obj3 = { uri: _modDef16488 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef16466 };
+obj[3] = { uri: _modDef16489 };
 GameDiversityTier9LargeBadge.asset = { kind: "illustration", width: 156, height: 100 };
-({ uri: _modDef16466 });
+({ uri: _modDef16489 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/GameDiversityTier9LargeBadge.native.tsx");
 

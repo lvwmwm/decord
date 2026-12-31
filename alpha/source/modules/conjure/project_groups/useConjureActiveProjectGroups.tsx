@@ -1,11 +1,11 @@
-// Module ID: 15189
-// Function ID: 15190
+// Module ID: 15215
+// Function ID: 15216
 // Name: useConjureActiveProjectGroups
-// Dependencies: [32, 19, 1234, 6263, 1392, 5552, 15117, 15125, 15190, 504, 15115, 7998, 15116, 15127, 5554, 15126, 2]
+// Dependencies: [32, 19, 1234, 6263, 1392, 5552, 11543, 11540, 15216, 504, 11544, 7998, 11541, 11546, 5554, 11545, 2]
 // Exports: default
 
-// Module 15189 (useConjureActiveProjectGroups)
-import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 15116 */;
+// Module 15215 (useConjureActiveProjectGroups)
+import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 11541 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
@@ -30,7 +30,7 @@ export default function useConjureActiveProjectGroups(arg0) {
   _require = arg0;
   let obj = require("useConjureHomeOwnProjects");
   const conjureProjectsByActivity = obj.useConjureProjectsByActivity(require("useConjureProjectGroups").getListedConjureProjects);
-  const tmp2 = conjureProjectsByActivity(15190)(conjureProjectsByActivity, null);
+  const tmp2 = conjureProjectsByActivity(15216)(conjureProjectsByActivity, null);
   dependencyMap = tmp2;
   let obj2 = require("useConjureProjectGroups");
   const conjureProjectActivityTimes = obj2.useConjureProjectActivityTimes(conjureProjectsByActivity);

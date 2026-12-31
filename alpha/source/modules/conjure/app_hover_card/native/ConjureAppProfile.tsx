@@ -1,18 +1,18 @@
-// Module ID: 12934
-// Function ID: 12935
+// Module ID: 13046
+// Function ID: 13047
 // Name: ConjureAppProfile
-// Dependencies: [19, 17, 21, 575, 5398, 6122, 7824, 12348, 5925, 5926, 12935, 2]
+// Dependencies: [19, 17, 21, 575, 5398, 6122, 7824, 12467, 5925, 5926, 13047, 2]
 // Exports: default
 
-// Module 12934 (ConjureAppProfile)
+// Module 13046 (ConjureAppProfile)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7824 */;
-import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 12348 */;
-import ConjureSharedProjectTypeTagsDefault from "ConjureSharedProjectTypeTags" /* 12935 */;
+import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 12467 */;
+import ConjureSharedProjectTypeTagsDefault from "ConjureSharedProjectTypeTags" /* 13047 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

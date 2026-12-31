@@ -1,10 +1,10 @@
-// Module ID: 16396
-// Function ID: 16397
+// Module ID: 16419
+// Function ID: 16420
 // Name: useTimestampTickedNow
 // Dependencies: [32, 19, 5399, 1088, 504, 5246, 2]
 // Exports: useTimestampTickedNow
 
-// Module 16396 (useTimestampTickedNow)
+// Module 16419 (useTimestampTickedNow)
 import DurationsDefault from "Durations" /* 1088 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

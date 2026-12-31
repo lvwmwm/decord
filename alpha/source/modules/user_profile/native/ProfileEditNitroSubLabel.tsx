@@ -1,10 +1,10 @@
-// Module ID: 17135
-// Function ID: 17136
+// Module ID: 17156
+// Function ID: 17157
 // Name: ProfileEditNitroSubLabel
 // Dependencies: [19, 17, 21, 5398, 575, 8916, 5926, 2]
 // Exports: default
 
-// Module 17135 (ProfileEditNitroSubLabel)
+// Module 17156 (ProfileEditNitroSubLabel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;

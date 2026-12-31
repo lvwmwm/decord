@@ -1,10 +1,10 @@
-// Module ID: 11984
-// Function ID: 11985
+// Module ID: 12101
+// Function ID: 12102
 // Name: reactions/ReactionUtils
-// Dependencies: [5250, 6334, 5768, 1392, 1071, 1395, 21, 5342, 5837, 5838, 8629, 2183, 5835, 11985, 2128, 5992, 11996, 8630, 5786, 12005, 12022, 12023, 12024, 9723, 10340, 5833, 1114, 5926, 2]
+// Dependencies: [5250, 6334, 5768, 1392, 1071, 1395, 21, 5342, 5837, 5838, 8629, 2183, 5835, 12102, 2128, 5992, 12113, 8630, 5786, 12122, 12139, 12140, 12141, 9723, 10340, 5833, 1114, 5926, 2]
 // Exports: handleAddNewReactions, handleOutOfSuperReactions, handleRemoveAllReactions, handleViewPreviewReactions, handleViewReactions
 
-// Module 11984 (reactions/ReactionUtils)
+// Module 12101 (reactions/ReactionUtils)
 import Fragment from "Fragment" /* 21 */;
 import EmojiConstants from "EmojiConstants" /* 1395 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
@@ -19,8 +19,8 @@ import ReactionActionCreators from "ReactionActionCreators" /* 8629 */;
 import MessageReactionsTypes from "MessageReactionsTypes" /* 8630 */;
 import ReactionIcon from "ReactionIcon" /* 9723 */;
 import SuperReactionIcon from "SuperReactionIcon" /* 10340 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12023 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 12024 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12140 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 12141 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MessageStore from "MessageStore" /* 6334 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
@@ -55,7 +55,7 @@ export function handleOutOfSuperReactions(onDismiss) {
     if (!obj.isPremium(currentUser)) {
       const obj3 = { onDismiss };
       const obj2 = ActionSheetActionCreatorsDefault;
-      openLazyResult = obj2.openLazy(tmp2(2128)(11985, tmp3.paths), "SuperReactionUpsellActionSheet", obj3);
+      openLazyResult = obj2.openLazy(tmp2(2128)(12102, tmp3.paths), "SuperReactionUpsellActionSheet", obj3);
     }
     return openLazyResult;
   }
@@ -81,7 +81,7 @@ export function handleAddNewReactions(channel, id, MESSAGE, burst) {
         const tmp14Result = require("PremiumUtils");
         if (!tmp14Result.isPremium(currentUser1)) {
           const obj3 = require("ActionSheetActionCreators");
-          obj3.openLazy(require("asyncRequire")(MESSAGE[13], MESSAGE.paths), "SuperReactionUpsellActionSheet", { onDismiss: "isArray" });
+          obj3.openLazy(require("asyncRequire")(MESSAGE[13], MESSAGE.paths), "SuperReactionUpsellActionSheet", { onDismiss: "DARK" });
         }
       }
     }
@@ -174,7 +174,7 @@ export function handleViewReactions(isPoll) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     const obj3 = { messageId, channelId, emoji };
     ActionSheetActionCreatorsDefault;
-    const tmp21 = asyncRequire(12005, dependencyMap.paths);
+    const tmp21 = asyncRequire(12122, dependencyMap.paths);
     const merged2 = Object.assign(merged);
     openLazy(tmp21, "MessageReactions", obj3);
   }
@@ -183,7 +183,7 @@ export function handleViewReactions(isPoll) {
 export function handleViewPreviewReactions(id2, id, emoji) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { messageId: id2, channelId: id, emoji };
-  obj.openLazy(asyncRequire(12022, dependencyMap.paths), "MessagePreviewReactions", obj2);
+  obj.openLazy(asyncRequire(12139, dependencyMap.paths), "MessagePreviewReactions", obj2);
 }
 export const ADD_REACTION_ICONS = obj;
 export const ADD_REACTION_ICON_COMPONENTS = obj2;

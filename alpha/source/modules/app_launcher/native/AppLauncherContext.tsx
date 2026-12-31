@@ -1,13 +1,13 @@
-// Module ID: 12804
-// Function ID: 12805
+// Module ID: 12916
+// Function ID: 12917
 // Name: AppLauncherContext
-// Dependencies: [19, 1662, 11225, 12805, 2]
+// Dependencies: [19, 1662, 11227, 12917, 2]
 // Exports: useAppLauncherChatInputRefDummy, useAppLauncherContext, useRequiredAppLauncherContext
 
-// Module 12804 (AppLauncherContext)
+// Module 12916 (AppLauncherContext)
 import _mod1662 from "module_1662" /* 1662 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 11225 */;
-import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 12805 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 11227 */;
+import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 12917 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -112,7 +112,7 @@ export function useAppLauncherContext() {
   };
   const ref = react.useRef(obj4);
   const items = [defaultAppLauncherWidth, TEXT, ref, sharedValue, sharedValue1];
-  const memo = react.useMemo(() => ({ keyboardCloseReasonRef, bottomSheetIndex: sharedValue, bottomSheetPosition: sharedValue1, bottomSheetExpandReasonRef, chatInputRef: ref, width: defaultAppLauncherWidth, entrypoint: TEXT, onActivityItemSelected: "Boolean" }), items);
+  const memo = react.useMemo(() => ({ keyboardCloseReasonRef, bottomSheetIndex: sharedValue, bottomSheetPosition: sharedValue1, bottomSheetExpandReasonRef, chatInputRef: ref, width: defaultAppLauncherWidth, entrypoint: TEXT, onActivityItemSelected: "y" }), items);
   context = react.useContext(context);
   if (context == null) {
     context = memo;

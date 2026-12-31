@@ -1,9 +1,9 @@
-// Module ID: 17259
-// Function ID: 17260
+// Module ID: 17280
+// Function ID: 17281
 // Name: ProfileCustomizationSettingScreen
-// Dependencies: [109, 19, 17, 10644, 8899, 11030, 1081, 1071, 8979, 21, 5398, 575, 1114, 17260, 17297, 17149, 15579, 5917, 5431, 9066, 17154, 7530, 9481, 17155, 17160, 504, 17164, 5786, 10645, 17165, 15074, 17169, 11291, 14154, 2]
+// Dependencies: [109, 19, 17, 10644, 8899, 11032, 1081, 1071, 8979, 21, 5398, 575, 1114, 17281, 17318, 17170, 15605, 5917, 5431, 9066, 17175, 7530, 9481, 17176, 17181, 504, 17185, 5786, 10645, 17186, 15155, 17190, 11293, 14241, 2]
 
-// Module 17259 (ProfileCustomizationSettingScreen)
+// Module 17280 (ProfileCustomizationSettingScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
@@ -11,13 +11,13 @@ import intl2 from "intl" /* 1114 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
 import Constants2 from "Constants" /* 8979 */;
 import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10645 */;
-import UserSettingsEditUserProfileDefault from "UserSettingsEditUserProfile" /* 17260 */;
-import UserSettingsEditGuildProfileDefault from "UserSettingsEditGuildProfile" /* 17297 */;
+import UserSettingsEditUserProfileDefault from "UserSettingsEditUserProfile" /* 17281 */;
+import UserSettingsEditGuildProfileDefault from "UserSettingsEditGuildProfile" /* 17318 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10644 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
-import WidgetStore from "WidgetStore" /* 11030 */;
+import WidgetStore from "WidgetStore" /* 11032 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

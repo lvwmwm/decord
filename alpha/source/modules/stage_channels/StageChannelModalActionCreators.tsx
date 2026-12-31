@@ -1,7 +1,7 @@
 // Module ID: 8177
 // Function ID: 8178
 // Name: StageChannelModalActionCreators
-// Dependencies: [5, 5987, 5250, 5262, 5330, 5302, 5257, 8178, 15641, 6801, 15642, 6240, 5988, 12613, 15643, 2]
+// Dependencies: [5, 5987, 5250, 5262, 5330, 5302, 5257, 8178, 15668, 6801, 15669, 6240, 5988, 12729, 15670, 2]
 // Exports: connectOrLurkStage, navigateToStage, showUserProfile
 
 // Module 8177 (StageChannelModalActionCreators)

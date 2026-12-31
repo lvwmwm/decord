@@ -1,10 +1,10 @@
-// Module ID: 12008
-// Function ID: 12009
+// Module ID: 12125
+// Function ID: 12126
 // Name: useEmojiColorPalette
 // Dependencies: [5399, 1194, 504, 5405, 8641, 2]
 // Exports: useEmojiColorPalette
 
-// Module 12008 (useEmojiColorPalette)
+// Module 12125 (useEmojiColorPalette)
 import get_initialized from "get initialized" /* 504 */;
 import shared from "shared" /* 5405 */;
 import EmojiColorUtils from "EmojiColorUtils" /* 8641 */;

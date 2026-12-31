@@ -1,10 +1,10 @@
-// Module ID: 11161
-// Function ID: 11162
+// Module ID: 11163
+// Function ID: 11164
 // Name: ConjureCollaboratorRolesSheet
-// Dependencies: [32, 19, 17, 21, 5398, 575, 11162, 5553, 5835, 7877, 1114, 4499, 7818, 9381, 7587, 5926, 7114, 7022, 11163, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 11164, 5553, 5835, 7877, 1114, 4499, 7818, 9381, 7587, 5926, 7114, 7022, 11165, 2]
 // Exports: default
 
-// Module 11161 (ConjureCollaboratorRolesSheet)
+// Module 11163 (ConjureCollaboratorRolesSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;

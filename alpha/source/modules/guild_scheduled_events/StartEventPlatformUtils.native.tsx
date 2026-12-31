@@ -1,10 +1,10 @@
-// Module ID: 15225
-// Function ID: 15226
+// Module ID: 15251
+// Function ID: 15252
 // Name: StartEventPlatformUtils
 // Dependencies: [5, 5250, 5595, 5768, 5255, 1071, 38, 8177, 8183, 6240, 1100, 2]
 // Exports: navigateToEvent, postStartActions
 
-// Module 15225 (StartEventPlatformUtils)
+// Module 15251 (StartEventPlatformUtils)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1100 */;

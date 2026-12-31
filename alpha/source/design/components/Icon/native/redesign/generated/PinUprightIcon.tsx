@@ -1,14 +1,14 @@
-// Module ID: 11041
-// Function ID: 11042
+// Module ID: 11043
+// Function ID: 11044
 // Name: PinUprightIcon
-// Dependencies: [19, 21, 575, 6121, 11042, 2]
+// Dependencies: [19, 21, 575, 6121, 11044, 2]
 // Exports: PinUprightIcon
 
-// Module 11041 (PinUprightIcon)
+// Module 11043 (PinUprightIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 11042 */;
+import AssetRegistry from "AssetRegistry" /* 11044 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

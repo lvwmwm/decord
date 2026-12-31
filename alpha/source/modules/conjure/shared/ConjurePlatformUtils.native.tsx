@@ -1,7 +1,7 @@
 // Module ID: 8069
 // Function ID: 8070
 // Name: ConjurePlatformUtils
-// Dependencies: [5, 5836, 2127, 5552, 1071, 8070, 5580, 6043, 8071, 1083, 5835, 8072, 2128, 12982, 6118, 11388, 11402, 11400, 11408, 8009, 15682, 8223, 14830, 15683, 14864, 8038, 15684, 15685, 15688, 15689, 15262, 2]
+// Dependencies: [5, 5836, 2127, 5552, 1071, 8070, 5580, 6043, 8071, 1083, 5835, 8072, 2128, 13090, 6118, 11582, 11596, 11594, 11602, 8009, 15709, 8223, 14911, 15710, 14945, 8038, 15711, 15712, 15715, 15716, 15288, 2]
 // Exports: inspectConjurePreviewPoint, registerNativeConjurePreviewHost, setConjurePreviewFrameVisibility
 
 // Module 8069 (ConjurePlatformUtils)
@@ -15,20 +15,20 @@ import toastUtils from "toastUtils" /* 6118 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 8009 */;
 import EmbeddedAppConstants from "EmbeddedAppConstants" /* 8070 */;
 import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8071 */;
-import NotificationTextUtils from "NotificationTextUtils" /* 11388 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11400 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11402 */;
-import SoundUtils from "SoundUtils" /* 11408 */;
-import ApplicationUtils from "ApplicationUtils" /* 12982 */;
-import restartFrames from "restartFrames" /* 15262 */;
-import conjurePreviewControlRequests from "conjurePreviewControlRequests" /* 15684 */;
-import conjurePreviewNativeSurfaces from "conjurePreviewNativeSurfaces" /* 15685 */;
+import NotificationTextUtils from "NotificationTextUtils" /* 11582 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11594 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11596 */;
+import SoundUtils from "SoundUtils" /* 11602 */;
+import ApplicationUtils from "ApplicationUtils" /* 13090 */;
+import restartFrames from "restartFrames" /* 15288 */;
+import conjurePreviewControlRequests from "conjurePreviewControlRequests" /* 15711 */;
+import conjurePreviewNativeSurfaces from "conjurePreviewNativeSurfaces" /* 15712 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ActionSheetStore_mod from "ActionSheetStore" /* 5836 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
 import ConjureProjectStore_mod from "ConjureProjectStore" /* 5552 */;
 import conjurePreviewControlLease from "conjurePreviewControlLease" /* 8038 */;
-import conjurePreviewOperationSurfaces from "conjurePreviewOperationSurfaces" /* 15689 */;
+import conjurePreviewOperationSurfaces from "conjurePreviewOperationSurfaces" /* 15716 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -521,7 +521,7 @@ let obj = function _relayPreviewCapture() {
                   c8 = 3;
                   return { value: { status: "unavailable" }, done: true };
                 } else if (null == onAccepted) {
-                  obj10 = { uploadToken: "isArray" };
+                  obj10 = { uploadToken: "DARK" };
                 } else {
                   c7 = 2;
                   c8 = 1;

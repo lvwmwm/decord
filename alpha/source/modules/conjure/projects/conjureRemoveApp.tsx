@@ -1,10 +1,10 @@
-// Module ID: 11182
-// Function ID: 11183
+// Module ID: 11184
+// Function ID: 11185
 // Name: conjureRemoveApp
-// Dependencies: [19, 2174, 8041, 5329, 5311, 5262, 5330, 5340, 1392, 8005, 5552, 1071, 8040, 6023, 504, 12, 6801, 1114, 4499, 5553, 11057, 2]
+// Dependencies: [19, 2174, 8041, 5329, 5311, 5262, 5330, 5340, 1392, 8005, 5552, 1071, 8040, 6023, 504, 12, 6801, 1114, 4499, 5553, 11059, 2]
 // Exports: conjureDeleteProjectBody, conjureDeleteProjectItems, conjureRemoveAppKeptChannels, conjureTitleWithAppTag, conjureUnpublishAppBody, isPublishedConjureUserApp, useConjureRemoveTarget, useIsOwnedConjureServerApp, useIsPublishedConjureUserApp
 
-// Module 11182 (conjureRemoveApp)
+// Module 11184 (conjureRemoveApp)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -12,7 +12,7 @@ import ConjureProjectStore2 from "ConjureProjectStore" /* 5552 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import useChannelName from "useChannelName" /* 6023 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11057 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11059 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import UserProfileStore from "UserProfileStore" /* 8041 */;

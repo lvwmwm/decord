@@ -1,10 +1,10 @@
-// Module ID: 11456
-// Function ID: 11457
+// Module ID: 11650
+// Function ID: 11651
 // Name: MessageNotificationHeader
 // Dependencies: [19, 17, 5399, 5340, 1392, 21, 5398, 575, 5926, 6023, 1092, 6962, 6964, 6921, 504, 2]
 // Exports: SimpleNotificationHeader, default
 
-// Module 11456 (MessageNotificationHeader)
+// Module 11650 (MessageNotificationHeader)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;

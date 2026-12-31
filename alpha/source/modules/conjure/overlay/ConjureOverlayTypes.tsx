@@ -1,9 +1,9 @@
-// Module ID: 11271
-// Function ID: 11272
+// Module ID: 11273
+// Function ID: 11274
 // Name: ConjureOverlayTypes
 // Dependencies: [2]
 
-// Module 11271 (ConjureOverlayTypes)
+// Module 11273 (ConjureOverlayTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/overlay/ConjureOverlayTypes.tsx");

@@ -1,14 +1,14 @@
-// Module ID: 15414
-// Function ID: 15415
+// Module ID: 15440
+// Function ID: 15441
 // Name: OrbCheckoutModalContext
-// Dependencies: [19, 6191, 21, 1273, 15415, 1114, 7931, 2]
+// Dependencies: [19, 6191, 21, 1273, 15441, 1114, 7931, 2]
 // Exports: OrbCheckoutModalContextProvider, useOrbCheckoutModalContext, useOrbCheckoutModalContextProvider
 
-// Module 15414 (OrbCheckoutModalContext)
+// Module 15440 (OrbCheckoutModalContext)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7931 */;
-import OrbCheckoutHooks from "OrbCheckoutHooks" /* 15415 */;
+import OrbCheckoutHooks from "OrbCheckoutHooks" /* 15441 */;
 import react from "react" /* 19 */;
 import OrderRecord from "OrderRecord" /* 6191 */;
 import v1_mod from "v1" /* 1273 */;
@@ -23,7 +23,7 @@ const jsx = Fragment.jsx;
 let obj = {
   skuId: "123",
   skuProductLine: null,
-  skuApplicationId: "isArray",
+  skuApplicationId: "DARK",
   loadId: v1.v4(),
   analyticsLocations: [],
   analyticsSourceLocation: null,

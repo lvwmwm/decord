@@ -1,9 +1,9 @@
-// Module ID: 20873
-// Function ID: 20874
+// Module ID: 20880
+// Function ID: 20881
 // Name: qualtrics/NPSTriggerManager
 // Dependencies: [5980, 8449, 5302, 5766, 7786, 5765, 5778, 2]
 
-// Module 20873 (qualtrics/NPSTriggerManager)
+// Module 20880 (qualtrics/NPSTriggerManager)
 import QualtricsActionCreators from "QualtricsActionCreators" /* 5765 */;
 import SurveyActionTypes from "SurveyActionTypes" /* 5778 */;
 import DraftStore2 from "DraftStore" /* 8449 */;

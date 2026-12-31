@@ -1,9 +1,9 @@
-// Module ID: 20613
-// Function ID: 20614
+// Module ID: 20620
+// Function ID: 20621
 // Name: VoicePanelDockPIPOverlay
-// Dependencies: [32, 19, 17, 5399, 1392, 5603, 21, 1662, 5398, 575, 5945, 6877, 15018, 5624, 5763, 20614, 6992, 14960, 1114, 12135, 5952, 1715, 12146, 9111, 504, 1189, 9058, 20503, 7108, 12847, 6931, 17698, 3619, 2]
+// Dependencies: [32, 19, 17, 5399, 1392, 5603, 21, 1662, 5398, 575, 5945, 6877, 15099, 5624, 5763, 20621, 6992, 15041, 1114, 12250, 5952, 1715, 12260, 9111, 504, 1189, 9058, 20510, 7108, 12959, 6931, 17719, 3619, 2]
 
-// Module 20613 (VoicePanelDockPIPOverlay)
+// Module 20620 (VoicePanelDockPIPOverlay)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
@@ -12,7 +12,7 @@ import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5763 */;
 import ButtonConstants from "ButtonConstants" /* 5945 */;
 import timing_timing from "timing/timing" /* 5952 */;
 import NativeViewDefault from "NativeView" /* 6877 */;
-import useMuteAwareLocalVolumeDefault from "useMuteAwareLocalVolume" /* 15018 */;
+import useMuteAwareLocalVolumeDefault from "useMuteAwareLocalVolume" /* 15099 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -60,7 +60,7 @@ function StreamVolumeSlider(stacked) {
   handleVolumeChange = tmp4Result.handleVolumeChange;
   const items = [handleVolumeChange];
   const effectiveVolume = tmp4Result.effectiveVolume;
-  let obj = { Icon: handleVolumeChange(20614).VoiceLowIcon };
+  let obj = { Icon: handleVolumeChange(20621).VoiceLowIcon };
   const callback = react.useCallback((arg0) => {
     const obj = PerceptualVolumeUtils;
     return handleVolumeChange(obj.perceptualToAmplitude(arg0));
@@ -79,7 +79,7 @@ function StreamVolumeSlider(stacked) {
     accessibilityLabel: intl.string(handleVolumeChange(1114).t.pEAl4b)
   };
   const tmp11 = NativeViewDefault;
-  Slider = tmp5(14960).Slider;
+  Slider = tmp5(15041).Slider;
   tmp5Result = handleVolumeChange(5763);
   intl = tmp5(1114).intl;
   const tmp8Result = closure_9(tmp11, obj3);
@@ -164,7 +164,7 @@ const memoResult = react.memo(function VoicePanelDockPIPOverlay(ownerId) {
   let tmp = closure_16();
   let obj = sharedValue;
   let tmp2 = guildId;
-  guildId = sharedValue.useContext(guildId(12135)).guildId;
+  guildId = sharedValue.useContext(guildId(12250)).guildId;
   const tmp5 = mode !== obj.HIDDEN;
   dependencyMap = tmp5;
   let tmp6 = null;
@@ -234,7 +234,7 @@ const memoResult = react.memo(function VoicePanelDockPIPOverlay(ownerId) {
   VoicePanelDockPIPOverlayTsx2.__workletHash = 227068674039;
   VoicePanelDockPIPOverlayTsx2.__initData = tmp15;
   const animatedStyle = obj3.useAnimatedStyle(VoicePanelDockPIPOverlayTsx2);
-  const tmp12Result = ownerId(12146);
+  const tmp12Result = ownerId(12260);
   const pIPState = tmp12Result.usePIPState();
   const items3 = [closure_21, pIPState, 240];
   c0 = undefined;
@@ -312,8 +312,8 @@ const memoResult = react.memo(function VoicePanelDockPIPOverlay(ownerId) {
       }
       const obj9 = { pointerEvents: "none", children: tmp29Result4 };
       items10 = [closure_9(tmp2Result8, obj9), ];
-      const obj10 = { icon: tmp2("video" === kind ? 7108 : 12847), onPress: onStopWatching, accessibilityLabel: stringResult };
-      const tmp2Result9 = tmp2(20503);
+      const obj10 = { icon: tmp2("video" === kind ? 7108 : 12959), onPress: onStopWatching, accessibilityLabel: stringResult };
+      const tmp2Result9 = tmp2(20510);
       const intl = tmp12(1114).intl;
       const string = intl.string;
       const t = tmp12(1114).t;
@@ -336,14 +336,14 @@ const memoResult = react.memo(function VoicePanelDockPIPOverlay(ownerId) {
       let tmp29Result5 = null;
       if ("video" !== kind) {
         const obj12 = { icon: tmp2(6931), onPress: onToggleVolume, accessibilityLabel: intl2.string(ownerId(1114).t.pEAl4b) };
-        const tmp2Result11 = tmp2(20503);
+        const tmp2Result11 = tmp2(20510);
         intl2 = tmp12(1114).intl;
         tmp29Result5 = tmp29(tmp2Result11, obj12);
       }
       items13 = [tmp29Result5, ];
       const obj13 = { children: items11 };
-      const obj14 = { icon: tmp2(17698), onPress: onOpenCall, accessibilityLabel: intl3.string(tmp2(3619).MPtef8) };
-      const tmp2Result12 = tmp2(20503);
+      const obj14 = { icon: tmp2(17719), onPress: onOpenCall, accessibilityLabel: intl3.string(tmp2(3619).MPtef8) };
+      const tmp2Result12 = tmp2(20510);
       intl3 = tmp12(1114).intl;
       items13[1] = closure_9(tmp2Result12, obj14);
       items11[1] = closure_10(tmp2Result10, obj11);

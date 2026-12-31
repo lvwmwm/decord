@@ -1,9 +1,9 @@
-// Module ID: 19323
-// Function ID: 19324
+// Module ID: 19342
+// Function ID: 19343
 // Name: VoicePanelSettingsOverview
-// Dependencies: [19, 5249, 5578, 10140, 502, 5250, 2140, 5330, 1392, 5596, 1071, 5593, 9545, 21, 5398, 575, 504, 19324, 6023, 12095, 14921, 9562, 9525, 6877, 5926, 15214, 1114, 6986, 7, 6117, 19321, 9209, 7023, 7035, 18286, 8490, 7036, 572, 7880, 5226, 5753, 5970, 8444, 14949, 5835, 19325, 2128, 9548, 9565, 15300, 19326, 19311, 19312, 12363, 14409, 9511, 11168, 19327, 10947, 19328, 9517, 19329, 11421, 14944, 11356, 11357, 19330, 2]
+// Dependencies: [19, 5249, 5578, 10140, 502, 5250, 2140, 5330, 1392, 5596, 1071, 5593, 9545, 21, 5398, 575, 504, 19343, 6023, 12210, 15002, 9562, 9525, 6877, 5926, 15240, 1114, 6986, 7, 6117, 19340, 9209, 7023, 7035, 18307, 8490, 7036, 572, 7880, 5226, 5753, 5970, 8444, 15030, 5835, 19344, 2128, 9548, 9565, 15326, 19345, 19330, 19331, 12480, 14491, 9511, 11170, 19346, 10947, 19347, 9517, 19348, 11615, 15025, 11550, 11551, 19349, 2]
 
-// Module 19323 (VoicePanelSettingsOverview)
+// Module 19342 (VoicePanelSettingsOverview)
 import LogAggregator from "LogAggregator" /* 7 */;
 import get_initialized from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -27,11 +27,11 @@ import useIsSecureFramesVerified from "useIsSecureFramesVerified" /* 9525 */;
 import SecureFramesConstants from "SecureFramesConstants" /* 9545 */;
 import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9548 */;
 import useIsSecureFramesUIEnabled from "useIsSecureFramesUIEnabled" /* 9562 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12095 */;
-import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 14949 */;
-import WrenchIcon from "WrenchIcon" /* 18286 */;
-import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 19321 */;
-import getChannelInfoSubtitleDefault from "getChannelInfoSubtitle" /* 19324 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12210 */;
+import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 15030 */;
+import WrenchIcon from "WrenchIcon" /* 18307 */;
+import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 19340 */;
+import getChannelInfoSubtitleDefault from "getChannelInfoSubtitle" /* 19343 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
@@ -85,7 +85,7 @@ class VoicePanelSettingsOverviewHeader {
     const tmp7 = channelId(6023)(stateFromStores1);
     const obj3 = StageChannelUnifiedCallExperiment;
     const isStageUnifiedCall = obj3.useIsStageUnifiedCall(stateFromStores1, "VoicePanelSettingsOverviewHeader");
-    const tmp9 = channelId(14921)(channelId);
+    const tmp9 = channelId(15002)(channelId);
     const obj4 = useIsSecureFramesUIEnabled;
     let isSecureFramesUIEnabled = obj4.useIsSecureFramesUIEnabled({ channelId });
     const obj5 = useIsSecureFramesVerified;
@@ -100,7 +100,7 @@ class VoicePanelSettingsOverviewHeader {
     const tmp6 = channelId;
     if (isCallSecureFramesVerified) {
       const obj9 = { style: tmp.secureFramesIcon, size: "xs", accessibilityLabel: intl.string(intl18.t.mR9cf3) };
-      const ShieldLockIcon = tmp2(15214).ShieldLockIcon;
+      const ShieldLockIcon = tmp2(15240).ShieldLockIcon;
       intl = tmp2(1114).intl;
       isCallSecureFramesVerified = tmp15(ShieldLockIcon, obj9);
     }
@@ -324,7 +324,7 @@ const memoResult = react.memo(function VoicePanelSettingsOverview(guildId) {
   const callback4 = stateFromStores1.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { channelId };
-    obj.openLazy(asyncRequire(19325, dependencyMap.paths), closure_18, obj2);
+    obj.openLazy(asyncRequire(19344, dependencyMap.paths), closure_18, obj2);
   }, items10);
   const callback5 = stateFromStores1.useCallback(() => {
     if (null != stateFromStores4) {

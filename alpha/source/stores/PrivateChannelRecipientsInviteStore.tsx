@@ -1,9 +1,9 @@
-// Module ID: 16317
-// Function ID: 16318
+// Module ID: 16344
+// Function ID: 16345
 // Name: PrivateChannelRecipientsInviteStore
 // Dependencies: [5824, 8816, 5253, 5250, 6077, 6333, 5311, 5262, 5340, 1392, 1071, 2162, 5599, 9228, 504, 572, 2]
 
-// Module 16317 (PrivateChannelRecipientsInviteStore)
+// Module 16344 (PrivateChannelRecipientsInviteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import StringUtils from "StringUtils" /* 2162 */;

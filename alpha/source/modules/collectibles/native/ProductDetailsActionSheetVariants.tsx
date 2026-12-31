@@ -1,10 +1,10 @@
-// Module ID: 15410
-// Function ID: 15411
+// Module ID: 15436
+// Function ID: 15437
 // Name: ProductDetailsActionSheetVariants
 // Dependencies: [19, 17, 21, 5398, 575, 9060, 7032, 1114, 9765, 7802, 8533, 5926, 2]
 // Exports: default
 
-// Module 15410 (ProductDetailsActionSheetVariants)
+// Module 15436 (ProductDetailsActionSheetVariants)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Pressables from "Pressables" /* 7032 */;

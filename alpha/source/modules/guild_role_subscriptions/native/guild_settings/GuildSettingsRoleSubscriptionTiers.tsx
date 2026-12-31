@@ -1,10 +1,10 @@
-// Module ID: 21366
-// Function ID: 21367
+// Module ID: 21373
+// Function ID: 21374
 // Name: GuildSettingsRoleSubscriptionTiers
-// Dependencies: [32, 19, 17, 9447, 5262, 5324, 17908, 1071, 21, 5398, 575, 5835, 21367, 2128, 1114, 6194, 17933, 5926, 563, 17929, 7023, 6122, 11981, 1637, 1509, 17916, 21357, 15947, 17915, 12, 7051, 21369, 21370, 38, 7114, 12528, 21365, 2]
+// Dependencies: [32, 19, 17, 9447, 5262, 5324, 17929, 1071, 21, 5398, 575, 5835, 21374, 2128, 1114, 6194, 17954, 5926, 563, 17950, 7023, 6122, 12098, 1637, 1509, 17937, 21364, 15974, 17936, 12, 7051, 21376, 21377, 38, 7114, 12644, 21372, 2]
 // Exports: default
 
-// Module 21366 (GuildSettingsRoleSubscriptionTiers)
+// Module 21373 (GuildSettingsRoleSubscriptionTiers)
 import _mod12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -12,11 +12,11 @@ import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17908 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17929 */;
-import GuildSettingsRoleSubscriptionContainerDefault from "GuildSettingsRoleSubscriptionContainer" /* 21365 */;
-import GuildRoleSettingsActionCreatorsAll from "GuildRoleSettingsActionCreators" /* 21369 */;
-import GuildRoleSubscriptionsActionCreatorExtrasAll from "GuildRoleSubscriptionsActionCreatorExtras" /* 21370 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17929 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17950 */;
+import GuildSettingsRoleSubscriptionContainerDefault from "GuildSettingsRoleSubscriptionContainer" /* 21372 */;
+import GuildRoleSettingsActionCreatorsAll from "GuildRoleSettingsActionCreators" /* 21376 */;
+import GuildRoleSubscriptionsActionCreatorExtrasAll from "GuildRoleSubscriptionsActionCreatorExtras" /* 21377 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -128,10 +128,10 @@ function EditListingButton(editStateId) {
       const obj5 = { price: tmp2Result.formatPrice(first1, first3.currency), interval: tmp2Result3.formatPlanInterval(first3) };
       const CgmBaG = tmp2(1114).t.CgmBaG;
       tmp2Result = editStateId(6194);
-      tmp2Result3 = editStateId(17933);
+      tmp2Result3 = editStateId(17954);
       formatToPlainStringResult = formatToPlainString(CgmBaG, obj5);
     } else {
-      const tmp2Result4 = editStateId(17933);
+      const tmp2Result4 = editStateId(17954);
       formatToPlainStringResult = tmp2Result4.formatMonthlyPriceLabel(first1);
     }
     str = formatToPlainStringResult;
@@ -145,7 +145,7 @@ function EditListingButton(editStateId) {
     onLongPress() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { editStateId, guildId: importDefault, groupListingId: importAll };
-      obj.openLazy(asyncRequire(21367, dependencyMap.paths), "TierArchiveOrDelete", obj2);
+      obj.openLazy(asyncRequire(21374, dependencyMap.paths), "TierArchiveOrDelete", obj2);
     }
   };
   let tmp11Result = tmp5;
@@ -176,7 +176,7 @@ function EditListingButton(editStateId) {
     obj9 = { uri: first2 };
     tmp11Result6 = tmp11(FastImageDefault, obj8);
   } else {
-    const obj10 = { IconComponent: editStateId(11981).TagsIcon };
+    const obj10 = { IconComponent: editStateId(12098).TagsIcon };
     const Icon = tmp2(7023).TableRow.Icon;
     tmp11Result6 = tmp11(Icon, obj10);
   }

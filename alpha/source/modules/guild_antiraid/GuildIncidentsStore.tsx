@@ -1,9 +1,9 @@
-// Module ID: 11383
-// Function ID: 11384
+// Module ID: 11577
+// Function ID: 11578
 // Name: GuildIncidentsStore
 // Dependencies: [5824, 1234, 5262, 5330, 8711, 504, 572, 2]
 
-// Module 11383 (GuildIncidentsStore)
+// Module 11577 (GuildIncidentsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8711 */;

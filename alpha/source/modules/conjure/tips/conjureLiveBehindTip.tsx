@@ -1,12 +1,12 @@
-// Module ID: 19734
-// Function ID: 19735
+// Module ID: 19755
+// Function ID: 19756
 // Name: conjureLiveBehindTip
-// Dependencies: [19704, 19735, 2]
+// Dependencies: [19722, 19756, 2]
 // Exports: resolveLiveBehindTip
 
-// Module 19734 (conjureLiveBehindTip)
-import conjurePublishCard from "conjurePublishCard" /* 19704 */;
-import conjureTipImpressions from "conjureTipImpressions" /* 19735 */;
+// Module 19755 (conjureLiveBehindTip)
+import conjurePublishCard from "conjurePublishCard" /* 19722 */;
+import conjureTipImpressions from "conjureTipImpressions" /* 19756 */;
 import size from "module_2" /* 2 */;
 
 function resolveLiveBehindTip(draftHasText) {
@@ -15,36 +15,25 @@ function resolveLiveBehindTip(draftHasText) {
   ({ turn, publish } = draftHasText);
   if (null != turn) {
     if (!draftHasText.draftHasText) {
-      let state;
-      if (publish != null) {
-        state = publish.state;
-      }
-      if ("action_needed" === state) {
-        if (publish.isUpdate) {
+      if (null != publish) {
+        if (draftHasText.updatePending) {
           if (null == publish.disabledReason) {
-            const status = publish.status;
-            let safetyHold;
-            if (status != null) {
-              safetyHold = status.safetyHold;
-            }
-            if (true !== safetyHold) {
-              let tmp10;
-              if (tmp >= c3) {
-                if (null == turn.publishCta) {
-                  tmp10 = "hint";
-                  conjureTipImpressions;
-                } else {
-                  conjurePublishCard;
-                }
+            let tmp8;
+            if (tmp >= c3) {
+              if (null == turn.publishCta) {
+                tmp8 = "hint";
+                conjureTipImpressions;
+              } else {
+                conjurePublishCard;
               }
-              return tmp10;
             }
+            return tmp8;
           }
         }
       }
     }
   }
-  tmp10 = null;
+  tmp8 = null;
 }
 const live_behind = "live_behind";
 let c3 = 120000;

@@ -1,12 +1,12 @@
-// Module ID: 21456
-// Function ID: 21457
+// Module ID: 21463
+// Function ID: 21464
 // Name: GlobalDiscoveryServersFeaturedSearchManager
-// Dependencies: [5, 16250, 9448, 1071, 7786, 21457, 572, 1289, 1496, 21458, 9203, 2]
+// Dependencies: [5, 16277, 9448, 1071, 7786, 21464, 572, 1289, 1496, 21465, 9203, 2]
 
-// Module 21456 (GlobalDiscoveryServersFeaturedSearchManager)
+// Module 21463 (GlobalDiscoveryServersFeaturedSearchManager)
 import Constants from "Constants" /* 1071 */;
 import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9448 */;
-import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 16250 */;
+import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 16277 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;

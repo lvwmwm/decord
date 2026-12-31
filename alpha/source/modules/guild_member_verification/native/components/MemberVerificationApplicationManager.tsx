@@ -1,9 +1,9 @@
-// Module ID: 20825
-// Function ID: 20826
+// Module ID: 20832
+// Function ID: 20833
 // Name: MemberVerificationApplicationManager
 // Dependencies: [5768, 5769, 7786, 5834, 5771, 6807, 6821, 2]
 
-// Module 20825 (MemberVerificationApplicationManager)
+// Module 20832 (MemberVerificationApplicationManager)
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5771 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;

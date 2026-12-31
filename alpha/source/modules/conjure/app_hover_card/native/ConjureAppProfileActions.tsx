@@ -1,16 +1,15 @@
-// Module ID: 12956
-// Function ID: 12957
+// Module ID: 13066
+// Function ID: 13067
 // Name: ConjureAppProfileActions
-// Dependencies: [19, 17, 21, 5398, 575, 12957, 5791, 9925, 5940, 1114, 11043, 12958, 4499, 12971, 12972, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 13067, 5791, 9925, 5940, 11170, 1114, 11045, 13068, 4499, 13081, 2]
 // Exports: default
 
-// Module 12956 (ConjureAppProfileActions)
+// Module 13066 (ConjureAppProfileActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11043 */;
-import openConjureShareSheetDefault from "openConjureShareSheet" /* 12958 */;
-import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12971 */;
-import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12972 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11045 */;
+import openConjureShareSheetDefault from "openConjureShareSheet" /* 13068 */;
+import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 13081 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -37,19 +36,16 @@ export default function ConjureAppProfileActions(arg0) {
   let Button;
   let Button2;
   let Button3;
-  let Button4;
   let editProject;
   let intl;
   let intl2;
   let intl3;
-  let intl4;
   let items;
-  let items1;
   let linkRemix;
   let obj10;
-  let obj12;
   let obj5;
   let obj7;
+  let obj9;
   let remixProject;
   ({ guildId: require, onClose: importDefault } = arg0);
   let ownerProject;
@@ -61,79 +57,65 @@ export default function ConjureAppProfileActions(arg0) {
   const copyTicket = tmp4.copyTicket;
   let obj = require("ConjureGuildExperiment");
   const hasConjureGuild = obj.useHasConjureGuild(ConjureAppProfileActions_str, { autoTrackExposure: false });
-  let tmp8Result = null;
+  let tmp7 = null;
   const obj2 = require("ConjureMobileExperiment");
+  const tmp2 = importDefault;
   if (obj2.useIsConjureMobileEnabled(hasConjureGuild, ConjureAppProfileActions_str)) {
-    let obj8;
-    const tmp8 = closure_5;
+    let tmp10;
     if (null != ownerProject) {
       const obj3 = { style: tmp.actions, children: items };
-      const obj4 = { style: tmp.action, children: copyTicket(Button3, obj5) };
+      const obj4 = { style: tmp.action, children: copyTicket(Button2, obj5) };
       obj5 = {
-        variant: "primary",
+        variant: "secondary",
         size: "md",
         grow: true,
-        text: intl3.string(require("intl").t.bt75uw),
+        icon: copyTicket(require("MagicWandIcon").MagicWandIcon, { size: "xs" }),
+        text: intl2.string(require("intl").t.bt75uw),
         onPress() {
               importDefault();
               openConjureHomeScreenDefault(ownerProject.id, { entryPoint: "app_channel" });
             }
       };
-      Button3 = tmp5(tmp3[8]).Button;
-      intl3 = tmp5(tmp3[9]).intl;
+      Button2 = tmp5(tmp3[8]).Button;
+      intl2 = tmp5(tmp3[10]).intl;
       items = [copyTicket(copyProject, obj4), ];
-      const obj6 = { style: tmp.action, children: copyTicket(Button4, obj7) };
+      const obj6 = { style: tmp.action, children: copyTicket(Button3, obj7) };
       obj7 = {
         variant: "secondary",
         size: "md",
         grow: true,
-        text: intl4.string(require("intl").t.RDE0Sc),
+        text: intl3.string(require("intl").t.RDE0Sc),
         onPress() {
               importDefault();
               const obj = { projectId: ownerProject.id };
               openConjureShareSheetDefault(obj);
             }
       };
-      Button4 = tmp5(tmp3[8]).Button;
-      intl4 = tmp5(tmp3[9]).intl;
+      Button3 = tmp5(tmp3[8]).Button;
+      intl3 = tmp5(tmp3[10]).intl;
       items[1] = copyTicket(copyProject, obj6);
-      obj8 = obj3;
+      tmp10 = closure_5(copyProject, obj3);
     } else {
-      obj8 = { style: tmp.actions, children: items1 };
-      let tmp11 = null;
+      tmp10 = null;
       if (null != copyProject) {
-        const obj9 = { style: tmp.action, children: copyTicket(Button, obj10) };
+        const obj8 = { style: tmp.actions, children: copyTicket(copyProject, obj9) };
+        obj9 = { style: tmp.action, children: copyTicket(Button, obj10) };
         obj10 = {
           variant: "primary",
           size: "md",
           grow: true,
-          text: intl.string(require("module_4499").XWgAfc),
+          text: intl.string(tmp2(ownerProject[13]).XWgAfc),
           onPress() {
                   importDefault();
                   openConjureSharedProjectRemixSheetDefault(copyProject, require, copyTicket);
                 }
         };
         Button = tmp5(tmp3[8]).Button;
-        intl = tmp5(tmp3[9]).intl;
-        tmp11 = copyTicket(tmp9, obj9);
+        intl = tmp5(tmp3[10]).intl;
+        tmp10 = copyTicket(copyProject, obj8);
       }
-      items1 = [tmp11, ];
-      const obj11 = { style: tmp.action, children: copyTicket(Button2, obj12) };
-      obj12 = {
-        variant: "secondary",
-        size: "md",
-        grow: true,
-        text: intl2.string(require("module_4499")["wjP/aC"]),
-        onPress() {
-              importDefault();
-              openConjureMakeYourOwnDefault(require);
-            }
-      };
-      Button2 = tmp5(tmp3[8]).Button;
-      intl2 = tmp5(tmp3[9]).intl;
-      items1[1] = copyTicket(copyProject, obj11);
     }
-    tmp8Result = tmp8(tmp9, obj8);
+    tmp7 = tmp10;
   }
-  return tmp8Result;
+  return tmp7;
 };

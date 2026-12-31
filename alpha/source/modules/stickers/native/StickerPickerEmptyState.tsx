@@ -1,18 +1,18 @@
-// Module ID: 11707
-// Function ID: 11708
+// Module ID: 11871
+// Function ID: 11872
 // Name: StickerPickerEmptyState
-// Dependencies: [32, 19, 17, 6325, 5229, 1071, 1394, 21, 5398, 11679, 11460, 7835, 7862, 504, 1259, 5926, 1114, 7032, 5837, 5838, 5940, 6122, 10325, 11701, 2]
+// Dependencies: [32, 19, 17, 6325, 5229, 1071, 1394, 21, 5398, 11844, 11654, 7835, 7862, 504, 1259, 5926, 1114, 7032, 5837, 5838, 5940, 6122, 10325, 11865, 2]
 // Exports: default
 
-// Module 11707 (StickerPickerEmptyState)
+// Module 11871 (StickerPickerEmptyState)
 import react_native from "react-native" /* 17 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import StickersConstants from "StickersConstants" /* 5229 */;
 import HapticUtils from "HapticUtils" /* 5837 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5838 */;
-import StickerDefault from "Sticker" /* 11460 */;
-import StickersHooks from "StickersHooks" /* 11679 */;
+import StickerDefault from "Sticker" /* 11654 */;
+import StickersHooks from "StickersHooks" /* 11844 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import StickersStore from "StickersStore" /* 6325 */;

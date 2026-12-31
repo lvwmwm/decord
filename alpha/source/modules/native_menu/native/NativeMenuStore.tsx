@@ -1,9 +1,9 @@
-// Module ID: 11416
-// Function ID: 11417
+// Module ID: 11610
+// Function ID: 11611
 // Name: NativeMenuStore
 // Dependencies: [504, 572, 2]
 
-// Module 11416 (NativeMenuStore)
+// Module 11610 (NativeMenuStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

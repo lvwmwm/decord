@@ -1,9 +1,9 @@
-// Module ID: 17119
-// Function ID: 17120
+// Module ID: 17140
+// Function ID: 17141
 // Name: components_native/ErrorBoundary
-// Dependencies: [5, 32, 19, 17, 12367, 21, 5398, 504, 12865, 5940, 1114, 5431, 1245, 572, 1189, 10941, 5926, 2]
+// Dependencies: [5, 32, 19, 17, 12484, 21, 5398, 504, 12977, 5940, 1114, 5431, 1245, 572, 1189, 10941, 5926, 2]
 
-// Module 17119 (components_native/ErrorBoundary)
+// Module 17140 (components_native/ErrorBoundary)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl4 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -15,7 +15,7 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 12367 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 12484 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

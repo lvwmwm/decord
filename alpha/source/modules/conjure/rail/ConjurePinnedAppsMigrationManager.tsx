@@ -1,9 +1,9 @@
-// Module ID: 20768
-// Function ID: 20769
+// Module ID: 20775
+// Function ID: 20776
 // Name: ConjurePinnedAppsMigrationManager
 // Dependencies: [5, 1234, 502, 5552, 7994, 1081, 572, 7995, 5231, 8000, 7786, 2]
 
-// Module 20768 (ConjurePinnedAppsMigrationManager)
+// Module 20775 (ConjurePinnedAppsMigrationManager)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import conjureLegacyPinnedApps from "conjureLegacyPinnedApps" /* 7995 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

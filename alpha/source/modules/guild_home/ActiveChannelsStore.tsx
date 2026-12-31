@@ -1,9 +1,9 @@
-// Module ID: 16251
-// Function ID: 16252
+// Module ID: 16278
+// Function ID: 16279
 // Name: ActiveChannelsStore
 // Dependencies: [5250, 5768, 5256, 11, 12, 504, 572, 2]
 
-// Module 16251 (ActiveChannelsStore)
+// Module 16278 (ActiveChannelsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;

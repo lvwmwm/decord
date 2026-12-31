@@ -1,10 +1,10 @@
-// Module ID: 17012
-// Function ID: 17013
+// Module ID: 17033
+// Function ID: 17034
 // Name: validateOpenInviteDialog
 // Dependencies: [5250, 5262, 5330, 1071, 7959, 7965, 5588, 5587, 7969, 9461, 2]
 // Exports: validateOpenInviteDialog
 
-// Module 17012 (validateOpenInviteDialog)
+// Module 17033 (validateOpenInviteDialog)
 import Constants from "Constants" /* 1071 */;
 import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5587 */;
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5588 */;
@@ -59,7 +59,7 @@ export function validateOpenInviteDialog(socket) {
         } else {
           const tmp10Result = canViewInviteModal;
           if (tmp10Result.canViewInviteModal(PermissionStore, guild, channel1)) {
-            return { frameId: "isArray", channel: channel1, guild };
+            return { frameId: "DARK", channel: channel1, guild };
           } else {
             const _HermesInternal2 = HermesInternal;
             const self7 = this;

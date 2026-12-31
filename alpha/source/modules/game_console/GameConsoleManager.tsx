@@ -1,9 +1,9 @@
-// Module ID: 20817
-// Function ID: 20818
+// Module ID: 20824
+// Function ID: 20825
 // Name: GameConsoleManager
-// Dependencies: [5, 502, 2140, 5595, 5590, 5591, 5589, 8109, 5603, 3, 38, 5753, 14994, 7786, 5246, 14996, 1258, 5833, 1114, 20818, 15000, 2]
+// Dependencies: [5, 502, 2140, 5595, 5590, 5591, 5589, 8109, 5603, 3, 38, 5753, 15075, 7786, 5246, 15077, 1258, 5833, 1114, 20825, 15081, 2]
 
-// Module 20817 (GameConsoleManager)
+// Module 20824 (GameConsoleManager)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import intl3 from "intl" /* 1114 */;
@@ -11,9 +11,9 @@ import GlobalUtils from "GlobalUtils" /* 1258 */;
 import Timers from "Timers" /* 5246 */;
 import Constants from "Constants" /* 5603 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5753 */;
-import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14996 */;
-import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 15000 */;
-import _modDef20818 from "module_20818" /* 20818 */;
+import GameConsoleActionCreators from "GameConsoleActionCreators" /* 15077 */;
+import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 15081 */;
+import _modDef20825 from "module_20825" /* 20825 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
@@ -270,7 +270,7 @@ class GameConsoleManager extends AutomaticLifecycleManager {
               str2 = "";
             }
             let device = getDevice(type, str2);
-            const tmp8 = _modDef20818;
+            const tmp8 = _modDef20825;
             if (device == null) {
               obj = { id: "id", platform: intl.string(intl3.t["UQMV/E"]), name: intl2.string(intl3.t["UQMV/E"]) };
               intl = intl3.intl;
@@ -282,7 +282,7 @@ class GameConsoleManager extends AutomaticLifecycleManager {
               const obj4 = { title: null, body: null, errorCodeMessage: null, reconnectPlatformType: type1 };
               ({ title: obj2.title, body: obj2.body, errorCodeMessage: obj2.errorCodeMessage } = tmp8Result);
               type1 = undefined;
-              const showSelfDismissableAlert = tmp6(15000).showSelfDismissableAlert;
+              const showSelfDismissableAlert = tmp6(15081).showSelfDismissableAlert;
               GameConsoleAlertUtilsDefault;
               if (tmp8Result.isAccountLinkError) {
                 type1 = awaitingRemoteSessionInfo.type;

@@ -1,10 +1,10 @@
-// Module ID: 12460
-// Function ID: 12461
+// Module ID: 12577
+// Function ID: 12578
 // Name: loadConjureSharedProject
-// Dependencies: [5, 2174, 5552, 12456, 1071, 7989, 572, 6049, 5791, 559, 7836, 12461, 2]
+// Dependencies: [5, 2174, 5552, 12573, 1071, 7989, 572, 6049, 5791, 559, 7836, 12578, 2]
 // Exports: default
 
-// Module 12460 (loadConjureSharedProject)
+// Module 12577 (loadConjureSharedProject)
 import Constants from "Constants" /* 1071 */;
 import conjureProjectLink from "conjureProjectLink" /* 6049 */;
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7836 */;
@@ -12,7 +12,7 @@ import ConjureActionCreators from "ConjureActionCreators" /* 7989 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12456 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12573 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

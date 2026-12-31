@@ -1,16 +1,16 @@
-// Module ID: 19646
-// Function ID: 19647
+// Module ID: 19665
+// Function ID: 19666
 // Name: conjurePublishChanges
-// Dependencies: [5, 19, 2174, 5250, 5305, 5262, 5330, 5340, 1392, 5552, 11155, 8005, 1071, 5553, 12949, 1114, 4499, 11156, 11157, 7992, 11057, 7989, 8040, 6023, 504, 12, 8007, 2]
+// Dependencies: [5, 19, 2174, 5250, 5305, 5262, 5330, 5340, 1392, 5552, 11157, 8005, 1071, 5553, 13060, 1114, 4499, 11158, 11159, 7992, 11059, 7989, 8040, 6023, 504, 12, 8007, 2]
 // Exports: conjurePublishChangesListed, conjurePublishIdentityKnown, readConjureRemovedAppChannels, useConjurePublishChanges
 
-// Module 19646 (conjurePublishChanges)
+// Module 19665 (conjurePublishChanges)
 import Constants from "Constants" /* 1071 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import conjureAppInServer from "conjureAppInServer" /* 8040 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11057 */;
-import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 11156 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 11157 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11059 */;
+import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 11158 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 11159 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
@@ -21,14 +21,52 @@ import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore_mod from "ConjureProjectStore" /* 5552 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 11155 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 11157 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c1, c2, c5, c6, channel, closure_11, dependencyMap, importDefault;
+let _require, c1, c2, c5, c6, channel, closure_11, dependencyMap, id, importDefault;
 
-function conjurePublishChanges(removedAppChannels) {
+function placementMove(project, status, pendingPlacement) {
+  let views;
+  if (status != null) {
+    views = status.views;
+  }
+  obj = conjurePendingViewPlacement;
+  const conjureEffectivePendingPlacement = obj.resolveConjureEffectivePendingPlacement(views, pendingPlacement, { personal: tmp2 });
+  let tmp6 = null;
+  if (null != views) {
+    tmp6 = null;
+    if (null != conjureEffectivePendingPlacement) {
+      tmp6 = null;
+      const obj2 = { personal: "user" === project.install_scope };
+      const tmp3Result = conjurePendingViewPlacement;
+      if (tmp3Result.conjurePendingViewPlacementDiffers(views, conjureEffectivePendingPlacement, obj2)) {
+        let obj4;
+        if (conjureEffectivePendingPlacement.activity !== views.mounts.activity) {
+          obj4 = { activity: conjureEffectivePendingPlacement.activity };
+          const obj3 = { activity: conjureEffectivePendingPlacement.activity };
+        } else {
+          obj4 = {};
+        }
+        const obj5 = {};
+        const merged = Object.assign(obj4);
+        if ("user" !== project.install_scope) {
+          let obj6;
+          if (conjureEffectivePendingPlacement.voiceChannel !== views.mounts.voiceChannel) {
+            obj6 = { voiceChannel: conjureEffectivePendingPlacement.voiceChannel };
+          }
+          const merged1 = Object.assign(obj6);
+          tmp6 = obj5;
+        }
+        obj6 = {};
+      }
+    }
+  }
+  return tmp6;
+}
+function conjurePublishChanges(pendingPlacement) {
   let detail;
   let intl2;
   let intl8;
@@ -42,7 +80,6 @@ function conjurePublishChanges(removedAppChannels) {
   let liveCoverImage;
   let mapped;
   let pendingBotPermissions;
-  let pendingPlacement;
   let previewApplication;
   let previewApplication2;
   let previewCoverImage;
@@ -53,44 +90,9 @@ function conjurePublishChanges(removedAppChannels) {
   let status;
   let stringResult1;
   let stringResult3;
-  ({ project, status } = removedAppChannels);
-  ({ pendingBotPermissions, removedBotPermissions, pendingPlacement } = removedAppChannels);
-  let views1;
-  if (status != null) {
-    views1 = status.views;
-  }
-  let tmp4 = null;
-  if (null != views1) {
-    tmp4 = null;
-    if (null != pendingPlacement) {
-      let str = "user";
-      const tmp5 = "user" === tmp3;
-      const tmp6 = status;
-      obj = status(mapped[17]);
-      tmp4 = null;
-      const obj2 = { personal: tmp5 };
-      if (obj.conjurePendingViewPlacementDiffers(views1, pendingPlacement, obj2)) {
-        let obj4;
-        if (pendingPlacement.activity !== views1.mounts.activity) {
-          obj4 = { activity: pendingPlacement.activity };
-          const obj3 = { activity: pendingPlacement.activity };
-        } else {
-          obj4 = {};
-        }
-        const obj5 = {};
-        const merged = Object.assign(obj4);
-        if (!tmp5) {
-          let obj6;
-          if (pendingPlacement.voiceChannel !== views1.mounts.voiceChannel) {
-            obj6 = { voiceChannel: pendingPlacement.voiceChannel };
-          }
-          const merged1 = Object.assign(obj6);
-          tmp4 = obj5;
-        }
-        obj6 = {};
-      }
-    }
-  }
+  ({ project, status } = pendingPlacement);
+  ({ pendingBotPermissions, removedBotPermissions } = pendingPlacement);
+  let tmp2 = placementMove(project, status, pendingPlacement.pendingPlacement);
   let newAppChannels;
   if (status != null) {
     newAppChannels = status.newAppChannels;
@@ -98,35 +100,39 @@ function conjurePublishChanges(removedAppChannels) {
   if (newAppChannels == null) {
     newAppChannels = [];
   }
+  const tmp3 = status;
+  const tmp4 = mapped;
   let intl = status(mapped[15]).intl;
+  const tmp5 = importDefault;
   importDefault = intl.string(require("module_4499").xI4N6Q);
   mapped = newAppChannels.map((label) => {
     obj = { key: "added:channel:" + label, group: "added", icon: "app_channel", label, detail };
     return obj;
   });
-  const obj7 = status(mapped[14]);
-  const conjureAddedSurfacesResult = obj7.conjureAddedSurfaces(project);
-  let views3;
+  obj = status(mapped[14]);
+  const conjureAddedSurfacesResult = obj.conjureAddedSurfaces(project);
+  let views1;
   if (status != null) {
-    views3 = status.views;
+    views1 = status.views;
   }
   let found = conjureAddedSurfacesResult;
-  if (null != views3) {
+  if (null != views1) {
     found = conjureAddedSurfacesResult.filter((item) => !set.has(item));
   }
   const added = "added";
-  if (found.includes(status(mapped[13]).ConjureSupportedSurface.APP_CHANNEL)) {
+  if (found.includes(tmp3(tmp4[13]).ConjureSupportedSurface.APP_CHANNEL)) {
     let _HermesInternal = HermesInternal;
-    let str2 = ":surface:";
-    const obj8 = { key: "" + "added" + ":surface:" + status(mapped[13]).ConjureSupportedSurface.APP_CHANNEL, group: "added", icon: "app_channel", label: intl2.string(require("module_4499").xI4N6Q), detail: null };
-    intl2 = tmp14(tmp15[15]).intl;
-    let items = [obj8];
+    let str = ":surface:";
+    let str2 = "";
+    const obj2 = { key: "" + "added" + ":surface:" + tmp3(tmp4[13]).ConjureSupportedSurface.APP_CHANNEL, group: "added", icon: "app_channel", label: intl2.string(tmp5(tmp4[16]).xI4N6Q), detail: null };
+    intl2 = tmp3(tmp4[15]).intl;
+    let items = [obj2];
     items1 = items;
   } else {
     items1 = [];
   }
   let items2 = [...items1];
-  let prop = tmp14(tmp15[14]).CONJURE_REVIEW_COMPONENTS;
+  let prop = tmp3(tmp4[14]).CONJURE_REVIEW_COMPONENTS;
   const found1 = prop.filter((item) => {
     let tmp;
     [tmp] = item;
@@ -140,43 +146,43 @@ function conjurePublishChanges(removedAppChannels) {
     obj = { key: "" + str2 + ":surface:" + tmp, group: str2, icon: tmp, label: intl.string(tmp2), detail: null };
     intl = status(mapped[15]).intl;
     return obj;
-  }), tmp20);
+  }), tmp9);
   const found2 = items2.filter((icon) => 0 === mapped.length || "app_channel" !== icon.icon);
-  const intl3 = tmp14(tmp15[15]).intl;
-  const detail2 = intl3.string(tmp16(tmp15[16]).wf2TdZ);
+  const intl3 = tmp3(tmp4[15]).intl;
+  const detail2 = intl3.string(tmp5(tmp4[16]).wf2TdZ);
   if (null == pendingBotPermissions) {
     items3 = [];
   } else {
-    const tmp14Result = status(mapped[19]);
-    items3 = tmp14Result.conjureBotPermissionNames(pendingBotPermissions);
+    const tmp3Result = tmp3(tmp4[19]);
+    items3 = tmp3Result.conjureBotPermissionNames(pendingBotPermissions);
   }
   const mapped1 = items3.map((label) => {
     obj = { key: "modified:permission:" + label, group: "modified", icon: "permission", label, detail: detail2 };
     return obj;
   });
-  const intl4 = tmp14(tmp15[15]).intl;
-  const detail3 = intl4.string(tmp16(tmp15[16]).TRWWIX);
+  const intl4 = tmp3(tmp4[15]).intl;
+  const detail3 = intl4.string(tmp5(tmp4[16]).TRWWIX);
   let result = null;
   if (null != removedBotPermissions) {
-    const tmp14Result7 = status(mapped[19]);
-    result = tmp14Result7.conjureBotPermissionsWithout(removedBotPermissions, pendingBotPermissions);
+    const tmp3Result7 = tmp3(tmp4[19]);
+    result = tmp3Result7.conjureBotPermissionsWithout(removedBotPermissions, pendingBotPermissions);
   }
   if (null == result) {
     items4 = [];
   } else {
-    const tmp14Result8 = status(mapped[19]);
-    items4 = tmp14Result8.conjureBotPermissionNames(result);
+    const tmp3Result8 = tmp3(tmp4[19]);
+    items4 = tmp3Result8.conjureBotPermissionNames(result);
   }
   const mapped2 = items4.map((label) => {
     obj = { key: "modified:permission-removed:" + label, group: "modified", icon: "permission", label, detail: detail3 };
     return obj;
   });
-  ({ liveCoverImage, previewCoverImage, liveApplication, previewApplication, project: project2 } = removedAppChannels);
-  const tmp14Result9 = status(mapped[13]);
-  if (tmp14Result9.usesPreviewApp(project2)) {
+  ({ liveCoverImage, previewCoverImage, liveApplication, previewApplication, project: project2 } = pendingPlacement);
+  const tmp3Result9 = tmp3(tmp4[13]);
+  if (tmp3Result9.usesPreviewApp(project2)) {
     let items5;
-    const intl5 = tmp14(tmp15[15]).intl;
-    const stringResult = intl5.string(require("module_4499").cNoEi9);
+    const intl5 = tmp3(tmp4[15]).intl;
+    const stringResult = intl5.string(tmp5(tmp4[16]).cNoEi9);
     if (undefined !== liveCoverImage) {
       if (undefined !== previewCoverImage) {
         if (liveCoverImage === previewCoverImage) {
@@ -184,11 +190,11 @@ function conjurePublishChanges(removedAppChannels) {
         } else if (null == previewCoverImage) {
           const items6 = [{ key: "removed:cover", group: "removed", icon: "cover", label: stringResult, detail: null }];
           items5 = items6;
-          const obj9 = { key: "removed:cover", group: "removed", icon: "cover", label: stringResult, detail: null };
+          const obj3 = { key: "removed:cover", group: "removed", icon: "cover", label: stringResult, detail: null };
         } else {
           const _HermesInternal2 = HermesInternal;
           items5 = [{ key: "modified:" + "cover", group: "modified", icon: "cover", label: stringResult, detail: null }];
-          const obj10 = { key: "modified:" + "cover", group: "modified", icon: "cover", label: stringResult, detail: null };
+          const obj4 = { key: "modified:" + "cover", group: "modified", icon: "cover", label: stringResult, detail: null };
         }
       }
       items9 = items5;
@@ -208,7 +214,7 @@ function conjurePublishChanges(removedAppChannels) {
           const _HermesInternal3 = HermesInternal;
           const items7 = [{ key: "modified:" + "cover", group: "modified", icon: "cover", label: stringResult, detail: null }];
           items8 = items7;
-          const obj11 = { key: "modified:" + "cover", group: "modified", icon: "cover", label: stringResult, detail: null };
+          const obj5 = { key: "modified:" + "cover", group: "modified", icon: "cover", label: stringResult, detail: null };
         } else {
           items8 = [];
         }
@@ -220,20 +226,20 @@ function conjurePublishChanges(removedAppChannels) {
     items9 = [];
   }
   const items10 = [...found2];
-  ({ project: project3, liveApplication: liveApplication2, previewApplication: previewApplication2 } = removedAppChannels);
+  ({ project: project3, liveApplication: liveApplication2, previewApplication: previewApplication2 } = pendingPlacement);
   if (null != liveApplication2) {
     if (null != previewApplication2) {
       let items27;
-      const tmp14Result10 = status(mapped[13]);
-      if (tmp14Result10.usesPreviewApp(project3)) {
+      const tmp3Result10 = tmp3(tmp4[13]);
+      if (tmp3Result10.usesPreviewApp(project3)) {
         const items11 = [];
         if (liveApplication2.name !== project3.name) {
           const push = items11.push;
-          const intl6 = tmp14(tmp15[15]).intl;
+          const intl6 = tmp3(tmp4[15]).intl;
           const _HermesInternal4 = HermesInternal;
-          const obj12 = { key: "modified:" + "name", group: "modified", icon: "name", label: stringResult1, detail: null };
-          stringResult1 = intl6.string(require("module_4499").knevPu);
-          let arr = push(obj12);
+          const obj6 = { key: "modified:" + "name", group: "modified", icon: "name", label: stringResult1, detail: null };
+          stringResult1 = intl6.string(tmp5(tmp4[16]).knevPu);
+          let arr = push(obj6);
         }
         let icon = previewApplication2.icon;
         if (icon == null) {
@@ -244,44 +250,44 @@ function conjurePublishChanges(removedAppChannels) {
           icon1 = null;
         }
         if (icon !== icon1) {
-          let obj14;
-          const intl10 = tmp14(tmp15[15]).intl;
-          const stringResult2 = intl10.string(require("module_4499").H14A8i);
+          let obj8;
+          const intl10 = tmp3(tmp4[15]).intl;
+          const stringResult2 = intl10.string(tmp5(tmp4[16]).H14A8i);
           const push3 = items11.push;
           if (null == previewApplication2.icon) {
-            obj14 = { key: "removed:icon", group: "removed", icon: "icon", label: stringResult2, detail: null };
-            const obj13 = { key: "removed:icon", group: "removed", icon: "icon", label: stringResult2, detail: null };
+            obj8 = { key: "removed:icon", group: "removed", icon: "icon", label: stringResult2, detail: null };
+            const obj7 = { key: "removed:icon", group: "removed", icon: "icon", label: stringResult2, detail: null };
           } else {
-            obj14 = { key: "modified:" + "icon", group: "modified", icon: "icon", label: stringResult2, detail: null };
+            obj8 = { key: "modified:" + "icon", group: "modified", icon: "icon", label: stringResult2, detail: null };
             const _HermesInternal5 = HermesInternal;
           }
-          push3(obj14);
+          push3(obj8);
         }
-        let str12 = previewApplication2.description;
+        let str11 = previewApplication2.description;
         const _Array = Array;
-        if (str12 == null) {
-          str12 = "";
+        if (str11 == null) {
+          str11 = "";
         }
-        const fromResult = from(str12.trim());
-        const substr = fromResult.slice(0, tmp14(tmp15[13]).MAX_APP_DESCRIPTION_LENGTH);
-        let str15 = liveApplication2.description;
-        const str14 = substr.join("");
-        const trimmed = str14.trim();
-        if (str15 == null) {
-          str15 = "";
+        const fromResult = from(str11.trim());
+        const substr = fromResult.slice(0, tmp3(tmp4[13]).MAX_APP_DESCRIPTION_LENGTH);
+        let str14 = liveApplication2.description;
+        const str13 = substr.join("");
+        const trimmed = str13.trim();
+        if (str14 == null) {
+          str14 = "";
         }
         items27 = items11;
-        if (trimmed !== str15) {
+        if (trimmed !== str14) {
           const push2 = items11.push;
-          const intl7 = tmp14(tmp15[15]).intl;
+          const intl7 = tmp3(tmp4[15]).intl;
           const _HermesInternal6 = HermesInternal;
-          const obj15 = { key: "modified:" + "description", group: "modified", icon: "description", label: stringResult3, detail: null };
-          stringResult3 = intl7.string(require("module_4499").ynaGa1);
-          push2(obj15);
+          const obj9 = { key: "modified:" + "description", group: "modified", icon: "description", label: stringResult3, detail: null };
+          stringResult3 = intl7.string(tmp5(tmp4[16]).ynaGa1);
+          push2(obj9);
           items27 = items11;
         }
       }
-      const arraySpreadResult16 = HermesBuiltin.arraySpread(items10, items27, tmp31);
+      const arraySpreadResult16 = HermesBuiltin.arraySpread(items10, items27, tmp20);
       let mounts;
       const arraySpreadResult17 = HermesBuiltin.arraySpread(items10, mapped2, HermesBuiltin.arraySpread(items10, mapped1, HermesBuiltin.arraySpread(items10, items9.filter((group) => "modified" === group.group), arraySpreadResult16)));
       if (status != null) {
@@ -293,10 +299,10 @@ function conjurePublishChanges(removedAppChannels) {
       if (null != mounts) {
         let flatMapResult;
         let items15;
-        if (null != tmp4) {
-          const items12 = [tmp14(mapped[13]).ConjureSupportedSurface.ACTIVITY, mounts.activity, tmp4.activity];
+        if (null != tmp2) {
+          const items12 = [tmp3(tmp4[13]).ConjureSupportedSurface.ACTIVITY, mounts.activity, tmp2.activity];
           const items13 = [items12, ];
-          const items14 = [tmp14(mapped[13]).ConjureSupportedSurface.VOICE_CHANNEL, mounts.voiceChannel, tmp4.voiceChannel];
+          const items14 = [tmp3(tmp4[13]).ConjureSupportedSurface.VOICE_CHANNEL, mounts.voiceChannel, tmp2.voiceChannel];
           items13[1] = items14;
           flatMapResult = items13.flatMap((item) => {
             let intl;
@@ -348,15 +354,15 @@ function conjurePublishChanges(removedAppChannels) {
             return items;
           });
         }
-        removedAppChannels = removedAppChannels.removedAppChannels;
-        let views4;
+        const removedAppChannels = pendingPlacement.removedAppChannels;
+        let views3;
         const arraySpreadResult18 = HermesBuiltin.arraySpread(items10, flatMapResult, arraySpreadResult17);
-        const conjureViewPlacementForMissingViews = tmp14(mapped[18]).conjureViewPlacementForMissingViews;
-        status(mapped[18]);
+        const conjureViewPlacementForMissingViews = tmp3(tmp4[18]).conjureViewPlacementForMissingViews;
+        tmp3(tmp4[18]);
         if (status != null) {
-          views4 = status.views;
+          views3 = status.views;
         }
-        const result1 = conjureViewPlacementForMissingViews(views4);
+        const result1 = conjureViewPlacementForMissingViews(views3);
         let dropped;
         if (result1 != null) {
           dropped = result1.dropped;
@@ -367,11 +373,11 @@ function conjurePublishChanges(removedAppChannels) {
           if (null != dropped.activity) {
             let items23;
             let activity;
-            if (tmp4 != null) {
-              activity = tmp4.activity;
+            if (tmp2 != null) {
+              activity = tmp2.activity;
             }
             if (undefined === activity) {
-              const items16 = [tmp14(mapped[13]).ConjureSupportedSurface.ACTIVITY];
+              const items16 = [tmp3(tmp4[13]).ConjureSupportedSurface.ACTIVITY];
               items23 = items16;
             }
             const items17 = [];
@@ -380,11 +386,11 @@ function conjurePublishChanges(removedAppChannels) {
               let items22;
               let items20;
               let voiceChannel;
-              if (tmp4 != null) {
-                voiceChannel = tmp4.voiceChannel;
+              if (tmp2 != null) {
+                voiceChannel = tmp2.voiceChannel;
               }
               if (undefined === voiceChannel) {
-                const items18 = [tmp14(mapped[13]).ConjureSupportedSurface.VOICE_CHANNEL];
+                const items18 = [tmp3(tmp4[13]).ConjureSupportedSurface.VOICE_CHANNEL];
                 items22 = items18;
               }
               HermesBuiltin.arraySpread(items17, items22, arraySpreadResult19);
@@ -421,18 +427,18 @@ function conjurePublishChanges(removedAppChannels) {
                 }
                 return obj;
               }), 0);
-              if (items17.includes(status(mapped[13]).ConjureSupportedSurface.APP_CHANNEL)) {
+              if (items17.includes(tmp3(tmp4[13]).ConjureSupportedSurface.APP_CHANNEL)) {
                 const _HermesInternal7 = HermesInternal;
-                const obj16 = { key: "" + "removed" + ":surface:" + status(mapped[13]).ConjureSupportedSurface.APP_CHANNEL, group: "removed", icon: "app_channel", label: intl8.string(require("module_4499").xI4N6Q), detail: null };
-                intl8 = tmp14(tmp15[15]).intl;
-                const items19 = [obj16];
+                const obj10 = { key: "" + "removed" + ":surface:" + tmp3(tmp4[13]).ConjureSupportedSurface.APP_CHANNEL, group: "removed", icon: "app_channel", label: intl8.string(tmp5(tmp4[16]).xI4N6Q), detail: null };
+                intl8 = tmp3(tmp4[15]).intl;
+                const items19 = [obj10];
                 items20 = items19;
               } else {
                 items20 = [];
               }
               const items21 = [];
               const arraySpreadResult22 = HermesBuiltin.arraySpread(items21, items20, 0);
-              const prop1 = tmp14(tmp15[14]).CONJURE_REVIEW_COMPONENTS;
+              const prop1 = tmp3(tmp4[14]).CONJURE_REVIEW_COMPONENTS;
               const found3 = prop1.filter((item) => {
                 let tmp;
                 [tmp] = item;
@@ -463,8 +469,8 @@ function conjurePublishChanges(removedAppChannels) {
           if (null != preview_supported_surfaces) {
             let found4;
             let items25;
-            const tmp14Result12 = status(mapped[13]);
-            if (tmp14Result12.usesPreviewApp(project)) {
+            const tmp3Result12 = tmp3(tmp4[13]);
+            if (tmp3Result12.usesPreviewApp(project)) {
               let supported_surfaces = project.supported_surfaces;
               if (supported_surfaces == null) {
                 supported_surfaces = [];
@@ -482,18 +488,18 @@ function conjurePublishChanges(removedAppChannels) {
               });
             }
             removed = "removed";
-            if (found4.includes(status(mapped[13]).ConjureSupportedSurface.APP_CHANNEL)) {
+            if (found4.includes(tmp3(tmp4[13]).ConjureSupportedSurface.APP_CHANNEL)) {
               const _HermesInternal8 = HermesInternal;
-              const obj17 = { key: "" + "removed" + ":surface:" + status(mapped[13]).ConjureSupportedSurface.APP_CHANNEL, group: "removed", icon: "app_channel", label: intl9.string(require("module_4499").xI4N6Q), detail: null };
-              intl9 = tmp14(tmp15[15]).intl;
-              const items24 = [obj17];
+              const obj11 = { key: "" + "removed" + ":surface:" + tmp3(tmp4[13]).ConjureSupportedSurface.APP_CHANNEL, group: "removed", icon: "app_channel", label: intl9.string(tmp5(tmp4[16]).xI4N6Q), detail: null };
+              intl9 = tmp3(tmp4[15]).intl;
+              const items24 = [obj11];
               items25 = items24;
             } else {
               items25 = [];
             }
             const items26 = [];
             const arraySpreadResult26 = HermesBuiltin.arraySpread(items26, items25, 0);
-            const prop2 = tmp14(tmp15[14]).CONJURE_REVIEW_COMPONENTS;
+            const prop2 = tmp3(tmp4[14]).CONJURE_REVIEW_COMPONENTS;
             const found5 = prop2.filter((item) => {
               let tmp;
               [tmp] = item;
@@ -590,7 +596,7 @@ let obj = function _loadApplication() {
           }
         } else if (1 === c5) {
           c4 = 0;
-          closure_130_20.delete(closure_0);
+          closure_130_21.delete(closure_0);
           throw closure_3;
         } else {
           if (2 === c5) {
@@ -600,7 +606,7 @@ let obj = function _loadApplication() {
             throw value;
           } else if (arg0 === 2) {
             c4 = 0;
-            closure_130_20.delete(closure_0);
+            closure_130_21.delete(closure_0);
             c6 = 3;
             obj = { value, done: true };
             return obj;
@@ -608,7 +614,7 @@ let obj = function _loadApplication() {
             c4 = 1;
           }
           c4 = 0;
-          closure_130_20.delete(closure_0);
+          closure_130_21.delete(closure_0);
           c6 = 3;
           return { value: "JSON", done: null };
         }
@@ -788,60 +794,34 @@ function conjurePublishChangesPlacement(project, publishStatus, pending) {
   if (project != null) {
     install_scope = project.install_scope;
   }
-  let views;
+  let views1;
   const conjureViewPlacementForPublish = conjureViewPlacement.conjureViewPlacementForPublish;
   conjureViewPlacement;
   if (publishStatus != null) {
-    views = publishStatus.views;
+    views1 = publishStatus.views;
   }
-  const result = conjureViewPlacementForPublish(views, { personal: tmp6 });
-  let tmp8 = null;
+  const result = conjureViewPlacementForPublish(views1, { personal: tmp6 });
+  let views2;
+  const resolveConjureEffectivePendingPlacement = conjurePendingViewPlacement.resolveConjureEffectivePendingPlacement;
+  conjurePendingViewPlacement;
+  if (publishStatus != null) {
+    views2 = publishStatus.views;
+  }
+  const conjureEffectivePendingPlacement = resolveConjureEffectivePendingPlacement(views2, pending, { personal: tmp6 });
+  let tmp11 = null;
   if (null != project) {
-    let views1;
-    if (publishStatus != null) {
-      views1 = publishStatus.views;
-    }
-    let tmp11 = null;
-    if (null != views1) {
-      tmp11 = null;
-      if (null != pending) {
-        tmp11 = null;
-        obj = { personal: "user" === tmp10 };
-        const tmp2Result = conjurePendingViewPlacement;
-        if (tmp2Result.conjurePendingViewPlacementDiffers(views1, pending, obj)) {
-          let obj3;
-          if (pending.activity !== views1.mounts.activity) {
-            obj3 = { activity: pending.activity };
-            const obj2 = { activity: pending.activity };
-          } else {
-            obj3 = {};
-          }
-          const obj4 = {};
-          const merged = Object.assign(obj3);
-          if ("user" !== tmp10) {
-            let obj5;
-            if (pending.voiceChannel !== views1.mounts.voiceChannel) {
-              obj5 = { voiceChannel: pending.voiceChannel };
-            }
-            const merged1 = Object.assign(obj5);
-            tmp11 = obj4;
-          }
-          obj5 = {};
-        }
-      }
-    }
-    tmp8 = tmp11;
+    tmp11 = placementMove(project, publishStatus, pending);
   }
-  if (null != tmp8) {
-    let views2;
+  if (null != tmp11) {
+    let views3;
     if (publishStatus != null) {
-      views2 = publishStatus.views;
+      views3 = publishStatus.views;
     }
-    if (null != views2) {
-      if (null != pending) {
-        const obj6 = { personal: "user" === install_scope, live: true, buildAppChannels: publishStatus.previewAppChannels };
+    if (null != views3) {
+      if (null != conjureEffectivePendingPlacement) {
+        obj = { personal: "user" === install_scope, live: true, buildAppChannels: publishStatus.previewAppChannels };
         const tmp2Result4 = conjureViewPlacement;
-        const result1 = tmp2Result4.initialConjureViewPlacement(publishStatus.views, obj6);
+        const result1 = tmp2Result4.initialConjureViewPlacement(publishStatus.views, obj);
         let result3 = result;
         if (result == null) {
           let result2 = result1;
@@ -853,13 +833,23 @@ function conjurePublishChangesPlacement(project, publishStatus, pending) {
           }
           result3 = conjureViewPlacementWire(result2);
         }
-        const obj7 = { activity: pending.activity, voice_channel: voiceChannel };
-        const merged2 = Object.assign(result3);
+        const obj2 = { activity: conjureEffectivePendingPlacement.activity, voice_channel: voiceChannel };
+        const merged = Object.assign(result3);
         voiceChannel = null;
         if ("user" !== install_scope) {
-          voiceChannel = pending.voiceChannel;
+          voiceChannel = conjureEffectivePendingPlacement.voiceChannel;
         }
-        return obj7;
+        return obj2;
+      }
+    }
+  } else if ("user" !== install_scope) {
+    if (null != pending) {
+      let requestedAppLauncher;
+      if (publishStatus != null) {
+        const views = publishStatus.views;
+        if (views != null) {
+          requestedAppLauncher = views.requestedAppLauncher;
+        }
       }
     }
   }
@@ -874,7 +864,7 @@ new Set(items1);
 let items2 = [ConjureProjectTypes.ConjureSupportedSurface.ACTIVITY, ConjureProjectTypes.ConjureSupportedSurface.VOICE_CHANNEL];
 const set2 = new Set(items2);
 const map = new Map();
-let closure_27 = [];
+let closure_28 = [];
 let result = size.fileFinishedImporting("modules/conjure/publish/conjurePublishChanges.tsx");
 
 export { conjurePublishChanges };
@@ -940,7 +930,7 @@ export function readConjureRemovedAppChannels(views, arg1, arg2, arg3, arg4) {
   }));
 }
 export { conjurePublishChangesPlacement };
-export function useConjurePublishChanges(id) {
+export function useConjurePublishChanges(projectId) {
   let pendingBotPermissions;
   let previewCoverImage;
   let prop2;
@@ -948,16 +938,16 @@ export function useConjurePublishChanges(id) {
   let stateFromStores;
   let stateFromStores1;
   let status;
-  _require = id;
+  _require = projectId;
   let tmp = _require;
   let tmp2 = status;
   obj = require("get initialized");
   let items = [ConjureProjectStore, ConjurePublishStatusStore, pendingBotPermissions, removedBotPermissions, previewCoverImage, stateFromStores];
-  let items1 = [id];
+  let items1 = [projectId];
   const stateFromStoresObject = obj.useStateFromStoresObject(items, () => {
-    obj = readConjurePublishChangesInput(id);
+    obj = readConjurePublishChangesInput(projectId);
     if (obj == null) {
-      obj = { project: null, status: null, liveApplication: null, previewApplication: null, pendingBotPermissions: null, liveCoverImage: "t", previewCoverImage: "AnalyticEvents", removedBotPermissions: "GE" };
+      obj = { project: null, status: null, liveApplication: null, previewApplication: null, pendingBotPermissions: null, liveCoverImage: "t", previewCoverImage: "AnalyticEvents", removedBotPermissions: null };
     }
     return obj;
   }, items1);
@@ -971,10 +961,10 @@ export function useConjurePublishChanges(id) {
   removedBotPermissions = stateFromStoresObject.removedBotPermissions;
   let obj2 = require("get initialized");
   const items2 = [ConjurePendingViewPlacementStore];
-  const items3 = [id];
+  const items3 = [projectId];
   stateFromStores = obj2.useStateFromStores(items2, () => {
     let pending = null;
-    if (null != id) {
+    if (null != projectId) {
       pending = ConjurePendingViewPlacementStore.getPending(tmp);
     }
     return pending;
@@ -1071,10 +1061,10 @@ export function useConjurePublishChanges(id) {
     tmp13 = isConjureLiveResult;
   }
   ConjureProjectStore = tmp13;
-  const items9 = [id, tmp13, tmp9];
+  const items9 = [projectId, tmp13, tmp9];
   const effect = obj4.useEffect(() => {
-    let tmp2 = null != id;
-    const tmp = id;
+    let tmp2 = null != projectId;
+    const tmp = projectId;
     if (tmp2) {
       tmp2 = ConjureProjectStore;
     }
@@ -1108,7 +1098,7 @@ export function useConjurePublishChanges(id) {
     prop1 = status.pendingChangesSummary;
   }
   if (prop1 == null) {
-    prop1 = closure_27;
+    prop1 = closure_28;
   }
   const obj6 = { changes: memo, summaryItems: prop1, summaryLoading: true === prop2 && 0 === prop1.length, listed: tmp13, pendingBotPermissions, viewPlacement: memo2, appChannelsLimitCaption: formatToPlainStringResult, removedAppChannelIds: memo1 };
   prop2 = undefined;

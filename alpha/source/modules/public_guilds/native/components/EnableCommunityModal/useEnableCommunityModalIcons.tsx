@@ -1,10 +1,10 @@
-// Module ID: 21251
-// Function ID: 21252
+// Module ID: 21258
+// Function ID: 21259
 // Name: useEnableCommunityModalIcons
-// Dependencies: [32, 19, 1082, 5405, 21252, 21253, 21254, 21258, 21259, 8094, 6215, 2]
+// Dependencies: [32, 19, 1082, 5405, 21259, 21260, 21261, 21265, 21266, 8094, 6215, 2]
 // Exports: default
 
-// Module 21251 (useEnableCommunityModalIcons)
+// Module 21258 (useEnableCommunityModalIcons)
 import Constants from "Constants" /* 1082 */;
 import useThemeDefault from "useTheme" /* 6215 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -28,9 +28,9 @@ Object.defineProperty(prototype, "safetyCheck", {
     let tmpResult;
     const obj = require("shared");
     if (obj.isThemeDark(this.theme)) {
-      tmpResult = tmp(21252);
+      tmpResult = tmp(21259);
     } else {
-      tmpResult = tmp(21253);
+      tmpResult = tmp(21260);
     }
     return tmpResult;
   },
@@ -48,9 +48,9 @@ Object.defineProperty(prototype, "finishingTouches", {
     let tmpResult;
     const obj = require("shared");
     if (obj.isThemeDark(this.theme)) {
-      tmpResult = tmp(21258);
+      tmpResult = tmp(21265);
     } else {
-      tmpResult = tmp(21259);
+      tmpResult = tmp(21266);
     }
     return tmpResult;
   },

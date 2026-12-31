@@ -1,9 +1,9 @@
-// Module ID: 17412
-// Function ID: 17413
+// Module ID: 17433
+// Function ID: 17434
 // Name: AuthSessionsStore
 // Dependencies: [504, 572, 2]
 
-// Module 17412 (AuthSessionsStore)
+// Module 17433 (AuthSessionsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

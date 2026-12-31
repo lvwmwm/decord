@@ -1,15 +1,15 @@
-// Module ID: 19798
-// Function ID: 19799
+// Module ID: 19819
+// Function ID: 19820
 // Name: CatIllocon
-// Dependencies: [19, 21, 19799, 19800, 19801, 7123, 6122, 2]
+// Dependencies: [19, 21, 19820, 19821, 19822, 7123, 6122, 2]
 
-// Module 19798 (CatIllocon)
+// Module 19819 (CatIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import react_native from "react-native" /* 7123 */;
-import _modDef19799 from "module_19799" /* 19799 */;
-import _modDef19800 from "module_19800" /* 19800 */;
-import _modDef19801 from "module_19801" /* 19801 */;
+import _modDef19820 from "module_19820" /* 19820 */;
+import _modDef19821 from "module_19821" /* 19821 */;
+import _modDef19822 from "module_19822" /* 19822 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -38,13 +38,13 @@ class CatIllocon {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19799 };
+let obj2 = { uri: _modDef19820 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef19800 };
-({ uri: _modDef19800 });
-obj[3] = { uri: _modDef19801 };
+obj[2] = { uri: _modDef19821 };
+({ uri: _modDef19821 });
+obj[3] = { uri: _modDef19822 };
 CatIllocon.asset = { kind: "illocon", width: 64, height: 64 };
-({ uri: _modDef19801 });
+({ uri: _modDef19822 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/CatIllocon.native.tsx");
 

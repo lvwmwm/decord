@@ -1,9 +1,9 @@
-// Module ID: 19228
-// Function ID: 19229
+// Module ID: 19247
+// Function ID: 19248
 // Name: GuildsBarDirectMessage
-// Dependencies: [19, 502, 8202, 5250, 9286, 5340, 1392, 1071, 21, 5398, 575, 19182, 504, 9457, 1114, 19185, 5966, 10879, 19229, 10255, 1189, 6122, 2]
+// Dependencies: [19, 502, 8202, 5250, 9286, 5340, 1392, 1071, 21, 5398, 575, 19201, 504, 9457, 1114, 19204, 5966, 10879, 19248, 10255, 1189, 6122, 2]
 
-// Module 19228 (GuildsBarDirectMessage)
+// Module 19247 (GuildsBarDirectMessage)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -136,7 +136,7 @@ const memoResult = react.memo(function GuildsBarDirectMessage(channelId) {
       tmp11Result2 = tmp11(tmp7(tmp3[21]), obj7);
     }
   }
-  return <tmp12 selected={false} circle={!isMultiUserDMResult} unread styles={guildsBarAnimatedWrapperStyles} label={label} overState="Boolean" config={memo1} cutouts={cutouts} externalChildren={badge} expandedChildren={tmp11Result}>{tmp11Result2}</tmp12>;
+  return <tmp12 selected={false} circle={!isMultiUserDMResult} unread styles={guildsBarAnimatedWrapperStyles} label={label} overState="y" config={memo1} cutouts={cutouts} externalChildren={badge} expandedChildren={tmp11Result}>{tmp11Result2}</tmp12>;
 });
 size = size_mod;
 let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarDirectMessage.tsx");

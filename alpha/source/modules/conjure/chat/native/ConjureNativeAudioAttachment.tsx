@@ -1,13 +1,13 @@
-// Module ID: 19761
-// Function ID: 19762
+// Module ID: 19782
+// Function ID: 19783
 // Name: ConjureNativeAudioAttachment
-// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 19762, 19760, 11211, 1114, 4499, 5926, 11167, 6137, 8273, 9119, 8140, 19763, 9143, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 19783, 19781, 11213, 1114, 4499, 5926, 11169, 6137, 8273, 9119, 8140, 19784, 9143, 2]
 // Exports: default
 
-// Module 19761 (ConjureNativeAudioAttachment)
+// Module 19782 (ConjureNativeAudioAttachment)
 import nativeDefault from "native" /* 575 */;
-import openConjureNativeImages from "openConjureNativeImages" /* 11211 */;
-import conjureAudioWaveformUtils from "conjureAudioWaveformUtils" /* 19762 */;
+import openConjureNativeImages from "openConjureNativeImages" /* 11213 */;
+import conjureAudioWaveformUtils from "conjureAudioWaveformUtils" /* 19783 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

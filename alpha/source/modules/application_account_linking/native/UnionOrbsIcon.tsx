@@ -1,15 +1,15 @@
-// Module ID: 20396
-// Function ID: 20397
+// Module ID: 20407
+// Function ID: 20408
 // Name: UnionOrbsIcon
-// Dependencies: [19, 17, 21, 5398, 575, 5925, 6122, 18618, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5925, 6122, 18637, 2]
 // Exports: UnionOrbsIcon
 
-// Module 20396 (UnionOrbsIcon)
+// Module 20407 (UnionOrbsIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import _modDef18618 from "module_18618" /* 18618 */;
+import _modDef18637 from "module_18637" /* 18637 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -39,7 +39,7 @@ export function UnionOrbsIcon() {
   const Stack = Stack_Stack.Stack;
   items = [React3(View, obj2), , ];
   const obj3 = { source: obj4, style: tmp.orb };
-  obj4 = { uri: _modDef18618 };
+  obj4 = { uri: _modDef18637 };
   const tmp2 = FastImageDefault;
   items[1] = React3(tmp2, obj3);
   const obj5 = { style: tmp.dot };

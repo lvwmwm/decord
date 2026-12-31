@@ -1,10 +1,10 @@
-// Module ID: 13716
-// Function ID: 13717
+// Module ID: 13811
+// Function ID: 13812
 // Name: CommandDetailsOverflowMenu
-// Dependencies: [19, 21, 5226, 1114, 7869, 6116, 11928, 10249, 8273, 8088, 2]
+// Dependencies: [19, 21, 5226, 1114, 7869, 6116, 12092, 10249, 8273, 8088, 2]
 // Exports: default
 
-// Module 13716 (CommandDetailsOverflowMenu)
+// Module 13811 (CommandDetailsOverflowMenu)
 import Fragment from "Fragment" /* 21 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
@@ -29,7 +29,7 @@ export default function CommandDetailsOverflowMenu(commandId) {
               const obj2 = ToastUtils;
               obj2.presentIdCopied();
             },
-        IconComponent: commandId(11928).IdIcon
+        IconComponent: commandId(12092).IdIcon
       };
       intl = tmp(1114).intl;
       const items = [obj];

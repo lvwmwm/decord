@@ -1,9 +1,9 @@
-// Module ID: 21154
-// Function ID: 21155
+// Module ID: 21161
+// Function ID: 21162
 // Name: GuildSettingsRoleItem
-// Dependencies: [5, 19, 17, 1071, 21, 5398, 575, 5926, 6900, 7867, 21155, 5834, 1114, 12568, 6801, 5958, 8273, 6142, 21156, 21157, 9430, 7886, 7883, 671, 1089, 7884, 5953, 1258, 7023, 6980, 1189, 11583, 6986, 2771, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 5398, 575, 5926, 6900, 7867, 21162, 5834, 1114, 12684, 6801, 5958, 8273, 6142, 21163, 21164, 9430, 7886, 7883, 671, 1089, 7884, 5953, 1258, 7023, 6980, 1189, 11750, 6986, 2771, 2]
 
-// Module 21154 (GuildSettingsRoleItem)
+// Module 21161 (GuildSettingsRoleItem)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5926 */;

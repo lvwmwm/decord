@@ -1,10 +1,10 @@
-// Module ID: 18647
-// Function ID: 18648
+// Module ID: 18666
+// Function ID: 18667
 // Name: DebugLogView
 // Dependencies: [19, 17, 5929, 8536, 21, 5398, 575, 504, 5926, 2]
 // Exports: default
 
-// Module 18647 (DebugLogView)
+// Module 18666 (DebugLogView)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import react_mod from "react" /* 19 */;

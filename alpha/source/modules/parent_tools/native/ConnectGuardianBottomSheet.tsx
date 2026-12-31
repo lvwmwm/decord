@@ -1,10 +1,10 @@
-// Module ID: 17521
-// Function ID: 17522
+// Module ID: 17542
+// Function ID: 17543
 // Name: ConnectGuardianBottomSheet
-// Dependencies: [19, 17, 8516, 8517, 21, 5398, 575, 563, 5835, 17522, 7819, 5926, 1114, 2935, 15924, 5940, 2]
+// Dependencies: [19, 17, 8516, 8517, 21, 5398, 575, 563, 5835, 17543, 7819, 5926, 1114, 2935, 15951, 5940, 2]
 // Exports: default
 
-// Module 17521 (ConnectGuardianBottomSheet)
+// Module 17542 (ConnectGuardianBottomSheet)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,7 +13,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835
 import Text_Text from "Text/Text" /* 5926 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7819 */;
 import FamilyCenterConstants from "FamilyCenterConstants" /* 8517 */;
-import useOnNewPendingRequestDefault from "useOnNewPendingRequest" /* 17522 */;
+import useOnNewPendingRequestDefault from "useOnNewPendingRequest" /* 17543 */;
 import react from "react" /* 19 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8516 */;
 import Fragment from "Fragment" /* 21 */;
@@ -79,7 +79,7 @@ export default function ConnectGuardianBottomSheet(arg0) {
   items2[1] = metroImportDefault(Text2, obj6);
   items3 = [metroImportAll(View, obj4), , ];
   const obj7 = { style: tmp.cardContainer, children: metroImportDefault(ConnectGuardianCard, obj8) };
-  ConnectGuardianCard = tmp2(15924).ConnectGuardianCard;
+  ConnectGuardianCard = tmp2(15951).ConnectGuardianCard;
   if (stateFromStores == null) {
     stateFromStores = linkCode;
   }

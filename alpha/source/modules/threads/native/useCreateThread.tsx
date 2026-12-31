@@ -1,10 +1,10 @@
-// Module ID: 11529
-// Function ID: 11530
+// Module ID: 11696
+// Function ID: 11697
 // Name: useCreateThread
-// Dependencies: [5, 19, 8449, 5403, 7835, 10180, 6229, 8828, 10186, 10183, 11530, 6743, 6772, 10187, 2]
+// Dependencies: [5, 19, 8449, 5403, 7835, 10180, 6229, 8828, 10186, 10183, 11697, 6743, 6772, 10187, 2]
 // Exports: default, useCreateForumPost
 
-// Module 11529 (useCreateThread)
+// Module 11696 (useCreateThread)
 import MessageConstants from "MessageConstants" /* 5403 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;

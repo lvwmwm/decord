@@ -1,17 +1,17 @@
-// Module ID: 14846
-// Function ID: 14847
+// Module ID: 14927
+// Function ID: 14928
 // Name: conjureHeaderOverlayBridge
-// Dependencies: [5, 5579, 14847, 5580, 5587, 1384, 8223, 14830, 2]
+// Dependencies: [5, 5579, 14928, 5580, 5587, 1384, 8223, 14911, 2]
 // Exports: handleConjureHeaderOverlayMessage, postConjureHeaderInsets, queryConjureHeaderOverlay
 
-// Module 14846 (conjureHeaderOverlayBridge)
+// Module 14927 (conjureHeaderOverlayBridge)
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
 import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5587 */;
 import WebView from "WebView" /* 8223 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import FramesStore from "FramesStore" /* 5579 */;
-import ConjureAppChannelHeaderOverlayStore from "ConjureAppChannelHeaderOverlayStore" /* 14847 */;
+import ConjureAppChannelHeaderOverlayStore from "ConjureAppChannelHeaderOverlayStore" /* 14928 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, frame;

@@ -1,10 +1,10 @@
-// Module ID: 21134
-// Function ID: 21135
+// Module ID: 21141
+// Function ID: 21142
 // Name: GuildSettingsModalSecurity
-// Dependencies: [19, 17, 5268, 5262, 1392, 9447, 1071, 21, 5398, 575, 504, 9446, 5926, 1114, 5940, 6122, 17394, 7576, 2]
+// Dependencies: [19, 17, 5268, 5262, 1392, 9447, 1071, 21, 5398, 575, 504, 9446, 5926, 1114, 5940, 6122, 17415, 7576, 2]
 // Exports: default
 
-// Module 21134 (GuildSettingsModalSecurity)
+// Module 21141 (GuildSettingsModalSecurity)
 import nativeDefault from "native" /* 575 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9446 */;
@@ -127,7 +127,7 @@ export default function GuildSettingsModalSecurity(guildId) {
   items4[2] = tmp18Result;
   items5 = [closure_13(closure_4, obj4), ];
   const obj10 = { style: tmp.center, children: items6 };
-  const obj11 = { source: stateFromStores(17394), style: tmp.image, resizeMode: "contain" };
+  const obj11 = { source: stateFromStores(17415), style: tmp.image, resizeMode: "contain" };
   const tmp23 = stateFromStores(6122);
   items6 = [closure_12(tmp23, obj11), ];
   const obj12 = { style: tmp.infoWrapper, children: closure_12(Text3, obj13) };

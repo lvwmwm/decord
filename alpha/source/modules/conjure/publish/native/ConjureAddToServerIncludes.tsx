@@ -1,10 +1,10 @@
-// Module ID: 19659
-// Function ID: 19660
+// Module ID: 19678
+// Function ID: 19679
 // Name: ConjureAddToServerIncludes
-// Dependencies: [32, 19, 17, 7021, 5250, 21, 575, 5398, 5926, 1114, 4499, 9434, 8007, 7114, 6997, 7023, 504, 6023, 19660, 6996, 12950, 7880, 2]
+// Dependencies: [32, 19, 17, 7021, 5250, 21, 575, 5398, 5926, 1114, 4499, 9434, 8007, 7114, 6997, 7023, 504, 6023, 19679, 6996, 13061, 7880, 2]
 // Exports: default
 
-// Module 19659 (ConjureAddToServerIncludes)
+// Module 19678 (ConjureAddToServerIncludes)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -16,8 +16,8 @@ import AppsIcon2 from "AppsIcon" /* 6997 */;
 import TableRowConstants from "TableRowConstants" /* 7021 */;
 import TableRow2 from "TableRow" /* 7023 */;
 import ConjureViewsTypes from "ConjureViewsTypes" /* 8007 */;
-import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12950 */;
-import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19660 */;
+import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 13061 */;
+import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19679 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

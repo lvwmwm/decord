@@ -1,10 +1,10 @@
-// Module ID: 12249
-// Function ID: 12250
+// Module ID: 12368
+// Function ID: 12369
 // Name: isActivitySupportedOnClientPlatform
 // Dependencies: [1383, 2155, 2]
 // Exports: default
 
-// Module 12249 (isActivitySupportedOnClientPlatform)
+// Module 12368 (isActivitySupportedOnClientPlatform)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 18628
-// Function ID: 18629
+// Module ID: 18647
+// Function ID: 18648
 // Name: useFilterState
-// Dependencies: [5, 19, 1073, 1076, 1077, 560, 5997, 1342, 18629, 17731, 2]
+// Dependencies: [5, 19, 1073, 1076, 1077, 560, 5997, 1342, 18648, 17752, 2]
 // Exports: useFilterStateSubscription
 
-// Module 18628 (useFilterState)
+// Module 18647 (useFilterState)
 import CollectibleSearchSortType from "CollectibleSearchSortType" /* 1076 */;
 import CollectibleSearchSortDirection from "CollectibleSearchSortDirection" /* 1077 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

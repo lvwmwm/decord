@@ -1,10 +1,10 @@
-// Module ID: 21145
-// Function ID: 21146
+// Module ID: 21152
+// Function ID: 21153
 // Name: GuildSettingsRoleTemplate
-// Dependencies: [32, 19, 17, 5399, 5262, 21141, 1071, 21, 5398, 575, 7492, 1503, 5909, 1662, 1259, 5786, 9121, 7032, 5926, 10712, 1189, 12557, 5940, 1114, 2]
+// Dependencies: [32, 19, 17, 5399, 5262, 21148, 1071, 21, 5398, 575, 7492, 1503, 5909, 1662, 1259, 5786, 9121, 7032, 5926, 10712, 1189, 12673, 5940, 1114, 2]
 // Exports: default
 
-// Module 21145 (GuildSettingsRoleTemplate)
+// Module 21152 (GuildSettingsRoleTemplate)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -13,13 +13,13 @@ import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
 import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5909 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7492 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12557 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12673 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 21141 */;
+import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 21148 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

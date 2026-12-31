@@ -1,9 +1,9 @@
-// Module ID: 17585
-// Function ID: 17586
+// Module ID: 17606
+// Function ID: 17607
 // Name: ConnectedAccount
-// Dependencies: [5, 32, 19, 17, 7642, 5262, 1071, 7860, 21, 5398, 1189, 575, 6011, 7858, 504, 5940, 1114, 5926, 6874, 7644, 7020, 5431, 17586, 12396, 5833, 5958, 8089, 8270, 17587, 17590, 7880, 7859, 12570, 6114, 2198, 8273, 9012, 12944, 3847, 1419, 5405, 9563, 7024, 7023, 2]
+// Dependencies: [5, 32, 19, 17, 7642, 5262, 1071, 7860, 21, 5398, 1189, 575, 6011, 7858, 504, 5940, 1114, 5926, 6874, 7644, 7020, 5431, 17607, 12513, 5833, 5958, 8089, 8270, 17608, 17611, 7880, 7859, 12686, 6114, 2198, 8273, 9012, 13055, 3847, 1419, 5405, 9563, 7024, 7023, 2]
 
-// Module 17585 (ConnectedAccount)
+// Module 17606 (ConnectedAccount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
@@ -22,10 +22,10 @@ import TableSwitchRow2 from "TableSwitchRow" /* 7880 */;
 import authorizeConnectionDefault from "authorizeConnection" /* 8089 */;
 import InlineNotice2 from "InlineNotice" /* 8270 */;
 import XLargeBoldIcon from "XLargeBoldIcon" /* 9563 */;
-import InfoBoxDefault from "InfoBox" /* 12396 */;
-import shouldWarnConnectedAccountTwoWayDefault from "shouldWarnConnectedAccountTwoWay" /* 17586 */;
-import XboxTwoWayLinkUpsell from "XboxTwoWayLinkUpsell" /* 17587 */;
-import PlayStationTwoWayLinkUpsell from "PlayStationTwoWayLinkUpsell" /* 17590 */;
+import InfoBoxDefault from "InfoBox" /* 12513 */;
+import shouldWarnConnectedAccountTwoWayDefault from "shouldWarnConnectedAccountTwoWay" /* 17607 */;
+import XboxTwoWayLinkUpsell from "XboxTwoWayLinkUpsell" /* 17608 */;
+import PlayStationTwoWayLinkUpsell from "PlayStationTwoWayLinkUpsell" /* 17611 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -685,35 +685,35 @@ class ConnectedAccount extends PureComponent {
       const type = account.type;
       const tmp5 = MetadataFields;
       if (constants2.REDDIT === type) {
-        const tmp3Result = account(12570);
+        const tmp3Result = account(12686);
         redditMetadataItems = tmp3Result.generateRedditMetadataItems(metadata);
       } else if (constants2.STEAM === type) {
-        const tmp3Result7 = account(12570);
+        const tmp3Result7 = account(12686);
         redditMetadataItems = tmp3Result7.generateSteamMetadataItems(metadata);
       } else if (constants2.LETTERBOXD === type) {
-        const tmp3Result8 = account(12570);
+        const tmp3Result8 = account(12686);
         redditMetadataItems = tmp3Result8.generateLetterboxdMetadataItems(metadata);
       } else {
         if (constants2.BLUESKY !== type) {
           if (constants2.TWITTER !== type) {
             if (constants2.MASTODON !== type) {
               if (constants2.EBAY === type) {
-                const tmp3Result9 = account(12570);
+                const tmp3Result9 = account(12686);
                 redditMetadataItems = tmp3Result9.generateEbayMetadataItems(metadata);
               } else if (constants2.PAYPAL === type) {
-                const tmp3Result10 = account(12570);
+                const tmp3Result10 = account(12686);
                 redditMetadataItems = tmp3Result10.generatePaypalMetadataItems(metadata);
               } else {
                 redditMetadataItems = [];
                 if (constants2.TIKTOK === type) {
-                  const tmp3Result11 = account(12570);
+                  const tmp3Result11 = account(12686);
                   redditMetadataItems = tmp3Result11.generateTikTokMetadataItems(metadata);
                 }
               }
             }
           }
         }
-        const tmp3Result12 = account(12570);
+        const tmp3Result12 = account(12686);
         redditMetadataItems = tmp3Result12.generateTwitterMetadataItems(metadata);
       }
       if (null !== createdAtDate) {
@@ -796,7 +796,7 @@ class ConnectedAccount extends PureComponent {
         if (self.state.metadataAlreadyRefreshed) {
           tmp20Result = tmp20(tmp3(9012).CheckmarkLargeBoldIcon, { size: "sm" });
         } else {
-          tmp20Result = tmp20(tmp3(12944).RefreshIcon, { size: "sm" });
+          tmp20Result = tmp20(tmp3(13055).RefreshIcon, { size: "sm" });
         }
         const obj12 = { size: "sm", variant: "icon-only", icon: tmp20Result, accessibilityLabel: intl2.string(account(1114).t.wzzjk9), onPress: handleRefresh, disabled: self.state.metadataRefreshing || self.state.metadataAlreadyRefreshed };
         intl2 = tmp3(1114).intl;

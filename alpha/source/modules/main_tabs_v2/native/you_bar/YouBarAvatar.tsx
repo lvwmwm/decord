@@ -1,9 +1,9 @@
-// Module ID: 19284
-// Function ID: 19285
+// Module ID: 19303
+// Function ID: 19304
 // Name: YouBarAvatar
-// Dependencies: [5, 32, 19, 17, 5399, 7976, 1392, 12207, 1071, 21, 5398, 575, 504, 1189, 5431, 1662, 10134, 9031, 5937, 1715, 5917, 9030, 8892, 19197, 7862, 5837, 8441, 2128, 7190, 2]
+// Dependencies: [5, 32, 19, 17, 5399, 7976, 1392, 12327, 1071, 21, 5398, 575, 504, 1189, 5431, 1662, 10134, 9031, 5937, 1715, 5917, 9030, 8892, 19216, 7862, 5837, 8441, 2128, 7190, 2]
 
-// Module 19284 (YouBarAvatar)
+// Module 19303 (YouBarAvatar)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1189 */;
@@ -18,7 +18,7 @@ import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7976 */;
 import UserStore from "UserStore" /* 1392 */;
-import YouBarConstants from "YouBarConstants" /* 12207 */;
+import YouBarConstants from "YouBarConstants" /* 12327 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -434,7 +434,7 @@ function YouBarAvatar(transitionState) {
     const obj4 = { style: items5, children: closure_22(Avatar, obj5) };
     items5 = [rect, animatedStyle];
     const View = sharedValue(1662).View;
-    obj5 = { user: stateFromStores, guildId: "t", size: size2, animate: true, needsOffscreenAlphaCompositing: null, avatarDecoration, status: OFFLINE, autoStatusCutout: "/assets/.cache/intl/bW9kdWxlcw==" };
+    obj5 = { user: stateFromStores, guildId: "t", size: size2, animate: true, needsOffscreenAlphaCompositing: null, avatarDecoration, status: OFFLINE, autoStatusCutout: "/assets/.cache/intl/ZGVzaWdu" };
     Avatar = tmp(1189).Avatar;
     if (OFFLINE === StatusTypes.UNKNOWN) {
       OFFLINE = StatusTypes.OFFLINE;

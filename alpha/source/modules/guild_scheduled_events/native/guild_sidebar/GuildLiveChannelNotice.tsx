@@ -1,10 +1,10 @@
-// Module ID: 19007
-// Function ID: 19008
+// Module ID: 19026
+// Function ID: 19027
 // Name: GuildLiveChannelNotice
-// Dependencies: [19, 17, 6246, 5254, 5987, 5330, 5596, 5255, 1082, 21, 575, 1189, 6890, 11435, 7016, 5964, 1383, 5945, 5398, 5926, 14062, 11425, 6069, 2027, 9324, 8177, 6215, 9300, 5940, 5405, 6023, 504, 1114, 6921, 9473, 9355, 9378, 9478, 6256, 6250, 6245, 9338, 6988, 19006, 10879, 7025, 2]
+// Dependencies: [19, 17, 6246, 5254, 5987, 5330, 5596, 5255, 1082, 21, 575, 1189, 6890, 11629, 7016, 5964, 1383, 5945, 5398, 5926, 14151, 11619, 6069, 2027, 9324, 8177, 6215, 9300, 5940, 5405, 6023, 504, 1114, 6921, 9473, 9355, 9378, 9478, 6256, 6250, 6245, 9338, 6988, 19025, 10879, 7025, 2]
 // Exports: getScaledLiveChannelNoticeHeight
 
-// Module 19007 (GuildLiveChannelNotice)
+// Module 19026 (GuildLiveChannelNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
@@ -22,7 +22,7 @@ import LocationIcon from "LocationIcon" /* 9378 */;
 import CalendarIcon from "CalendarIcon" /* 9473 */;
 import guild_scheduled_events_GuildScheduledEventModalActionCreators from "guild_scheduled_events/GuildScheduledEventModalActionCreators" /* 9478 */;
 import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10879 */;
-import MarkupInlineChannelMentionRules from "MarkupInlineChannelMentionRules" /* 11435 */;
+import MarkupInlineChannelMentionRules from "MarkupInlineChannelMentionRules" /* 11629 */;
 import react from "react" /* 19 */;
 import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6246 */;
 import StageInstanceStore from "StageInstanceStore" /* 5254 */;
@@ -123,8 +123,8 @@ function UserSummaryRow(arg0) {
       items2 = [, ];
       ({ badge: arr3[0], audienceBadge: arr3[1] } = tmp);
       let obj4 = { size: "custom", style: obj5.makeSizeStyle(14) };
-      const HeadphonesIcon = max(14062).HeadphonesIcon;
-      obj5 = max(11425);
+      const HeadphonesIcon = max(14151).HeadphonesIcon;
+      obj5 = max(11619);
       items3 = [tmp8(HeadphonesIcon, obj4), ];
       let obj6 = { variant: "body-xs/semibold", style: { marginLeft: 4 }, maxFontSizeMultiplier: 1, children: audienceCount };
       items3[1] = closure_13(max(5926).Text, obj6);
@@ -448,7 +448,7 @@ const memoResult = react.memo(function GuildLiveChannelNotice(guild) {
   const style = guild.style;
   const tmp2 = activeEventOrStageInstanceChannel;
   const tmp = closure_29();
-  let obj = activeEventOrStageInstanceChannel(19006);
+  let obj = activeEventOrStageInstanceChannel(19025);
   activeEventOrStageInstanceChannel = obj.useActiveEventOrStageInstanceChannel(guild.id);
   let obj2 = activeEventOrStageInstanceChannel(9338);
   const guildActiveEvent = obj2.useGuildActiveEvent(guild.id);

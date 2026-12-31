@@ -1,10 +1,10 @@
-// Module ID: 20162
-// Function ID: 20163
+// Module ID: 20174
+// Function ID: 20175
 // Name: UsernameSearchScreen
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 1259, 7519, 5909, 9299, 1383, 6869, 10818, 15818, 1114, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 1259, 7519, 5909, 9299, 1383, 6869, 10818, 15845, 1114, 2]
 // Exports: default
 
-// Module 20162 (UsernameSearchScreen)
+// Module 20174 (UsernameSearchScreen)
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -96,7 +96,7 @@ export default function UsernameSearchScreen(navigation) {
   items3 = [tmp.container, prop, { paddingBottom: insets.bottom + tmp3(575).space.PX_16 }];
   obj7 = { style: tmp.inputContainer, autoFocusInput: false, headerText: intl.string(navigation(1114).t.YEOwDM), headerTextStyle: tmp.headerText, ref };
   ({ paddingBottom: insets.bottom + ref(575).space.PX_16 });
-  tmp3Result2 = ref(15818);
+  tmp3Result2 = ref(15845);
   intl = tmp7(1114).intl;
   items2[1] = closure_8(closure_4, obj5);
   return closure_8(closure_5, obj3);

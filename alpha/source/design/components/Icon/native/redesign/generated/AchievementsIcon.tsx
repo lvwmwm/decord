@@ -1,14 +1,14 @@
-// Module ID: 18315
-// Function ID: 18316
+// Module ID: 18336
+// Function ID: 18337
 // Name: AchievementsIcon
-// Dependencies: [19, 21, 575, 6121, 18316, 2]
+// Dependencies: [19, 21, 575, 6121, 18337, 2]
 // Exports: AchievementsIcon
 
-// Module 18315 (AchievementsIcon)
+// Module 18336 (AchievementsIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 18316 */;
+import AssetRegistry from "AssetRegistry" /* 18337 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

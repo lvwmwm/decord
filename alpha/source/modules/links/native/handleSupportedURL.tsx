@@ -1,7 +1,7 @@
 // Module ID: 6186
 // Function ID: 6187
 // Name: handleSupportedURL
-// Dependencies: [109, 5, 5979, 6037, 5980, 6187, 10559, 502, 1071, 5256, 5984, 6748, 12943, 8517, 6152, 15814, 8658, 3, 14214, 5974, 5544, 15815, 5978, 8441, 14506, 14482, 9713, 12851, 2027, 12377, 1259, 12379, 7904, 12650, 10752, 10625, 10626, 6795, 7862, 13172, 15821, 14247, 8073, 2128, 12983, 12982, 15823, 15825, 1634, 6755, 15834, 6114, 15836, 5262, 9204, 9353, 9478, 9807, 12616, 14996, 5543, 6044, 1100, 572, 7858, 15839, 15840, 15841, 1384, 9446, 15927, 15942, 1383, 5834, 15951, 10925, 13162, 15968, 6157, 15969, 8521, 9548, 16060, 9936, 6277, 9927, 12230, 6278, 10676, 16061, 6259, 10109, 16062, 9608, 9603, 11043, 5791, 15658, 15656, 6146, 2]
+// Dependencies: [109, 5, 5979, 6037, 5980, 6187, 10559, 502, 1071, 5256, 5984, 6748, 13054, 8517, 6152, 15841, 8658, 3, 14297, 5974, 5544, 15842, 5978, 8441, 14587, 14563, 9713, 12963, 2027, 12494, 1259, 12496, 7904, 12766, 10752, 10625, 10626, 6795, 7862, 13275, 15848, 14330, 8073, 2128, 13091, 13090, 15850, 15852, 1634, 6755, 15861, 6114, 15863, 5262, 9204, 9353, 9478, 9807, 12732, 15077, 5543, 6044, 1100, 572, 7858, 15866, 15867, 15868, 1384, 9446, 15954, 15969, 1383, 5834, 15978, 10925, 13265, 15995, 6157, 15996, 8521, 9548, 16087, 9936, 6277, 9927, 12349, 6278, 10676, 16088, 6259, 10109, 16089, 9608, 9603, 11045, 5791, 15685, 15683, 6146, 2]
 // Exports: default
 
 // Module 6186 (handleSupportedURL)
@@ -35,15 +35,15 @@ import QuestUtils from "QuestUtils" /* 9927 */;
 import AnalyticsActions from "AnalyticsActions" /* 9936 */;
 import closeVoicePanelsDefault from "closeVoicePanels" /* 10109 */;
 import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10925 */;
-import BountyActionCreators from "BountyActionCreators" /* 12230 */;
-import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12851 */;
-import Constants3 from "Constants" /* 12943 */;
-import ApplicationUtils from "ApplicationUtils" /* 12982 */;
-import openConjureProjectLinkSheetDefault from "openConjureProjectLinkSheet" /* 15658 */;
-import ShareScreenConstants from "ShareScreenConstants" /* 15814 */;
-import MidjourneyOnboardingUtils from "MidjourneyOnboardingUtils" /* 15821 */;
-import GuildSettingsPickerActionCreators from "GuildSettingsPickerActionCreators" /* 15942 */;
-import AgeKeyReturnHandler from "AgeKeyReturnHandler" /* 16060 */;
+import BountyActionCreators from "BountyActionCreators" /* 12349 */;
+import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12963 */;
+import Constants3 from "Constants" /* 13054 */;
+import ApplicationUtils from "ApplicationUtils" /* 13090 */;
+import openConjureProjectLinkSheetDefault from "openConjureProjectLinkSheet" /* 15685 */;
+import ShareScreenConstants from "ShareScreenConstants" /* 15841 */;
+import MidjourneyOnboardingUtils from "MidjourneyOnboardingUtils" /* 15848 */;
+import GuildSettingsPickerActionCreators from "GuildSettingsPickerActionCreators" /* 15969 */;
+import AgeKeyReturnHandler from "AgeKeyReturnHandler" /* 16087 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6037 */;
@@ -63,9 +63,9 @@ let closure_18;
 let map1;
 let tmp;
 let tmp3;
-const authorizeCallbackDefault = tmp(12983);
-const FamilyCenterNativeUtils = tmp3(13172);
-const CreateGuildModalActionCreatorsDefault = tmp(14247);
+const authorizeCallbackDefault = tmp(13091);
+const FamilyCenterNativeUtils = tmp3(13275);
+const CreateGuildModalActionCreatorsDefault = tmp(14330);
 let closure_4 = ["code", "state"];
 PostConnectionCallbackStore.addPostConnectionCallback;
 let closure_10 = PremiumPlanPurchasedStore.handleMobileWebCheckoutStatus;
@@ -430,7 +430,7 @@ export default function handleSupportedURL(payload) {
               });
             } else {
               const obj3 = { callback: authorizeCallbackDefault };
-              const openOAuth2Modal = tmp4(12982).openOAuth2Modal;
+              const openOAuth2Modal = tmp4(13090).openOAuth2Modal;
               ApplicationUtils;
               let merged = Object.assign(payload.props);
               openOAuth2Modal(obj3);
@@ -450,7 +450,7 @@ export default function handleSupportedURL(payload) {
           pathname(null != remoteAuthFingerprint ? (() => {
             const obj = ModalActionCreatorsDefault;
             const obj2 = { remoteAuthFingerprint };
-            obj.pushLazy(asyncRequire(15825, dependencyMap.paths), obj2, "REMOTE_AUTH_MODAL");
+            obj.pushLazy(asyncRequire(15852, dependencyMap.paths), obj2, "REMOTE_AUTH_MODAL");
           }) : (() => {
             let paths;
             let tmp = inviteCode;
@@ -1331,15 +1331,15 @@ export default function handleSupportedURL(payload) {
               } else if (tmp.QUESTS === type) {
                 let tmp44 = pathname;
                 pathname(() => {
-                  let obj3;
-                  let tmp4;
-                  let tmp5;
+                  let obj2;
+                  let tmp11;
+                  let tmp12;
                   if (null != payload.questId) {
-                    const obj2 = { questId: payload.questId, event: map1.QUEST_SHARE_LINK_DEEP_LINKED_INTO_MOBILE_CLIENT, sourceQuestContent: QuestContent.QuestContent.QUEST_EMBED_MOBILE, properties: obj3 };
+                    const obj = { questId: payload.questId, event: map1.QUEST_SHARE_LINK_DEEP_LINKED_INTO_MOBILE_CLIENT, sourceQuestContent: QuestContent.QuestContent.QUEST_EMBED_MOBILE, properties: obj2 };
                     const trackQuestEvent = AnalyticsActions.trackQuestEvent;
                     AnalyticsActions;
-                    obj3 = { referrer_id: payload.referrerId };
-                    trackQuestEvent(obj2);
+                    obj2 = { referrer_id: payload.referrerId };
+                    trackQuestEvent(obj);
                   }
                   let sort;
                   if (payload != null) {
@@ -1349,24 +1349,24 @@ export default function handleSupportedURL(payload) {
                   if (payload != null) {
                     filter = arr.filter;
                   }
-                  const obj = { scrollToQuestId: payload.questId, sort: tmp4, filter: tmp5, fromContent: QuestContent.QuestContent.QUEST_SHARE_LINK };
-                  tmp4 = null;
+                  const obj3 = { scrollToQuestId: payload.questId, sort: tmp11, filter: tmp12, fromContent: QuestContent.QuestContent.QUEST_SHARE_LINK };
+                  tmp11 = null;
                   const openQuestHome = QuestUtils.openQuestHome;
                   QuestUtils;
                   if (null != sort) {
-                    tmp4 = null;
+                    tmp11 = null;
                     if ("" !== sort) {
-                      tmp4 = sort;
+                      tmp11 = sort;
                     }
                   }
-                  tmp5 = null;
+                  tmp12 = null;
                   if (null != filter) {
-                    tmp5 = null;
+                    tmp12 = null;
                     if ("" !== filter) {
-                      tmp5 = filter;
+                      tmp12 = filter;
                     }
                   }
-                  openQuestHome(obj);
+                  openQuestHome(obj3);
                 });
                 flag = true;
               } else if (tmp.QUEST_HOME_PREVIEW === type) {
@@ -1504,6 +1504,7 @@ export default function handleSupportedURL(payload) {
                 let tmp8 = rootNavigationRef1;
                 let obj2 = rootNavigationRef1(inviteCode[19]);
                 obj2.popAll();
+                let tmp11 = payload;
                 let obj3 = payload(inviteCode[95]);
                 const result6 = obj3.openConjureHomeScreenWhenReady(payload.projectId);
                 flag = true;
@@ -1526,8 +1527,8 @@ export default function handleSupportedURL(payload) {
                   let obj = payload(inviteCode[96]);
                   flag3 = obj.hasConjureGuildWithoutExposure("handleSupportedURL");
                   if (flag3) {
-                    let tmp4 = rootNavigationRef1;
-                    let tmp5 = rootNavigationRef1(tmp3[97])(applicationId, ticket);
+                    const tmp4 = rootNavigationRef1;
+                    const tmp5 = rootNavigationRef1(tmp3[97])(applicationId, ticket);
                     flag3 = true;
                   }
                 }

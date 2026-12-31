@@ -1,18 +1,13 @@
 // Module ID: 16872
 // Function ID: 16873
-// Dependencies: []
+// Dependencies: [16873, 16877]
 
 // Module 16872
-let all = typeof document === "object";
-if (typeof document === "object") {
-  const _document = document;
-  all = document.all;
-}
-if (undefined === all) {
-  let fn;
-  if (undefined !== all) {
-    fn = (fn) => typeof fn === "function" || fn === all;
-  }
-  module.exports = fn;
-}
-fn = (fn) => typeof fn === "function";
+import _mod16873 from "module_16873" /* 16873 */;
+import _mod16877 from "module_16877" /* 16877 */;
+
+
+export default (arg0) => {
+  const tmp = _mod16873;
+  return tmp(_mod16877(arg0));
+};

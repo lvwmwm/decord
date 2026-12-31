@@ -1,10 +1,10 @@
-// Module ID: 12579
-// Function ID: 12580
+// Module ID: 12695
+// Function ID: 12696
 // Name: ConversationDeepLinkUtils
-// Dependencies: [5, 5979, 8612, 5972, 6014, 12580, 5971, 11, 12584, 2]
+// Dependencies: [5, 5979, 8612, 5972, 6014, 12696, 5971, 11, 12700, 2]
 // Exports: consumeConversationFocusParam, getConversationPermalink
 
-// Module 12579 (ConversationDeepLinkUtils)
+// Module 12695 (ConversationDeepLinkUtils)
 import ConversationConstants from "ConversationConstants" /* 5972 */;
 import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5979 */;
 import ChannelUtils from "ChannelUtils" /* 6014 */;

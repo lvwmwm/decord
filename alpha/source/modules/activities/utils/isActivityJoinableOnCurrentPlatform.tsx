@@ -1,10 +1,10 @@
-// Module ID: 15510
-// Function ID: 15511
+// Module ID: 15536
+// Function ID: 15537
 // Name: isActivityJoinableOnCurrentPlatform
 // Dependencies: [1071, 1363, 8110, 1634, 9570, 5788, 2]
 // Exports: default, getCurrentActivityGamePlatform, isActivityJoinable
 
-// Module 15510 (isActivityJoinableOnCurrentPlatform)
+// Module 15536 (isActivityJoinableOnCurrentPlatform)
 import Constants from "Constants" /* 1071 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;

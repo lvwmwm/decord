@@ -1,10 +1,10 @@
-// Module ID: 14424
-// Function ID: 14425
+// Module ID: 14506
+// Function ID: 14507
 // Name: CollectiblesShopCheckoutDetails
-// Dependencies: [19, 17, 1073, 9017, 21, 5398, 575, 9027, 6122, 14425, 9076, 9040, 8906, 9016, 2118, 9036, 2121, 1074, 9737, 9736, 9028, 1114, 5926, 8533, 9747, 14426, 8924, 2183, 9762, 2]
+// Dependencies: [19, 17, 1073, 9017, 21, 5398, 575, 9027, 6122, 14507, 9076, 9040, 8906, 9016, 2118, 9036, 2121, 1074, 9737, 9736, 9028, 1114, 5926, 8533, 9747, 14508, 8924, 2183, 9762, 2]
 // Exports: default
 
-// Module 14424 (CollectiblesShopCheckoutDetails)
+// Module 14506 (CollectiblesShopCheckoutDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
@@ -26,7 +26,7 @@ import _modDef9736 from "module_9736" /* 9736 */;
 import FractionalNitroCoinIllustration2 from "FractionalNitroCoinIllustration" /* 9737 */;
 import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9747 */;
 import getProductName from "getProductName" /* 9762 */;
-import _modDef14425 from "module_14425" /* 14425 */;
+import _modDef14507 from "module_14507" /* 14507 */;
 import react_mod from "react" /* 19 */;
 import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 9017 */;
 import Fragment from "Fragment" /* 21 */;
@@ -55,7 +55,7 @@ function ProfileEffectAssetPreview(item) {
   if (null != tmp4) {
     const obj = { style: tmp.profileEffectContainer, children: items };
     const obj2 = { source: obj3, accessibilityLabel: tmp4.accessibilityLabel, style: tmp.profileEffect, resizeMode: "cover" };
-    obj3 = { uri: _modDef14425 };
+    obj3 = { uri: _modDef14507 };
     const tmp2Result = FastImageDefault;
     items = [metroImportDefault(tmp2Result, obj2), ];
     const obj4 = { style: tmp.profileEffect, source: obj5, accessibilityLabel: tmp4.title, resizeMode: "cover" };

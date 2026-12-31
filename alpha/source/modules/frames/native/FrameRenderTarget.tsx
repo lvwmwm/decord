@@ -1,11 +1,11 @@
-// Module ID: 12946
-// Function ID: 12947
+// Module ID: 13057
+// Function ID: 13058
 // Name: FrameRenderTarget
-// Dependencies: [19, 17, 21, 5398, 12947, 12192, 8223, 2]
+// Dependencies: [19, 17, 21, 5398, 13058, 12306, 8223, 2]
 // Exports: default
 
-// Module 12946 (FrameRenderTarget)
-import FramePoolManagerDefault from "FramePoolManager" /* 12192 */;
+// Module 13057 (FrameRenderTarget)
+import FramePoolManagerDefault from "FramePoolManager" /* 12306 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -46,7 +46,7 @@ export default function FrameRenderTarget(frameId) {
   const allowBackgroundAudio = presentation.allowBackgroundAudio;
   const items = [layoutMode, portraitSafeAreasConfig, landscapeSafeAreasConfig, allowBackgroundAudio];
   const memo = react.useMemo(() => ({ layoutMode, portraitSafeAreasConfig, landscapeSafeAreasConfig, allowBackgroundAudio }), items);
-  const tmp4 = webViewKey(12947)(frameId, level, memo);
+  const tmp4 = webViewKey(13058)(frameId, level, memo);
   webViewKey = tmp4.webViewKey;
   const temporaryParentNodeTag = tmp4.temporaryParentNodeTag;
   if (null == webViewKey) {

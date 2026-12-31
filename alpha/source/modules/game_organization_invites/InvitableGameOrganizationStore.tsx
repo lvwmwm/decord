@@ -1,14 +1,14 @@
-// Module ID: 12735
-// Function ID: 12736
+// Module ID: 12847
+// Function ID: 12848
 // Name: InvitableGameOrganizationStore
-// Dependencies: [1071, 12033, 12034, 504, 572, 2]
+// Dependencies: [1071, 12150, 12151, 504, 572, 2]
 
-// Module 12735 (InvitableGameOrganizationStore)
+// Module 12847 (InvitableGameOrganizationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import GameOrganizationModels from "GameOrganizationModels" /* 12033 */;
-import fromServerGameOrganization from "fromServerGameOrganization" /* 12034 */;
+import GameOrganizationModels from "GameOrganizationModels" /* 12150 */;
+import fromServerGameOrganization from "fromServerGameOrganization" /* 12151 */;
 import size from "module_2" /* 2 */;
 
 function fromServerInvitableGameOrganization(game_organization) {

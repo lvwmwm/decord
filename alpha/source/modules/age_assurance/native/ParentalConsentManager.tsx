@@ -1,12 +1,12 @@
-// Module ID: 20879
-// Function ID: 20880
+// Module ID: 20886
+// Function ID: 20887
 // Name: ParentalConsentManager
-// Dependencies: [1071, 7786, 8394, 20880, 2]
+// Dependencies: [1071, 7786, 8394, 20887, 2]
 
-// Module 20879 (ParentalConsentManager)
+// Module 20886 (ParentalConsentManager)
 import Constants from "Constants" /* 1071 */;
 import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8394 */;
-import AppStoreConsentReinstatement from "AppStoreConsentReinstatement" /* 20880 */;
+import AppStoreConsentReinstatement from "AppStoreConsentReinstatement" /* 20887 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 12809
-// Function ID: 12810
+// Module ID: 12921
+// Function ID: 12922
 // Name: PublicGuildAnnouncementProfile
-// Dependencies: [19, 17, 21, 5398, 575, 7819, 6122, 8731, 1189, 12810, 5926, 1114, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 7819, 6122, 8731, 1189, 12922, 5926, 1114, 2]
 // Exports: default
 
-// Module 12809 (PublicGuildAnnouncementProfile)
+// Module 12921 (PublicGuildAnnouncementProfile)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -13,7 +13,7 @@ import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7819 */;
 import PublicGuildsUtils from "PublicGuildsUtils" /* 8731 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12810 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12922 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

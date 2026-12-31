@@ -1,10 +1,10 @@
-// Module ID: 14516
-// Function ID: 14517
+// Module ID: 14597
+// Function ID: 14598
 // Name: BadgeTierGrid
-// Dependencies: [19, 17, 21, 8980, 5398, 575, 5926, 1114, 11631, 14487, 14486, 6986, 2]
+// Dependencies: [19, 17, 21, 8980, 5398, 575, 5926, 1114, 11796, 14568, 14567, 6986, 2]
 // Exports: default
 
-// Module 14516 (BadgeTierGrid)
+// Module 14597 (BadgeTierGrid)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import BadgeId from "BadgeId" /* 8980 */;
@@ -157,7 +157,7 @@ export default function BadgeTierGrid(badge) {
     })
   };
   let tiers = badge.tiers;
-  let tmp10 = isViewingOtherUser(11631);
+  let tmp10 = isViewingOtherUser(11796);
   const tmp9 = hasItem;
   if (tiers == null) {
     tiers = [];

@@ -1,10 +1,10 @@
-// Module ID: 11284
-// Function ID: 11285
+// Module ID: 11286
+// Function ID: 11287
 // Name: useConjureBotPermissionSettings
 // Dependencies: [32, 5, 19, 5268, 5305, 5262, 5330, 5552, 1071, 504, 8040, 7989, 1083, 7992, 2]
 // Exports: default
 
-// Module 11284 (useConjureBotPermissionSettings)
+// Module 11286 (useConjureBotPermissionSettings)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import GuildRecord from "GuildRecord" /* 5268 */;

@@ -1,19 +1,19 @@
-// Module ID: 12078
-// Function ID: 12079
+// Module ID: 12193
+// Function ID: 12194
 // Name: ForLaterIntro
-// Dependencies: [17, 7820, 21, 5398, 575, 12053, 12079, 12083, 5926, 1114, 6122, 12087, 12065, 6144, 7889, 2]
+// Dependencies: [17, 7820, 21, 5398, 575, 12170, 12194, 12198, 5926, 1114, 6122, 12202, 12182, 6144, 7889, 2]
 // Exports: default
 
-// Module 12078 (ForLaterIntro)
+// Module 12193 (ForLaterIntro)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import ClockIcon from "ClockIcon" /* 6144 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7820 */;
-import SavedMessagesTypes from "SavedMessagesTypes" /* 12053 */;
-import BookmarkIcon from "BookmarkIcon" /* 12065 */;
-import _modDef12087 from "module_12087" /* 12087 */;
+import SavedMessagesTypes from "SavedMessagesTypes" /* 12170 */;
+import BookmarkIcon from "BookmarkIcon" /* 12182 */;
+import _modDef12202 from "module_12202" /* 12202 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -53,7 +53,7 @@ function IntroDemo(isReminder) {
   const obj = { style: tmp.demo, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: items2 };
   const obj2 = { style: tmp.messages, children: items };
   const obj3 = { source: obj4, style: tmp.avatar };
-  obj4 = { uri: _modDef12087 };
+  obj4 = { uri: _modDef12202 };
   const tmp2 = FastImageDefault;
   items = [hasOwnProperty(tmp2, obj3), ];
   const obj5 = { style: tmp.messageLines, children: items1 };
@@ -158,9 +158,9 @@ export default function ForLaterIntro(type) {
   const tmp = closure_7();
   const tmp4 = type === SavedMessagesTypes.SavedMessageSortTypes.REMINDER;
   if (tmp4) {
-    BookmarksSpotIllustration = tmp2(12079).ReminderWatchSpotIllustration;
+    BookmarksSpotIllustration = tmp2(12194).ReminderWatchSpotIllustration;
   } else {
-    BookmarksSpotIllustration = tmp2(12083).BookmarksSpotIllustration;
+    BookmarksSpotIllustration = tmp2(12198).BookmarksSpotIllustration;
   }
   const obj = { style: tmp.scrollView, contentContainerStyle: tmp.pageContainer, children: metroRequire(React3, obj2) };
   obj2 = { style: tmp.container, children: items };

@@ -1,10 +1,10 @@
-// Module ID: 14418
-// Function ID: 14419
+// Module ID: 14500
+// Function ID: 14501
 // Name: SocialLayerStorefrontGiftPurchaseSection
-// Dependencies: [5, 32, 19, 17, 6190, 1392, 1071, 1394, 21, 5398, 575, 7519, 7841, 504, 1259, 14419, 10763, 1383, 572, 10752, 1114, 10768, 5926, 5940, 2]
+// Dependencies: [5, 32, 19, 17, 6190, 1392, 1071, 1394, 21, 5398, 575, 7519, 7841, 504, 1259, 14501, 10763, 1383, 572, 10752, 1114, 10768, 5926, 5940, 2]
 // Exports: default
 
-// Module 14418 (SocialLayerStorefrontGiftPurchaseSection)
+// Module 14500 (SocialLayerStorefrontGiftPurchaseSection)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;

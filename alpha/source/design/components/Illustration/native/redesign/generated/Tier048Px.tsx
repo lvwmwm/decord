@@ -1,10 +1,10 @@
-// Module ID: 14663
-// Function ID: 14664
+// Module ID: 14744
+// Function ID: 14745
 // Name: Tier048Px
-// Dependencies: [19, 21, 9439, 14664, 14665, 14666, 5405, 6122, 2]
+// Dependencies: [19, 21, 9439, 14745, 14746, 14747, 5405, 6122, 2]
 // Exports: Tier048Px, getTier048PxSource, useTier048PxSource
 
-// Module 14663 (Tier048Px)
+// Module 14744 (Tier048Px)
 import Fragment from "Fragment" /* 21 */;
 import shared from "shared" /* 5405 */;
 import FastImageDefault from "FastImage" /* 6122 */;

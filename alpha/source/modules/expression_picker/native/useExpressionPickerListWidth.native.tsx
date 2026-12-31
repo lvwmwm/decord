@@ -1,10 +1,10 @@
-// Module ID: 11575
-// Function ID: 11576
+// Module ID: 11742
+// Function ID: 11743
 // Name: useExpressionPickerListWidth
 // Dependencies: [1230, 7820, 1503, 1637, 2]
 // Exports: default
 
-// Module 11575 (useExpressionPickerListWidth)
+// Module 11742 (useExpressionPickerListWidth)
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1230 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
