@@ -1,29 +1,55 @@
 // Module ID: 16927
 // Function ID: 16928
-// Dependencies: [16870, 16890]
+// Dependencies: [16886, 16928, 16932]
 
 // Module 16927
-import _mod16890 from "module_16890" /* 16890 */;
-import getOwnPropertyDescriptor_mod from "module_16870" /* 16870 */;
+import _mod16886 from "module_16886" /* 16886 */;
+import _mod16928 from "module_16928" /* 16928 */;
 
-let getOwnPropertyDescriptor = getOwnPropertyDescriptor_mod;
-if (getOwnPropertyDescriptor) {
-  const _Object = Object;
-  getOwnPropertyDescriptor = Object.getOwnPropertyDescriptor;
-}
-const tmp = _mod16890(prototype, "name");
-let tmp3 = tmp;
-const tmp2 = tmp && "something" === (function something() {
-
-}).name;
-if (tmp3) {
-  const _module = getOwnPropertyDescriptor;
-  let tmp5 = !_module;
-  if (_module) {
-    tmp5 = getOwnPropertyDescriptor && getOwnPropertyDescriptor(prototype, "name").configurable;
-    getOwnPropertyDescriptor && getOwnPropertyDescriptor(prototype, "name").configurable;
+let tmp;
+const _mod16932 = tmp(16932);
+const f115421 = (arg0, arg1, arg2) => {
+  const tmp3 = _mod16886(arg0);
+  const tmp4 = _mod16928(tmp3);
+  if (0 === tmp4) {
+    return !c0 && -1;
+  } else {
+    let sum = _mod16932(arg2, tmp4);
+    const tmp16 = c0;
+    if (tmp16) {
+      if (arg1 != arg1) {
+        if (tmp4 > sum) {
+          while (tmp3[+sum] == tmp3[+sum]) {
+            sum = tmp7 + 1;
+          }
+          return true;
+        }
+      }
+      return !c0 && -1;
+    }
+    let sum1 = sum;
+    if (tmp4 > sum) {
+      let num;
+      while (true) {
+        num = c0;
+        if (c0) {
+          if (tmp3[sum1] === arg1) {
+            break;
+          }
+        }
+        sum1 = sum1 + 1;
+      }
+      if (!num) {
+        num = sum1;
+      }
+      if (!num) {
+        num = 0;
+      }
+      return num;
+    }
   }
-  tmp3 = tmp5;
-}
+};
+let c0 = false;
+const obj = { includes: f115421, indexOf: f115421 };
 
-export default { EXISTS: tmp, PROPER: tmp2, CONFIGURABLE: tmp3 };
+export default obj;

@@ -1,13 +1,13 @@
-// Module ID: 11864
-// Function ID: 11865
+// Module ID: 11875
+// Function ID: 11876
 // Name: getStickerDiscoverableGuild
-// Dependencies: [1071, 1289, 9203, 2]
+// Dependencies: [1071, 1289, 9204, 2]
 // Exports: default
 
-// Module 11864 (getStickerDiscoverableGuild)
+// Module 11875 (getStickerDiscoverableGuild)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9203 */;
+import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9204 */;
 import size from "module_2" /* 2 */;
 
 let body;

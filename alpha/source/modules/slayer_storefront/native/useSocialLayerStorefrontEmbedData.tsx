@@ -1,10 +1,10 @@
-// Module ID: 12566
-// Function ID: 12567
+// Module ID: 12577
+// Function ID: 12578
 // Name: useSocialLayerStorefrontEmbedData
-// Dependencies: [32, 5, 19, 6795, 7924, 12567, 6028, 6048, 12569, 12570, 504, 1258, 558, 7836, 12571, 12568, 2]
+// Dependencies: [32, 5, 19, 6795, 7924, 12578, 6028, 6048, 12580, 12581, 504, 1258, 558, 7836, 12582, 12579, 2]
 // Exports: collectSocialLayerStorefrontEmbedLinks, shouldRefreshSocialLayerStorefrontEmbed, useSocialLayerStorefrontEmbedData
 
-// Module 12566 (useSocialLayerStorefrontEmbedData)
+// Module 12577 (useSocialLayerStorefrontEmbedData)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import CodedLink from "CodedLink" /* 6028 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -12,7 +12,7 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import SKUStore from "SKUStore" /* 6795 */;
 import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7924 */;
-import SocialLayerStorefrontEmbedStore from "SocialLayerStorefrontEmbedStore" /* 12567 */;
+import SocialLayerStorefrontEmbedStore from "SocialLayerStorefrontEmbedStore" /* 12578 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -255,11 +255,11 @@ export function useSocialLayerStorefrontEmbedData(stateFromStores) {
   const items7 = [tmp14];
   const tmp9Result = tmp9(tmp10[10]);
   const stateFromStoresArray = tmp9Result.useStateFromStoresArray(items6, () => {
-    const f135494 = (applicationId) => applicationId.applicationId;
+    const f135603 = (applicationId) => applicationId.applicationId;
     const mapped = closure_7.map((item) => stateFromStoresObject1.get(item));
     const found = mapped.filter(GlobalUtils.isNotNullish);
-    const items = [...new Set(found.map(f135494))];
-    new Set(found.map(f135494));
+    const items = [...new Set(found.map(f135603))];
+    new Set(found.map(f135603));
     return items;
   }, items7);
   const items8 = [stateFromStoresArray, stateFromStoresObject, stateFromStoresObject1];

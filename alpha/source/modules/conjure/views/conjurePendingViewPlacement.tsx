@@ -1,10 +1,10 @@
-// Module ID: 11158
-// Function ID: 11159
+// Module ID: 11160
+// Function ID: 11161
 // Name: conjurePendingViewPlacement
 // Dependencies: [2]
 // Exports: conjurePendingViewPlacementDiffers, resolveConjureEffectivePendingPlacement
 
-// Module 11158 (conjurePendingViewPlacement)
+// Module 11160 (conjurePendingViewPlacement)
 import size from "module_2" /* 2 */;
 
 let set, suggestedSurfaces;

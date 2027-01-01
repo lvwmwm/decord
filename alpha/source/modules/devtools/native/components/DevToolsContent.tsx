@@ -1,22 +1,22 @@
-// Module ID: 18511
-// Function ID: 18512
+// Module ID: 18525
+// Function ID: 18526
 // Name: DevToolsContent
-// Dependencies: [32, 19, 17, 12484, 5824, 1249, 21, 5398, 575, 504, 12977, 18512, 5926, 7032, 5837, 15321, 15323, 1509, 1637, 7114, 7023, 6117, 17144, 2]
+// Dependencies: [32, 19, 17, 12495, 5824, 1249, 21, 5398, 575, 504, 12988, 18526, 5926, 7032, 5837, 15335, 15337, 1509, 1637, 7114, 7023, 6117, 17158, 2]
 
-// Module 18511 (DevToolsContent)
+// Module 18525 (DevToolsContent)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import HapticUtils from "HapticUtils" /* 5837 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import Pressables from "Pressables" /* 7032 */;
-import ArrowSmallUpIcon from "ArrowSmallUpIcon" /* 15321 */;
-import ArrowSmallDownIcon from "ArrowSmallDownIcon" /* 15323 */;
-import DevToolsNavigator from "DevToolsNavigator" /* 17144 */;
-import useSortedDevToolsScreens from "useSortedDevToolsScreens" /* 18512 */;
+import ArrowSmallUpIcon from "ArrowSmallUpIcon" /* 15335 */;
+import ArrowSmallDownIcon from "ArrowSmallDownIcon" /* 15337 */;
+import DevToolsNavigator from "DevToolsNavigator" /* 17158 */;
+import useSortedDevToolsScreens from "useSortedDevToolsScreens" /* 18526 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 12484 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 12495 */;
 import ExperimentStore from "ExperimentStore" /* 5824 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import Fragment from "Fragment" /* 21 */;

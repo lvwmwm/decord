@@ -1,18 +1,18 @@
-// Module ID: 20927
-// Function ID: 20928
+// Module ID: 20933
+// Function ID: 20934
 // Name: StageSpeakInviteNotificationManager
-// Dependencies: [8179, 502, 5250, 5262, 5340, 5302, 1392, 5254, 1071, 14014, 1114, 6023, 11582, 11596, 11594, 7786, 6016, 12210, 2]
+// Dependencies: [8180, 502, 5250, 5262, 5340, 5302, 1392, 5254, 1071, 14025, 1114, 6023, 11593, 11607, 11605, 7786, 6016, 12221, 2]
 
-// Module 20927 (StageSpeakInviteNotificationManager)
+// Module 20933 (StageSpeakInviteNotificationManager)
 import Constants from "Constants" /* 1071 */;
 import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6016 */;
 import useChannelName from "useChannelName" /* 6023 */;
-import NotificationTextUtils from "NotificationTextUtils" /* 11582 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11594 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11596 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12210 */;
-import PushNotificationDefault from "PushNotification" /* 14014 */;
-import VoicePanelStore from "VoicePanelStore" /* 8179 */;
+import NotificationTextUtils from "NotificationTextUtils" /* 11593 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11605 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11607 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12221 */;
+import PushNotificationDefault from "PushNotification" /* 14025 */;
+import VoicePanelStore from "VoicePanelStore" /* 8180 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -88,7 +88,7 @@ class StageSpeakInviteNotificationManager extends AutomaticLifecycleManager {
                         guild: GuildStore.getGuild(channel.guild_id),
                         inAppNotificationId: tmp2Result8.generateInAppNotificationId()
                       };
-                      const enqueueNotification = tmp7(11596).enqueueNotification;
+                      const enqueueNotification = tmp7(11607).enqueueNotification;
                       InAppNotificationActionCreatorsDefault;
                       tmp2Result7 = InAppNotificationUtils;
                       tmp2Result8 = InAppNotificationUtils;

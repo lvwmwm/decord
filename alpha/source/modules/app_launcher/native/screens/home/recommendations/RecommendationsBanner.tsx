@@ -1,15 +1,15 @@
-// Module ID: 13740
-// Function ID: 13741
+// Module ID: 13751
+// Function ID: 13752
 // Name: RecommendationsBanner
-// Dependencies: [19, 17, 1411, 1071, 21, 5398, 12916, 13732, 13703, 6122, 8998, 9081, 1419, 8881, 2]
+// Dependencies: [19, 17, 1411, 1071, 21, 5398, 12927, 13743, 13714, 6122, 8999, 9082, 1419, 8882, 2]
 
-// Module 13740 (RecommendationsBanner)
+// Module 13751 (RecommendationsBanner)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
-import useAvatarColorDefault from "useAvatarColor" /* 8881 */;
-import useDisplayProfileDefault from "useDisplayProfile" /* 8998 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13703 */;
+import useAvatarColorDefault from "useAvatarColor" /* 8882 */;
+import useDisplayProfileDefault from "useDisplayProfile" /* 8999 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13714 */;
 import react from "react" /* 19 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import Constants from "Constants" /* 1071 */;
@@ -23,7 +23,7 @@ let metroRequire;
 let tmp;
 let tmp3;
 const FastImageDefault = tmp3(6122);
-const UserProfileBannerDefault = tmp(9081);
+const UserProfileBannerDefault = tmp(9082);
 const View = react_native.View;
 ({ BANNER_HEIGHT: metroRequire, EMPTY_STRING_SNOWFLAKE_ID: metroImportDefault } = Constants);
 const jsx = Fragment.jsx;
@@ -37,9 +37,9 @@ let closure_10 = react.memo(function RecommendationBannerEmbedded(applicationId)
   importDefault = undefined;
   applicationId = applicationId.applicationId;
   const tmp = dependencyMap;
-  let obj = heroMediaDimensions(12916);
+  let obj = heroMediaDimensions(12927);
   const width = obj.useRequiredAppLauncherContext().width;
-  let obj2 = heroMediaDimensions(13732);
+  let obj2 = heroMediaDimensions(13743);
   heroMediaDimensions = obj2.useHeroMediaDimensions({ width });
   let obj3 = { applicationId, size: heroMediaDimensions.width, names: ["embedded_cover"] };
   const tmp4 = useEmbeddedActivityBackgroundDefault(obj3);

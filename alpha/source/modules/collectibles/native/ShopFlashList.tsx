@@ -1,17 +1,17 @@
-// Module ID: 18662
-// Function ID: 18663
+// Module ID: 18676
+// Function ID: 18677
 // Name: ShopFlashList
-// Dependencies: [19, 21, 5398, 575, 18614, 7793, 1189, 12129, 1114, 2]
+// Dependencies: [19, 21, 5398, 575, 18628, 7793, 1189, 12140, 1114, 2]
 // Exports: default
 
-// Module 18662 (ShopFlashList)
+// Module 18676 (ShopFlashList)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import defaultMVCPConfig from "defaultMVCPConfig" /* 7793 */;
-import NoResults from "NoResults" /* 12129 */;
-import react2 from "react" /* 18614 */;
+import NoResults from "NoResults" /* 12140 */;
+import react2 from "react" /* 18628 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -31,6 +31,7 @@ const result = size.fileFinishedImporting("modules/collectibles/native/ShopFlash
 export default function ShopFlashList(initialScrollIndex) {
   let data;
   let getItemType;
+  let keyExtractor;
   let onViewableItemsChanged;
   let renderItem;
   initialScrollIndex = initialScrollIndex.initialScrollIndex;

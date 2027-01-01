@@ -1,10 +1,10 @@
-// Module ID: 11613
-// Function ID: 11614
+// Module ID: 11624
+// Function ID: 11625
 // Name: useTruncatedGradientColors
 // Dependencies: [19, 5398, 5917, 575, 671, 2]
 // Exports: default
 
-// Module 11613 (useTruncatedGradientColors)
+// Module 11624 (useTruncatedGradientColors)
 import react from "react" /* 19 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;

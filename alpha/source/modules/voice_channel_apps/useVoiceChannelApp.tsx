@@ -1,10 +1,10 @@
-// Module ID: 20228
-// Function ID: 20229
+// Module ID: 20234
+// Function ID: 20235
 // Name: useVoiceChannelApp
 // Dependencies: [5330, 1071, 5791, 504, 2]
 // Exports: useCanConfigureVoiceChannelApp, useIsVoiceChannelAppEnabled, useVoiceChannelApplicationId
 
-// Module 20228 (useVoiceChannelApp)
+// Module 20234 (useVoiceChannelApp)
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5791 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import Constants from "Constants" /* 1071 */;

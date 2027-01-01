@@ -1,27 +1,27 @@
-// Module ID: 11391
-// Function ID: 11392
+// Module ID: 11395
+// Function ID: 11396
 // Name: conjurePendingNativeCreate
-// Dependencies: [5, 19, 1392, 11392, 8052, 572, 11393, 11394, 11395, 11397, 6117, 11024, 2]
-// Exports: abandonPendingNativeCreate, clearRestoredNativeHomeDraft, isPendingNativeCreateId, isResolvedPendingNativeCreate, peekRestoredNativeHomeDraft, queuePendingNativeCreateFollowUp, startPendingNativeCreate, subscribePendingNativeCreates, usePendingNativeCreate
+// Dependencies: [5, 19, 1392, 11396, 8053, 572, 11397, 11398, 11399, 11401, 6117, 11026, 7988, 2]
+// Exports: abandonPendingNativeCreate, clearRestoredNativeHomeDraft, isResolvedPendingNativeCreate, peekRestoredNativeHomeDraft, queuePendingNativeCreateFollowUp, startPendingNativeCreate, subscribePendingNativeCreates, usePendingNativeCreate
 
-// Module 11391 (conjurePendingNativeCreate)
-import createNonce from "createNonce" /* 11024 */;
-import ConjureHomeTypes from "ConjureHomeTypes" /* 11393 */;
-import ConjureChatActionCreators from "ConjureChatActionCreators" /* 11394 */;
-import createConjureProjectFromPromptDefault from "createConjureProjectFromPrompt" /* 11397 */;
+// Module 11395 (conjurePendingNativeCreate)
+import createNonce from "createNonce" /* 11026 */;
+import ConjureHomeTypes from "ConjureHomeTypes" /* 11397 */;
+import ConjureChatActionCreators from "ConjureChatActionCreators" /* 11398 */;
+import createConjureProjectFromPromptDefault from "createConjureProjectFromPrompt" /* 11401 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 11392 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8052 */;
+import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 11396 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8053 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
-let c7, c8, closure_14;
+let c7, c8, closure_13;
 
 let metroImportAll;
 let metroImportDefault;
-const f103663 = () => {
+const f103740 = () => {
   set.delete(callback);
 };
 function notify() {
@@ -33,7 +33,7 @@ function notify() {
 function subscribe(arg0) {
   let closure_0 = arg0;
   set.add(arg0);
-  return f103663;
+  return f103740;
 }
 function restoreHomeDraft(draftPrompt) {
   const str = ConjureComposerDraftStore.getDraft(ConjureHomeTypes.CONJURE_HOME_DRAFT_KEY);
@@ -42,7 +42,7 @@ function restoreHomeDraft(draftPrompt) {
     tmpResult.setComposerDraft(ConjureHomeTypes.CONJURE_HOME_DRAFT_KEY, draftPrompt.draftPrompt);
     obj = { prompt: null, files: null, onlyIfEmpty: true };
     ({ draftPrompt: obj2.prompt, files: obj2.files } = draftPrompt);
-    c13 = obj;
+    c12 = obj;
   }
 }
 function dropPendingEntry(projectId, cleanupTimer) {
@@ -141,7 +141,7 @@ obj = function _runCreate() {
             if (files.length > 0) {
               fn = (arg0) => {
                 function uploadPickedFiles() {
-                  return closure_1_19(...arguments);
+                  return closure_1_18(...arguments);
                 }
                 return uploadPickedFiles(arg0, closure_1_2);
               };
@@ -155,26 +155,26 @@ obj = function _runCreate() {
           if (1 === tmp5) {
             c6 = 0;
             let closure_8 = UserStore;
-            if (closure_132_14 !== closure_0.logoutsAtStart) {
+            if (closure_132_13 !== closure_0.logoutsAtStart) {
               c8 = 3;
               return { value: "JSON", done: null };
             } else {
               let obj12 = closure_132_0(closure_132_2[9]);
               error = obj12.describeConjurePromptCreateFailure(closure_8);
               if (closure_0.abandoned) {
-                let tmp73 = closure_132_17(closure_0, true);
-                let tmp77 = closure_132_18(pendingId, closure_0);
+                let tmp73 = closure_132_16(closure_0, true);
+                let tmp77 = closure_132_17(pendingId, closure_0);
                 let obj7 = closure_132_1(closure_132_2[10]);
                 let obj8 = { text: error, variant: "critical" };
                 let openResult = obj7.open("CONJURE_HOME_CREATE_FAILED", obj8);
-                let tmp83 = closure_132_15();
+                let tmp83 = closure_132_14();
                 c8 = 3;
                 return { value: "JSON", done: null };
               } else {
                 let obj9 = { status: "failed", error };
                 let merged = Object.assign(closure_0.snapshot);
                 closure_0.snapshot = obj9;
-                let tmp70 = closure_132_15();
+                let tmp70 = closure_132_14();
               }
             }
           } else if (2 === tmp5) {
@@ -188,7 +188,7 @@ obj = function _runCreate() {
               return obj10;
             } else {
               projectId = value;
-              if (closure_132_14 !== closure_0.logoutsAtStart) {
+              if (closure_132_13 !== closure_0.logoutsAtStart) {
                 c6 = 0;
                 c8 = 3;
                 return { value: "JSON", done: null };
@@ -200,7 +200,7 @@ obj = function _runCreate() {
                   let obj2 = closure_132_0(closure_132_2[7]);
                   let setComposerDraftResult1 = obj2.setComposerDraft(pendingId, "");
                 }
-                let result = closure_132_11.set(pendingId, projectId);
+                let result = closure_132_10.set(pendingId, projectId);
                 followUps = closure_0.followUps;
                 closure_0.followUps = [];
                 let closure_2 = followUps;
@@ -223,7 +223,7 @@ obj = function _runCreate() {
                 let obj13 = { status: "created", projectId, error: null };
                 let merged1 = Object.assign(closure_0.snapshot);
                 closure_0.snapshot = obj13;
-                let tmp56 = closure_132_15();
+                let tmp56 = closure_132_14();
                 let _setTimeout = setTimeout;
                 closure_0.cleanupTimer = setTimeout(() => {
                   set.delete(projectId);
@@ -249,15 +249,14 @@ obj = function _runCreate() {
   return obj(...arguments);
 };
 ({ optimisticMessageId: metroImportDefault, sendUserMessage: metroImportAll } = ConjureConnectionStore);
-let c9 = "pending:";
 const map = new Map();
 const map1 = new Map();
 const set = new Set();
-let c13 = null;
+let c12 = null;
 const logoutsAtStart = 0;
 const subscription = Dispatcher.subscribe("LOGOUT", () => {
-  closure_14 = closure_14 + 1;
-  c13 = null;
+  closure_13 = closure_13 + 1;
+  c12 = null;
   const values = map.values();
   const iter = values[Symbol.iterator]();
   const nextResult = iter.next();
@@ -274,11 +273,8 @@ const subscription = Dispatcher.subscribe("LOGOUT", () => {
 });
 let result = size.fileFinishedImporting("modules/conjure/create/native/conjurePendingNativeCreate.tsx");
 
-export function isPendingNativeCreateId(projectId) {
-  return projectId.startsWith(c9);
-}
-export function isResolvedPendingNativeCreate(first4, projectId) {
-  return map1.get(first4) === projectId;
+export function isResolvedPendingNativeCreate(first3, projectId) {
+  return map1.get(first3) === projectId;
 }
 export function startPendingNativeCreate(arg0) {
   let _prompt;
@@ -292,16 +288,16 @@ export function startPendingNativeCreate(arg0) {
   let obj2;
   ({ guildId, modelSettings, files } = arg0);
   const tmp = dependencyMap;
-  obj = obj2(11024);
+  obj = obj2(11026);
   const nonce = obj.createNonce();
-  const combined = "" + c9 + nonce;
+  const combined = "" + obj2(7988).PENDING_CREATE_PREFIX + nonce;
   const timestamp = Date.now();
   const trimmed = _prompt.trim();
   let trimmed1 = trimmed;
   if (null != draftPrompt) {
     trimmed1 = draftPrompt.trim();
   }
-  c13 = null;
+  c12 = null;
   obj2 = {
     snapshot: {
       pendingId: combined,
@@ -399,7 +395,7 @@ export function abandonPendingNativeCreate(projectId) {
         obj2.setComposerDraft(ConjureHomeTypes.CONJURE_HOME_DRAFT_KEY, value.draftPrompt);
         const obj5 = { prompt: null, files: null, onlyIfEmpty: false };
         ({ draftPrompt: obj3.prompt, files: obj3.files } = value);
-        c13 = obj5;
+        c12 = obj5;
       }
       if (null != value.cleanupTimer) {
         const _clearTimeout = clearTimeout;
@@ -416,17 +412,17 @@ export function abandonPendingNativeCreate(projectId) {
   }
 }
 export function peekRestoredNativeHomeDraft() {
-  return c13;
+  return c12;
 }
 export function clearRestoredNativeHomeDraft(result) {
-  if (c13 === result) {
-    c13 = null;
+  if (c12 === result) {
+    c12 = null;
   }
 }
 export function subscribePendingNativeCreates(callback) {
   let closure_0 = callback;
   set.add(callback);
-  return f103663;
+  return f103740;
 }
 export function usePendingNativeCreate(projectId) {
   let closure_0 = projectId;

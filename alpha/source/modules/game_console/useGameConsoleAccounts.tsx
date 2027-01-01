@@ -1,10 +1,10 @@
-// Module ID: 15074
-// Function ID: 15075
+// Module ID: 15087
+// Function ID: 15088
 // Name: useGameConsoleAccounts
 // Dependencies: [7642, 1071, 504, 1258, 2]
 // Exports: default
 
-// Module 15074 (useGameConsoleAccounts)
+// Module 15087 (useGameConsoleAccounts)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;

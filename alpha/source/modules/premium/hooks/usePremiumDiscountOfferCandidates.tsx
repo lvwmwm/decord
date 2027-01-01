@@ -1,13 +1,13 @@
-// Module ID: 8806
-// Function ID: 8807
+// Module ID: 8807
+// Function ID: 8808
 // Name: usePremiumDiscountOfferCandidates
-// Dependencies: [6222, 1394, 8807, 8805, 563, 2]
+// Dependencies: [6222, 1394, 8808, 8806, 563, 2]
 // Exports: usePremiumDiscountOfferCandidates
 
-// Module 8806 (usePremiumDiscountOfferCandidates)
+// Module 8807 (usePremiumDiscountOfferCandidates)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import useDiscountOfferDefault from "useDiscountOffer" /* 8805 */;
-import GenericUserOffersExperimentDefault from "GenericUserOffersExperiment" /* 8807 */;
+import useDiscountOfferDefault from "useDiscountOffer" /* 8806 */;
+import GenericUserOffersExperimentDefault from "GenericUserOffersExperiment" /* 8808 */;
 import UserOfferStore from "UserOfferStore" /* 6222 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;

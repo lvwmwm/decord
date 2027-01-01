@@ -1,16 +1,16 @@
-// Module ID: 8154
-// Function ID: 8155
+// Module ID: 8155
+// Function ID: 8156
 // Name: MaskedLinkUtils
-// Dependencies: [8155, 5250, 5262, 8156, 6334, 5340, 5302, 1071, 2077, 5833, 1114, 1259, 8157, 8158, 8159, 8161, 6110, 15686, 15690, 15691, 6898, 15692, 15694, 2]
+// Dependencies: [8156, 5250, 5262, 8157, 6334, 5340, 5302, 1071, 2077, 5833, 1114, 1259, 8158, 8159, 8160, 8162, 6110, 15700, 15704, 15705, 6898, 15706, 15708, 2]
 // Exports: handleClick, isLinkTrusted
 
-// Module 8154 (MaskedLinkUtils)
+// Module 8155 (MaskedLinkUtils)
 import openURLDefault from "openURL" /* 6110 */;
-import LinkAnalyticsUtilsDefault from "LinkAnalyticsUtils" /* 8159 */;
-import BlockedDomainStore from "BlockedDomainStore" /* 8155 */;
+import LinkAnalyticsUtilsDefault from "LinkAnalyticsUtils" /* 8160 */;
+import BlockedDomainStore from "BlockedDomainStore" /* 8156 */;
 import ChannelStore_mod from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import MaskedLinkStore from "MaskedLinkStore" /* 8156 */;
+import MaskedLinkStore from "MaskedLinkStore" /* 8157 */;
 import MessageStore from "MessageStore" /* 6334 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
@@ -228,13 +228,13 @@ export function handleClick(href, preventDefault, arg2, contextKey) {
         obj4 = require("MaskedLinkStoreMethodsAdditional");
         track(URL_CLICKED, obj5);
       }
-      if (tmp(8158)(channelId)) {
+      if (tmp(8159)(channelId)) {
         const obj6 = { cta_type: "inline_link", target: tmp6 };
         const tmpResult9 = tmp(1259);
         tmpResult9.track(constants2.CHANGE_LOG_CTA_CLICKED, obj6);
       }
     }
-    const tmpResult10 = tmp(8159);
+    const tmpResult10 = tmp(8160);
     tmpResult10.trackLinkClicked(tmp6);
     if (null == onClick) {
       const obj7 = { skipExtensionCheck: "isArray", analyticsLocations: items, messageId, channelId };
@@ -244,7 +244,7 @@ export function handleClick(href, preventDefault, arg2, contextKey) {
       if (preventDefault != null) {
         preventDefault.preventDefault();
       }
-      const tmpResult11 = tmp(15686);
+      const tmpResult11 = tmp(15700);
       tmpResult11.show(tmp6);
       onCancel();
     } else {
@@ -257,7 +257,7 @@ export function handleClick(href, preventDefault, arg2, contextKey) {
         trustedResult = TRUSTED_URLS.has(tmp6);
       }
       if (!trustedResult) {
-        trustedResult = tmp(15691)(tmp6);
+        trustedResult = tmp(15705)(tmp6);
       }
       const obj9 = require("MaskedLinkStoreMethodsAdditional");
       const protocol = obj9.getProtocol(tmp6);
@@ -280,8 +280,8 @@ export function handleClick(href, preventDefault, arg2, contextKey) {
         }
         if (!("http:" === protocol || "https:" === protocol)) {
           const obj8 = { url: tmp6, trustUrl: require("MaskedLinkActionCreators").trustProtocol, onConfirm: handleConfirm, onCancel, isProtocol: true, contextKey };
-          const show2 = tmp(15692).show;
-          tmp(15692);
+          const show2 = tmp(15706).show;
+          tmp(15706);
           show2(obj8);
         } else {
           const tmp52Result = require("MarkupLinkRule");
@@ -291,8 +291,8 @@ export function handleClick(href, preventDefault, arg2, contextKey) {
             displayTarget = punycodeLinkResult.displayTarget;
           }
           const obj10 = { url: displayTarget, trustUrl: require("MaskedLinkActionCreators").trustDomain, onConfirm: handleConfirm, onCancel, isProtocol: false, contextKey };
-          const show = tmp(15692).show;
-          tmp(15692);
+          const show = tmp(15706).show;
+          tmp(15706);
           show(obj10);
         }
       }
@@ -300,7 +300,7 @@ export function handleClick(href, preventDefault, arg2, contextKey) {
         handleConfirm();
       } else if (flag2) {
         const obj11 = { messageId: tmp11, channelId, guildId: tmp12, sourceChannelId: tmp10, sourceGuildId: tmp9 };
-        const tmpResult14 = tmp(8159);
+        const tmpResult14 = tmp(8160);
         let result = tmpResult14.trackAnnouncementMessageLinkClicked(obj11);
       }
     }

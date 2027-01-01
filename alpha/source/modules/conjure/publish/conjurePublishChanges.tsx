@@ -1,16 +1,16 @@
-// Module ID: 19665
-// Function ID: 19666
+// Module ID: 19702
+// Function ID: 19703
 // Name: conjurePublishChanges
-// Dependencies: [5, 19, 2174, 5250, 5305, 5262, 5330, 5340, 1392, 5552, 11157, 8005, 1071, 5553, 13060, 1114, 4499, 11158, 11159, 7992, 11059, 7989, 8040, 6023, 504, 12, 8007, 2]
+// Dependencies: [5, 19, 2174, 5250, 5305, 5262, 5330, 5340, 1392, 5552, 11159, 8006, 1071, 5553, 13071, 1114, 4499, 11160, 11161, 7993, 11061, 7990, 8041, 6023, 504, 12, 8008, 2]
 // Exports: conjurePublishChangesListed, conjurePublishIdentityKnown, readConjureRemovedAppChannels, useConjurePublishChanges
 
-// Module 19665 (conjurePublishChanges)
+// Module 19702 (conjurePublishChanges)
 import Constants from "Constants" /* 1071 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import conjureAppInServer from "conjureAppInServer" /* 8040 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11059 */;
-import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 11158 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 11159 */;
+import conjureAppInServer from "conjureAppInServer" /* 8041 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11061 */;
+import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 11160 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 11161 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
@@ -21,8 +21,8 @@ import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore_mod from "ConjureProjectStore" /* 5552 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 11157 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 11159 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -947,7 +947,7 @@ export function useConjurePublishChanges(projectId) {
   const stateFromStoresObject = obj.useStateFromStoresObject(items, () => {
     obj = readConjurePublishChangesInput(projectId);
     if (obj == null) {
-      obj = { project: null, status: null, liveApplication: null, previewApplication: null, pendingBotPermissions: null, liveCoverImage: "t", previewCoverImage: "AnalyticEvents", removedBotPermissions: null };
+      obj = { project: null, status: null, liveApplication: null, previewApplication: null, pendingBotPermissions: null, liveCoverImage: "t", previewCoverImage: "unicodeVersion", removedBotPermissions: true };
     }
     return obj;
   }, items1);

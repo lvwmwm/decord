@@ -1,15 +1,15 @@
-// Module ID: 18950
-// Function ID: 18951
+// Module ID: 18964
+// Function ID: 18965
 // Name: useFavoritesGuildCategoryFullNotice
-// Dependencies: [5597, 5598, 1071, 504, 11001, 5602, 1114, 4077, 2]
+// Dependencies: [5597, 5598, 1071, 504, 11003, 5602, 1114, 4077, 2]
 // Exports: default
 
-// Module 18950 (useFavoritesGuildCategoryFullNotice)
+// Module 18964 (useFavoritesGuildCategoryFullNotice)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import _modDef4077 from "module_4077" /* 4077 */;
 import FavoritesUtils from "FavoritesUtils" /* 5602 */;
-import FavoritesHooks from "FavoritesHooks" /* 11001 */;
+import FavoritesHooks from "FavoritesHooks" /* 11003 */;
 import FavoriteStore from "FavoriteStore" /* 5597 */;
 import FavoritesConstants from "FavoritesConstants" /* 5598 */;
 import size from "module_2" /* 2 */;

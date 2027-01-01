@@ -1,12 +1,12 @@
-// Module ID: 17643
-// Function ID: 17644
+// Module ID: 17657
+// Function ID: 17658
 // Name: PremiumTabBadgeCopy
-// Dependencies: [1114, 9888, 2]
+// Dependencies: [1114, 9890, 2]
 // Exports: getPremiumTabBadgeCopy, hasVisiblePremiumTabBadgeCopy
 
-// Module 17643 (PremiumTabBadgeCopy)
+// Module 17657 (PremiumTabBadgeCopy)
 import intl from "intl" /* 1114 */;
-import MarketingStringFormat from "MarketingStringFormat" /* 9888 */;
+import MarketingStringFormat from "MarketingStringFormat" /* 9890 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/premium/promotions/PremiumTabBadgeCopy.tsx");
@@ -21,7 +21,7 @@ export function getPremiumTabBadgeCopy(promotionMarketingSurface) {
     const result = obj3.formatMarketingPlainString(premiumTab.badgeLabel, formatVariableValues);
     const tmp5 = require;
     if (result.ok) {
-      const tmp5Result = tmp5(9888);
+      const tmp5Result = tmp5(9890);
       const result1 = tmp5Result.formatMarketingPlainString(premiumTab.acknowledgedBadgeLabel, formatVariableValues);
       let tmp3 = null;
       if (result1.ok) {

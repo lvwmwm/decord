@@ -1,10 +1,10 @@
-// Module ID: 17237
-// Function ID: 17238
+// Module ID: 17251
+// Function ID: 17252
 // Name: UserProfileEditorV2WishlistPage
-// Dependencies: [5, 19, 17, 8041, 8987, 1392, 1071, 1073, 8979, 21, 5398, 575, 7835, 9066, 16389, 504, 8985, 16474, 9094, 8521, 7862, 5835, 16568, 2128, 8993, 5405, 1114, 6117, 5926, 5940, 14421, 8273, 13803, 16560, 14529, 8975, 2]
+// Dependencies: [5, 19, 17, 8042, 8988, 1392, 1071, 1073, 8980, 21, 5398, 575, 7835, 9067, 16403, 504, 8986, 16488, 9095, 8522, 7862, 5835, 16582, 2128, 8994, 5405, 1114, 6117, 5926, 5940, 14434, 8274, 13814, 16574, 14542, 8976, 2]
 // Exports: default
 
-// Module 17237 (UserProfileEditorV2WishlistPage)
+// Module 17251 (UserProfileEditorV2WishlistPage)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,13 +12,13 @@ import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8521 */;
-import Constants2 from "Constants" /* 8979 */;
-import WishlistRecord from "WishlistRecord" /* 8987 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9094 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8522 */;
+import Constants2 from "Constants" /* 8980 */;
+import WishlistRecord from "WishlistRecord" /* 8988 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9095 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 8041 */;
+import UserProfileStore from "UserProfileStore" /* 8042 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -61,10 +61,10 @@ function WishlistContent(userId) {
   dependencyMap = tmp;
   let tmp3 = dependencyMap;
   const analyticsLocations = editingDisabled(7835)().analyticsLocations;
-  let tmp4 = editingDisabled(9066)();
+  let tmp4 = editingDisabled(9067)();
   ({ width, ref, onLayout } = tmp4);
   let tmp6;
-  const tmp5 = editingDisabled(16389);
+  const tmp5 = editingDisabled(16403);
   const tmp2 = editingDisabled;
   if (null != width) {
     let obj = { containerWidth: width, sidePadding: 0 };
@@ -77,7 +77,7 @@ function WishlistContent(userId) {
   let items = [wishlist];
   let items1 = [userId];
   stateFromStores = obj2.useStateFromStores(items, () => UserProfileStore.getFirstWishlistId(userId), items1);
-  let obj3 = userId(8985);
+  let obj3 = userId(8986);
   wishlist = obj3.useFetchWishlist({ wishlistId: stateFromStores, userId }).wishlist;
   const items2 = [wishlist];
   const memo = react.useMemo(() => {
@@ -131,7 +131,7 @@ function WishlistContent(userId) {
       const result = trackUserProfileWishlistAction(obj2);
       const obj3 = { wishlistId: stateFromStores, analyticsLocations: tmp11, isUserProfileEditingRefresh: true };
       const obj = ActionSheetActionCreatorsDefault;
-      obj.openLazy(tmp7(2128)(16568, tmp8.paths), "EditWishlistActionSheet", obj3);
+      obj.openLazy(tmp7(2128)(16582, tmp8.paths), "EditWishlistActionSheet", obj3);
     }
   }, items4);
   const useCallback = react.useCallback;
@@ -220,16 +220,16 @@ function WishlistContent(userId) {
   obj6 = { count: memo.length };
   items6 = [closure_12(Text, obj5), ];
   const obj7 = { style: tmp.headerButtons, children: items7 };
-  const obj8 = { size: "sm", variant: "secondary", icon: closure_12(userId(14421).PlusMediumIcon, { size: "xs" }), text: intl2.string(userId(1114).t.SDUwM0), onPress: callback, disabled: editingDisabled };
+  const obj8 = { size: "sm", variant: "secondary", icon: closure_12(userId(14434).PlusMediumIcon, { size: "xs" }), text: intl2.string(userId(1114).t.SDUwM0), onPress: callback, disabled: editingDisabled };
   const Button = userId(5940).Button;
   intl2 = userId(1114).intl;
   items7 = [closure_12(Button, obj8), ];
   let tmp15Result = null;
   if (null != stateFromStores) {
     const obj9 = { size: "sm", variant: "secondary", icon: closure_12(ArrowsUpDownIcon, obj10), onPress: callback1, disabled: editingDisabled, accessibilityLabel: intl3.string(tmp8(1114).t["OEgx/4"]) };
-    let IconButton = tmp8(8273).IconButton;
+    let IconButton = tmp8(8274).IconButton;
     obj10 = { size: "sm", color: tmp2(575).colors.CONTROL_SECONDARY_TEXT_DEFAULT };
-    ArrowsUpDownIcon = tmp8(13803).ArrowsUpDownIcon;
+    ArrowsUpDownIcon = tmp8(13814).ArrowsUpDownIcon;
     intl3 = tmp8(1114).intl;
     tmp15Result = tmp15(IconButton, obj9);
   }
@@ -239,7 +239,7 @@ function WishlistContent(userId) {
   if (null == stateFromStores) {
     let tmp15Result2;
     if (0 === memo.length) {
-      tmp15Result2 = tmp15(tmp8(16560).WishlistEmptyState, {});
+      tmp15Result2 = tmp15(tmp8(16574).WishlistEmptyState, {});
     } else {
       const items9 = [tmp.items, ];
       let tmp18;

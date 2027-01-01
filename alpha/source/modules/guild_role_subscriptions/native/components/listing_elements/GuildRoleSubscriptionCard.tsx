@@ -1,16 +1,16 @@
-// Module ID: 17960
-// Function ID: 17961
+// Module ID: 17974
+// Function ID: 17975
 // Name: GuildRoleSubscriptionCard
-// Dependencies: [32, 19, 17, 21, 5398, 575, 5926, 17950, 17961, 1114, 1189, 17962, 17964, 17967, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 5926, 17964, 17975, 1114, 1189, 17976, 17978, 17981, 2]
 // Exports: Content
 
-// Module 17960 (GuildRoleSubscriptionCard)
+// Module 17974 (GuildRoleSubscriptionCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17950 */;
-import GuildRoleSubscriptionEmojiGalleryDefault from "GuildRoleSubscriptionEmojiGallery" /* 17964 */;
-import GuildRoleSubscriptionBenefitRow from "GuildRoleSubscriptionBenefitRow" /* 17967 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17964 */;
+import GuildRoleSubscriptionEmojiGalleryDefault from "GuildRoleSubscriptionEmojiGallery" /* 17978 */;
+import GuildRoleSubscriptionBenefitRow from "GuildRoleSubscriptionBenefitRow" /* 17981 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -70,11 +70,11 @@ export function Content(arg0) {
   const role = obj4.useRole(listingId, guildId);
   size = first.size;
   const obj5 = { separator: closure_6(Separator, {}), children: items1 };
-  const SeparatedList = guildId(17961).SeparatedList;
+  const SeparatedList = guildId(17975).SeparatedList;
   const obj6 = { children: items };
   const obj7 = { children: intl.string(guildId(1114).t["DJ+bGu"]) };
   intl = guildId(1114).intl;
-  items = [closure_6(SectionTitle, obj7), closure_6(guildId(1189).Spacer, { size: 8 }), closure_6(guildId(17962).GuildRoleSubscriptionMemberPreview, { guildId, role })];
+  items = [closure_6(SectionTitle, obj7), closure_6(guildId(1189).Spacer, { size: 8 }), closure_6(guildId(17976).GuildRoleSubscriptionMemberPreview, { guildId, role })];
   items1 = [closure_8(closure_7, obj6), , , ];
   let tmp6Result = null;
   if (size > 0) {

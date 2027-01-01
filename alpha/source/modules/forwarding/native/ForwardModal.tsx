@@ -1,10 +1,10 @@
-// Module ID: 9220
-// Function ID: 9221
+// Module ID: 9221
+// Function ID: 9222
 // Name: ForwardModal
-// Dependencies: [5, 32, 19, 17, 8612, 9175, 5250, 6334, 9205, 9221, 9222, 21, 5398, 575, 1503, 9223, 504, 9218, 9217, 7057, 9240, 6117, 1114, 1258, 9243, 5848, 9244, 9245, 5966, 9278, 9279, 6014, 5837, 5838, 6116, 7869, 1383, 9282, 8093, 6131, 10818, 14463, 15332, 14473, 2]
+// Dependencies: [5, 32, 19, 17, 8613, 9176, 5250, 6334, 9206, 9222, 9223, 21, 5398, 575, 1503, 9224, 504, 9219, 9218, 7057, 9242, 6117, 1114, 1258, 9245, 5848, 9246, 9247, 5966, 9280, 9281, 6014, 5837, 5838, 6116, 7869, 1383, 9284, 8094, 6131, 10820, 14476, 15346, 14486, 2]
 // Exports: default
 
-// Module 9220 (ForwardModal)
+// Module 9221 (ForwardModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
@@ -15,21 +15,21 @@ import ChannelUtils from "ChannelUtils" /* 6014 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
 import LinkIcon from "LinkIcon" /* 6131 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 8093 */;
-import ForwardModalUtils from "ForwardModalUtils" /* 9217 */;
-import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 9218 */;
-import ForwardConstants from "ForwardConstants" /* 9221 */;
-import UserRowConstants from "UserRowConstants" /* 9222 */;
-import formatResults from "formatResults" /* 9223 */;
-import ForwardDestinationUtils from "ForwardDestinationUtils" /* 9240 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 8094 */;
+import ForwardModalUtils from "ForwardModalUtils" /* 9218 */;
+import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 9219 */;
+import ForwardConstants from "ForwardConstants" /* 9222 */;
+import UserRowConstants from "UserRowConstants" /* 9223 */;
+import formatResults from "formatResults" /* 9224 */;
+import ForwardDestinationUtils from "ForwardDestinationUtils" /* 9242 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConversationStore from "ConversationStore" /* 8612 */;
-import ICYMIStore from "ICYMIStore" /* 9175 */;
+import ConversationStore from "ConversationStore" /* 8613 */;
+import ICYMIStore from "ICYMIStore" /* 9176 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MessageStore from "MessageStore" /* 6334 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 9205 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 9206 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

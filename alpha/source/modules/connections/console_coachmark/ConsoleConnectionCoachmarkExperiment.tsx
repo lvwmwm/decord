@@ -1,10 +1,10 @@
-// Module ID: 20188
-// Function ID: 20189
+// Module ID: 20194
+// Function ID: 20195
 // Name: ConsoleConnectionCoachmarkExperiment
 // Dependencies: [7642, 6077, 1071, 1456, 504, 2]
 // Exports: useIsConsoleConnectionCoachmarkEligible
 
-// Module 20188 (ConsoleConnectionCoachmarkExperiment)
+// Module 20194 (ConsoleConnectionCoachmarkExperiment)
 import get_initialized from "get initialized" /* 504 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;
 import ConsentStore from "ConsentStore" /* 6077 */;

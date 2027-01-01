@@ -1,9 +1,9 @@
-// Module ID: 20777
-// Function ID: 20778
+// Module ID: 20783
+// Function ID: 20784
 // Name: ConjureProjectRemovalManager
 // Dependencies: [7786, 572, 2]
 
-// Module 20777 (ConjureProjectRemovalManager)
+// Module 20783 (ConjureProjectRemovalManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;

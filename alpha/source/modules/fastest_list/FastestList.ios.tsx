@@ -12,8 +12,6 @@ import FastList from "FastList" /* 7609 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-let keyExtractor;
-
 function noop() {
 
 }
@@ -66,7 +64,7 @@ export default function FastestList(inActionSheet) {
     horizontal = false;
   }
   inActionSheet = inActionSheet.inActionSheet;
-  keyExtractor = inActionSheet.keyExtractor;
+  const keyExtractor = inActionSheet.keyExtractor;
   ({ listFooterAlwaysMounted, insetStart, insetEnd, itemSize, keyboardDismissMode, keyboardShouldPersistTaps, listFooterSize } = inActionSheet);
   if (listFooterAlwaysMounted === undefined) {
     listFooterAlwaysMounted = false;

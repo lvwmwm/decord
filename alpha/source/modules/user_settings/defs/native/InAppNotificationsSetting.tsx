@@ -1,19 +1,19 @@
-// Module ID: 18223
-// Function ID: 18224
+// Module ID: 18237
+// Function ID: 18238
 // Name: InAppNotificationsSetting
-// Dependencies: [8658, 1071, 5226, 11590, 1114, 3395, 1259, 12528, 16988, 18224, 2]
+// Dependencies: [8659, 1071, 5226, 11601, 1114, 3395, 1259, 12539, 17002, 18238, 2]
 
-// Module 18223 (InAppNotificationsSetting)
+// Module 18237 (InAppNotificationsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _modDef3395 from "module_3395" /* 3395 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import SettingsConstants from "SettingsConstants" /* 8658 */;
-import FocusModeUtils from "FocusModeUtils" /* 11590 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16988 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 18224 */;
-import SettingBuilders_mod from "SettingBuilders" /* 12528 */;
+import SettingsConstants from "SettingsConstants" /* 8659 */;
+import FocusModeUtils from "FocusModeUtils" /* 11601 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 17002 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 18238 */;
+import SettingBuilders_mod from "SettingBuilders" /* 12539 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

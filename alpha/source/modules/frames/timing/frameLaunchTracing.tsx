@@ -1,12 +1,12 @@
-// Module ID: 8024
-// Function ID: 8025
+// Module ID: 8025
+// Function ID: 8026
 // Name: frameLaunchTracing
-// Dependencies: [8025, 5226, 2]
+// Dependencies: [8026, 5226, 2]
 // Exports: getLaunchTraceGrant, isLaunchTracingEnabled
 
-// Module 8024 (frameLaunchTracing)
+// Module 8025 (frameLaunchTracing)
 import UserSettings from "UserSettings" /* 5226 */;
-import FrameTraceGrantStore from "FrameTraceGrantStore" /* 8025 */;
+import FrameTraceGrantStore from "FrameTraceGrantStore" /* 8026 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/timing/frameLaunchTracing.tsx");

@@ -1,10 +1,10 @@
-// Module ID: 12875
-// Function ID: 12876
+// Module ID: 12886
+// Function ID: 12887
 // Name: ChannelMembersActionSheet
-// Dependencies: [19, 17, 5250, 5311, 5305, 5262, 5330, 1071, 21, 5398, 575, 1637, 504, 1509, 6023, 12876, 9400, 1114, 7819, 7818, 7032, 5835, 8444, 12877, 10947, 8422, 12874, 11550, 8270, 7162, 9429, 5926, 2]
+// Dependencies: [19, 17, 5250, 5311, 5305, 5262, 5330, 1071, 21, 5398, 575, 1637, 504, 1509, 6023, 12887, 9402, 1114, 7819, 7818, 7032, 5835, 8445, 12888, 10949, 8423, 12885, 11561, 8271, 7162, 9431, 5926, 2]
 // Exports: default
 
-// Module 12875 (ChannelMembersActionSheet)
+// Module 12886 (ChannelMembersActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,14 +14,14 @@ import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import useChannelNameDefault from "useChannelName" /* 6023 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8444 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9400 */;
-import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9429 */;
-import SettingsIcon from "SettingsIcon" /* 10947 */;
-import GroupPlusIcon from "GroupPlusIcon" /* 11550 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12874 */;
-import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12876 */;
-import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12877 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8445 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9402 */;
+import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9431 */;
+import SettingsIcon from "SettingsIcon" /* 10949 */;
+import GroupPlusIcon from "GroupPlusIcon" /* 11561 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12885 */;
+import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12887 */;
+import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12888 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -168,13 +168,13 @@ export default function ChannelMembersActionSheet(arg0) {
                     },
             icon: closure_11(GroupPlusIcon.GroupPlusIcon, {})
           };
-          const RowButton = tmp5(8422).RowButton;
+          const RowButton = tmp5(8423).RowButton;
           intl3 = tmp5(1114).intl;
           tmp32Result2 = tmp32(RowButton, obj12);
         } else {
           const obj13 = { style: tmp.warning, children: closure_11(InlineNotice, obj14) };
           obj14 = { type: "info", message: intl2.string(intl7.t.VOuiSj), role: "none" };
-          InlineNotice = tmp5(8270).InlineNotice;
+          InlineNotice = tmp5(8271).InlineNotice;
           intl2 = tmp5(1114).intl;
           tmp32Result2 = tmp32(tmp14, obj13);
         }

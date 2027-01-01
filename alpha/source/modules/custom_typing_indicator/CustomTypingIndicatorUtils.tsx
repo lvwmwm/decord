@@ -1,10 +1,10 @@
-// Module ID: 13651
-// Function ID: 13652
+// Module ID: 13662
+// Function ID: 13663
 // Name: CustomTypingIndicatorUtils
-// Dependencies: [5929, 6284, 5349, 8899, 5250, 6263, 1392, 1071, 1395, 1405, 4501, 5344, 5348, 1414, 1114, 1083, 5335, 504, 2]
+// Dependencies: [5929, 6284, 5349, 8900, 5250, 6263, 1392, 1071, 1395, 1405, 4501, 5344, 5348, 1414, 1114, 1083, 5335, 504, 2]
 // Exports: getCustomTypingIndicatorAnimationLabel, getCustomTypingIndicatorSuggestionMessage, getCustomTypingIndicatorSuggestionPresets, getCustomTypingIndicatorSuggestionWithNameMessage, getRandomCustomTypingIndicatorAnimation, getRandomCustomTypingIndicatorSuggestion, getSurpriseMeEmojiPool, getViewableCustomTypingIndicatorConfig, pickRandomCustomTypingIndicatorEmojis, useCurrentCustomTypingIndicatorConfig, useIsPreviewingOwnTypingIndicator
 
-// Module 13651 (CustomTypingIndicatorUtils)
+// Module 13662 (CustomTypingIndicatorUtils)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
@@ -18,7 +18,7 @@ import UnicodeEmojisDefault from "UnicodeEmojis" /* 5344 */;
 import DevSettingsStore from "DevSettingsStore" /* 5929 */;
 import EmojiStore from "EmojiStore" /* 6284 */;
 import EmojiPackStore from "EmojiPackStore" /* 5349 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8900 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import SortedGuildStore from "SortedGuildStore" /* 6263 */;
 import UserStore from "UserStore" /* 1392 */;

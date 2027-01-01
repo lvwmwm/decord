@@ -1,13 +1,13 @@
-// Module ID: 8804
-// Function ID: 8805
+// Module ID: 8805
+// Function ID: 8806
 // Name: useAndroidAndLegacyIOSPremiumDiscountOffer
-// Dependencies: [6205, 1394, 8805, 8793, 563, 2]
+// Dependencies: [6205, 1394, 8806, 8794, 563, 2]
 // Exports: useAndroidAndLegacyIOSPremiumDiscountOffer
 
-// Module 8804 (useAndroidAndLegacyIOSPremiumDiscountOffer)
+// Module 8805 (useAndroidAndLegacyIOSPremiumDiscountOffer)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import ProductIds from "ProductIds" /* 8793 */;
-import useDiscountOfferDefault from "useDiscountOffer" /* 8805 */;
+import ProductIds from "ProductIds" /* 8794 */;
+import useDiscountOfferDefault from "useDiscountOffer" /* 8806 */;
 import IAPStore from "IAPStore" /* 6205 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
@@ -18,7 +18,7 @@ let hasOwnProperty;
 const result = size.fileFinishedImporting("modules/premium/hooks/useAndroidAndLegacyIOSPremiumDiscountOffer.native.tsx");
 
 export function useAndroidAndLegacyIOSPremiumDiscountOffer() {
-  const f97788 = (item) => offerIds.has(item);
+  const f97852 = (item) => offerIds.has(item);
   let obj = useStateFromStores;
   const items = [IAPStore];
   const offerIds = obj.useStateFromStoresObject(items, () => {
@@ -30,7 +30,7 @@ export function useAndroidAndLegacyIOSPremiumDiscountOffer() {
   let tmp5 = null;
   if (0 !== values.length) {
     let tmp6 = null;
-    if (values.every(f97788)) {
+    if (values.every(f97852)) {
       tmp6 = tmp4;
     }
     tmp5 = tmp6;
@@ -40,7 +40,7 @@ export function useAndroidAndLegacyIOSPremiumDiscountOffer() {
   let tmp8 = null;
   if (0 !== values2.length) {
     let tmp9 = null;
-    if (values2.every(f97788)) {
+    if (values2.every(f97852)) {
       tmp9 = tmp7;
     }
     tmp8 = tmp9;

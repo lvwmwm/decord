@@ -1,13 +1,13 @@
-// Module ID: 11366
-// Function ID: 11367
+// Module ID: 11370
+// Function ID: 11371
 // Name: useConjureContextualComposerTarget
-// Dependencies: [32, 19, 11367, 11353, 11368, 2]
+// Dependencies: [32, 19, 11371, 11357, 11372, 2]
 // Exports: default
 
-// Module 11366 (useConjureContextualComposerTarget)
-import conjureTarget from "conjureTarget" /* 11353 */;
-import useConjureProjects from "useConjureProjects" /* 11367 */;
-import conjureCreateForm from "conjureCreateForm" /* 11368 */;
+// Module 11370 (useConjureContextualComposerTarget)
+import conjureTarget from "conjureTarget" /* 11357 */;
+import useConjureProjects from "useConjureProjects" /* 11371 */;
+import conjureCreateForm from "conjureCreateForm" /* 11372 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -71,7 +71,7 @@ export default function useConjureContextualComposerTarget(surface, ConjureProje
       return { target: tmp11, guilds: conjureEligibleGuilds, canChangeTarget: conjureEligibleGuilds.length > 0, effectiveGuildId: tmp12, setTarget: callback };
     }
     if ("overlay" === surface.surface) {
-      guildId = tmp2(11353).CONJURE_TARGET_USER;
+      guildId = tmp2(11357).CONJURE_TARGET_USER;
     } else {
       guildId = null;
     }

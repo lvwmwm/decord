@@ -1,10 +1,10 @@
-// Module ID: 16510
-// Function ID: 16511
+// Module ID: 16524
+// Function ID: 16525
 // Name: AvailableWidgetFooter
-// Dependencies: [5, 19, 17, 5399, 5329, 5311, 7888, 21, 5398, 575, 504, 8645, 11356, 9925, 5490, 11357, 2128, 5926, 1114, 4499, 5978, 5599, 6122, 1419, 9204, 5835, 5940, 9766, 2]
+// Dependencies: [5, 19, 17, 5399, 5329, 5311, 7888, 21, 5398, 575, 504, 8646, 11360, 9927, 5490, 11361, 2128, 5926, 1114, 4499, 5978, 5599, 6122, 1419, 9205, 5835, 5940, 9768, 2]
 // Exports: ServerWidgetAttribution, default
 
-// Module 16510 (AvailableWidgetFooter)
+// Module 16524 (AvailableWidgetFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -15,8 +15,8 @@ import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import Constants from "Constants" /* 7888 */;
-import transitionToGuild from "transitionToGuild" /* 9204 */;
-import PlusSmallIcon from "PlusSmallIcon" /* 9766 */;
+import transitionToGuild from "transitionToGuild" /* 9205 */;
+import PlusSmallIcon from "PlusSmallIcon" /* 9768 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -116,17 +116,17 @@ function CreatorLine(creator) {
     tmp5 = colorString;
   }
   const tmp4Result = tmp4(tmp5);
-  let tmpResult = tmp(8645);
+  let tmpResult = tmp(8646);
   let colorStrings;
   const useProcessColorStringsArray = tmpResult.useProcessColorStringsArray;
   if (member != null) {
     colorStrings = member.colorStrings;
   }
   const processColorStringsArray = useProcessColorStringsArray(colorStrings);
-  const tmpResult4 = tmp(8645);
+  const tmpResult4 = tmp(8646);
   const isRoleStyleAndRoleColorsEligibleForERC = tmpResult4.useIsRoleStyleAndRoleColorsEligibleForERC(guildId, creator.id, stateFromStores, processColorStringsArray);
-  const tmp12 = guildId(11356)(null, "AvailableWidgetFooter");
-  const tmpResult5 = tmp(9925);
+  const tmp12 = guildId(11360)(null, "AvailableWidgetFooter");
+  const tmpResult5 = tmp(9927);
   dependencyMap = tmpResult5.useIsConjureMobileEnabled(tmp12, "AvailableWidgetFooter");
   const Text = tmp(5926).Text;
   const intl = tmp(1114).intl;

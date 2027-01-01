@@ -1,21 +1,21 @@
-// Module ID: 17268
-// Function ID: 17269
+// Module ID: 17282
+// Function ID: 17283
 // Name: useTryItOutProfileTheme
-// Dependencies: [8899, 8998, 504, 9072, 9079, 8881, 575, 2]
+// Dependencies: [8900, 8999, 504, 9073, 9080, 8882, 575, 2]
 // Exports: default
 
-// Module 17268 (useTryItOutProfileTheme)
+// Module 17282 (useTryItOutProfileTheme)
 import get_initialized from "get initialized" /* 504 */;
-import useDisplayProfileDefault from "useDisplayProfile" /* 8998 */;
-import useProfileThemeDefault from "useProfileTheme" /* 9072 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 9079 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
+import useDisplayProfileDefault from "useDisplayProfile" /* 8999 */;
+import useProfileThemeDefault from "useProfileTheme" /* 9073 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 9080 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8900 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
 let tmp4;
 const nativeDefault = tmp(575);
-const useAvatarColor = tmp4(8881);
+const useAvatarColor = tmp4(8882);
 const result = size.fileFinishedImporting("modules/user_profile/hooks/native/useTryItOutProfileTheme.tsx");
 
 export default function useTryItOutProfileTheme(id) {

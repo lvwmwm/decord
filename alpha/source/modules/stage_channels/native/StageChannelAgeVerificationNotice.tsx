@@ -1,10 +1,10 @@
-// Module ID: 8206
-// Function ID: 8207
+// Module ID: 8207
+// Function ID: 8208
 // Name: StageChannelAgeVerificationNotice
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 6053, 1114, 5926, 6110, 2198, 8207, 6063, 6139, 8271, 8270, 6249, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 6053, 1114, 5926, 6110, 2198, 8208, 6063, 6139, 8272, 8271, 6249, 2]
 // Exports: default
 
-// Module 8206 (StageChannelAgeVerificationNotice)
+// Module 8207 (StageChannelAgeVerificationNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -90,7 +90,7 @@ function StageChannelAgeVerificationNoticeWrapper(onConfirmPress) {
     if (isVerifiedTeen) {
       WarningIcon = tmp2(6139).CircleInformationIcon;
     } else {
-      WarningIcon = tmp2(8271).WarningIcon;
+      WarningIcon = tmp2(8272).WarningIcon;
     }
     const obj5 = { size: "refresh_sm", color: nativeDefault.colors.TEXT_DEFAULT, style: tmp.icon };
     items = [closure_5(WarningIcon, obj5), ];
@@ -99,7 +99,7 @@ function StageChannelAgeVerificationNoticeWrapper(onConfirmPress) {
     tmp6Result = tmp8(tmp9, obj4);
   } else {
     let str = "warning";
-    const InlineNotice = tmp2(8270).InlineNotice;
+    const InlineNotice = tmp2(8271).InlineNotice;
     const tmp6 = closure_5;
     if (isVerifiedTeen) {
       str = "info";

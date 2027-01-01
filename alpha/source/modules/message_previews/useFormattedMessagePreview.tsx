@@ -1,17 +1,17 @@
-// Module ID: 11593
-// Function ID: 11594
+// Module ID: 11604
+// Function ID: 11605
 // Name: useFormattedMessagePreview
-// Dependencies: [502, 5340, 1392, 1071, 1087, 504, 8666, 6712, 1114, 6019, 6794, 12, 8671, 8815, 2]
+// Dependencies: [502, 5340, 1392, 1071, 1087, 504, 8667, 6712, 1114, 6019, 6794, 12, 8672, 8816, 2]
 // Exports: isMessageContentPreviewable, useFormattedMessagePreview
 
-// Module 11593 (useFormattedMessagePreview)
+// Module 11604 (useFormattedMessagePreview)
 import Constants from "Constants" /* 1071 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
 import intl31 from "intl" /* 1114 */;
 import useMessageAuthorDefault from "useMessageAuthor" /* 6712 */;
 import isForwardMessageDefault from "isForwardMessage" /* 6794 */;
-import useIsCallActiveDefault from "useIsCallActive" /* 8666 */;
-import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8671 */;
+import useIsCallActiveDefault from "useIsCallActive" /* 8667 */;
+import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8672 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -421,7 +421,7 @@ function formatMessagePreview(type, isBlocked) {
                         } else if (type.type === tmp4(1087).MessageTypes.VOICE_SESSION) {
                           const obj57 = { type: "text", text: tmp4Result.getVoiceSessionMessageContent(type) };
                           tmp21 = obj57;
-                          tmp4Result = tmp4(8815);
+                          tmp4Result = tmp4(8816);
                         }
                       }
                     }

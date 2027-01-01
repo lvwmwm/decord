@@ -1,12 +1,12 @@
-// Module ID: 10992
-// Function ID: 10993
+// Module ID: 10994
+// Function ID: 10995
 // Name: InviteRolesDisplay
-// Dependencies: [19, 17, 5305, 21, 5398, 504, 5926, 1114, 10993, 2]
+// Dependencies: [19, 17, 5305, 21, 5398, 504, 5926, 1114, 10995, 2]
 // Exports: default
 
-// Module 10992 (InviteRolesDisplay)
+// Module 10994 (InviteRolesDisplay)
 import react_native from "react-native" /* 17 */;
-import RolePillDefault from "RolePill" /* 10993 */;
+import RolePillDefault from "RolePill" /* 10995 */;
 import react from "react" /* 19 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import Fragment from "Fragment" /* 21 */;

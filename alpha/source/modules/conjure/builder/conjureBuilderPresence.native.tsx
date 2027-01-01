@@ -1,10 +1,10 @@
-// Module ID: 19614
-// Function ID: 19615
+// Module ID: 19627
+// Function ID: 19628
 // Name: conjureBuilderPresence
 // Dependencies: [2127, 1071, 5544, 2]
 // Exports: getConjureBuilderPresence, subscribeConjureBuilderPresence
 
-// Module 19614 (conjureBuilderPresence)
+// Module 19627 (conjureBuilderPresence)
 import Constants from "Constants" /* 1071 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import AppStateStore from "AppStateStore" /* 2127 */;

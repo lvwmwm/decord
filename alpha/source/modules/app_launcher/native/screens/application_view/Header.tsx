@@ -1,22 +1,22 @@
-// Module ID: 13779
-// Function ID: 13780
+// Module ID: 13790
+// Function ID: 13791
 // Name: Header
-// Dependencies: [19, 17, 1392, 11226, 1508, 1071, 21, 575, 5398, 1662, 504, 13696, 5917, 8881, 13701, 11225, 2160, 5581, 13780, 5926, 1189, 8273, 6132, 1259, 7869, 13781, 6116, 1114, 13782, 2]
+// Dependencies: [19, 17, 1392, 11228, 1508, 1071, 21, 575, 5398, 1662, 504, 13707, 5917, 8882, 13712, 11227, 2160, 5581, 13791, 5926, 1189, 8274, 6132, 1259, 7869, 13792, 6116, 1114, 13793, 2]
 // Exports: default
 
-// Module 13779 (Header)
+// Module 13790 (Header)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
-import useAvatarColorDefault from "useAvatarColor" /* 8881 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 11225 */;
-import getApplicationInstallURL2 from "getApplicationInstallURL" /* 13781 */;
+import useAvatarColorDefault from "useAvatarColor" /* 8882 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 11227 */;
+import getApplicationInstallURL2 from "getApplicationInstallURL" /* 13792 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import AppLauncherStore from "AppLauncherStore" /* 11226 */;
+import AppLauncherStore from "AppLauncherStore" /* 11228 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1508 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -35,9 +35,9 @@ let size;
 let tmp5;
 const _modDef1662 = tmp5(1662);
 const AssetRegistryDefault = tmp5(6132);
-const EntityBorderAppIconDefault = tmp5(13701);
-const AppLauncherBackButtonDefault = tmp5(13780);
-const AppDetailsOverflowMenuDefault = tmp5(13782);
+const EntityBorderAppIconDefault = tmp5(13712);
+const AppLauncherBackButtonDefault = tmp5(13791);
+const AppDetailsOverflowMenuDefault = tmp5(13793);
 let View = react_native.View;
 ({ DEFAULT_CONTENT_PADDING, SCREEN_BACKGROUND_COLOR } = AppLauncherNativeConstants);
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -103,7 +103,7 @@ export default function Header(application) {
   const tmp3 = closure_11();
   let appLauncherIconSource = null;
   if (null != application) {
-    const tmpResult = application(13696);
+    const tmpResult = application(13707);
     appLauncherIconSource = tmpResult.getAppLauncherIconSource(application);
   }
   const tmpResult9 = application(5917);
@@ -239,7 +239,7 @@ export default function Header(application) {
   let str2 = "";
   const animatedStyle4 = useAnimatedStyle4(HeaderTsx4);
   if (null != application) {
-    const tmpResult14 = application(11225);
+    const tmpResult14 = application(11227);
     str2 = tmpResult14.getSectionName(application);
   }
   let result = null != application && "flags" in application;
@@ -271,7 +271,7 @@ export default function Header(application) {
   const tmp43 = id;
   if (null != application) {
     tmp42Result = null;
-    const tmpResult16 = application(11225);
+    const tmpResult16 = application(11227);
     if (tmpResult16.isRealApplication(application)) {
       const obj10 = { style: tmp3.actionsWrapper, children: items15 };
       const obj11 = {
@@ -308,7 +308,7 @@ export default function Header(application) {
         accessibilityLabel: intl.string(application(1114).t.XWDihq),
         maxFontSizeMultiplier: 1.5
       };
-      const IconButton = tmp(8273).IconButton;
+      const IconButton = tmp(8274).IconButton;
       intl = tmp(1114).intl;
       items15 = [tmp13(IconButton, obj11), ];
       const obj12 = { application, onAddAppMenuClick };

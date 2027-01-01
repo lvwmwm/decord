@@ -1,17 +1,17 @@
-// Module ID: 18979
-// Function ID: 18980
+// Module ID: 18993
+// Function ID: 18994
 // Name: useFavoritesGuildResetAction
-// Dependencies: [19, 5768, 1071, 5226, 5602, 1100, 11000, 1114, 4077, 2]
+// Dependencies: [19, 5768, 1071, 5226, 5602, 1100, 11002, 1114, 4077, 2]
 // Exports: default
 
-// Module 18979 (useFavoritesGuildResetAction)
+// Module 18993 (useFavoritesGuildResetAction)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1100 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef4077 from "module_4077" /* 4077 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import FavoritesUtils from "FavoritesUtils" /* 5602 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 11000 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 11002 */;
 import react from "react" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import size from "module_2" /* 2 */;

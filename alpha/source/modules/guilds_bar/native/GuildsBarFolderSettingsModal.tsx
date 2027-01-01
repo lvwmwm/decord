@@ -1,21 +1,21 @@
-// Module ID: 19196
-// Function ID: 19197
+// Module ID: 19210
+// Function ID: 19211
 // Name: GuildsBarFolderSettingsModal
-// Dependencies: [32, 19, 17, 6263, 19197, 21, 5398, 5794, 7519, 5835, 19198, 2128, 575, 5925, 7136, 1114, 7114, 7023, 1089, 13179, 7051, 504, 19195, 7535, 2]
+// Dependencies: [32, 19, 17, 6263, 19211, 21, 5398, 5794, 7519, 5835, 19212, 2128, 575, 5925, 7136, 1114, 7114, 7023, 1089, 13190, 7051, 504, 19209, 7535, 2]
 // Exports: default
 
-// Module 19196 (GuildsBarFolderSettingsModal)
+// Module 19210 (GuildsBarFolderSettingsModal)
 import intl5 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import UserSettingsActionCreators from "UserSettingsActionCreators" /* 5794 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
-import GuildsBarFolderSettingsModalActionCreators from "GuildsBarFolderSettingsModalActionCreators" /* 19195 */;
+import GuildsBarFolderSettingsModalActionCreators from "GuildsBarFolderSettingsModalActionCreators" /* 19209 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import SortedGuildStore from "SortedGuildStore" /* 6263 */;
-import GuildsBarConstants from "guilds_bar/GuildsBarConstants" /* 19197 */;
+import GuildsBarConstants from "guilds_bar/GuildsBarConstants" /* 19211 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -57,7 +57,7 @@ function GuildFolderSettingsScene(color) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     let tmp4 = color;
     ActionSheetActionCreatorsDefault;
-    const tmp3 = asyncRequire(19198, dependencyMap.paths);
+    const tmp3 = asyncRequire(19212, dependencyMap.paths);
     if (color == null) {
       tmp4 = metroImportAll;
     }
@@ -85,7 +85,7 @@ function GuildFolderSettingsScene(color) {
     int2hexResult = intl4.string(tmp8(1114).t.bBvAEH);
   }
   let tmp11 = color;
-  tmp2Result = tmp2(13179);
+  tmp2Result = tmp2(13190);
   if (color == null) {
     tmp11 = closure_8;
   }

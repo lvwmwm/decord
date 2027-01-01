@@ -1,24 +1,24 @@
-// Module ID: 17361
-// Function ID: 17362
+// Module ID: 17375
+// Function ID: 17376
 // Name: AccountAgeGroupSetting
-// Dependencies: [17, 8658, 1071, 21, 5398, 575, 17362, 17363, 17370, 5234, 7023, 12528, 1114, 17371, 17330, 17372, 2]
+// Dependencies: [17, 8659, 1071, 21, 5398, 575, 17376, 17377, 17384, 5234, 7023, 12539, 1114, 17385, 17344, 17386, 2]
 
-// Module 17361 (AccountAgeGroupSetting)
+// Module 17375 (AccountAgeGroupSetting)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import TableRow from "TableRow" /* 7023 */;
-import SettingsConstants from "SettingsConstants" /* 8658 */;
-import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 17330 */;
-import useAgeGroupPresentation from "useAgeGroupPresentation" /* 17362 */;
-import AgeNoticeLazy from "AgeNoticeLazy" /* 17363 */;
-import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 17370 */;
+import SettingsConstants from "SettingsConstants" /* 8659 */;
+import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 17344 */;
+import useAgeGroupPresentation from "useAgeGroupPresentation" /* 17376 */;
+import AgeNoticeLazy from "AgeNoticeLazy" /* 17377 */;
+import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 17384 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
-import SettingBuilders from "SettingBuilders" /* 12528 */;
-import DismissibleBadgeUtils from "DismissibleBadgeUtils" /* 17371 */;
+import SettingBuilders from "SettingBuilders" /* 12539 */;
+import DismissibleBadgeUtils from "DismissibleBadgeUtils" /* 17385 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

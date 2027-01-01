@@ -1,10 +1,10 @@
-// Module ID: 18549
-// Function ID: 18550
+// Module ID: 18563
+// Function ID: 18564
 // Name: UserSettingsDesignSystemTextInput
-// Dependencies: [32, 19, 17, 21, 5398, 575, 7025, 5925, 7136, 6981, 16145, 7819, 7818, 7510, 7621, 5926, 6971, 7137, 7587, 8273, 10947, 7143, 5940, 5835, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 7025, 5925, 7136, 6981, 16159, 7819, 7818, 7510, 7621, 5926, 6971, 7137, 7587, 8274, 10949, 7143, 5940, 5835, 2]
 // Exports: default
 
-// Module 18549 (UserSettingsDesignSystemTextInput)
+// Module 18563 (UserSettingsDesignSystemTextInput)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
@@ -20,9 +20,9 @@ import SearchBar from "SearchBar" /* 7587 */;
 import TextArea from "TextArea" /* 7621 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7818 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7819 */;
-import IconButton2 from "IconButton" /* 8273 */;
-import SettingsIcon from "SettingsIcon" /* 10947 */;
-import GhostInput2 from "GhostInput" /* 16145 */;
+import IconButton2 from "IconButton" /* 8274 */;
+import SettingsIcon from "SettingsIcon" /* 10949 */;
+import GhostInput2 from "GhostInput" /* 16159 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -37,7 +37,7 @@ let metroRequire;
 let obj2;
 let tmp6;
 const AtIcon = tmp6(6981);
-const f118889 = () => {
+const f119008 = () => {
   let tmp = closure_0((arg0) => {
     let tmp = closure_1_8[(closure_1_8.indexOf(closure_1_8, arg0) + 1) % closure_1_8.length];
     if (tmp == null) {
@@ -203,7 +203,7 @@ function CountryCodeExample(label) {
   label = label.label;
   const tmp = _slicedToArray(react.useState("US +1"), 2);
   _require = tmp[1];
-  const items = [tmp[0], react.useCallback(f118889, [])];
+  const items = [tmp[0], react.useCallback(f119008, [])];
   const tmp2 = _slicedToArray(items, 2);
   const first = tmp2[0];
   const obj = { label, description: "Tap the country code to cycle through a few examples.", placeholder: "Phone number", keyboardType: "phone-pad", leadingText: first, leadingPressableProps: obj2 };
@@ -221,7 +221,7 @@ function PhoneOrEmailExample() {
   let tmp7;
   let tmp = _slicedToArray(react.useState("US +1"), 2);
   _require = tmp[1];
-  const items = [tmp[0], react.useCallback(f118889, [])];
+  const items = [tmp[0], react.useCallback(f119008, [])];
   [first, tmp4] = items;
   [tmp6, tmp7] = react.useState("");
   _slicedToArray(react.useState(""), 2);

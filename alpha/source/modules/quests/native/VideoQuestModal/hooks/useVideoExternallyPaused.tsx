@@ -1,16 +1,16 @@
-// Module ID: 17851
-// Function ID: 17852
+// Module ID: 17865
+// Function ID: 17866
 // Name: useVideoExternallyPaused
-// Dependencies: [5836, 10251, 5543, 10101, 504, 5848, 1383, 2]
+// Dependencies: [5836, 10253, 5543, 10103, 504, 5848, 1383, 2]
 // Exports: useVideoExternallyPaused
 
-// Module 17851 (useVideoExternallyPaused)
+// Module 17865 (useVideoExternallyPaused)
 import get_initialized from "get initialized" /* 504 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import useAlertStore from "useAlertStore" /* 5848 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 10101 */;
-import ContextMenuState from "ContextMenuState" /* 10251 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 10103 */;
+import ContextMenuState from "ContextMenuState" /* 10253 */;
 import ActionSheetStore from "ActionSheetStore" /* 5836 */;
 import size from "module_2" /* 2 */;
 

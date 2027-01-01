@@ -1,10 +1,10 @@
-// Module ID: 8048
-// Function ID: 8049
+// Module ID: 8049
+// Function ID: 8050
 // Name: parseUserProfileCollectibles
 // Dependencies: [2121, 2]
 // Exports: default
 
-// Module 8048 (parseUserProfileCollectibles)
+// Module 8049 (parseUserProfileCollectibles)
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import size from "module_2" /* 2 */;
 

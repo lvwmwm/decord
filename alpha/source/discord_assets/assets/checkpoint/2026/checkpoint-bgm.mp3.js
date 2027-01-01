@@ -1,8 +1,8 @@
-// Module ID: 13354
-// Function ID: 13355
+// Module ID: 13365
+// Function ID: 13366
 // Dependencies: [2]
 
-// Module 13354
+// Module 13365
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/checkpoint-bgm.mp3.js");

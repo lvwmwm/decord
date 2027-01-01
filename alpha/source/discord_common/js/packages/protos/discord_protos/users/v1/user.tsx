@@ -1193,7 +1193,7 @@ class TypingIndicatorEmoji$Type extends MessageType8 {
     return tmp2;
   }
   create(partialSettings) {
-    obj = { emoji: { oneofKind: "DARK" }, animated: false };
+    obj = { emoji: { oneofKind: "diversity" }, animated: false };
     const _Object = Object;
     obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, obj2);
@@ -2074,7 +2074,7 @@ class Badge$Type extends MessageType16 {
     return tmp2;
   }
   create(partialSettings) {
-    obj = { badge: { oneofKind: "DARK" } };
+    obj = { badge: { oneofKind: "diversity" } };
     const _Object = Object;
     obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, obj2);
@@ -3282,7 +3282,7 @@ const items19 = [
   { no: 6, name: "updated_at", kind: "message", T: T38 }
 ];
 let tmp28 = new "binaryReadMap24"("discord_protos.users.v1.LinkedUser", items19, tmp6, tmp5, "create", "internalBinaryRead", tmp4, "internalBinaryWrite", tmp3, undefined, require, dependencyMap, DayOfWeek, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15);
-const keyExtractor = tmp28;
+const authStore6 = tmp28;
 const MessageType22 = _mod1199.MessageType;
 class RateLimitData$Type extends MessageType22 {
   constructor() {
@@ -3371,7 +3371,7 @@ const items20 = [];
 const obj34 = { no: 1, name: "limit_expiry", kind: "message", T: T39 };
 items20[0] = obj34;
 let tmp29 = new "binaryReadMap24"("discord_protos.users.v1.RateLimitData", items20, tmp6, tmp5, "create", "internalBinaryRead", tmp4, "internalBinaryWrite", tmp3, undefined, require, dependencyMap, DayOfWeek, obj2, obj3, obj4, obj5, obj6, obj7, obj8, obj9, obj10, obj11, obj12, obj13, obj14, obj15);
-let closure_36 = tmp29;
+const recentHistory = tmp29;
 const MessageType23 = _mod1199.MessageType;
 class FeatureLimits$Type extends MessageType23 {
   constructor() {
@@ -4095,7 +4095,7 @@ class PerkConfig$Type extends MessageType30 {
     return tmp2;
   }
   create(partialSettings) {
-    obj = { source: [], kind: { oneofKind: "DARK" } };
+    obj = { source: [], kind: { oneofKind: "diversity" } };
     const _Object = Object;
     obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, obj2);

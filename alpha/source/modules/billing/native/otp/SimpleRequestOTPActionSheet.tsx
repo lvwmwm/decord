@@ -1,19 +1,19 @@
-// Module ID: 18450
-// Function ID: 18451
+// Module ID: 18464
+// Function ID: 18465
 // Name: SimpleRequestOTPActionSheet
-// Dependencies: [5, 32, 19, 17, 1392, 6795, 1071, 1394, 21, 3, 1637, 10679, 504, 12505, 8521, 2117, 10330, 14510, 5835, 5834, 8534, 5925, 5926, 7025, 5940, 10777, 1273, 10491, 7819, 10770, 2]
+// Dependencies: [5, 32, 19, 17, 1392, 6795, 1071, 1394, 21, 3, 1637, 10681, 504, 12516, 8522, 2117, 10332, 14523, 5835, 5834, 8535, 5925, 5926, 7025, 5940, 10779, 1273, 10493, 7819, 10772, 2]
 // Exports: default
 
-// Module 18450 (SimpleRequestOTPActionSheet)
+// Module 18464 (SimpleRequestOTPActionSheet)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2117 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8521 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8534 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10491 */;
-import NativePaymentContext from "NativePaymentContext" /* 10770 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8522 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8535 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10493 */;
+import NativePaymentContext from "NativePaymentContext" /* 10772 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -42,7 +42,7 @@ function GiftPurchaseSKUView(selectedSkuId) {
   let obj7;
   let tmp16;
   let tmp17;
-  const f118553 = () => {
+  const f118672 = () => {
     let items;
     if (null == c5) {
       items = ["Loading...", "Loading..."];
@@ -125,12 +125,12 @@ function GiftPurchaseSKUView(selectedSkuId) {
   [first, dependencyMap] = react.useState(false);
   const currentUser = memo1.getCurrentUser();
   _slicedToArray = react.useRef({});
-  let obj2 = selectedSkuId(10679);
+  let obj2 = selectedSkuId(10681);
   const giftStyle = obj2.useNativeGiftContext().giftStyle;
   let obj3 = selectedSkuId(504);
   let items = [closure_8];
   const stateFromStores = obj3.useStateFromStores(items, () => SKUStore.get(selectedSkuId));
-  let obj4 = selectedSkuId(12505);
+  let obj4 = selectedSkuId(12516);
   const fetchCollectiblesProduct = obj4.useFetchCollectiblesProduct(selectedSkuId);
   const product = fetchCollectiblesProduct.product;
   react = product;
@@ -280,10 +280,10 @@ function GiftPurchaseSKUView(selectedSkuId) {
     giftParams: obj7
   };
   obj7 = { isGift: true, options: { recipient_id: giftRecipientId, custom_message: giftMessage, gift_style: giftStyle } };
-  closure_8 = tmp(14510)(obj6);
+  closure_8 = tmp(14523)(obj6);
   const items5 = [product];
-  [tmp16, tmp17] = tmp3(obj.useMemo(f118553, items5), 2);
-  tmp3(obj.useMemo(f118553, items5), 2);
+  [tmp16, tmp17] = tmp3(obj.useMemo(f118672, items5), 2);
+  tmp3(obj.useMemo(f118672, items5), 2);
   if (!isFetching) {
     isFetching = first;
   }
@@ -328,7 +328,7 @@ function GiftPurchaseSKUView(selectedSkuId) {
   const Card2 = tmp7(7025).Card;
   const obj12 = { variant: "body-md/medium", color: "text-overlay-light", children: items8 };
   items8 = ["Select style: ", giftStyle];
-  items9 = [tmp18(tmp7(5926).Text, obj12), tmp21(tmp(10777), {})];
+  items9 = [tmp18(tmp7(5926).Text, obj12), tmp21(tmp(10779), {})];
   items7[2] = closure_11(Card2, obj11);
   return closure_11(Stack, obj8);
 }
@@ -362,7 +362,7 @@ function SimpleRequestOTPActionSheet(giftMessage) {
           children: closure_12(GiftPurchaseSKUView, obj3)
         };
         obj3 = { selectedSkuId, giftRecipientId, giftMessage };
-        const NativeGiftContextProvider = tmp(10679).NativeGiftContextProvider;
+        const NativeGiftContextProvider = tmp(10681).NativeGiftContextProvider;
         tmp6Result = closure_12(NativeGiftContextProvider, obj2);
         tmp8 = closure_12;
       }

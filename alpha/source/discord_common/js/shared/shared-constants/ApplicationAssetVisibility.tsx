@@ -1,9 +1,9 @@
-// Module ID: 19865
-// Function ID: 19866
+// Module ID: 19874
+// Function ID: 19875
 // Name: ApplicationAssetVisibility
 // Dependencies: [2]
 
-// Module 19865 (ApplicationAssetVisibility)
+// Module 19874 (ApplicationAssetVisibility)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationAssetVisibility.tsx");

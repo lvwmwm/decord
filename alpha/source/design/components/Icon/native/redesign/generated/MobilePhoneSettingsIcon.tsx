@@ -1,14 +1,14 @@
-// Module ID: 18304
-// Function ID: 18305
+// Module ID: 18318
+// Function ID: 18319
 // Name: MobilePhoneSettingsIcon
-// Dependencies: [19, 21, 575, 6121, 18305, 2]
+// Dependencies: [19, 21, 575, 6121, 18319, 2]
 // Exports: MobilePhoneSettingsIcon
 
-// Module 18304 (MobilePhoneSettingsIcon)
+// Module 18318 (MobilePhoneSettingsIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 18305 */;
+import AssetRegistry from "AssetRegistry" /* 18319 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

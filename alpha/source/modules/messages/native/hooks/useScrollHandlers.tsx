@@ -1,19 +1,19 @@
-// Module ID: 12592
-// Function ID: 12593
+// Module ID: 12603
+// Function ID: 12604
 // Name: useScrollHandlers
-// Dependencies: [19, 10139, 3, 5909, 12562, 1266, 12143, 10032, 12145, 6275, 2]
+// Dependencies: [19, 10141, 3, 5909, 12573, 1266, 12154, 10034, 12156, 6275, 2]
 // Exports: default
 
-// Module 12592 (useScrollHandlers)
+// Module 12603 (useScrollHandlers)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 1266 */;
 import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5909 */;
-import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 10032 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 12143 */;
-import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 12145 */;
-import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 12562 */;
+import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 10034 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 12154 */;
+import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 12156 */;
+import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 12573 */;
 import react from "react" /* 19 */;
-import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10139 */;
+import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10141 */;
 import size from "module_2" /* 2 */;
 
 let hasMoreAfter, importDefault;

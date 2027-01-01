@@ -1,18 +1,18 @@
-// Module ID: 15704
-// Function ID: 15705
+// Module ID: 15718
+// Function ID: 15719
 // Name: ApplicationDetails
-// Dependencies: [19, 17, 21, 5398, 575, 8077, 9420, 15705, 11, 6042, 6131, 1114, 6986, 8079, 13219, 6144, 6043, 12819, 11383, 5926, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 8078, 9422, 15719, 11, 6042, 6131, 1114, 6986, 8080, 13230, 6144, 6043, 12830, 11387, 5926, 2]
 // Exports: default
 
-// Module 15704 (ApplicationDetails)
+// Module 15718 (ApplicationDetails)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import scopes from "scopes" /* 6042 */;
-import disclosures from "disclosures" /* 8077 */;
-import GlobeEarthIcon from "GlobeEarthIcon" /* 9420 */;
-import EmbedIcon from "EmbedIcon" /* 15705 */;
+import disclosures from "disclosures" /* 8078 */;
+import GlobeEarthIcon from "GlobeEarthIcon" /* 9422 */;
+import EmbedIcon from "EmbedIcon" /* 15719 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -27,10 +27,10 @@ const OAuth2Scopes = tmp4(6043);
 const LinkIcon = tmp4(6131);
 const ClockIcon = tmp4(6144);
 const LockIcon = tmp4(6986);
-const Utils = tmp4(8079);
-const ShieldIcon = tmp4(11383);
-const RobotIcon = tmp4(12819);
-const HammerIcon = tmp4(13219);
+const Utils = tmp4(8080);
+const ShieldIcon = tmp4(11387);
+const RobotIcon = tmp4(12830);
+const HammerIcon = tmp4(13230);
 function ApplicationDetailsEntry(iconComponent) {
   let items;
   iconComponent = iconComponent.iconComponent;

@@ -1,13 +1,13 @@
-// Module ID: 13162
-// Function ID: 13163
+// Module ID: 13173
+// Function ID: 13174
 // Name: ForumPostMessageContent
-// Dependencies: [19, 21, 5398, 13163, 5926, 2]
+// Dependencies: [19, 21, 5398, 13174, 5926, 2]
 // Exports: default
 
-// Module 13162 (ForumPostMessageContent)
+// Module 13173 (ForumPostMessageContent)
 import Fragment from "Fragment" /* 21 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import useNativeForumPostContentDefault from "useNativeForumPostContent" /* 13163 */;
+import useNativeForumPostContentDefault from "useNativeForumPostContent" /* 13174 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

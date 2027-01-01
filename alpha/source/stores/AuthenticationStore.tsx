@@ -1,7 +1,7 @@
 // Module ID: 502
 // Function ID: 503
 // Name: AuthenticationStore
-// Dependencies: [5, 503, 1070, 1071, 1096, 1097, 3, 1098, 510, 1099, 1100, 1259, 16760, 572, 16761, 12557, 2128, 7495, 6080, 1257, 1245, 14023, 504, 16762, 9968, 2126, 2]
+// Dependencies: [5, 503, 1070, 1071, 1096, 1097, 3, 1098, 510, 1099, 1100, 1259, 16774, 572, 16775, 12568, 2128, 7495, 6080, 1257, 1245, 14034, 504, 16776, 9970, 2126, 2]
 
 // Module 502 (AuthenticationStore)
 import LoggerDefault from "Logger" /* 3 */;
@@ -17,8 +17,8 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import Server from "Server" /* 2126 */;
 import APIErrorDefault from "APIError" /* 6080 */;
 import getAuthenticationErrorsFromAPIError from "getAuthenticationErrorsFromAPIError" /* 7495 */;
-import AuthenticationUtils from "AuthenticationUtils" /* 9968 */;
-import isStaffFromRawUserDefault from "isStaffFromRawUser" /* 14023 */;
+import AuthenticationUtils from "AuthenticationUtils" /* 9970 */;
+import isStaffFromRawUserDefault from "isStaffFromRawUser" /* 14034 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import BrowserHandoffStore from "BrowserHandoffStore" /* 503 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
@@ -37,7 +37,7 @@ let c9;
 let closure_12;
 let map1;
 let unpackModuleId;
-const f83319 = () => {
+const f83382 = () => {
   obj = require("router_utils");
   obj.transitionTo(constants.REGISTER);
 };
@@ -792,7 +792,7 @@ obj = {
         c28 = true;
         handleLogout();
         const obj4 = Dispatcher;
-        obj4.wait(f83319);
+        obj4.wait(f83382);
       } else {
         const obj3 = { user_id: Storage2.get(user_id_cache) };
         const track = AnalyticsUtilsDefault.track;
@@ -1187,7 +1187,7 @@ obj = {
     c28 = true;
     handleLogout();
     obj = Dispatcher;
-    obj.wait(f83319);
+    obj.wait(f83382);
   },
   CLOSE_SUSPENDED_USER: function handleSuspendedUserClosed() {
     c36 = null;

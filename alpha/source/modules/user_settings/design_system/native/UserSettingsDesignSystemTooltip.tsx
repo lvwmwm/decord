@@ -1,10 +1,10 @@
-// Module ID: 18551
-// Function ID: 18552
+// Module ID: 18565
+// Function ID: 18566
 // Name: UserSettingsDesignSystemTooltip
-// Dependencies: [32, 19, 17, 21, 5398, 9172, 8946, 5940, 7880, 7112, 7115, 5926, 7791, 7827, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 9173, 8947, 5940, 7880, 7112, 7115, 5926, 7791, 7827, 2]
 // Exports: default, useCanRotate
 
-// Module 18551 (UserSettingsDesignSystemTooltip)
+// Module 18565 (UserSettingsDesignSystemTooltip)
 import react_native from "react-native" /* 17 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7791 */;
@@ -67,7 +67,7 @@ function Content() {
       return closure_1_1(false);
     }
   }), items1);
-  const obj2 = visible(8946);
+  const obj2 = visible(8947);
   const tooltip = obj2.useTooltip(ref, memo);
   const obj3 = { children: items2 };
   const obj4 = { style: tmp.container, children: closure_5(visible(5940).Button, obj5) };

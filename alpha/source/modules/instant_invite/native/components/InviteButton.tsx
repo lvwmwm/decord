@@ -1,9 +1,9 @@
-// Module ID: 10991
-// Function ID: 10992
+// Module ID: 10993
+// Function ID: 10994
 // Name: InviteButton
 // Dependencies: [19, 17, 6038, 21, 5398, 1114, 5940, 2]
 
-// Module 10991 (InviteButton)
+// Module 10993 (InviteButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl6 from "intl" /* 1114 */;

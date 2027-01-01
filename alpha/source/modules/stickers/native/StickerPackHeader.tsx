@@ -1,19 +1,19 @@
-// Module ID: 11855
-// Function ID: 11856
+// Module ID: 11866
+// Function ID: 11867
 // Name: StickerPackHeader
-// Dependencies: [19, 17, 11724, 21, 5398, 575, 5926, 6721, 1189, 11424, 11856, 1114, 11857, 7032, 2]
+// Dependencies: [19, 17, 11735, 21, 5398, 575, 5926, 6721, 1189, 11445, 11867, 1114, 11868, 7032, 2]
 
-// Module 11855 (StickerPackHeader)
+// Module 11866 (StickerPackHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import StickersUtils from "StickersUtils" /* 6721 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11424 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11856 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11445 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11867 */;
 import react from "react" /* 19 */;
-import StickerPickerConstants from "StickerPickerConstants" /* 11724 */;
+import StickerPickerConstants from "StickerPickerConstants" /* 11735 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -27,7 +27,7 @@ let obj2;
 let obj3;
 let size;
 let tmp10;
-const StickerPackBannerDefault = tmp10(11857);
+const StickerPackBannerDefault = tmp10(11868);
 const View = react_native.View;
 ({ PADDING_VERTICAL, PADDING_HORIZONTAL } = StickerPickerConstants);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: metroRequire } = Fragment);

@@ -1,10 +1,10 @@
-// Module ID: 16546
-// Function ID: 16547
+// Module ID: 16560
+// Function ID: 16561
 // Name: UserProfilePrivacyNotice
-// Dependencies: [32, 19, 17, 1071, 5245, 21, 5398, 575, 1198, 1114, 8514, 5226, 5234, 9915, 5926, 8441, 6139, 7032, 7107, 2]
+// Dependencies: [32, 19, 17, 1071, 5245, 21, 5398, 575, 1198, 1114, 8515, 5226, 5234, 9917, 5926, 8442, 6139, 7032, 7107, 2]
 // Exports: default, useIsPrivacyNoticeVisible
 
-// Module 16546 (UserProfilePrivacyNotice)
+// Module 16560 (UserProfilePrivacyNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -16,8 +16,8 @@ import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */
 import Text_Text from "Text/Text" /* 5926 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6139 */;
 import XSmallIcon from "XSmallIcon" /* 7107 */;
-import useUserIsTeen from "useUserIsTeen" /* 8514 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9915 */;
+import useUserIsTeen from "useUserIsTeen" /* 8515 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9917 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,8 +1,8 @@
-// Module ID: 15948
-// Function ID: 15949
+// Module ID: 15962
+// Function ID: 15963
 // Dependencies: [2]
 
-// Module 15948
+// Module 15962
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/LanternSpotIllustration-3x.png.js");

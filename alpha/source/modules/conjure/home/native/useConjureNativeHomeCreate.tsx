@@ -1,13 +1,13 @@
-// Module ID: 11390
-// Function ID: 11391
+// Module ID: 11394
+// Function ID: 11395
 // Name: useConjureNativeHomeCreate
-// Dependencies: [32, 19, 1510, 11391, 11394, 11393, 2]
+// Dependencies: [32, 19, 1510, 11395, 11398, 11397, 2]
 // Exports: default
 
-// Module 11390 (useConjureNativeHomeCreate)
-import conjurePendingNativeCreate from "conjurePendingNativeCreate" /* 11391 */;
-import ConjureHomeTypes from "ConjureHomeTypes" /* 11393 */;
-import ConjureChatActionCreators from "ConjureChatActionCreators" /* 11394 */;
+// Module 11394 (useConjureNativeHomeCreate)
+import conjurePendingNativeCreate from "conjurePendingNativeCreate" /* 11395 */;
+import ConjureHomeTypes from "ConjureHomeTypes" /* 11397 */;
+import ConjureChatActionCreators from "ConjureChatActionCreators" /* 11398 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -66,7 +66,7 @@ export default function useConjureNativeHomeCreate(guildId) {
             tmp6 = currentResult;
           }
           if (tmp6) {
-            const tmp3Result = tmp3(11391);
+            const tmp3Result = tmp3(11395);
             const result1 = tmp3Result.clearRestoredNativeHomeDraft(result);
           }
         }

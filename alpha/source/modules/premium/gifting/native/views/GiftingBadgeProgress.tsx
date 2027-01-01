@@ -1,16 +1,16 @@
-// Module ID: 14526
-// Function ID: 14527
+// Module ID: 14539
+// Function ID: 14540
 // Name: GiftingBadgeProgress
-// Dependencies: [19, 17, 9095, 21, 5398, 575, 10702, 10703, 5926, 1114, 3031, 2]
+// Dependencies: [19, 17, 9096, 21, 5398, 575, 10704, 10705, 5926, 1114, 3031, 2]
 // Exports: default
 
-// Module 14526 (GiftingBadgeProgress)
+// Module 14539 (GiftingBadgeProgress)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3031 from "module_3031" /* 3031 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;
-import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10702 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10703 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9096 */;
+import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10704 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10705 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

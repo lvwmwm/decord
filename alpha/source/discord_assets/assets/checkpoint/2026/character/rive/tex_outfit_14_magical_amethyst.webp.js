@@ -1,8 +1,8 @@
-// Module ID: 13494
-// Function ID: 13495
+// Module ID: 13505
+// Function ID: 13506
 // Dependencies: [2]
 
-// Module 13494
+// Module 13505
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_14_magical_amethyst.webp.js");

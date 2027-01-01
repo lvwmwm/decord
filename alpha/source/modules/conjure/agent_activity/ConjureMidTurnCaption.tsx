@@ -1,10 +1,10 @@
-// Module ID: 19850
-// Function ID: 19851
+// Module ID: 19859
+// Function ID: 19860
 // Name: ConjureMidTurnCaption
 // Dependencies: [1114, 4499, 2]
 // Exports: midTurnCaption
 
-// Module 19850 (ConjureMidTurnCaption)
+// Module 19859 (ConjureMidTurnCaption)
 import intl5 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import size from "module_2" /* 2 */;

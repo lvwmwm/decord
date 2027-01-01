@@ -1,17 +1,17 @@
-// Module ID: 18836
-// Function ID: 18837
+// Module ID: 18850
+// Function ID: 18851
 // Name: MainTabs
-// Dependencies: [19, 17, 21, 5398, 575, 5539, 9301, 12703, 5917, 5431, 10818, 18837, 20143, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5539, 9303, 12714, 5917, 5431, 10820, 18851, 20149, 2]
 
-// Module 18836 (MainTabs)
+// Module 18850 (MainTabs)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5431 */;
 import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5539 */;
 import useToken from "useToken" /* 5917 */;
-import useActiveTheme from "useActiveTheme" /* 9301 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10818 */;
-import useAppFrameDefault from "useAppFrame" /* 12703 */;
-import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 18837 */;
+import useActiveTheme from "useActiveTheme" /* 9303 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10820 */;
+import useAppFrameDefault from "useAppFrame" /* 12714 */;
+import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 18851 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -60,7 +60,7 @@ const memoResult = react.memo(function MainTabs() {
   if (left > 0) {
     tmp10 = null;
     if (null == styles.container) {
-      tmp10 = hasOwnProperty(tmp(10818), { absolute: true, mix: true });
+      tmp10 = hasOwnProperty(tmp(10820), { absolute: true, mix: true });
     }
   } else {
     tmp10 = null;
@@ -85,7 +85,7 @@ const memoResult = react.memo(function MainTabs() {
   items6 = [metroRequire(ThemeContextProvider, obj4), ];
   let tmp12Result2 = null;
   if (null != styles.container) {
-    tmp12Result2 = tmp12(tmp(20143), {});
+    tmp12Result2 = tmp12(tmp(20149), {});
   }
   items6[1] = tmp12Result2;
   return metroRequire(React3, obj3);

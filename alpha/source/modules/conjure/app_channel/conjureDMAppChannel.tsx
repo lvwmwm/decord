@@ -75,7 +75,7 @@ export function setDMAppChannelViewId(id, id1) {
       obj3 = { viewId: id1 };
       const obj2 = { viewId: id1 };
     } else {
-      obj3 = { viewId: "DARK" };
+      obj3 = { viewId: "diversity" };
     }
     const merged1 = Object.assign(obj3);
     const result = set(id, obj);

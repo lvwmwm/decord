@@ -1,16 +1,16 @@
-// Module ID: 15405
-// Function ID: 15406
+// Module ID: 15419
+// Function ID: 15420
 // Name: useMaxDisplayNameLineHeight
-// Dependencies: [10668, 1258, 5947, 5926, 5964, 1363, 2]
+// Dependencies: [10670, 1258, 5947, 5926, 5964, 1363, 2]
 // Exports: useMaxDisplayNameLineHeight
 
-// Module 15405 (useMaxDisplayNameLineHeight)
+// Module 15419 (useMaxDisplayNameLineHeight)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import useFontScale from "useFontScale" /* 5947 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5964 */;
-import UsernameWithEffects from "UsernameWithEffects" /* 10668 */;
+import UsernameWithEffects from "UsernameWithEffects" /* 10670 */;
 import size from "module_2" /* 2 */;
 
 const items = [...values(UsernameWithEffects.DISPLAY_NAME_FONT_LINE_HEIGHT_RATIOS)];

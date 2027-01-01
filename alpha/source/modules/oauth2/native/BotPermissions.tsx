@@ -1,17 +1,17 @@
-// Module ID: 15703
-// Function ID: 15704
+// Module ID: 15717
+// Function ID: 15718
 // Name: BotPermissions
-// Dependencies: [32, 19, 17, 21, 5398, 575, 5335, 1083, 7993, 13172, 5925, 7107, 5926, 1114, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 5335, 1083, 7994, 13183, 5925, 7107, 5926, 1114, 2]
 // Exports: default
 
-// Module 15703 (BotPermissions)
+// Module 15717 (BotPermissions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import XSmallIcon from "XSmallIcon" /* 7107 */;
-import permissions from "permissions" /* 7993 */;
+import permissions from "permissions" /* 7994 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

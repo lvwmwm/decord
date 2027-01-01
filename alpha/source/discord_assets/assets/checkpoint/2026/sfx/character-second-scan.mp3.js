@@ -1,8 +1,8 @@
-// Module ID: 13348
-// Function ID: 13349
+// Module ID: 13359
+// Function ID: 13360
 // Dependencies: [2]
 
-// Module 13348
+// Module 13359
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/sfx/character-second-scan.mp3.js");

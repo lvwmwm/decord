@@ -1,18 +1,18 @@
-// Module ID: 21194
-// Function ID: 21195
+// Module ID: 21200
+// Function ID: 21201
 // Name: LinkGameOrganizationModal
-// Dependencies: [32, 19, 21192, 21195, 21, 7535, 7051, 21196, 12839, 21198, 21199, 21200, 21205, 21212, 13029, 21204, 1114, 2]
+// Dependencies: [32, 19, 21198, 21201, 21, 7535, 7051, 21202, 12850, 21204, 21205, 21206, 21211, 21218, 13040, 21210, 1114, 2]
 // Exports: default
 
-// Module 21194 (LinkGameOrganizationModal)
+// Module 21200 (LinkGameOrganizationModal)
 import Fragment from "Fragment" /* 21 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21192 */;
-import NoLinkableGameOrganizationsScreenDefault from "NoLinkableGameOrganizationsScreen" /* 21196 */;
-import getInitialChannelLinkChoicesDefault from "getInitialChannelLinkChoices" /* 21199 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21198 */;
+import NoLinkableGameOrganizationsScreenDefault from "NoLinkableGameOrganizationsScreen" /* 21202 */;
+import getInitialChannelLinkChoicesDefault from "getInitialChannelLinkChoices" /* 21205 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 21195 */;
+import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 21201 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -38,7 +38,7 @@ function NoLinkableGameOrganizationsModal(game) {
     obj3 = NavigatorHeader;
     return obj;
   }, items);
-  return jsx(game(12839).Modal, { screens: navigatorScreens, initialRouteName: constants.NO_ORGANIZATIONS });
+  return jsx(game(12850).Modal, { screens: navigatorScreens, initialRouteName: constants.NO_ORGANIZATIONS });
 }
 function LinkGameOrganizationStepModal(game) {
   let closure_3;

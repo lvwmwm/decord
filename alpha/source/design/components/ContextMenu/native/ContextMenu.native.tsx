@@ -1,18 +1,18 @@
-// Module ID: 10249
-// Function ID: 10250
+// Module ID: 10251
+// Function ID: 10252
 // Name: ContextMenu
-// Dependencies: [19, 21, 1383, 1662, 5964, 10250, 5926, 1503, 10251, 5947, 5919, 10252, 5405, 1114, 10253, 1715, 7190, 5837, 5909, 2]
+// Dependencies: [19, 21, 1383, 1662, 5964, 10252, 5926, 1503, 10253, 5947, 5919, 10254, 5405, 1114, 10255, 1715, 7190, 5837, 5909, 2]
 // Exports: ContextMenu
 
-// Module 10249 (ContextMenu)
+// Module 10251 (ContextMenu)
 import intl2 from "intl" /* 1114 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import HapticUtils from "HapticUtils" /* 5837 */;
 import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5909 */;
 import react_native from "react-native" /* 5919 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 10250 */;
-import ContextMenuState from "ContextMenuState" /* 10251 */;
-import UID from "UID" /* 10252 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 10252 */;
+import ContextMenuState from "ContextMenuState" /* 10253 */;
+import UID from "UID" /* 10254 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -161,17 +161,17 @@ export function ContextMenu(triggerOnLongPress) {
         const result = 2 * ContextMenuConstants.CONTEXT_MENU_ITEM_PADDING;
         const sum = result + ContextMenuConstants.CONTEXT_MENU_ITEM_GAP;
         if (null != tmp) {
-          num = tmp11(10250).CONTEXT_MENU_ITEM_ICON_SIZE;
+          num = tmp11(10252).CONTEXT_MENU_ITEM_ICON_SIZE;
         } else {
           num = 0;
         }
         let num2 = 0;
         const sum1 = sum + num;
         if (null != tmp3) {
-          num2 = tmp11(10250).CONTEXT_MENU_ITEM_GAP + tmp11(10250).CONTEXT_MENU_ITEM_ICON_SIZE;
+          num2 = tmp11(10252).CONTEXT_MENU_ITEM_GAP + tmp11(10252).CONTEXT_MENU_ITEM_ICON_SIZE;
         }
         const sum2 = sum1 + num2;
-        const match = str.match(tmp11(10250).CONTEXT_MENU_ITEM_SUB_LABEL_FULL_WIDTH_CHARACTERS);
+        const match = str.match(tmp11(10252).CONTEXT_MENU_ITEM_SUB_LABEL_FULL_WIDTH_CHARACTERS);
         let num3;
         if (match != null) {
           num3 = match.length;

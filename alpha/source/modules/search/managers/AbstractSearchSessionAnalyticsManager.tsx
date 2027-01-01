@@ -1,13 +1,13 @@
-// Module ID: 12627
-// Function ID: 12628
+// Module ID: 12638
+// Function ID: 12639
 // Name: AbstractSearchSessionAnalyticsManager
-// Dependencies: [1273, 12628, 12611, 12610, 12629, 2]
+// Dependencies: [1273, 12639, 12622, 12621, 12640, 2]
 
-// Module 12627 (AbstractSearchSessionAnalyticsManager)
-import isSupportedSearchContext from "isSupportedSearchContext" /* 12610 */;
-import SearchUtils from "SearchUtils" /* 12611 */;
-import SearchMessageResultsAnalyticsManagerDefault from "SearchMessageResultsAnalyticsManager" /* 12628 */;
-import SmartSearchExperiments from "SmartSearchExperiments" /* 12629 */;
+// Module 12638 (AbstractSearchSessionAnalyticsManager)
+import isSupportedSearchContext from "isSupportedSearchContext" /* 12621 */;
+import SearchUtils from "SearchUtils" /* 12622 */;
+import SearchMessageResultsAnalyticsManagerDefault from "SearchMessageResultsAnalyticsManager" /* 12639 */;
+import SmartSearchExperiments from "SmartSearchExperiments" /* 12640 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -116,12 +116,12 @@ class AbstractSearchSessionAnalyticsManager {
       enabled = tmp2Result.guildIsDiscoverable(guildId.guildId);
     }
     if (enabled) {
-      const NlpSearchGuildExperiment = tmp2(12629).NlpSearchGuildExperiment;
+      const NlpSearchGuildExperiment = tmp2(12640).NlpSearchGuildExperiment;
       const obj2 = { guildId: guildId.guildId, location: "guild_search_opened" };
       enabled = NlpSearchGuildExperiment.getConfig(obj2, { autoTrackExposure: false }).enabled;
     }
     if (enabled) {
-      const NlpSearchUserExperiment = tmp2(12629).NlpSearchUserExperiment;
+      const NlpSearchUserExperiment = tmp2(12640).NlpSearchUserExperiment;
       const config = NlpSearchUserExperiment.getConfig({ location: "guild_search_opened" });
     }
     const messageResults = this.messageResults;

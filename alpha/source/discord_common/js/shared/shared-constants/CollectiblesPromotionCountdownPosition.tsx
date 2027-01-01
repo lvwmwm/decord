@@ -1,9 +1,9 @@
-// Module ID: 8937
-// Function ID: 8938
+// Module ID: 8938
+// Function ID: 8939
 // Name: CollectiblesPromotionCountdownPosition
 // Dependencies: [2]
 
-// Module 8937 (CollectiblesPromotionCountdownPosition)
+// Module 8938 (CollectiblesPromotionCountdownPosition)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CollectiblesPromotionCountdownPosition.tsx");

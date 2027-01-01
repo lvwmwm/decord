@@ -1,10 +1,10 @@
-// Module ID: 15318
-// Function ID: 15319
+// Module ID: 15332
+// Function ID: 15333
 // Name: AnimatedPressableOpacity
 // Dependencies: [19, 17, 21, 1662, 5952, 6862, 2]
 // Exports: default
 
-// Module 15318 (AnimatedPressableOpacity)
+// Module 15332 (AnimatedPressableOpacity)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import timing_timing from "timing/timing" /* 5952 */;

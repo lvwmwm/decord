@@ -1,10 +1,10 @@
-// Module ID: 17564
-// Function ID: 17565
+// Module ID: 17578
+// Function ID: 17579
 // Name: FamilyCenterActivityGiftRowUtils
 // Dependencies: [1114, 2178, 6194, 2935, 2]
 // Exports: formatGiftDate, getGiftRowDisplayInfo, getGiftSubtext
 
-// Module 17564 (FamilyCenterActivityGiftRowUtils)
+// Module 17578 (FamilyCenterActivityGiftRowUtils)
 import intl3 from "intl" /* 1114 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import _modDef2935 from "module_2935" /* 2935 */;

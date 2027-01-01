@@ -1,10 +1,10 @@
-// Module ID: 18973
-// Function ID: 18974
+// Module ID: 18987
+// Function ID: 18988
 // Name: RedesignGuildHeader
-// Dependencies: [19, 17, 5399, 5836, 5963, 1071, 21, 9300, 6215, 5405, 5947, 18974, 5602, 18947, 5964, 5917, 575, 5945, 13731, 5398, 1662, 10818, 18975, 1503, 504, 1510, 5937, 5943, 15996, 1419, 1114, 6122, 19015, 2]
+// Dependencies: [19, 17, 5399, 5836, 5963, 1071, 21, 9302, 6215, 5405, 5947, 18988, 5602, 18961, 5964, 5917, 575, 5945, 13742, 5398, 1662, 10820, 18989, 1503, 504, 1510, 5937, 5943, 16010, 1419, 1114, 6122, 19029, 2]
 // Exports: useRedesignGuildHeaderHeight
 
-// Module 18973 (RedesignGuildHeader)
+// Module 18987 (RedesignGuildHeader)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
@@ -16,13 +16,13 @@ import spring_spring from "spring/spring" /* 5937 */;
 import springPresets from "springPresets" /* 5943 */;
 import useFontScale from "useFontScale" /* 5947 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5964 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9300 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10818 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13731 */;
-import openGuildActionSheetDefault from "openGuildActionSheet" /* 15996 */;
-import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18947 */;
-import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18974 */;
-import ChannelListStickyHeaderDefault from "ChannelListStickyHeader" /* 18975 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9302 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10820 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13742 */;
+import openGuildActionSheetDefault from "openGuildActionSheet" /* 16010 */;
+import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18961 */;
+import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18988 */;
+import ChannelListStickyHeaderDefault from "ChannelListStickyHeader" /* 18989 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;

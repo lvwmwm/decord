@@ -1,25 +1,25 @@
-// Module ID: 19645
-// Function ID: 19646
+// Module ID: 19651
+// Function ID: 19652
 // Name: ConjureProjectMoreSheet
-// Dependencies: [19, 17, 7994, 5552, 21, 5398, 575, 5835, 11484, 15195, 11323, 5926, 1114, 4499, 5599, 7880, 7035, 7023, 7998, 19646, 19635, 19647, 11184, 504, 11050, 19648, 13068, 19653, 11072, 11042, 7877, 7114, 2]
+// Dependencies: [19, 17, 7995, 5552, 21, 5398, 575, 5835, 11493, 15208, 11325, 5926, 1114, 4499, 5599, 7880, 7035, 7023, 7999, 19652, 19641, 19653, 11186, 504, 11052, 19654, 13079, 19659, 11074, 11044, 7877, 19664, 7114, 2]
 // Exports: default
 
-// Module 19645 (ConjureProjectMoreSheet)
+// Module 19651 (ConjureProjectMoreSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import UserUtils from "UserUtils" /* 5599 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import pinConjureApp from "pinConjureApp" /* 11042 */;
-import ConjureSettingsSheet from "ConjureSettingsSheet" /* 11072 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11323 */;
-import useConjureProjectPeople from "useConjureProjectPeople" /* 11484 */;
-import openConjureShareSheetDefault from "openConjureShareSheet" /* 13068 */;
-import conjureHomeProjectState from "conjureHomeProjectState" /* 15195 */;
-import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19653 */;
+import pinConjureApp from "pinConjureApp" /* 11044 */;
+import ConjureSettingsSheet from "ConjureSettingsSheet" /* 11074 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11325 */;
+import useConjureProjectPeople from "useConjureProjectPeople" /* 11493 */;
+import openConjureShareSheetDefault from "openConjureShareSheet" /* 13079 */;
+import conjureHomeProjectState from "conjureHomeProjectState" /* 15208 */;
+import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19659 */;
 import react from "react" /* 19 */;
-import ConjurePinnedAppsStore from "ConjurePinnedAppsStore" /* 7994 */;
+import ConjurePinnedAppsStore from "ConjurePinnedAppsStore" /* 7995 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -36,6 +36,10 @@ let obj2;
 let obj3;
 let obj4;
 let size;
+function close() {
+  const obj = ActionSheetActionCreatorsDefault;
+  obj.hideActionSheet(ConjureProjectMoreSheet_str);
+}
 function MoreHeader(project) {
   let creator;
   let formatToPlainString2Result;
@@ -126,6 +130,7 @@ function MoreRow(row) {
     let obj = {
       label: row.label,
       variant: str,
+      disabled: true === row.disabled,
       icon: closure_7(row(7035).TableRowIcon, obj7),
       onPress() {
           const obj = ActionSheetActionCreatorsDefault;
@@ -153,7 +158,7 @@ let closure_10 = createStyles(obj);
 size = size_mod;
 let result = size.fileFinishedImporting("modules/conjure/projects/native/ConjureProjectMoreSheet.tsx");
 
-export default function ConjureProjectMoreSheet(arg0) {
+export default function ConjureProjectMoreSheet(presence) {
   let fn;
   let fn2;
   let intl;
@@ -173,8 +178,9 @@ export default function ConjureProjectMoreSheet(arg0) {
     const obj = pinConjureApp;
     return obj.unpinConjureApp(id);
   }
-  ({ guildId: require, onMakeCopy } = arg0);
-  const merged = Object.assign(arg0, Object.assign({ guildId: 0, onMakeCopy: 0 }));
+  ({ guildId: require, onMakeCopy } = presence);
+  presence = presence.presence;
+  const merged = Object.assign(presence, Object.assign({ guildId: 0, onMakeCopy: 0, presence: 0 }));
   const project = merged.project;
   const id = project.id;
   let obj = require("conjureProjectMute");
@@ -207,7 +213,6 @@ export default function ConjureProjectMoreSheet(arg0) {
   require("conjureProjectMoreSections");
   const merged1 = Object.assign(merged);
   fn = undefined;
-  const tmp5 = onMakeCopy;
   if (canShare) {
     fn = () => {
       const obj = { projectId: id };
@@ -234,28 +239,35 @@ export default function ConjureProjectMoreSheet(arg0) {
     tmp14 = null;
   }
   const result1 = conjureProjectMoreSections(obj6);
-  const obj8 = { dismissAccessibilityLabel: intl.string(tmp5(merged[13]).OsD9T0), children: items2 };
+  const obj8 = { dismissAccessibilityLabel: intl.string(onMakeCopy(merged[13]).OsD9T0), children: items2 };
   const ActionSheet = tmp2(tmp3[30]).ActionSheet;
   intl = tmp2(tmp3[12]).intl;
-  items2 = [
-    closure_7(MoreHeader, { project }),
-    result1.map((rows) => {
-      let key;
-      let title;
-      rows = rows.rows;
-      ({ key, title } = rows);
-      let obj = {
-        title,
-        hasIcons: true,
-        children: rows.map((row) => {
-          const obj = { row };
-          return closure_1_7(closure_1_12, obj, row.key);
-        })
-      };
-      const TableRowGroup = require("TableRowGroup").TableRowGroup;
-      return closure_1_7(TableRowGroup, obj, key);
-    })
-  ];
-  return closure_8(ActionSheet, obj8);
+  items2 = [closure_7(MoreHeader, { project }), , ];
+  let tmp16Result = null;
+  const tmp15 = closure_8;
+  const tmp16 = closure_7;
+  if (null != presence) {
+    const obj13 = { project, previewApplicationId: null, previewFrameId: null, inSheet: true, onBeforeOpen: close };
+    ({ previewApplicationId: obj9.previewApplicationId, previewFrameId: obj9.previewFrameId } = presence);
+    tmp16Result = tmp16(tmp5(tmp3[31]), obj13);
+  }
+  items2[1] = tmp16Result;
+  items2[2] = result1.map((rows) => {
+    let key;
+    let title;
+    rows = rows.rows;
+    ({ key, title } = rows);
+    let obj = {
+      title,
+      hasIcons: true,
+      children: rows.map((row) => {
+        const obj = { row };
+        return closure_1_7(closure_1_13, obj, row.key);
+      })
+    };
+    const TableRowGroup = require("TableRowGroup").TableRowGroup;
+    return closure_1_7(TableRowGroup, obj, key);
+  });
+  return tmp15(ActionSheet, obj8);
 };
 export const CONJURE_PROJECT_MORE_SHEET_KEY = "ConjureProjectMoreSheet";

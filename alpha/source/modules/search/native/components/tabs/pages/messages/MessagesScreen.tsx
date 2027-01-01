@@ -1,17 +1,17 @@
-// Module ID: 20114
-// Function ID: 20115
+// Module ID: 20120
+// Function ID: 20121
 // Name: MessagesScreen
-// Dependencies: [19, 12618, 9305, 21, 12633, 12626, 20097, 504, 20020, 20099, 20073, 20098, 20115, 20104, 20090, 20029, 20117, 2]
+// Dependencies: [19, 12629, 9307, 21, 12644, 12637, 20103, 504, 20026, 20105, 20079, 20104, 20121, 20110, 20096, 20035, 20123, 2]
 
-// Module 20114 (MessagesScreen)
+// Module 20120 (MessagesScreen)
 import Fragment from "Fragment" /* 21 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12626 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12633 */;
-import MessageSearchResultParserDefault from "MessageSearchResultParser" /* 20073 */;
-import BaseMessagesScreen from "BaseMessagesScreen" /* 20099 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12637 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12644 */;
+import MessageSearchResultParserDefault from "MessageSearchResultParser" /* 20079 */;
+import BaseMessagesScreen from "BaseMessagesScreen" /* 20105 */;
 import react from "react" /* 19 */;
-import SearchQueryStore from "SearchQueryStore" /* 12618 */;
-import SearchConstants from "SearchConstants" /* 9305 */;
+import SearchQueryStore from "SearchQueryStore" /* 12629 */;
+import SearchConstants from "SearchConstants" /* 9307 */;
 import size from "module_2" /* 2 */;
 
 let Pins;

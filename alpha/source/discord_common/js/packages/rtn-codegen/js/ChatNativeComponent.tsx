@@ -1,9 +1,9 @@
-// Module ID: 12144
-// Function ID: 12145
+// Module ID: 12155
+// Function ID: 12156
 // Name: ChatNativeComponent
 // Dependencies: [17, 26, 106, 65, 114, 2]
 
-// Module 12144 (ChatNativeComponent)
+// Module 12155 (ChatNativeComponent)
 import _mod26 from "module_26" /* 26 */;
 import renderElement from "renderElement" /* 114 */;
 import react_native from "react-native" /* 17 */;

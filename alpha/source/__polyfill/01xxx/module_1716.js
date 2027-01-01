@@ -18,7 +18,7 @@ let tmp4;
 let tmp5;
 let tmp6;
 let tmp7;
-const f86189 = (item) => {
+const f86252 = (item) => {
   let tmp;
   let tmp2;
   [tmp, tmp2] = item;
@@ -107,7 +107,7 @@ export function getMemorySafeCapturableConsole() {
     const _Object2 = Object;
     const _console = console;
     const entries = Object.entries(console);
-    fromEntriesResult = fromEntries(entries.map(f86189));
+    fromEntriesResult = fromEntries(entries.map(f86252));
     return fromEntriesResult;
   }
 }
@@ -176,7 +176,7 @@ export function init() {
               const _Object2 = Object;
               const _console = console;
               const entries = Object.entries(console);
-              fromEntriesResult = fromEntries(entries.map(f86189));
+              fromEntriesResult = fromEntries(entries.map(f86252));
               tmp17 = fromEntriesResult;
             }
             tmp16 = tmp17;

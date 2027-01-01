@@ -1,24 +1,24 @@
-// Module ID: 11614
-// Function ID: 11615
+// Module ID: 11625
+// Function ID: 11626
 // Name: ChannelRowPreview
-// Dependencies: [19, 17, 5340, 21, 6978, 11615, 10840, 10261, 6131, 11617, 9310, 9312, 5947, 11593, 11619, 5964, 11624, 11632, 6215, 5398, 575, 5917, 5226, 8588, 10257, 8876, 8592, 504, 2]
+// Dependencies: [19, 17, 5340, 21, 6978, 11626, 10842, 10263, 6131, 11628, 9312, 9314, 5947, 11604, 11630, 5964, 11635, 11643, 6215, 5398, 575, 5917, 5226, 8589, 10259, 8877, 8593, 504, 2]
 
-// Module 11614 (ChannelRowPreview)
+// Module 11625 (ChannelRowPreview)
 import react_native from "react-native" /* 17 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import createStyles from "createStyles" /* 5398 */;
 import useToken from "useToken" /* 5917 */;
 import LinkIcon2 from "LinkIcon" /* 6131 */;
 import ImageIcon2 from "ImageIcon" /* 6978 */;
-import RowGeneratorDefault from "RowGenerator" /* 8588 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8876 */;
-import PhoneCallIcon2 from "PhoneCallIcon" /* 9310 */;
-import PhoneHangUpIcon2 from "PhoneHangUpIcon" /* 9312 */;
-import AttachmentIcon2 from "AttachmentIcon" /* 10261 */;
-import MusicIcon2 from "MusicIcon" /* 10840 */;
-import VideoIcon2 from "VideoIcon" /* 11615 */;
-import StickerIcon2 from "StickerIcon" /* 11617 */;
-import MessagePreviewMarkup from "MessagePreviewMarkup" /* 11624 */;
+import RowGeneratorDefault from "RowGenerator" /* 8589 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8877 */;
+import PhoneCallIcon2 from "PhoneCallIcon" /* 9312 */;
+import PhoneHangUpIcon2 from "PhoneHangUpIcon" /* 9314 */;
+import AttachmentIcon2 from "AttachmentIcon" /* 10263 */;
+import MusicIcon2 from "MusicIcon" /* 10842 */;
+import VideoIcon2 from "VideoIcon" /* 11626 */;
+import StickerIcon2 from "StickerIcon" /* 11628 */;
+import MessagePreviewMarkup from "MessagePreviewMarkup" /* 11635 */;
 import react_mod from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import Fragment from "Fragment" /* 21 */;
@@ -30,7 +30,7 @@ let _require, dependencyMap;
 let metroImportDefault;
 let metroRequire;
 let tmp2;
-const react_native2 = tmp2(8592);
+const react_native2 = tmp2(8593);
 function PreviewIcon(icon) {
   icon = icon.icon;
   const merged = Object.assign(icon, Object.assign({ icon: 0 }));
@@ -245,7 +245,7 @@ class NativeChannelRowPreview {
       gradientStyles,
       gradientColors
     };
-    return setting2(gifAutoPlay(10257), obj4);
+    return setting2(gifAutoPlay(10259), obj4);
   }
 }
 let react = react_mod;

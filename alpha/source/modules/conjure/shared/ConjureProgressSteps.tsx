@@ -1,17 +1,17 @@
-// Module ID: 11349
-// Function ID: 11350
+// Module ID: 11352
+// Function ID: 11353
 // Name: ConjureProgressSteps
 // Dependencies: [2]
 // Exports: buildConjureProgressSteps
 
-// Module 11349 (ConjureProgressSteps)
+// Module 11352 (ConjureProgressSteps)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/shared/ConjureProgressSteps.tsx");
 
-export function buildConjureProgressSteps(labels, step, stringResult, arg3) {
+export function buildConjureProgressSteps(labels, step, arg2, arg3) {
   let closure_1 = step;
-  let closure_2 = stringResult;
+  let closure_2 = arg2;
   let closure_3 = arg3;
   const items = ["step-0", "step-1", "step-2"];
   return items.map((id, index) => {

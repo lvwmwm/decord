@@ -1,10 +1,10 @@
-// Module ID: 14708
-// Function ID: 14709
+// Module ID: 14721
+// Function ID: 14722
 // Name: PremiumFeaturesTable
-// Dependencies: [32, 19, 17, 1071, 1394, 21, 5398, 575, 6269, 6215, 5405, 1189, 14709, 14710, 5926, 1114, 5953, 10328, 10337, 2183, 14711, 14712, 6122, 14713, 14714, 14715, 14716, 5925, 10449, 14717, 2]
+// Dependencies: [32, 19, 17, 1071, 1394, 21, 5398, 575, 6269, 6215, 5405, 1189, 14722, 14723, 5926, 1114, 5953, 10330, 10339, 2183, 14724, 14725, 6122, 14726, 14727, 14728, 14729, 5925, 10451, 14730, 2]
 // Exports: default
 
-// Module 14708 (PremiumFeaturesTable)
+// Module 14721 (PremiumFeaturesTable)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -15,8 +15,8 @@ import Text_Text from "Text/Text" /* 5926 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import useThemeDefault from "useTheme" /* 6215 */;
 import LegacyTokens from "LegacyTokens" /* 6269 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14709 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14710 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14722 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14723 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;

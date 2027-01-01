@@ -1,10 +1,10 @@
-// Module ID: 13001
-// Function ID: 13002
+// Module ID: 13012
+// Function ID: 13013
 // Name: ModalFooter
 // Dependencies: [19, 17, 21, 5398, 575, 7519, 2]
 // Exports: ModalFooter
 
-// Module 13001 (ModalFooter)
+// Module 13012 (ModalFooter)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

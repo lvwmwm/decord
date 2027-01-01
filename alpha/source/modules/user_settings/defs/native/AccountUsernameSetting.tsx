@@ -1,19 +1,19 @@
-// Module ID: 17350
-// Function ID: 17351
+// Module ID: 17364
+// Function ID: 17365
 // Name: AccountUsernameSetting
-// Dependencies: [19, 1392, 8658, 1071, 21, 504, 5599, 13235, 5926, 12528, 1114, 17351, 2]
+// Dependencies: [19, 1392, 8659, 1071, 21, 504, 5599, 13246, 5926, 12539, 1114, 17365, 2]
 
-// Module 17350 (AccountUsernameSetting)
+// Module 17364 (AccountUsernameSetting)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
-import SettingsConstants from "SettingsConstants" /* 8658 */;
-import AutomodQuarantineUtils from "AutomodQuarantineUtils" /* 13235 */;
+import SettingsConstants from "SettingsConstants" /* 8659 */;
+import AutomodQuarantineUtils from "AutomodQuarantineUtils" /* 13246 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import SettingBuilders from "SettingBuilders" /* 12528 */;
+import SettingBuilders from "SettingBuilders" /* 12539 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

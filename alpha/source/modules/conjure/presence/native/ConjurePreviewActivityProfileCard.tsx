@@ -1,21 +1,21 @@
-// Module ID: 19061
-// Function ID: 19062
+// Module ID: 19075
+// Function ID: 19076
 // Name: ConjurePreviewActivityProfileCard
-// Dependencies: [32, 19, 17, 2174, 11048, 5552, 19060, 21, 5398, 575, 1384, 8154, 1189, 504, 8009, 16427, 16410, 19062, 10838, 9569, 1114, 5553, 4499, 19063, 7887, 5926, 6122, 1419, 8098, 16417, 16420, 16440, 5940, 13174, 19064, 2]
+// Dependencies: [32, 19, 17, 2174, 11050, 5552, 19074, 21, 5398, 575, 1384, 8155, 1189, 504, 8010, 16441, 16424, 19076, 10840, 9571, 1114, 5553, 4499, 19077, 7887, 5926, 6122, 1419, 8099, 16431, 16434, 16454, 5940, 13185, 19078, 2]
 // Exports: default
 
-// Module 19061 (ConjurePreviewActivityProfileCard)
+// Module 19075 (ConjurePreviewActivityProfileCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 8154 */;
-import joinConjurePreviewActivityDefault from "joinConjurePreviewActivity" /* 19063 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 8155 */;
+import joinConjurePreviewActivityDefault from "joinConjurePreviewActivity" /* 19077 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import ConjurePreviewPauseStore from "ConjurePreviewPauseStore" /* 11048 */;
+import ConjurePreviewPauseStore from "ConjurePreviewPauseStore" /* 11050 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19060 */;
+import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19074 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -36,7 +36,7 @@ let size1;
 let size2;
 let tmp3;
 let unpackModuleId;
-const LinkExternalSmallIcon = tmp3(13174);
+const LinkExternalSmallIcon = tmp3(13185);
 function MaybeLink(href) {
   href = href.href;
   const children = href.children;

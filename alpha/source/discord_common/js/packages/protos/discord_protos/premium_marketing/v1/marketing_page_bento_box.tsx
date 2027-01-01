@@ -1,11 +1,11 @@
-// Module ID: 9866
-// Function ID: 9867
+// Module ID: 9868
+// Function ID: 9869
 // Name: marketing_page_bento_box
-// Dependencies: [32, 1199, 9840, 2]
+// Dependencies: [32, 1199, 9842, 2]
 
-// Module 9866 (marketing_page_bento_box)
+// Module 9868 (marketing_page_bento_box)
 import _mod1199 from "module_1199" /* 1199 */;
-import theme_aware_asset from "theme_aware_asset" /* 9840 */;
+import theme_aware_asset from "theme_aware_asset" /* 9842 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

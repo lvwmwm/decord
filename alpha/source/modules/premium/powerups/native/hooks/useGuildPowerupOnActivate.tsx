@@ -1,15 +1,15 @@
-// Module ID: 14156
-// Function ID: 14157
+// Module ID: 14169
+// Function ID: 14170
 // Name: useGuildPowerupOnActivate
-// Dependencies: [19, 5262, 8688, 8698, 14157, 504, 14158, 7835, 14159, 8687, 5835, 14136, 6259, 14160, 5974, 10451, 2]
+// Dependencies: [19, 5262, 8689, 8699, 14170, 504, 14171, 7835, 14172, 8688, 5835, 14149, 6259, 14173, 5974, 10453, 2]
 // Exports: default
 
-// Module 14156 (useGuildPowerupOnActivate)
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8687 */;
+// Module 14169 (useGuildPowerupOnActivate)
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8688 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8688 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8698 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8689 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8699 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

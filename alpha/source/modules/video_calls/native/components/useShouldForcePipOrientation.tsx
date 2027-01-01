@@ -1,12 +1,12 @@
-// Module ID: 10143
-// Function ID: 10144
+// Module ID: 10145
+// Function ID: 10146
 // Name: useShouldForcePipOrientation
-// Dependencies: [5249, 5578, 502, 5593, 10144, 504, 10130, 2154, 9172, 2]
+// Dependencies: [5249, 5578, 502, 5593, 10146, 504, 10132, 2154, 9173, 2]
 // Exports: useShouldForcePipOrientation
 
-// Module 10143 (useShouldForcePipOrientation)
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10130 */;
-import usePipVideoOrStreamDefault from "usePipVideoOrStream" /* 10144 */;
+// Module 10145 (useShouldForcePipOrientation)
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10132 */;
+import usePipVideoOrStreamDefault from "usePipVideoOrStream" /* 10146 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -89,17 +89,17 @@ export function useShouldForcePipOrientation(channel) {
     if (closure_6(focusedEmbeddedActivityParticipant)) {
       let LANDSCAPE;
       if (null == stateFromStores) {
-        LANDSCAPE = tmp3(9172).OrientationType.LANDSCAPE;
+        LANDSCAPE = tmp3(9173).OrientationType.LANDSCAPE;
       }
       return LANDSCAPE;
     }
   }
   if (activityLockOrientation === channel(2154).EmbeddedActivityOrientationLockState.LANDSCAPE) {
-    LANDSCAPE1 = tmp3(9172).OrientationType.LANDSCAPE;
+    LANDSCAPE1 = tmp3(9173).OrientationType.LANDSCAPE;
   } else {
     LANDSCAPE1 = null;
     if (activityLockOrientation === channel(2154).EmbeddedActivityOrientationLockState.PORTRAIT) {
-      LANDSCAPE1 = tmp3(9172).OrientationType.PORTRAIT;
+      LANDSCAPE1 = tmp3(9173).OrientationType.PORTRAIT;
     }
   }
   LANDSCAPE = LANDSCAPE1;

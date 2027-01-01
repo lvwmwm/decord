@@ -1,10 +1,10 @@
-// Module ID: 16389
-// Function ID: 16390
+// Module ID: 16403
+// Function ID: 16404
 // Name: useCardGridLayout
 // Dependencies: [7888, 1503, 2]
 // Exports: default
 
-// Module 16389 (useCardGridLayout)
+// Module 16403 (useCardGridLayout)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import Constants from "Constants" /* 7888 */;
 import size from "module_2" /* 2 */;

@@ -1,12 +1,12 @@
-// Module ID: 8237
-// Function ID: 8238
+// Module ID: 8238
+// Function ID: 8239
 // Name: ManualReviewFallbackGate
-// Dependencies: [5, 8238, 8244, 8245, 2]
+// Dependencies: [5, 8239, 8245, 8246, 2]
 // Exports: shouldShowManualReviewFallback
 
-// Module 8237 (ManualReviewFallbackGate)
-import ManualAgeAssuranceFallbackExperiment from "ManualAgeAssuranceFallbackExperiment" /* 8238 */;
-import AgeVerificationMethodsV2ActionCreators from "AgeVerificationMethodsV2ActionCreators" /* 8244 */;
+// Module 8238 (ManualReviewFallbackGate)
+import ManualAgeAssuranceFallbackExperiment from "ManualAgeAssuranceFallbackExperiment" /* 8239 */;
+import AgeVerificationMethodsV2ActionCreators from "AgeVerificationMethodsV2ActionCreators" /* 8245 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

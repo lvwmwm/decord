@@ -1,8 +1,8 @@
-// Module ID: 17895
-// Function ID: 17896
+// Module ID: 17909
+// Function ID: 17910
 // Dependencies: [2]
 
-// Module 17895
+// Module 17909
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/quests/bounties/QuestBar_3DOrbs_2X.png.js");

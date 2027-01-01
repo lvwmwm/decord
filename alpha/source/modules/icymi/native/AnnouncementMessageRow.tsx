@@ -1,18 +1,18 @@
-// Module ID: 19502
-// Function ID: 19503
+// Module ID: 19516
+// Function ID: 19517
 // Name: AnnouncementMessageRow
-// Dependencies: [19, 17, 5250, 5262, 5340, 6266, 1392, 19503, 21, 19465, 575, 504, 6801, 9187, 10879, 12767, 19504, 19496, 19506, 1114, 11, 7032, 9457, 19508, 19512, 2]
+// Dependencies: [19, 17, 5250, 5262, 5340, 6266, 1392, 19517, 21, 19479, 575, 504, 6801, 9188, 10881, 12778, 19518, 19510, 19520, 1114, 11, 7032, 9459, 19522, 19526, 2]
 // Exports: default
 
-// Module 19502 (AnnouncementMessageRow)
+// Module 19516 (AnnouncementMessageRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9187 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10879 */;
-import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12767 */;
-import DesignConstants from "DesignConstants" /* 19503 */;
-import ICYMIShared from "ICYMIShared" /* 19504 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9188 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10881 */;
+import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12778 */;
+import DesignConstants from "DesignConstants" /* 19517 */;
+import ICYMIShared from "ICYMIShared" /* 19518 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -20,7 +20,7 @@ import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 19465 */;
+import createICYMIStyles from "createICYMIStyles" /* 19479 */;
 import size from "module_2" /* 2 */;
 
 let closure_12;
@@ -104,7 +104,7 @@ let closure_14 = react.memo(function ChannelRow(message) {
     if (null != message) {
       const _Date = Date;
       const obj4 = { id: message.id, timestamp: Date.now() };
-      const ackGravityItems = tmp(9187).ackGravityItems;
+      const ackGravityItems = tmp(9188).ackGravityItems;
       ICYMIActionCreatorsDefault;
       const items = [obj4];
       ackGravityItems(items);

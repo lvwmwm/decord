@@ -1,10 +1,10 @@
-// Module ID: 21498
-// Function ID: 21499
+// Module ID: 21504
+// Function ID: 21505
 // Name: SafetyFlowsManager
-// Dependencies: [21499, 7786, 2]
+// Dependencies: [21505, 7786, 2]
 
-// Module 21498 (SafetyFlowsManager)
-import openSafetyFlow from "openSafetyFlow" /* 21499 */;
+// Module 21504 (SafetyFlowsManager)
+import openSafetyFlow from "openSafetyFlow" /* 21505 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 

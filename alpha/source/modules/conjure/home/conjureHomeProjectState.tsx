@@ -1,20 +1,21 @@
-// Module ID: 15195
-// Function ID: 15196
+// Module ID: 15208
+// Function ID: 15209
 // Name: conjureHomeProjectState
-// Dependencies: [1234, 5577, 7981, 5552, 8005, 6350, 4499, 11544, 7997, 7998, 504, 11059, 2]
+// Dependencies: [1234, 5577, 7981, 5552, 8006, 8066, 6350, 4499, 11555, 7998, 7999, 504, 11061, 2]
 // Exports: conjureHomeProjectShowsDraft, conjureHomeProjectState, conjureProjectActivityTimeLabel, conjureProjectStatus, hasConjureUnpublishedChanges, useConjureHomeProjectState, useConjureProjectItemState
 
-// Module 15195 (conjureHomeProjectState)
+// Module 15208 (conjureHomeProjectState)
 import _modDef4499 from "module_4499" /* 4499 */;
 import getTimestampString from "getTimestampString" /* 6350 */;
-import conjureUnread from "conjureUnread" /* 7997 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11059 */;
-import conjureRailActivity from "conjureRailActivity" /* 11544 */;
+import conjureUnread from "conjureUnread" /* 7998 */;
+import ConjureRemixStoreDefault from "ConjureRemixStore" /* 8066 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11061 */;
+import conjureRailActivity from "conjureRailActivity" /* 11555 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import ConjureChatStore from "ConjureChatStore" /* 7981 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -22,7 +23,7 @@ const getTimestampStringDefault = getTimestampString;
 let _require, dependencyMap;
 
 let tmp2;
-const conjureProjectMute = tmp2(7998);
+const conjureProjectMute = tmp2(7999);
 function getFullFormatterWithWeeks() {
   const obj = { weeks: _modDef4499["ArVv/D"] };
   const obj2 = getTimestampString;
@@ -70,7 +71,7 @@ function readConjureHomeProjectState(id) {
   }
   return str;
 }
-let items = [ConjureProjectStore, ConjureChatStore, ReadStateStore, UserSettingsProtoStore, ConjurePublishStatusStore];
+let items = [ConjureProjectStore, ConjureChatStore, ConjureRemixStoreDefault, ReadStateStore, UserSettingsProtoStore, ConjurePublishStatusStore];
 let result = size.fileFinishedImporting("modules/conjure/home/conjureHomeProjectState.tsx");
 
 export function hasConjureUnpublishedChanges(arg0) {
@@ -172,7 +173,7 @@ export function useConjureProjectItemState(project) {
   }
   const tmp = num > 0;
   let closure_1 = tmp;
-  let obj = id(11059);
+  let obj = id(11061);
   const result = obj.conjureProjectHasBuild(project, null);
   dependencyMap = result;
   let obj2 = id(504);

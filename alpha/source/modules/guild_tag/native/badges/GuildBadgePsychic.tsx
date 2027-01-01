@@ -1,12 +1,12 @@
-// Module ID: 16026
-// Function ID: 16027
+// Module ID: 16040
+// Function ID: 16041
 // Name: GuildBadgePsychic
-// Dependencies: [19, 21, 16010, 8276, 2]
+// Dependencies: [19, 21, 16024, 8277, 2]
 // Exports: GuildBadgePsychic
 
-// Module 16026 (GuildBadgePsychic)
-import inlineStyles from "inlineStyles" /* 8276 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 16010 */;
+// Module 16040 (GuildBadgePsychic)
+import inlineStyles from "inlineStyles" /* 8277 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 16024 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

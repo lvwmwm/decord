@@ -1,11 +1,11 @@
-// Module ID: 8030
-// Function ID: 8031
+// Module ID: 8031
+// Function ID: 8032
 // Name: UserApplicationIdentityActionCreators
-// Dependencies: [5, 8031, 1071, 572, 1289, 504, 2]
+// Dependencies: [5, 8032, 1071, 572, 1289, 504, 2]
 
-// Module 8030 (UserApplicationIdentityActionCreators)
+// Module 8031 (UserApplicationIdentityActionCreators)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserApplicationIdentityStore from "UserApplicationIdentityStore" /* 8031 */;
+import UserApplicationIdentityStore from "UserApplicationIdentityStore" /* 8032 */;
 import Constants from "Constants" /* 1071 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;

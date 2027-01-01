@@ -1,10 +1,10 @@
-// Module ID: 19000
-// Function ID: 19001
+// Module ID: 19014
+// Function ID: 19015
 // Name: GuildThemeNuxUtils
 // Dependencies: [5, 1234, 6725, 5231, 2]
 // Exports: getInitialGuildThemeNuxSelection, saveGuildThemeNuxPreference
 
-// Module 19000 (GuildThemeNuxUtils)
+// Module 19014 (GuildThemeNuxUtils)
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5231 */;
 import flow_Client from "flow/Client" /* 6725 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

@@ -1,10 +1,10 @@
-// Module ID: 12318
-// Function ID: 12319
+// Module ID: 12329
+// Function ID: 12330
 // Name: useScreenNameSharedValue
 // Dependencies: [19, 5544, 1662, 2]
 // Exports: default, getCurrentScreenName
 
-// Module 12318 (useScreenNameSharedValue)
+// Module 12329 (useScreenNameSharedValue)
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

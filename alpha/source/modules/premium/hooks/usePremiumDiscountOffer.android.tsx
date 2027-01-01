@@ -1,17 +1,17 @@
-// Module ID: 8800
-// Function ID: 8801
+// Module ID: 8801
+// Function ID: 8802
 // Name: usePremiumDiscountOffer
-// Dependencies: [1392, 8801, 8803, 8804, 563, 2183, 8806, 8802, 2]
+// Dependencies: [1392, 8802, 8804, 8805, 563, 2183, 8807, 8803, 2]
 // Exports: usePremiumDiscountOffer
 
-// Module 8800 (usePremiumDiscountOffer)
+// Module 8801 (usePremiumDiscountOffer)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
-import PaymentGatewayOfferNamesUtils from "PaymentGatewayOfferNamesUtils" /* 8801 */;
-import GenericUserOffersAndroidExperimentDefault from "GenericUserOffersAndroidExperiment" /* 8802 */;
-import usePlayStoreOfferIds from "usePlayStoreOfferIds" /* 8803 */;
-import useAndroidAndLegacyIOSPremiumDiscountOffer from "useAndroidAndLegacyIOSPremiumDiscountOffer" /* 8804 */;
-import usePremiumDiscountOfferCandidates from "usePremiumDiscountOfferCandidates" /* 8806 */;
+import PaymentGatewayOfferNamesUtils from "PaymentGatewayOfferNamesUtils" /* 8802 */;
+import GenericUserOffersAndroidExperimentDefault from "GenericUserOffersAndroidExperiment" /* 8803 */;
+import usePlayStoreOfferIds from "usePlayStoreOfferIds" /* 8804 */;
+import useAndroidAndLegacyIOSPremiumDiscountOffer from "useAndroidAndLegacyIOSPremiumDiscountOffer" /* 8805 */;
+import usePremiumDiscountOfferCandidates from "usePremiumDiscountOfferCandidates" /* 8807 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 

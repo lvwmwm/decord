@@ -1,9 +1,9 @@
-// Module ID: 16985
-// Function ID: 16986
+// Module ID: 16999
+// Function ID: 17000
 // Name: NotifSettings
 // Dependencies: [2]
 
-// Module 16985 (NotifSettings)
+// Module 16999 (NotifSettings)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/NotifSettings.tsx");

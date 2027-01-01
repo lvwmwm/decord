@@ -1,16 +1,16 @@
-// Module ID: 13573
-// Function ID: 13574
+// Module ID: 13584
+// Function ID: 13585
 // Name: CheckpointEmphasis
-// Dependencies: [19, 17, 6339, 21, 1363, 6707, 5398, 575, 5947, 5964, 8276, 5926, 2]
+// Dependencies: [19, 17, 6339, 21, 1363, 6707, 5398, 575, 5947, 5964, 8277, 5926, 2]
 // Exports: default
 
-// Module 13573 (CheckpointEmphasis)
+// Module 13584 (CheckpointEmphasis)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import useFontScale from "useFontScale" /* 5947 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5964 */;
 import CheckpointConstants from "CheckpointConstants" /* 6339 */;
-import inlineStyles from "inlineStyles" /* 8276 */;
+import inlineStyles from "inlineStyles" /* 8277 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

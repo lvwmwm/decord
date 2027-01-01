@@ -1,17 +1,17 @@
-// Module ID: 14126
-// Function ID: 14127
+// Module ID: 14139
+// Function ID: 14140
 // Name: useGuildPowerupNewPerkMarketingVersion
-// Dependencies: [19, 5262, 5330, 8698, 1071, 504, 8617, 9449, 2]
+// Dependencies: [19, 5262, 5330, 8699, 1071, 504, 8618, 9451, 2]
 // Exports: default
 
-// Module 14126 (useGuildPowerupNewPerkMarketingVersion)
+// Module 14139 (useGuildPowerupNewPerkMarketingVersion)
 import Constants from "Constants" /* 1071 */;
-import Powerups from "Powerups" /* 8617 */;
-import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9449 */;
+import Powerups from "Powerups" /* 8618 */;
+import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9451 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8698 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8699 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

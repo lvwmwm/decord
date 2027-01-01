@@ -1,17 +1,17 @@
-// Module ID: 19304
-// Function ID: 19305
+// Module ID: 19318
+// Function ID: 19319
 // Name: YouBarName
-// Dependencies: [19, 17, 5987, 5250, 5330, 5787, 5340, 7976, 5591, 21, 5398, 575, 10668, 9577, 11372, 504, 9075, 10832, 5788, 10830, 10831, 19305, 10828, 10848, 5926, 5599, 2]
+// Dependencies: [19, 17, 5987, 5250, 5330, 5787, 5340, 7976, 5591, 21, 5398, 575, 10670, 9579, 11376, 504, 9076, 10834, 5788, 10832, 10833, 19319, 10830, 10850, 5926, 5599, 2]
 
-// Module 19304 (YouBarName)
+// Module 19318 (YouBarName)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GuildTagDefault from "GuildTag" /* 9577 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10668 */;
-import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10830 */;
-import useUserVoiceActivity from "useUserVoiceActivity" /* 10831 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 11372 */;
-import shouldShowActivityStatusDefault from "shouldShowActivityStatus" /* 19305 */;
+import GuildTagDefault from "GuildTag" /* 9579 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10670 */;
+import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10832 */;
+import useUserVoiceActivity from "useUserVoiceActivity" /* 10833 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 11376 */;
+import shouldShowActivityStatusDefault from "shouldShowActivityStatus" /* 19319 */;
 import react from "react" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -58,11 +58,11 @@ const memoResult = react.memo(function YouName(userId) {
   let obj = userId(504);
   let items = [SelfPresenceStore];
   const stateFromStores = obj.useStateFromStores(items, () => status.getStatus());
-  let obj2 = userId(9075);
+  let obj2 = userId(9076);
   const customStatusActivity = obj2.useCustomStatusActivity();
   let state;
-  const useGameMentionsAsPlainText = userId(10832).useGameMentionsAsPlainText;
-  userId(10832);
+  const useGameMentionsAsPlainText = userId(10834).useGameMentionsAsPlainText;
+  userId(10834);
   if (customStatusActivity != null) {
     state = customStatusActivity.state;
   }
@@ -86,7 +86,7 @@ const memoResult = react.memo(function YouName(userId) {
   let obj4 = { style: tmp.statusRow, children: tmp10Result };
   if (stateFromStores1) {
     let obj5 = { userId, emojiSize: 16, maxFontSizeMultiplier: 1.75 };
-    tmp10Result = tmp12(stateFromStores(10828), obj5);
+    tmp10Result = tmp12(stateFromStores(10830), obj5);
   } else {
     let emoji;
     const tmp13 = closure_13;
@@ -96,7 +96,7 @@ const memoResult = react.memo(function YouName(userId) {
     let tmp12Result2 = null;
     if (null != emoji) {
       const obj6 = { size: 16, style: tmp.statusEmoji, emoji: customStatusActivity.emoji };
-      tmp12Result2 = tmp12(stateFromStores(10848), obj6);
+      tmp12Result2 = tmp12(stateFromStores(10850), obj6);
     }
     const items3 = [tmp12Result2, ];
     const obj7 = { variant: "body-xs/medium", color: "text-muted", lineClamp: 1, ellipsizeMode: "tail", maxFontSizeMultiplier: 1.75, style: tmp.statusText, children: humanizeStatusResult };

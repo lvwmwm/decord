@@ -1,37 +1,74 @@
 // Module ID: 16855
 // Function ID: 16856
-// Dependencies: [16770, 16856]
-// Exports: getSupportedNumberingSystems
+// Dependencies: [16856, 16857, 1161, 16858, 16859]
+// Exports: getCalendarPreferenceDataForRegion, getHourCyclesPreferenceDataForLocaleOrRegion, getTimeZonePreferenceForRegion, getWeekDataForRegion
 
 // Module 16855
-const require = globalThis.__r;
-let _require;
+import _mod1161 from "module_1161" /* 1161 */;
+import calendars2 from "calendars" /* 16856 */;
+import hourCycles from "hourCycles" /* 16857 */;
+import timezones from "timezones" /* 16858 */;
+import weekData2 from "weekData" /* 16859 */;
 
 
-export function getSupportedNumberingSystems(locale) {
-  _require = locale;
-  const numberingSystemNames = require("numberingSystemNames").numberingSystemNames;
-  return numberingSystemNames.filter((item) => {
-    function isSupportedNumberingSystem(item, arg1) {
-      let str = arg1;
-      if (undefined === arg1) {
-        str = "en";
+export function getCalendarPreferenceDataForRegion(region) {
+  let str = null;
+  if (region) {
+    str = region.toUpperCase();
+  }
+  const calendars = calendars2.calendars;
+  if (!str) {
+    str = "";
+  }
+  const arr = calendars[str] || calendars2.calendars["001"];
+  return arr.map((item) => {
+    let str = "gregory";
+    if ("gregorian" !== item) {
+      let str2 = "islamicc";
+      if ("islamic-civil" !== item) {
+        str2 = item;
       }
-      try {
-        const concat = "".concat;
-        const createMemoizedNumberFormat = locale(closure_1_1[0]).createMemoizedNumberFormat;
-        const combined = "".concat(str, "-u-nu-");
-        const memoizedNumberFormat = createMemoizedNumberFormat(combined.concat(item));
-        const obj3 = memoizedNumberFormat;
-        if (memoizedNumberFormat.resolvedOptions().numberingSystem !== item) {
-          if ("123" === obj3.format(123)) {
-            return false;
-          }
-        }
-        return true;
-      } catch (err) {
-      }
+      str = str2;
     }
-    return isSupportedNumberingSystem(item, locale);
+    return str;
   });
+}
+export function getHourCyclesPreferenceDataForLocaleOrRegion(locale, region) {
+  const formatted = locale.toLowerCase();
+  let str = "";
+  if (region) {
+    str = region.toUpperCase();
+  }
+  let v001 = hourCycles.hourCycles[formatted] || tmp2(16857).hourCycles[str];
+  if (!v001) {
+    const concat = "".concat;
+    v001 = tmp2(16857).hourCycles["".concat("", formatted, "-001")];
+  }
+  if (!v001) {
+    v001 = tmp2(16857).hourCycles["001"];
+  }
+  const tmp2Result = _mod1161;
+  return tmp2Result.__spreadArray([], v001, true);
+}
+export function getTimeZonePreferenceForRegion(region) {
+  const formatted = region.toLowerCase();
+  const items = [];
+  if (timezones.timezones[formatted]) {
+    const tmp2Result = _mod1161;
+    return tmp2Result.__spreadArray(items, timezones.timezones[formatted], true);
+  } else {
+    return items;
+  }
+}
+export function getWeekDataForRegion(region) {
+  let str = "";
+  if (region) {
+    str = region.toUpperCase();
+  }
+  const weekData = weekData2.weekData;
+  if (!str) {
+    str = "001";
+  }
+  const tmp3 = weekData[str] || weekData2.weekData["001"];
+  return tmp3;
 }

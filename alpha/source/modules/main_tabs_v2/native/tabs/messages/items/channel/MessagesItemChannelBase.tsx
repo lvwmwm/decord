@@ -1,15 +1,15 @@
-// Module ID: 18874
-// Function ID: 18875
+// Module ID: 18888
+// Function ID: 18889
 // Name: MessagesItemChannelBase
-// Dependencies: [19, 17, 5787, 5577, 5340, 5302, 6266, 1392, 21, 5398, 575, 504, 18875, 10852, 1383, 8191, 5966, 10879, 7032, 9457, 1114, 9036, 18876, 9306, 9032, 18877, 9092, 18878, 5788, 2]
+// Dependencies: [19, 17, 5787, 5577, 5340, 5302, 6266, 1392, 21, 5398, 575, 504, 18889, 10854, 1383, 8192, 5966, 10881, 7032, 9459, 1114, 9037, 18890, 9308, 9033, 18891, 9093, 18892, 5788, 2]
 
-// Module 18874 (MessagesItemChannelBase)
+// Module 18888 (MessagesItemChannelBase)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import transitionToChannel from "transitionToChannel" /* 5966 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10879 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8192 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10881 */;
 import react from "react" /* 19 */;
 import PresenceStore from "PresenceStore" /* 5787 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
@@ -99,7 +99,7 @@ const memoResult = react.memo(function MessagesItemChannelBase(channel) {
       obj3 = { status: PresenceStore.getStatus(channel.getRecipientId()), activities };
       const obj2 = { status: PresenceStore.getStatus(channel.getRecipientId()), activities };
     } else {
-      obj3 = { status: "AnalyticEvents", activities: "Symbol" };
+      obj3 = { status: "fileFinishedImporting", activities: "AnalyticEvents" };
     }
     return obj3;
   });

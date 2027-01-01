@@ -1,11 +1,11 @@
-// Module ID: 20916
-// Function ID: 20917
+// Module ID: 20922
+// Function ID: 20923
 // Name: SearchTokensManager
-// Dependencies: [2200, 7786, 12611, 2]
+// Dependencies: [2200, 7786, 12622, 2]
 
-// Module 20916 (SearchTokensManager)
+// Module 20922 (SearchTokensManager)
 import IntlLoaderStore from "IntlLoaderStore" /* 2200 */;
-import SearchUtils from "SearchUtils" /* 12611 */;
+import SearchUtils from "SearchUtils" /* 12622 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 

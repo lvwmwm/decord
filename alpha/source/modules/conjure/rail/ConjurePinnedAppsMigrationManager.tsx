@@ -1,16 +1,16 @@
-// Module ID: 20775
-// Function ID: 20776
+// Module ID: 20781
+// Function ID: 20782
 // Name: ConjurePinnedAppsMigrationManager
-// Dependencies: [5, 1234, 502, 5552, 7994, 1081, 572, 7995, 5231, 8000, 7786, 2]
+// Dependencies: [5, 1234, 502, 5552, 7995, 1081, 572, 7996, 5231, 8001, 7786, 2]
 
-// Module 20775 (ConjurePinnedAppsMigrationManager)
+// Module 20781 (ConjurePinnedAppsMigrationManager)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import conjureLegacyPinnedApps from "conjureLegacyPinnedApps" /* 7995 */;
+import conjureLegacyPinnedApps from "conjureLegacyPinnedApps" /* 7996 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePinnedAppsStore from "ConjurePinnedAppsStore" /* 7994 */;
+import ConjurePinnedAppsStore from "ConjurePinnedAppsStore" /* 7995 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 
@@ -75,12 +75,12 @@ function migrateLegacyPinnedConjureApps() {
   if (null != id) {
     const tmp12 = UserSettingsTypes;
     if (UserSettingsProtoStore.hasLoaded(UserSettingsTypes.PRELOADED_USER_SETTINGS)) {
-      obj = found(7995);
+      obj = found(7996);
       const legacyPinnedProjectIds = obj.getLegacyPinnedProjectIds(id);
       if (0 !== legacyPinnedProjectIds.length) {
         if (null == UserSettingsProtoStore.getFullState()[tmp12.PRELOADED_USER_SETTINGS].editInfo.protoToSave) {
           c9 = false;
-          found = legacyPinnedProjectIds.filter(tmp2(7995).isValidFixed64Id);
+          found = legacyPinnedProjectIds.filter(tmp2(7996).isValidFixed64Id);
           const conjure = obj4.settings.conjure;
           let pinnedProjectIds;
           if (conjure != null) {
@@ -90,7 +90,7 @@ function migrateLegacyPinnedConjureApps() {
             pinnedProjectIds = [];
           }
           const _Math = Math;
-          let bound = Math.max(0, tmp2(7995).MAX_PINNED_CONJURE_APPS - pinnedProjectIds.length);
+          let bound = Math.max(0, tmp2(7996).MAX_PINNED_CONJURE_APPS - pinnedProjectIds.length);
           const found1 = found.filter((item) => !pinnedProjectIds.includes(item));
           if (0 !== found1.slice(0, bound).length) {
             const PreloadedUserSettingsActionCreators = tmp2(5231).PreloadedUserSettingsActionCreators;
@@ -122,7 +122,7 @@ function migrateLegacyPinnedConjureApps() {
             }));
             let result = set.size > 0;
             if (result) {
-              const tmp2Result = found(7995);
+              const tmp2Result = found(7996);
               result = tmp2Result.removeLegacyPinnedProjectIds(id, set);
             }
             if (result) {
@@ -256,7 +256,7 @@ function handleUserSettingsProtoUpdate(local) {
       if (local.settings.type === UserSettingsTypes.PRELOADED_USER_SETTINGS) {
         const id = AuthenticationStore.getId();
         if (null != id) {
-          const obj3 = pinnedProjectIds(7995);
+          const obj3 = pinnedProjectIds(7996);
           const legacyPinnedProjectIds = obj3.getLegacyPinnedProjectIds(id);
           if (0 !== legacyPinnedProjectIds.length) {
             const conjure = local.settings.proto.conjure;
@@ -281,7 +281,7 @@ function handleUserSettingsProtoUpdate(local) {
             }));
             let result = set.size > 0;
             if (result) {
-              const tmp13Result = pinnedProjectIds(7995);
+              const tmp13Result = pinnedProjectIds(7996);
               result = tmp13Result.removeLegacyPinnedProjectIds(id, set);
             }
             if (result) {
@@ -290,7 +290,7 @@ function handleUserSettingsProtoUpdate(local) {
             const tmp6 = c9;
             if (tmp6) {
               c9 = false;
-              const tmp13Result2 = pinnedProjectIds(7995);
+              const tmp13Result2 = pinnedProjectIds(7996);
               if (tmp13Result2.getLegacyPinnedProjectIds(id).length > 0) {
                 deferMigrateForUser(id);
               }

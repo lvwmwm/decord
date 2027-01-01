@@ -1,18 +1,18 @@
-// Module ID: 14314
-// Function ID: 14315
+// Module ID: 14327
+// Function ID: 14328
 // Name: ContactSyncLandingOnboardingRedesign
-// Dependencies: [5, 19, 17, 6748, 21, 5398, 575, 7109, 6755, 6122, 14315, 5926, 1114, 5940, 14316, 14307, 2]
+// Dependencies: [5, 19, 17, 6748, 21, 5398, 575, 7109, 6755, 6122, 14328, 5926, 1114, 5940, 14329, 14320, 2]
 // Exports: default
 
-// Module 14314 (ContactSyncLandingOnboardingRedesign)
+// Module 14327 (ContactSyncLandingOnboardingRedesign)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 6748 */;
 import NavigatorConstants from "NavigatorConstants" /* 7109 */;
-import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 14307 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14315 */;
-import ContactSyncErrorDefault from "ContactSyncError" /* 14316 */;
+import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 14320 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14328 */;
+import ContactSyncErrorDefault from "ContactSyncError" /* 14329 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

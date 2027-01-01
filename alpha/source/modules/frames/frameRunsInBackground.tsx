@@ -1,10 +1,10 @@
-// Module ID: 12299
-// Function ID: 12300
+// Module ID: 12310
+// Function ID: 12311
 // Name: frameRunsInBackground
 // Dependencies: [5580, 2]
 // Exports: default
 
-// Module 12299 (frameRunsInBackground)
+// Module 12310 (frameRunsInBackground)
 import FramesConstants from "FramesConstants" /* 5580 */;
 import size from "module_2" /* 2 */;
 

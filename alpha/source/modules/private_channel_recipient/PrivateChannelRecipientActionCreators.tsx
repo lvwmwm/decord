@@ -1,9 +1,9 @@
-// Module ID: 13640
-// Function ID: 13641
+// Module ID: 13651
+// Function ID: 13652
 // Name: PrivateChannelRecipientActionCreators
 // Dependencies: [1071, 1289, 2]
 
-// Module 13640 (PrivateChannelRecipientActionCreators)
+// Module 13651 (PrivateChannelRecipientActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import size from "module_2" /* 2 */;

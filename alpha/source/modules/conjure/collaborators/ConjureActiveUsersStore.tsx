@@ -1,16 +1,16 @@
-// Module ID: 8057
-// Function ID: 8058
+// Module ID: 8058
+// Function ID: 8059
 // Name: ConjureActiveUsersStore
 // Dependencies: [5787, 1071, 5789, 504, 572, 2]
 
-// Module 8057 (ConjureActiveUsersStore)
+// Module 8058 (ConjureActiveUsersStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import PresenceStore from "PresenceStore" /* 5787 */;
 import size_mod from "module_2" /* 2 */;
 
-const f96394 = (party) => {
+const f96458 = (party) => {
   const obj = closure_1_0(closure_1_1[2]);
   let result = obj.isConjurePresenceActivity(party);
   if (result) {
@@ -86,7 +86,7 @@ function setPresenceUser(arg0, value) {
 }
 function syncPresenceUser(arg0) {
   const unfilteredActivities = PresenceStore.getUnfilteredActivities(arg0);
-  const found = unfilteredActivities.find(f96394);
+  const found = unfilteredActivities.find(f96458);
   let id;
   const tmp = setPresenceUser;
   if (found != null) {
@@ -180,7 +180,7 @@ class ConjureActiveUsersStore extends Store {
                 const tmp2 = closure_1;
                 if (!tmp3) {
                   const unfilteredActivities = obj.getUnfilteredActivities(item, tmp2);
-                  const found = unfilteredActivities.find(f96394);
+                  const found = unfilteredActivities.find(f96458);
                   let id;
                   if (found != null) {
                     let party = found.party;
@@ -239,7 +239,7 @@ let obj = {
     if (hasItem) {
       const id = user.id;
       const unfilteredActivities = PresenceStore.getUnfilteredActivities(id);
-      const found = unfilteredActivities.find(f96394);
+      const found = unfilteredActivities.find(f96458);
       let id1;
       const tmp2 = setPresenceUser;
       if (found != null) {

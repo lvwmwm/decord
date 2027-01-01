@@ -1,10 +1,10 @@
-// Module ID: 14642
-// Function ID: 14643
+// Module ID: 14655
+// Function ID: 14656
 // Name: PremiumReferralIncentivesExperiment
 // Dependencies: [1456, 2]
 // Exports: usePremiumReferralIncentivesVariant
 
-// Module 14642 (PremiumReferralIncentivesExperiment)
+// Module 14655 (PremiumReferralIncentivesExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

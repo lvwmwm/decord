@@ -1,22 +1,22 @@
-// Module ID: 14148
-// Function ID: 14149
+// Module ID: 14161
+// Function ID: 14162
 // Name: GuildBoostingMarketingUtils
-// Dependencies: [1394, 9723, 14149, 11838, 14151, 14153, 10338, 9430, 11485, 10086, 6988, 11617, 2]
+// Dependencies: [1394, 9725, 14162, 11849, 14164, 14166, 10340, 9432, 11494, 10088, 6988, 11628, 2]
 // Exports: getIconForPerk
 
-// Module 14148 (GuildBoostingMarketingUtils)
+// Module 14161 (GuildBoostingMarketingUtils)
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import StageIcon from "StageIcon" /* 6988 */;
-import ShieldUserIcon from "ShieldUserIcon" /* 9430 */;
-import ReactionIcon from "ReactionIcon" /* 9723 */;
-import StarIcon from "StarIcon" /* 10086 */;
-import UploadIcon from "UploadIcon" /* 10338 */;
-import ImagesIcon from "ImagesIcon" /* 11485 */;
-import StickerIcon from "StickerIcon" /* 11617 */;
-import GifIcon from "GifIcon" /* 11838 */;
-import SoundboardIcon from "SoundboardIcon" /* 14149 */;
-import HeadphonesIcon from "HeadphonesIcon" /* 14151 */;
-import ScreenArrowIcon from "ScreenArrowIcon" /* 14153 */;
+import ShieldUserIcon from "ShieldUserIcon" /* 9432 */;
+import ReactionIcon from "ReactionIcon" /* 9725 */;
+import StarIcon from "StarIcon" /* 10088 */;
+import UploadIcon from "UploadIcon" /* 10340 */;
+import ImagesIcon from "ImagesIcon" /* 11494 */;
+import StickerIcon from "StickerIcon" /* 11628 */;
+import GifIcon from "GifIcon" /* 11849 */;
+import SoundboardIcon from "SoundboardIcon" /* 14162 */;
+import HeadphonesIcon from "HeadphonesIcon" /* 14164 */;
+import ScreenArrowIcon from "ScreenArrowIcon" /* 14166 */;
 import size from "module_2" /* 2 */;
 
 const PerkIcons = PremiumConstants.PerkIcons;

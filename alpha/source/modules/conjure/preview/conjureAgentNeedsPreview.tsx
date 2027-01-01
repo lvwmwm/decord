@@ -1,11 +1,11 @@
-// Module ID: 8037
-// Function ID: 8038
+// Module ID: 8038
+// Function ID: 8039
 // Name: conjureAgentNeedsPreview
-// Dependencies: [7981, 8038, 504, 2]
+// Dependencies: [7981, 8039, 504, 2]
 // Exports: conjureAgentNeedsPreview, useConjureAgentNeedsPreview
 
-// Module 8037 (conjureAgentNeedsPreview)
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 8038 */;
+// Module 8038 (conjureAgentNeedsPreview)
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 8039 */;
 import ConjureChatStore from "ConjureChatStore" /* 7981 */;
 import size from "module_2" /* 2 */;
 

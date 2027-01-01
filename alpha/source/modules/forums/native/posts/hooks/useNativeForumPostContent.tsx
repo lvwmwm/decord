@@ -1,10 +1,10 @@
-// Module ID: 13163
-// Function ID: 13164
+// Module ID: 13174
+// Function ID: 13175
 // Name: useNativeForumPostContent
 // Dependencies: [1071, 5398, 1114, 6793, 6721, 2]
 // Exports: default
 
-// Module 13163 (useNativeForumPostContent)
+// Module 13174 (useNativeForumPostContent)
 import Constants from "Constants" /* 1071 */;
 import intl10 from "intl" /* 1114 */;
 import StickersUtils from "StickersUtils" /* 6721 */;

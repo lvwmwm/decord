@@ -1,16 +1,16 @@
-// Module ID: 13609
-// Function ID: 13610
+// Module ID: 13620
+// Function ID: 13621
 // Name: TraitOptionItem
-// Dependencies: [17, 6339, 21, 575, 6707, 5398, 6340, 8916, 8276, 6386, 6122, 5432, 2]
+// Dependencies: [17, 6339, 21, 575, 6707, 5398, 6340, 8917, 8277, 6386, 6122, 5432, 2]
 // Exports: default
 
-// Module 13609 (TraitOptionItem)
+// Module 13620 (TraitOptionItem)
 import nativeDefault from "native" /* 575 */;
 import react_native from "react-native" /* 5432 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6340 */;
 import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6386 */;
-import inlineStyles from "inlineStyles" /* 8276 */;
+import inlineStyles from "inlineStyles" /* 8277 */;
 import react_native2 from "react-native" /* 17 */;
 import CheckpointConstants from "CheckpointConstants" /* 6339 */;
 import Fragment from "Fragment" /* 21 */;
@@ -32,7 +32,7 @@ let metroImportDefault;
 let metroRequire;
 let obj4;
 let tmp2;
-const NitroWheelIcon = tmp2(8916);
+const NitroWheelIcon = tmp2(8917);
 function RarityIndicator(rarity) {
   let tmp4Result;
   rarity = rarity.rarity;
@@ -127,7 +127,7 @@ function AssetShape(arg0) {
   if (tmp13Result) {
     const _HermesInternal = HermesInternal;
     const obj6 = { points: obj2[size], fill: "url(#" + checkpointTraitGradient + ")" };
-    const Polygon2 = tmp14(8276).Polygon;
+    const Polygon2 = tmp14(8277).Polygon;
     tmp13Result = tmp13(Polygon2, obj6);
   }
   items1[2] = tmp13Result;

@@ -1,16 +1,16 @@
-// Module ID: 11880
-// Function ID: 11881
+// Module ID: 11891
+// Function ID: 11892
 // Name: HorizontalAutocompleteWrapper
-// Dependencies: [19, 1071, 21, 11881, 12084, 12087, 1662, 5952, 7793, 2]
+// Dependencies: [19, 1071, 21, 11892, 12095, 12098, 1662, 5952, 7793, 2]
 // Exports: default
 
-// Module 11880 (HorizontalAutocompleteWrapper)
+// Module 11891 (HorizontalAutocompleteWrapper)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-let item, keyExtractor, results;
+let item, results;
 
 function getItemKey(type) {
   type = type.type;
@@ -47,7 +47,7 @@ export default function HorizontalAutocompleteWrapper(channel) {
   channel = channel.channel;
   const onPressAutocompleteItem = channel.onPressAutocompleteItem;
   results = undefined;
-  keyExtractor = undefined;
+  let keyExtractor;
   let tmp2 = results;
   ({ style, text, selection } = channel);
   let obj = channel(results[3]);

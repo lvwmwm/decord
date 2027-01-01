@@ -1,12 +1,12 @@
-// Module ID: 7994
-// Function ID: 7995
+// Module ID: 7995
+// Function ID: 7996
 // Name: ConjurePinnedAppsStore
-// Dependencies: [1234, 502, 7995, 504, 572, 2]
+// Dependencies: [1234, 502, 7996, 504, 572, 2]
 
-// Module 7994 (ConjurePinnedAppsStore)
+// Module 7995 (ConjurePinnedAppsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureLegacyPinnedApps from "conjureLegacyPinnedApps" /* 7995 */;
+import conjureLegacyPinnedApps from "conjureLegacyPinnedApps" /* 7996 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;

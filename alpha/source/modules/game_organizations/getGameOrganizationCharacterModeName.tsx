@@ -1,12 +1,12 @@
-// Module ID: 12158
-// Function ID: 12159
+// Module ID: 12169
+// Function ID: 12170
 // Name: getGameOrganizationCharacterModeName
-// Dependencies: [12152, 12149, 2]
+// Dependencies: [12163, 12160, 2]
 // Exports: default
 
-// Module 12158 (getGameOrganizationCharacterModeName)
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12149 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 12152 */;
+// Module 12169 (getGameOrganizationCharacterModeName)
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12160 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 12163 */;
 import size from "module_2" /* 2 */;
 
 let closure_1 = GameOrganizationInviteConstants.GameOrganizationCharacterMode;

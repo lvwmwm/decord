@@ -1,38 +1,38 @@
-// Module ID: 14869
-// Function ID: 14870
+// Module ID: 14882
+// Function ID: 14883
 // Name: VoiceChannelEffectsUtils
-// Dependencies: [1392, 14870, 14871, 14872, 14873, 14874, 14875, 14876, 14877, 14878, 14879, 14880, 14881, 14882, 14883, 14884, 14885, 14886, 14887, 14888, 14889, 14890, 14891, 14892, 12, 1453, 1419, 5344, 5348, 1114, 2]
+// Dependencies: [1392, 14883, 14884, 14885, 14886, 14887, 14888, 14889, 14890, 14891, 14892, 14893, 14894, 14895, 14896, 14897, 14898, 14899, 14900, 14901, 14902, 14903, 14904, 14905, 12, 1453, 1419, 5344, 5348, 1114, 2]
 // Exports: getEffectAnnouncement, getEffectUrl, sampleAnimationId
 
-// Module 14869 (VoiceChannelEffectsUtils)
+// Module 14882 (VoiceChannelEffectsUtils)
 import intl4 from "intl" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1453 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5344 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14871 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14872 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 14873 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 14874 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 14875 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 14876 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 14877 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 14878 */;
-import AssetRegistryDefault9 from "AssetRegistry" /* 14879 */;
-import AssetRegistryDefault10 from "AssetRegistry" /* 14880 */;
-import AssetRegistryDefault11 from "AssetRegistry" /* 14881 */;
-import AssetRegistryDefault12 from "AssetRegistry" /* 14882 */;
-import AssetRegistryDefault13 from "AssetRegistry" /* 14883 */;
-import AssetRegistryDefault14 from "AssetRegistry" /* 14884 */;
-import AssetRegistryDefault15 from "AssetRegistry" /* 14885 */;
-import AssetRegistryDefault16 from "AssetRegistry" /* 14886 */;
-import AssetRegistryDefault17 from "AssetRegistry" /* 14887 */;
-import AssetRegistryDefault18 from "AssetRegistry" /* 14888 */;
-import AssetRegistryDefault19 from "AssetRegistry" /* 14889 */;
-import AssetRegistryDefault20 from "AssetRegistry" /* 14890 */;
-import AssetRegistryDefault21 from "AssetRegistry" /* 14891 */;
-import AssetRegistryDefault22 from "AssetRegistry" /* 14892 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14884 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14885 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 14886 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 14887 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 14888 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 14889 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 14890 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 14891 */;
+import AssetRegistryDefault9 from "AssetRegistry" /* 14892 */;
+import AssetRegistryDefault10 from "AssetRegistry" /* 14893 */;
+import AssetRegistryDefault11 from "AssetRegistry" /* 14894 */;
+import AssetRegistryDefault12 from "AssetRegistry" /* 14895 */;
+import AssetRegistryDefault13 from "AssetRegistry" /* 14896 */;
+import AssetRegistryDefault14 from "AssetRegistry" /* 14897 */;
+import AssetRegistryDefault15 from "AssetRegistry" /* 14898 */;
+import AssetRegistryDefault16 from "AssetRegistry" /* 14899 */;
+import AssetRegistryDefault17 from "AssetRegistry" /* 14900 */;
+import AssetRegistryDefault18 from "AssetRegistry" /* 14901 */;
+import AssetRegistryDefault19 from "AssetRegistry" /* 14902 */;
+import AssetRegistryDefault20 from "AssetRegistry" /* 14903 */;
+import AssetRegistryDefault21 from "AssetRegistry" /* 14904 */;
+import AssetRegistryDefault22 from "AssetRegistry" /* 14905 */;
 import UserStore from "UserStore" /* 1392 */;
-import VoiceChannelEffectsConstants from "VoiceChannelEffectsConstants" /* 14870 */;
+import VoiceChannelEffectsConstants from "VoiceChannelEffectsConstants" /* 14883 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -120,28 +120,28 @@ export function getEffectUrl(emoji) {
 export function getEffectAnnouncement(items) {
   let username2;
   let username4;
-  const f111488 = (item) => {
+  const f111599 = (item) => {
     let tmp = item[emojiName];
     if (tmp == null) {
       tmp = null;
     }
     return tmp;
   };
-  const f111489 = (item) => null != item;
+  const f111600 = (item) => null != item;
   if (items.length < 1) {
     return "";
   } else {
     let joined;
     const userId = "userId";
     const arr = module_12(items);
-    const mapped = arr.map(f111488);
-    const found = mapped.filter(f111489);
+    const mapped = arr.map(f111599);
+    const found = mapped.filter(f111600);
     const iter = found.uniq();
     const valueResult = iter.value();
     const emojiName = "emojiName";
     const arr4 = module_12(items);
-    const mapped1 = arr4.map(f111488);
-    const found1 = mapped1.filter(f111489);
+    const mapped1 = arr4.map(f111599);
+    const found1 = mapped1.filter(f111600);
     const iter2 = found1.uniq();
     const valueResult2 = iter2.value();
     if (valueResult2.length < 2) {

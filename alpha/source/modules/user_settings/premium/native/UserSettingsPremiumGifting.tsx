@@ -1,28 +1,28 @@
-// Module ID: 14798
-// Function ID: 14799
+// Module ID: 14811
+// Function ID: 14812
 // Name: UserSettingsPremiumGifting
-// Dependencies: [32, 19, 17, 9095, 2188, 8570, 1071, 1394, 21, 5398, 575, 7114, 10454, 1509, 1637, 504, 14799, 12, 6154, 10457, 9828, 8980, 14801, 14802, 10562, 8573, 10459, 9100, 7527, 7531, 10326, 6122, 14803, 5926, 1114, 14804, 14810, 2999, 14814, 14826, 14829, 14831, 10488, 7533, 3031, 14832, 6868, 2]
+// Dependencies: [32, 19, 17, 9096, 2188, 8571, 1071, 1394, 21, 5398, 575, 7114, 10456, 1509, 1637, 504, 14812, 12, 6154, 10459, 9830, 8981, 14814, 14815, 10564, 8574, 10461, 9101, 7527, 7531, 10328, 6122, 14816, 5926, 1114, 14817, 14823, 2999, 14827, 14839, 14842, 14844, 10490, 7533, 3031, 14845, 6868, 2]
 // Exports: default
 
-// Module 14798 (UserSettingsPremiumGifting)
+// Module 14811 (UserSettingsPremiumGifting)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import GiftCodeUtils from "GiftCodeUtils" /* 6154 */;
 import TableRowGroup from "TableRowGroup" /* 7114 */;
 import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7527 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7531 */;
-import EntitlementActionCreators from "EntitlementActionCreators" /* 8573 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10326 */;
-import BillingActionCreatorsDefault from "BillingActionCreators" /* 10459 */;
-import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14799 */;
-import OutboundPromotionCardDefault from "OutboundPromotionCard" /* 14804 */;
-import EntitlementGiftGroupCardDefault from "EntitlementGiftGroupCard" /* 14814 */;
+import EntitlementActionCreators from "EntitlementActionCreators" /* 8574 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10328 */;
+import BillingActionCreatorsDefault from "BillingActionCreators" /* 10461 */;
+import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14812 */;
+import OutboundPromotionCardDefault from "OutboundPromotionCard" /* 14817 */;
+import EntitlementGiftGroupCardDefault from "EntitlementGiftGroupCard" /* 14827 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9096 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
-import EntitlementStore from "EntitlementStore" /* 8570 */;
+import EntitlementStore from "EntitlementStore" /* 8571 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import Fragment from "Fragment" /* 21 */;

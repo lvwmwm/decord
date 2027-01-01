@@ -1,20 +1,20 @@
-// Module ID: 16501
-// Function ID: 16502
+// Module ID: 16515
+// Function ID: 16516
 // Name: useConjureServerWidgetOffers
-// Dependencies: [5, 19, 7990, 5262, 1392, 11039, 559, 16502, 16503, 8029, 1289, 504, 1456, 5791, 11038, 15565, 8045, 2]
+// Dependencies: [5, 19, 7991, 5262, 1392, 11041, 559, 16516, 16517, 8030, 1289, 504, 1456, 5791, 11040, 15579, 8046, 2]
 // Exports: default
 
-// Module 16501 (useConjureServerWidgetOffers)
+// Module 16515 (useConjureServerWidgetOffers)
 import BackoffDefault from "Backoff" /* 559 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8045 */;
-import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 16502 */;
-import useAddableWidgets from "useAddableWidgets" /* 16503 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8046 */;
+import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 16516 */;
+import useAddableWidgets from "useAddableWidgets" /* 16517 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7990 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7991 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 11039 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 11041 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -104,7 +104,7 @@ let obj = function _loadWidgetConfigs() {
                       closure_0 = undefined;
                       if (closure_0()) {
                         c6 = 3;
-                        const obj5 = { value: { v: "DARK" }, done: true };
+                        const obj5 = { value: { v: "diversity" }, done: true };
                         return obj5;
                       } else {
                         c4 = 1;
@@ -159,7 +159,7 @@ let obj = function _loadWidgetConfigs() {
                         return obj10;
                       } else if (closure_130_0()) {
                         c6 = 3;
-                        const obj11 = { value: { v: "DARK" }, done: true };
+                        const obj11 = { value: { v: "diversity" }, done: true };
                         return obj11;
                       } else {
                         c4 = 2;

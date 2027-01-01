@@ -1,11 +1,11 @@
-// Module ID: 14291
-// Function ID: 14292
+// Module ID: 14304
+// Function ID: 14305
 // Name: GuildDirectoryRowGenerator
-// Dependencies: [13934, 13933, 1114, 2]
+// Dependencies: [13945, 13944, 1114, 2]
 // Exports: generateDirectoryRows
 
-// Module 14291 (GuildDirectoryRowGenerator)
-import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13934 */;
+// Module 14304 (GuildDirectoryRowGenerator)
+import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13945 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -32,12 +32,12 @@ export function generateDirectoryRows(arg0, arr, currentCategoryId) {
   if (0 === arr.length) {
     return [];
   } else if (currentCategoryId !== DirectoryEntryCategories.ALL) {
-    const obj4 = set(13933);
+    const obj4 = set(13944);
     const rankGuildEntriesResult = obj4.rankGuildEntries(arr);
     return rankGuildEntriesResult.map((entry) => ({ type: constants.ENTRY, entry }));
   } else {
     const items = [];
-    const obj5 = set(13933);
+    const obj5 = set(13944);
     const rankByDateAddedResult = obj5.rankByDateAdded(arr);
     const _Set = Set;
     const self = this;
@@ -52,7 +52,7 @@ export function generateDirectoryRows(arg0, arr, currentCategoryId) {
       combined = items.concat(rankByDateAddedResult.map((entry) => ({ type: constants.ENTRY, entry })));
     }
     const found = arr.filter((guildId) => !set.has(guildId.guildId));
-    const tmp13Result = set(13933);
+    const tmp13Result = set(13944);
     const result = tmp13Result.orderByTotalMemberCount(found);
     let combined1 = combined;
     if (result.length > 0) {

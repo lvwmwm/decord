@@ -1,16 +1,16 @@
-// Module ID: 15128
-// Function ID: 15129
+// Module ID: 15141
+// Function ID: 15142
 // Name: SpeakerTileStatuses
-// Dependencies: [19, 17, 2140, 5591, 6248, 21, 5398, 575, 504, 9513, 15072, 14894, 14895, 1189, 15129, 15130, 7151, 2]
+// Dependencies: [19, 17, 2140, 5591, 6248, 21, 5398, 575, 504, 9515, 15085, 14907, 14908, 1189, 15142, 15143, 7151, 2]
 // Exports: BlockedStatus, IgnoredStatus
 
-// Module 15128 (SpeakerTileStatuses)
+// Module 15141 (SpeakerTileStatuses)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7151 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 15130 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 15143 */;
 import react from "react" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import VoiceStateStore from "VoiceStateStore" /* 5591 */;
@@ -41,13 +41,13 @@ const memoResult = react.memo(function VoiceStatus(userId) {
   const tmp = closure_8();
   const obj = userId(504);
   const stateFromStores = obj.useStateFromStores(items, () => MediaEngineStore.isLocalMute(userId), items1);
-  const withLocalSelfMuteDeaf = userId(9513).withLocalSelfMuteDeaf;
-  userId(9513);
+  const withLocalSelfMuteDeaf = userId(9515).withLocalSelfMuteDeaf;
+  userId(9515);
   const items2 = [VoiceStateStore];
   const items3 = [channelId, userId];
   const obj2 = userId(504);
   const stateFromStores1 = obj2.useStateFromStores(items2, () => VoiceStateStore.getVoiceStateForChannel(channelId, userId), items3);
-  const obj3 = userId(9513);
+  const obj3 = userId(9515);
   const result = withLocalSelfMuteDeaf(stateFromStores1, obj3.useLocalSelfMuteDeaf());
   let flag;
   if (result != null) {
@@ -64,15 +64,15 @@ const memoResult = react.memo(function VoiceStatus(userId) {
     flag2 = false;
   }
   if (stateFromStores) {
-    tmp7 = channelId(15072);
+    tmp7 = channelId(15085);
     flag3 = true;
   } else if (flag2) {
-    tmp7 = channelId(14894);
+    tmp7 = channelId(14907);
     flag3 = false;
   } else {
     flag3 = false;
     if (flag) {
-      tmp7 = channelId(14895);
+      tmp7 = channelId(14908);
       flag3 = false;
     }
   }
@@ -95,7 +95,7 @@ const memoResult1 = react.memo(function ModeratorStatus(userId) {
   const tmp = closure_8();
   const obj = userId(504);
   if (obj.useStateFromStores(items, () => StageChannelRoleStore.isModerator(userId, channelId), items1)) {
-    tmp4 = channelId(15129);
+    tmp4 = channelId(15142);
   }
   let tmp6 = null;
   if (null != tmp4) {

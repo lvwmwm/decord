@@ -1,10 +1,10 @@
-// Module ID: 15712
-// Function ID: 15713
+// Module ID: 15726
+// Function ID: 15727
 // Name: conjurePreviewNativeSurfaces
-// Dependencies: [5579, 1071, 8009, 15713, 11057, 11055, 7970, 2]
+// Dependencies: [5579, 1071, 8010, 15727, 11059, 11057, 7970, 2]
 // Exports: beginNativeSurfaceSessionForFrame, holdPreviewGameCaptureAnswers
 
-// Module 15712 (conjurePreviewNativeSurfaces)
+// Module 15726 (conjurePreviewNativeSurfaces)
 import Constants from "Constants" /* 1071 */;
 import RpcCommandInterception from "RpcCommandInterception" /* 7970 */;
 import FramesStore from "FramesStore" /* 5579 */;
@@ -96,7 +96,7 @@ function answerFor(cmd) {
                           return conjureDevicePermissionStatus;
                         })
             };
-            prop = tmp7(11057).CONJURE_DEVICE_PERMISSION_NAMES;
+            prop = tmp7(11059).CONJURE_DEVICE_PERMISSION_NAMES;
           }
           tmp9 = obj3;
         }
@@ -216,15 +216,15 @@ let obj = {
   },
   [RPCCommands.REQUEST_DEVICE_PERMISSIONS]: (args) => {
     let found;
-    const f112963 = (permission) => ({ permission, state: "denied" });
+    const f113082 = (permission) => ({ permission, state: "denied" });
     if (Array.isArray(args.args.permissions)) {
       const permissions = args.args.permissions;
       found = permissions.filter((item) => typeof item === "string");
     } else {
       found = [];
     }
-    obj = { result: { permissions: found.map(f112963) }, answered: "denied; an agent may not grant device access", options: found };
-    ({ permissions: found.map(f112963) });
+    obj = { result: { permissions: found.map(f113082) }, answered: "denied; an agent may not grant device access", options: found };
+    ({ permissions: found.map(f113082) });
     return obj;
   },
   [RPCCommands.CAPTURE_SCREEN]: () => ({ result: { status: "permission_denied" }, answered: "denied; an agent may not capture the screen" }),

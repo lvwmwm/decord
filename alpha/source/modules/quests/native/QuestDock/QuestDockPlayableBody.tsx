@@ -1,15 +1,15 @@
-// Module ID: 17922
-// Function ID: 17923
+// Module ID: 17936
+// Function ID: 17937
 // Name: QuestDockPlayableBody
-// Dependencies: [5, 19, 6272, 21, 17882, 17816, 12335, 12337, 10071, 7835, 9935, 10037, 6279, 9947, 6275, 17923, 10073, 17906, 10058, 17919, 1114, 8273, 12345, 2]
+// Dependencies: [5, 19, 6272, 21, 17896, 17830, 12346, 12348, 10073, 7835, 9937, 10039, 6279, 9949, 6275, 17937, 10075, 17920, 10060, 17933, 1114, 8274, 12356, 2]
 
-// Module 17922 (QuestDockPlayableBody)
+// Module 17936 (QuestDockPlayableBody)
 import Fragment from "Fragment" /* 21 */;
 import QuestConstants from "QuestConstants" /* 6272 */;
 import QuestTypes from "QuestTypes" /* 6275 */;
 import AdCreativeType from "AdCreativeType" /* 6279 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9947 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 10073 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 10075 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

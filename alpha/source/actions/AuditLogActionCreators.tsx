@@ -1,19 +1,19 @@
-// Module ID: 21023
-// Function ID: 21024
+// Module ID: 21029
+// Function ID: 21030
 // Name: AuditLogActionCreators
-// Dependencies: [21018, 1071, 1289, 572, 2]
+// Dependencies: [21024, 1071, 1289, 572, 2]
 // Exports: fetchLogs, fetchNextLogPage, filterByAction, filterByTargetId, filterByUserId
 
-// Module 21023 (AuditLogActionCreators)
+// Module 21029 (AuditLogActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 21018 */;
+import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 21024 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
-const f125998 = (body) => {
+const f126095 = (body) => {
   let application_commands;
   let audit_log_entries;
   let auto_moderation_rules;
@@ -25,7 +25,7 @@ const f125998 = (body) => {
   const obj = DispatcherDefault;
   obj.dispatch({ type: "AUDIT_LOG_FETCH_SUCCESS", logs: audit_log_entries, integrations, users, webhooks, guildScheduledEvents: guild_scheduled_events, automodRules: auto_moderation_rules, threads, applicationCommands: application_commands });
 };
-const f125999 = () => {
+const f126096 = () => {
   const obj = DispatcherDefault;
   return obj.dispatch({ type: "AUDIT_LOG_FETCH_FAIL" });
 };
@@ -72,7 +72,7 @@ export function fetchLogs(guildId, userId, targetId, action) {
       obj.dispatch({ type: "AUDIT_LOG_FETCH_START" });
       const obj2 = { userId, action, targetId };
       const promise = makeRequest(guildId, obj2);
-      return promise.then(f125998, f125999);
+      return promise.then(f126095, f126096);
     }
   }
 }
@@ -130,7 +130,7 @@ export function filterByAction(action, guildId) {
           tmp10Result.dispatch({ type: "AUDIT_LOG_FETCH_START" });
           const obj2 = { userId: null, action, targetId: null };
           const promise = makeRequest(guildId, obj2);
-          nextPromise = promise.then(f125998, f125999);
+          nextPromise = promise.then(f126095, f126096);
         }
       }
       return nextPromise;
@@ -153,7 +153,7 @@ export function filterByUserId(id, guildId) {
           tmp10Result.dispatch({ type: "AUDIT_LOG_FETCH_START" });
           const obj2 = { userId: id, action: "t", targetId: "default" };
           const promise = makeRequest(guildId, obj2);
-          nextPromise = promise.then(f125998, f125999);
+          nextPromise = promise.then(f126095, f126096);
         }
       }
       return nextPromise;
@@ -176,7 +176,7 @@ export function filterByTargetId(targetId, arg1) {
           tmp10Result.dispatch({ type: "AUDIT_LOG_FETCH_START" });
           const obj2 = { userId: null, action: "t", targetId };
           const promise = makeRequest(arg1, obj2);
-          nextPromise = promise.then(f125998, f125999);
+          nextPromise = promise.then(f126095, f126096);
         }
       }
       return nextPromise;

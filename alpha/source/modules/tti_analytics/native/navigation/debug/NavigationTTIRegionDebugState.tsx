@@ -1,10 +1,10 @@
-// Module ID: 19551
-// Function ID: 19552
+// Module ID: 19565
+// Function ID: 19566
 // Name: NavigationTTIRegionDebugState
 // Dependencies: [2]
 // Exports: getNavigationTTIRegionDebugMeasurement, recordNavigationTTIRegionDebugMeasurement, subscribeNavigationTTIRegionDebugMeasurements
 
-// Module 19551 (NavigationTTIRegionDebugState)
+// Module 19565 (NavigationTTIRegionDebugState)
 import size from "module_2" /* 2 */;
 
 let set = new Set();

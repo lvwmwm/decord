@@ -1,10 +1,10 @@
-// Module ID: 21418
-// Function ID: 21419
+// Module ID: 21424
+// Function ID: 21425
 // Name: GuildRoleSubscriptionTierTemplatePreviewCard
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 5926, 5835, 21419, 2128, 21423, 1189, 21422, 1114, 11513, 1509, 17950, 21424, 1259, 5786, 17956, 21420, 17961, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 5926, 5835, 21425, 2128, 21429, 1189, 21428, 1114, 11524, 1509, 17964, 21430, 1259, 5786, 17970, 21426, 17975, 2]
 // Exports: default
 
-// Module 21418 (GuildRoleSubscriptionTierTemplatePreviewCard)
+// Module 21424 (GuildRoleSubscriptionTierTemplatePreviewCard)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -12,9 +12,9 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import ChevronSmallUpIcon from "ChevronSmallUpIcon" /* 11513 */;
-import GuildRoleSubscriptionTierTemplateUtils from "GuildRoleSubscriptionTierTemplateUtils" /* 21422 */;
-import GuildRoleSubscriptionTierTemplateActionCreators from "GuildRoleSubscriptionTierTemplateActionCreators" /* 21424 */;
+import ChevronSmallUpIcon from "ChevronSmallUpIcon" /* 11524 */;
+import GuildRoleSubscriptionTierTemplateUtils from "GuildRoleSubscriptionTierTemplateUtils" /* 21428 */;
+import GuildRoleSubscriptionTierTemplateActionCreators from "GuildRoleSubscriptionTierTemplateActionCreators" /* 21430 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
@@ -178,7 +178,7 @@ export default function GuildRoleSubscriptionTierTemplatePreviewCard(template) {
     if (closure_7) {
       const obj2 = { selectedTemplate, handleCreateFromTemplate, newPricesToPick: suggestedUnusedPrices };
       const obj = ActionSheetActionCreatorsDefault;
-      obj.openLazy(asyncRequire(21423, dependencyMap.paths), "TierTemplatePriceReselectionCard", obj2);
+      obj.openLazy(asyncRequire(21429, dependencyMap.paths), "TierTemplatePriceReselectionCard", obj2);
     } else {
       handleCreateFromTemplate(selectedTemplate, arg1);
     }
@@ -192,7 +192,7 @@ export default function GuildRoleSubscriptionTierTemplatePreviewCard(template) {
     onPress: function handleViewEntireTemplate() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { template, guildId, handleSelectTemplateInPreview: callback1 };
-      obj.openLazy(asyncRequire(21419, dependencyMap.paths), "TierTemplateCard", obj2);
+      obj.openLazy(asyncRequire(21425, dependencyMap.paths), "TierTemplateCard", obj2);
     },
     children: items6
   };

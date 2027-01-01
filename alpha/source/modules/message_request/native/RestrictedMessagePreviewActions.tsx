@@ -1,20 +1,20 @@
-// Module ID: 20317
-// Function ID: 20318
+// Module ID: 20323
+// Function ID: 20324
 // Name: RestrictedMessagePreviewActions
-// Dependencies: [19, 17, 5340, 1071, 12409, 21, 5398, 575, 14217, 504, 8194, 10823, 14244, 5599, 5835, 12410, 2128, 8492, 8191, 5940, 1114, 5926, 2]
+// Dependencies: [19, 17, 5340, 1071, 12420, 21, 5398, 575, 14230, 504, 8195, 10825, 14257, 5599, 5835, 12421, 2128, 8493, 8192, 5940, 1114, 5926, 2]
 // Exports: default
 
-// Module 20317 (RestrictedMessagePreviewActions)
+// Module 20323 (RestrictedMessagePreviewActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8194 */;
-import ReportModals from "ReportModals" /* 8492 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10823 */;
-import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 12409 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 14244 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8195 */;
+import ReportModals from "ReportModals" /* 8493 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10825 */;
+import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 12420 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 14257 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import Constants from "Constants" /* 1071 */;
@@ -111,7 +111,7 @@ export default function RestrictedMessagePreviewActions(channel) {
   const callback4 = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { userId: user.id, channelId: channel.id };
-    obj.openLazy(asyncRequire(12410, dependencyMap.paths), closure_8, obj2);
+    obj.openLazy(asyncRequire(12421, dependencyMap.paths), closure_8, obj2);
   }, items6);
   const items8 = [message, channel.id];
   const callback5 = react.useCallback(() => {

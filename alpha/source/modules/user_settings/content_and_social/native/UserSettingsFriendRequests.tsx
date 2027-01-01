@@ -1,10 +1,10 @@
-// Module ID: 20177
-// Function ID: 20178
+// Module ID: 20183
+// Function ID: 20184
 // Name: UserSettingsFriendRequests
 // Dependencies: [19, 17, 1071, 21, 5226, 7531, 7114, 1114, 7880, 1410, 2]
 // Exports: default
 
-// Module 20177 (UserSettingsFriendRequests)
+// Module 20183 (UserSettingsFriendRequests)
 import react_native from "react-native" /* 17 */;
 import FlagUtilsAll from "FlagUtils" /* 1410 */;
 import UserSettings from "UserSettings" /* 5226 */;

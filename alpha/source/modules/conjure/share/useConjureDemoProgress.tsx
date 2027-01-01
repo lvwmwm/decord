@@ -1,10 +1,10 @@
-// Module ID: 13051
-// Function ID: 13052
+// Module ID: 13062
+// Function ID: 13063
 // Name: useConjureDemoProgress
 // Dependencies: [32, 19, 5399, 504, 1114, 4499, 2]
 // Exports: default
 
-// Module 13051 (useConjureDemoProgress)
+// Module 13062 (useConjureDemoProgress)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -25,7 +25,7 @@ export default function useConjureDemoProgress(pending) {
   let tmp6;
   let tmp7;
   let useReducedMotion;
-  const f107723 = () => ({ resetKey: num, pending, ready: flag, hadPending: pending, elapsedMs: 0, completedFromProgress: 12, completionDone: false });
+  const f107812 = () => ({ resetKey: num, pending, ready: flag, hadPending: pending, elapsedMs: 0, completedFromProgress: 12, completionDone: false });
   _require = pending;
   let flag = arg1;
   if (arg1 === undefined) {
@@ -41,8 +41,8 @@ export default function useConjureDemoProgress(pending) {
   let obj = require("get initialized");
   const items = [AccessibilityStore];
   const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
-  [tmp5, tmp6] = str.useState(f107723);
-  _slicedToArray(str.useState(f107723), 2);
+  [tmp5, tmp6] = str.useState(f107812);
+  _slicedToArray(str.useState(f107812), 2);
   _slicedToArray = tmp6;
   if (tmp5.resetKey !== num) {
     const obj3 = { resetKey: num, pending, ready: flag, hadPending: pending, elapsedMs: 0, completedFromProgress: 12, completionDone: false };

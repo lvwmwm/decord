@@ -1,21 +1,21 @@
-// Module ID: 20233
-// Function ID: 20234
+// Module ID: 20239
+// Function ID: 20240
 // Name: ChannelSettingsInstantInvites
-// Dependencies: [32, 19, 17, 8445, 5250, 1071, 21, 5398, 575, 1637, 504, 8444, 10908, 1189, 10995, 10996, 1114, 7575, 20234, 7592, 2]
+// Dependencies: [32, 19, 17, 8446, 5250, 1071, 21, 5398, 575, 1637, 504, 8445, 10910, 1189, 10997, 10998, 1114, 7575, 20240, 7592, 2]
 // Exports: default
 
-// Module 20233 (ChannelSettingsInstantInvites)
+// Module 20239 (ChannelSettingsInstantInvites)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import FastestListDefault from "FastestList" /* 7592 */;
-import InstantInvite from "InstantInvite" /* 10908 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10995 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10996 */;
+import InstantInvite from "InstantInvite" /* 10910 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10997 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10998 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelSettingsStore from "ChannelSettingsStore" /* 8445 */;
+import ChannelSettingsStore from "ChannelSettingsStore" /* 8446 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -154,7 +154,7 @@ export default function ConnectedChannelSettingsInstantInvites() {
   const tmp19 = closure_9;
   if (memo1.length > 0) {
     const obj8 = { item: memo1[0], onMeasured: callback };
-    tmp19Result = tmp19(tmp2(20234), obj8);
+    tmp19Result = tmp19(tmp2(20240), obj8);
   }
   items8[1] = tmp19Result;
   tmp17Result = tmp17(tmp18, obj7);

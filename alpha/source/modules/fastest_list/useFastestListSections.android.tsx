@@ -9,14 +9,12 @@ import FastestListItemTypeDefault from "FastestListItemType" /* 7601 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-let keyExtractor;
-
 const result = size.fileFinishedImporting("modules/fastest_list/useFastestListSections.android.tsx");
 
 export default function useFastestListSections(fastestListId) {
   fastestListId = fastestListId.fastestListId;
   const itemSize = fastestListId.itemSize;
-  keyExtractor = fastestListId.keyExtractor;
+  const keyExtractor = fastestListId.keyExtractor;
   let num = fastestListId.listFooterSize;
   if (num === undefined) {
     num = 0;

@@ -1,14 +1,14 @@
-// Module ID: 19064
-// Function ID: 19065
+// Module ID: 19078
+// Function ID: 19079
 // Name: DoorEnterIcon
-// Dependencies: [19, 21, 575, 6121, 19065, 2]
+// Dependencies: [19, 21, 575, 6121, 19079, 2]
 // Exports: DoorEnterIcon
 
-// Module 19064 (DoorEnterIcon)
+// Module 19078 (DoorEnterIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 19065 */;
+import AssetRegistry from "AssetRegistry" /* 19079 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

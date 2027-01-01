@@ -1,9 +1,9 @@
-// Module ID: 20129
-// Function ID: 20130
+// Module ID: 20135
+// Function ID: 20136
 // Name: SearchAutocompleteStore
-// Dependencies: [5250, 5311, 5262, 5302, 5600, 1392, 12614, 1071, 6796, 12611, 9228, 5599, 1415, 6800, 6270, 12615, 12612, 504, 572, 2]
+// Dependencies: [5250, 5311, 5262, 5302, 5600, 1392, 12625, 1071, 6796, 12622, 9229, 5599, 1415, 6800, 6270, 12626, 12623, 504, 572, 2]
 
-// Module 20129 (SearchAutocompleteStore)
+// Module 20135 (SearchAutocompleteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import isEqualDefault from "isEqual" /* 1415 */;
@@ -11,17 +11,17 @@ import UserUtilsDefault from "UserUtils" /* 5599 */;
 import AutocompleteUtils from "AutocompleteUtils" /* 6270 */;
 import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6796 */;
 import GuildUtilsDefault from "GuildUtils" /* 6800 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 9228 */;
-import SearchUtils from "SearchUtils" /* 12611 */;
-import SearchTokens from "SearchTokens" /* 12612 */;
-import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 12615 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 9229 */;
+import SearchUtils from "SearchUtils" /* 12622 */;
+import SearchTokens from "SearchTokens" /* 12623 */;
+import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 12626 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import StreamerModeStore from "StreamerModeStore" /* 5600 */;
 import UserStore from "UserStore" /* 1392 */;
-import SelectedSearchContextStore from "SelectedSearchContextStore" /* 12614 */;
+import SelectedSearchContextStore from "SelectedSearchContextStore" /* 12625 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

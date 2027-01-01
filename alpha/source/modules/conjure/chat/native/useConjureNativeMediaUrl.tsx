@@ -1,10 +1,10 @@
-// Module ID: 19781
-// Function ID: 19782
+// Module ID: 19790
+// Function ID: 19791
 // Name: useConjureNativeMediaUrl
-// Dependencies: [5, 32, 19, 11208, 2]
+// Dependencies: [5, 32, 19, 11210, 2]
 // Exports: useConjureNativeMediaUrl
 
-// Module 19781 (useConjureNativeMediaUrl)
+// Module 19790 (useConjureNativeMediaUrl)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

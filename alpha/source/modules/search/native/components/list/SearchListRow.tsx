@@ -1,13 +1,13 @@
-// Module ID: 20032
-// Function ID: 20033
+// Module ID: 20038
+// Function ID: 20039
 // Name: SearchListRow
-// Dependencies: [19, 17, 9305, 21, 5398, 575, 7032, 5926, 2]
+// Dependencies: [19, 17, 9307, 21, 5398, 575, 7032, 5926, 2]
 
-// Module 20032 (SearchListRow)
+// Module 20038 (SearchListRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Pressables from "Pressables" /* 7032 */;
-import SearchConstants from "SearchConstants" /* 9305 */;
+import SearchConstants from "SearchConstants" /* 9307 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

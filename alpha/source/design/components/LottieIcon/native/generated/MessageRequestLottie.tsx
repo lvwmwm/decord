@@ -1,13 +1,13 @@
-// Module ID: 16129
-// Function ID: 16130
+// Module ID: 16143
+// Function ID: 16144
 // Name: MessageRequestLottie
-// Dependencies: [19, 21, 10651, 16130, 2]
+// Dependencies: [19, 21, 10653, 16144, 2]
 // Exports: MessageRequestLottie
 
-// Module 16129 (MessageRequestLottie)
+// Module 16143 (MessageRequestLottie)
 import Fragment from "Fragment" /* 21 */;
-import LottieIcon2 from "LottieIcon" /* 10651 */;
-import AssetRegistry from "AssetRegistry" /* 16130 */;
+import LottieIcon2 from "LottieIcon" /* 10653 */;
+import AssetRegistry from "AssetRegistry" /* 16144 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

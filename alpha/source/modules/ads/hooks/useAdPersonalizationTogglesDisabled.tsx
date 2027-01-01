@@ -1,12 +1,12 @@
-// Module ID: 18682
-// Function ID: 18683
+// Module ID: 18696
+// Function ID: 18697
 // Name: useAdPersonalizationTogglesDisabled
-// Dependencies: [16236, 504, 2]
+// Dependencies: [16250, 504, 2]
 // Exports: useAdPersonalizationFirstPartyLocked, useAdPersonalizationThirdPartyLocked
 
-// Module 18682 (useAdPersonalizationTogglesDisabled)
+// Module 18696 (useAdPersonalizationTogglesDisabled)
 import get_initialized from "get initialized" /* 504 */;
-import AdPersonalizationStore from "AdPersonalizationStore" /* 16236 */;
+import AdPersonalizationStore from "AdPersonalizationStore" /* 16250 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/ads/hooks/useAdPersonalizationTogglesDisabled.tsx");

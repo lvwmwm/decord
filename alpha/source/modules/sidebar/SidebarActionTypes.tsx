@@ -1,9 +1,9 @@
-// Module ID: 8480
-// Function ID: 8481
+// Module ID: 8481
+// Function ID: 8482
 // Name: SidebarActionTypes
 // Dependencies: [2]
 
-// Module 8480 (SidebarActionTypes)
+// Module 8481 (SidebarActionTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/sidebar/SidebarActionTypes.tsx");

@@ -1,10 +1,10 @@
-// Module ID: 16561
-// Function ID: 16562
+// Module ID: 16575
+// Function ID: 16576
 // Name: useShopUnpublishCountdown
-// Dependencies: [32, 19, 9010, 2]
+// Dependencies: [32, 19, 9011, 2]
 // Exports: default, useHasShopUnpublishCountdown
 
-// Module 16561 (useShopUnpublishCountdown)
+// Module 16575 (useShopUnpublishCountdown)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -12,7 +12,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require, dependencyMap;
 
-const f114890 = (arg0) => arg0 + 1;
+const f115009 = (arg0) => arg0 + 1;
 let c4 = 2147483647;
 const result = size.fileFinishedImporting("modules/wishlists/hooks/useShopUnpublishCountdown.tsx");
 
@@ -23,7 +23,7 @@ export default function useShopUnpublishCountdown(getTime) {
     flag = true;
   }
   let time;
-  dependencyMap = time(react.useReducer(f114890, 0), 2)[1];
+  dependencyMap = time(react.useReducer(f115009, 0), 2)[1];
   time = undefined;
   const obj = react;
   if (getTime != null) {
@@ -80,7 +80,7 @@ export default function useShopUnpublishCountdown(getTime) {
       return () => clearTimeout(closure_0);
     }
   }, items);
-  const obj2 = flag(9010);
+  const obj2 = flag(9011);
   return obj2.getShopUnpublishCountdown(getTime);
 };
 export function useHasShopUnpublishCountdown(memo1) {
@@ -92,7 +92,7 @@ export function useHasShopUnpublishCountdown(memo1) {
   const nextFutureShopUnpublishedAt = obj.getNextFutureShopUnpublishedAt(memo1);
   _require = false;
   let time;
-  dependencyMap = time(react.useReducer(f114890, 0), 2)[1];
+  dependencyMap = time(react.useReducer(f115009, 0), 2)[1];
   time = undefined;
   const obj3 = react;
   if (nextFutureShopUnpublishedAt != null) {
@@ -149,6 +149,6 @@ export function useHasShopUnpublishCountdown(memo1) {
       return () => clearTimeout(closure_0);
     }
   }, items);
-  const tmpResult = tmp(9010);
+  const tmpResult = tmp(9011);
   return null != tmpResult.getShopUnpublishCountdown(nextFutureShopUnpublishedAt);
 }

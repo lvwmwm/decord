@@ -1,19 +1,19 @@
-// Module ID: 8893
-// Function ID: 8894
+// Module ID: 8894
+// Function ID: 8895
 // Name: EditAvatarDecorationActionSheetV2
-// Dependencies: [19, 21, 8892, 1189, 8894, 8898, 8904, 8905, 8906, 8907, 2121, 8908, 1114, 7862, 15460, 9030, 2]
+// Dependencies: [19, 21, 8893, 1189, 8895, 8899, 8905, 8906, 8907, 8908, 2121, 8909, 1114, 7862, 15474, 9031, 2]
 // Exports: default
 
-// Module 8893 (EditAvatarDecorationActionSheetV2)
+// Module 8894 (EditAvatarDecorationActionSheetV2)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1189 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
-import useShopProductItems from "useShopProductItems" /* 8906 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8907 */;
-import CutoutableAvatarDecorationDefault from "CutoutableAvatarDecoration" /* 9030 */;
-import CollectiblesProductOptionTile2 from "CollectiblesProductOptionTile" /* 15460 */;
+import useShopProductItems from "useShopProductItems" /* 8907 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8908 */;
+import CutoutableAvatarDecorationDefault from "CutoutableAvatarDecoration" /* 9031 */;
+import CollectiblesProductOptionTile2 from "CollectiblesProductOptionTile" /* 15474 */;
 import react_mod from "react" /* 19 */;
-import AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8892 */;
+import AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8893 */;
 import size from "module_2" /* 2 */;
 
 let react = react_mod;

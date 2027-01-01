@@ -1,14 +1,14 @@
-// Module ID: 15765
-// Function ID: 15766
+// Module ID: 15779
+// Function ID: 15780
 // Name: ChevronLargeDownIcon
-// Dependencies: [19, 21, 575, 6121, 15766, 2]
+// Dependencies: [19, 21, 575, 6121, 15780, 2]
 // Exports: ChevronLargeDownIcon
 
-// Module 15765 (ChevronLargeDownIcon)
+// Module 15779 (ChevronLargeDownIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 15766 */;
+import AssetRegistry from "AssetRegistry" /* 15780 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 15711
-// Function ID: 15712
+// Module ID: 15725
+// Function ID: 15726
 // Name: conjurePreviewControlRequests
 // Dependencies: [2]
 // Exports: beginConjureControlRequest, stopConjureControlRequest
 
-// Module 15711 (conjurePreviewControlRequests)
+// Module 15725 (conjurePreviewControlRequests)
 import size from "module_2" /* 2 */;
 
 let items;

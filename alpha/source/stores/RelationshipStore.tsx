@@ -1,14 +1,14 @@
 // Module ID: 5340
 // Function ID: 5341
 // Name: RelationshipStore
-// Dependencies: [32, 5341, 1392, 1071, 8195, 572, 504, 5319, 2]
+// Dependencies: [32, 5341, 1392, 1071, 8196, 572, 504, 5319, 2]
 
 // Module 5340 (RelationshipStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5319 */;
-import RelationshipConstants from "RelationshipConstants" /* 8195 */;
+import RelationshipConstants from "RelationshipConstants" /* 8196 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import MessageRecord from "MessageRecord" /* 5341 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -131,7 +131,7 @@ let closure_16 = 0;
 const authStore4 = {};
 let closure_18 = 0;
 let size = 0;
-let closure_21 = { friends: "AnalyticEvents", blocked: "unicodeVersion", ignored: "accessibilityRole", blockedOrIgnored: "unicodeVersion" };
+let closure_21 = { friends: "add", blocked: "_oneway", ignored: "_oneway", blockedOrIgnored: "_oneway" };
 const set3 = new Set();
 const map1 = new Map();
 const Store = get_initializedDefault.Store;

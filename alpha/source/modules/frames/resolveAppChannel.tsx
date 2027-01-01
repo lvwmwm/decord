@@ -1,10 +1,10 @@
-// Module ID: 11260
-// Function ID: 11261
+// Module ID: 11262
+// Function ID: 11263
 // Name: resolveAppChannel
-// Dependencies: [5, 5250, 5330, 1071, 7989, 2]
+// Dependencies: [5, 5250, 5330, 1071, 7990, 2]
 // Exports: default
 
-// Module 11260 (resolveAppChannel)
+// Module 11262 (resolveAppChannel)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

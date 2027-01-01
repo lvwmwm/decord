@@ -1,15 +1,15 @@
-// Module ID: 8651
-// Function ID: 8652
+// Module ID: 8652
+// Function ID: 8653
 // Name: MessageAccessibilityActions
-// Dependencies: [5226, 8652, 1114, 8655, 8659, 2]
+// Dependencies: [5226, 8653, 1114, 8656, 8660, 2]
 // Exports: createMessageAccessibilityActions, getMessageAccessibilityActionFromLabel
 
-// Module 8651 (MessageAccessibilityActions)
+// Module 8652 (MessageAccessibilityActions)
 import intl10 from "intl" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8652 */;
-import canAddNewReactionsDefault from "canAddNewReactions" /* 8655 */;
-import canReplyToMessage from "canReplyToMessage" /* 8659 */;
+import DoubleTapToReactUtils from "DoubleTapToReactUtils" /* 8653 */;
+import canAddNewReactionsDefault from "canAddNewReactions" /* 8656 */;
+import canReplyToMessage from "canReplyToMessage" /* 8660 */;
 import size from "module_2" /* 2 */;
 
 const MessageAccessibilityAction = { VIEW_PROFILE: "view_profile", ADD_REACTION: "add_reaction", ADD_QUICK_REACTION: "add_quick_reaction", REPLY: "reply", MESSAGE_ACTIONS_MENU: "message_actions_menu", EDIT_GDM: "edit_gdm", OPEN_PINS: "open_pins", JUMP_TO_MESSAGE: "jump_to_message" };

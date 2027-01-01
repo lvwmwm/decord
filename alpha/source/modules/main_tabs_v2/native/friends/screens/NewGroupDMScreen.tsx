@@ -1,25 +1,25 @@
-// Module ID: 20161
-// Function ID: 20162
+// Module ID: 20167
+// Function ID: 20168
 // Name: NewGroupDMScreen
-// Dependencies: [32, 5, 19, 17, 5250, 16344, 5595, 1392, 9222, 1071, 21, 5398, 575, 8191, 9324, 8193, 11262, 5835, 504, 12854, 12858, 12853, 1259, 6117, 1114, 20160, 9283, 12859, 6116, 9300, 10949, 8162, 10924, 1189, 10808, 20093, 2]
+// Dependencies: [32, 5, 19, 17, 5250, 16358, 5595, 1392, 9223, 1071, 21, 5398, 575, 8192, 9326, 8194, 11264, 5835, 504, 12865, 12869, 12864, 1259, 6117, 1114, 20166, 9285, 12870, 6116, 9302, 10951, 8163, 10926, 1189, 10810, 20099, 2]
 // Exports: default
 
-// Module 20161 (NewGroupDMScreen)
+// Module 20167 (NewGroupDMScreen)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
-import UserRowConstants from "UserRowConstants" /* 9222 */;
-import HeaderShared from "HeaderShared" /* 9283 */;
-import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12859 */;
-import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 20160 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8192 */;
+import UserRowConstants from "UserRowConstants" /* 9223 */;
+import HeaderShared from "HeaderShared" /* 9285 */;
+import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12870 */;
+import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 20166 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import PrivateChannelRecipientsInviteStore from "PrivateChannelRecipientsInviteStore" /* 16344 */;
+import PrivateChannelRecipientsInviteStore from "PrivateChannelRecipientsInviteStore" /* 16358 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;

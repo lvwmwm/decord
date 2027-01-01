@@ -1,10 +1,10 @@
-// Module ID: 17860
-// Function ID: 17861
+// Module ID: 17874
+// Function ID: 17875
 // Name: QuestBottomSheetTaskSelect
-// Dependencies: [19, 6272, 21, 7114, 7023, 9785, 1114, 8098, 2]
+// Dependencies: [19, 6272, 21, 7114, 7023, 9787, 1114, 8099, 2]
 // Exports: default
 
-// Module 17860 (QuestBottomSheetTaskSelect)
+// Module 17874 (QuestBottomSheetTaskSelect)
 import QuestConstants from "QuestConstants" /* 6272 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -25,7 +25,7 @@ export default function QuestBottomSheetTaskSelect(onTaskSelect) {
   const TableRowGroup = onTaskSelect(7114).TableRowGroup;
   const obj2 = {
     arrow: true,
-    icon: closure_3(onTaskSelect(9785).ScreenIcon, {}),
+    icon: closure_3(onTaskSelect(9787).ScreenIcon, {}),
     label: intl.string(onTaskSelect(1114).t["QXc01+"]),
     onPress() {
       let tmpResult;
@@ -40,7 +40,7 @@ export default function QuestBottomSheetTaskSelect(onTaskSelect) {
   items = [closure_3(TableRow, obj2), ];
   const obj3 = {
     arrow: true,
-    icon: closure_3(onTaskSelect(8098).GameControllerIcon, {}),
+    icon: closure_3(onTaskSelect(8099).GameControllerIcon, {}),
     label: intl2.string(onTaskSelect(1114).t["8lAfuB"]),
     onPress() {
       let tmpResult;

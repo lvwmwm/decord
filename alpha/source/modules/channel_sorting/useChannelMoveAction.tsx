@@ -1,12 +1,12 @@
-// Module ID: 14476
-// Function ID: 14477
+// Module ID: 14489
+// Function ID: 14490
 // Name: useChannelMoveAction
-// Dependencies: [7779, 5262, 5330, 5340, 5768, 6266, 1392, 14477, 1071, 504, 5602, 14478, 14480, 14479, 6023, 1114, 2]
+// Dependencies: [7779, 5262, 5330, 5340, 5768, 6266, 1392, 14490, 1071, 504, 5602, 14491, 14493, 14492, 6023, 1114, 2]
 // Exports: default
 
-// Module 14476 (useChannelMoveAction)
+// Module 14489 (useChannelMoveAction)
 import Constants from "Constants" /* 1071 */;
-import getChannelMoveBlockerDefault from "getChannelMoveBlocker" /* 14478 */;
+import getChannelMoveBlockerDefault from "getChannelMoveBlocker" /* 14491 */;
 import GuildCategoryStore from "GuildCategoryStore" /* 7779 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
@@ -14,7 +14,7 @@ import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import UserStore from "UserStore" /* 1392 */;
-import getChannelListRecord from "getChannelListRecord" /* 14477 */;
+import getChannelListRecord from "getChannelListRecord" /* 14490 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -65,9 +65,9 @@ export default function useChannelMoveAction(getGuildId) {
   ({ categories, listChannel, guild } = stateFromStoresObject);
   const isBlocked = stateFromStoresObject.isBlocked;
   let isCategoryResult = listChannel.isCategory();
-  const tmpResult4 = tmp(14480);
+  const tmpResult4 = tmp(14493);
   const categoryKey = tmpResult4.getCategoryKey(listChannel.parent_id, categories);
-  const tmpResult5 = tmp(14480);
+  const tmpResult5 = tmp(14493);
   const reorderSiblings = tmpResult5.getReorderSiblings(listChannel, categories);
   let tmp12 = null;
   const tmp7 = GuildStore;

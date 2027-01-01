@@ -1,9 +1,9 @@
-// Module ID: 13892
-// Function ID: 13893
+// Module ID: 13903
+// Function ID: 13904
 // Name: ChatInputCover
 // Dependencies: [19, 17, 21, 5909, 1635, 2]
 
-// Module 13892 (ChatInputCover)
+// Module 13903 (ChatInputCover)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -29,8 +29,8 @@ class ChatInputCover {
       let obj = {
         imperativeHandle() {
           let obj = {
-            focused(setFocused) {
-              const tmp = closure_1_0 && setFocused && closure_1_1 !== flag(keyboardType[4]).KeyboardTypes.SYSTEM && closure_1_3;
+            focused(conjureCopyNotice) {
+              const tmp = closure_1_0 && conjureCopyNotice && closure_1_1 !== flag(keyboardType[4]).KeyboardTypes.SYSTEM && closure_1_3;
               if (tmp) {
                 const obj = { type: flag(keyboardType[4]).KeyboardTypes.SYSTEM };
                 closure_1_2(obj);

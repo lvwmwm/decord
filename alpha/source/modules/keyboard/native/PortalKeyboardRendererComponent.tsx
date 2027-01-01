@@ -1,12 +1,12 @@
-// Module ID: 19696
-// Function ID: 19697
+// Module ID: 19681
+// Function ID: 19682
 // Name: PortalKeyboardRendererComponent
-// Dependencies: [19, 5250, 21, 5431, 5920, 8632, 1635, 13680, 11227, 19697, 19703, 2]
+// Dependencies: [19, 5250, 21, 5431, 5920, 8633, 1635, 13691, 11229, 19682, 19688, 2]
 
-// Module 19696 (PortalKeyboardRendererComponent)
+// Module 19681 (PortalKeyboardRendererComponent)
 import Fragment from "Fragment" /* 21 */;
 import useBackPressHandler from "useBackPressHandler" /* 5920 */;
-import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8632 */;
+import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8633 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
@@ -65,12 +65,12 @@ const memoResult = react.memo(function PortalKeyboardRendererComponent(item) {
   if (null != memo) {
     if (undefined !== memo1) {
       if (tmp(1635).KeyboardTypes.APP_LAUNCHER === type) {
-        chatInputRef(13680);
-        return <tmp14 context={memo1} chatInputRef={chatInputRef} onClose={cleanUp} transitionState={state} entrypoint={tmp(11227).AppLauncherEntrypoint.TEXT} />;
+        chatInputRef(13691);
+        return <tmp14 context={memo1} chatInputRef={chatInputRef} onClose={cleanUp} transitionState={state} entrypoint={tmp(11229).AppLauncherEntrypoint.TEXT} />;
       } else if (tmp(1635).KeyboardTypes.MEDIA === type) {
-        return jsx(chatInputRef(19697), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
+        return jsx(chatInputRef(19682), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
       } else if (tmp(1635).KeyboardTypes.EXPRESSION === type) {
-        return jsx(chatInputRef(19703), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
+        return jsx(chatInputRef(19688), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
       } else {
         return null;
       }

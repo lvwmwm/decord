@@ -1,10 +1,10 @@
-// Module ID: 19726
-// Function ID: 19727
+// Module ID: 19730
+// Function ID: 19731
 // Name: ConjureTodoState
 // Dependencies: [7982, 7985, 2]
 // Exports: checklistLive, messageChecklist, supersededChecklists, todoLabel, todoMark, todoProgress
 
-// Module 19726 (ConjureTodoState)
+// Module 19730 (ConjureTodoState)
 import conjureChatTurns from "conjureChatTurns" /* 7982 */;
 import ConjureTimelineTree from "ConjureTimelineTree" /* 7985 */;
 import size from "module_2" /* 2 */;
@@ -34,12 +34,12 @@ export function todoLabel(activeForm, todoMarkResult) {
   }
   text = activeForm.text;
 }
-export function checklistLive(memo) {
+export function checklistLive(message) {
   const obj = conjureChatTurns;
-  let tmp2 = !obj.turnSettled(memo);
-  obj.turnSettled(memo);
+  let tmp2 = !obj.turnSettled(message);
+  obj.turnSettled(message);
   if (tmp2) {
-    tmp2 = true !== memo.stopRequested;
+    tmp2 = true !== message.stopRequested;
   }
   return tmp2;
 }

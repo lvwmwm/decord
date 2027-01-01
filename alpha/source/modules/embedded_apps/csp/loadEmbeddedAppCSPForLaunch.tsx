@@ -1,15 +1,15 @@
-// Module ID: 8018
-// Function ID: 8019
+// Module ID: 8019
+// Function ID: 8020
 // Name: loadEmbeddedAppCSPForLaunch
-// Dependencies: [5, 8019, 8020, 8021, 8026, 5584, 2]
+// Dependencies: [5, 8020, 8021, 8022, 8027, 5584, 2]
 // Exports: default, getLaunchCSPURL, prefetchEmbeddedAppCSPOnHover
 
-// Module 8018 (loadEmbeddedAppCSPForLaunch)
+// Module 8019 (loadEmbeddedAppCSPForLaunch)
 import getURLForApplication from "getURLForApplication" /* 5584 */;
-import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 8020 */;
-import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 8021 */;
+import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 8021 */;
+import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 8022 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 8019 */;
+import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 8020 */;
 import size from "module_2" /* 2 */;
 
 const getURLForApplicationDefault = getURLForApplication;
@@ -354,7 +354,7 @@ export function prefetchEmbeddedAppCSPOnHover(applicationId) {
     if (obj2.getIsEmbeddedAppFramePolicyEnabled("prefetchEmbeddedAppCSPOnHover", { autoTrackExposure: false })) {
       let result = null != EmbeddedAppCSPStore.getPolicy(applicationRouterOrigin);
       if (!result) {
-        const tmp7Result = tmp7(8021);
+        const tmp7Result = tmp7(8022);
         result = tmp7Result.isEmbeddedAppCSPReadInFlight(applicationRouterOrigin);
       }
       if (!result) {

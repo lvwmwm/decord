@@ -1,19 +1,19 @@
-// Module ID: 19548
-// Function ID: 19549
+// Module ID: 19562
+// Function ID: 19563
 // Name: StandaloneChannelScreen
-// Dependencies: [19, 17, 5250, 9284, 1071, 5256, 21, 5398, 575, 1637, 504, 5602, 10997, 1114, 5543, 10249, 9285, 7827, 12445, 15302, 9302, 19549, 1510, 12526, 6904, 7938, 6215, 5547, 9299, 12471, 7908, 9308, 1189, 10818, 19554, 14426, 19571, 19590, 19608, 19981, 19684, 19985, 12239, 19998, 19999, 13642, 2]
+// Dependencies: [19, 17, 5250, 9286, 1071, 5256, 21, 5398, 575, 1637, 504, 5602, 10999, 1114, 5543, 10251, 9287, 7827, 12456, 15316, 9304, 19563, 1510, 12537, 6904, 7938, 6215, 5547, 9301, 12482, 7908, 9310, 1189, 10820, 19568, 14439, 19585, 19604, 19622, 19987, 19668, 19991, 12250, 20004, 20005, 13653, 2]
 
-// Module 19548 (StandaloneChannelScreen)
+// Module 19562 (StandaloneChannelScreen)
 import nativeDefault from "native" /* 575 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import FavoritesUtils from "FavoritesUtils" /* 5602 */;
 import conjureDMAppChannel from "conjureDMAppChannel" /* 7908 */;
-import PressableNavigatorBackIcon2 from "PressableNavigatorBackIcon" /* 9285 */;
+import PressableNavigatorBackIcon2 from "PressableNavigatorBackIcon" /* 9287 */;
 import react from "react" /* 19 */;
 import react_native_mod from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import react_native_mod2 from "react-native" /* 9284 */;
+import react_native_mod2 from "react-native" /* 9286 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

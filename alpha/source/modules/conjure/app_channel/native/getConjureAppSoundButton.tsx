@@ -1,15 +1,15 @@
-// Module ID: 12321
-// Function ID: 12322
+// Module ID: 12332
+// Function ID: 12333
 // Name: getConjureAppSoundButton
-// Dependencies: [1114, 4499, 6992, 12322, 10108, 6117, 2]
+// Dependencies: [1114, 4499, 6992, 12333, 10110, 6117, 2]
 // Exports: default, getConjureAppSoundToggle
 
-// Module 12321 (getConjureAppSoundButton)
+// Module 12332 (getConjureAppSoundButton)
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10108 */;
-import VoiceXIcon2 from "VoiceXIcon" /* 12322 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10110 */;
+import VoiceXIcon2 from "VoiceXIcon" /* 12333 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -45,7 +45,7 @@ export default function getConjureAppSoundButton(arg0, arg1) {
   if (arg1) {
     VoiceXIcon = tmp(6992).VoiceNormalIcon;
   } else {
-    VoiceXIcon = tmp(12322).VoiceXIcon;
+    VoiceXIcon = tmp(12333).VoiceXIcon;
   }
   return obj;
 };
@@ -60,10 +60,10 @@ export function getConjureAppSoundToggle(id, userMuted, stateFromStores) {
   if (userMuted || stateFromStores) {
     const VoiceNormalIcon = tmp2(6992).VoiceNormalIcon;
   } else {
-    const VoiceXIcon = tmp2(12322).VoiceXIcon;
+    const VoiceXIcon = tmp2(12333).VoiceXIcon;
   }
   if (userMuted || stateFromStores) {
-    VoiceNormalIcon2 = tmp2(12322).VoiceXIcon;
+    VoiceNormalIcon2 = tmp2(12333).VoiceXIcon;
   } else {
     VoiceNormalIcon2 = tmp2(6992).VoiceNormalIcon;
   }

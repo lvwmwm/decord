@@ -1,20 +1,20 @@
-// Module ID: 15056
-// Function ID: 15057
+// Module ID: 15069
+// Function ID: 15070
 // Name: UserSettingsVoiceProcessing
-// Dependencies: [19, 17, 2140, 21, 5398, 575, 504, 15057, 15058, 5753, 7112, 1114, 7115, 5926, 15061, 15031, 7880, 2]
+// Dependencies: [19, 17, 2140, 21, 5398, 575, 504, 15070, 15071, 5753, 7112, 1114, 7115, 5926, 15074, 15044, 7880, 2]
 // Exports: default
 
-// Module 15056 (UserSettingsVoiceProcessing)
+// Module 15069 (UserSettingsVoiceProcessing)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1114 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5753 */;
 import TableSwitchRow4 from "TableSwitchRow" /* 7880 */;
-import UserSettingsVoice from "UserSettingsVoice" /* 15031 */;
-import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 15057 */;
-import NoiseCancellationUtils from "NoiseCancellationUtils" /* 15058 */;
-import KrispLogoDefault from "KrispLogo" /* 15061 */;
+import UserSettingsVoice from "UserSettingsVoice" /* 15044 */;
+import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 15070 */;
+import NoiseCancellationUtils from "NoiseCancellationUtils" /* 15071 */;
+import KrispLogoDefault from "KrispLogo" /* 15074 */;
 import react from "react" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import Fragment from "Fragment" /* 21 */;
@@ -101,7 +101,7 @@ class VoiceProcessingOptions {
       tmp9Result = tmp9(tmp10, obj4);
     } else {
       const obj13 = { hasIcons: false, children: hasOwnProperty(TableSwitchRow, obj14) };
-      const UserSettingsTableRowGroup = tmp2(15031).UserSettingsTableRowGroup;
+      const UserSettingsTableRowGroup = tmp2(15044).UserSettingsTableRowGroup;
       obj14 = {
         label: intl.string(intl8.t.t8Qhib),
         subLabel: intl2.string(intl8.t.najZCV),

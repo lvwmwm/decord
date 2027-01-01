@@ -1,16 +1,16 @@
-// Module ID: 19623
-// Function ID: 19624
+// Module ID: 19691
+// Function ID: 19692
 // Name: ConjureInviteButton
-// Dependencies: [19, 21, 19624, 8273, 6125, 575, 5835, 19625, 2128, 1114, 4499, 2]
+// Dependencies: [19, 21, 19692, 8274, 6125, 575, 5835, 19693, 2128, 1114, 4499, 2]
 // Exports: default
 
-// Module 19623 (ConjureInviteButton)
+// Module 19691 (ConjureInviteButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import useConjureInviteGuildIdDefault from "useConjureInviteGuildId" /* 19624 */;
+import useConjureInviteGuildIdDefault from "useConjureInviteGuildId" /* 19692 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -26,14 +26,14 @@ export default function ConjureInviteButton(projectId) {
   importDefault = tmp3;
   let tmp4 = null;
   if (null != tmp3) {
-    const IconButton = projectId(8273).IconButton;
+    const IconButton = projectId(8274).IconButton;
     let obj2 = { color: nativeDefault.colors.CONTROL_ICON_ONLY_ICON_DEFAULT };
     const UserPlusIcon = projectId(6125).UserPlusIcon;
     const intl = projectId(1114).intl;
     tmp4 = <IconButton variant="icon-only" icon={null} onPress={function onPress() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { projectId, guildId };
-      return obj.openLazy(asyncRequire(19625, dependencyMap.paths), "ConjureInviteSheet", obj2);
+      return obj.openLazy(asyncRequire(19693, dependencyMap.paths), "ConjureInviteSheet", obj2);
     }} accessibilityLabel={intl.string(_modDef4499["08CnFY"])} />;
   }
   return tmp4;

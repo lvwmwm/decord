@@ -1,10 +1,10 @@
-// Module ID: 8069
-// Function ID: 8070
+// Module ID: 8070
+// Function ID: 8071
 // Name: ConjurePlatformUtils
-// Dependencies: [5, 5836, 2127, 5552, 1071, 8070, 5580, 6043, 8071, 1083, 5835, 8072, 2128, 13090, 6118, 11582, 11596, 11594, 11602, 8009, 15709, 8223, 14911, 15710, 14945, 8038, 15711, 15712, 15715, 15716, 15288, 2]
+// Dependencies: [5, 5836, 2127, 5552, 1071, 8071, 5580, 6043, 8072, 1083, 5835, 8073, 2128, 13101, 6118, 11593, 11607, 11605, 11613, 8010, 15723, 8224, 14924, 15724, 14958, 1383, 2027, 8039, 15725, 15726, 15729, 15730, 15302, 2]
 // Exports: inspectConjurePreviewPoint, registerNativeConjurePreviewHost, setConjurePreviewFrameVisibility
 
-// Module 8069 (ConjurePlatformUtils)
+// Module 8070 (ConjurePlatformUtils)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
@@ -12,23 +12,23 @@ import FramesConstants from "FramesConstants" /* 5580 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import OAuth2Scopes from "OAuth2Scopes" /* 6043 */;
 import toastUtils from "toastUtils" /* 6118 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 8009 */;
-import EmbeddedAppConstants from "EmbeddedAppConstants" /* 8070 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8071 */;
-import NotificationTextUtils from "NotificationTextUtils" /* 11582 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11594 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11596 */;
-import SoundUtils from "SoundUtils" /* 11602 */;
-import ApplicationUtils from "ApplicationUtils" /* 13090 */;
-import restartFrames from "restartFrames" /* 15288 */;
-import conjurePreviewControlRequests from "conjurePreviewControlRequests" /* 15711 */;
-import conjurePreviewNativeSurfaces from "conjurePreviewNativeSurfaces" /* 15712 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 8010 */;
+import EmbeddedAppConstants from "EmbeddedAppConstants" /* 8071 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8072 */;
+import NotificationTextUtils from "NotificationTextUtils" /* 11593 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11605 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11607 */;
+import SoundUtils from "SoundUtils" /* 11613 */;
+import ApplicationUtils from "ApplicationUtils" /* 13101 */;
+import restartFrames from "restartFrames" /* 15302 */;
+import conjurePreviewControlRequests from "conjurePreviewControlRequests" /* 15725 */;
+import conjurePreviewNativeSurfaces from "conjurePreviewNativeSurfaces" /* 15726 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ActionSheetStore_mod from "ActionSheetStore" /* 5836 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
 import ConjureProjectStore_mod from "ConjureProjectStore" /* 5552 */;
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 8038 */;
-import conjurePreviewOperationSurfaces from "conjurePreviewOperationSurfaces" /* 15716 */;
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 8039 */;
+import conjurePreviewOperationSurfaces from "conjurePreviewOperationSurfaces" /* 15730 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -521,7 +521,7 @@ let obj = function _relayPreviewCapture() {
                   c8 = 3;
                   return { value: { status: "unavailable" }, done: true };
                 } else if (null == onAccepted) {
-                  obj10 = { uploadToken: "DARK" };
+                  obj10 = { uploadToken: "diversity" };
                 } else {
                   c7 = 2;
                   c8 = 1;
@@ -768,7 +768,7 @@ obj = function _moveFrameFocus() {
   return obj(...arguments);
 };
 obj = function _focusPreview() {
-  let obj5;
+  let obj4;
   obj = _asyncToGenerator(async (projectId, iframeId) => {
     let c3 = 0;
     let c2 = 0;
@@ -795,12 +795,20 @@ obj = function _focusPreview() {
               c2 = 3;
               return { value, done: true };
             } else {
-              const obj3 = require("embeddedWebViewFocus");
-              const embeddedWebViewFocus = obj3.requestEmbeddedWebViewFocus(iframeId);
+              const obj7 = require("embeddedWebViewFocus");
+              const embeddedWebViewFocus = obj7.requestEmbeddedWebViewFocus(iframeId);
+              const obj8 = require("PlatformUtils");
+              const tmp11 = iframeId;
+              const tmp12 = _require;
+              const tmp13 = dependencyMap;
+              if (obj8.isAndroid()) {
+                const tmp12Result = tmp12(tmp13[26]);
+                const result = tmp12Result.dismissGlobalKeyboard();
+              }
               c3 = 1;
               c2 = 1;
-              const obj6 = { value: moveFrameFocus(iframeId, "focus"), done: false };
-              return obj6;
+              const obj5 = { value: moveFrameFocus(tmp11, "focus"), done: false };
+              return obj5;
             }
           } else if (arg0 === 1) {
             c2 = 3;
@@ -812,9 +820,9 @@ obj = function _focusPreview() {
             c2 = 3;
             return { value: "JSON", done: null };
           }
-        } catch (tmp10) {
+        } catch (tmp6) {
           c2 = 3;
-          throw tmp10;
+          throw tmp6;
         }
       }
     })();
@@ -968,7 +976,7 @@ obj = function _relayPreviewControl() {
             let closure_16 = closure_8;
             STOPPED_CONTROL_ACK1 = closure_16;
             if (closure_16 instanceof closure_135_0(closure_135_3[20]).PreviewFrameCallStopped) {
-              STOPPED_CONTROL_ACK1 = closure_135_0(closure_135_3[26]).STOPPED_CONTROL_ACK;
+              STOPPED_CONTROL_ACK1 = closure_135_0(closure_135_3[28]).STOPPED_CONTROL_ACK;
             } else {
               STOPPED_CONTROL_ACK1 = closure_16;
               if (closure_16 instanceof closure_135_0(closure_135_3[20]).PreviewFrameCallTimeout) {
@@ -995,7 +1003,7 @@ obj = function _relayPreviewControl() {
             } else {
               closure_9 = value;
               if (tmp()) {
-                STOPPED_CONTROL_ACK1 = closure_135_0(closure_135_3[26]).STOPPED_CONTROL_ACK;
+                STOPPED_CONTROL_ACK1 = closure_135_0(closure_135_3[28]).STOPPED_CONTROL_ACK;
                 c9 = 0;
                 tmp161();
                 closure_5();
@@ -1035,7 +1043,7 @@ obj = function _relayPreviewControl() {
                 c11 = 3;
                 return { value: { status: "unavailable" }, done: true };
               } else if (tmp()) {
-                STOPPED_CONTROL_ACK1 = closure_135_0(closure_135_3[26]).STOPPED_CONTROL_ACK;
+                STOPPED_CONTROL_ACK1 = closure_135_0(closure_135_3[28]).STOPPED_CONTROL_ACK;
                 c9 = 0;
                 tmp161();
                 closure_5();
@@ -1292,10 +1300,10 @@ obj = function _relayPreviewControl() {
 
                   });
                 }, { once: true });
-                const obj8 = closure_135_0(closure_135_3[27]);
+                const obj8 = closure_135_0(closure_135_3[29]);
                 closure_10 = obj8.beginNativeSurfaceSessionForFrame(closure_9);
                 c9 = 3;
-                const obj9 = closure_135_0(closure_135_3[28]);
+                const obj9 = closure_135_0(closure_135_3[30]);
                 closure_11 = obj9.readPreviewFocusRequest(closure_2);
                 focused = closure_11.focused;
                 STOPPED_CONTROL_ACK1 = closure_11.request;
@@ -1387,7 +1395,7 @@ obj = function _relayPreviewControl() {
               }
               STOPPED_CONTROL_ACK1 = tmp();
               if (STOPPED_CONTROL_ACK1) {
-                const STOPPED_CONTROL_ACK = closure_135_0(closure_135_3[26]).STOPPED_CONTROL_ACK;
+                const STOPPED_CONTROL_ACK = closure_135_0(closure_135_3[28]).STOPPED_CONTROL_ACK;
                 closure_10.end();
                 c9 = 0;
                 tmp161();
@@ -1728,7 +1736,7 @@ let closure_30 = conjurePreviewOperationSurfaces.createPreviewOperationSurfaces(
   }
   let tmp3 = null;
   if (null != prop) {
-    const obj2 = iframeId(8009);
+    const obj2 = iframeId(8010);
     const conjureBuilderPreviewFrame = obj2.getConjureBuilderPreviewFrame(prop);
     let tmp7 = null;
     if (null != conjureBuilderPreviewFrame) {
@@ -1756,7 +1764,7 @@ let closure_30 = conjurePreviewOperationSurfaces.createPreviewOperationSurfaces(
     }
     let tmp12 = null;
     if (null != prop1) {
-      const obj5 = iframeId(8009);
+      const obj5 = iframeId(8010);
       const conjureBuilderPreviewFrame1 = obj5.getConjureBuilderPreviewFrame(prop1);
       iframeId = null;
       if (isLaunched(conjureBuilderPreviewFrame1)) {
@@ -1857,7 +1865,7 @@ obj = {
     if (ActionSheetStore.isOpen()) {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       const obj2 = { sheetKey: ConjureAppInstallSheet, disableHapticOnOpen: true };
-      const tmp17 = asyncRequire(8072, tmp7.paths);
+      const tmp17 = asyncRequire(8073, tmp7.paths);
       const merged = Object.assign(obj);
       openLazyResult = openLazy(tmp17, ConjureAppInstallSheet, obj2, "stack");
     } else {

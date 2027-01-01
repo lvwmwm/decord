@@ -1,10 +1,10 @@
-// Module ID: 18264
-// Function ID: 18265
+// Module ID: 18278
+// Function ID: 18279
 // Name: UpcomingServerEventNotificationUtils
 // Dependencies: [5343, 1071, 5226, 1259, 2]
 // Exports: onUpcomingServerEventNotificationSettingsChanged
 
-// Module 18264 (UpcomingServerEventNotificationUtils)
+// Module 18278 (UpcomingServerEventNotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserSettings from "UserSettings" /* 5226 */;

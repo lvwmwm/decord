@@ -1,10 +1,10 @@
-// Module ID: 9243
-// Function ID: 9244
+// Module ID: 9245
+// Function ID: 9246
 // Name: isStaffToNonStaffForward
 // Dependencies: [5250, 5262, 1392, 1071, 2]
 // Exports: default
 
-// Module 9243 (isStaffToNonStaffForward)
+// Module 9245 (isStaffToNonStaffForward)
 import Constants from "Constants" /* 1071 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -18,12 +18,12 @@ const result = size.fileFinishedImporting("modules/forwarding/isStaffToNonStaffF
 
 export default function isStaffToNonStaffForward(channel_id, arr) {
   let constants;
-  const f98648 = (item) => {
+  const f98717 = (item) => {
     user = user.getUser(item);
     const tmp = null != user && user.isStaff();
     return tmp;
   };
-  const f98649 = (item) => {
+  const f98718 = (item) => {
     channel = channel.getChannel(item);
     let tmp = null != channel;
     if (tmp) {
@@ -33,7 +33,7 @@ export default function isStaffToNonStaffForward(channel_id, arr) {
         let everyResult;
         if (channel.isPrivate()) {
           const recipients = channel.recipients;
-          everyResult = recipients.every(f98648);
+          everyResult = recipients.every(f98717);
         } else {
           guild = guild.getGuild(channel.guild_id);
           everyResult = null != guild;
@@ -61,7 +61,7 @@ export default function isStaffToNonStaffForward(channel_id, arr) {
       let everyResult;
       if (channel.isPrivate()) {
         let recipients = channel.recipients;
-        everyResult = recipients.every(f98648);
+        everyResult = recipients.every(f98717);
       } else {
         let guild = GuildStore.getGuild(channel.guild_id);
         everyResult = null != guild;
@@ -70,8 +70,8 @@ export default function isStaffToNonStaffForward(channel_id, arr) {
           everyResult = features.has(GuildFeatures.INTERNAL_EMPLOYEE_ONLY);
         }
       }
-      tmp4 = everyResult && arr.some(f98649);
-      const someResult = everyResult && arr.some(f98649);
+      tmp4 = everyResult && arr.some(f98718);
+      const someResult = everyResult && arr.some(f98718);
     }
     return tmp4;
   } else {

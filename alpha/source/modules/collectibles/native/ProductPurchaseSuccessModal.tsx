@@ -1,18 +1,18 @@
-// Module ID: 10629
-// Function ID: 10630
+// Module ID: 10631
+// Function ID: 10632
 // Name: ProductPurchaseSuccessModal
-// Dependencies: [32, 717, 19, 17, 5399, 1071, 21, 5398, 575, 2121, 10628, 7058, 7107, 1114, 1662, 5937, 5952, 5837, 8532, 10630, 5917, 5953, 8924, 10632, 504, 10633, 10634, 9752, 9172, 8906, 6122, 7791, 10646, 9016, 9028, 9070, 10665, 10666, 5926, 8534, 5940, 2]
+// Dependencies: [32, 717, 19, 17, 5399, 1071, 21, 5398, 575, 2121, 10630, 7058, 7107, 1114, 1662, 5937, 5952, 5837, 8533, 10632, 5917, 5953, 8925, 10634, 504, 10635, 10636, 9754, 9173, 8907, 6122, 7791, 10648, 9017, 9029, 9071, 10667, 10668, 5926, 8535, 5940, 2]
 // Exports: default
 
-// Module 10629 (ProductPurchaseSuccessModal)
+// Module 10631 (ProductPurchaseSuccessModal)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import HapticUtils from "HapticUtils" /* 5837 */;
 import _mod7058 from "module_7058" /* 7058 */;
 import XSmallIcon from "XSmallIcon" /* 7107 */;
-import _modDef8532 from "module_8532" /* 8532 */;
-import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10628 */;
+import _modDef8533 from "module_8533" /* 8533 */;
+import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10630 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _toArray from "_toArray" /* 717 */;
 import react from "react" /* 19 */;
@@ -178,7 +178,7 @@ let closure_17 = { code: "(function ProductPurchaseSuccessModalTsx1(){let[interp
 let closure_18 = { code: "(function ProductPurchaseSuccessModalTsx2(){let[interpolate,springInput]=this.__closure;return{opacity:interpolate(springInput.get(),[0,1],[0,1]),transform:[{scale:interpolate(springInput.get(),[0,1],[0.75,1])}]};})" };
 let closure_19 = { code: "(function ProductPurchaseSuccessModalTsx3(){let[interpolate,linearInput]=this.__closure;return{opacity:interpolate(linearInput.get(),[0,1],[0.5,0])};})" };
 let closure_20 = [80, 79, 78, 75, 72, 50, 45, 35, 70];
-let obj5 = _modDef8532("black");
+let obj5 = _modDef8533("black");
 let closure_21 = obj5.toHexString();
 let size = size_mod;
 let result = size.fileFinishedImporting("modules/collectibles/native/ProductPurchaseSuccessModal.tsx");
@@ -247,7 +247,7 @@ export default function ProductPurchaseSuccessModal(orbBalancePriorToPurchase) {
   const stageCollectibleChangeForEditProfile = orbBalancePriorToPurchase.stageCollectibleChangeForEditProfile;
   let obj = require("useCurrentUser");
   const currentUser = obj.useCurrentUser();
-  const backgroundColors = callback(10630)(product.styles).backgroundColors;
+  const backgroundColors = callback(10632)(product.styles).backgroundColors;
   let tertiary;
   if (backgroundColors != null) {
     tertiary = backgroundColors.tertiary;
@@ -446,7 +446,7 @@ export default function ProductPurchaseSuccessModal(orbBalancePriorToPurchase) {
     const obj8 = { style: tmp6.headerLeading, children: showOrbBalancePill };
     if (showOrbBalancePill) {
       const obj9 = { initialRenderedBalance: prop, balance };
-      showOrbBalancePill = tmp44(tmp2(10646).BalanceWidgetPill, obj9);
+      showOrbBalancePill = tmp44(tmp2(10648).BalanceWidgetPill, obj9);
     }
     items11 = [tmp44(closure_7, obj8), ];
     let toHexStringResult;
@@ -473,23 +473,23 @@ export default function ProductPurchaseSuccessModal(orbBalancePriorToPurchase) {
       if (tmp43Result) {
         const obj14 = { deco: null, pfx: null, nameplate: null, previewAssets: product.previewAssets, disableStaticBackground: true, size: "large", targetSize: tmp38 };
         ({ firstAvatarDecoration: obj28.deco, firstProfileEffect: obj28.pfx, firstNameplate: obj28.nameplate } = shopProductItems);
-        tmp43Result = tmp43(tmp4(9016), obj14);
+        tmp43Result = tmp43(tmp4(9017), obj14);
       }
       tmp43Result2 = tmp43(tmp41, obj13);
     } else if (require("CollectiblesItemType").CollectiblesItemType.AVATAR_DECORATION === type) {
       const obj15 = { item: first, size: avatarDecorationSize, avatarSource, animate: !stateFromStores };
-      tmp43Result2 = tmp43(tmp4(9028), obj15);
+      tmp43Result2 = tmp43(tmp4(9029), obj15);
     } else if (require("CollectiblesItemType").CollectiblesItemType.PROFILE_EFFECT === type) {
       const obj16 = { user: currentUser, profileEffect: product.items[0] };
-      tmp43Result2 = tmp43(tmp4(9070), obj16);
+      tmp43Result2 = tmp43(tmp4(9071), obj16);
     } else if (require("CollectiblesItemType").CollectiblesItemType.PROFILE_FRAME === type) {
       const obj17 = { user: currentUser, profileFrame: product.items[0] };
-      tmp43Result2 = tmp43(tmp4(10665), obj17);
+      tmp43Result2 = tmp43(tmp4(10667), obj17);
     } else {
       tmp43Result2 = null;
       if (require("CollectiblesItemType").CollectiblesItemType.NAMEPLATE === type) {
         const obj18 = { user: currentUser, nameplate: product.items[0], animate: true };
-        tmp43Result2 = tmp43(tmp2(10666).NameplatePreview, obj18);
+        tmp43Result2 = tmp43(tmp2(10668).NameplatePreview, obj18);
       }
     }
     items14 = [tmp44(View, obj12), ];

@@ -1,10 +1,10 @@
-// Module ID: 8013
-// Function ID: 8014
+// Module ID: 8014
+// Function ID: 8015
 // Name: slugConjureChannelName
 // Dependencies: [2]
 // Exports: default
 
-// Module 8013 (slugConjureChannelName)
+// Module 8014 (slugConjureChannelName)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/shared/slugConjureChannelName.tsx");

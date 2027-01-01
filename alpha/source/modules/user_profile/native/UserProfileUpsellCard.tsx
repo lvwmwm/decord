@@ -1,10 +1,10 @@
-// Module ID: 17230
-// Function ID: 17231
+// Module ID: 17244
+// Function ID: 17245
 // Name: UserProfileUpsellCard
-// Dependencies: [19, 17, 7888, 6208, 21, 5398, 575, 1189, 8916, 5926, 5953, 1091, 2]
+// Dependencies: [19, 17, 7888, 6208, 21, 5398, 575, 1189, 8917, 5926, 5953, 1091, 2]
 // Exports: default
 
-// Module 17230 (UserProfileUpsellCard)
+// Module 17244 (UserProfileUpsellCard)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
@@ -73,7 +73,7 @@ export default function UserProfileUpsellCard(headerText) {
   if (null != headerText) {
     const obj3 = { style: tmp.titleContainer, children: items3 };
     const obj4 = { color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY, size: "xs" };
-    const NitroWheelIcon = tmp3(8916).NitroWheelIcon;
+    const NitroWheelIcon = tmp3(8917).NitroWheelIcon;
     items3 = [closure_6(NitroWheelIcon, obj4), ];
     const obj5 = { variant: "heading-xs/semibold", children: headerText };
     items3[1] = closure_6(require("Text/Text").Text, obj5);

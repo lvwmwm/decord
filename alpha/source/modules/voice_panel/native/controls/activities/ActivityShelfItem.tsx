@@ -1,10 +1,10 @@
-// Module ID: 20596
-// Function ID: 20597
+// Module ID: 20602
+// Function ID: 20603
 // Name: ActivityShelfItem
-// Dependencies: [19, 1071, 1193, 21, 5398, 575, 5395, 13791, 13702, 6877, 20594, 2031, 8485, 13703, 10509, 7032, 5431, 20593, 13734, 1189, 20597, 20595, 6022, 14446, 5926, 13798, 1114, 2]
+// Dependencies: [19, 1071, 1193, 21, 5398, 575, 5395, 13802, 13713, 6877, 20600, 2031, 8486, 13714, 10511, 7032, 5431, 20599, 13745, 1189, 20603, 20601, 6022, 14459, 5926, 13809, 1114, 2]
 // Exports: default
 
-// Module 20596 (ActivityShelfItem)
+// Module 20602 (ActivityShelfItem)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1189 */;
@@ -13,17 +13,17 @@ import react_nativeDefault from "react-native" /* 2031 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
 import NativeViewDefault from "NativeView" /* 6877 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8485 */;
-import TestModeUtils from "TestModeUtils" /* 10509 */;
-import useActivityShelfItem from "useActivityShelfItem" /* 13702 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13703 */;
-import useLaunchingActivityButtonStateDefault from "useLaunchingActivityButtonState" /* 13791 */;
-import getItemSubtitleForMaxPlayers from "getItemSubtitleForMaxPlayers" /* 13798 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14446 */;
-import ActivityShelfItemBackgroundDefault from "ActivityShelfItemBackground" /* 20593 */;
-import ActivityShelfItemSummaryDefault from "ActivityShelfItemSummary" /* 20594 */;
-import useActivityUsersDefault from "useActivityUsers" /* 20595 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 20597 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8486 */;
+import TestModeUtils from "TestModeUtils" /* 10511 */;
+import useActivityShelfItem from "useActivityShelfItem" /* 13713 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13714 */;
+import useLaunchingActivityButtonStateDefault from "useLaunchingActivityButtonState" /* 13802 */;
+import getItemSubtitleForMaxPlayers from "getItemSubtitleForMaxPlayers" /* 13809 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14459 */;
+import ActivityShelfItemBackgroundDefault from "ActivityShelfItemBackground" /* 20599 */;
+import ActivityShelfItemSummaryDefault from "ActivityShelfItemSummary" /* 20600 */;
+import useActivityUsersDefault from "useActivityUsers" /* 20601 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 20603 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -59,7 +59,7 @@ function ActivityActionOverlay(arg0) {
       return null;
     }
   }
-  let tmp8 = action === tmp4(13702).ActivityAction.LEAVE;
+  let tmp8 = action === tmp4(13713).ActivityAction.LEAVE;
   const tmp6 = metroImportAll;
   const tmp7 = metroImportDefault;
   if (tmp8) {
@@ -208,7 +208,7 @@ export default function ActivityShelfItem(arg0) {
   let tmp15Result = null;
   if (tmp11) {
     const obj8 = { labelType };
-    tmp15Result = tmp15(tmp3(13734), obj8);
+    tmp15Result = tmp15(tmp3(13745), obj8);
   }
   items3[1] = tmp15Result;
   let tmp15Result3 = null;
@@ -224,7 +224,7 @@ export default function ActivityShelfItem(arg0) {
   }
   items3[2] = tmp15Result3;
   items4 = [metroImportAll(ThemeContextProvider, obj4), ];
-  let tmp15Result4 = activityAction === tmp8(13702).ActivityAction.START;
+  let tmp15Result4 = activityAction === tmp8(13713).ActivityAction.START;
   if (tmp15Result4) {
     const obj11 = { action: activityAction, channelId: id1, guildId: guildId1, activityItem };
     id1 = undefined;

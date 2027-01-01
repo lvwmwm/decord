@@ -40,9 +40,9 @@ export function getConjureServerProjects(item) {
     return result === item;
   });
 }
-export function conjureProjectRoute(arg0) {
+export function conjureProjectRoute(projectId) {
   let result1;
-  const project = ConjureProjectStore.getProject(arg0);
+  const project = ConjureProjectStore.getProject(projectId);
   let install_scope;
   if (project != null) {
     install_scope = project.install_scope;
@@ -54,10 +54,10 @@ export function conjureProjectRoute(arg0) {
   }
   if (null != result) {
     const obj3 = conjurePageRoutes;
-    result1 = obj3.conjureServerProjectRoute(result, arg0);
+    result1 = obj3.conjureServerProjectRoute(result, projectId);
   } else {
     const obj2 = conjurePageRoutes;
-    result1 = obj2.conjurePageRoute(arg0);
+    result1 = obj2.conjurePageRoute(projectId);
   }
   return result1;
 }

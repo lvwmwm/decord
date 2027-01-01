@@ -10,7 +10,7 @@ import _modDef4499 from "module_4499" /* 4499 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
-let error, map, map1, map2, map3, set, set2;
+let error, map, map1, map2, set, set2;
 
 function isLegacyControlLineNode(label_key) {
   label_key = undefined;
@@ -152,7 +152,7 @@ function buildTimelineTree(steps, arg1) {
   map1 = new Map();
   let sum1 = 0;
   map2 = new Map();
-  map3 = new Map();
+  const map3 = new Map();
   const segmentOf = scanTurnColumn(steps).segmentOf;
   scanTurnColumn = cancelledLaneIds(steps);
   let closure_10 = legacyControlLineIds(steps);

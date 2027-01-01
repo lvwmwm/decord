@@ -1,10 +1,10 @@
-// Module ID: 19054
-// Function ID: 19055
+// Module ID: 19068
+// Function ID: 19069
 // Name: ConjureChannelRow
-// Dependencies: [19, 17, 1071, 5256, 5963, 21, 5398, 575, 1100, 19055, 19056, 13977, 1114, 19057, 4499, 11516, 11170, 19059, 19066, 2]
+// Dependencies: [19, 17, 1071, 5256, 5963, 21, 5398, 575, 1100, 19069, 19070, 13988, 1114, 19071, 4499, 11527, 11172, 19073, 19080, 2]
 // Exports: default
 
-// Module 19054 (ConjureChannelRow)
+// Module 19068 (ConjureChannelRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,8 +12,8 @@ import router_utils from "router_utils" /* 1100 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5963 */;
-import BaseChannelItemDefault from "BaseChannelItem" /* 13977 */;
-import useConjureGuildUnreadSummaryDefault from "useConjureGuildUnreadSummary" /* 19055 */;
+import BaseChannelItemDefault from "BaseChannelItem" /* 13988 */;
+import useConjureGuildUnreadSummaryDefault from "useConjureGuildUnreadSummary" /* 19069 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -56,41 +56,41 @@ export default function ConjureChannelRow(arg0) {
   }, items);
   ({ hasUnread, badgeCount } = useConjureGuildUnreadSummaryDefault(id));
   useConjureGuildUnreadSummaryDefault(id);
-  let obj = id(19056);
+  let obj = id(19070);
   const conjureServerOtherActiveUsers = obj.useConjureServerOtherActiveUsers(id);
   if (true === selected) {
-    SELECTED = tmp6(13977).ChannelModes.SELECTED;
+    SELECTED = tmp6(13988).ChannelModes.SELECTED;
   } else {
-    const ChannelModes = tmp6(13977).ChannelModes;
+    const ChannelModes = tmp6(13988).ChannelModes;
     SELECTED = hasUnread ? ChannelModes.UNREAD_IMPORTANT : ChannelModes.DEFAULT;
   }
   const intl = tmp6(1114).intl;
   const string = intl.string;
-  const tmp6Result = id(19057);
+  const tmp6Result = id(19071);
   const result = tmp6Result.isConjureStaffOnlyServer(guild);
   const tmp3Result = _modDef4499;
   const stringResult = string(result ? tmp3Result["4orqSc"] : tmp3Result.uk6jhJ);
-  const tmp6Result2 = id(11516);
+  const tmp6Result2 = id(11527);
   const result1 = tmp6Result2.formatConjureActiveUsersAriaLabel(conjureServerOtherActiveUsers);
   let combined = stringResult;
   if (null != result1) {
     const _HermesInternal = HermesInternal;
     combined = "" + stringResult + ", " + result1;
   }
-  const obj2 = { onPress: callback, style: tmp.container, accessible: true, accessibilityRole: "button", accessibilityLabel: combined, accessibilityState: { selected }, mode: SELECTED, unread: hasUnread, name: closure_7(id(13977).BaseChannelName, { name: stringResult, mode: SELECTED }), icon: closure_7(BaseChannelIcon, obj3), channelInfo: tmp16Result };
+  const obj2 = { onPress: callback, style: tmp.container, accessible: true, accessibilityRole: "button", accessibilityLabel: combined, accessibilityState: { selected }, mode: SELECTED, unread: hasUnread, name: closure_7(id(13988).BaseChannelName, { name: stringResult, mode: SELECTED }), icon: closure_7(BaseChannelIcon, obj3), channelInfo: tmp16Result };
   const tmp3Result2 = BaseChannelItemDefault;
-  obj3 = { mode: SELECTED, IconComponent: id(11170).MagicWandIcon };
-  BaseChannelIcon = tmp6(13977).BaseChannelIcon;
+  obj3 = { mode: SELECTED, IconComponent: id(11172).MagicWandIcon };
+  BaseChannelIcon = tmp6(13988).BaseChannelIcon;
   if (conjureServerOtherActiveUsers.length > 0) {
     const obj4 = { style: tmp.trailing, children: items1 };
     const obj5 = { users: conjureServerOtherActiveUsers, guildId: id, size: "sm", maxAvatars: 3, accessible: false };
-    items1 = [closure_7(id(19059).ConjureBouncingAvatarPile, obj5), ];
+    items1 = [closure_7(id(19073).ConjureBouncingAvatarPile, obj5), ];
     let tmp13Result = null;
     const tmp16 = closure_8;
     const tmp17 = View;
     if (badgeCount > 0) {
       const obj6 = { value: badgeCount };
-      tmp13Result = tmp13(tmp3(19066), obj6);
+      tmp13Result = tmp13(tmp3(19080), obj6);
     }
     items1[1] = tmp13Result;
     tmp16Result = tmp16(tmp17, obj4);

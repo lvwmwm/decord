@@ -1,10 +1,10 @@
-// Module ID: 14450
-// Function ID: 14451
+// Module ID: 14463
+// Function ID: 14464
 // Name: hideLaunchPad
 // Dependencies: [1071, 1109, 2]
 // Exports: default
 
-// Module 14450 (hideLaunchPad)
+// Module 14463 (hideLaunchPad)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import size from "module_2" /* 2 */;

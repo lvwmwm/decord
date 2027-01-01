@@ -1,12 +1,12 @@
-// Module ID: 12179
-// Function ID: 12180
+// Module ID: 12190
+// Function ID: 12191
 // Name: ForLaterMessageCard
-// Dependencies: [5, 19, 17, 5330, 1071, 21, 5398, 575, 7025, 7140, 5926, 1114, 8273, 6143, 12180, 12184, 5974, 1259, 12170, 2178, 12185, 12186, 504, 12192, 10254, 10256, 2]
+// Dependencies: [5, 19, 17, 5330, 1071, 21, 5398, 575, 7025, 7140, 5926, 1114, 8274, 6143, 12191, 12195, 5974, 1259, 12181, 2178, 12196, 12197, 504, 12203, 10256, 10258, 2]
 
-// Module 12179 (ForLaterMessageCard)
+// Module 12190 (ForLaterMessageCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import SavedMessageHelpers from "SavedMessageHelpers" /* 12180 */;
+import SavedMessageHelpers from "SavedMessageHelpers" /* 12191 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
@@ -54,7 +54,7 @@ class ForLaterDeletedMessageCard {
     }
     items1[1] = closure_10(Text, obj3);
     const obj4 = { style: tmp.deletedActionButton, children: closure_10(IconButton, obj5) };
-    IconButton = tmp3(8273).IconButton;
+    IconButton = tmp3(8274).IconButton;
     const intl3 = tmp3(1114).intl;
     const string = intl3.string;
     const tmp8 = View;

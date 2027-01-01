@@ -1,26 +1,26 @@
-// Module ID: 17575
-// Function ID: 17576
+// Module ID: 17589
+// Function ID: 17590
 // Name: FamilyCenterRequestsPage
-// Dependencies: [19, 17, 8517, 12379, 21, 5398, 575, 8515, 13282, 13281, 1114, 2935, 5926, 12423, 17530, 7791, 17533, 17531, 17576, 17581, 17589, 2]
+// Dependencies: [19, 17, 8518, 12390, 21, 5398, 575, 8516, 13293, 13292, 1114, 2935, 5926, 12434, 17544, 7791, 17547, 17545, 17590, 17595, 17603, 2]
 // Exports: default
 
-// Module 17575 (FamilyCenterRequestsPage)
+// Module 17589 (FamilyCenterRequestsPage)
 import nativeDefault from "native" /* 575 */;
 import _modDef2935 from "module_2935" /* 2935 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7791 */;
-import useUserLinks from "useUserLinks" /* 8515 */;
-import Constants from "Constants" /* 12379 */;
-import useHelpLineVisibility from "useHelpLineVisibility" /* 12423 */;
-import useAgeSpecificText from "useAgeSpecificText" /* 13281 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 13282 */;
-import useShowParentAgeLockoutDefault from "useShowParentAgeLockout" /* 17530 */;
-import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 17533 */;
-import FamilyCenterAcceptedLinksDefault from "FamilyCenterAcceptedLinks" /* 17581 */;
-import FamilyCenterPendingLinksDefault from "FamilyCenterPendingLinks" /* 17589 */;
+import useUserLinks from "useUserLinks" /* 8516 */;
+import Constants from "Constants" /* 12390 */;
+import useHelpLineVisibility from "useHelpLineVisibility" /* 12434 */;
+import useAgeSpecificText from "useAgeSpecificText" /* 13292 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 13293 */;
+import useShowParentAgeLockoutDefault from "useShowParentAgeLockout" /* 17544 */;
+import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 17547 */;
+import FamilyCenterAcceptedLinksDefault from "FamilyCenterAcceptedLinks" /* 17595 */;
+import FamilyCenterPendingLinksDefault from "FamilyCenterPendingLinks" /* 17603 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8517 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8518 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -120,7 +120,7 @@ export default function FamilyCenterRequestsPage() {
   SafeAreaPaddingView = common_SafeAreaView.SafeAreaPaddingView;
   items = [metroImportAll(FamilyCenterParentalConsentNoticeDefault, {}), , , , , ];
   obj3 = { bottom: true, children: React4(_false, obj2) };
-  items[1] = metroImportAll(importDefault(tmp4 ? 17531 : 17576), {});
+  items[1] = metroImportAll(importDefault(tmp4 ? 17545 : 17590), {});
   items[2] = metroImportAll(FamilyCenterAcceptedLinksDefault, {});
   items[3] = metroImportAll(FamilyCenterPendingLinksDefault, {});
   items[4] = metroImportAll(FamilyCenterMaxConnectionsBlurb, {});

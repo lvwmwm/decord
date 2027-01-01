@@ -1,17 +1,17 @@
-// Module ID: 21420
-// Function ID: 21421
+// Module ID: 21426
+// Function ID: 21427
 // Name: GuildRoleSubscriptionTierTemplateBasicInfo
-// Dependencies: [19, 17, 21, 5398, 575, 6122, 5926, 17954, 5940, 1114, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 6122, 5926, 17968, 5940, 1114, 2]
 // Exports: GuildRoleSubscriptionTierTemplateBasicInfo
 
-// Module 21420 (GuildRoleSubscriptionTierTemplateBasicInfo)
+// Module 21426 (GuildRoleSubscriptionTierTemplateBasicInfo)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import GuildRoleSubscriptionTypeUtils from "GuildRoleSubscriptionTypeUtils" /* 17954 */;
+import GuildRoleSubscriptionTypeUtils from "GuildRoleSubscriptionTypeUtils" /* 17968 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

@@ -1,16 +1,16 @@
-// Module ID: 21048
-// Function ID: 21049
+// Module ID: 21054
+// Function ID: 21055
 // Name: ConjureServerAppsSection
-// Dependencies: [19, 21, 21046, 1114, 4499, 12467, 575, 2]
+// Dependencies: [19, 21, 21052, 1114, 4499, 12478, 575, 2]
 // Exports: default
 
-// Module 21048 (ConjureServerAppsSection)
+// Module 21054 (ConjureServerAppsSection)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 12467 */;
-import GuildSettingsModalIntegrationsAppsDefault from "GuildSettingsModalIntegrationsApps" /* 21046 */;
+import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 12478 */;
+import GuildSettingsModalIntegrationsAppsDefault from "GuildSettingsModalIntegrationsApps" /* 21052 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

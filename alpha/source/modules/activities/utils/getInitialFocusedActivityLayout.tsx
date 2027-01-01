@@ -1,12 +1,12 @@
-// Module ID: 14838
-// Function ID: 14839
+// Module ID: 14851
+// Function ID: 14852
 // Name: getInitialFocusedActivityLayout
-// Dependencies: [5582, 8485, 2156, 2]
+// Dependencies: [5582, 8486, 2156, 2]
 // Exports: default
 
-// Module 14838 (getInitialFocusedActivityLayout)
+// Module 14851 (getInitialFocusedActivityLayout)
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8485 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8486 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

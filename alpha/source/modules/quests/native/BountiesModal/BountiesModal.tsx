@@ -1,9 +1,9 @@
-// Module ID: 17681
-// Function ID: 17682
+// Module ID: 17695
+// Function ID: 17696
 // Name: BountiesModal
-// Dependencies: [19, 21, 17682, 17683, 17738, 15185, 12839, 2]
+// Dependencies: [19, 21, 17696, 17697, 17752, 15198, 12850, 2]
 
-// Module 17681 (BountiesModal)
+// Module 17695 (BountiesModal)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 16175
-// Function ID: 16176
+// Module ID: 16189
+// Function ID: 16190
 // Name: GatewaySocket
-// Dependencies: [5, 109, 1365, 1071, 3, 16176, 16178, 1088, 16179, 559, 16180, 16186, 16188, 16207, 10, 9, 5404, 16185, 1383, 1289, 1259, 38, 504, 16208, 500, 16209, 16191, 1357, 6162, 6167, 1245, 572, 2]
+// Dependencies: [5, 109, 1365, 1071, 3, 16190, 16192, 1088, 16193, 559, 16194, 16200, 16202, 16221, 10, 9, 5404, 16199, 1383, 1289, 1259, 38, 504, 16222, 500, 16223, 16205, 1357, 6162, 6167, 1245, 572, 2]
 // Exports: setAccountSwitchUserId
 
-// Module 16175 (GatewaySocket)
+// Module 16189 (GatewaySocket)
 import LoggerDefault from "Logger" /* 3 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import _modDef38 from "module_38" /* 38 */;
@@ -18,13 +18,13 @@ import ClientModDetectionUtils from "ClientModDetectionUtils" /* 1357 */;
 import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5404 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 6162 */;
 import MetricEvents from "MetricEvents" /* 6167 */;
-import GatewayEncodingDefault from "GatewayEncoding" /* 16176 */;
-import GatewaySocketOpCodes2 from "GatewaySocketOpCodes" /* 16179 */;
-import GatewaySocketDispatcherDefault from "GatewaySocketDispatcher" /* 16180 */;
-import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 16185 */;
-import ConnectionStateDefault from "ConnectionState" /* 16186 */;
-import GatewayCompressionHandler from "GatewayCompressionHandler" /* 16188 */;
-import PauseGatewaySocketAll from "PauseGatewaySocket" /* 16207 */;
+import GatewayEncodingDefault from "GatewayEncoding" /* 16190 */;
+import GatewaySocketOpCodes2 from "GatewaySocketOpCodes" /* 16193 */;
+import GatewaySocketDispatcherDefault from "GatewaySocketDispatcher" /* 16194 */;
+import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 16199 */;
+import ConnectionStateDefault from "ConnectionState" /* 16200 */;
+import GatewayCompressionHandler from "GatewayCompressionHandler" /* 16202 */;
+import PauseGatewaySocketAll from "PauseGatewaySocket" /* 16221 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1365 */;
@@ -300,7 +300,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
         closure_10.info("Skipping _connect because socket is paused");
       } else {
         let tmp5 = self;
-        self.connectionState = self(16186).CONNECTING;
+        self.connectionState = self(16200).CONNECTING;
         let flag = false;
         self.nextReconnectIsImmediate = false;
         let compressionHandler = self.compressionHandler;
@@ -397,7 +397,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
         };
         ({ compressionHandler: compressionHandler2, _handleClose } = self);
         let closure_1 = _handleClose.bind(self);
-        const f113763 = (byteLength, compressed_byte_size) => {
+        const f113882 = (byteLength, compressed_byte_size) => {
           let compressionHandler;
           let d;
           let num3;
@@ -472,7 +472,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
         let closure_3 = 0;
         compressionHandler2.dataReady((arg0) => {
           try {
-            f113763(arg0, closure_3);
+            f113882(arg0, closure_3);
             closure_3 = 0;
           } catch (tmp5) {
             closure_3 = 0;
@@ -1011,7 +1011,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
   }
   isConnected() {
     const self = this;
-    const tmp3 = this.connectionState === ConnectionStateDefault.IDENTIFYING || self.connectionState === tmp(16186).RESUMING || self.connectionState === tmp(16186).SESSION_ESTABLISHED;
+    const tmp3 = this.connectionState === ConnectionStateDefault.IDENTIFYING || self.connectionState === tmp(16200).RESUMING || self.connectionState === tmp(16200).SESSION_ESTABLISHED;
     return tmp3;
   }
   connect() {

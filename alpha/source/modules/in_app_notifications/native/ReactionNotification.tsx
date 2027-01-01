@@ -1,10 +1,10 @@
-// Module ID: 11678
-// Function ID: 11679
+// Module ID: 11689
+// Function ID: 11690
 // Name: ReactionNotification
-// Dependencies: [19, 17, 5399, 11595, 1071, 1082, 21, 5398, 1363, 575, 5226, 11633, 5926, 1419, 11679, 7799, 1114, 6794, 11594, 11613, 11614, 11637, 10255, 1189, 6874, 12, 6712, 504, 5974, 5966, 11596, 11639, 2128, 11648, 11652, 2]
+// Dependencies: [19, 17, 5399, 11606, 1071, 1082, 21, 5398, 1363, 575, 5226, 11644, 5926, 1419, 11690, 7799, 1114, 6794, 11605, 11624, 11625, 11648, 10257, 1189, 6874, 12, 6712, 504, 5974, 5966, 11607, 11650, 2128, 11659, 11663, 2]
 // Exports: default
 
-// Module 11678 (ReactionNotification)
+// Module 11689 (ReactionNotification)
 import _mod12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -19,15 +19,15 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import isForwardMessageDefault from "isForwardMessage" /* 6794 */;
 import GuildIcon from "GuildIcon" /* 6874 */;
 import EmojiDefault from "Emoji" /* 7799 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10255 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11594 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11596 */;
-import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 11613 */;
-import usePreviewableMedia from "usePreviewableMedia" /* 11633 */;
-import ForumPostReactionButton from "ForumPostReactionButton" /* 11679 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10257 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11605 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11607 */;
+import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 11624 */;
+import usePreviewableMedia from "usePreviewableMedia" /* 11644 */;
+import ForumPostReactionButton from "ForumPostReactionButton" /* 11690 */;
 import react_mod from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 11595 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 11606 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -77,7 +77,7 @@ function ReactionNotificationBody(arg0) {
     tmp8Result2 = null;
     if (null != messagePreview) {
       const obj4 = { message: messagePreview, lineClamp: 1, maxHeight: metroRequire, textColor: "text-subtle", gradientStyles, gradientColors };
-      tmp8Result2 = tmp8(tmp2(11614).NativeChannelRowPreview, obj4);
+      tmp8Result2 = tmp8(tmp2(11625).NativeChannelRowPreview, obj4);
     }
   }
   children[2] = tmp8Result2;
@@ -114,7 +114,7 @@ function ReactionNotificationBodyWrapper(arg0) {
   react = tmp4;
   const AnimateEmoji = message(5226).AnimateEmoji;
   const setting = AnimateEmoji.useSetting();
-  let obj = message(11633);
+  let obj = message(11644);
   const previewableMedia = obj.usePreviewableMedia(message);
   const items = [setting, reaction, , , ];
   ({ imageEmoji: arr[2], textEmoji: arr[3], italic: arr[4] } = tmp4);
@@ -244,9 +244,9 @@ function ReactionNotificationBodyWrapper(arg0) {
     return { text, secondaryText: null };
   }, items1);
   ({ secondaryText, text } = memo);
-  let obj2 = message(11594);
+  let obj2 = message(11605);
   const hasPreviewableMedia = obj2.useHasPreviewableMedia(message);
-  let obj3 = message(11637);
+  let obj3 = message(11648);
   if (hasPreviewableMedia) {
     message = obj3.useGetInitialMessagePreview({ message });
   }
@@ -444,7 +444,7 @@ export default function ReactionNotification(notification) {
   const callback1 = obj.useCallback(() => {
     const obj = ModalActionCreatorsDefault;
     const obj2 = { channelId: id };
-    return obj.pushLazy(asyncRequire(11639, dependencyMap.paths), obj2, "in-app-notification-settings-modal");
+    return obj.pushLazy(asyncRequire(11650, dependencyMap.paths), obj2, "in-app-notification-settings-modal");
   }, items4);
   let obj3 = { icon: closure_10(ReactorNotificationIcon, { notification, isMilestone: result }), accessoryLabelNode: tmp14Result, header: memo1, onPress: callback, onSettingsPress: callback1, notification, rightAccessory: closure_10(notification(guild[34]).MediaPreviewRightAccessory, { message }), children: closure_10(id1, obj4) };
   const NotificationPressable = tmp3(tmp4[33]).NotificationPressable;

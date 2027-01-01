@@ -1,10 +1,10 @@
-// Module ID: 10557
-// Function ID: 10558
+// Module ID: 10559
+// Function ID: 10560
 // Name: PremiumAccountCredit
-// Dependencies: [19, 17, 8570, 1071, 21, 5398, 575, 7845, 2183, 1114, 3911, 10342, 5926, 504, 12, 2]
+// Dependencies: [19, 17, 8571, 1071, 21, 5398, 575, 7845, 2183, 1114, 3911, 10344, 5926, 504, 12, 2]
 // Exports: default
 
-// Module 10557 (PremiumAccountCredit)
+// Module 10559 (PremiumAccountCredit)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,7 +12,7 @@ import intl6 from "intl" /* 1114 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
 import GameIcon from "GameIcon" /* 7845 */;
 import react from "react" /* 19 */;
-import EntitlementStore from "EntitlementStore" /* 8570 */;
+import EntitlementStore from "EntitlementStore" /* 8571 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -107,7 +107,7 @@ function AccountCreditTier(arg0) {
   if (result1) {
     const obj7 = { style: tmp.boostIcon, children: metroRequire(BoostGemIcon, obj8) };
     obj8 = { size: "md", color: nativeDefault.unsafe_rawColors.GUILD_BOOSTING_PINK };
-    BoostGemIcon = tmp2(10342).BoostGemIcon;
+    BoostGemIcon = tmp2(10344).BoostGemIcon;
     tmp22Result = tmp22(tmp20, obj7);
     tmp25 = tmp22;
   } else {

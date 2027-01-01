@@ -1,15 +1,15 @@
-// Module ID: 19663
-// Function ID: 19664
+// Module ID: 19700
+// Function ID: 19701
 // Name: useConjureStartPublish
-// Dependencies: [5, 19, 8061, 5552, 8005, 11088, 19664, 11059, 13060, 8040, 19668, 2]
+// Dependencies: [5, 19, 8062, 5552, 8006, 11090, 19701, 11061, 13071, 8041, 19705, 2]
 // Exports: default
 
-// Module 19663 (useConjureStartPublish)
+// Module 19700 (useConjureStartPublish)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8061 */;
+import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8062 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

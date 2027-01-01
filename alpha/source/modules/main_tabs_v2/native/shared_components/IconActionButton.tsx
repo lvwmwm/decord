@@ -1,15 +1,15 @@
-// Module ID: 15284
-// Function ID: 15285
+// Module ID: 15298
+// Function ID: 15299
 // Name: IconActionButton
-// Dependencies: [19, 21, 5398, 575, 1383, 1189, 5947, 7032, 5926, 9296, 2]
+// Dependencies: [19, 21, 5398, 575, 1383, 1189, 5947, 7032, 5926, 9298, 2]
 // Exports: default
 
-// Module 15284 (IconActionButton)
+// Module 15298 (IconActionButton)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import useFontScale from "useFontScale" /* 5947 */;
-import shared_components_Badge from "shared_components/Badge" /* 9296 */;
+import shared_components_Badge from "shared_components/Badge" /* 9298 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

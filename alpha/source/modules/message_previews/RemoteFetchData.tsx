@@ -1,9 +1,9 @@
-// Module ID: 18052
-// Function ID: 18053
+// Module ID: 18066
+// Function ID: 18067
 // Name: RemoteFetchData
 // Dependencies: [5, 2]
 
-// Module 18052 (RemoteFetchData)
+// Module 18066 (RemoteFetchData)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

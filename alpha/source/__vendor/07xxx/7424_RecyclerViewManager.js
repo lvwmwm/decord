@@ -15,7 +15,7 @@ import RVLinearLayoutManagerImpl2 from "RVLinearLayoutManagerImpl" /* 7442 */;
 import WarningMessages from "WarningMessages" /* 7443 */;
 import _classCallCheck from "_classCallCheck" /* 7412 */;
 
-let keyExtractor, size;
+let size;
 
 class RecyclerViewManager {
   constructor(propsRef) {
@@ -520,7 +520,7 @@ const items = [
     key: "getDataKey",
     value: function getDataKey(bound) {
       const propsRef = this.propsRef;
-      keyExtractor = propsRef.keyExtractor;
+      const keyExtractor = propsRef.keyExtractor;
       let keyExtractorResult;
       if (keyExtractor != null) {
         keyExtractorResult = keyExtractor(this.propsRef.data[bound], bound);

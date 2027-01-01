@@ -1,10 +1,10 @@
-// Module ID: 12771
-// Function ID: 12772
+// Module ID: 12782
+// Function ID: 12783
 // Name: useShouldHideMediaOptions
 // Dependencies: [5250, 5256, 563, 2]
 // Exports: default
 
-// Module 12771 (useShouldHideMediaOptions)
+// Module 12782 (useShouldHideMediaOptions)
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;

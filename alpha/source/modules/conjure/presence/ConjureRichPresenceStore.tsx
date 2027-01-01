@@ -1,7 +1,7 @@
 // Module ID: 7980
 // Function ID: 7981
 // Name: ConjureRichPresenceStore
-// Dependencies: [32, 5, 109, 502, 6239, 5302, 5768, 7981, 7988, 5552, 5256, 5789, 5554, 7982, 5788, 7989, 2128, 5791, 8052, 504, 572, 2]
+// Dependencies: [32, 5, 109, 502, 6239, 5302, 5768, 7981, 7989, 5552, 5256, 5789, 5554, 7982, 5788, 7990, 2128, 5791, 8053, 504, 572, 2]
 
 // Module 7980 (ConjureRichPresenceStore)
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -19,7 +19,7 @@ import IdleStore from "IdleStore" /* 6239 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import ConjureChatStore from "ConjureChatStore" /* 7981 */;
-import ConjurePagesStore from "ConjurePagesStore" /* 7988 */;
+import ConjurePagesStore from "ConjurePagesStore" /* 7989 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import size from "module_2" /* 2 */;
 
@@ -33,7 +33,7 @@ function updateActivity(withGracePeriod) {
   let obj8;
   let timeout;
   let timeout2;
-  const f96142 = () => {
+  const f96206 = () => {
     let found;
     let timeout = null;
     if (null != _null) {
@@ -51,7 +51,7 @@ function updateActivity(withGracePeriod) {
         timeout = null;
       }
       const _setTimeout = setTimeout;
-      timeout = setTimeout(f96142, closure_1_14);
+      timeout = setTimeout(f96206, closure_1_14);
       conjureRichPresenceStore.emitChange();
     }
   };
@@ -276,7 +276,7 @@ function updateActivity(withGracePeriod) {
         timeout2 = null;
       }
       let _setTimeout = setTimeout;
-      timeout2 = setTimeout(f96142, c14);
+      timeout2 = setTimeout(f96206, c14);
       flag = true;
     }
   }

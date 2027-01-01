@@ -1,14 +1,14 @@
-// Module ID: 12213
-// Function ID: 12214
+// Module ID: 12224
+// Function ID: 12225
 // Name: speakOnStage
-// Dependencies: [6249, 8207, 6063, 8183, 2]
+// Dependencies: [6249, 8208, 6063, 8184, 2]
 // Exports: default
 
-// Module 12213 (speakOnStage)
+// Module 12224 (speakOnStage)
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6063 */;
 import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6249 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 8183 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8207 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 8184 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8208 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/stage_channels/native/speakOnStage.tsx");

@@ -1,15 +1,15 @@
-// Module ID: 8101
-// Function ID: 8102
+// Module ID: 8102
+// Function ID: 8103
 // Name: TwoWayLinkLanding
-// Dependencies: [19, 17, 7642, 21, 5398, 8102, 504, 6122, 5926, 7023, 1114, 7791, 5925, 5940, 2]
+// Dependencies: [19, 17, 7642, 21, 5398, 8103, 504, 6122, 5926, 7023, 1114, 7791, 5925, 5940, 2]
 // Exports: TwoWayLinkLanding
 
-// Module 8101 (TwoWayLinkLanding)
+// Module 8102 (TwoWayLinkLanding)
 import get_initialized from "get initialized" /* 504 */;
 import intl3 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import TableRow2 from "TableRow" /* 7023 */;
-import TwoWayLinkStyles from "TwoWayLinkStyles" /* 8102 */;
+import TwoWayLinkStyles from "TwoWayLinkStyles" /* 8103 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;

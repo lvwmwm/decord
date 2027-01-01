@@ -1,16 +1,16 @@
-// Module ID: 20973
-// Function ID: 20974
+// Module ID: 20979
+// Function ID: 20980
 // Name: AssetChooser
-// Dependencies: [5, 19, 17, 1071, 21, 5398, 575, 5431, 6747, 7032, 1114, 6122, 20974, 20977, 1189, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 5398, 575, 5431, 6747, 7032, 1114, 6122, 20980, 20983, 1189, 2]
 
-// Module 20973 (AssetChooser)
+// Module 20979 (AssetChooser)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import native from "native" /* 5431 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import Pressables from "Pressables" /* 7032 */;
-import AssetRegistryDefault from "AssetRegistry" /* 20977 */;
+import AssetRegistryDefault from "AssetRegistry" /* 20983 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -164,7 +164,7 @@ class AssetChooser extends PureComponent {
       tmp5Result = tmp5(FastImageDefault, obj3);
     } else {
       const obj4 = { style: tmp.assetImage };
-      tmp5Result = tmp5(tmp6(20974).AssetChooserGradientImage, obj4);
+      tmp5Result = tmp5(tmp6(20980).AssetChooserGradientImage, obj4);
     }
     items = [tmp5Result, ];
     let tmp5Result3 = null;

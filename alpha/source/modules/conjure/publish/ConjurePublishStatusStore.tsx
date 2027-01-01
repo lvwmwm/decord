@@ -1,13 +1,13 @@
-// Module ID: 8005
-// Function ID: 8006
+// Module ID: 8006
+// Function ID: 8007
 // Name: ConjurePublishStatusStore
-// Dependencies: [5552, 504, 558, 8006, 572, 2]
+// Dependencies: [5552, 504, 558, 8007, 572, 2]
 
-// Module 8005 (ConjurePublishStatusStore)
+// Module 8006 (ConjurePublishStatusStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import shallowEqual from "shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureViewsStatus from "conjureViewsStatus" /* 8006 */;
+import conjureViewsStatus from "conjureViewsStatus" /* 8007 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import size from "module_2" /* 2 */;
 

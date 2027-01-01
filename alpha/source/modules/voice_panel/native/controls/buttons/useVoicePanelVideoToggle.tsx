@@ -1,21 +1,21 @@
-// Module ID: 19333
-// Function ID: 19334
+// Module ID: 19347
+// Function ID: 19348
 // Name: useVoicePanelVideoToggle
-// Dependencies: [19, 10140, 5250, 5262, 2140, 5330, 5603, 21, 504, 6012, 15298, 5848, 15301, 1114, 19334, 9500, 10163, 2]
+// Dependencies: [19, 10142, 5250, 5262, 2140, 5330, 5603, 21, 504, 6012, 15312, 5848, 15315, 1114, 19348, 9502, 10165, 2]
 // Exports: default
 
-// Module 19333 (useVoicePanelVideoToggle)
+// Module 19347 (useVoicePanelVideoToggle)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import Constants from "Constants" /* 5603 */;
 import useAlertStore from "useAlertStore" /* 5848 */;
 import StreamPermissionUtils from "StreamPermissionUtils" /* 6012 */;
-import CallsUtils from "CallsUtils" /* 9500 */;
-import openIgnoreThermalStateAlert from "openIgnoreThermalStateAlert" /* 10163 */;
-import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 15301 */;
-import VoicePanelNoVideoPermissionsAlert from "VoicePanelNoVideoPermissionsAlert" /* 19334 */;
+import CallsUtils from "CallsUtils" /* 9502 */;
+import openIgnoreThermalStateAlert from "openIgnoreThermalStateAlert" /* 10165 */;
+import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 15315 */;
+import VoicePanelNoVideoPermissionsAlert from "VoicePanelNoVideoPermissionsAlert" /* 19348 */;
 import react from "react" /* 19 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10140 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10142 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;

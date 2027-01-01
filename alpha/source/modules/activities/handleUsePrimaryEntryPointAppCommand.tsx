@@ -1,11 +1,11 @@
-// Module ID: 11271
-// Function ID: 11272
+// Module ID: 11273
+// Function ID: 11274
 // Name: handleUsePrimaryEntryPointAppCommand
-// Dependencies: [5, 5250, 1392, 11245, 11244, 11272, 10165, 2]
+// Dependencies: [5, 5250, 1392, 11247, 11246, 11274, 10167, 2]
 // Exports: default
 
-// Module 11271 (handleUsePrimaryEntryPointAppCommand)
-import getCachedOrFetchActivityApplicationForLaunchDefault from "getCachedOrFetchActivityApplicationForLaunch" /* 11245 */;
+// Module 11273 (handleUsePrimaryEntryPointAppCommand)
+import getCachedOrFetchActivityApplicationForLaunchDefault from "getCachedOrFetchActivityApplicationForLaunch" /* 11247 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import UserStore from "UserStore" /* 1392 */;

@@ -1,10 +1,10 @@
-// Module ID: 11248
-// Function ID: 11249
+// Module ID: 11250
+// Function ID: 11251
 // Name: confirmActivityLaunchChecks
-// Dependencies: [5, 5250, 5249, 1071, 11245, 11249, 572, 6079, 5320, 11250, 10112, 11251, 7909, 11253, 2]
+// Dependencies: [5, 5250, 5249, 1071, 11247, 11251, 572, 6079, 5320, 11252, 10114, 11253, 7909, 11255, 2]
 // Exports: confirmActivityLaunchChecks
 
-// Module 11248 (confirmActivityLaunchChecks)
+// Module 11250 (confirmActivityLaunchChecks)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

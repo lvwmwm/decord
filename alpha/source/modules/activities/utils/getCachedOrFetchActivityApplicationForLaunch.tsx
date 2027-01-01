@@ -1,11 +1,11 @@
-// Module ID: 11245
-// Function ID: 11246
+// Module ID: 11247
+// Function ID: 11248
 // Name: getCachedOrFetchActivityApplicationForLaunch
-// Dependencies: [5, 2174, 2151, 5250, 10158, 11246, 11247, 2]
+// Dependencies: [5, 2174, 2151, 5250, 10160, 11248, 11249, 2]
 // Exports: default
 
-// Module 11245 (getCachedOrFetchActivityApplicationForLaunch)
-import fetchShelf from "fetchShelf" /* 10158 */;
+// Module 11247 (getCachedOrFetchActivityApplicationForLaunch)
+import fetchShelf from "fetchShelf" /* 10160 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;

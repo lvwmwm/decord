@@ -1,14 +1,14 @@
-// Module ID: 9796
-// Function ID: 9797
+// Module ID: 9798
+// Function ID: 9799
 // Name: BlueskyNeutralIcon
-// Dependencies: [19, 21, 575, 6121, 9797, 2]
+// Dependencies: [19, 21, 575, 6121, 9799, 2]
 // Exports: BlueskyNeutralIcon
 
-// Module 9796 (BlueskyNeutralIcon)
+// Module 9798 (BlueskyNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 9797 */;
+import AssetRegistry from "AssetRegistry" /* 9799 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

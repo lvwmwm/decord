@@ -1,10 +1,10 @@
-// Module ID: 8862
-// Function ID: 8863
+// Module ID: 8863
+// Function ID: 8864
 // Name: ComponentStateContext
-// Dependencies: [32, 19, 8608, 5331, 5250, 5311, 6242, 1392, 8863, 21, 2126, 6347, 6344, 6343, 504, 8660, 7949, 8865, 8868, 572, 5935, 6338, 2]
+// Dependencies: [32, 19, 8609, 5331, 5250, 5311, 6242, 1392, 8864, 21, 2126, 6347, 6344, 6343, 504, 8661, 7949, 8866, 8869, 572, 5935, 6338, 2]
 // Exports: ComponentStateContextProvider, useComponentContainerId, useComponentError, useComponentState, useComponentStateContext, useExecuteComponentInteraction, useGetActionComponentState
 
-// Module 8862 (ComponentStateContext)
+// Module 8863 (ComponentStateContext)
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Server from "Server" /* 2126 */;
@@ -13,13 +13,13 @@ import InteractionTypes from "InteractionTypes" /* 6343 */;
 import InteractionComponentTypes from "InteractionComponentTypes" /* 6347 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import InteractionStore from "InteractionStore" /* 8608 */;
+import InteractionStore from "InteractionStore" /* 8609 */;
 import LurkingStore from "LurkingStore" /* 5331 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildVerificationStore from "GuildVerificationStore" /* 6242 */;
 import UserStore from "UserStore" /* 1392 */;
-import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8863 */;
+import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8864 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -141,8 +141,8 @@ function useShouldDisableInteractiveComponents(channel_id) {
     return flag;
   });
   let guild_id;
-  const useCurrentUserCommunicationDisabled = channel(8660).useCurrentUserCommunicationDisabled;
-  channel(8660);
+  const useCurrentUserCommunicationDisabled = channel(8661).useCurrentUserCommunicationDisabled;
+  channel(8661);
   if (channel != null) {
     guild_id = channel.guild_id;
   }
@@ -500,9 +500,9 @@ export function ComponentStateContextProvider(message) {
     }
   }, items)}>{children}</redux.Provider>;
 }
-export function useComponentState(type, arg1) {
+export function useComponentState(button, arg1) {
   const context = react.useContext(redux);
-  return context.useComponentState(type, arg1);
+  return context.useComponentState(button, arg1);
 }
 export function useGetActionComponentState() {
   const context = react.useContext(redux);

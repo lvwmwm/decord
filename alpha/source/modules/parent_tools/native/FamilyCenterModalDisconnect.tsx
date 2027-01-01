@@ -1,10 +1,10 @@
-// Module ID: 17586
-// Function ID: 17587
+// Module ID: 17600
+// Function ID: 17601
 // Name: FamilyCenterModalDisconnect
-// Dependencies: [32, 19, 17, 21, 5398, 575, 5974, 5599, 8515, 6116, 1114, 13278, 13281, 2935, 8215, 8217, 17587, 8094, 5926, 17534, 5925, 13172, 13001, 6258, 5940, 7051, 12839, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 5974, 5599, 8516, 6116, 1114, 13289, 13292, 2935, 8216, 8218, 17601, 8095, 5926, 17548, 5925, 13183, 13012, 6258, 5940, 7051, 12850, 2]
 // Exports: default
 
-// Module 17586 (FamilyCenterModalDisconnect)
+// Module 17600 (FamilyCenterModalDisconnect)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl14 from "intl" /* 1114 */;
@@ -13,8 +13,8 @@ import UserUtilsDefault from "UserUtils" /* 5599 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8094 */;
-import FamilyCenterAvatarPairDefault from "FamilyCenterAvatarPair" /* 17587 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8095 */;
+import FamilyCenterAvatarPairDefault from "FamilyCenterAvatarPair" /* 17601 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -56,7 +56,7 @@ function FamilyCenterModalDisconnectScreen(otherUser) {
   }, []);
   const obj = UserUtilsDefault;
   const name = obj.useName(otherUser);
-  const obj2 = otherUser(8515);
+  const obj2 = otherUser(8516);
   const requiresParentalConsent = obj2.useRequiresParentalConsent(otherUser.id);
   [tmp9, c1] = disconnectLinkRequest(isDisconnectLoading.useState(false), 2);
   disconnectLinkRequest(isDisconnectLoading.useState(false), 2);
@@ -70,36 +70,36 @@ function FamilyCenterModalDisconnectScreen(otherUser) {
     _undefined(false);
     c2(false);
   }, []);
-  const obj3 = otherUser(13278);
+  const obj3 = otherUser(13289);
   const familyCenterActions = obj3.useFamilyCenterActions({ onSuccess: callback, onError: callback1 });
   disconnectLinkRequest = familyCenterActions.disconnectLinkRequest;
   isDisconnectLoading = familyCenterActions.isDisconnectLoading;
-  const useAgeSpecificText = otherUser(13281).useAgeSpecificText;
-  otherUser(13281);
+  const useAgeSpecificText = otherUser(13292).useAgeSpecificText;
+  otherUser(13292);
   let intl = otherUser(1114).intl;
   const formatResult = intl.format(_modDef2935.F2lccv, { username: name });
   const intl2 = otherUser(1114).intl;
   const ageSpecificText = useAgeSpecificText(formatResult, intl2.string(_modDef2935["WH+Gba"]));
-  const useAgeSpecificText2 = otherUser(13281).useAgeSpecificText;
-  otherUser(13281);
+  const useAgeSpecificText2 = otherUser(13292).useAgeSpecificText;
+  otherUser(13292);
   const intl3 = otherUser(1114).intl;
   const stringResult = intl3.string(_modDef2935.hOEHFn);
   const intl4 = otherUser(1114).intl;
   const ageSpecificText2 = useAgeSpecificText2(stringResult, intl4.format(_modDef2935.Or6hgl, { username: name }));
-  const useAgeSpecificText3 = otherUser(13281).useAgeSpecificText;
-  otherUser(13281);
+  const useAgeSpecificText3 = otherUser(13292).useAgeSpecificText;
+  otherUser(13292);
   const intl5 = otherUser(1114).intl;
   const formatResult1 = intl5.format(_modDef2935.XyRW4c, { username: name });
   const intl6 = otherUser(1114).intl;
   const ageSpecificText3 = useAgeSpecificText3(formatResult1, intl6.format(_modDef2935.PlrZal, { username: name }));
-  const useAgeSpecificText4 = otherUser(13281).useAgeSpecificText;
-  otherUser(13281);
+  const useAgeSpecificText4 = otherUser(13292).useAgeSpecificText;
+  otherUser(13292);
   const intl7 = otherUser(1114).intl;
   const stringResult1 = intl7.string(_modDef2935.eiABQz);
   const intl8 = otherUser(1114).intl;
   const ageSpecificText4 = useAgeSpecificText4(stringResult1, intl8.string(_modDef2935.PGQBnk));
-  const useAgeSpecificText5 = otherUser(13281).useAgeSpecificText;
-  otherUser(13281);
+  const useAgeSpecificText5 = otherUser(13292).useAgeSpecificText;
+  otherUser(13292);
   const intl9 = otherUser(1114).intl;
   const stringResult2 = intl9.string(_modDef2935.sCbKs4);
   const intl10 = otherUser(1114).intl;
@@ -122,9 +122,9 @@ function FamilyCenterModalDisconnectScreen(otherUser) {
       c2(arg0);
     }
   }, items2);
-  const ModalScreen = otherUser(8215).ModalScreen;
+  const ModalScreen = otherUser(8216).ModalScreen;
   const obj4 = { style: tmp.header, children: items3 };
-  const ModalContent = otherUser(8217).ModalContent;
+  const ModalContent = otherUser(8218).ModalContent;
   const obj5 = { otherUser, iconSrc: AssetRegistryDefault };
   const tmp34 = FamilyCenterAvatarPairDefault;
   items3 = [closure_6(tmp34, obj5), , ];
@@ -138,7 +138,7 @@ function FamilyCenterModalDisconnectScreen(otherUser) {
   let tmp33Result = requiresParentalConsent;
   if (tmp33Result) {
     const obj8 = { style: tmp.warning, text: ageSpecificText2 };
-    tmp33Result = tmp33(tmp3(17534), obj8);
+    tmp33Result = tmp33(tmp3(17548), obj8);
   }
   items4[1] = tmp33Result;
   const obj9 = { style: tmp.body, variant: "body-md/normal", color: "text-default", children: ageSpecificText3 };
@@ -148,13 +148,13 @@ function FamilyCenterModalDisconnectScreen(otherUser) {
   let tmp33Result2 = requiresParentalConsent;
   if (tmp33Result2) {
     const obj11 = { label: ageSpecificText4, checked: tmp9, onToggle: callback3 };
-    tmp33Result2 = tmp33(tmp6(13172).Checkbox, obj11);
+    tmp33Result2 = tmp33(tmp6(13183).Checkbox, obj11);
   }
   const obj12 = { children: items4 };
-  items5 = [tmp33Result2, closure_6(otherUser(13172).Checkbox, { label: ageSpecificText5, checked: tmp11, onToggle: callback4 })];
+  items5 = [tmp33Result2, closure_6(otherUser(13183).Checkbox, { label: ageSpecificText5, checked: tmp11, onToggle: callback4 })];
   items4[3] = closure_7(Stack, obj10);
   const items6 = [closure_7(ModalContent, obj12), ];
-  const ModalFooter = tmp6(13001).ModalFooter;
+  const ModalFooter = tmp6(13012).ModalFooter;
   const ButtonGroup = tmp6(6258).ButtonGroup;
   let tmp37 = !requiresParentalConsent;
   const Button = tmp6(5940).Button;
@@ -218,7 +218,7 @@ export default function FamilyCenterModalDisconnect(otherUser) {
     return obj;
   }, items);
   let obj = { initialRouteName: "DISCONNECT", screens: memo, headerBackTitle: intl.string(otherUser(1114).t["13/7kX"]) };
-  const Modal = otherUser(12839).Modal;
+  const Modal = otherUser(12850).Modal;
   intl = otherUser(1114).intl;
   return closure_6(Modal, obj);
 };

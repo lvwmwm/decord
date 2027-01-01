@@ -1,12 +1,12 @@
-// Module ID: 11157
-// Function ID: 11158
+// Module ID: 11159
+// Function ID: 11160
 // Name: ConjurePendingViewPlacementStore
-// Dependencies: [109, 504, 11059, 11158, 572, 2]
+// Dependencies: [109, 504, 11061, 11160, 572, 2]
 
-// Module 11157 (ConjurePendingViewPlacementStore)
+// Module 11159 (ConjurePendingViewPlacementStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11059 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11061 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import size from "module_2" /* 2 */;
 
@@ -78,16 +78,16 @@ let obj2 = {
       }
       return flag2;
     } else {
-      const tmp = closure_6;
+      const tmp12 = closure_6;
       if (baseRequestedAppLauncher == null) {
         baseRequestedAppLauncher = null;
       }
-      tmp[projectId] = baseRequestedAppLauncher;
+      tmp12[projectId] = baseRequestedAppLauncher;
       let activity;
       if (obj3.byProject[projectId] != null) {
-        activity = tmp3.activity;
+        activity = tmp2.activity;
       }
-      let flag = activity !== placement.activity || tmp3.voiceChannel !== placement.voiceChannel;
+      let flag = activity !== placement.activity || tmp2.voiceChannel !== placement.voiceChannel;
       if (flag) {
         obj = { byProject: obj3 };
         obj3 = {};
@@ -102,7 +102,7 @@ let obj2 = {
   CONJURE_PROJECT_PUBLISH_STATUS_UPDATE: function handlePublishStatus(arg0) {
     let projectId;
     let views;
-    const f134430 = (id) => id.id === voiceChannel;
+    const f134529 = (id) => id.id === voiceChannel;
     ({ projectId, views } = arg0);
     if (null != obj3.byProject[projectId]) {
       if (null != views) {
@@ -110,14 +110,14 @@ let obj2 = {
         let tmp3 = null != activity;
         if (tmp3) {
           const views2 = views.views;
-          tmp3 = !views2.some(f134430);
+          tmp3 = !views2.some(f134529);
         }
         if (!tmp3) {
           const voiceChannel = tmp2.voiceChannel;
           let tmp4 = null != voiceChannel;
           if (tmp4) {
             const views3 = views.views;
-            tmp4 = !views3.some(f134430);
+            tmp4 = !views3.some(f134529);
           }
           if (!tmp4) {
             if (null != views.requestedAppLauncher) {
@@ -144,7 +144,7 @@ let obj2 = {
               let isConjureLiveResult = obj5.isConjureLive(tmp);
               const tmp26 = require;
               if (isConjureLiveResult) {
-                const tmp26Result = tmp26(11158);
+                const tmp26Result = tmp26(11160);
                 const result = tmp26Result.conjurePendingViewPlacementDiffers(views, tmp2);
                 let tmp6 = !result;
                 if (tmp6) {

@@ -1,26 +1,20 @@
 // Module ID: 16903
 // Function ID: 16904
-// Dependencies: [16892, 16867]
+// Dependencies: [16888]
 
 // Module 16903
-import _mod16867 from "module_16867" /* 16867 */;
-import module_16892 from "module_16892" /* 16892 */;
+import _mod16888 from "module_16888" /* 16888 */;
 
-let _moduleResult = module_16892(_mod16867.document);
-if (_moduleResult) {
-  const _module1 = module_16892;
-  _moduleResult = _module1(_mod16867.document.createElement);
-}
-let c2 = _moduleResult;
+let _window = 0;
+let closure_1 = Math.random();
+let closure_2 = _mod16888((1).toString);
 
 export default (arg0) => {
-  let element;
-  const tmp = c2;
-  if (tmp) {
-    const _document = _mod16867.document;
-    element = _document.createElement(arg0);
-  } else {
-    element = {};
+  let _window;
+  let str = "";
+  if (undefined !== arg0) {
+    str = arg0;
   }
-  return element;
+  _window = _window + 1;
+  return `Symbol(${str}` + ")_" + closure_2(_window + closure_1, 36);
 };

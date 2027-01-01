@@ -1,10 +1,10 @@
-// Module ID: 12700
-// Function ID: 12701
+// Module ID: 12711
+// Function ID: 12712
 // Name: lurkGuildFromRoute
 // Dependencies: [5, 502, 5262, 6801, 5270, 5570, 2]
 // Exports: default
 
-// Module 12700 (lurkGuildFromRoute)
+// Module 12711 (lurkGuildFromRoute)
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5270 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

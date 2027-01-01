@@ -1,19 +1,19 @@
-// Module ID: 18043
-// Function ID: 18044
+// Module ID: 18057
+// Function ID: 18058
 // Name: AndroidFontScaleSetting
-// Dependencies: [19, 17991, 1081, 8658, 21, 1266, 18044, 12644, 12528, 1114, 1383, 2]
+// Dependencies: [19, 18005, 1081, 8659, 21, 1266, 18058, 12655, 12539, 1114, 1383, 2]
 
-// Module 18043 (AndroidFontScaleSetting)
+// Module 18057 (AndroidFontScaleSetting)
 import Fragment from "Fragment" /* 21 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import intl2 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import SettingsConstants from "SettingsConstants" /* 8658 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 12644 */;
-import FontScaleStore from "FontScaleStore" /* 17991 */;
-import CircleMinusIcon from "CircleMinusIcon" /* 18044 */;
+import SettingsConstants from "SettingsConstants" /* 8659 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 12655 */;
+import FontScaleStore from "FontScaleStore" /* 18005 */;
+import CircleMinusIcon from "CircleMinusIcon" /* 18058 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 12528 */;
+import SettingBuilders from "SettingBuilders" /* 12539 */;
 import size from "module_2" /* 2 */;
 
 function formatFontScale(arg0) {

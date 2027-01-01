@@ -1,24 +1,24 @@
-// Module ID: 20498
-// Function ID: 20499
+// Module ID: 20504
+// Function ID: 20505
 // Name: ActivityPanelFocusedView
-// Dependencies: [19, 17, 5399, 5250, 5249, 5582, 20342, 1071, 12251, 11219, 21, 5398, 575, 1637, 504, 1503, 20489, 11359, 5431, 1662, 1715, 5952, 5937, 5906, 5320, 20491, 20499, 10165, 14903, 2]
+// Dependencies: [19, 17, 5399, 5250, 5249, 5582, 20348, 1071, 12262, 11221, 21, 5398, 575, 1637, 504, 1503, 20495, 11363, 5431, 1662, 1715, 5952, 5937, 5906, 5320, 20497, 20505, 10167, 14916, 2]
 // Exports: useBaseActivityPanelFocusedView
 
-// Module 20498 (ActivityPanelFocusedView)
+// Module 20504 (ActivityPanelFocusedView)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import Constants2 from "Constants" /* 11219 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12251 */;
-import EmbeddedActivityViewDefault from "EmbeddedActivityView" /* 14903 */;
-import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20491 */;
+import Constants2 from "Constants" /* 11221 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12262 */;
+import EmbeddedActivityViewDefault from "EmbeddedActivityView" /* 14916 */;
+import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20497 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
-import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 20342 */;
+import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 20348 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

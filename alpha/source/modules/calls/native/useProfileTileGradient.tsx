@@ -1,11 +1,11 @@
-// Module ID: 9086
-// Function ID: 9087
+// Module ID: 9087
+// Function ID: 9088
 // Name: useProfileTileGradient
-// Dependencies: [32, 19, 8998, 9087, 8995, 9088, 2]
+// Dependencies: [32, 19, 8999, 9088, 8996, 9089, 2]
 // Exports: default
 
-// Module 9086 (useProfileTileGradient)
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
+// Module 9087 (useProfileTileGradient)
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8996 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

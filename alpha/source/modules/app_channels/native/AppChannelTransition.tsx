@@ -1,15 +1,15 @@
-// Module ID: 12314
-// Function ID: 12315
+// Module ID: 12325
+// Function ID: 12326
 // Name: AppChannelTransition
-// Dependencies: [19, 5579, 5250, 1071, 5580, 21, 6904, 504, 12315, 1662, 7610, 1503, 1637, 12316, 12303, 1715, 575, 2]
+// Dependencies: [19, 5579, 5250, 1071, 5580, 21, 6904, 504, 12326, 1662, 7610, 1503, 1637, 12327, 12314, 1715, 575, 2]
 // Exports: AppChannelTransitionProvider, clearAllAppChannelTransitionOrigins, computeAppChannelZoomStart, getAppChannelTransitionOriginEntry, measureAppChannelTransitionOrigin, registerAppChannelPipRect, unregisterAppChannelPipRect, useAppChannelZoomTransitionStyles, useIsGuildAppZoomChannel
 
-// Module 12314 (AppChannelTransition)
+// Module 12325 (AppChannelTransition)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import useChannelRoleSubscriptionStatusDefault from "useChannelRoleSubscriptionStatus" /* 6904 */;
-import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 12315 */;
+import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 12326 */;
 import react from "react" /* 19 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

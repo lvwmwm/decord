@@ -1,10 +1,10 @@
-// Module ID: 12610
-// Function ID: 12611
+// Module ID: 12621
+// Function ID: 12622
 // Name: isSupportedSearchContext
 // Dependencies: [1071, 5602, 2]
 // Exports: isSupportedSearchContext
 
-// Module 12610 (isSupportedSearchContext)
+// Module 12621 (isSupportedSearchContext)
 import Constants from "Constants" /* 1071 */;
 import FavoritesUtils from "FavoritesUtils" /* 5602 */;
 import size from "module_2" /* 2 */;

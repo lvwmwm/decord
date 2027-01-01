@@ -1,9 +1,9 @@
-// Module ID: 13242
-// Function ID: 13243
+// Module ID: 13253
+// Function ID: 13254
 // Name: TouchableHitBox
 // Dependencies: [19, 17, 21, 5398, 575, 5431, 1189, 7032, 2]
 
-// Module 13242 (TouchableHitBox)
+// Module 13253 (TouchableHitBox)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

@@ -1,15 +1,15 @@
-// Module ID: 19075
-// Function ID: 19076
+// Module ID: 19089
+// Function ID: 19090
 // Name: preloadChannelAppFrame
-// Dependencies: [5579, 19076, 8016, 8027, 8014, 8018, 2]
+// Dependencies: [5579, 19090, 8017, 8028, 8015, 8019, 2]
 // Exports: preloadChannelAppFrame, preloadChannelAppFramePolicy
 
-// Module 19075 (preloadChannelAppFrame)
-import frameLaunchSteps from "frameLaunchSteps" /* 8014 */;
-import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 8016 */;
-import loadEmbeddedAppCSPForLaunch from "loadEmbeddedAppCSPForLaunch" /* 8018 */;
-import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 8027 */;
-import getChannelAppLaunchTargetDefault from "getChannelAppLaunchTarget" /* 19076 */;
+// Module 19089 (preloadChannelAppFrame)
+import frameLaunchSteps from "frameLaunchSteps" /* 8015 */;
+import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 8017 */;
+import loadEmbeddedAppCSPForLaunch from "loadEmbeddedAppCSPForLaunch" /* 8019 */;
+import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 8028 */;
+import getChannelAppLaunchTargetDefault from "getChannelAppLaunchTarget" /* 19090 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ export function preloadChannelAppFrame(id) {
       let frameLaunchTiming = obj2.getFrameLaunchTiming(frameId);
       if (null == frameLaunchTiming) {
         const tmp6Result = FrameLaunchTimingManager;
-        frameLaunchTiming = tmp6Result.startLaunchTiming(tmp6(8027).LaunchTrigger.SIDEBAR_MOUSEDOWN, frameId, applicationId, surface);
+        frameLaunchTiming = tmp6Result.startLaunchTiming(tmp6(8028).LaunchTrigger.SIDEBAR_MOUSEDOWN, frameId, applicationId, surface);
       }
       const finish = frameLaunchTiming.finish;
       const obj3 = { type: FrameLaunchTimingTypes.FrameLaunchCloseType.REUSED };

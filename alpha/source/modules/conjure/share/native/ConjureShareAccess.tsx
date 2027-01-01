@@ -1,10 +1,10 @@
-// Module ID: 13070
-// Function ID: 13071
+// Module ID: 13081
+// Function ID: 13082
 // Name: ConjureShareAccess
-// Dependencies: [19, 17, 21, 5398, 575, 13071, 5835, 11162, 2128, 11162, 1114, 4499, 7114, 7023, 13076, 5925, 5926, 5940, 7869, 6116, 9209, 7035, 6131, 13080, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 13082, 5835, 11164, 2128, 11164, 1114, 4499, 7114, 7023, 13087, 5925, 5926, 5940, 7869, 6116, 9210, 7035, 6131, 13091, 2]
 // Exports: default
 
-// Module 13070 (ConjureShareAccess)
+// Module 13081 (ConjureShareAccess)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
@@ -12,8 +12,8 @@ import _modDef4499 from "module_4499" /* 4499 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
-import showShareActionSheet from "showShareActionSheet" /* 9209 */;
-import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 11162 */;
+import showShareActionSheet from "showShareActionSheet" /* 9210 */;
+import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 11164 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -58,7 +58,7 @@ function PublicLinkRows(link) {
   items2 = [closure_5(TableRow, obj2), ];
   const obj4 = { icon: closure_5(TableRowIcon2, obj5), label: intl3.string(link(1114).t.RDE0Sc), disabled, onPress: callback1 };
   const TableRow2 = link(7023).TableRow;
-  obj5 = { IconComponent: link(13080).ShareIcon };
+  obj5 = { IconComponent: link(13091).ShareIcon };
   TableRowIcon2 = link(7035).TableRowIcon;
   intl3 = link(1114).intl;
   items2[1] = closure_5(TableRow2, obj4);
@@ -127,7 +127,7 @@ export default function ConjureShareAccess(sharing) {
         return ref.current(AUTO_DISMISS);
       }
     };
-    const tmp2 = asyncRequire(11162, dependencyMap.paths);
+    const tmp2 = asyncRequire(11164, dependencyMap.paths);
     openLazy(tmp2, ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, obj, "stack");
   }, items1);
   if (canChange) {

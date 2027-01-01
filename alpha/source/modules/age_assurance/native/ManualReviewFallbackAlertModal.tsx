@@ -1,15 +1,15 @@
-// Module ID: 8414
-// Function ID: 8415
+// Module ID: 8415
+// Function ID: 8416
 // Name: ManualReviewFallbackAlertModal
-// Dependencies: [19, 21, 5852, 1114, 3815, 5852, 8415, 1267, 2]
+// Dependencies: [19, 21, 5852, 1114, 3815, 5852, 8416, 1267, 2]
 // Exports: default
 
-// Module 8414 (ManualReviewFallbackAlertModal)
+// Module 8415 (ManualReviewFallbackAlertModal)
 import intl5 from "intl" /* 1114 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import _modDef3815 from "module_3815" /* 3815 */;
 import AlertModal2 from "AlertModal" /* 5852 */;
-import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8415 */;
+import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8416 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

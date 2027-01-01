@@ -1,13 +1,13 @@
-// Module ID: 16107
-// Function ID: 16108
+// Module ID: 16121
+// Function ID: 16122
 // Name: NotificationsTabLottie
-// Dependencies: [19, 21, 10651, 16108, 2]
+// Dependencies: [19, 21, 10653, 16122, 2]
 // Exports: NotificationsTabLottie
 
-// Module 16107 (NotificationsTabLottie)
+// Module 16121 (NotificationsTabLottie)
 import Fragment from "Fragment" /* 21 */;
-import LottieIcon2 from "LottieIcon" /* 10651 */;
-import AssetRegistry from "AssetRegistry" /* 16108 */;
+import LottieIcon2 from "LottieIcon" /* 10653 */;
+import AssetRegistry from "AssetRegistry" /* 16122 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

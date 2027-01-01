@@ -1,9 +1,9 @@
-// Module ID: 16342
-// Function ID: 16343
+// Module ID: 16356
+// Function ID: 16357
 // Name: PermissionSpeakStore
 // Dependencies: [5250, 5262, 510, 504, 572, 2]
 
-// Module 16342 (PermissionSpeakStore)
+// Module 16356 (PermissionSpeakStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

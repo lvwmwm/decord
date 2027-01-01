@@ -1,22 +1,22 @@
-// Module ID: 15515
-// Function ID: 15516
+// Module ID: 15529
+// Function ID: 15530
 // Name: BuildOverrideEmbed
-// Dependencies: [17, 12484, 6038, 8618, 12977, 15516, 1382, 1114, 8592, 575, 5405, 13084, 13085, 15514, 2]
+// Dependencies: [17, 12495, 6038, 8619, 12988, 15530, 1382, 1114, 8593, 575, 5405, 13095, 13096, 15528, 2]
 // Exports: createBuildOverrideEmbed
 
-// Module 15515 (BuildOverrideEmbed)
+// Module 15529 (BuildOverrideEmbed)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
 import react_nativeAll from "react-native" /* 1382 */;
 import shared from "shared" /* 5405 */;
 import Constants from "Constants" /* 6038 */;
-import react_native2 from "react-native" /* 8592 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8618 */;
-import BuildOverrideStore2 from "BuildOverrideStore" /* 12484 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12977 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15514 */;
-import validateBuildOverrideDefault from "validateBuildOverride" /* 15516 */;
+import react_native2 from "react-native" /* 8593 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8619 */;
+import BuildOverrideStore2 from "BuildOverrideStore" /* 12495 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12988 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15528 */;
+import validateBuildOverrideDefault from "validateBuildOverride" /* 15530 */;
 import size from "module_2" /* 2 */;
 
 const BuildOverrideStore = BuildOverrideStore2;
@@ -142,9 +142,9 @@ export function createBuildOverrideEmbed(code, arg1) {
     resolveAssetSource = Image.resolveAssetSource;
     const tmp20Result = shared;
     if (tmp20Result.isThemeDark(arg1)) {
-      tmpResult2 = tmp(13084);
+      tmpResult2 = tmp(13095);
     } else {
-      tmpResult2 = tmp(13085);
+      tmpResult2 = tmp(13096);
     }
   }
 }

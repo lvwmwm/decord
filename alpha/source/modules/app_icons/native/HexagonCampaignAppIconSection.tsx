@@ -1,10 +1,10 @@
-// Module ID: 18273
-// Function ID: 18274
+// Module ID: 18287
+// Function ID: 18288
 // Name: HexagonCampaignAppIconSection
-// Dependencies: [19, 17, 5423, 21, 5398, 575, 5427, 17178, 6275, 5424, 5432, 1114, 4883, 5917, 5412, 5926, 17300, 5431, 17293, 17294, 18089, 6868, 7116, 17296, 2]
+// Dependencies: [19, 17, 5423, 21, 5398, 575, 5427, 17192, 6275, 5424, 5432, 1114, 4883, 5917, 5412, 5926, 17314, 5431, 17307, 17308, 18103, 6868, 7116, 17310, 2]
 // Exports: default
 
-// Module 18273 (HexagonCampaignAppIconSection)
+// Module 18287 (HexagonCampaignAppIconSection)
 import nativeDefault from "native" /* 575 */;
 import AppIconTypes from "AppIconTypes" /* 5424 */;
 import Text_Text from "Text/Text" /* 5926 */;
@@ -32,7 +32,7 @@ let obj5;
 let obj6;
 let tmp2;
 let unpackModuleId;
-const openHexagonCampaignLearnMore = tmp2(17296);
+const openHexagonCampaignLearnMore = tmp2(17310);
 ({ Pressable: closure_4, View: hasOwnProperty } = react_native);
 ({ HEXAGON_CAMPAIGN_NON_PREMIUM_CUTOFF_AT_MS: metroRequire, HEXAGON_CAMPAIGN_PREMIUM_CUTOFF_AT_MS: metroImportDefault, HexagonCampaignPerk: metroImportAll, HexagonCampaignPerkAvailability: c9 } = HexagonCampaignConstants);
 ({ jsx: c10, jsxs: unpackModuleId } = Fragment);

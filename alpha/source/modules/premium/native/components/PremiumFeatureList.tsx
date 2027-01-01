@@ -1,15 +1,15 @@
-// Module ID: 10448
-// Function ID: 10449
+// Module ID: 10450
+// Function ID: 10451
 // Name: PremiumFeatureList
-// Dependencies: [19, 17, 1071, 21, 5398, 6011, 575, 10449, 8420, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 6011, 575, 10451, 8421, 2]
 // Exports: default
 
-// Module 10448 (PremiumFeatureList)
+// Module 10450 (PremiumFeatureList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import _mod8420 from "module_8420" /* 8420 */;
-import UploadLimitBetaBadge from "UploadLimitBetaBadge" /* 10449 */;
+import _mod8421 from "module_8421" /* 8421 */;
+import UploadLimitBetaBadge from "UploadLimitBetaBadge" /* 10451 */;
 import react from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -55,7 +55,7 @@ export default function PremiumFeatureList(style) {
       items1 = [closure_4.iconMargin, dependencyMap];
       const Fragment = react.Fragment;
       items2 = [React3(View, obj2), ];
-      const obj4 = { showBadge: true === color.showBetaBadge, children: React3(_mod8420.FormRow.Label, obj5) };
+      const obj4 = { showBadge: true === color.showBetaBadge, children: React3(_mod8421.FormRow.Label, obj5) };
       const WithUploadLimitBetaBadge = UploadLimitBetaBadge.WithUploadLimitBetaBadge;
       obj5 = { numberOfLines: 2, style: items3, text: color.label };
       items3 = [closure_4.label, react];

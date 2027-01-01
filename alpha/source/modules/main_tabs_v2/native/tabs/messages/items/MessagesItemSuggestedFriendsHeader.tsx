@@ -1,13 +1,13 @@
-// Module ID: 18941
-// Function ID: 18942
+// Module ID: 18955
+// Function ID: 18956
 // Name: MessagesItemSuggestedFriendsHeader
-// Dependencies: [19, 17, 21, 5926, 575, 5398, 1662, 9111, 10818, 1114, 2]
+// Dependencies: [19, 17, 21, 5926, 575, 5398, 1662, 9112, 10820, 1114, 2]
 
-// Module 18941 (MessagesItemSuggestedFriendsHeader)
+// Module 18955 (MessagesItemSuggestedFriendsHeader)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9111 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9112 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -26,7 +26,7 @@ let obj3;
 let tmp2;
 let tmp8;
 const intl2 = tmp2(1114);
-const ThemedGradientDefault = tmp8(10818);
+const ThemedGradientDefault = tmp8(10820);
 ({ View: closure_4, StyleSheet } = react_native);
 ({ jsx: hasOwnProperty, Fragment: metroRequire, jsxs: metroImportDefault } = Fragment);
 const sum = Text_Text.TextStyleSheet["body-md/semibold"].lineHeight + nativeDefault.space.PX_24;

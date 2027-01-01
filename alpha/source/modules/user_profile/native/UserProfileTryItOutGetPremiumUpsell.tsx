@@ -1,15 +1,15 @@
-// Module ID: 17274
-// Function ID: 17275
+// Module ID: 17288
+// Function ID: 17289
 // Name: UserProfileTryItOutGetPremiumUpsell
-// Dependencies: [19, 1071, 21, 6218, 7835, 10450, 10326, 17265, 1114, 2]
+// Dependencies: [19, 1071, 21, 6218, 7835, 10452, 10328, 17279, 1114, 2]
 // Exports: default
 
-// Module 17274 (UserProfileTryItOutGetPremiumUpsell)
+// Module 17288 (UserProfileTryItOutGetPremiumUpsell)
 import Fragment from "Fragment" /* 21 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10326 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10450 */;
-import UserProfileFloatingUpsellDefault from "UserProfileFloatingUpsell" /* 17265 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10328 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10452 */;
+import UserProfileFloatingUpsellDefault from "UserProfileFloatingUpsell" /* 17279 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

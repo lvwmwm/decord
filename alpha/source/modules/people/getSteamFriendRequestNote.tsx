@@ -1,13 +1,13 @@
-// Module ID: 8200
-// Function ID: 8201
+// Module ID: 8201
+// Function ID: 8202
 // Name: getSteamFriendRequestNote
-// Dependencies: [32, 1071, 8195, 1114, 5141, 2]
+// Dependencies: [32, 1071, 8196, 1114, 5141, 2]
 // Exports: default
 
-// Module 8200 (getSteamFriendRequestNote)
+// Module 8201 (getSteamFriendRequestNote)
 import intl2 from "intl" /* 1114 */;
 import _modDef5141 from "module_5141" /* 5141 */;
-import RelationshipConstants from "RelationshipConstants" /* 8195 */;
+import RelationshipConstants from "RelationshipConstants" /* 8196 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

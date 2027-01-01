@@ -1,19 +1,19 @@
-// Module ID: 17014
-// Function ID: 17015
+// Module ID: 17028
+// Function ID: 17029
 // Name: application
-// Dependencies: [2174, 6084, 1071, 14921, 12294, 17015, 7909, 7965, 17016, 1259, 1289, 10509, 2]
+// Dependencies: [2174, 6084, 1071, 14934, 12305, 17029, 7909, 7965, 17030, 1259, 1289, 10511, 2]
 
-// Module 17014 (application)
+// Module 17028 (application)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import Constants2 from "Constants" /* 6084 */;
 import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7909 */;
 import RPCErrorDefault from "RPCError" /* 7965 */;
-import TestModeUtils from "TestModeUtils" /* 10509 */;
-import RPCHelpers from "RPCHelpers" /* 12294 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14921 */;
-import getCurrentEmbeddedActivityChannelDefault from "getCurrentEmbeddedActivityChannel" /* 17015 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 17016 */;
+import TestModeUtils from "TestModeUtils" /* 10511 */;
+import RPCHelpers from "RPCHelpers" /* 12305 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14934 */;
+import getCurrentEmbeddedActivityChannelDefault from "getCurrentEmbeddedActivityChannel" /* 17029 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 17030 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -87,20 +87,20 @@ let obj2 = {
   scope: RPC_LOCAL_SCOPE,
   handler(socket) {
     let obj2;
-    let obj3;
+    let obj4;
     const id = socket.socket.application.id;
     if (null == id) {
       const self = this;
       const self2 = this;
       const obj = { errorCode: metroRequire.INVALID_COMMAND };
-      const tmp8 = new RPCErrorDefault(obj, "No application.");
-      throw tmp8;
+      const tmp5 = new RPCErrorDefault(obj, "No application.");
+      throw tmp5;
     } else {
       const HTTP = HTTPUtils.HTTP;
       const request = { url: hasOwnProperty.APPLICATION_TICKET(id), body: obj2, retries: 3, oldFormErrors: true, rejectWithError: false };
       const post = HTTP.post;
-      obj2 = { test_mode: obj3.isTestModeForApplication(id) };
-      obj3 = TestModeUtils;
+      obj2 = { test_mode: obj4.isTestModeForApplication(id) };
+      obj4 = TestModeUtils;
       const postResult = post(request);
       return postResult.then((body) => body.body);
     }

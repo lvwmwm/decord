@@ -1,16 +1,16 @@
-// Module ID: 12328
-// Function ID: 12329
+// Module ID: 12339
+// Function ID: 12340
 // Name: useYouBarMargins
-// Dependencies: [12327, 5547, 1637, 12273, 1363, 5917, 575, 2]
+// Dependencies: [12338, 5547, 1637, 12284, 1363, 5917, 575, 2]
 // Exports: useYouBarBottomMargin, useYouBarHorizontalMargin
 
-// Module 12328 (useYouBarMargins)
+// Module 12339 (useYouBarMargins)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import useChatLayoutDefault from "useChatLayout" /* 5547 */;
 import useToken from "useToken" /* 5917 */;
-import VoicePanelDockLayout from "VoicePanelDockLayout" /* 12273 */;
-import YouBarConstants from "YouBarConstants" /* 12327 */;
+import VoicePanelDockLayout from "VoicePanelDockLayout" /* 12284 */;
+import YouBarConstants from "YouBarConstants" /* 12338 */;
 import size from "module_2" /* 2 */;
 
 let c3;

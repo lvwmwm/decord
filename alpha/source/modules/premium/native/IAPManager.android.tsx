@@ -1,9 +1,9 @@
-// Module ID: 20840
-// Function ID: 20841
+// Module ID: 20846
+// Function ID: 20847
 // Name: IAPManager
 // Dependencies: [7786, 2]
 
-// Module 20840 (IAPManager)
+// Module 20846 (IAPManager)
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 

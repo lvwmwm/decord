@@ -1,21 +1,21 @@
-// Module ID: 17335
-// Function ID: 17336
+// Module ID: 17349
+// Function ID: 17350
 // Name: SettingListRenderer
-// Dependencies: [19, 17, 17336, 17146, 12529, 21, 5398, 575, 7114, 5926, 17337, 1637, 17338, 17343, 7793, 17344, 17347, 17348, 2027, 2]
+// Dependencies: [19, 17, 17350, 17160, 12540, 21, 5398, 575, 7114, 5926, 17351, 1637, 17352, 17357, 7793, 17358, 17361, 17362, 2027, 2]
 
-// Module 17335 (SettingListRenderer)
+// Module 17349 (SettingListRenderer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import TableRowGroup from "TableRowGroup" /* 7114 */;
-import SettingRendererConstants from "SettingRendererConstants" /* 12529 */;
-import SettingRenderer from "SettingRenderer" /* 17337 */;
-import SettingRendererUtils from "SettingRendererUtils" /* 17338 */;
-import SettingsSearchEmptyStateDefault from "SettingsSearchEmptyState" /* 17347 */;
+import SettingRendererConstants from "SettingRendererConstants" /* 12540 */;
+import SettingRenderer from "SettingRenderer" /* 17351 */;
+import SettingRendererUtils from "SettingRendererUtils" /* 17352 */;
+import SettingsSearchEmptyStateDefault from "SettingsSearchEmptyState" /* 17361 */;
 import react from "react" /* 19 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 17336 */;
-import SettingBlocklistStore from "SettingBlocklistStore" /* 17146 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 17350 */;
+import SettingBlocklistStore from "SettingBlocklistStore" /* 17160 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
@@ -118,7 +118,7 @@ const memoResult = react.memo(function SettingsList(node) {
     return obj.toSettingListItems(node, field);
   }, items);
   const ref = react.useRef(null);
-  let obj = node(17343);
+  let obj = node(17357);
   obj.useAutoScrollToSearchResultSetting(ref, memo, node.scrollTarget);
   const obj4 = { paddingBottom: bottom + field(575).space.PX_16 };
   const FlashList = node(7793).FlashList;

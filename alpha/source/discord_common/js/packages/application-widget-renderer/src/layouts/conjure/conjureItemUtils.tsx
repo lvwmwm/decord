@@ -1,22 +1,22 @@
-// Module ID: 11104
-// Function ID: 11105
+// Module ID: 11106
+// Function ID: 11107
 // Name: conjureItemUtils
-// Dependencies: [32, 11105, 11106, 11108, 11101, 11107, 2]
+// Dependencies: [32, 11107, 11108, 11110, 11103, 11109, 2]
 // Exports: hasConjureLayout, hasConjureResolvedData, isConjureBottomLayout, isConjureLayout, isConjureTopLayout, isSafeConjureItemUrl, orderedConjureItems, shouldShowConjureSkeletons, visibleConjureItemSlots, visibleConjureItems
 
-// Module 11104 (conjureItemUtils)
-import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 11101 */;
-import ApplicationWidgetFieldPresentationType from "ApplicationWidgetFieldPresentationType" /* 11105 */;
-import resolvedValues from "resolvedValues" /* 11106 */;
-import ApplicationWidgetFieldValueType from "ApplicationWidgetFieldValueType" /* 11107 */;
-import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 11108 */;
+// Module 11106 (conjureItemUtils)
+import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 11103 */;
+import ApplicationWidgetFieldPresentationType from "ApplicationWidgetFieldPresentationType" /* 11107 */;
+import resolvedValues from "resolvedValues" /* 11108 */;
+import ApplicationWidgetFieldValueType from "ApplicationWidgetFieldValueType" /* 11109 */;
+import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 11110 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, dependencyMap;
 
-const f102553 = (arr, arr2) => {
+const f102623 = (arr, arr2) => {
   let MAX_SAFE_INTEGER = Number(arr.slice(5));
   if (!Number.isFinite(MAX_SAFE_INTEGER)) {
     const _Number = Number;
@@ -29,7 +29,7 @@ const f102553 = (arr, arr2) => {
   }
   return MAX_SAFE_INTEGER - MAX_SAFE_INTEGER2;
 };
-const f102558 = (fields) => isConjureItemVisible(fields.fields, fn, c1);
+const f102628 = (fields) => isConjureItemVisible(fields.fields, fn, c1);
 function conjureItemSlots(arr) {
   set = new Set(arr.flatMap((fields) => Object.keys(fields.fields)));
   return set;
@@ -203,7 +203,7 @@ function hasVisibleConjureSurface(surfaceConfigs, fn, result1) {
         let tmp10 = null != resolveConjureTextField(fields.title, fn) || null != resolveConjureTextField(fields.caption, fn);
         if (!tmp10) {
           const thumbnail = fields.thumbnail;
-          const items = [tmp2(11106).ResolvedValueType.MEDIA];
+          const items = [tmp2(11108).ResolvedValueType.MEDIA];
           tmp10 = null != fn(thumbnail, items);
         }
         tmp8 = tmp10;
@@ -223,9 +223,9 @@ function hasVisibleConjureSurface(surfaceConfigs, fn, result1) {
           const startsWithResult = item.startsWith("item_") && null != components[item];
           return startsWithResult;
         });
-        const sorted = found.sort(f102553);
+        const sorted = found.sort(f102623);
         const mapped = sorted.map((key) => ({ key, fields: components[key].fields }));
-        tmp5 = mapped.filter(f102558).length > 0;
+        tmp5 = mapped.filter(f102628).length > 0;
       }
       return tmp5;
     }
@@ -261,7 +261,7 @@ export function hasConjureLayout(surfaceConfigs) {
   if (tmp3 != null) {
     layout = tmp3.layout;
   }
-  let tmp5 = layout === tmp(11108).ApplicationWidgetLayoutName.WIDGET_TOP_CONJURE_HERO;
+  let tmp5 = layout === tmp(11110).ApplicationWidgetLayoutName.WIDGET_TOP_CONJURE_HERO;
   if (!tmp5) {
     const tmp6 = surfaceConfigs[ApplicationWidgetConfigSurface.ApplicationWidgetConfigSurface.WIDGET_BOTTOM];
     let layout1;
@@ -292,7 +292,7 @@ export function orderedConjureItems(arg0) {
     const startsWithResult = item.startsWith("item_") && null != components[item];
     return startsWithResult;
   });
-  const sorted = found.sort(f102553);
+  const sorted = found.sort(f102623);
   return sorted.map((key) => ({ key, fields: components[key].fields }));
 }
 export { conjureItemSlots };
@@ -311,9 +311,9 @@ export function visibleConjureItems(components, resolveFieldValue, flag) {
     const startsWithResult = item.startsWith("item_") && null != components[item];
     return startsWithResult;
   });
-  const sorted = found.sort(f102553);
+  const sorted = found.sort(f102623);
   const mapped = sorted.map((key) => ({ key, fields: components[key].fields }));
-  return mapped.filter(f102558);
+  return mapped.filter(f102628);
 }
 export function visibleConjureItemSlots(visibleConjureItemsResult, resolveFieldValue, flag) {
   const tmp = flag;
@@ -341,7 +341,7 @@ export function visibleConjureItemSlots(visibleConjureItemsResult, resolveFieldV
         let addResult1 = set.add("thumbnail");
       }
       let current = fields.current;
-      let items1 = [tmp16(11106).ResolvedValueType.NUMBER];
+      let items1 = [tmp16(11108).ResolvedValueType.NUMBER];
       let tmp20 = resolveFieldValue(current, items1);
       let isFiniteResult = null != tmp20;
       if (isFiniteResult) {

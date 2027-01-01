@@ -1,30 +1,30 @@
-// Module ID: 11516
-// Function ID: 11517
+// Module ID: 11527
+// Function ID: 11528
 // Name: useConjureOtherActiveUsers
-// Dependencies: [19, 1234, 1392, 7981, 5552, 8057, 11517, 5599, 1114, 4499, 504, 7998, 11518, 11026, 2]
+// Dependencies: [19, 1234, 1392, 7981, 5552, 8058, 11528, 5599, 1114, 4499, 504, 7999, 11529, 11028, 2]
 // Exports: default, formatConjureActiveUsersAriaLabel, formatConjureActiveUsersLabel, useConjureOtherActiveUsersForProjects
 
-// Module 11516 (useConjureOtherActiveUsers)
+// Module 11527 (useConjureOtherActiveUsers)
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureProjectMute from "conjureProjectMute" /* 7998 */;
-import ListUtils from "ListUtils" /* 11517 */;
+import conjureProjectMute from "conjureProjectMute" /* 7999 */;
+import ListUtils from "ListUtils" /* 11528 */;
 import react from "react" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureChatStore from "ConjureChatStore" /* 7981 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjureActiveUsersStore from "ConjureActiveUsersStore" /* 8057 */;
+import ConjureActiveUsersStore from "ConjureActiveUsersStore" /* 8058 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, messages, project, set;
 
-const f103895 = (item) => {
+const f103984 = (item) => {
   const obj = require("UserUtils");
   return obj.getName(item);
 };
-const f103898 = () => {
+const f103987 = () => {
   const currentUser = authStore.getCurrentUser();
   id = undefined;
   if (currentUser != null) {
@@ -121,7 +121,7 @@ export default function useConjureOtherActiveUsers(arg0, arg1, subscribePresence
   const stateFromStores = obj4.useStateFromStores(items3, () => ConjureActiveUsersStore.getActiveUserIds(closure_0, closure_1), items4);
   const items5 = [UserStore];
   const obj5 = require("get initialized");
-  const stateFromStores1 = obj5.useStateFromStores(items5, f103898);
+  const stateFromStores1 = obj5.useStateFromStores(items5, f103987);
   const items6 = [stateFromStores, stateFromStores1];
   const effect = obj.useEffect(() => {
     for (const item10006 of stateFromStoresArray1) {
@@ -146,7 +146,7 @@ export function formatConjureActiveUsersLabel(users) {
   let listSummaryLabel = null;
   if (users.length > 0) {
     const obj = ListUtils;
-    listSummaryLabel = obj.getListSummaryLabel(users.map(f103895), users.length);
+    listSummaryLabel = obj.getListSummaryLabel(users.map(f103984), users.length);
   }
   return listSummaryLabel;
 }
@@ -154,7 +154,7 @@ export function formatConjureActiveUsersAriaLabel(arr2) {
   let listSummaryLabel = null;
   if (arr2.length > 0) {
     let obj = ListUtils;
-    listSummaryLabel = obj.getListSummaryLabel(arr2.map(f103895), arr2.length);
+    listSummaryLabel = obj.getListSummaryLabel(arr2.map(f103984), arr2.length);
   }
   let combined = null;
   if (null != listSummaryLabel) {
@@ -272,7 +272,7 @@ export function useConjureOtherActiveUsersForProjects(stateFromStoresArray, id, 
   }, items3);
   const items4 = [UserStore];
   const obj4 = require("get initialized");
-  const stateFromStores = obj4.useStateFromStores(items4, f103898);
+  const stateFromStores = obj4.useStateFromStores(items4, f103987);
   const items5 = [stateFromStoresArray1, stateFromStores];
   const effect = react.useEffect(() => {
     for (const item10006 of stateFromStoresArray1) {

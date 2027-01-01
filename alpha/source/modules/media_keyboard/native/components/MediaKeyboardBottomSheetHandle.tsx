@@ -1,17 +1,17 @@
-// Module ID: 11415
-// Function ID: 11416
+// Module ID: 11436
+// Function ID: 11437
 // Name: MediaKeyboardBottomSheetHandle
-// Dependencies: [19, 21, 9111, 1114, 9363, 2]
+// Dependencies: [19, 21, 9112, 1114, 9365, 2]
 
-// Module 11415 (MediaKeyboardBottomSheetHandle)
+// Module 11436 (MediaKeyboardBottomSheetHandle)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
-import useStateFromSharedValue from "useStateFromSharedValue" /* 9111 */;
+import useStateFromSharedValue from "useStateFromSharedValue" /* 9112 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const native = tmp(9363);
+const native = tmp(9365);
 const jsx = Fragment.jsx;
 const memoResult = react.memo(function MediaKeyboardBottomSheetHandle(onPress) {
   let stringResult;

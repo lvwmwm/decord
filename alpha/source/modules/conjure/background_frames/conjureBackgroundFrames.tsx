@@ -1,20 +1,20 @@
-// Module ID: 12310
-// Function ID: 12311
+// Module ID: 12321
+// Function ID: 12322
 // Name: conjureBackgroundFrames
-// Dependencies: [19, 5579, 1196, 5250, 1071, 5580, 12298, 12301, 10108, 12291, 5581, 12299, 8039, 12290, 5588, 7908, 2]
+// Dependencies: [19, 5579, 1196, 5250, 1071, 5580, 12309, 12312, 10110, 12302, 5581, 12310, 8040, 12301, 5588, 7908, 2]
 // Exports: default, demoteStoppedMainSlotConjureFrame, returnToConjureFrameSurface
 
-// Module 12310 (conjureBackgroundFrames)
+// Module 12321 (conjureBackgroundFrames)
 import Constants from "Constants" /* 1071 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5588 */;
 import conjureDMAppChannel from "conjureDMAppChannel" /* 7908 */;
-import leaveFrame from "leaveFrame" /* 8039 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10108 */;
-import conjurePinnedUseModeFrame from "conjurePinnedUseModeFrame" /* 12290 */;
-import validateConjureAppFrame from "validateConjureAppFrame" /* 12291 */;
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12299 */;
-import conjureBackgroundFramePlatformDefault from "conjureBackgroundFramePlatform" /* 12301 */;
+import leaveFrame from "leaveFrame" /* 8040 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10110 */;
+import conjurePinnedUseModeFrame from "conjurePinnedUseModeFrame" /* 12301 */;
+import validateConjureAppFrame from "validateConjureAppFrame" /* 12302 */;
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12310 */;
+import conjureBackgroundFramePlatformDefault from "conjureBackgroundFramePlatform" /* 12312 */;
 import react from "react" /* 19 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
@@ -25,7 +25,7 @@ import size from "module_2" /* 2 */;
 let c9;
 let metroImportAll;
 let tmp;
-const conjureBackgroundFrameRules = tmp(12298);
+const conjureBackgroundFrameRules = tmp(12309);
 function isRunningInBackground(surface) {
   let tmp3 = surface.surface.type !== EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY;
   if (tmp3) {
@@ -49,7 +49,7 @@ function isRunningInBackground(surface) {
       obj4.isActivityPopoutOpen();
       const tmp11 = importDefault;
       if (isPictureInPictureResult) {
-        const tmp11Result = tmp11(12301);
+        const tmp11Result = tmp11(12312);
         isPictureInPictureResult = tmp11Result.isPictureInPicture(surface);
       }
       tmp10 = isPictureInPictureResult;
@@ -209,14 +209,14 @@ export function returnToConjureFrameSurface(frame) {
   if (frame.intent === metroImportAll.INLINE) {
     const obj6 = validateConjureAppFrame;
     if (obj6.isConjureApplication(frame.applicationId)) {
-      const tmp7Result = conjurePinnedUseModeFrame;
-      const conjurePinnedUseModeProjectId = tmp7Result.getConjurePinnedUseModeProjectId(frame);
+      const tmp6Result = conjurePinnedUseModeFrame;
+      const conjurePinnedUseModeProjectId = tmp6Result.getConjurePinnedUseModeProjectId(frame);
       if (null != conjurePinnedUseModeProjectId) {
         const obj5 = conjureBackgroundFramePlatformDefault;
         return obj5.openPinnedApp(conjurePinnedUseModeProjectId);
       } else {
         const channel = ChannelStore.getChannel(getChannelIdForEmbeddedSurfaceDefault(frame.surface));
-        const tmp10 = importDefault;
+        const tmp9 = importDefault;
         if (null == channel) {
           return false;
         } else {
@@ -226,11 +226,11 @@ export function returnToConjureFrameSurface(frame) {
               instanceKey = frame.surface.instanceKey;
             }
             const obj = { viewId: instanceKey };
-            const tmp7Result2 = conjureDMAppChannel;
-            tmp7Result2.openDMAppChannel(channel.id, obj);
+            const tmp6Result2 = conjureDMAppChannel;
+            tmp6Result2.openDMAppChannel(channel.id, obj);
           }
-          const tmp10Result = tmp10(12301);
-          return tmp10Result.openSurfaceChannel(frame.surface, channel);
+          const tmp9Result = tmp9(12312);
+          return tmp9Result.openSurfaceChannel(frame.surface, channel);
         }
       }
     }

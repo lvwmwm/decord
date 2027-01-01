@@ -1,10 +1,10 @@
-// Module ID: 20222
-// Function ID: 20223
+// Module ID: 20228
+// Function ID: 20229
 // Name: openConjureDeleteAppChannelAlert
-// Dependencies: [5, 32, 19, 21, 13208, 20223, 1114, 4499, 5852, 13210, 5925, 5926, 5848, 2]
+// Dependencies: [5, 32, 19, 21, 13219, 20229, 1114, 4499, 5852, 13221, 5925, 5926, 5848, 2]
 // Exports: default
 
-// Module 20222 (openConjureDeleteAppChannelAlert)
+// Module 20228 (openConjureDeleteAppChannelAlert)
 import useAlertStore from "useAlertStore" /* 5848 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

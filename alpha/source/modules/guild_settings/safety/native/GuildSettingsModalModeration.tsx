@@ -1,10 +1,10 @@
-// Module ID: 20978
-// Function ID: 20979
+// Module ID: 20984
+// Function ID: 20985
 // Name: GuildSettingsModalModeration
-// Dependencies: [19, 5268, 5262, 5330, 9447, 1071, 21, 5398, 575, 504, 12245, 9446, 5925, 7114, 1114, 2198, 7880, 8270, 5431, 7051, 8093, 7112, 17494, 7115, 5926, 8420, 7576, 1509, 2]
+// Dependencies: [19, 5268, 5262, 5330, 9449, 1071, 21, 5398, 575, 504, 12256, 9448, 5925, 7114, 1114, 2198, 7880, 8271, 5431, 7051, 8094, 7112, 17508, 7115, 5926, 8421, 7576, 1509, 2]
 // Exports: default
 
-// Module 20978 (GuildSettingsModalModeration)
+// Module 20984 (GuildSettingsModalModeration)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
@@ -12,13 +12,13 @@ import GuildRecord from "GuildRecord" /* 5268 */;
 import native from "native" /* 5431 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
 import TableRadioRow2 from "TableRadioRow" /* 7115 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 8093 */;
-import _mod8420 from "module_8420" /* 8420 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9446 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 8094 */;
+import _mod8421 from "module_8421" /* 8421 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9447 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -57,9 +57,9 @@ function GuildSettingsOwnerConfiguredContentLevel(guild) {
   const items = [GuildStore];
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(guild.id));
   const tmp5 = closure_4(stateFromStores);
-  let obj2 = guild(12245);
+  let obj2 = guild(12256);
   const isAgeRestrictedServerSettingVisible = obj2.useIsAgeRestrictedServerSettingVisible(stateFromStores);
-  const obj3 = guild(12245);
+  const obj3 = guild(12256);
   const restrictedServerSettingNotice = obj3.useRestrictedServerSettingNotice(stateFromStores);
   let tmp10Result = null;
   if (isAgeRestrictedServerSettingVisible) {
@@ -82,7 +82,7 @@ function GuildSettingsOwnerConfiguredContentLevel(guild) {
     const tmp12 = closure_12;
     if (null != restrictedServerSettingNotice) {
       const obj9 = { type: "info", message: restrictedServerSettingNotice, role: "none" };
-      tmp12Result = tmp12(tmp2(8270).InlineNotice, obj9);
+      tmp12Result = tmp12(tmp2(8271).InlineNotice, obj9);
     }
     items1[1] = tmp12Result;
     tmp10Result = tmp10(Stack, obj4);
@@ -185,7 +185,7 @@ class GuildSettingsModalModeration extends PureComponent {
     const TableRadioGroup = self(7112).TableRadioGroup;
     intl = self(1114).intl;
     intl2 = self(1114).intl;
-    let obj2 = self(17494);
+    let obj2 = self(17508);
     const features = guild.features;
     verificationLevelOptions = obj2.generateVerificationLevelOptions(features.has(constants.COMMUNITY));
     return closure_12(TableRadioGroup, obj, "level-section");
@@ -233,7 +233,7 @@ class GuildSettingsModalModeration extends PureComponent {
     BI4ukC = self(1114).t.BI4ukC;
     const features = guild.features;
     obj3 = HelpdeskUtilsDefault;
-    const obj4 = self(17494);
+    const obj4 = self(17508);
     contentFilterOptions = obj4.generateContentFilterOptions(features.has(constants.COMMUNITY));
     return closure_12(TableRadioGroup, obj, "filter-section");
   }
@@ -251,7 +251,7 @@ class GuildSettingsModalModeration extends PureComponent {
     const obj = { contentContainerStyle: items, children: map1(Stack, obj2) };
     items = [{ paddingTop: 16 }, this.props.contentContainerStyle];
     const tmp = closure_15(this.context);
-    const Form = _mod8420.Form;
+    const Form = _mod8421.Form;
     obj2 = { style: tmp.stack, spacing: nativeDefault.space.PX_24, children: items1 };
     Stack = Stack_Stack.Stack;
     items1 = [this.renderVerificationLevelSection(), this.renderExplicitContentFilter(), ];

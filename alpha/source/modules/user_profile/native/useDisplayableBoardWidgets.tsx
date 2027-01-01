@@ -1,10 +1,10 @@
-// Module ID: 15642
-// Function ID: 15643
+// Module ID: 15656
+// Function ID: 15657
 // Name: useDisplayableBoardWidgets
-// Dependencies: [19, 15643, 8043, 2]
+// Dependencies: [19, 15657, 8044, 2]
 // Exports: useDisplayableBoardWidgets
 
-// Module 15642 (useDisplayableBoardWidgets)
+// Module 15656 (useDisplayableBoardWidgets)
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

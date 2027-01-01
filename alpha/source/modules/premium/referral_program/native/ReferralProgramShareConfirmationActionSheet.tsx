@@ -1,10 +1,10 @@
-// Module ID: 14650
-// Function ID: 14651
+// Module ID: 14663
+// Function ID: 14664
 // Name: ReferralProgramShareConfirmationActionSheet
-// Dependencies: [17, 1071, 21, 5398, 575, 5599, 6225, 1189, 5926, 1114, 5940, 6962, 5835, 8191, 2198, 7819, 7818, 5925, 14651, 2]
+// Dependencies: [17, 1071, 21, 5398, 575, 5599, 6225, 1189, 5926, 1114, 5940, 6962, 5835, 8192, 2198, 7819, 7818, 5925, 14664, 2]
 // Exports: default
 
-// Module 14650 (ReferralProgramShareConfirmationActionSheet)
+// Module 14663 (ReferralProgramShareConfirmationActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,7 +13,7 @@ import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import ReferralTrialActionCreators from "ReferralTrialActionCreators" /* 6225 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8192 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -49,7 +49,7 @@ function SharedUser(user) {
   if (tmp6) {
     erroredAvatar = tmp.erroredAvatar;
   }
-  let obj3 = { style: items, size: tmp5(1189).AvatarSizes.REFRESH_MEDIUM_32, user, guildId: "t" };
+  let obj3 = { style: items, size: tmp5(1189).AvatarSizes.REFRESH_MEDIUM_32, user, guildId: "isArray" };
   items[1] = erroredAvatar;
   items1 = [closure_5(Avatar, obj3), , ];
   if (tmp6) {
@@ -131,7 +131,7 @@ export default function ReferralProgramShareConfirmationActionSheet(trialCreatio
   const formatResult = format(AwGSWl, obj);
   const BottomSheet = tmp5(7819).BottomSheet;
   obj4 = { children: items };
-  const obj5 = { style: tmp.headerAsset, children: closure_5(tmp5(14651).FistBumpSpotIllustration, {}) };
+  const obj5 = { style: tmp.headerAsset, children: closure_5(tmp5(14664).FistBumpSpotIllustration, {}) };
   Stack = tmp5(5925).Stack;
   items = [closure_5(View, obj5), , , ];
   const obj6 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.header, children: stringResult };

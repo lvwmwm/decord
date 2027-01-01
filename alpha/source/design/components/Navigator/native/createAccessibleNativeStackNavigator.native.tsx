@@ -1,14 +1,14 @@
-// Module ID: 16148
-// Function ID: 16149
+// Module ID: 16162
+// Function ID: 16163
 // Name: createAccessibleNativeStackNavigator
-// Dependencies: [19, 21, 7535, 1510, 10891, 2]
+// Dependencies: [19, 21, 7535, 1510, 10893, 2]
 // Exports: default, useAccessibilityPatchedDescriptors
 
-// Module 16148 (createAccessibleNativeStackNavigator)
+// Module 16162 (createAccessibleNativeStackNavigator)
 import Fragment from "Fragment" /* 21 */;
 import Link from "Link" /* 1510 */;
 import Navigator from "Navigator" /* 7535 */;
-import NativeStackView2 from "NativeStackView" /* 10891 */;
+import NativeStackView2 from "NativeStackView" /* 10893 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

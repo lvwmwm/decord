@@ -1,10 +1,10 @@
-// Module ID: 13866
-// Function ID: 13867
+// Module ID: 13877
+// Function ID: 13878
 // Name: useRenderPollAnswerImage
-// Dependencies: [32, 19, 17, 8449, 8456, 1395, 21, 504, 13860, 6122, 7799, 5347, 1419, 2]
+// Dependencies: [32, 19, 17, 8450, 8457, 1395, 21, 504, 13871, 6122, 7799, 5347, 1419, 2]
 // Exports: default
 
-// Module 13866 (useRenderPollAnswerImage)
+// Module 13877 (useRenderPollAnswerImage)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import EmojiConstants from "EmojiConstants" /* 1395 */;
@@ -12,10 +12,10 @@ import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import EmojiTypes from "EmojiTypes" /* 5347 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import EmojiDefault from "Emoji" /* 7799 */;
-import DraftStore from "DraftStore" /* 8449 */;
+import DraftStore from "DraftStore" /* 8450 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8456 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8457 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -55,7 +55,7 @@ export default function useRenderPollAnswerImage(arg0, arg1, mediaAttachmentStat
       status = mediaAttachmentState.status;
     }
   }
-  const tmp8 = status === tmp(13860).PollMediaUploadAttachmentStatus.PREPARING;
+  const tmp8 = status === tmp(13871).PollMediaUploadAttachmentStatus.PREPARING;
   closure_7 = tmp8;
   let obj3 = {
     renderImage: obj2.useMemo(() => {

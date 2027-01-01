@@ -1,10 +1,10 @@
-// Module ID: 15955
-// Function ID: 15956
+// Module ID: 15969
+// Function ID: 15970
 // Name: ActivateDeviceModal
-// Dependencies: [19, 21, 15954, 8093, 8094, 1114, 15956, 7535, 2]
+// Dependencies: [19, 21, 15968, 8094, 8095, 1114, 15970, 7535, 2]
 // Exports: default
 
-// Module 15955 (ActivateDeviceModal)
+// Module 15969 (ActivateDeviceModal)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

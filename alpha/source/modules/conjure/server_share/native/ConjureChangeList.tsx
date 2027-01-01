@@ -1,10 +1,10 @@
-// Module ID: 19901
-// Function ID: 19902
+// Module ID: 19910
+// Function ID: 19911
 // Name: ConjureChangeList
-// Dependencies: [19, 17, 21, 12819, 6997, 18330, 8252, 8098, 11383, 6980, 11282, 11170, 10997, 10947, 5398, 575, 5925, 5926, 1114, 4499, 2]
+// Dependencies: [19, 17, 21, 12830, 6997, 18344, 8253, 8099, 11387, 6980, 11284, 11172, 10999, 10949, 5398, 575, 5925, 5926, 1114, 4499, 2]
 // Exports: default
 
-// Module 19901 (ConjureChangeList)
+// Module 19910 (ConjureChangeList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -12,15 +12,15 @@ import Stack_Stack from "Stack/Stack" /* 5925 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import GroupIcon from "GroupIcon" /* 6980 */;
 import AppsIcon from "AppsIcon" /* 6997 */;
-import GameControllerIcon from "GameControllerIcon" /* 8098 */;
-import IdCardIcon from "IdCardIcon" /* 8252 */;
-import SettingsIcon from "SettingsIcon" /* 10947 */;
-import ServerIcon from "ServerIcon" /* 10997 */;
-import MagicWandIcon from "MagicWandIcon" /* 11170 */;
-import UserIcon from "UserIcon" /* 11282 */;
-import ShieldIcon from "ShieldIcon" /* 11383 */;
-import RobotIcon from "RobotIcon" /* 12819 */;
-import BeakerIcon from "BeakerIcon" /* 18330 */;
+import GameControllerIcon from "GameControllerIcon" /* 8099 */;
+import IdCardIcon from "IdCardIcon" /* 8253 */;
+import SettingsIcon from "SettingsIcon" /* 10949 */;
+import ServerIcon from "ServerIcon" /* 10999 */;
+import MagicWandIcon from "MagicWandIcon" /* 11172 */;
+import UserIcon from "UserIcon" /* 11284 */;
+import ShieldIcon from "ShieldIcon" /* 11387 */;
+import RobotIcon from "RobotIcon" /* 12830 */;
+import BeakerIcon from "BeakerIcon" /* 18344 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

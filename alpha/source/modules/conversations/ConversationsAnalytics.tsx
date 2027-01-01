@@ -1,9 +1,9 @@
-// Module ID: 12699
-// Function ID: 12700
+// Module ID: 12710
+// Function ID: 12711
 // Name: ConversationsAnalytics
 // Dependencies: [5250, 1071, 1259, 2]
 
-// Module 12699 (ConversationsAnalytics)
+// Module 12710 (ConversationsAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

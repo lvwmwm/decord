@@ -1,10 +1,10 @@
-// Module ID: 20330
-// Function ID: 20331
+// Module ID: 20336
+// Function ID: 20337
 // Name: PlayableGameScreen
-// Dependencies: [32, 19, 17, 5579, 12333, 1071, 5580, 21, 5398, 575, 1637, 17725, 20331, 20333, 1510, 20334, 504, 5848, 20335, 8039, 5852, 1114, 10135, 14272, 7190, 13057, 12308, 20336, 20338, 20339, 5431, 2]
+// Dependencies: [32, 19, 17, 5579, 12344, 1071, 5580, 21, 5398, 575, 1637, 17739, 20337, 20339, 1510, 20340, 504, 5848, 20341, 8040, 5852, 1114, 10137, 14285, 7190, 13068, 12319, 20342, 20344, 20345, 5431, 2]
 // Exports: default
 
-// Module 20330 (PlayableGameScreen)
+// Module 20336 (PlayableGameScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,13 +13,13 @@ import Link from "Link" /* 1510 */;
 import native from "native" /* 5431 */;
 import useAlertStore from "useAlertStore" /* 5848 */;
 import AlertModal from "AlertModal" /* 5852 */;
-import PlayableGameHeader from "PlayableGameHeader" /* 20331 */;
-import PlayableFrameBanner from "PlayableFrameBanner" /* 20333 */;
-import waitForPlayableOpenTransitionDefault from "waitForPlayableOpenTransition" /* 20334 */;
+import PlayableGameHeader from "PlayableGameHeader" /* 20337 */;
+import PlayableFrameBanner from "PlayableFrameBanner" /* 20339 */;
+import waitForPlayableOpenTransitionDefault from "waitForPlayableOpenTransition" /* 20340 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import FramesStore from "FramesStore" /* 5579 */;
-import PlayableStore from "PlayableStore" /* 12333 */;
+import PlayableStore from "PlayableStore" /* 12344 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -119,7 +119,7 @@ function PlayableGameScreenBody(navigation) {
       const tmp2 = require;
       const tmp7 = frameId;
       if (null != FramesStore.getFrame(frameId)) {
-        const tmp2Result = tmp2(8039);
+        const tmp2Result = tmp2(8040);
         tmp2Result.leaveFrame(tmp7);
       }
     }

@@ -1,13 +1,13 @@
-// Module ID: 20887
-// Function ID: 20888
+// Module ID: 20893
+// Function ID: 20894
 // Name: AppStoreConsentReinstatement
-// Dependencies: [5, 6054, 1392, 3, 8394, 1383, 8406, 8407, 2]
+// Dependencies: [5, 6054, 1392, 3, 8395, 1383, 8407, 8408, 2]
 // Exports: beginAppStoreConsentReinstatement, cancelAppStoreConsentReinstatement, settleAppStoreConsentReinstatement
 
-// Module 20887 (AppStoreConsentReinstatement)
+// Module 20893 (AppStoreConsentReinstatement)
 import LoggerDefault from "Logger" /* 3 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8394 */;
+import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8395 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import RegionalFeatureConfigStore from "RegionalFeatureConfigStore" /* 6054 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -24,7 +24,7 @@ function isStillCurrentUser(arg0) {
   return id === arg0;
 }
 function getConsentSession() {
-  const f125606 = (arg0) => {
+  const f125703 = (arg0) => {
     let closure_1_1 = arg0;
   };
   const currentUser = UserStore.getCurrentUser();
@@ -65,16 +65,16 @@ function getConsentSession() {
         reinstatement: null,
         settled: false,
         cancelled: false,
-        cancellation: new Promise(f125606),
+        cancellation: new Promise(f125703),
         cancel
       };
       _null = obj;
-      const promise2 = new Promise(f125606);
+      const promise2 = new Promise(f125703);
       const obj3 = AppStoreAgeSignalReport;
       let result = obj3.isAppStoreAgeSignalLaunchPending();
       const tmp18 = require;
       if (!result) {
-        const tmp18Result = tmp18(8394);
+        const tmp18Result = tmp18(8395);
         result = tmp18Result.isAppStoreAgeSignalColdLaunch();
       }
       if (!result) {

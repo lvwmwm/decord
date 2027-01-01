@@ -1,32 +1,32 @@
-// Module ID: 15493
-// Function ID: 15494
+// Module ID: 15507
+// Function ID: 15508
 // Name: CodedLinks
-// Dependencies: [32, 5331, 5262, 1392, 15494, 13624, 6028, 15495, 15500, 15513, 15515, 15507, 15517, 15510, 12554, 13083, 6048, 15518, 15521, 15522, 15525, 15526, 6049, 8768, 15527, 1258, 2]
+// Dependencies: [32, 5331, 5262, 1392, 15508, 13635, 6028, 15509, 15514, 15527, 15529, 15521, 15531, 15524, 12565, 13094, 6048, 15532, 15535, 15536, 15539, 15540, 6049, 8769, 15541, 1258, 2]
 // Exports: createCodedLinkEmbeds
 
-// Module 15493 (CodedLinks)
+// Module 15507 (CodedLinks)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import CodedLink from "CodedLink" /* 6028 */;
 import storefrontCodedLink from "storefrontCodedLink" /* 6048 */;
 import conjureProjectLink from "conjureProjectLink" /* 6049 */;
-import LinkedGameOrgInvitesExperiment from "LinkedGameOrgInvitesExperiment" /* 8768 */;
-import useCodedLinksExperimentEmbeds from "useCodedLinksExperimentEmbeds" /* 12554 */;
-import ExperimentEmbed from "ExperimentEmbed" /* 13083 */;
-import createAppMessageEmbed from "createAppMessageEmbed" /* 13624 */;
-import ApplicationCodedLink from "ApplicationCodedLink" /* 15494 */;
-import createActivityMessageEmbed from "createActivityMessageEmbed" /* 15495 */;
-import InviteEmbed from "InviteEmbed" /* 15500 */;
-import GuildScheduledEventEmbed from "GuildScheduledEventEmbed" /* 15507 */;
-import EmbeddedActivityInviteEmbed from "EmbeddedActivityInviteEmbed" /* 15510 */;
-import GuildTemplateEmbed from "GuildTemplateEmbed" /* 15513 */;
-import BuildOverrideEmbed from "BuildOverrideEmbed" /* 15515 */;
-import VoiceChannelLinkEmbed from "VoiceChannelLinkEmbed" /* 15517 */;
-import createSocialLayerStorefrontMultiSkuEmbed2 from "createSocialLayerStorefrontMultiSkuEmbed" /* 15518 */;
-import createSocialLayerStorefrontProductDetailsEmbed2 from "createSocialLayerStorefrontProductDetailsEmbed" /* 15521 */;
-import QuestEmbed from "QuestEmbed" /* 15522 */;
-import UserProfileEmbed from "UserProfileEmbed" /* 15525 */;
-import createConjureProjectLinkEmbedDefault from "createConjureProjectLinkEmbed" /* 15526 */;
-import GameOrganizationInviteEmbed from "GameOrganizationInviteEmbed" /* 15527 */;
+import LinkedGameOrgInvitesExperiment from "LinkedGameOrgInvitesExperiment" /* 8769 */;
+import useCodedLinksExperimentEmbeds from "useCodedLinksExperimentEmbeds" /* 12565 */;
+import ExperimentEmbed from "ExperimentEmbed" /* 13094 */;
+import createAppMessageEmbed from "createAppMessageEmbed" /* 13635 */;
+import ApplicationCodedLink from "ApplicationCodedLink" /* 15508 */;
+import createActivityMessageEmbed from "createActivityMessageEmbed" /* 15509 */;
+import InviteEmbed from "InviteEmbed" /* 15514 */;
+import GuildScheduledEventEmbed from "GuildScheduledEventEmbed" /* 15521 */;
+import EmbeddedActivityInviteEmbed from "EmbeddedActivityInviteEmbed" /* 15524 */;
+import GuildTemplateEmbed from "GuildTemplateEmbed" /* 15527 */;
+import BuildOverrideEmbed from "BuildOverrideEmbed" /* 15529 */;
+import VoiceChannelLinkEmbed from "VoiceChannelLinkEmbed" /* 15531 */;
+import createSocialLayerStorefrontMultiSkuEmbed2 from "createSocialLayerStorefrontMultiSkuEmbed" /* 15532 */;
+import createSocialLayerStorefrontProductDetailsEmbed2 from "createSocialLayerStorefrontProductDetailsEmbed" /* 15535 */;
+import QuestEmbed from "QuestEmbed" /* 15536 */;
+import UserProfileEmbed from "UserProfileEmbed" /* 15539 */;
+import createConjureProjectLinkEmbedDefault from "createConjureProjectLinkEmbed" /* 15540 */;
+import GameOrganizationInviteEmbed from "GameOrganizationInviteEmbed" /* 15541 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import LurkingStore from "LurkingStore" /* 5331 */;
 import GuildStore from "GuildStore" /* 5262 */;

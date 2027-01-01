@@ -1,9 +1,9 @@
-// Module ID: 10052
-// Function ID: 10053
+// Module ID: 10054
+// Function ID: 10055
 // Name: QuestRewardExpirationMode
 // Dependencies: [2]
 
-// Module 10052 (QuestRewardExpirationMode)
+// Module 10054 (QuestRewardExpirationMode)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/QuestRewardExpirationMode.tsx");

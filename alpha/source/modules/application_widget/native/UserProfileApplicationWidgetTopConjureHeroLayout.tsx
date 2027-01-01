@@ -1,13 +1,13 @@
-// Module ID: 15625
-// Function ID: 15626
+// Module ID: 15639
+// Function ID: 15640
 // Name: UserProfileApplicationWidgetTopConjureHeroLayout
-// Dependencies: [19, 17, 21, 5398, 575, 15619, 11102, 15621, 6122, 15620, 5926, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 15633, 11104, 15635, 6122, 15634, 5926, 2]
 // Exports: default
 
-// Module 15625 (UserProfileApplicationWidgetTopConjureHeroLayout)
+// Module 15639 (UserProfileApplicationWidgetTopConjureHeroLayout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod11102 from "module_11102" /* 11102 */;
+import _mod11104 from "module_11104" /* 11104 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -136,7 +136,7 @@ export default function UserProfileApplicationWidgetTopConjureHeroLayout(resolve
     if (null == caption) {
       return { kind: "none" };
     } else {
-      const obj6 = _mod11102;
+      const obj6 = _mod11104;
       const iter = obj6.resolveConjureTextField(caption, resolveFieldValue);
       const tmp10 = require;
       if (null == iter) {
@@ -149,7 +149,7 @@ export default function UserProfileApplicationWidgetTopConjureHeroLayout(resolve
         } else {
           formatResult = iter.value;
         }
-        const tmp10Result = tmp10(15621);
+        const tmp10Result = tmp10(15635);
         if (disableInteraction) {
           let str2;
           const result = tmp10Result.parseApplicationWidgetTextToAST(formatResult);

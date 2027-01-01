@@ -1,9 +1,9 @@
-// Module ID: 20295
-// Function ID: 20296
+// Module ID: 20301
+// Function ID: 20302
 // Name: MessageRequestPreview
-// Dependencies: [19, 17, 5340, 1071, 21, 5398, 6011, 575, 14221, 504, 1259, 1114, 8765, 6721, 1189, 2]
+// Dependencies: [19, 17, 5340, 1071, 21, 5398, 6011, 575, 14234, 504, 1259, 1114, 8766, 6721, 1189, 2]
 
-// Module 20295 (MessageRequestPreview)
+// Module 20301 (MessageRequestPreview)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -41,7 +41,7 @@ const memoResult = react.memo(function MessageRequestPreview(channel) {
   channel = channel.channel;
   const style = channel.style;
   const tmp = closure_9();
-  let obj = channel(14221);
+  let obj = channel(14234);
   const messageRequestPreview = obj.useMessageRequestPreview(channel);
   const message = messageRequestPreview.message;
   ({ loaded, error } = messageRequestPreview);
@@ -91,7 +91,7 @@ const memoResult = react.memo(function MessageRequestPreview(channel) {
       }
       if (null != content) {
         if ("" !== message.content) {
-          const content1 = message(8765)(message, { noStyleAndInteraction: true, allowGameMentions: true }).content;
+          const content1 = message(8766)(message, { noStyleAndInteraction: true, allowGameMentions: true }).content;
           const _Array = Array;
           if (!Array.isArray(content1)) {
             flag = true;

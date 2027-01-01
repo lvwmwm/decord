@@ -1,16 +1,16 @@
-// Module ID: 10920
-// Function ID: 10921
+// Module ID: 10922
+// Function ID: 10923
 // Name: DetailedGuildIdentityUserRow
-// Dependencies: [19, 17, 1392, 21, 5398, 575, 6022, 5599, 9495, 1189, 504, 8420, 7023, 2]
+// Dependencies: [19, 17, 1392, 21, 5398, 575, 6022, 5599, 9497, 1189, 504, 8421, 7023, 2]
 
-// Module 10920 (DetailedGuildIdentityUserRow)
+// Module 10922 (DetailedGuildIdentityUserRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
-import DiscordTagDefault from "DiscordTag" /* 9495 */;
+import DiscordTagDefault from "DiscordTag" /* 9497 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
@@ -51,7 +51,7 @@ const memoResult = react.memo(function DetailedGuildIdentityUser(contentHeight) 
     let tmp8Result = null;
     const obj3 = { style: tmp.mainIdentity, children: items1 };
     if (hasAvatarForGuildResult) {
-      const obj4 = { size: native.AvatarSizes.SIZE_16, style: tmp.primaryAvatar, user, guildId: "t" };
+      const obj4 = { size: native.AvatarSizes.SIZE_16, style: tmp.primaryAvatar, user, guildId: "isArray" };
       const Avatar = native.Avatar;
       tmp8Result = tmp8(Avatar, obj4);
     }
@@ -98,7 +98,7 @@ const memoResult1 = react.memo(function DetailedGuildIdentityUserRow(arrow) {
     let tmp4Result;
     if (deprecatedFormRow) {
       const obj2 = { accessibilityLabel, disabled, leading, label: closure_5(closure_8, obj4), onPress, subLabel, trailing, accessibilityRole, accessibilityState };
-      const FormRow = tmp(8420).FormRow;
+      const FormRow = tmp(8421).FormRow;
       if (leading == null) {
         const obj3 = { source: stateFromStores.getAvatarSource(guildId), size: native.AvatarSizes.SMALL };
         const Avatar2 = tmp(1189).Avatar;

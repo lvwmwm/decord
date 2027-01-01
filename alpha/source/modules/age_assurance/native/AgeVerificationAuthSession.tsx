@@ -1,10 +1,10 @@
-// Module ID: 8233
-// Function ID: 8234
+// Module ID: 8234
+// Function ID: 8235
 // Name: AgeVerificationAuthSession
 // Dependencies: [5, 3, 560, 6148, 1383, 2]
 // Exports: closeAgeVerificationAuthSession, getIsAgeVerificationAuthSessionAwaitingResult, getIsAgeVerificationAuthSessionOpen, openAgeVerificationAuthSession, useIsAgeVerificationAuthSessionOpen
 
-// Module 8233 (AgeVerificationAuthSession)
+// Module 8234 (AgeVerificationAuthSession)
 import LoggerDefault from "Logger" /* 3 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import react_nativeDefault from "react-native" /* 6148 */;

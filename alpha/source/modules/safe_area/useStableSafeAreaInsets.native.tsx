@@ -1,14 +1,14 @@
-// Module ID: 14933
-// Function ID: 14934
+// Module ID: 14946
+// Function ID: 14947
 // Name: useStableSafeAreaInsets
-// Dependencies: [32, 19, 1506, 1383, 1649, 1637, 12340, 2]
+// Dependencies: [32, 19, 1506, 1383, 1649, 1637, 12351, 2]
 // Exports: default, getStableSafeAreaInsets
 
-// Module 14933 (useStableSafeAreaInsets)
+// Module 14946 (useStableSafeAreaInsets)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import AppEntryKeyContext from "AppEntryKeyContext" /* 1506 */;
 import react_nativeDefault from "react-native" /* 1649 */;
-import subscribeToSafeAreaInsetsDefault from "subscribeToSafeAreaInsets" /* 12340 */;
+import subscribeToSafeAreaInsetsDefault from "subscribeToSafeAreaInsets" /* 12351 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

@@ -1,12 +1,12 @@
-// Module ID: 14860
-// Function ID: 14861
+// Module ID: 14873
+// Function ID: 14874
 // Name: ZoomLayout
-// Dependencies: [19, 21, 14861, 2]
+// Dependencies: [19, 21, 14874, 2]
 // Exports: default
 
-// Module 14860 (ZoomLayout)
+// Module 14873 (ZoomLayout)
 import Fragment from "Fragment" /* 21 */;
-import ZoomLayoutNativeComponentDefault from "ZoomLayoutNativeComponent" /* 14861 */;
+import ZoomLayoutNativeComponentDefault from "ZoomLayoutNativeComponent" /* 14874 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

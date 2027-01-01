@@ -1,20 +1,20 @@
-// Module ID: 19917
-// Function ID: 19918
+// Module ID: 19925
+// Function ID: 19926
 // Name: ConjureHomeLanding
-// Dependencies: [32, 19, 17, 21, 575, 5398, 19918, 1509, 1637, 11359, 1662, 11389, 1510, 19619, 19933, 7039, 1114, 4499, 5926, 19934, 2]
+// Dependencies: [32, 19, 17, 21, 575, 5398, 19926, 1509, 1637, 11363, 1662, 11393, 1510, 19632, 19941, 7039, 1114, 4499, 5926, 19942, 2]
 // Exports: default
 
-// Module 19917 (ConjureHomeLanding)
+// Module 19925 (ConjureHomeLanding)
 import nativeDefault from "native" /* 575 */;
 import Link from "Link" /* 1510 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 11359 */;
-import ConjureHomePromptComposerDefault from "ConjureHomePromptComposer" /* 11389 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19619 */;
-import ConjureHomeCarousel from "ConjureHomeCarousel" /* 19918 */;
-import ConjureHomeBackdropDefault from "ConjureHomeBackdrop" /* 19933 */;
-import ConjureHomeFeatureListDefault from "ConjureHomeFeatureList" /* 19934 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 11363 */;
+import ConjureHomePromptComposerDefault from "ConjureHomePromptComposer" /* 11393 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19632 */;
+import ConjureHomeCarousel from "ConjureHomeCarousel" /* 19926 */;
+import ConjureHomeBackdropDefault from "ConjureHomeBackdrop" /* 19941 */;
+import ConjureHomeFeatureListDefault from "ConjureHomeFeatureList" /* 19942 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -106,7 +106,7 @@ export default function ConjureHomeLanding(focusRequest) {
   ConjureHomeLandingTsx1.__workletHash = 1190769444170;
   ConjureHomeLandingTsx1.__initData = tmp8;
   const animatedStyle = obj2.useAnimatedStyle(ConjureHomeLandingTsx1);
-  const tmp3Result = navigation(11389);
+  const tmp3Result = navigation(11393);
   const conjureHomeTarget = tmp3Result.useConjureHomeTarget("ConjureHomeLanding");
   ({ target, setTarget, guilds } = conjureHomeTarget);
   importDefault = react.useRef(0);

@@ -1,15 +1,15 @@
-// Module ID: 18978
-// Function ID: 18979
+// Module ID: 18992
+// Function ID: 18993
 // Name: useFavoritesGuildHideAction
-// Dependencies: [19, 5768, 1071, 11000, 5602, 1100, 1114, 4077, 2]
+// Dependencies: [19, 5768, 1071, 11002, 5602, 1100, 1114, 4077, 2]
 // Exports: default
 
-// Module 18978 (useFavoritesGuildHideAction)
+// Module 18992 (useFavoritesGuildHideAction)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef4077 from "module_4077" /* 4077 */;
 import FavoritesUtils from "FavoritesUtils" /* 5602 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 11000 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 11002 */;
 import react from "react" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import size from "module_2" /* 2 */;

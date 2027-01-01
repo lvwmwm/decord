@@ -1,16 +1,16 @@
-// Module ID: 18992
-// Function ID: 18993
+// Module ID: 19006
+// Function ID: 19007
 // Name: FavoritesGuildHeaderActions
-// Dependencies: [19, 21, 8273, 13853, 18993, 1114, 4077, 2]
+// Dependencies: [19, 21, 8274, 13864, 19007, 1114, 4077, 2]
 // Exports: FavoritesGuildHeaderActionButton
 
-// Module 18992 (FavoritesGuildHeaderActions)
+// Module 19006 (FavoritesGuildHeaderActions)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4077 from "module_4077" /* 4077 */;
-import IconButton2 from "IconButton" /* 8273 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13853 */;
-import FavoritesGuildAddActionSheet from "FavoritesGuildAddActionSheet" /* 18993 */;
+import IconButton2 from "IconButton" /* 8274 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13864 */;
+import FavoritesGuildAddActionSheet from "FavoritesGuildAddActionSheet" /* 19007 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

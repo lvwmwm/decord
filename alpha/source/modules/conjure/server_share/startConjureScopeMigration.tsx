@@ -1,20 +1,20 @@
-// Module ID: 11345
-// Function ID: 11346
+// Module ID: 11348
+// Function ID: 11349
 // Name: startConjureScopeMigration
-// Dependencies: [5, 8005, 4, 4499, 1114, 11344, 11024, 1495, 8002, 11346, 11059, 11342, 11348, 2]
+// Dependencies: [5, 8006, 4, 4499, 1114, 11347, 11026, 1495, 8003, 11349, 11061, 11344, 11351, 2]
 // Exports: conjureScopeMigrationMessage, conjureScopeMigrationRequestMaxLength, default, sendConjureCopyConversion, sendConjureScopeMigrationMessage
 
-// Module 11345 (startConjureScopeMigration)
+// Module 11348 (startConjureScopeMigration)
 import logger_Logger from "logger/Logger" /* 4 */;
 import intl2 from "intl" /* 1114 */;
 import retryAsyncDefault from "retryAsync" /* 1495 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import createNonce from "createNonce" /* 11024 */;
-import conjureUserMessageLimit from "conjureUserMessageLimit" /* 11344 */;
-import conjureSendToProject from "conjureSendToProject" /* 11346 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11348 */;
+import createNonce from "createNonce" /* 11026 */;
+import conjureUserMessageLimit from "conjureUserMessageLimit" /* 11347 */;
+import conjureSendToProject from "conjureSendToProject" /* 11349 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11351 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
 import size from "module_2" /* 2 */;
 
 let closure_3, closure_5, err;
@@ -106,8 +106,8 @@ let obj = function _sendWithRetry() {
   return obj(...arguments);
 };
 function sendConjureScopeMigration(id, removed) {
-  const conjureProjectHasBuild = id(11059).conjureProjectHasBuild;
-  id(11059);
+  const conjureProjectHasBuild = id(11061).conjureProjectHasBuild;
+  id(11061);
   const publishStatus = ConjurePublishStatusStore.getPublishStatus(id.id);
   let publishState;
   if (publishStatus != null) {
@@ -129,7 +129,7 @@ function sendConjureScopeMigration(id, removed) {
   } else {
     stringResult1 = string(obj2[removed]);
   }
-  const tmpResult = id(11342);
+  const tmpResult = id(11344);
   id = id.id;
   tmpResult.watchConjureMoveTurn(id.id, sendWithRetry(id, "scope migration message failed", (nonce) => {
     obj = conjureSendToProject;

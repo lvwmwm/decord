@@ -1,14 +1,14 @@
-// Module ID: 9077
-// Function ID: 9078
+// Module ID: 9078
+// Function ID: 9079
 // Name: useFramePreviewOverrideFrame
-// Dependencies: [19, 8529, 9043, 2121, 2]
+// Dependencies: [19, 8530, 9044, 2121, 2]
 // Exports: default
 
-// Module 9077 (useFramePreviewOverrideFrame)
+// Module 9078 (useFramePreviewOverrideFrame)
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
-import FramePreviewOverrideStore from "FramePreviewOverrideStore" /* 9043 */;
+import FramePreviewOverrideStore from "FramePreviewOverrideStore" /* 9044 */;
 import react from "react" /* 19 */;
-import ProfileFrameRecord from "ProfileFrameRecord" /* 8529 */;
+import ProfileFrameRecord from "ProfileFrameRecord" /* 8530 */;
 import size from "module_2" /* 2 */;
 
 let closure_4 = FramePreviewOverrideStore.useFramePreviewOverrideStore;

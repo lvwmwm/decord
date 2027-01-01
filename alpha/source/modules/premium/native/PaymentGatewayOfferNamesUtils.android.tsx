@@ -1,12 +1,12 @@
-// Module ID: 8801
-// Function ID: 8802
+// Module ID: 8802
+// Function ID: 8803
 // Name: PaymentGatewayOfferNamesUtils
-// Dependencies: [8802, 8793, 2]
+// Dependencies: [8803, 8794, 2]
 // Exports: getDiscountPaymentGatewayOfferNames, getTrialPaymentGatewayOfferNames, hasPlayStoreOffers
 
-// Module 8801 (PaymentGatewayOfferNamesUtils)
-import ProductIds from "ProductIds" /* 8793 */;
-import GenericUserOffersAndroidExperiment from "GenericUserOffersAndroidExperiment" /* 8802 */;
+// Module 8802 (PaymentGatewayOfferNamesUtils)
+import ProductIds from "ProductIds" /* 8794 */;
+import GenericUserOffersAndroidExperiment from "GenericUserOffersAndroidExperiment" /* 8803 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/native/PaymentGatewayOfferNamesUtils.android.tsx");

@@ -1,7 +1,7 @@
 // Module ID: 1114
 // Function ID: 1115
 // Name: intl
-// Dependencies: [19, 1071, 21, 1115, 1116, 1154, 1189, 10117, 2, 16753, 16758]
+// Dependencies: [19, 1071, 21, 1115, 1116, 1154, 1189, 10119, 2, 16767, 16772]
 // Exports: getSystemLocale, useSyncMessages
 
 // Module 1114 (intl)
@@ -9,9 +9,9 @@ import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import react_native from "react-native" /* 1115 */;
 import native from "native" /* 1189 */;
-import IntlLink from "IntlLink" /* 10117 */;
-import defaultMessageProxy from "defaultMessageProxy" /* 16753 */;
-import _modDef16758 from "module_16758" /* 16758 */;
+import IntlLink from "IntlLink" /* 10119 */;
+import defaultMessageProxy from "defaultMessageProxy" /* 16767 */;
+import _modDef16772 from "module_16772" /* 16772 */;
 import react from "react" /* 19 */;
 import util from "intl/util" /* 1116 */;
 import module_1154 from "module_1154" /* 1154 */;
@@ -76,6 +76,6 @@ export function useSyncMessages(arg0) {
   return obj.useSyncMessages(arg0, withFormattersResult);
 }
 export const t = defaultMessageProxy._defaultMessages;
-export const international = _modDef16758;
+export const international = _modDef16772;
 export const systemLocale = str;
 export const initialLocale = normalizedLocale;

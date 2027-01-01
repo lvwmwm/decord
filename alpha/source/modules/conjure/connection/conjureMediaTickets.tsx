@@ -1,11 +1,11 @@
-// Module ID: 8035
-// Function ID: 8036
+// Module ID: 8036
+// Function ID: 8037
 // Name: conjureMediaTickets
-// Dependencies: [8002, 2]
+// Dependencies: [8003, 2]
 // Exports: clearMediaTickets, getMediaTicket, retireMediaTicket
 
-// Module 8035 (conjureMediaTickets)
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 8002 */;
+// Module 8036 (conjureMediaTickets)
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 8003 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

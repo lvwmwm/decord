@@ -1,23 +1,23 @@
-// Module ID: 21237
-// Function ID: 21238
+// Module ID: 21243
+// Function ID: 21244
 // Name: BansEmptyIllustration
-// Dependencies: [19, 1071, 21, 7123, 21238, 21239, 21240, 21241, 21242, 21243, 5431, 6122, 9439, 2]
+// Dependencies: [19, 1071, 21, 7123, 21244, 21245, 21246, 21247, 21248, 21249, 5431, 6122, 9441, 2]
 // Exports: BansEmptyIllustration
 
-// Module 21237 (BansEmptyIllustration)
+// Module 21243 (BansEmptyIllustration)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 5431 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import react_native from "react-native" /* 7123 */;
-import _mod9439 from "module_9439" /* 9439 */;
+import _mod9441 from "module_9441" /* 9441 */;
 import react from "react" /* 19 */;
-import "module_21238";
-import "module_21239";
-import "module_21240";
-import "module_21241";
-import "module_21242";
-import metadata from "module_21243" /* 21243 */;
+import "module_21244";
+import "module_21245";
+import "module_21246";
+import "module_21247";
+import "module_21248";
+import metadata from "module_21249" /* 21249 */;
 import size from "module_2" /* 2 */;
 
 const dark = () => {
@@ -45,7 +45,7 @@ export function BansEmptyIllustration(arg0) {
   const merged = Object.assign(arg0);
   num = 250;
   const tmp4 = jsx;
-  tmpResult = _mod9439;
+  tmpResult = _mod9441;
   if (theme === ThemeTypes.DARK || theme === ThemeTypes.ONYX) {
     num = 256;
   }

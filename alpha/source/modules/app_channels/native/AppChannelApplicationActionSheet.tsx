@@ -1,14 +1,14 @@
-// Module ID: 9412
-// Function ID: 9413
+// Module ID: 9414
+// Function ID: 9415
 // Name: AppChannelApplicationActionSheet
-// Dependencies: [19, 21, 5581, 1114, 9409, 5835, 7115, 9413, 9411, 4597, 7877, 7818, 7112, 2]
+// Dependencies: [19, 21, 5581, 1114, 9411, 5835, 7115, 9415, 9413, 4597, 7877, 7818, 7112, 2]
 // Exports: default
 
-// Module 9412 (AppChannelApplicationActionSheet)
+// Module 9414 (AppChannelApplicationActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import TableRadioRow2 from "TableRadioRow" /* 7115 */;
-import getAppChannelApplicationUnsupportedTextDefault from "getAppChannelApplicationUnsupportedText" /* 9413 */;
+import getAppChannelApplicationUnsupportedTextDefault from "getAppChannelApplicationUnsupportedText" /* 9415 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -33,7 +33,7 @@ export default function AppChannelApplicationActionSheet(surface) {
   ({ guildId, selectedApplicationId, onChange } = surface);
   const channelId = surface.channelId;
   const VOICE_CHANNEL = APP_CHANNEL(5581).EmbeddedSurfaceType.VOICE_CHANNEL;
-  let obj = APP_CHANNEL(9409);
+  let obj = APP_CHANNEL(9411);
   const options = obj.useAppChannelApplicationOptions(guildId, channelId, selectedApplicationId, APP_CHANNEL).options;
   const items = [onChange];
   const callback = react.useCallback((arg0) => {

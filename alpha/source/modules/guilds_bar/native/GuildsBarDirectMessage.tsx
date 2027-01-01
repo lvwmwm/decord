@@ -1,19 +1,19 @@
-// Module ID: 19247
-// Function ID: 19248
+// Module ID: 19261
+// Function ID: 19262
 // Name: GuildsBarDirectMessage
-// Dependencies: [19, 502, 8202, 5250, 9286, 5340, 1392, 1071, 21, 5398, 575, 19201, 504, 9457, 1114, 19204, 5966, 10879, 19248, 10255, 1189, 6122, 2]
+// Dependencies: [19, 502, 8203, 5250, 9288, 5340, 1392, 1071, 21, 5398, 575, 19215, 504, 9459, 1114, 19218, 5966, 10881, 19262, 10257, 1189, 6122, 2]
 
-// Module 19247 (GuildsBarDirectMessage)
+// Module 19261 (GuildsBarDirectMessage)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9457 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9459 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 8202 */;
+import CallStore from "CallStore" /* 8203 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9286 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9288 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import createStyles from "createStyles" /* 5398 */;

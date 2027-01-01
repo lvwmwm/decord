@@ -1,8 +1,8 @@
-// Module ID: 19484
-// Function ID: 19485
+// Module ID: 19498
+// Function ID: 19499
 // Dependencies: [2]
 
-// Module 19484
+// Module 19498
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/icymi/bg-fade-3x.png.js");

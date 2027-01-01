@@ -1,10 +1,10 @@
-// Module ID: 20587
-// Function ID: 20588
+// Module ID: 20593
+// Function ID: 20594
 // Name: UserVideoFailed
-// Dependencies: [17, 1071, 21, 5398, 575, 5812, 5926, 1114, 5940, 14858, 5624, 5753, 2]
+// Dependencies: [17, 1071, 21, 5398, 575, 5812, 5926, 1114, 5940, 14871, 5624, 5753, 2]
 // Exports: default
 
-// Module 20587 (UserVideoFailed)
+// Module 20593 (UserVideoFailed)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,7 +13,7 @@ import BaseConnectionEvent from "BaseConnectionEvent" /* 5624 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5753 */;
 import AVError from "AVError" /* 5812 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import VideoStreamReadyActionCreators from "VideoStreamReadyActionCreators" /* 14858 */;
+import VideoStreamReadyActionCreators from "VideoStreamReadyActionCreators" /* 14871 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

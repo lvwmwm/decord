@@ -1,25 +1,25 @@
-// Module ID: 20163
-// Function ID: 20164
+// Module ID: 20169
+// Function ID: 20170
 // Name: AddFriendsScreen
-// Dependencies: [32, 5, 19, 17, 10017, 5340, 1392, 14321, 1071, 14299, 21, 5398, 575, 14297, 8162, 6116, 1114, 10924, 14301, 1383, 7835, 7862, 7586, 20164, 5935, 1259, 5978, 563, 12, 5599, 18888, 7841, 10818, 10949, 6868, 10815, 7023, 6120, 6981, 20165, 20166, 20168, 20169, 2]
+// Dependencies: [32, 5, 19, 17, 10019, 5340, 1392, 14334, 1071, 14312, 21, 5398, 575, 14310, 8163, 6116, 1114, 10926, 14314, 1383, 7835, 7862, 7586, 20170, 5935, 1259, 5978, 563, 12, 5599, 18902, 7841, 10820, 10951, 6868, 10817, 7023, 6120, 6981, 20171, 20172, 20174, 20175, 2]
 // Exports: default
 
-// Module 20163 (AddFriendsScreen)
+// Module 20169 (AddFriendsScreen)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8162 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 14297 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 14299 */;
-import FriendsScreenConstants from "FriendsScreenConstants" /* 14321 */;
-import IncomingRequestRow from "IncomingRequestRow" /* 20166 */;
-import ContactSuggestionRow2 from "ContactSuggestionRow" /* 20168 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8163 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 14310 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 14312 */;
+import FriendsScreenConstants from "FriendsScreenConstants" /* 14334 */;
+import IncomingRequestRow from "IncomingRequestRow" /* 20172 */;
+import ContactSuggestionRow2 from "ContactSuggestionRow" /* 20174 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 10017 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 10019 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
@@ -134,12 +134,12 @@ let props = function _handleShare() {
   return obj(...arguments);
 };
 function areHydratedGameFriendRequestRowStatesEqual(arr, arg1) {
-  const f123543 = (user, index) => user.user === closure_0[index].user && user.applicationId === closure_0[index].applicationId;
+  const f123640 = (user, index) => user.user === closure_0[index].user && user.applicationId === closure_0[index].applicationId;
   let closure_0 = arg1;
   let tmp = arr === arg1;
   if (!tmp) {
-    tmp = arr.length === arg1.length && arr.every(f123543);
-    const tmp2 = arr.length === arg1.length && arr.every(f123543);
+    tmp = arr.length === arg1.length && arr.every(f123640);
+    const tmp2 = arr.length === arg1.length && arr.every(f123640);
   }
   return tmp;
 }

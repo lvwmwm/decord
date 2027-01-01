@@ -1,11 +1,11 @@
-// Module ID: 21352
-// Function ID: 21353
+// Module ID: 21358
+// Function ID: 21359
 // Name: useCreatorMonetizationIneligibleReasons
-// Dependencies: [21301, 2]
+// Dependencies: [21307, 2]
 // Exports: useCreatorMonetizationIneligibleReasons
 
-// Module 21352 (useCreatorMonetizationIneligibleReasons)
-import useCreatorMonetizationEligibilityItemsDefault from "useCreatorMonetizationEligibilityItems" /* 21301 */;
+// Module 21358 (useCreatorMonetizationIneligibleReasons)
+import useCreatorMonetizationEligibilityItemsDefault from "useCreatorMonetizationEligibilityItems" /* 21307 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/creator_monetization_eligibility/guild_settings/useCreatorMonetizationIneligibleReasons.tsx");

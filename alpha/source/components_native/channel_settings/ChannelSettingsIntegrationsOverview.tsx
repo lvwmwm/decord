@@ -1,19 +1,19 @@
-// Module ID: 20250
-// Function ID: 20251
+// Module ID: 20256
+// Function ID: 20257
 // Name: ChannelSettingsIntegrationsOverview
-// Dependencies: [19, 5253, 5250, 1071, 21, 1509, 7841, 7114, 1114, 7023, 9411, 5398, 575, 504, 8420, 5925, 20131, 20251, 2]
+// Dependencies: [19, 5253, 5250, 1071, 21, 1509, 7841, 7114, 1114, 7023, 9413, 5398, 575, 504, 8421, 5925, 20137, 20257, 2]
 // Exports: default
 
-// Module 20250 (ChannelSettingsIntegrationsOverview)
+// Module 20256 (ChannelSettingsIntegrationsOverview)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
 import useNavigation from "useNavigation" /* 1509 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
-import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9411 */;
-import WebhookIcon from "WebhookIcon" /* 20131 */;
-import ChannelsFollowedIcon from "ChannelsFollowedIcon" /* 20251 */;
+import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9413 */;
+import WebhookIcon from "WebhookIcon" /* 20137 */;
+import ChannelsFollowedIcon from "ChannelsFollowedIcon" /* 20257 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import Fragment from "Fragment" /* 21 */;
@@ -91,7 +91,7 @@ export default function ConnectedChannelSettingsIntegrationsOverview(arg0) {
   let tmp6Result = null;
   if (null != stateFromStores) {
     const obj3 = { style: tmp4.screenContainer, children: closure_7(Stack, obj4) };
-    const Form = tmp(8420).Form;
+    const Form = tmp(8421).Form;
     obj4 = { style: obj5, spacing: nativeDefault.space.PX_24, children: items2 };
     obj5 = { paddingHorizontal: nativeDefault.space.PX_12 };
     Stack = tmp(5925).Stack;

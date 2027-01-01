@@ -1,10 +1,10 @@
-// Module ID: 14982
-// Function ID: 14983
+// Module ID: 14995
+// Function ID: 14996
 // Name: StageMusicManager
-// Dependencies: [5250, 2140, 5302, 5591, 6246, 5254, 14980, 11602, 504, 6256, 6250, 7786, 2]
+// Dependencies: [5250, 2140, 5302, 5591, 6246, 5254, 14993, 11613, 504, 6256, 6250, 7786, 2]
 // Exports: shouldShowStageMusicMuteButton, useShowStageMusicMuteButton
 
-// Module 14982 (StageMusicManager)
+// Module 14995 (StageMusicManager)
 import StageChannelParticipants from "StageChannelParticipants" /* 6250 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
@@ -12,8 +12,8 @@ import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6246 */;
 import StageInstanceStore from "StageInstanceStore" /* 5254 */;
-import StageMusicStore from "StageMusicStore" /* 14980 */;
-import SoundUtils from "SoundUtils" /* 11602 */;
+import StageMusicStore from "StageMusicStore" /* 14993 */;
+import SoundUtils from "SoundUtils" /* 11613 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 

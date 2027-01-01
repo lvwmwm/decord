@@ -1,38 +1,38 @@
-// Module ID: 8607
-// Function ID: 8608
+// Module ID: 8608
+// Function ID: 8609
 // Name: createMessageContent
-// Dependencies: [17, 5399, 2174, 5422, 6284, 8594, 8608, 5331, 8609, 8611, 5332, 8455, 1194, 502, 5250, 5311, 5262, 5340, 8615, 1392, 5403, 8589, 1071, 8616, 6023, 8618, 11, 8619, 6097, 1114, 8620, 8621, 8622, 6721, 1410, 8627, 8633, 5226, 8637, 6900, 8638, 8640, 8642, 6793, 8661, 8843, 8740, 8844, 8845, 8851, 8853, 8860, 8730, 8889, 6712, 1421, 1419, 8892, 1189, 10857, 10860, 10869, 10873, 10861, 10865, 8716, 15471, 1258, 15472, 5318, 7859, 15473, 15474, 5223, 15475, 15476, 8903, 7947, 575, 15477, 8645, 15479, 15480, 8835, 15483, 15484, 15493, 15528, 15530, 15545, 8649, 8650, 15546, 15549, 15552, 15553, 8651, 8647, 2]
+// Dependencies: [17, 5399, 2174, 5422, 6284, 8595, 8609, 5331, 8610, 8612, 5332, 8456, 1194, 502, 5250, 5311, 5262, 5340, 8616, 1392, 5403, 8590, 1071, 8617, 6023, 8619, 11, 8620, 6097, 1114, 8621, 8622, 8623, 6721, 1410, 8628, 8634, 5226, 8638, 6900, 8639, 8641, 8643, 6793, 8662, 8844, 8741, 8845, 8846, 8852, 8854, 8861, 8731, 8890, 6712, 1421, 1419, 8893, 1189, 10859, 10862, 10871, 10875, 10863, 10867, 8717, 15485, 1258, 15486, 5318, 7859, 15487, 15488, 5223, 15489, 15490, 8904, 7947, 575, 15491, 8646, 15493, 15494, 8836, 15497, 14041, 15498, 15507, 15542, 15544, 15559, 8650, 8651, 15560, 15563, 15566, 15567, 8652, 8648, 2]
 
-// Module 8607 (createMessageContent)
+// Module 8608 (createMessageContent)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import intl20 from "intl" /* 1114 */;
 import useChannelName from "useChannelName" /* 6023 */;
 import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6097 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8589 */;
-import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8611 */;
-import GuildTagConstants from "GuildTagConstants" /* 8616 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8618 */;
-import MessageCountUtils from "MessageCountUtils" /* 8619 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8620 */;
-import transformMessageComponentsDefault from "transformMessageComponents" /* 8860 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8590 */;
+import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8612 */;
+import GuildTagConstants from "GuildTagConstants" /* 8617 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8619 */;
+import MessageCountUtils from "MessageCountUtils" /* 8620 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8621 */;
+import transformMessageComponentsDefault from "transformMessageComponents" /* 8861 */;
 import AccessibilityStore_mod from "AccessibilityStore" /* 5399 */;
 import ApplicationStore_mod from "ApplicationStore" /* 2174 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5422 */;
 import EmojiStore from "EmojiStore" /* 6284 */;
-import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8594 */;
-import InteractionStore from "InteractionStore" /* 8608 */;
+import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8595 */;
+import InteractionStore from "InteractionStore" /* 8609 */;
 import LurkingStore from "LurkingStore" /* 5331 */;
-import MediaPostSharePromptStore from "MediaPostSharePromptStore" /* 8609 */;
+import MediaPostSharePromptStore from "MediaPostSharePromptStore" /* 8610 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8455 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8456 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
-import UploadStore from "UploadStore" /* 8615 */;
+import UploadStore from "UploadStore" /* 8616 */;
 import UserStore from "UserStore" /* 1392 */;
 import MessageConstants from "MessageConstants" /* 5403 */;
 import Constants from "Constants" /* 1071 */;
@@ -90,7 +90,7 @@ function createThreadEmbed(message, roleStyle, isInlineReplyPreview, channel1, o
                 archived = threadMetadata.archived;
               }
               if (archived) {
-                const obj3 = { title: channelName, messageCountLabel: result, messageCountAccessibilityLabel: result1, messagePreviewString: intl4.string(intl20.t.ZTo4HS), archived: true, archivedIconUrl: tmp13Result2.getAssetUriForEmbed(tmp18(8621)), backgroundColor };
+                const obj3 = { title: channelName, messageCountLabel: result, messageCountAccessibilityLabel: result1, messagePreviewString: intl4.string(intl20.t.ZTo4HS), archived: true, archivedIconUrl: tmp13Result2.getAssetUriForEmbed(tmp18(8622)), backgroundColor };
                 intl4 = tmp13(1114).intl;
                 obj4 = obj3;
                 tmp13Result2 = renderer_EmbedUtils;
@@ -210,10 +210,10 @@ function createMessageContent(message) {
   let tagType;
   let tagVerified;
   let timestampHourCycle;
-  let tmp14Result78;
-  let tmp14Result82;
-  let tmp14Result83;
+  let tmp14Result80;
   let tmp14Result84;
+  let tmp14Result85;
+  let tmp14Result86;
   let tmp170;
   let tmp171;
   let unlinkedGamePlayerPlaceholders;
@@ -296,15 +296,15 @@ function createMessageContent(message) {
     return obj3;
   } else if (null != unlinkedGamePlayerPlaceholders) {
     const obj7 = { message, theme: forcedTheme, reactions: [], roleStyle };
-    const tmp14Result67 = tmp14(tmp5[42]);
-    return tmp14Result67.createUnlinkedGamePlayersSystemMessage(obj7, unlinkedGamePlayerPlaceholders);
+    const tmp14Result69 = tmp14(tmp5[42]);
+    return tmp14Result69.createUnlinkedGamePlayersSystemMessage(obj7, unlinkedGamePlayerPlaceholders);
   } else if (gifAutoPlay(tmp5[43])(message)) {
     let systemMessageContent;
     if (message.type === constants.THREAD_CREATED) {
       const obj8 = { threadEmbed: createThreadEmbed(message, roleStyle, isInlineReplyPreview, channel1, options, forcedTheme) };
       const obj9 = { message, theme: forcedTheme, reactions: items, roleStyle };
-      const tmp14Result68 = tmp14(tmp5[44]);
-      const merged2 = Object.assign(tmp14Result68.createSystemMessageContent(obj9));
+      const tmp14Result70 = tmp14(tmp5[44]);
+      const merged2 = Object.assign(tmp14Result70.createSystemMessageContent(obj9));
       systemMessageContent = obj8;
     } else {
       const obj10 = { message, theme: forcedTheme, reactions: items, roleStyle, isForumPost: isForumPostResult };
@@ -335,7 +335,7 @@ function createMessageContent(message) {
       let applicationIconSource;
       if ("" !== message2.content) {
         const parseMessageMarkup = tmp14(tmp5[46]).parseMessageMarkup;
-        const tmp14Result71 = tmp14(tmp5[46]);
+        const tmp14Result73 = tmp14(tmp5[46]);
         if (!forceHideSimpleEmbedContent) {
           forceHideSimpleEmbedContent = tmp8 && (true === canShowImages && inlineEmbedMedia);
         }
@@ -352,10 +352,10 @@ function createMessageContent(message) {
       if (tmp36) {
         stringResult = tmp4(tmp5[47])(content);
       }
-      const tmp14Result72 = tmp14(tmp5[48]);
-      enabledHarmTypesForMessage = tmp14Result72.getEnabledHarmTypesForMessage(message);
-      const tmp14Result73 = tmp14(tmp5[49]);
-      result1 = tmp14Result73.shouldAgeVerifyForExplicitMedia();
+      const tmp14Result74 = tmp14(tmp5[48]);
+      enabledHarmTypesForMessage = tmp14Result74.getEnabledHarmTypesForMessage(message);
+      const tmp14Result75 = tmp14(tmp5[49]);
+      result1 = tmp14Result75.shouldAgeVerifyForExplicitMedia();
       const ViewImageDescriptions = tmp14(tmp5[37]).ViewImageDescriptions;
       setting = ViewImageDescriptions.getSetting();
       if (tmp8) {
@@ -420,12 +420,12 @@ function createMessageContent(message) {
         const errorMessage = message4.errorMessage;
         const push = items2.push;
         const obj15 = { errorMessage, colors: tmp6 };
-        const tmp14Result74 = tmp14(tmp5[53]);
-        push(tmp14Result74.createAutomodBlockedMessageEmbed(obj15));
+        const tmp14Result76 = tmp14(tmp5[53]);
+        push(tmp14Result76.createAutomodBlockedMessageEmbed(obj15));
         tmp54 = items2;
       }
-      const tmp14Result75 = tmp14(tmp5[54]);
-      const userAuthor = tmp14Result75.getUserAuthor(message.author, channel);
+      const tmp14Result77 = tmp14(tmp5[54]);
+      const userAuthor = tmp14Result77.getUserAuthor(message.author, channel);
       ({ guildMemberAvatar, guildMemberAvatarDecoration, iconRoleId } = userAuthor);
       const ensureAvatarSource = tmp14(tmp5[55]).ensureAvatarSource;
       tmp14(tmp5[55]);
@@ -452,9 +452,9 @@ function createMessageContent(message) {
             if (null == guildMemberAvatarDecoration) {
               guildMemberAvatarDecoration = author.avatarDecoration;
             }
-            const obj17 = { avatarDecoration: guildMemberAvatarDecoration, size: tmp14Result78.getDecorationSizeForAvatarSize(tmp14(tmp5[58]).AvatarSizes.NORMAL) };
+            const obj17 = { avatarDecoration: guildMemberAvatarDecoration, size: tmp14Result80.getDecorationSizeForAvatarSize(tmp14(tmp5[58]).AvatarSizes.NORMAL) };
             let member = null;
-            tmp14Result78 = tmp14(tmp5[57]);
+            tmp14Result80 = tmp14(tmp5[57]);
             const avatarDecorationURL = getAvatarDecorationURL(obj17);
             if (null != guildId1) {
               member = GuildMemberStore.getMember(guildId1, author.id);
@@ -466,8 +466,8 @@ function createMessageContent(message) {
             let tmp67 = null;
             if (null != guild) {
               tmp67 = null;
-              const tmp14Result79 = tmp14(tmp5[59]);
-              if (tmp14Result79.isGuildSpaceVisibleToMembers(guild)) {
+              const tmp14Result81 = tmp14(tmp5[59]);
+              if (tmp14Result81.isGuildSpaceVisibleToMembers(guild)) {
                 let prop;
                 if (member != null) {
                   prop = member.gamingLeaderboardData;
@@ -475,8 +475,8 @@ function createMessageContent(message) {
                 tmp67 = prop;
               }
             }
-            const tmp14Result80 = tmp14(tmp5[60]);
-            const activeLeaderboardWinnerData = tmp14Result80.getActiveLeaderboardWinnerData(tmp67);
+            const tmp14Result82 = tmp14(tmp5[60]);
+            const activeLeaderboardWinnerData = tmp14Result82.getActiveLeaderboardWinnerData(tmp67);
             let tmp71;
             if (null != activeLeaderboardWinnerData) {
               if (null != activeLeaderboardWinnerData.winningStreak) {
@@ -487,8 +487,8 @@ function createMessageContent(message) {
                 }
               }
             }
-            const tmp14Result81 = tmp14(tmp5[60]);
-            const activeLeaderboardLeaderData = tmp14Result81.getActiveLeaderboardLeaderData(tmp67);
+            const tmp14Result83 = tmp14(tmp5[60]);
+            const activeLeaderboardLeaderData = tmp14Result83.getActiveLeaderboardLeaderData(tmp67);
             if (null != tmp71) {
               let tmp4Result10;
               let num2 = tmp71.winningStreak;
@@ -500,33 +500,33 @@ function createMessageContent(message) {
               } else {
                 tmp4Result10 = tmp4(tmp5[62]);
               }
-              const obj18 = { source: tmp4Result10, name: LEADERBOARD_WINNER_ROLE_NAME_PREFIX + tmp14Result82.encodeWinnerData(tmp71), size: 18, alt: tmp14Result83.getLeaderboardWinnerBadgeText(tmp71) };
+              const obj18 = { source: tmp4Result10, name: LEADERBOARD_WINNER_ROLE_NAME_PREFIX + tmp14Result84.encodeWinnerData(tmp71), size: 18, alt: tmp14Result85.getLeaderboardWinnerBadgeText(tmp71) };
               LEADERBOARD_WINNER_ROLE_NAME_PREFIX = tmp14(tmp5[63]).LEADERBOARD_WINNER_ROLE_NAME_PREFIX;
-              tmp14Result82 = tmp14(tmp5[63]);
+              tmp14Result84 = tmp14(tmp5[63]);
               roleIcon = obj18;
-              tmp14Result83 = tmp14(tmp5[63]);
+              tmp14Result85 = tmp14(tmp5[63]);
             } else if (null != activeLeaderboardLeaderData) {
-              const obj19 = { source: gifAutoPlay(tmp5[64]), name: LEADERBOARD_LEADER_ROLE_NAME_PREFIX + num, size: 18, alt: tmp14Result84.getLeaderboardLeaderBadgeText(activeLeaderboardLeaderData) };
+              const obj19 = { source: gifAutoPlay(tmp5[64]), name: LEADERBOARD_LEADER_ROLE_NAME_PREFIX + num, size: 18, alt: tmp14Result86.getLeaderboardLeaderBadgeText(activeLeaderboardLeaderData) };
               num = activeLeaderboardLeaderData.currentLeaderStat;
               LEADERBOARD_LEADER_ROLE_NAME_PREFIX = tmp14(tmp5[63]).LEADERBOARD_LEADER_ROLE_NAME_PREFIX;
               if (num == null) {
                 num = 0;
               }
               roleIcon = obj19;
-              tmp14Result84 = tmp14(tmp5[63]);
+              tmp14Result86 = tmp14(tmp5[63]);
             } else if (null != iconRoleId) {
               if (null != guildId1) {
                 const obj20 = { guildId: guildId1, roleId: iconRoleId, size: 18 };
-                const tmp14Result85 = tmp14(tmp5[65]);
-                roleIcon = tmp14Result85.getRoleIcon(obj20);
+                const tmp14Result87 = tmp14(tmp5[65]);
+                roleIcon = tmp14Result87.getRoleIcon(obj20);
               }
             }
             if (message.hasFlag(constants3.SOURCE_MESSAGE_DELETED)) {
               const intl = tmp14(tmp5[29]).intl;
               stringResult = intl.string(tmp14(tmp5[29]).t.JOtgSw);
             }
-            const tmp14Result86 = tmp14(tmp5[54]);
-            const messageAuthor = tmp14Result86.getMessageAuthor(message);
+            const tmp14Result88 = tmp14(tmp5[54]);
+            const messageAuthor = tmp14Result88.getMessageAuthor(message);
             ({ nick, colorString, colorStrings } = messageAuthor);
             if (message.type === constants.INTERACTION_PREMIUM_UPSELL) {
               const intl2 = tmp14(tmp5[29]).intl;
@@ -539,8 +539,8 @@ function createMessageContent(message) {
                 const state = messageByReference1.state;
                 if (ReferencedMessageState.LOADED === state) {
                   const message3 = messageByReference1.message;
-                  const tmp14Result87 = tmp14(tmp5[40]);
-                  const result2 = tmp14Result87.maybeCreateSingleForwardForMessage(message3);
+                  const tmp14Result89 = tmp14(tmp5[40]);
+                  const result2 = tmp14Result89.maybeCreateSingleForwardForMessage(message3);
                   const obj39 = RelationshipStore;
                   if (RelationshipStore.isBlockedForMessage(message3)) {
                     const obj22 = { state: ReferencedMessageRowState.SYSTEM, content: intl12.string(tmp14(tmp5[29]).t.XAkOo2) };
@@ -564,8 +564,8 @@ function createMessageContent(message) {
                       let stringResult1;
                       if ("username" in tmp89) {
                         let colorString3;
-                        const tmp14Result88 = tmp14(tmp5[54]);
-                        const messageAuthor1 = tmp14Result88.getMessageAuthor(message3);
+                        const tmp14Result90 = tmp14(tmp5[54]);
+                        const messageAuthor1 = tmp14Result90.getMessageAuthor(message3);
                         ({ nick: nick2, colorString: colorString2 } = messageAuthor1);
                         if (nick2 == null) {
                           nick2 = message3.author.username;
@@ -598,8 +598,8 @@ function createMessageContent(message) {
                       }
                       const content2 = tmp89.content;
                       if ("stickers" in message5) {
-                        const tmp14Result89 = tmp14(tmp5[33]);
-                        messageStickers = tmp14Result89.getMessageStickers(message5);
+                        const tmp14Result91 = tmp14(tmp5[33]);
+                        messageStickers = tmp14Result91.getMessageStickers(message5);
                       } else {
                         messageStickers = [];
                       }
@@ -615,16 +615,16 @@ function createMessageContent(message) {
                             }
                           }
                         }
-                        const tmp14Result90 = tmp14(tmp5[34]);
-                        if (tmp14Result90.hasFlag(message5.flags, constants3.IS_VOICE_MESSAGE)) {
+                        const tmp14Result92 = tmp14(tmp5[34]);
+                        if (tmp14Result92.hasFlag(message5.flags, constants3.IS_VOICE_MESSAGE)) {
                           const intl7 = tmp14(tmp5[29]).intl;
                           stringResult1 = intl7.string(tmp14(tmp5[29]).t["6bhHrc"]);
                         } else if (message5.type === constants.POLL_RESULT) {
-                          const tmp14Result91 = tmp14(tmp5[35]);
-                          stringResult1 = tmp14Result91.getPollResultsReplyPreviewMobile(message5);
+                          const tmp14Result93 = tmp14(tmp5[35]);
+                          stringResult1 = tmp14Result93.getPollResultsReplyPreviewMobile(message5);
                         } else {
-                          const tmp14Result92 = tmp14(tmp5[34]);
-                          if (tmp14Result92.hasFlag(message5.flags, constants3.IS_COMPONENTS_V2)) {
+                          const tmp14Result94 = tmp14(tmp5[34]);
+                          if (tmp14Result94.hasFlag(message5.flags, constants3.IS_COMPONENTS_V2)) {
                             const intl6 = tmp14(tmp5[29]).intl;
                             stringResult1 = intl6.string(tmp14(tmp5[29]).t.Xxm5i3);
                           } else {
@@ -632,8 +632,8 @@ function createMessageContent(message) {
                             if (message5.type === constants.GUILD_SPACE_MESSAGE) {
                               if ("guildSpaceData" in message5) {
                                 if (null != channel) {
-                                  const tmp14Result93 = tmp14(tmp5[36]);
-                                  stringResult1 = tmp14Result93.stringifyGuildSpaceSystemMessage(message5, channel);
+                                  const tmp14Result95 = tmp14(tmp5[36]);
+                                  stringResult1 = tmp14Result95.stringifyGuildSpaceSystemMessage(message5, channel);
                                 }
                               }
                             }
@@ -667,20 +667,20 @@ function createMessageContent(message) {
                   intl3 = tmp14(tmp5[29]).intl;
                   tmp77 = obj29;
                 } else {
-                  const tmp14Result94 = tmp14(tmp5[67]);
-                  tmp14Result94.assertNever(messageByReference1);
+                  const tmp14Result96 = tmp14(tmp5[67]);
+                  tmp14Result96.assertNever(messageByReference1);
                 }
               }
             }
             if (renderThreadEmbeds) {
               tmp101 = createThreadEmbed(message, roleStyle, isInlineReplyPreview, channel1, options, forcedTheme);
             }
-            const tmp14Result95 = tmp14(tmp5[68]);
-            const interactionStatus = tmp14Result95.createInteractionStatus(message, interaction);
+            const tmp14Result97 = tmp14(tmp5[68]);
+            const interactionStatus = tmp14Result97.createInteractionStatus(message, interaction);
             const useReducedMotion = AccessibilityStore.useReducedMotion;
             let parent_id;
-            const tmp14Result96 = tmp14(tmp5[69]);
-            const result3 = tmp14Result96.isMemberCommunicationDisabled(member);
+            const tmp14Result98 = tmp14(tmp5[69]);
+            const result3 = tmp14Result98.isMemberCommunicationDisabled(member);
             const alwaysShowLinkDecorations = AccessibilityStore.alwaysShowLinkDecorations;
             if (channel != null) {
               parent_id = channel.parent_id;
@@ -697,8 +697,8 @@ function createMessageContent(message) {
               }
             }
             const obj30 = { guildMember: member, channel: channel2, onlyChannelConnectionRoles: true };
-            const tmp14Result97 = tmp14(tmp5[70]);
-            const visibleConnectionsRole = tmp14Result97.getVisibleConnectionsRole(obj30);
+            const tmp14Result99 = tmp14(tmp5[70]);
+            const visibleConnectionsRole = tmp14Result99.getVisibleConnectionsRole(obj30);
             let tmp116 = tmp47;
             if (null != uploaderFileForMessageId) {
               tmp116 = 0 === message.attachments.length;
@@ -755,29 +755,29 @@ function createMessageContent(message) {
                   const tmp126 = null != stringResult && "" !== stringResult;
                 }
                 if (!tmp124) {
-                  const tmp14Result98 = tmp14(tmp5[35]);
-                  stringResult5 = tmp14Result98.getPollReplyPreview(message);
+                  const tmp14Result100 = tmp14(tmp5[35]);
+                  stringResult5 = tmp14Result100.getPollReplyPreview(message);
                 }
                 if (renderPolls) {
                   const obj33 = { theme: forcedTheme, animateEmoji };
                   tmp127 = gifAutoPlay(tmp5[74])(message, obj33);
                 }
                 if (renderSharedClientTheme) {
-                  const tmp14Result99 = tmp14(tmp5[75]);
-                  result4 = tmp14Result99.formatSharedClientThemeData(message, ensureAvatarSourceResult, nick);
+                  const tmp14Result101 = tmp14(tmp5[75]);
+                  result4 = tmp14Result101.formatSharedClientThemeData(message, ensureAvatarSourceResult, nick);
                 }
                 const shouldDisplayGuildTag = tmp14(tmp5[76]).shouldDisplayGuildTag;
                 const id2 = author.id;
                 tmp14(tmp5[76]);
                 const tmp130 = guildId1;
                 if (shouldDisplayGuildTag(id2, tmp130)) {
-                  const tmp14Result101 = tmp14(tmp5[76]);
-                  const userPrimaryGuild = tmp14Result101.getUserPrimaryGuild(author.primaryGuild);
+                  const tmp14Result103 = tmp14(tmp5[76]);
+                  const userPrimaryGuild = tmp14Result103.getUserPrimaryGuild(author.primaryGuild);
                   let guildTagBadgeUrl;
                   ({ guildId, tag } = userPrimaryGuild);
                   if (null != userPrimaryGuild.guildId) {
-                    const tmp14Result102 = tmp14(tmp5[76]);
-                    guildTagBadgeUrl = tmp14Result102.getGuildTagBadgeUrl(userPrimaryGuild.guildId, userPrimaryGuild.badge, GuildTagBadgeSize.SIZE_12);
+                    const tmp14Result104 = tmp14(tmp5[76]);
+                    guildTagBadgeUrl = tmp14Result104.getGuildTagBadgeUrl(userPrimaryGuild.guildId, userPrimaryGuild.badge, GuildTagBadgeSize.SIZE_12);
                   }
                   tmp131 = guildTagBadgeUrl;
                   tmp132 = tag;
@@ -823,8 +823,8 @@ function createMessageContent(message) {
                 const application2 = getApplication(str10);
                 let hasFlagResult1 = null != application2;
                 if (hasFlagResult1) {
-                  const tmp14Result104 = tmp14(tmp5[34]);
-                  hasFlagResult1 = tmp14Result104.hasFlag(message.flags, tmp75.SENT_BY_SOCIAL_LAYER_INTEGRATION);
+                  const tmp14Result106 = tmp14(tmp5[34]);
+                  hasFlagResult1 = tmp14Result106.hasFlag(message.flags, tmp75.SENT_BY_SOCIAL_LAYER_INTEGRATION);
                 }
                 if (hasFlagResult1) {
                   id3 = application2.id;
@@ -837,21 +837,21 @@ function createMessageContent(message) {
                 if (hasFlagResult2) {
                   const guild1 = GuildStore.getGuild(guildId1);
                   if (null != guild1) {
-                    const tmp14Result105 = tmp14(tmp5[77]);
-                    if (tmp14Result105.isGuildOfficialMessagesEnabled(guild1, "createMessageContent")) {
+                    const tmp14Result107 = tmp14(tmp5[77]);
+                    if (tmp14Result107.isGuildOfficialMessagesEnabled(guild1, "createMessageContent")) {
                       let officialMessageColor = guild1.officialMessageColor;
                       if (officialMessageColor == null) {
                         officialMessageColor = closure_24;
                       }
                       const officialMessageStyle = tmp111.officialMessageStyle;
-                      const tmp14Result106 = tmp14(tmp5[77]);
-                      const result5 = tmp14Result106.showGuildOfficialMessageGradient(officialMessageStyle);
+                      const tmp14Result108 = tmp14(tmp5[77]);
+                      const result5 = tmp14Result108.showGuildOfficialMessageGradient(officialMessageStyle);
                       let tmp156;
                       if (result5) {
                         tmp156 = officialMessageColor | closure_26;
                       }
-                      const tmp14Result107 = tmp14(tmp5[77]);
-                      if (tmp14Result107.showGuildOfficialMessageTextColor(officialMessageStyle)) {
+                      const tmp14Result109 = tmp14(tmp5[77]);
+                      if (tmp14Result109.showGuildOfficialMessageTextColor(officialMessageStyle)) {
                         const internal = tmp4(tmp5[78]).internal;
                         const semanticColor = internal.resolveSemanticColor(forcedTheme, tmp4(tmp5[78]).colors.BACKGROUND_BASE_LOWER);
                         let num8 = 1;
@@ -860,7 +860,7 @@ function createMessageContent(message) {
                         }
                         let num9 = 0;
                         const getAccessibleGuildOfficialTextColor = tmp14(tmp5[77]).getAccessibleGuildOfficialTextColor;
-                        const tmp14Result108 = tmp14(tmp5[77]);
+                        const tmp14Result110 = tmp14(tmp5[77]);
                         if (result5) {
                           num9 = closure_25;
                         }
@@ -888,8 +888,8 @@ function createMessageContent(message) {
                 }
                 const obj35 = { id: null, channelId: null, guildId: tmp170, flags: tmp171.flags, type: message.type, nonce: null, state: null, reactions: null, referencedMessage: null, threadEmbed: null, forwardInfo: null, mentioned: null, edited: null, editedTimestamp: null, editedColor: null, textColor: null, officialMessageColor: null, linkColor: null, tagText: null, tagAccessibilityLabel: null, tagVerified: null, tagTextColor: null, tagBackgroundColor: null, tagType: null, tagIconUrl: null, opTagText: null, opTagTextColor: null, opTagBackgroundColor: null, stateAccessibilityLabel: null, constrainedWidth: null, gifAutoPlay: null, animateEmoji: null, username: null, avatarURL: null, avatarDecorationURL: null, authorId: null, usernameColor: null, roleColor: null, roleColors: null, shouldShowRoleDot: null, shouldShowRoleOnName: null, showLinkDecorations: null, forceRevealSpoilers: null, colorString: null, roleIcon: null, connectionsRoleTag: null, timestamp: null, timestampTooltip: null, timestampColor: null, timestampAccessibilityLabel: null, content: null, isEditing: null, renderContentOnly: null, surveyIndication: null, ephemeralIndication: null, interactionStatus: null, executedCommand: null, components: null, feedbackColor: null, highlightColor: null, embeds: null, giftCodes: null, codedLinks: null, activityInstanceEmbed: null, activityRichPresenceInviteEmbed: null, useAttachmentGridLayout: null, useAttachmentUploadPreview: null, attachments: null, attachmentsOpacity: null, stickers: null, communicationDisabled: null, isFirstForumPostMessage: null, postActions: null, isCurrentUserMessageAuthor: null, usingGradientTheme: null, swipeToReplyIconUrl: null, swipeToEditIconUrl: null, postPreviewEmbeds: null, obscureLearnMoreLabel: null, safetyPolicyNoticeEmbed: null, pollData: null, sharedClientTheme: null, safetySystemNotificationEmbed: null };
                 ({ id: obj73.id, channel_id: obj73.channelId } = message);
-                const tmp14Result109 = tmp14(tmp5[79]);
-                const voiceChannelBadge = tmp14Result109.createVoiceChannelBadge(message.author.id, guildId1);
+                const tmp14Result111 = tmp14(tmp5[79]);
+                const voiceChannelBadge = tmp14Result111.createVoiceChannelBadge(message.author.id, guildId1);
                 tmp171 = message2;
                 tmp170 = guildId1;
                 if (message2 == null) {
@@ -930,8 +930,8 @@ function createMessageContent(message) {
                   if (message.isEdited()) {
                     if (!renderContentOnly) {
                       if (null != message.editedTimestamp) {
-                        const tmp14Result110 = tmp14(tmp5[73]);
-                        dateFormatResult = tmp14Result110.dateFormat(message.editedTimestamp, "LLLL");
+                        const tmp14Result112 = tmp14(tmp5[73]);
+                        dateFormatResult = tmp14Result112.dateFormat(message.editedTimestamp, "LLLL");
                       }
                     }
                   }
@@ -1003,8 +1003,8 @@ function createMessageContent(message) {
                     if (hasEnhancedRoleColors) {
                       processColorStringsResult = null;
                       if (!tmp22) {
-                        const tmp14Result111 = tmp14(tmp5[80]);
-                        processColorStringsResult = tmp14Result111.processColorStrings(colorStrings);
+                        const tmp14Result113 = tmp14(tmp5[80]);
+                        processColorStringsResult = tmp14Result113.processColorStrings(colorStrings);
                       }
                     }
                     obj35.roleColors = processColorStringsResult;
@@ -1028,8 +1028,8 @@ function createMessageContent(message) {
                     obj35.roleIcon = tmp186;
                     let connectionsRoleTag;
                     if (null != visibleConnectionsRole) {
-                      const tmp14Result112 = tmp14(tmp5[81]);
-                      connectionsRoleTag = tmp14Result112.createConnectionsRoleTag(visibleConnectionsRole);
+                      const tmp14Result114 = tmp14(tmp5[81]);
+                      connectionsRoleTag = tmp14Result114.createConnectionsRoleTag(visibleConnectionsRole);
                     }
                     obj35.connectionsRoleTag = connectionsRoleTag;
                     let tmp188;
@@ -1039,8 +1039,8 @@ function createMessageContent(message) {
                     obj35.timestamp = tmp188;
                     let dateFormatResult1;
                     if (!tmp22) {
-                      const tmp14Result113 = tmp14(tmp5[73]);
-                      dateFormatResult1 = tmp14Result113.dateFormat(message.timestamp, "LLLL");
+                      const tmp14Result115 = tmp14(tmp5[73]);
+                      dateFormatResult1 = tmp14Result115.dateFormat(message.timestamp, "LLLL");
                     }
                     obj35.timestampTooltip = dateFormatResult1;
                     let timestampColor;
@@ -1058,24 +1058,35 @@ function createMessageContent(message) {
                     obj35.renderContentOnly = renderContentOnly;
                     let surveyIndication;
                     if (undefined !== pushFeedbackType) {
-                      const tmp14Result114 = tmp14(tmp5[82]);
-                      surveyIndication = tmp14Result114.createSurveyIndication(message, forcedTheme, pushFeedbackType);
+                      const tmp14Result116 = tmp14(tmp5[82]);
+                      surveyIndication = tmp14Result116.createSurveyIndication(message, forcedTheme, pushFeedbackType);
                     }
                     obj35.surveyIndication = surveyIndication;
-                    const tmp14Result115 = tmp14(tmp5[83]);
-                    obj35.ephemeralIndication = tmp14Result115.createEphemeralIndication(message);
+                    const tmp14Result117 = tmp14(tmp5[83]);
+                    obj35.ephemeralIndication = tmp14Result117.createEphemeralIndication(message);
                     obj35.interactionStatus = interactionStatus;
                     let executedCommand;
                     if (renderExecutedCommands) {
-                      const tmp14Result116 = tmp14(tmp5[84]);
-                      executedCommand = tmp14Result116.createExecutedCommand(message, channel, roleStyle, forcedTheme, tmp6.defaultUsernameColor);
+                      const tmp14Result118 = tmp14(tmp5[84]);
+                      executedCommand = tmp14Result118.createExecutedCommand(message, channel, roleStyle, forcedTheme, tmp6.defaultUsernameColor);
                     }
                     obj35.executedCommand = executedCommand;
                     let tmp199;
-                    if (message2.components.length > 0) {
+                    if (0 !== message2.components.length) {
                       if (renderComponents) {
-                        const obj36 = { message, guildId: guildId1, interaction, shouldDisableInteractiveComponents, shouldShowMedia: true === canShowImages, shouldObscureSpoiler, enabledContentHarmTypeFlags: enabledHarmTypesForMessage, shouldAgeVerify: result1, shouldShowMosaicMediaDescriptions: setting, shouldAutoPlayGifs: gifAutoPlay, colors: tmp6 };
-                        tmp199 = tmp4(tmp5[51])(obj36, message2.components);
+                        const tmp14Result119 = tmp14(tmp5[85]);
+                        if (tmp14Result119.isBotDMChannel(channel)) {
+                          let result6;
+                          if (message2 === message) {
+                            const tmp14Result120 = tmp14(tmp5[85]);
+                            result6 = tmp14Result120.stripSuggestedActionRows(message2.components);
+                          }
+                          if (0 !== result6.length) {
+                            const obj36 = { message, guildId: guildId1, interaction, shouldDisableInteractiveComponents, shouldShowMedia: true === canShowImages, shouldObscureSpoiler, enabledContentHarmTypeFlags: enabledHarmTypesForMessage, shouldAgeVerify: result1, shouldShowMosaicMediaDescriptions: setting, shouldAutoPlayGifs: gifAutoPlay, colors: tmp6 };
+                            tmp199 = tmp4(tmp5[51])(obj36, result6);
+                          }
+                        }
+                        result6 = message2.components;
                       }
                     }
                     obj35.components = tmp199;
@@ -1091,29 +1102,29 @@ function createMessageContent(message) {
                     obj35.highlightColor = num13;
                     obj35.embeds = tmp54;
                     if (renderGiftCode) {
-                      const tmp14Result117 = tmp14(tmp5[85]);
-                      giftCodeEmbed = tmp14Result117.createGiftCodeEmbed(message, forcedTheme);
+                      const tmp14Result121 = tmp14(tmp5[86]);
+                      giftCodeEmbed = tmp14Result121.createGiftCodeEmbed(message, forcedTheme);
                     } else {
                       giftCodeEmbed = [];
                     }
                     obj35.giftCodes = giftCodeEmbed;
                     if (renderCodedLinks) {
-                      const tmp14Result118 = tmp14(tmp5[86]);
-                      codedLinkEmbeds = tmp14Result118.createCodedLinkEmbeds(message, message2, channel, forcedTheme);
+                      const tmp14Result122 = tmp14(tmp5[87]);
+                      codedLinkEmbeds = tmp14Result122.createCodedLinkEmbeds(message, message2, channel, forcedTheme);
                     } else {
                       codedLinkEmbeds = [];
                     }
                     obj35.codedLinks = codedLinkEmbeds;
                     let activityInstanceEmbed;
                     if (renderActivityInstanceEmbed) {
-                      const tmp14Result119 = tmp14(tmp5[87]);
-                      activityInstanceEmbed = tmp14Result119.createActivityInstanceEmbed(message);
+                      const tmp14Result123 = tmp14(tmp5[88]);
+                      activityInstanceEmbed = tmp14Result123.createActivityInstanceEmbed(message);
                     }
                     obj35.activityInstanceEmbed = activityInstanceEmbed;
                     let activityRichPresenceInviteEmbed;
                     if (renderActivityInviteEmbed) {
-                      const tmp14Result120 = tmp14(tmp5[88]);
-                      activityRichPresenceInviteEmbed = tmp14Result120.createActivityRichPresenceInviteEmbed(message, channel, forcedTheme);
+                      const tmp14Result124 = tmp14(tmp5[89]);
+                      activityRichPresenceInviteEmbed = tmp14Result124.createActivityRichPresenceInviteEmbed(message, channel, forcedTheme);
                     }
                     obj35.activityRichPresenceInviteEmbed = activityRichPresenceInviteEmbed;
                     if (tmp11) {
@@ -1140,7 +1151,7 @@ function createMessageContent(message) {
                       items5 = [];
                     } else {
                       const obj37 = { message: message2, animateStickersSetting: AnimateStickers.getSetting(), isUserInteracting: message.id === animatingStickerMessageId };
-                      const tmp4Result13 = gifAutoPlay(tmp5[89]);
+                      const tmp4Result13 = gifAutoPlay(tmp5[90]);
                       AnimateStickers = tmp14(tmp5[37]).AnimateStickers;
                       items5 = tmp4Result13(obj37);
                     }
@@ -1182,12 +1193,12 @@ function createMessageContent(message) {
                                 usableCustomEmojiById = enabledHarmTypesForMessage.getUsableCustomEmojiById(defaultReactionEmoji.emojiId);
                               }
                               const obj38 = { defaultReactionEmoji, customGuildEmoji: usableCustomEmojiById };
-                              const tmp14Result121 = tmp14(tmp5[32]);
-                              defaultReaction = tmp14Result121.createDefaultReaction(obj38);
+                              const tmp14Result125 = tmp14(tmp5[32]);
+                              defaultReaction = tmp14Result125.createDefaultReaction(obj38);
                             }
                             const obj40 = { isFollowing: hasJoinedResult, hasReactions: 0 !== message.reactions.length, defaultReaction, showMediaPostSharePrompt: MediaPostSharePromptStore.shouldDisplayPrompt(channel.id) };
-                            const tmp14Result122 = tmp14(tmp5[32]);
-                            forumPostActions = tmp14Result122.createForumPostActions(obj40);
+                            const tmp14Result126 = tmp14(tmp5[32]);
+                            forumPostActions = tmp14Result126.createForumPostActions(obj40);
                           }
                         }
                         tmp211 = forumPostActions;
@@ -1196,27 +1207,27 @@ function createMessageContent(message) {
                     obj35.postActions = tmp211;
                     obj35.isCurrentUserMessageAuthor = message.author.id === id1;
                     obj35.usingGradientTheme = null != guildId1.gradientPreset;
-                    const tmp14Result123 = tmp14(tmp5[30]);
-                    obj35.swipeToReplyIconUrl = tmp14Result123.getAssetUriForEmbed(gifAutoPlay(tmp5[90]));
-                    const tmp14Result124 = tmp14(tmp5[30]);
-                    obj35.swipeToEditIconUrl = tmp14Result124.getAssetUriForEmbed(gifAutoPlay(tmp5[91]));
+                    const tmp14Result127 = tmp14(tmp5[30]);
+                    obj35.swipeToReplyIconUrl = tmp14Result127.getAssetUriForEmbed(gifAutoPlay(tmp5[91]));
+                    const tmp14Result128 = tmp14(tmp5[30]);
+                    obj35.swipeToEditIconUrl = tmp14Result128.getAssetUriForEmbed(gifAutoPlay(tmp5[92]));
                     if (tmp8) {
-                      const tmp14Result125 = tmp14(tmp5[92]);
-                      postPreviewEmbeds = tmp14Result125.createPostPreviewEmbeds(message, roleStyle, useReducedMotion);
+                      const tmp14Result129 = tmp14(tmp5[93]);
+                      postPreviewEmbeds = tmp14Result129.createPostPreviewEmbeds(message, roleStyle, useReducedMotion);
                     } else {
                       postPreviewEmbeds = [];
                     }
                     obj35.postPreviewEmbeds = postPreviewEmbeds;
                     const intl19 = tmp14(tmp5[29]).intl;
                     obj35.obscureLearnMoreLabel = intl19.string(tmp14(tmp5[29]).t["2aXnfa"]);
-                    const tmp14Result126 = tmp14(tmp5[93]);
-                    obj35.safetyPolicyNoticeEmbed = tmp14Result126.createSafetyPolicyNoticeEmbed(message);
+                    const tmp14Result130 = tmp14(tmp5[94]);
+                    obj35.safetyPolicyNoticeEmbed = tmp14Result130.createSafetyPolicyNoticeEmbed(message);
                     obj35.pollData = tmp127;
                     obj35.sharedClientTheme = result4;
-                    const tmp14Result127 = tmp14(tmp5[94]);
-                    obj35.safetySystemNotificationEmbed = tmp14Result127.createSafetySystemNotificationEmbed(message);
-                    const tmp14Result128 = tmp14(tmp5[95]);
-                    const merged4 = Object.assign(tmp14Result128.createCtaButtons(message.id, message.channel_id, tmp6));
+                    const tmp14Result131 = tmp14(tmp5[95]);
+                    obj35.safetySystemNotificationEmbed = tmp14Result131.createSafetySystemNotificationEmbed(message);
+                    const tmp14Result132 = tmp14(tmp5[96]);
+                    const merged4 = Object.assign(tmp14Result132.createCtaButtons(message.id, message.channel_id, tmp6));
                     let embedBackgroundColor;
                     if (hasFlagResult) {
                       embedBackgroundColor = tmp6.embedBackgroundColor;
@@ -1224,8 +1235,8 @@ function createMessageContent(message) {
                     obj35.audioAttachmentBackgroundColor = embedBackgroundColor;
                     let messageAccessibilityActions;
                     if (!disableAccessibilityActions) {
-                      const tmp14Result129 = tmp14(tmp5[96]);
-                      messageAccessibilityActions = tmp14Result129.createMessageAccessibilityActions(message, channel);
+                      const tmp14Result133 = tmp14(tmp5[97]);
+                      messageAccessibilityActions = tmp14Result133.createMessageAccessibilityActions(message, channel);
                     }
                     obj35.accessibilityActions = messageAccessibilityActions;
                     obj35.clanTagGuildId = tmp133;
@@ -1240,8 +1251,8 @@ function createMessageContent(message) {
                       type = channel.type;
                     }
                     obj35.isAnnouncementChannel = type === constants4.GUILD_ANNOUNCEMENT;
-                    const tmp14Result130 = tmp14(tmp5[97]);
-                    obj35.displayNameStyles = tmp14Result130.createDisplayNameStylesMobile(message.author, member);
+                    const tmp14Result134 = tmp14(tmp5[98]);
+                    obj35.displayNameStyles = tmp14Result134.createDisplayNameStylesMobile(message.author, member);
                     obj35.voiceChannelBadge = voiceChannelBadge;
                     return obj35;
                   }
@@ -1249,11 +1260,11 @@ function createMessageContent(message) {
                 }
                 nonce = message.nonce;
               }
-              const tmp14Result131 = tmp14(tmp5[73]);
-              stringResult4 = tmp14Result131.accessibilityLabelCalendarFormat(message.timestamp);
+              const tmp14Result135 = tmp14(tmp5[73]);
+              stringResult4 = tmp14Result135.accessibilityLabelCalendarFormat(message.timestamp);
             }
-            const tmp14Result132 = tmp14(tmp5[73]);
-            stringResult3 = tmp14Result132.calendarFormat(message.timestamp, true, timestampHourCycle);
+            const tmp14Result136 = tmp14(tmp5[73]);
+            stringResult3 = tmp14Result136.calendarFormat(message.timestamp, true, timestampHourCycle);
           }
         }
       }
@@ -1266,7 +1277,7 @@ function createMessageContent(message) {
       }
       applicationIconSource = author.getAvatarSource(undefined);
     }
-    parseMessageMarkupResult = { content: "String", hasSpoilerEmbeds: "POST_CONNECTION_OPEN", hasBailedAst: "OVERLAY_INITIALIZE" };
+    parseMessageMarkupResult = { content: "String", hasSpoilerEmbeds: true, hasBailedAst: "/assets/modules/main_tabs_v2/native/images" };
   }
 }
 const processColor = react_native.processColor;

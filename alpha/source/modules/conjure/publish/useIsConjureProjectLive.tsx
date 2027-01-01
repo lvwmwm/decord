@@ -1,12 +1,12 @@
-// Module ID: 11073
-// Function ID: 11074
+// Module ID: 11075
+// Function ID: 11076
 // Name: useIsConjureProjectLive
-// Dependencies: [8005, 11059, 504, 2]
+// Dependencies: [8006, 11061, 504, 2]
 // Exports: default, isConjureProjectLive
 
-// Module 11073 (useIsConjureProjectLive)
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11059 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
+// Module 11075 (useIsConjureProjectLive)
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11061 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/publish/useIsConjureProjectLive.tsx");
@@ -51,7 +51,7 @@ export default function useIsConjureProjectLive(id) {
       stateFromStores = null;
     }
     if (null != stateFromStores) {
-      const tmp2Result = tmp2(11059);
+      const tmp2Result = tmp2(11061);
       isConjureLiveResult = tmp2Result.isConjureLive(stateFromStores);
     } else {
       const supported_surfaces = id.supported_surfaces;

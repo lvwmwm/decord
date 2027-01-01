@@ -1,23 +1,23 @@
-// Module ID: 12147
-// Function ID: 12148
+// Module ID: 12158
+// Function ID: 12159
 // Name: MessageImpressionAnalyticsHelpers
-// Dependencies: [19, 12148, 12152, 502, 5262, 6025, 5596, 1071, 12153, 12149, 6038, 12154, 7947, 6028, 6036, 6026, 8768, 12155, 12156, 12157, 12158, 2]
+// Dependencies: [19, 12159, 12163, 502, 5262, 6025, 5596, 1071, 12164, 12160, 6038, 12165, 7947, 6028, 6036, 6026, 8769, 12166, 12167, 12168, 12169, 2]
 // Exports: handleAnnouncementMessageViewTracking, handleGameOrganizationInviteEmbedViewTracking, handleOfficialMessageViewTracking, handleRichPresenceInviteEmbedViewTracking, handleVoiceInviteEmbedViewTracking, useShouldTrackAnnouncementMessageViews, useShouldTrackOfficialMessageViews, useShouldTrackRichPresenceInviteEmbedViews, useShouldTrackVoiceInviteEmbedViews
 
-// Module 12147 (MessageImpressionAnalyticsHelpers)
+// Module 12158 (MessageImpressionAnalyticsHelpers)
 import CodedLink from "CodedLink" /* 6028 */;
 import InviteTypeUtils from "InviteTypeUtils" /* 6036 */;
 import Constants2 from "Constants" /* 6038 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12149 */;
-import MessageEmbedConstants from "MessageEmbedConstants" /* 12153 */;
-import MessageViewTrackingManager from "MessageViewTrackingManager" /* 12154 */;
-import getGameOrganizationInviteCtaStateDefault from "getGameOrganizationInviteCtaState" /* 12155 */;
-import canGoToGameOrganizationGuildDefault from "canGoToGameOrganizationGuild" /* 12156 */;
-import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 12157 */;
-import getGameOrganizationCharacterModeNameDefault from "getGameOrganizationCharacterModeName" /* 12158 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12160 */;
+import MessageEmbedConstants from "MessageEmbedConstants" /* 12164 */;
+import MessageViewTrackingManager from "MessageViewTrackingManager" /* 12165 */;
+import getGameOrganizationInviteCtaStateDefault from "getGameOrganizationInviteCtaState" /* 12166 */;
+import canGoToGameOrganizationGuildDefault from "canGoToGameOrganizationGuild" /* 12167 */;
+import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 12168 */;
+import getGameOrganizationCharacterModeNameDefault from "getGameOrganizationCharacterModeName" /* 12169 */;
 import react from "react" /* 19 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 12148 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 12152 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 12159 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 12163 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import InviteStore from "InviteStore" /* 6025 */;
@@ -292,7 +292,7 @@ export function handleVoiceInviteEmbedViewTracking(arr, shouldTrackVoiceInviteEm
                   let voiceStatesForChannelAlt = SortedVoiceStateStore.getVoiceStatesForChannelAlt(tmp11, tmp14);
                   someResult = voiceStatesForChannelAlt.some((voiceState) => voiceState.voiceState.selfStream);
                 }
-                let obj = { type: tmp7(12154).MessageViewTrackingType.VOICE_INVITE_EMBED, messageId: message.id, channelId: channel.id, guildId, inviteCode: tmp6.code, inviteGuildId: tmp14, inviteChannelId: tmp11, inviteInstanceId, hasActiveStream: tmp21 };
+                let obj = { type: tmp7(12165).MessageViewTrackingType.VOICE_INVITE_EMBED, messageId: message.id, channelId: channel.id, guildId, inviteCode: tmp6.code, inviteGuildId: tmp14, inviteChannelId: tmp11, inviteInstanceId, hasActiveStream: tmp21 };
                 tmp21 = someResult;
                 let push = items.push;
                 let tmp7Result = tmp7(6026);
@@ -339,7 +339,7 @@ export function handleGameOrganizationInviteEmbedViewTracking(visibleMessages, g
           let tmp27 = invite;
           if (null != invite) {
             if (tmp27.state !== constants.RESOLVING) {
-              let obj2 = { type: tmp3(12154).MessageViewTrackingType.GAME_ORGANIZATION_INVITE_EMBED, messageId: message.id, channelId: channel.id, guildId, inviteCode: tmp2.code };
+              let obj2 = { type: tmp3(12165).MessageViewTrackingType.GAME_ORGANIZATION_INVITE_EMBED, messageId: message.id, channelId: channel.id, guildId, inviteCode: tmp2.code };
               let tmp33 = obj2;
               if (tmp27.state !== tmp29.ERROR) {
                 let obj3 = { accepted: tmp27.accepted, isInviter: closure_2 === tmp27.inviterId, canGoToGuild: tmp15(tmp27, closure_2, null != GuildStore.getGuild(tmp27.guildId)), displayNoun: GameOrganizationApplicationConfigStore.getConfig(tmp27.application.id).displayNoun, isGameOrganizationFull: isGameOrganizationFullDefault(tmp27.organization) };
@@ -364,6 +364,6 @@ export function handleGameOrganizationInviteEmbedViewTracking(visibleMessages, g
     });
     let tmp6 = importDefault;
     let obj = MessageViewTrackingManagerDefault;
-    const result = obj.handleMessageListVisibilityChange(items, tmp(12154).MessageViewTrackingType.GAME_ORGANIZATION_INVITE_EMBED);
+    const result = obj.handleMessageListVisibilityChange(items, tmp(12165).MessageViewTrackingType.GAME_ORGANIZATION_INVITE_EMBED);
   }
 }

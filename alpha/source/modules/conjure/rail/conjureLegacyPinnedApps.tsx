@@ -1,10 +1,10 @@
-// Module ID: 7995
-// Function ID: 7996
+// Module ID: 7996
+// Function ID: 7997
 // Name: conjureLegacyPinnedApps
 // Dependencies: [32, 504, 510, 2]
 // Exports: clearLegacyPinnedProjectIds, getLegacyPinnedProjectIds, isValidFixed64Id, removeLegacyPinnedProjectIds, writeLegacyPinnedAppsByUser
 
-// Module 7995 (conjureLegacyPinnedApps)
+// Module 7996 (conjureLegacyPinnedApps)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage3 from "Storage" /* 510 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

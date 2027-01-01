@@ -1,10 +1,10 @@
-// Module ID: 9309
-// Function ID: 9310
+// Module ID: 9311
+// Function ID: 9312
 // Name: AppChannelInlineChatStore
 // Dependencies: [19, 2]
 // Exports: closeAppChannelInlineChat, isAppChannelInlineChatOpen, openAppChannelInlineChat, useAppChannelInlineChatOwner, useIsAppChannelInlineChatOpen
 
-// Module 9309 (AppChannelInlineChatStore)
+// Module 9311 (AppChannelInlineChatStore)
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

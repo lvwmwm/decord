@@ -1,17 +1,17 @@
-// Module ID: 11045
-// Function ID: 11046
+// Module ID: 11047
+// Function ID: 11048
 // Name: openConjureHomeScreen
-// Dependencies: [5979, 5256, 5544, 9925, 2027, 5835, 5791, 2]
+// Dependencies: [5979, 5256, 5544, 9927, 2027, 5835, 5791, 2]
 // Exports: openConjureHomeScreenWhenReady
 
-// Module 11045 (openConjureHomeScreen)
+// Module 11047 (openConjureHomeScreen)
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5791 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5979 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9925 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9927 */;
 import size from "module_2" /* 2 */;
 
 function openConjureHomeScreen(projectId) {
@@ -124,7 +124,7 @@ export default openConjureHomeScreen;
 export const CONJURE_HOME_LINK_WAIT_MS = 10000;
 export function openConjureHomeScreenWhenReady(projectId) {
   let closure_2;
-  const f134192 = () => {
+  const f134291 = () => {
     openConjureHomeScreen(projectId, { entryPoint: "deep_link" });
   };
   let closure_0 = projectId;
@@ -136,7 +136,7 @@ export function openConjureHomeScreenWhenReady(projectId) {
       const _clearTimeout = clearTimeout;
       clearTimeout(closure_2);
       const obj = RootNavigationRef;
-      const result = obj.runWhenRootNavigationReady(f134192);
+      const result = obj.runWhenRootNavigationReady(f134291);
     }
   }, 10000);
   let tmp = addPostConnectionCallback(() => {
@@ -149,7 +149,7 @@ export function openConjureHomeScreenWhenReady(projectId) {
       const result = obj.hasConjureGuildWithoutExposure(openConjureHomeScreen_str);
       if (result) {
         const obj2 = RootNavigationRef;
-        const result1 = obj2.runWhenRootNavigationReady(f134192);
+        const result1 = obj2.runWhenRootNavigationReady(f134291);
       }
     }
   });

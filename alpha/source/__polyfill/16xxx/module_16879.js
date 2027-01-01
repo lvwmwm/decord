@@ -1,17 +1,11 @@
 // Module ID: 16879
 // Function ID: 16880
-// Dependencies: [16880, 16894]
+// Dependencies: [16880, 16945]
 
 // Module 16879
-import _mod16880 from "module_16880" /* 16880 */;
-import _mod16894 from "module_16894" /* 16894 */;
+import _mod16945 from "module_16945" /* 16945 */;
+import module_16880 from "module_16880" /* 16880 */;
 
-
-export default (arg0) => {
-  const tmp = _mod16880(arg0, "string");
-  let text = tmp;
-  if (!_mod16894(tmp)) {
-    text = `${tmp}`;
-  }
-  return text;
-};
+const obj = { target: "Object", stat: true, arity: 2, forced: Object.assign !== _mod16945 };
+const obj2 = { assign: _mod16945 };
+module_16880(obj, obj2);

@@ -1,15 +1,15 @@
-// Module ID: 9359
-// Function ID: 9360
+// Module ID: 9361
+// Function ID: 9362
 // Name: EditGuildEventModalNavbar
-// Dependencies: [32, 19, 17, 21, 5398, 9354, 1258, 7791, 5926, 1114, 8093, 8094, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 9356, 1258, 7791, 5926, 1114, 8094, 8095, 2]
 // Exports: default
 
-// Module 9359 (EditGuildEventModalNavbar)
+// Module 9361 (EditGuildEventModalNavbar)
 import react_native from "react-native" /* 17 */;
 import intl3 from "intl" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8094 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9354 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8095 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9356 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -57,7 +57,7 @@ export default function EditGuildEventModalNavbar(screen) {
   items1[1] = hasOwnProperty(Text, obj3);
   const obj4 = { style: tmp.buttonContainer, children: hasOwnProperty(HeaderActionButton, obj5) };
   obj5 = { accessibilityLabel: intl2.string(intl3.t.cpT0Cq), onPress: onClose, source: AssetRegistryDefault, style: tmp.rightButton };
-  HeaderActionButton = tmp2(8093).HeaderActionButton;
+  HeaderActionButton = tmp2(8094).HeaderActionButton;
   intl2 = tmp2(1114).intl;
   items1[2] = hasOwnProperty(View, obj4);
   return metroRequire(SafeAreaPaddingView, obj);

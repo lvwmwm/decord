@@ -1,10 +1,10 @@
-// Module ID: 18742
-// Function ID: 18743
+// Module ID: 18756
+// Function ID: 18757
 // Name: NotifyFriendsOnCustomStatusUpdateExperiment
 // Dependencies: [1456, 2]
 // Exports: getNotifyFriendsOnCustomStatusUpdateExperiment, useNotifyFriendsOnCustomStatusUpdateExperiment
 
-// Module 18742 (NotifyFriendsOnCustomStatusUpdateExperiment)
+// Module 18756 (NotifyFriendsOnCustomStatusUpdateExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

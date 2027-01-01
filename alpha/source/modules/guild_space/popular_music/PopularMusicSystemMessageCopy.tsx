@@ -1,12 +1,12 @@
-// Module ID: 8635
-// Function ID: 8636
+// Module ID: 8636
+// Function ID: 8637
 // Name: PopularMusicSystemMessageCopy
-// Dependencies: [8634, 2805, 2]
+// Dependencies: [8635, 2805, 2]
 // Exports: getMobileMusicSystemMessage, getMusicSystemMessage
 
-// Module 8635 (PopularMusicSystemMessageCopy)
+// Module 8636 (PopularMusicSystemMessageCopy)
 import _modDef2805 from "module_2805" /* 2805 */;
-import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8634 */;
+import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8635 */;
 import size from "module_2" /* 2 */;
 
 function getMusicSystemMessageFor(trackTitle, name, BlHpAk) {

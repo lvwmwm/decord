@@ -1,14 +1,14 @@
-// Module ID: 13283
-// Function ID: 13284
+// Module ID: 13294
+// Function ID: 13295
 // Name: PhoneIcon
-// Dependencies: [19, 21, 575, 6121, 13284, 2]
+// Dependencies: [19, 21, 575, 6121, 13295, 2]
 // Exports: PhoneIcon
 
-// Module 13283 (PhoneIcon)
+// Module 13294 (PhoneIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 13284 */;
+import AssetRegistry from "AssetRegistry" /* 13295 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

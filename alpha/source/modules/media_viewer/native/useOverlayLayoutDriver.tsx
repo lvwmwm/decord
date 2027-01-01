@@ -1,10 +1,10 @@
-// Module ID: 15352
-// Function ID: 15353
+// Module ID: 15366
+// Function ID: 15367
 // Name: useOverlayLayoutDriver
-// Dependencies: [19, 1662, 9137, 5952, 1189, 2]
+// Dependencies: [19, 1662, 9138, 5952, 1189, 2]
 // Exports: useFooterLayoutAnimation, useHeaderLayoutAnimation, useOverlayLayoutDriver
 
-// Module 15352 (useOverlayLayoutDriver)
+// Module 15366 (useOverlayLayoutDriver)
 import native from "native" /* 1189 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import timing_timing from "timing/timing" /* 5952 */;
@@ -21,7 +21,7 @@ export function useOverlayLayoutDriver() {
   let sharedValue;
   let obj = sharedValue(1662);
   sharedValue = obj.useSharedValue(0);
-  let obj2 = sharedValue(9137);
+  let obj2 = sharedValue(9138);
   const mediaViewerDimensions = obj2.useMediaViewerDimensions();
   const items = [sharedValue, , ];
   ({ height: arr[1], width: arr[2] } = mediaViewerDimensions);

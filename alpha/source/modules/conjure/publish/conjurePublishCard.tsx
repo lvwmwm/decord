@@ -1,10 +1,10 @@
-// Module ID: 19722
-// Function ID: 19723
+// Module ID: 19726
+// Function ID: 19727
 // Name: conjurePublishCard
 // Dependencies: [4499, 2]
 // Exports: isConjurePublishCtaVisible, isPublishCardLive, livePublishCardMessageId, publishNoticeMessage, withLivePublishCard
 
-// Module 19722 (conjurePublishCard)
+// Module 19726 (conjurePublishCard)
 import _modDef4499 from "module_4499" /* 4499 */;
 import size from "module_2" /* 2 */;
 

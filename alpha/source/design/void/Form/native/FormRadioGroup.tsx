@@ -1,13 +1,13 @@
-// Module ID: 8435
-// Function ID: 8436
+// Module ID: 8436
+// Function ID: 8437
 // Name: FormRadioGroup
-// Dependencies: [19, 17, 21, 7113, 7112, 8429, 2]
+// Dependencies: [19, 17, 21, 7113, 7112, 8430, 2]
 // Exports: default
 
-// Module 8435 (FormRadioGroup)
+// Module 8436 (FormRadioGroup)
 import react_native from "react-native" /* 17 */;
 import RedesignCompat from "RedesignCompat" /* 7113 */;
-import FormSectionDefault from "FormSection" /* 8429 */;
+import FormSectionDefault from "FormSection" /* 8430 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

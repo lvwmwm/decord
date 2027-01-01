@@ -1,10 +1,10 @@
-// Module ID: 19039
-// Function ID: 19040
+// Module ID: 19053
+// Function ID: 19054
 // Name: FavoritesGuildSuggestedChannels
-// Dependencies: [19, 17, 19040, 1071, 5963, 21, 575, 5398, 18949, 1114, 4077, 7107, 7586, 19041, 19042, 5940, 9223, 2]
+// Dependencies: [19, 17, 19054, 1071, 5963, 21, 575, 5398, 18963, 1114, 4077, 7107, 7586, 19055, 19056, 5940, 9224, 2]
 // Exports: default, getFavoritesSuggestionsNoticeHeight
 
-// Module 19039 (FavoritesGuildSuggestedChannels)
+// Module 19053 (FavoritesGuildSuggestedChannels)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,10 +13,10 @@ import components_Button_Button from "components/Button/Button" /* 5940 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5963 */;
 import XSmallIcon from "XSmallIcon" /* 7107 */;
 import useScaledRowHeightDefault from "useScaledRowHeight" /* 7586 */;
-import SearchableDestinationListRowDefault from "SearchableDestinationListRow" /* 19041 */;
-import handleFavoritesGuildAddSuggestedChannelDefault from "handleFavoritesGuildAddSuggestedChannel" /* 19042 */;
+import SearchableDestinationListRowDefault from "SearchableDestinationListRow" /* 19055 */;
+import handleFavoritesGuildAddSuggestedChannelDefault from "handleFavoritesGuildAddSuggestedChannel" /* 19056 */;
 import react_mod from "react" /* 19 */;
-import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 19040 */;
+import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 19054 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -50,7 +50,7 @@ export default function FavoritesGuildSuggestedChannels() {
   let perform;
   let style;
   let tmp = closure_13();
-  let obj = arr(18949);
+  let obj = arr(18963);
   const categoryStyles = obj.useCategoryStyles();
   arr = closure_5();
   const tmp5 = closure_6();
@@ -70,8 +70,8 @@ export default function FavoritesGuildSuggestedChannels() {
   if (0 !== arr.length) {
     let obj2 = { style: tmp.container, children: items2 };
     let obj3 = { name: intl.string(_modDef4077.oHWnLy), withMarginTop: false, styles: categoryStyles, trailingAction: memo };
-    const renderCategoryItem = arr(18949).renderCategoryItem;
-    arr(18949);
+    const renderCategoryItem = arr(18963).renderCategoryItem;
+    arr(18963);
     intl = tmp2(1114).intl;
     items2 = [renderCategoryItem(obj3), ];
     const obj4 = {

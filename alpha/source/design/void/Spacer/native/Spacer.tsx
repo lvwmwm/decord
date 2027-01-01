@@ -1,10 +1,10 @@
-// Module ID: 16742
-// Function ID: 16743
+// Module ID: 16756
+// Function ID: 16757
 // Name: Spacer
 // Dependencies: [19, 17, 21, 12, 2]
 // Exports: default
 
-// Module 16742 (Spacer)
+// Module 16756 (Spacer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;

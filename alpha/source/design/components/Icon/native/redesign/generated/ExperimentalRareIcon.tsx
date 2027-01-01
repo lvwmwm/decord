@@ -1,14 +1,14 @@
-// Module ID: 14580
-// Function ID: 14581
+// Module ID: 14593
+// Function ID: 14594
 // Name: ExperimentalRareIcon
-// Dependencies: [19, 21, 575, 6121, 14581, 2]
+// Dependencies: [19, 21, 575, 6121, 14594, 2]
 // Exports: ExperimentalRareIcon
 
-// Module 14580 (ExperimentalRareIcon)
+// Module 14593 (ExperimentalRareIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 14581 */;
+import AssetRegistry from "AssetRegistry" /* 14594 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

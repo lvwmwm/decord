@@ -1,11 +1,11 @@
-// Module ID: 14492
-// Function ID: 14493
+// Module ID: 14505
+// Function ID: 14506
 // Name: useCanReportCall
-// Dependencies: [5262, 5595, 5302, 504, 14493, 14494, 2]
+// Dependencies: [5262, 5595, 5302, 504, 14506, 14507, 2]
 // Exports: default
 
-// Module 14492 (useCanReportCall)
-import useIsGuildOwnerDefault from "useIsGuildOwner" /* 14493 */;
+// Module 14505 (useCanReportCall)
+import useIsGuildOwnerDefault from "useIsGuildOwner" /* 14506 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;

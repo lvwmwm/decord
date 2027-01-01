@@ -1,9 +1,9 @@
-// Module ID: 12671
-// Function ID: 12672
+// Module ID: 12682
+// Function ID: 12683
 // Name: GuildRoleConnectionsConnectAccountsActionSheet
-// Dependencies: [5, 32, 19, 17, 7775, 2199, 1411, 502, 5250, 7642, 5311, 5330, 7860, 1071, 21, 5398, 575, 6215, 7644, 1419, 5405, 1189, 6921, 6023, 5926, 1114, 7859, 12672, 7838, 9496, 12673, 12674, 12, 5917, 12675, 38, 6117, 6139, 12678, 5935, 8420, 7858, 504, 7861, 6801, 1259, 5786, 5835, 8441, 12679, 8089, 572, 5974, 8073, 2128, 8071, 12684, 7819, 12685, 7883, 5940, 2]
+// Dependencies: [5, 32, 19, 17, 7775, 2199, 1411, 502, 5250, 7642, 5311, 5330, 7860, 1071, 21, 5398, 575, 6215, 7644, 1419, 5405, 1189, 6921, 6023, 5926, 1114, 7859, 12683, 7838, 9498, 12684, 12685, 12, 5917, 12686, 38, 6117, 6139, 12689, 5935, 8421, 7858, 504, 7861, 6801, 1259, 5786, 5835, 8442, 12690, 8090, 572, 5974, 8074, 2128, 8072, 12695, 7819, 12696, 7883, 5940, 2]
 
-// Module 12671 (GuildRoleConnectionsConnectAccountsActionSheet)
+// Module 12682 (GuildRoleConnectionsConnectAccountsActionSheet)
 import _modDef12 from "module_12" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -28,8 +28,8 @@ import PlatformsDefault from "Platforms" /* 7644 */;
 import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7858 */;
 import ConnectionsUtils from "ConnectionsUtils" /* 7859 */;
 import getConnectionsRolesDefault from "getConnectionsRoles" /* 7861 */;
-import openUserSettings from "openUserSettings" /* 8441 */;
-import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12684 */;
+import openUserSettings from "openUserSettings" /* 8442 */;
+import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12695 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -107,7 +107,7 @@ function ChannelName(channel) {
   items = [tmp.channelName, style];
   let tmp8 = null;
   const tmp5 = useChannelNameDefault(channel);
-  const tmp6 = closure_30;
+  const tmp6 = dehydratedItems;
   const tmp7 = metroImportAll;
   if (null != channelIcon) {
     const obj3 = { source: channelIcon, style: tmp.channelNameIcon };
@@ -340,7 +340,7 @@ function IdentityConnectionsCheckGroup(eligibilityState) {
     items2[2] = prop1;
     let tmp15Result = null;
     if (null != memo) {
-      const obj8 = { style: tmp.appIcon, user: memo, size: tmp2(tmp3[21]).AvatarSizes.XSMALL, guildId: "t" };
+      const obj8 = { style: tmp.appIcon, user: memo, size: tmp2(tmp3[21]).AvatarSizes.XSMALL, guildId: "isArray" };
       const Avatar = tmp2(tmp3[21]).Avatar;
       tmp15Result = tmp15(Avatar, obj8);
     }
@@ -654,7 +654,7 @@ function ConnectionsChecks(eligibilityStatesGroups) {
       items1[1] = tmp22Result6;
       let tmp22Result7 = null;
       if (null != tmp11) {
-        const obj13 = { style: closure_5.appIcon, user: tmp11, size: eligibilityStatesGroups(tmp6[21]).AvatarSizes.XSMALL, guildId: "t" };
+        const obj13 = { style: closure_5.appIcon, user: tmp11, size: eligibilityStatesGroups(tmp6[21]).AvatarSizes.XSMALL, guildId: "isArray" };
         const Avatar = tmp13(tmp6[21]).Avatar;
         tmp22Result7 = tmp22(Avatar, obj13);
       }
@@ -781,7 +781,7 @@ function ConnectedUserAccountOptions(account) {
           obj.setFriendSync(account.type, account.id, enabled);
         }
     };
-    const FormSwitchRow = account(8420).FormSwitchRow;
+    const FormSwitchRow = account(8421).FormSwitchRow;
     intl = account(1114).intl;
     tmp13 = closure_29(FormSwitchRow, obj2);
   }
@@ -796,7 +796,7 @@ function ConnectedUserAccountOptions(account) {
           obj.setShowActivity(account.type, account.id, show_activity);
         }
     };
-    const FormSwitchRow2 = account(8420).FormSwitchRow;
+    const FormSwitchRow2 = account(8421).FormSwitchRow;
     intl2 = account(1114).intl;
     obj4 = { platform: value.name };
     tmp16 = closure_29(FormSwitchRow2, obj3);
@@ -822,7 +822,7 @@ function ConnectedUserAccountOptions(account) {
           const result = setMetadataVisibility(type, id, num);
         }
     };
-    const FormSwitchRow3 = account(8420).FormSwitchRow;
+    const FormSwitchRow3 = account(8421).FormSwitchRow;
     intl3 = account(1114).intl;
     tmp19 = closure_29(FormSwitchRow3, obj5);
   }
@@ -845,7 +845,7 @@ function ConnectedUserAccountOptions(account) {
       setVisibility(type, id, num);
     }
   };
-  const FormSwitchRow4 = account(8420).FormSwitchRow;
+  const FormSwitchRow4 = account(8421).FormSwitchRow;
   intl4 = account(1114).intl;
   items = [closure_29(FormSwitchRow4, obj7), tmp19, tmp16, tmp13];
   return closure_30(closure_8, obj6);
@@ -873,7 +873,7 @@ obj6 = { marginTop: 8, borderRadius: nativeDefault.radii.xs, borderWidth: 1, bor
 obj7 = { marginTop: 8, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.xs, padding: 8, flexDirection: "column" };
 obj8 = { flexDirection: "row", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, paddingVertical: 12, paddingHorizontal: 8, borderTopStartRadius: 4, borderTopEndRadius: 4, marginTop: 16 };
 obj9 = { flexDirection: "column", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL, padding: 16, borderBottomStartRadius: 4, borderBottomEndRadius: 4, marginBottom: 24 };
-createStyles(obj);
+const lastOpened = createStyles(obj);
 const customGuildScores = { CHECKS_REQUIRED: 0, [0]: "CHECKS_REQUIRED", ACCOUNT_CONNECTED: 1, [1]: "ACCOUNT_CONNECTED", ROLE_GRANTED: 2, [2]: "ROLE_GRANTED" };
 size = size_mod;
 let result = size.fileFinishedImporting("modules/connections/native/GuildRoleConnectionsConnectAccountsActionSheet.tsx");
@@ -939,7 +939,7 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
     let tmp4;
     let tmp58;
     let tmp9;
-    const f106990 = () => {
+    const f107079 = () => {
       let tmp3;
       let tmp2 = null;
       if (null != initialAttemptedPlatformType) {
@@ -1046,8 +1046,8 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
     const stateFromStores2 = obj3.useStateFromStores(items2, () => first2.getId());
     [first2, closure_13] = react.useState(null);
     [first3, closure_15] = react.useState(null);
-    [tmp27, c16] = react.useState(f106990);
-    _slicedToArray(react.useState(f106990), 2);
+    [tmp27, c16] = react.useState(f107079);
+    _slicedToArray(react.useState(f107079), 2);
     [arr6, c17] = react.useState(null);
     _slicedToArray(react.useState(null), 2);
     const tmp30 = role(initialAttemptedPlatformType[17])();

@@ -1,10 +1,10 @@
-// Module ID: 11309
-// Function ID: 11310
+// Module ID: 11311
+// Function ID: 11312
 // Name: conjureMarkdownTables
 // Dependencies: [2077, 2]
 // Exports: closesCodeFence, createConjureTableRule, estimateMarkdownTableColumnWidths, hasConjureMarkdownTable, openingCodeFence
 
-// Module 11309 (conjureMarkdownTables)
+// Module 11311 (conjureMarkdownTables)
 import _modDef2077 from "module_2077" /* 2077 */;
 import size from "module_2" /* 2 */;
 

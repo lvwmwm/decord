@@ -1,15 +1,15 @@
-// Module ID: 13154
-// Function ID: 13155
+// Module ID: 13165
+// Function ID: 13166
 // Name: TypingStore
-// Dependencies: [502, 5250, 10181, 1071, 1088, 8632, 1289, 572, 504, 2]
+// Dependencies: [502, 5250, 10183, 1071, 1088, 8633, 1289, 572, 504, 2]
 
-// Module 13154 (TypingStore)
+// Module 13165 (TypingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import SlowmodeStore from "SlowmodeStore" /* 10181 */;
+import SlowmodeStore from "SlowmodeStore" /* 10183 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
@@ -148,12 +148,12 @@ class TypingStore extends Store {
     }
     return tmp;
   }
-  isTyping(isStage, id) {
-    let tmp = closure_10[isStage];
+  isTyping(id, id2) {
+    let tmp = closure_10[id];
     if (tmp == null) {
       tmp = closure_13;
     }
-    return null != tmp[id];
+    return null != tmp[id2];
   }
   getCustomTypingIndicatorConfig(arg0) {
     let tmp = closure_12[arg0];
@@ -176,7 +176,7 @@ let obj = {
     const id = AuthenticationStore.getId();
     if (null == id) {
       return false;
-    } else if (channelId === channelId(8632).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID) {
+    } else if (channelId === channelId(8633).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID) {
       return false;
     } else {
       let num3;

@@ -1,10 +1,10 @@
-// Module ID: 13172
-// Function ID: 13173
+// Module ID: 13183
+// Function ID: 13184
 // Name: Checkbox
 // Dependencies: [17, 21, 5398, 5432, 1114, 5925, 7042, 5926, 2]
 // Exports: Checkbox
 
-// Module 13172 (Checkbox)
+// Module 13183 (Checkbox)
 import intl3 from "intl" /* 1114 */;
 import react_native from "react-native" /* 5432 */;
 import FormCheckbox from "FormCheckbox" /* 7042 */;

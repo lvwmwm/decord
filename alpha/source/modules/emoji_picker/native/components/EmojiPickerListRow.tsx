@@ -1,9 +1,9 @@
-// Module ID: 11759
-// Function ID: 11760
+// Module ID: 11770
+// Function ID: 11771
 // Name: EmojiPickerListRow
-// Dependencies: [19, 17, 1194, 11741, 1230, 21, 5398, 575, 1383, 671, 6986, 11760, 7032, 6122, 5405, 7800, 7801, 1189, 11761, 2]
+// Dependencies: [19, 17, 1194, 11752, 1230, 21, 5398, 575, 1383, 671, 6986, 11771, 7032, 6122, 5405, 7800, 7801, 1189, 11772, 2]
 
-// Module 11759 (EmojiPickerListRow)
+// Module 11770 (EmojiPickerListRow)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1230 */;
@@ -11,12 +11,12 @@ import shared from "shared" /* 5405 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import LockIcon from "LockIcon" /* 6986 */;
 import Pressables from "Pressables" /* 7032 */;
-import getEmojiItemUrlDefault from "getEmojiItemUrl" /* 11760 */;
-import EmojiPickerListRowViewDefault from "EmojiPickerListRowView" /* 11761 */;
+import getEmojiItemUrlDefault from "getEmojiItemUrl" /* 11771 */;
+import EmojiPickerListRowViewDefault from "EmojiPickerListRowView" /* 11772 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
-import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11741 */;
+import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11752 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;

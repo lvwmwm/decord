@@ -1,10 +1,10 @@
-// Module ID: 19122
-// Function ID: 19123
+// Module ID: 19136
+// Function ID: 19137
 // Name: useDefaultAuthorizationNotifiers
 // Dependencies: [19, 2127, 1071, 504, 6146, 6067, 6117, 1114, 3945, 2]
 // Exports: useDefaultAuthorizationNotifiers
 
-// Module 19122 (useDefaultAuthorizationNotifiers)
+// Module 19136 (useDefaultAuthorizationNotifiers)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef3945 from "module_3945" /* 3945 */;
@@ -61,8 +61,8 @@ export function useDefaultAuthorizationNotifiers(startAuthorization, hasAlreadyL
     if (ref.current) {
       if (false === previousWhen) {
         if (true === hasAlreadyLinked) {
-          const tmp3 = stateFromStores;
-          if (tmp3) {
+          const tmp10 = stateFromStores;
+          if (tmp10) {
             tmp.current = false;
             if (false) {
               const obj = { text: intl.string(_modDef3945.uG6teD) };

@@ -1,10 +1,10 @@
-// Module ID: 10253
-// Function ID: 10254
+// Module ID: 10255
+// Function ID: 10256
 // Name: FWOMeasureUtils
 // Dependencies: [2]
 // Exports: measureInWindowForFWO
 
-// Module 10253 (FWOMeasureUtils)
+// Module 10255 (FWOMeasureUtils)
 import size from "module_2" /* 2 */;
 
 let tmp2;

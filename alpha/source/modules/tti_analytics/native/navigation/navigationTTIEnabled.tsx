@@ -1,15 +1,15 @@
-// Module ID: 19543
-// Function ID: 19544
+// Module ID: 19557
+// Function ID: 19558
 // Name: navigationTTIEnabled
-// Dependencies: [16960, 19544, 2]
+// Dependencies: [16974, 19558, 2]
 // Exports: isNavigationTTIEnabled
 
-// Module 19543 (navigationTTIEnabled)
-import isTTITest from "isTTITest" /* 16960 */;
+// Module 19557 (navigationTTIEnabled)
+import isTTITest from "isTTITest" /* 16974 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const NavigationTTIExperiment2 = tmp(19544);
+const NavigationTTIExperiment2 = tmp(19558);
 const result = size.fileFinishedImporting("modules/tti_analytics/native/navigation/navigationTTIEnabled.tsx");
 
 export function isNavigationTTIEnabled() {

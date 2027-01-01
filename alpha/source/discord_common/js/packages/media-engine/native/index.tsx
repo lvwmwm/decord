@@ -366,65 +366,68 @@ class MediaEngineNative extends TypedEventEmitter {
   supports(arg0) {
     const tmp = constants3;
     if (constants3.LEGACY_AUDIO_SUBSYSTEM === arg0) {
-      const obj48 = inject;
-      return obj48.supportsFeature(constants5.VOICE_LEGACY_SUBSYSTEM);
+      const obj49 = inject;
+      return obj49.supportsFeature(constants5.VOICE_LEGACY_SUBSYSTEM);
     } else if (tmp.EXPERIMENTAL_AUDIO_SUBSYSTEM === arg0) {
-      const obj47 = inject;
-      return obj47.supportsFeature(constants5.VOICE_EXPERIMENTAL_SUBSYSTEM);
+      const obj48 = inject;
+      return obj48.supportsFeature(constants5.VOICE_EXPERIMENTAL_SUBSYSTEM);
     } else if (tmp.AUTOMATIC_AUDIO_SUBSYSTEM === arg0) {
-      const obj46 = inject;
-      return obj46.supportsFeature(constants5.VOICE_AUTOMATIC_SUBSYSTEM);
+      const obj47 = inject;
+      return obj47.supportsFeature(constants5.VOICE_AUTOMATIC_SUBSYSTEM);
     } else if (tmp.AUDIO_SUBSYSTEM_DEFERRED_SWITCH === arg0) {
-      const obj45 = inject;
-      return obj45.supportsFeature(constants5.VOICE_SUBSYSTEM_DEFERRED_SWITCH);
+      const obj46 = inject;
+      return obj46.supportsFeature(constants5.VOICE_SUBSYSTEM_DEFERRED_SWITCH);
     } else if (tmp.AUDIO_BYPASS_SYSTEM_INPUT_PROCESSING === arg0) {
-      const obj44 = inject;
-      return obj44.supportsFeature(constants5.VOICE_BYPASS_SYSTEM_AUDIO_INPUT_PROCESSING);
+      const obj45 = inject;
+      return obj45.supportsFeature(constants5.VOICE_BYPASS_SYSTEM_AUDIO_INPUT_PROCESSING);
     } else if (tmp.DEBUG_LOGGING === arg0) {
-      const obj43 = inject;
-      return obj43.supportsFeature(constants5.DEBUG_LOGGING);
+      const obj44 = inject;
+      return obj44.supportsFeature(constants5.DEBUG_LOGGING);
     } else if (tmp.SOUNDSHARE === arg0) {
-      const obj42 = inject;
-      return obj42.supportsFeature(constants5.SOUNDSHARE);
+      const obj43 = inject;
+      return obj43.supportsFeature(constants5.SOUNDSHARE);
     } else if (tmp.SCREEN_SOUNDSHARE === arg0) {
-      const obj41 = inject;
-      return obj41.supportsFeature(constants5.SCREEN_SOUNDSHARE);
+      const obj42 = inject;
+      return obj42.supportsFeature(constants5.SCREEN_SOUNDSHARE);
     } else if (tmp.ELEVATED_HOOK === arg0) {
-      const obj40 = inject;
-      return obj40.supportsFeature(constants5.ELEVATED_HOOK);
+      const obj41 = inject;
+      return obj41.supportsFeature(constants5.ELEVATED_HOOK);
     } else if (tmp.LOOPBACK === arg0) {
-      const obj39 = inject;
-      return obj39.supportsFeature(constants5.LOOPBACK);
+      const obj40 = inject;
+      return obj40.supportsFeature(constants5.LOOPBACK);
     } else if (tmp.WUMPUS_VIDEO === arg0) {
-      const obj38 = inject;
-      return obj38.supportsFeature(constants5.WUMPUS_VIDEO);
+      const obj39 = inject;
+      return obj39.supportsFeature(constants5.WUMPUS_VIDEO);
     } else if (tmp.HYBRID_VIDEO === arg0) {
-      const obj37 = inject;
-      return obj37.supportsFeature(constants5.HYBRID_VIDEO);
+      const obj38 = inject;
+      return obj38.supportsFeature(constants5.HYBRID_VIDEO);
     } else {
       if (tmp.ATTENUATION !== arg0) {
         if (tmp.VIDEO_HOOK !== arg0) {
           if (tmp.EXPERIMENTAL_SOUNDSHARE === arg0) {
-            const obj35 = inject;
-            return obj35.supportsFeature(constants5.SOUNDSHARE_LOOPBACK);
+            const obj36 = inject;
+            return obj36.supportsFeature(constants5.SOUNDSHARE_LOOPBACK);
           } else if (tmp.REMOTE_LOCUS_NETWORK_CONTROL === arg0) {
-            const obj34 = inject;
-            return obj34.supportsFeature(constants5.REMOTE_LOCUS_NETWORK_CONTROL);
+            const obj35 = inject;
+            return obj35.supportsFeature(constants5.REMOTE_LOCUS_NETWORK_CONTROL);
           } else if (tmp.SCREEN_PREVIEWS === arg0) {
-            const obj33 = inject;
-            return obj33.supportsFeature(constants5.SCREEN_PREVIEWS);
+            const obj34 = inject;
+            return obj34.supportsFeature(constants5.SCREEN_PREVIEWS);
           } else if (tmp.CLIPS === arg0) {
-            const obj32 = inject;
-            return obj32.supportsFeature(constants5.CLIPS);
+            const obj33 = inject;
+            return obj33.supportsFeature(constants5.CLIPS);
           } else if (tmp.CLIPS_RECORDING_READY_EVENTS === arg0) {
-            const obj31 = inject;
-            return obj31.supportsFeature(constants5.CLIPS_RECORDING_READY_EVENTS);
+            const obj32 = inject;
+            return obj32.supportsFeature(constants5.CLIPS_RECORDING_READY_EVENTS);
           } else if (tmp.UNIFIED_CAPTURE_BROKER === arg0) {
-            const obj30 = inject;
-            return obj30.supportsFeature(constants5.UNIFIED_CAPTURE_BROKER);
+            const obj31 = inject;
+            return obj31.supportsFeature(constants5.UNIFIED_CAPTURE_BROKER);
           } else if (tmp.CONJURE_SNAPSHOT === arg0) {
+            const obj30 = inject;
+            return obj30.supportsFeature(constants5.CONJURE_SNAPSHOT);
+          } else if (tmp.MICROPHONE_STREAM === arg0) {
             const obj29 = inject;
-            return obj29.supportsFeature(constants5.CONJURE_SNAPSHOT);
+            return obj29.supportsFeature(constants5.MICROPHONE_STREAM);
           } else if (tmp.WINDOW_PREVIEWS === arg0) {
             const obj28 = inject;
             return obj28.supportsFeature(constants5.WINDOW_PREVIEWS);
@@ -560,19 +563,19 @@ class MediaEngineNative extends TypedEventEmitter {
           }
         }
       }
-      const tmp103 = _modDef1359;
+      const tmp106 = _modDef1359;
       let family;
-      const tmp101 = importDefault;
-      if (tmp103 != null) {
-        const os = tmp103.os;
+      const tmp104 = importDefault;
+      if (tmp106 != null) {
+        const os = tmp106.os;
         if (os != null) {
           family = os.family;
         }
       }
       let isMatch = null != family;
       if (isMatch) {
-        const obj36 = /^win/i;
-        isMatch = obj36.test(tmp101(1359).os.family);
+        const obj37 = /^win/i;
+        isMatch = obj37.test(tmp104(1359).os.family);
       }
       return isMatch;
     }
@@ -2170,6 +2173,31 @@ class MediaEngineNative extends TypedEventEmitter {
       const voiceEngine1 = tmpResult2.getVoiceEngine();
       voiceEngine1.setEmitVADLevel2(true);
     }
+  }
+  startMicrophoneStream(arg0) {
+    const obj = inject;
+    const voiceEngine = obj.getVoiceEngine();
+    if (voiceEngine.setMicrophoneStreamCallback != null) {
+      const result = setMicrophoneStreamCallback(arg0);
+    }
+    const tmpResult = inject;
+    const voiceEngine1 = tmpResult.getVoiceEngine();
+    const startMicrophoneStream = voiceEngine1.startMicrophoneStream;
+    if (startMicrophoneStream != null) {
+      const result1 = startMicrophoneStream();
+    }
+  }
+  stopMicrophoneStream() {
+    const promise = new Promise((fn) => {
+      const obj = require("inject");
+      const stopMicrophoneStream = obj.getVoiceEngine().stopMicrophoneStream;
+      if (null != stopMicrophoneStream) {
+        stopMicrophoneStream(fn);
+      } else {
+        fn();
+      }
+    });
+    return promise;
   }
   setHasFullbandPerformance(arg0) {
     const obj = inject;

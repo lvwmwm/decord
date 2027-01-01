@@ -1,10 +1,10 @@
-// Module ID: 11024
-// Function ID: 11025
+// Module ID: 11026
+// Function ID: 11027
 // Name: createNonce
 // Dependencies: [11, 2]
 // Exports: createNonce
 
-// Module 11024 (createNonce)
+// Module 11026 (createNonce)
 import SnowflakeUtils from "SnowflakeUtils" /* 11 */;
 import size from "module_2" /* 2 */;
 

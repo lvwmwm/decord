@@ -1,10 +1,10 @@
-// Module ID: 21423
-// Function ID: 21424
+// Module ID: 21429
+// Function ID: 21430
 // Name: GuildRoleSubscriptionTierTemplatePriceReselectionActionSheet
-// Dependencies: [32, 19, 17, 1082, 21, 5398, 575, 7819, 7162, 5926, 1114, 1189, 6194, 7112, 7115, 17954, 6258, 5940, 5835, 2]
+// Dependencies: [32, 19, 17, 1082, 21, 5398, 575, 7819, 7162, 5926, 1114, 1189, 6194, 7112, 7115, 17968, 6258, 5940, 5835, 2]
 // Exports: default
 
-// Module 21423 (GuildRoleSubscriptionTierTemplatePriceReselectionActionSheet)
+// Module 21429 (GuildRoleSubscriptionTierTemplatePriceReselectionActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;

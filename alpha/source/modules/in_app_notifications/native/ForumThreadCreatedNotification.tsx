@@ -1,15 +1,15 @@
-// Module ID: 11658
-// Function ID: 11659
+// Module ID: 11669
+// Function ID: 11670
 // Name: ForumThreadCreatedNotification
-// Dependencies: [19, 11595, 21, 6023, 1114, 6712, 5966, 5974, 11639, 2128, 11648, 1189, 5926, 2]
+// Dependencies: [19, 11606, 21, 6023, 1114, 6712, 5966, 5974, 11650, 2128, 11659, 1189, 5926, 2]
 // Exports: default
 
-// Module 11658 (ForumThreadCreatedNotification)
+// Module 11669 (ForumThreadCreatedNotification)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import transitionToChannel from "transitionToChannel" /* 5966 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 11595 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 11606 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -46,7 +46,7 @@ export default function ForumThreadCreatedNotification(notification) {
   const callback1 = guild.useCallback(() => {
     const obj = ModalActionCreatorsDefault;
     const obj2 = { channelId: notification.parentChannel.id };
-    return obj.pushLazy(asyncRequire(11639, dependencyMap.paths), obj2, "in-app-notification-settings-modal");
+    return obj.pushLazy(asyncRequire(11650, dependencyMap.paths), obj2, "in-app-notification-settings-modal");
   }, items2);
   const NotificationPressable = notification(tmp[10]).NotificationPressable;
   ({ size: notification(parentChannel[11]).AvatarSizes.NORMAL, user: threadCreator, guildId: thread.guild_id });

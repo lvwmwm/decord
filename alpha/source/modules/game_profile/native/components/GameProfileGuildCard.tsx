@@ -1,10 +1,10 @@
-// Module ID: 9712
-// Function ID: 9713
+// Module ID: 9714
+// Function ID: 9715
 // Name: GameProfileGuildCard
-// Dependencies: [19, 17, 21, 575, 5398, 7492, 9707, 6874, 5926, 9589, 1189, 1114, 5940, 2]
+// Dependencies: [19, 17, 21, 575, 5398, 7492, 9709, 6874, 5926, 9591, 1189, 1114, 5940, 2]
 // Exports: GameProfileGuildCardSkeleton, default
 
-// Module 9712 (GameProfileGuildCard)
+// Module 9714 (GameProfileGuildCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -13,8 +13,8 @@ import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import GuildIcon from "GuildIcon" /* 6874 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7492 */;
-import GuildBadgeV2Default from "GuildBadgeV2" /* 9589 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 9707 */;
+import GuildBadgeV2Default from "GuildBadgeV2" /* 9591 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 9709 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

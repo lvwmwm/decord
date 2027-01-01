@@ -1,10 +1,10 @@
-// Module ID: 20280
-// Function ID: 20281
+// Module ID: 20286
+// Function ID: 20287
 // Name: ChannelSecondaryViewChatNavigator
-// Dependencies: [19, 17, 21, 10891, 5398, 575, 1637, 1383, 5355, 7824, 5926, 1114, 8273, 11372, 11574, 12239, 19695, 5539, 7535, 5431, 12702, 2]
+// Dependencies: [19, 17, 21, 10893, 5398, 575, 1637, 1383, 5355, 7824, 5926, 1114, 8274, 11376, 11585, 12250, 19680, 5539, 7535, 5431, 12713, 2]
 // Exports: default
 
-// Module 20280 (ChannelSecondaryViewChatNavigator)
+// Module 20286 (ChannelSecondaryViewChatNavigator)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -12,13 +12,13 @@ import PlatformUtils from "PlatformUtils" /* 1383 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import DeviceUtils from "DeviceUtils" /* 5355 */;
 import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7824 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 11372 */;
-import ChannelContainer2 from "ChannelContainer" /* 11574 */;
-import ChatViewDefault from "ChatView" /* 12239 */;
-import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19695 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 11376 */;
+import ChannelContainer2 from "ChannelContainer" /* 11585 */;
+import ChatViewDefault from "ChatView" /* 12250 */;
+import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19680 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 10891 */;
+import NativeStackView from "NativeStackView" /* 10893 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
@@ -60,7 +60,7 @@ function SimpleSecondaryChatHeader(onClose) {
   intl = tmp3(1114).intl;
   items2 = [hasOwnProperty(Text, obj6), ];
   const obj7 = { variant: "icon-only", icon: hasOwnProperty(ChevronSmallDownIcon.ChevronSmallDownIcon, {}), onPress: onClose, accessibilityLabel: intl2.string(intl3.t.cpT0Cq) };
-  const IconButton = tmp3(8273).IconButton;
+  const IconButton = tmp3(8274).IconButton;
   intl2 = tmp3(1114).intl;
   items2[1] = hasOwnProperty(IconButton, obj7);
   items1[1] = metroRequire(View, obj5);

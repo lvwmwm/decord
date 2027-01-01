@@ -1,25 +1,25 @@
-// Module ID: 18900
-// Function ID: 18901
+// Module ID: 18914
+// Function ID: 18915
 // Name: MessagesLegendList
-// Dependencies: [19, 21, 18901, 18873, 18940, 18941, 18884, 18883, 18887, 18902, 18939, 18942, 14497, 2]
+// Dependencies: [19, 21, 18915, 18887, 18954, 18955, 18898, 18897, 18901, 18916, 18953, 18956, 14510, 2]
 
-// Module 18900 (MessagesLegendList)
+// Module 18914 (MessagesLegendList)
 import Fragment from "Fragment" /* 21 */;
-import MessagesItemChannel from "MessagesItemChannel" /* 18873 */;
-import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 18883 */;
-import MessagesItemSuggestedFriend from "MessagesItemSuggestedFriend" /* 18884 */;
-import useMessagesData from "useMessagesData" /* 18887 */;
-import MessagesItemHappeningNowDefault from "MessagesItemHappeningNow" /* 18902 */;
-import MessagesItemEmptyStateDefault from "MessagesItemEmptyState" /* 18939 */;
-import MessagesItemSeparator from "MessagesItemSeparator" /* 18940 */;
-import MessagesItemSuggestedFriendsHeader from "MessagesItemSuggestedFriendsHeader" /* 18941 */;
-import MessagesItemAddFriendsWidgetDefault from "MessagesItemAddFriendsWidget" /* 18942 */;
+import MessagesItemChannel from "MessagesItemChannel" /* 18887 */;
+import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 18897 */;
+import MessagesItemSuggestedFriend from "MessagesItemSuggestedFriend" /* 18898 */;
+import useMessagesData from "useMessagesData" /* 18901 */;
+import MessagesItemHappeningNowDefault from "MessagesItemHappeningNow" /* 18916 */;
+import MessagesItemEmptyStateDefault from "MessagesItemEmptyState" /* 18953 */;
+import MessagesItemSeparator from "MessagesItemSeparator" /* 18954 */;
+import MessagesItemSuggestedFriendsHeader from "MessagesItemSuggestedFriendsHeader" /* 18955 */;
+import MessagesItemAddFriendsWidgetDefault from "MessagesItemAddFriendsWidget" /* 18956 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const MessagesItemSeparatorDefault = MessagesItemSeparator;
 const MessagesItemSuggestedFriendsHeaderDefault = MessagesItemSuggestedFriendsHeader;
-let item, keyExtractor;
+let item;
 
 const jsx = Fragment.jsx;
 const memoResult = react.memo(function MessagesLegendList(listItemHeight) {
@@ -107,7 +107,7 @@ const memoResult = react.memo(function MessagesLegendList(listItemHeight) {
     return estimatedItemSize;
   }, items2);
   const items4 = [renderHeader, listRefHappeningNow];
-  keyExtractor = listLeft.useCallback((kind) => {
+  const keyExtractor = listLeft.useCallback((kind) => {
     kind = kind.kind;
     if ("favorite" === kind) {
       const _HermesInternal4 = HermesInternal;

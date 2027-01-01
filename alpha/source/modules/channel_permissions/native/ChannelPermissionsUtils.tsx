@@ -1,10 +1,10 @@
-// Module ID: 12874
-// Function ID: 12875
+// Module ID: 12885
+// Function ID: 12886
 // Name: channel_permissions/ChannelPermissionsUtils
-// Dependencies: [1071, 1259, 5835, 9428, 2128, 12875, 2]
+// Dependencies: [1071, 1259, 5835, 9430, 2128, 12886, 2]
 // Exports: openAddMembersActionSheet, openChannelMembersActionSheet
 
-// Module 12874 (channel_permissions/ChannelPermissionsUtils)
+// Module 12885 (channel_permissions/ChannelPermissionsUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
@@ -24,7 +24,7 @@ export function openAddMembersActionSheet(stateFromStores) {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   ActionSheetActionCreatorsDefault;
   const obj2 = { channel: stateFromStores, canSkip: flag };
-  const tmp3 = asyncRequire(9428, dependencyMap.paths);
+  const tmp3 = asyncRequire(9430, dependencyMap.paths);
   openLazy(tmp3, "channel-add-members-" + stateFromStores.id, obj2);
 }
 export function openChannelMembersActionSheet(id, guild_id) {
@@ -33,6 +33,6 @@ export function openChannelMembersActionSheet(id, guild_id) {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   ActionSheetActionCreatorsDefault;
   const obj2 = { channelId: id, guildId: guild_id };
-  const tmp3 = asyncRequire(12875, dependencyMap.paths);
+  const tmp3 = asyncRequire(12886, dependencyMap.paths);
   openLazy(tmp3, "channel-members-" + id, obj2);
 }

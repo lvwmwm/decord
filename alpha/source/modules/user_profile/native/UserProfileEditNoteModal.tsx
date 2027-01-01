@@ -1,10 +1,10 @@
-// Module ID: 16470
-// Function ID: 16471
+// Module ID: 16484
+// Function ID: 16485
 // Name: UserProfileEditNoteModal
-// Dependencies: [32, 19, 21, 1509, 5974, 7535, 1363, 1114, 5926, 7051, 16471, 2]
+// Dependencies: [32, 19, 21, 1509, 5974, 7535, 1363, 1114, 5926, 7051, 16485, 2]
 // Exports: default
 
-// Module 16470 (UserProfileEditNoteModal)
+// Module 16484 (UserProfileEditNoteModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
@@ -13,7 +13,7 @@ import Text_Text from "Text/Text" /* 5926 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
 import Navigator2 from "Navigator" /* 7535 */;
-import UserProfileEditNote from "UserProfileEditNote" /* 16471 */;
+import UserProfileEditNote from "UserProfileEditNote" /* 16485 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

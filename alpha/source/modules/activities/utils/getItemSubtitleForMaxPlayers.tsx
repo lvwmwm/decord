@@ -1,10 +1,10 @@
-// Module ID: 13798
-// Function ID: 13799
+// Module ID: 13809
+// Function ID: 13810
 // Name: getItemSubtitleForMaxPlayers
 // Dependencies: [1114, 2]
 // Exports: default, getItemSubtitleForMaxPlayersShort, getItemSubtitleForMaxPlayersShorter
 
-// Module 13798 (getItemSubtitleForMaxPlayers)
+// Module 13809 (getItemSubtitleForMaxPlayers)
 import intl3 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

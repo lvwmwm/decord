@@ -1,12 +1,12 @@
-// Module ID: 11324
-// Function ID: 11325
+// Module ID: 11326
+// Function ID: 11327
 // Name: useConjureProjectIcon
-// Dependencies: [19, 2174, 504, 11325, 1419, 2]
+// Dependencies: [19, 2174, 504, 11327, 1419, 2]
 // Exports: conjureProjectIconMetrics, default
 
-// Module 11324 (useConjureProjectIcon)
+// Module 11326 (useConjureProjectIcon)
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
-import prefetchConjureApplicationDefault from "prefetchConjureApplication" /* 11325 */;
+import prefetchConjureApplicationDefault from "prefetchConjureApplication" /* 11327 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import size from "module_2" /* 2 */;

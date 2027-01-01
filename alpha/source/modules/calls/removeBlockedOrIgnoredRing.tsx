@@ -1,10 +1,10 @@
-// Module ID: 16351
-// Function ID: 16352
+// Module ID: 16365
+// Function ID: 16366
 // Name: removeBlockedOrIgnoredRing
 // Dependencies: [109, 502, 5340, 2]
 // Exports: removeBlockedOrIgnoredRing
 
-// Module 16351 (removeBlockedOrIgnoredRing)
+// Module 16365 (removeBlockedOrIgnoredRing)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;

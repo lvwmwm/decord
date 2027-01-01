@@ -1,16 +1,16 @@
-// Module ID: 18028
-// Function ID: 18029
+// Module ID: 18042
+// Function ID: 18043
 // Name: HappeningNowCard
-// Dependencies: [19, 17, 18027, 21, 5398, 7492, 5539, 7025, 5926, 2]
+// Dependencies: [19, 17, 18041, 21, 5398, 7492, 5539, 7025, 5926, 2]
 // Exports: HappeningNowCardHeader, HappeningNowCardSubtitle, default
 
-// Module 18028 (HappeningNowCard)
+// Module 18042 (HappeningNowCard)
 import react_native from "react-native" /* 17 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import Card_Card from "Card/Card" /* 7025 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7492 */;
 import react from "react" /* 19 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 18027 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 18041 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

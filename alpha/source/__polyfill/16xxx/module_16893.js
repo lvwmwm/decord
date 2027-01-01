@@ -1,18 +1,17 @@
 // Module ID: 16893
 // Function ID: 16894
-// Dependencies: []
+// Dependencies: [16894, 16908]
 
 // Module 16893
-let all = typeof document === "object";
-if (typeof document === "object") {
-  const _document = document;
-  all = document.all;
-}
-if (undefined === all) {
-  let fn;
-  if (undefined !== all) {
-    fn = (fn) => typeof fn === "function" || fn === all;
+import _mod16894 from "module_16894" /* 16894 */;
+import _mod16908 from "module_16908" /* 16908 */;
+
+
+export default (arg0) => {
+  const tmp = _mod16894(arg0, "string");
+  let text = tmp;
+  if (!_mod16908(tmp)) {
+    text = `${tmp}`;
   }
-  module.exports = fn;
-}
-fn = (fn) => typeof fn === "function";
+  return text;
+};

@@ -1,14 +1,14 @@
-// Module ID: 9139
-// Function ID: 9140
+// Module ID: 9140
+// Function ID: 9141
 // Name: MediaModalTiktok
-// Dependencies: [32, 19, 21, 9140, 6067, 9105, 9106, 9107, 2]
+// Dependencies: [32, 19, 21, 9141, 6067, 9106, 9107, 9108, 2]
 // Exports: createTiktokVideoControls
 
-// Module 9139 (MediaModalTiktok)
+// Module 9140 (MediaModalTiktok)
 import Fragment from "Fragment" /* 21 */;
-import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 9105 */;
-import useVideoControls from "useVideoControls" /* 9106 */;
-import MediaModalWebViewBase from "MediaModalWebViewBase" /* 9140 */;
+import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 9106 */;
+import useVideoControls from "useVideoControls" /* 9107 */;
+import MediaModalWebViewBase from "MediaModalWebViewBase" /* 9141 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -253,17 +253,17 @@ export function createTiktokVideoControls() {
       if (c5 !== arg0) {
         c5 = arg0;
         let str = "play";
-        const tmp = ref;
+        const tmp8 = ref;
         if (arg0) {
           str = "pause";
         }
         const _JSON = JSON;
         obj = { type: str };
         const merged = Object.assign(obj);
-        const current = tmp.current;
+        const current = tmp8.current;
         if (current != null) {
           const _HermesInternal = HermesInternal;
-          current.injectJavaScript("\n    window.postMessage(" + tmp6 + ", '*')\n  ");
+          current.injectJavaScript("\n    window.postMessage(" + tmp5 + ", '*')\n  ");
         }
       }
     },

@@ -1,10 +1,10 @@
-// Module ID: 20467
-// Function ID: 20468
+// Module ID: 20473
+// Function ID: 20474
 // Name: ComponentOwnedWebView
-// Dependencies: [19, 21, 14929, 14910, 14930, 2]
+// Dependencies: [19, 21, 14942, 14923, 14943, 2]
 // Exports: default
 
-// Module 20467 (ComponentOwnedWebView)
+// Module 20473 (ComponentOwnedWebView)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

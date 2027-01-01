@@ -1,10 +1,10 @@
-// Module ID: 19335
-// Function ID: 19336
+// Module ID: 19349
+// Function ID: 19350
 // Name: trackVoicePanelTabOpened
 // Dependencies: [5577, 1071, 1259, 2]
 // Exports: default
 
-// Module 19335 (trackVoicePanelTabOpened)
+// Module 19349 (trackVoicePanelTabOpened)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;

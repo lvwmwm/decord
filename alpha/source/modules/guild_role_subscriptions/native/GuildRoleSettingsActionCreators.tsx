@@ -1,13 +1,13 @@
-// Module ID: 21376
-// Function ID: 21377
+// Module ID: 21382
+// Function ID: 21383
 // Name: GuildRoleSettingsActionCreators
-// Dependencies: [21368, 1071, 9446, 2]
+// Dependencies: [21374, 1071, 9448, 2]
 // Exports: pushTierEditScene, pushTierTemplateSelectionScene
 
-// Module 21376 (GuildRoleSettingsActionCreators)
+// Module 21382 (GuildRoleSettingsActionCreators)
 import Constants from "Constants" /* 1071 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9446 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 21368 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 21374 */;
 import size from "module_2" /* 2 */;
 
 const GuildSettingsSections = Constants.GuildSettingsSections;

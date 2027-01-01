@@ -1,15 +1,15 @@
-// Module ID: 21472
-// Function ID: 21473
+// Module ID: 21478
+// Function ID: 21479
 // Name: AVErrorStreamViewLowFPS
-// Dependencies: [5578, 5987, 502, 5983, 1071, 21473, 5988, 5804, 5812, 21470, 2]
+// Dependencies: [5578, 5987, 502, 5983, 1071, 21479, 5988, 5804, 5812, 21476, 2]
 
-// Module 21472 (AVErrorStreamViewLowFPS)
+// Module 21478 (AVErrorStreamViewLowFPS)
 import Constants from "Constants" /* 1071 */;
 import StreamQualityUtils from "StreamQualityUtils" /* 5804 */;
 import AVError from "AVError" /* 5812 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5988 */;
-import AVErrorContext from "AVErrorContext" /* 21470 */;
-import AVErrorUtils from "AVErrorUtils" /* 21473 */;
+import AVErrorContext from "AVErrorContext" /* 21476 */;
+import AVErrorUtils from "AVErrorUtils" /* 21479 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

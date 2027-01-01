@@ -1,21 +1,21 @@
-// Module ID: 17483
-// Function ID: 17484
+// Module ID: 17497
+// Function ID: 17498
 // Name: ExplicitMediaRedactionNativeUtils
-// Dependencies: [1392, 6729, 9305, 1198, 1114, 8851, 8207, 6063, 5835, 17484, 2128, 8845, 8850, 2]
+// Dependencies: [1392, 6729, 9307, 1198, 1114, 8852, 8208, 6063, 5835, 17498, 2128, 8846, 8851, 2]
 // Exports: handleSensitiveMediaFilterPress, shouldAgeVerifyForSearchMedia
 
-// Module 17483 (ExplicitMediaRedactionNativeUtils)
+// Module 17497 (ExplicitMediaRedactionNativeUtils)
 import intl4 from "intl" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6063 */;
 import ExplicitMediaRedactionConstants from "ExplicitMediaRedactionConstants" /* 6729 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8207 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8845 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8850 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8851 */;
-import SearchConstants from "SearchConstants" /* 9305 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8208 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8846 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8851 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8852 */;
+import SearchConstants from "SearchConstants" /* 9307 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
@@ -99,7 +99,7 @@ export function handleSensitiveMediaFilterPress(arg0) {
     push3(obj3);
   }
   const obj4 = ActionSheetActionCreatorsDefault;
-  obj4.openLazy(asyncRequire(17484, dependencyMap.paths), closure_4, { title, subtitle, options: items, currentValue });
+  obj4.openLazy(asyncRequire(17498, dependencyMap.paths), closure_4, { title, subtitle, options: items, currentValue });
 }
 export function shouldAgeVerifyForSearchMedia(media, found) {
   if (null == found) {

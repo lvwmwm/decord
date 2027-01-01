@@ -1,10 +1,10 @@
-// Module ID: 19676
-// Function ID: 19677
+// Module ID: 19713
+// Function ID: 19714
 // Name: ConjurePublishReviewDetails
-// Dependencies: [19, 17, 21, 9785, 6992, 5398, 575, 6117, 11166, 19677, 19678, 1114, 4499, 11383, 13060, 19680, 11151, 6996, 13061, 19679, 13172, 11168, 5926, 7136, 5553, 7621, 6122, 19681, 7039, 2]
+// Dependencies: [19, 17, 21, 9787, 6992, 5398, 575, 6117, 11168, 19714, 19715, 1114, 4499, 11387, 13071, 19717, 11153, 6996, 13072, 19716, 13183, 11170, 5926, 7136, 5553, 7621, 6122, 19718, 7039, 2]
 // Exports: default
 
-// Module 19676 (ConjurePublishReviewDetails)
+// Module 19713 (ConjurePublishReviewDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
@@ -12,16 +12,16 @@ import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import VoiceNormalIcon from "VoiceNormalIcon" /* 6992 */;
 import AppsLockIcon2 from "AppsLockIcon" /* 6996 */;
-import ScreenIcon from "ScreenIcon" /* 9785 */;
-import captureConjureAppCoverDefault from "captureConjureAppCover" /* 11151 */;
-import ConjureManagedCopyStatusDefault from "ConjureManagedCopyStatus" /* 11166 */;
-import ShieldIcon from "ShieldIcon" /* 11383 */;
-import conjurePublishReview from "conjurePublishReview" /* 13060 */;
-import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 13061 */;
-import ConjureAddToServerProfileDefault from "ConjureAddToServerProfile" /* 19677 */;
-import ConjureAddToServerIncludesDefault from "ConjureAddToServerIncludes" /* 19678 */;
-import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19679 */;
-import ConjurePublishRemixRowDefault from "ConjurePublishRemixRow" /* 19680 */;
+import ScreenIcon from "ScreenIcon" /* 9787 */;
+import captureConjureAppCoverDefault from "captureConjureAppCover" /* 11153 */;
+import ConjureManagedCopyStatusDefault from "ConjureManagedCopyStatus" /* 11168 */;
+import ShieldIcon from "ShieldIcon" /* 11387 */;
+import conjurePublishReview from "conjurePublishReview" /* 13071 */;
+import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 13072 */;
+import ConjureAddToServerProfileDefault from "ConjureAddToServerProfile" /* 19714 */;
+import ConjureAddToServerIncludesDefault from "ConjureAddToServerIncludes" /* 19715 */;
+import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19716 */;
+import ConjurePublishRemixRowDefault from "ConjurePublishRemixRow" /* 19717 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

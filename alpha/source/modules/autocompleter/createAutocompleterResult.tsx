@@ -1,10 +1,10 @@
-// Module ID: 9235
-// Function ID: 9236
+// Module ID: 9236
+// Function ID: 9237
 // Name: AutocompleterConstants
 // Dependencies: [6796, 2]
 // Exports: createHeaderResult
 
-// Module 9235 (AutocompleterConstants)
+// Module 9236 (AutocompleterConstants)
 import AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6796 */;
 import size from "module_2" /* 2 */;
 

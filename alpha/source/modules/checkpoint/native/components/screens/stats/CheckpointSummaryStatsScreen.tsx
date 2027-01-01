@@ -1,10 +1,10 @@
-// Module ID: 13602
-// Function ID: 13603
+// Module ID: 13613
+// Function ID: 13614
 // Name: CheckpointSummaryStatsScreen
-// Dependencies: [19, 17, 5399, 13308, 6339, 21, 575, 5398, 1363, 13551, 504, 13541, 6364, 9066, 13603, 13543, 1114, 3715, 1503, 1419, 8390, 3683, 6874, 5926, 6710, 11811, 13578, 5344, 7799, 6122, 13572, 13542, 2]
+// Dependencies: [19, 17, 5399, 13319, 6339, 21, 575, 5398, 1363, 13562, 504, 13552, 6364, 9067, 13614, 13554, 1114, 3715, 1503, 1419, 8391, 3683, 6874, 5926, 6710, 11822, 13589, 5344, 7799, 6122, 13583, 13553, 2]
 // Exports: default
 
-// Module 13602 (CheckpointSummaryStatsScreen)
+// Module 13613 (CheckpointSummaryStatsScreen)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -16,18 +16,18 @@ import CheckpointCardColors from "CheckpointCardColors" /* 6364 */;
 import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6710 */;
 import GuildIcon from "GuildIcon" /* 6874 */;
 import EmojiDefault from "Emoji" /* 7799 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9066 */;
-import FlagIcon from "FlagIcon" /* 11811 */;
-import CheckpointScreen from "CheckpointScreen" /* 13541 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 13542 */;
-import CheckpointTextDefault from "CheckpointText" /* 13543 */;
-import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 13551 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13572 */;
-import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 13578 */;
-import CheckpointRecapCard from "CheckpointRecapCard" /* 13603 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9067 */;
+import FlagIcon from "FlagIcon" /* 11822 */;
+import CheckpointScreen from "CheckpointScreen" /* 13552 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 13553 */;
+import CheckpointTextDefault from "CheckpointText" /* 13554 */;
+import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 13562 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13583 */;
+import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 13589 */;
+import CheckpointRecapCard from "CheckpointRecapCard" /* 13614 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import CheckpointStore from "CheckpointStore" /* 13308 */;
+import CheckpointStore from "CheckpointStore" /* 13319 */;
 import CheckpointConstants from "CheckpointConstants" /* 6339 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -202,14 +202,14 @@ function UserSummaryStats(stats) {
     let num2 = 240;
     const _Math = Math;
     if (1 < num) {
-      num2 = tmp5(13603).CARD_HEIGHT * num;
+      num2 = tmp5(13614).CARD_HEIGHT * num;
     }
     minResult = min(num2, checkpointScreenContentHeight);
   }
   if (null != diff) {
     const _Math2 = Math;
     const _Math3 = Math;
-    map1 = PX_24 + Math.min(Math.max(diff - tmp5(13603).CARD_HEIGHT * num, 0), PX_48 - PX_24);
+    map1 = PX_24 + Math.min(Math.max(diff - tmp5(13614).CARD_HEIGHT * num, 0), PX_48 - PX_24);
   } else {
     map1 = PX_24;
   }
@@ -246,7 +246,7 @@ function UserSummaryStats(stats) {
     const tmp2Result6 = AvatarUtilsDefault;
     applicationIconURL = tmp2Result6.getApplicationIconURL(obj3);
   }
-  let tmp28Result6 = metroImportAll(tmp5(8390).UnknownGameIcon, { size: "md", color: primaryBackgroundColor });
+  let tmp28Result6 = metroImportAll(tmp5(8391).UnknownGameIcon, { size: "md", color: primaryBackgroundColor });
   const intl = tmp5(1114).intl;
   const stringResult = intl.string(_modDef3715.s4qVni);
   const toLocaleUpperCaseResult = stringResult.toLocaleUpperCase();
@@ -305,9 +305,9 @@ function UserSummaryStats(stats) {
     let tmp39 = tmp4;
     if (tmp39) {
       let CARD_HEIGHT = minResult;
-      const CARD_WIDTH = tmp5(13603).CARD_WIDTH;
+      const CARD_WIDTH = tmp5(13614).CARD_WIDTH;
       if (minResult == null) {
-        CARD_HEIGHT = tmp5(13603).CARD_HEIGHT;
+        CARD_HEIGHT = tmp5(13614).CARD_HEIGHT;
       }
       const obj12 = { width: result / CheckpointRecapCard.CARD_HEIGHT };
       result = CARD_WIDTH * CARD_HEIGHT;

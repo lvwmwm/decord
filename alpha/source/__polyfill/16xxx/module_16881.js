@@ -1,37 +1,85 @@
 // Module ID: 16881
 // Function ID: 16882
-// Dependencies: [16882, 16885, 16867, 16889, 16890, 16886]
+// Dependencies: []
 
 // Module 16881
-import _mod16867 from "module_16867" /* 16867 */;
-import _mod16882 from "module_16882" /* 16882 */;
-import _mod16886 from "module_16886" /* 16886 */;
-import _mod16889 from "module_16889" /* 16889 */;
-import _mod16890 from "module_16890" /* 16890 */;
-import prop from "module_16885" /* 16885 */;
-
-let tmp2;
-let closure_2 = _mod16882("wks");
-const _Symbol = _mod16867.Symbol;
-if (prop) {
-  tmp2 = _Symbol.for || _mod16867.Symbol;
-  const tmp3 = _Symbol.for || _mod16867.Symbol;
-} else {
-  tmp2 = _Symbol && _mod16867.Symbol.withoutSetter || _mod16889;
+let _globalThis = typeof globalThis === "object";
+if (typeof globalThis === "object") {
+  _globalThis = globalThis;
 }
-let closure_3 = tmp2;
-
-export default (arg0) => {
-  if (!_mod16890(closure_2, arg0)) {
-    if (_mod16886) {
-      let tmp6;
-      const tmpResult = _mod16890;
-      if (tmpResult(_mod16867.Symbol, arg0)) {
-        tmp6 = tmp(16867).Symbol[arg0];
-      }
-      closure_2[arg0] = tmp6;
-    }
-    tmp6 = closure_3(`Symbol.${arg0}`);
+let tmp = _globalThis;
+if (tmp) {
+  const _Math = Math;
+  tmp = _globalThis.Math === Math;
+}
+if (tmp) {
+  tmp = _globalThis;
+}
+if (!tmp) {
+  const _window = window;
+  let _window2 = typeof window === "object";
+  if (typeof window === "object") {
+    _window2 = window;
   }
-  return closure_2[arg0];
-};
+  let tmp2 = _window2;
+  if (tmp2) {
+    const _Math2 = Math;
+    tmp2 = _window2.Math === Math;
+  }
+  if (tmp2) {
+    tmp2 = _window2;
+  }
+  tmp = tmp2;
+}
+if (!tmp) {
+  const _self = self;
+  let _self2 = typeof self === "object";
+  if (typeof self === "object") {
+    _self2 = self;
+  }
+  let tmp3 = _self2;
+  if (tmp3) {
+    const _Math3 = Math;
+    tmp3 = _self2.Math === Math;
+  }
+  if (tmp3) {
+    tmp3 = _self2;
+  }
+  tmp = tmp3;
+}
+if (!tmp) {
+  let tmp5 = typeof global === "object";
+  if (typeof global === "object") {
+    tmp5 = global;
+  }
+  let tmp6 = tmp5;
+  if (tmp6) {
+    const _Math4 = Math;
+    tmp6 = tmp5.Math === Math;
+  }
+  if (tmp6) {
+    tmp6 = tmp5;
+  }
+  tmp = tmp6;
+}
+if (!tmp) {
+  let self = typeof this === "object";
+  if (typeof this === "object") {
+    self = this;
+  }
+  let tmp7 = self;
+  if (tmp7) {
+    const _Math5 = Math;
+    tmp7 = self.Math === Math;
+  }
+  if (tmp7) {
+    tmp7 = self;
+  }
+  tmp = tmp7;
+}
+if (!tmp) {
+  const _Function = Function;
+  tmp = Function("return this")();
+}
+
+export default tmp;

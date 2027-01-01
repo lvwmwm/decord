@@ -1,22 +1,22 @@
-// Module ID: 15319
-// Function ID: 15320
+// Module ID: 15333
+// Function ID: 15334
 // Name: useConjureProjectInteractiveTargets
-// Dependencies: [32, 19, 8052, 8008, 8064, 8005, 11050, 5581, 8011, 504, 11059, 11152, 1114, 4499, 5405, 2]
+// Dependencies: [32, 19, 8053, 8009, 8065, 8006, 11052, 5581, 8012, 504, 11061, 11154, 1114, 4499, 5405, 2]
 // Exports: getConjureInteractiveTargetLabel, resolveActiveFrameTarget, useConjureSurfaceOrderDraft
 
-// Module 15319 (useConjureProjectInteractiveTargets)
+// Module 15333 (useConjureProjectInteractiveTargets)
 import intl3 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import conjurePreviewTargets from "conjurePreviewTargets" /* 8011 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8052 */;
-import conjurePinnableProject from "conjurePinnableProject" /* 11050 */;
-import conjurePreviewConnection from "conjurePreviewConnection" /* 11152 */;
+import conjurePreviewTargets from "conjurePreviewTargets" /* 8012 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8053 */;
+import conjurePinnableProject from "conjurePinnableProject" /* 11052 */;
+import conjurePreviewConnection from "conjurePreviewConnection" /* 11154 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjurePreviewSurfaceOrderStore from "ConjurePreviewSurfaceOrderStore" /* 8008 */;
-import ConjureLastPublishStatusStore from "ConjureLastPublishStatusStore" /* 8064 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
+import ConjurePreviewSurfaceOrderStore from "ConjurePreviewSurfaceOrderStore" /* 8009 */;
+import ConjureLastPublishStatusStore from "ConjureLastPublishStatusStore" /* 8065 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

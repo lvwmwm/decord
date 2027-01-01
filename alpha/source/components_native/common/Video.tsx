@@ -1,17 +1,17 @@
-// Module ID: 9142
-// Function ID: 9143
+// Module ID: 9143
+// Function ID: 9144
 // Name: common/Video
-// Dependencies: [32, 19, 17, 21, 5398, 575, 9143, 5431, 9103, 7574, 6122, 1114, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 9144, 5431, 9104, 7574, 6122, 1114, 2]
 // Exports: createVideoControls
 
-// Module 9142 (common/Video)
+// Module 9143 (common/Video)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 5431 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7574 */;
-import openMediaModal2 from "openMediaModal" /* 9103 */;
+import openMediaModal2 from "openMediaModal" /* 9104 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -79,7 +79,7 @@ class VideoComponent {
     }
     closure_1 = undefined;
     ({ httpEngine, useTextureView } = paused);
-    const _default = pauseWhileAppInactive(9143).default;
+    const _default = pauseWhileAppInactive(9144).default;
     [first, closure_1] = react.useState("active" === currentState.currentState);
     const items = [pauseWhileAppInactive];
     const effect = react.useEffect(() => {

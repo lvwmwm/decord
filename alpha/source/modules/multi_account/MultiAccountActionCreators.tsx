@@ -1,10 +1,10 @@
-// Module ID: 14025
-// Function ID: 14026
+// Module ID: 14036
+// Function ID: 14037
 // Name: MultiAccountActionCreators
-// Dependencies: [5, 502, 5302, 14021, 1071, 3, 1098, 572, 1289, 1259, 6075, 2]
+// Dependencies: [5, 502, 5302, 14032, 1071, 3, 1098, 572, 1289, 1259, 6075, 2]
 // Exports: invalidatePushSyncTokens, moveAccount, removeAccount, reportAccountSwitchTimeout, switchAccount, updatePushSyncToken, validateMultiAccountTokens
 
-// Module 14025 (MultiAccountActionCreators)
+// Module 14036 (MultiAccountActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import TokenManagerAll from "TokenManager" /* 1098 */;
@@ -12,7 +12,7 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import MultiAccountStore from "MultiAccountStore" /* 14021 */;
+import MultiAccountStore from "MultiAccountStore" /* 14032 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 20328
-// Function ID: 20329
+// Module ID: 20334
+// Function ID: 20335
 // Name: ConjureHomeScreen
-// Dependencies: [32, 19, 17, 5981, 21, 5398, 575, 1510, 11367, 504, 19612, 19608, 5926, 1114, 4499, 5940, 2]
+// Dependencies: [32, 19, 17, 5981, 21, 5398, 575, 1510, 11371, 504, 19625, 19622, 5926, 1114, 4499, 5940, 5355, 12713, 2]
 // Exports: default
 
-// Module 20328 (ConjureHomeScreen)
+// Module 20334 (ConjureHomeScreen)
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -159,5 +159,12 @@ export default function ConjureHomeScreen(navigation) {
       tmp15Result = tmp15(tmp16, obj8);
     }
   }
-  return ref(first, obj5);
+  const tmp15Result3 = ref(first, obj5);
+  let tmp15Result4 = tmp15Result3;
+  const tmp2Result = tmp2(tmp3[16]);
+  if (tmp2Result.isDuo()) {
+    const obj12 = { children: tmp15Result3 };
+    tmp15Result4 = tmp15(projectId(tmp3[17]), obj12);
+  }
+  return tmp15Result4;
 };

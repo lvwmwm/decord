@@ -1,14 +1,14 @@
-// Module ID: 11161
-// Function ID: 11162
+// Module ID: 11163
+// Function ID: 11164
 // Name: ConjureViewsActionCreators
-// Dependencies: [8005, 11059, 11158, 572, 2]
+// Dependencies: [8006, 11061, 11160, 572, 2]
 // Exports: setConjurePendingViewPlacement
 
-// Module 11161 (ConjureViewsActionCreators)
+// Module 11163 (ConjureViewsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11059 */;
-import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 11158 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11061 */;
+import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 11160 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/views/ConjureViewsActionCreators.tsx");

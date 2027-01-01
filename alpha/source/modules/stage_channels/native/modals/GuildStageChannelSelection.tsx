@@ -1,10 +1,10 @@
-// Module ID: 15255
-// Function ID: 15256
+// Module ID: 15269
+// Function ID: 15270
 // Name: GuildStageChannelSelection
-// Dependencies: [19, 5340, 1392, 21, 5398, 9375, 6023, 2027, 5835, 9373, 2128, 1114, 5926, 2]
+// Dependencies: [19, 5340, 1392, 21, 5398, 9377, 6023, 2027, 5835, 9375, 2128, 1114, 5926, 2]
 // Exports: default
 
-// Module 15255 (GuildStageChannelSelection)
+// Module 15269 (GuildStageChannelSelection)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2027 */;
@@ -52,7 +52,7 @@ export default function GuildStageChannelSelection(channel) {
       selectedItem: id,
       hasIcons: false
     };
-    const tmp4 = asyncRequire(9373, dependencyMap.paths);
+    const tmp4 = asyncRequire(9375, dependencyMap.paths);
     intl = intl2.intl;
     id = undefined;
     if (channel != null) {

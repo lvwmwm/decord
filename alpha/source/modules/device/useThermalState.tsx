@@ -1,13 +1,13 @@
-// Module ID: 17003
-// Function ID: 17004
+// Module ID: 17017
+// Function ID: 17018
 // Name: useThermalState
-// Dependencies: [17004, 1383, 5819, 2]
+// Dependencies: [17018, 1383, 5819, 2]
 // Exports: default, getThermalState
 
-// Module 17003 (useThermalState)
+// Module 17017 (useThermalState)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import ThermalUtilsDefault from "ThermalUtils" /* 5819 */;
-import ThermalStates from "ThermalStates" /* 17004 */;
+import ThermalStates from "ThermalStates" /* 17018 */;
 import size from "module_2" /* 2 */;
 
 function _getThermalState(rawThermalState) {

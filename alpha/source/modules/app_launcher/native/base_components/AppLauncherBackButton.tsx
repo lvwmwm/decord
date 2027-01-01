@@ -1,13 +1,13 @@
-// Module ID: 13780
-// Function ID: 13781
+// Module ID: 13791
+// Function ID: 13792
 // Name: AppLauncherBackButton
-// Dependencies: [19, 21, 1510, 8273, 7056, 7108, 1114, 2]
+// Dependencies: [19, 21, 1510, 8274, 7056, 7108, 1114, 2]
 // Exports: default
 
-// Module 13780 (AppLauncherBackButton)
+// Module 13791 (AppLauncherBackButton)
 import Fragment from "Fragment" /* 21 */;
 import Link from "Link" /* 1510 */;
-import IconButton2 from "IconButton" /* 8273 */;
+import IconButton2 from "IconButton" /* 8274 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

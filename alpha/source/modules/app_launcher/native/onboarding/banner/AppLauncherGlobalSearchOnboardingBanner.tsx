@@ -1,10 +1,10 @@
-// Module ID: 13765
-// Function ID: 13766
+// Module ID: 13776
+// Function ID: 13777
 // Name: AppLauncherGlobalSearchOnboardingBanner
-// Dependencies: [19, 17, 1508, 5245, 21, 5398, 575, 6997, 12121, 1114, 2]
+// Dependencies: [19, 17, 1508, 5245, 21, 5398, 575, 6997, 12132, 1114, 2]
 // Exports: default
 
-// Module 13765 (AppLauncherGlobalSearchOnboardingBanner)
+// Module 13776 (AppLauncherGlobalSearchOnboardingBanner)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -50,7 +50,7 @@ export default function GlobalSearchCoachmark(markAsDismissed) {
   }, items);
   let tmp3 = null;
   if (visible) {
-    const Coachmark = markAsDismissed(12121).Coachmark;
+    const Coachmark = markAsDismissed(12132).Coachmark;
     const intl = markAsDismissed(1114).intl;
     const intl2 = markAsDismissed(1114).intl;
     size = { x: 0, y: -40, width: diff, height: 40 };

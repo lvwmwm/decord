@@ -1,277 +1,204 @@
-// Module ID: 19709
-// Function ID: 19710
+// Module ID: 19697
+// Function ID: 19698
 // Name: ConjureEditorFooter
-// Dependencies: [109, 19, 17, 5399, 21, 1662, 575, 5398, 19710, 5945, 15208, 7997, 11516, 1114, 4499, 11517, 5599, 504, 5952, 5946, 8087, 5953, 5926, 11532, 19059, 19711, 9014, 2]
+// Dependencies: [109, 19, 17, 21, 1662, 575, 5945, 5398, 19698, 5917, 15222, 7998, 1114, 4499, 5926, 5946, 8088, 5953, 15213, 11378, 19655, 2]
 // Exports: default
 
-// Module 19709 (ConjureEditorFooter)
+// Module 19697 (ConjureEditorFooter)
 import nativeDefault from "native" /* 575 */;
-import _mod1662 from "module_1662" /* 1662 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import Text_Text from "Text/Text" /* 5926 */;
 import ButtonConstants from "ButtonConstants" /* 5945 */;
-import timing_timing from "timing/timing" /* 5952 */;
-import ConjureEditorIconButton from "ConjureEditorIconButton" /* 19710 */;
+import ConjureShimmerDefault from "ConjureShimmer" /* 11378 */;
+import ConjureWorkingWandDefault from "ConjureWorkingWand" /* 15213 */;
+import useConjureActivityLineDefault from "useConjureActivityLine" /* 15222 */;
+import ExperimentalDirectSelectIcon2 from "ExperimentalDirectSelectIcon" /* 19655 */;
+import ConjureEditorIconButton from "ConjureEditorIconButton" /* 19698 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import Fragment from "Fragment" /* 21 */;
+import module_1662 from "module_1662" /* 1662 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
-const require = globalThis.__r;
-const module_1662 = _mod1662;
-let importDefault, set, set2;
+const ConjureEditorIconButtonDefault = ConjureEditorIconButton;
+let dependencyMap, importDefault;
 
-let Pressable;
+let c10;
 let c9;
 let metroImportAll;
-let metroRequire;
 let obj2;
 let obj3;
 let obj4;
-let rect;
+let obj5;
+let obj6;
+let obj7;
 let rect1;
-let rect2;
 let size;
-let size1;
 let closure_3 = ["style"];
-({ View: metroRequire, Pressable } = react_native);
-({ jsx: metroImportAll, jsxs: c9 } = Fragment);
-let closure_10 = module_1662.createAnimatedComponent(Pressable);
+const Pressable = react_native.Pressable;
+let View = react_native.View;
+({ jsx: metroImportAll, Fragment: c9, jsxs: c10 } = Fragment);
+let closure_11 = module_1662.createAnimatedComponent(Pressable);
+const PX_32 = nativeDefault.space.PX_32;
+const rect = { top: ButtonConstants.BUTTON_BORDER_WIDTH, bottom: ButtonConstants.BUTTON_BORDER_WIDTH, right: ButtonConstants.BUTTON_BORDER_WIDTH, left: 0 };
 let items = [nativeDefault.unsafe_rawColors.ILLO_BLUE_40, nativeDefault.unsafe_rawColors.ILLO_PINK_40];
-let items1 = [nativeDefault.unsafe_rawColors.ILLO_BLUE_40, nativeDefault.unsafe_rawColors.ILLO_PURPLE_40, nativeDefault.unsafe_rawColors.ILLO_PINK_40];
 const start = { x: 0, y: 0.5 };
 const end = { x: 1, y: 0.5 };
 let createStyles = createStyles_mod;
-let obj = { footer: obj2, prompt: obj3, workingTint: rect, promptPress: obj4, promptText: { flex: 1 }, statusLine: { flex: 1, overflow: "hidden" }, avatarWrap: size, avatarHalo: rect1, avatarInner: size1, unreadBadge: rect2 };
-obj2 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_4 };
+let obj = { footer: obj2, prompt: obj3, workingTint: rect1, promptPress: obj4, promptPressWithAnnotate: obj5, promptText: { flex: 1 }, statusLine: { flex: 1, minWidth: 0, overflow: "hidden" }, annotateButton: obj6, annotateInner: size, annotateInnerActive: obj7, annotateInnerPressed: { opacity: 0.7 }, annotateInnerDisabled: { opacity: 0.4 } };
+obj2 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_4 };
 createStyles = createStyles.createStyles;
-obj3 = { flex: 1, flexDirection: "row", alignItems: "center", minHeight: ConjureEditorIconButton.CONJURE_EDITOR_BUTTON_SIZES.lg, borderWidth: ButtonConstants.BUTTON_BORDER_WIDTH, borderRadius: nativeDefault.radii.round, overflow: "hidden" };
-rect = { position: "absolute", top: -ButtonConstants.BUTTON_BORDER_WIDTH, bottom: -ButtonConstants.BUTTON_BORDER_WIDTH, left: -ButtonConstants.BUTTON_BORDER_WIDTH, right: -ButtonConstants.BUTTON_BORDER_WIDTH, opacity: 0.18 };
-obj4 = { flex: 1, alignSelf: "stretch", flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_10, paddingLeft: nativeDefault.space.PX_16, paddingRight: nativeDefault.space.PX_6 - ButtonConstants.BUTTON_BORDER_WIDTH };
-size = { width: 28 + nativeDefault.space.PX_4, height: 28 + nativeDefault.space.PX_4, alignItems: "center", justifyContent: "center" };
-rect1 = { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, borderRadius: nativeDefault.radii.round, overflow: "hidden" };
-size1 = { width: 28, height: 28, borderRadius: nativeDefault.radii.round, overflow: "hidden" };
-rect2 = { position: "absolute", top: -1, right: -1, borderRadius: nativeDefault.radii.round, borderWidth: 2, borderColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
-let closure_15 = createStyles(obj);
-let closure_16 = { code: "(function ConjureEditorFooterTsx1(){let[working,pulse]=this.__closure;return{opacity:working?0.35+pulse.get()*0.65:0,transform:[{scale:working?0.98+pulse.get()*0.08:1}]};})" };
+obj3 = { flex: 1, minWidth: 0, flexDirection: "row", alignItems: "center", minHeight: ConjureEditorIconButton.CONJURE_EDITOR_BUTTON_SIZES.lg, borderWidth: ButtonConstants.BUTTON_BORDER_WIDTH, borderColor: nativeDefault.colors.BORDER_MUTED, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, overflow: "hidden" };
+rect1 = { position: "absolute", top: -ButtonConstants.BUTTON_BORDER_WIDTH, bottom: -ButtonConstants.BUTTON_BORDER_WIDTH, left: -ButtonConstants.BUTTON_BORDER_WIDTH, right: -ButtonConstants.BUTTON_BORDER_WIDTH, opacity: 0.16 };
+obj4 = { flex: 1, minWidth: 0, alignSelf: "stretch", flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingLeft: nativeDefault.space.PX_12, paddingRight: nativeDefault.space.PX_12 };
+obj5 = { paddingRight: nativeDefault.space.PX_4 };
+obj6 = { width: ButtonConstants.MINIMUM_HIT_AREA, minHeight: ConjureEditorIconButton.CONJURE_EDITOR_BUTTON_SIZES.lg - 2 * ButtonConstants.BUTTON_BORDER_WIDTH, alignSelf: "stretch", alignItems: "center", justifyContent: "center", flexShrink: 0 };
+size = { width: PX_32, height: PX_32, borderRadius: nativeDefault.radii.sm, alignItems: "center", justifyContent: "center" };
+obj7 = { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
+let closure_16 = createStyles(obj);
 size = size_mod;
-let result = size.fileFinishedImporting("modules/conjure/builder/native/ConjureEditorFooter.tsx");
+const result = size.fileFinishedImporting("modules/conjure/builder/native/ConjureEditorFooter.tsx");
 
-export default function ConjureEditorFooter(guildId) {
-  let closure_1;
-  let intl4;
+export default function ConjureEditorFooter(annotateAction) {
+  let annotateInner;
+  let children;
+  let intl3;
+  let items1;
+  let items2;
+  let items3;
   let items4;
   let items5;
-  let items6;
-  let items7;
-  let items8;
-  let items9;
-  let obj12;
-  let obj15;
+  let obj11;
+  let obj14;
+  let obj9;
   let onOpenChat;
   let onOpenMenu;
   let paused;
   let projectId;
-  let tmp19;
-  let tmp20;
-  let tmp21;
-  let tmp29Result6;
-  let tmp29Result7;
-  let useReducedMotion;
-  ({ projectId, paused } = guildId);
-  guildId = guildId.guildId;
+  let tmp22Result2;
+  ({ projectId, paused } = annotateAction);
   if (paused === undefined) {
     paused = false;
   }
-  let surfaceActions = guildId.surfaceActions;
-  if (surfaceActions === undefined) {
-    surfaceActions = [];
+  annotateAction = annotateAction.annotateAction;
+  if (annotateAction === undefined) {
+    annotateAction = null;
   }
-  importDefault = undefined;
-  let stateFromStores;
-  let sharedValue;
-  ({ onOpenMenu, onOpenChat } = guildId);
-  const tmp = closure_15();
-  let tmp2 = importDefault;
-  let tmp3 = stateFromStores;
-  const tmp4 = require("useConjureActivityLine")(projectId);
-  importDefault = tmp5;
-  let obj = paused(stateFromStores[11]);
-  const tmp7 = null != obj.useConjureProjectBadge(projectId) && !tmp5;
-  const arr2 = tmp2(tmp3[12])(projectId);
-  const intl = tmp6(tmp3[13]).intl;
-  const stringResult = intl.string(tmp2(tmp3[14]).vq1Qlq);
-  let tmp9 = tmp4;
-  if (null == tmp4) {
+  let publishAction = annotateAction.publishAction;
+  if (publishAction === undefined) {
+    publishAction = null;
+  }
+  dependencyMap = undefined;
+  ({ onOpenMenu, onOpenChat } = annotateAction);
+  const tmp3 = closure_16();
+  importDefault = tmp3;
+  const tmp4 = annotateAction;
+  let tmp5 = dependencyMap;
+  let obj = annotateAction(5917);
+  const token = obj.useToken(nativeDefault.colors.TEXT_BRAND);
+  const tmp8 = useConjureActivityLineDefault(projectId);
+  dependencyMap = tmp8;
+  const tmp4Result = tmp4(7998);
+  const tmp11 = null != tmp4Result.useConjureProjectBadge(projectId) && null == tmp8;
+  const intl = tmp4(1114).intl;
+  const stringResult = intl.string(_modDef4499.vq1Qlq);
+  let tmp13 = tmp8;
+  if (null == tmp8) {
     let combined = stringResult;
-    if (tmp7) {
-      const intl2 = tmp6(tmp3[13]).intl;
+    if (tmp11) {
+      const intl2 = tmp4(1114).intl;
       const _HermesInternal = HermesInternal;
-      combined = "" + stringResult + ", " + intl2.string(tmp2(tmp3[14])["N+3Pzk"]);
+      combined = "" + stringResult + ", " + intl2.string(tmp6(4499)["N+3Pzk"]);
     }
-    tmp9 = combined;
+    tmp13 = combined;
   }
-  let combined1 = tmp9;
-  if (arr2.length > 0) {
-    const intl3 = tmp6(tmp3[13]).intl;
-    const _HermesInternal2 = HermesInternal;
-    const stringResult1 = intl3.string(tmp2(tmp3[14]).pQZqMA);
-    const tmp6Result = paused(tmp3[15]);
-    combined1 = "" + tmp9 + ", " + stringResult1 + ": " + tmp6Result.getListSummaryLabel(arr2.map((item) => {
-      const obj = paused(stateFromStores[16]);
-      return obj.getName(item);
-    }), arr2.length);
-  }
-  items = [AccessibilityStore];
-  const tmp6Result7 = paused(tmp3[17]);
-  stateFromStores = tmp6Result7.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
-  const tmp6Result8 = paused(tmp3[5]);
-  sharedValue = tmp6Result8.useSharedValue(0);
-  items1 = [paused, sharedValue, stateFromStores, tmp5];
-  const effect = react.useEffect(() => {
-    let Easing;
-    let Easing2;
-    if (closure_1) {
-      const tmp2 = paused;
-      if (!tmp2) {
-        let fn;
-        const tmp3 = stateFromStores;
-        if (!tmp3) {
-          set = sharedValue.set;
-          const withRepeat = _mod1662.withRepeat;
-          _mod1662;
-          const withSequence = _mod1662.withSequence;
-          _mod1662;
-          let obj = { duration: 900, easing: Easing.inOut(_mod1662.Easing.ease) };
-          const withTiming = timing_timing.withTiming;
-          timing_timing;
-          Easing = _mod1662.Easing;
-          const withTimingResult = withTiming(1, obj);
-          const obj2 = { duration: 900, easing: Easing2.inOut(_mod1662.Easing.ease) };
-          const withTiming2 = timing_timing.withTiming;
-          timing_timing;
-          Easing2 = _mod1662.Easing;
-          const result = set(withRepeat(withSequence(withTimingResult, withTiming2(0.25, obj2)), -1, false));
-          fn = () => {
-            const obj = paused(stateFromStores[5]);
-            return obj.cancelAnimation(sharedValue);
-          };
-        }
-        return fn;
-      }
-    }
-    const obj3 = _mod1662;
-    obj3.cancelAnimation(sharedValue);
-    let num4 = 0;
-    set2 = sharedValue.set;
-    if (closure_1) {
-      num4 = 0;
-      if (stateFromStores) {
-        num4 = 0.5;
-      }
-    }
-    set2(num4);
-  }, items1);
-  const items2 = [closure_16, tmp5, sharedValue];
-  let c0;
-  let c1;
-  [tmp19, tmp20, tmp21] = items2;
-  const tmp6Result9 = paused(tmp3[5]);
-  class ConjureEditorFooterTsx1 {
-    constructor() {
-      let num = 0;
-      if (c0) {
-        num = 0.35 + 0.65 * _undefined.get();
-      }
-      let num4 = 1;
-      const obj = { opacity: num, transform: items };
-      if (c0) {
-        num4 = 0.98 + 0.08 * _undefined.get();
-      }
-      items = [{ scale: num4 }];
-      return obj;
-    }
-  }
-  const items3 = [tmp20, tmp21];
-  ConjureEditorFooterTsx1.__closure = items3;
-  ConjureEditorFooterTsx1.__workletHash = 5737557315508;
-  ConjureEditorFooterTsx1.__initData = tmp19;
-  const animatedStyle = tmp6Result9.useAnimatedStyle(ConjureEditorFooterTsx1);
-  const tmp6Result10 = paused(tmp3[5]);
-  const sharedValue1 = tmp6Result10.useSharedValue(0);
-  const tmp6Result11 = paused(tmp3[19]);
-  const buttonPressAnimationProps = tmp6Result11.useButtonPressAnimationProps(sharedValue1);
+  items = [tmp8];
+  const callback = react.useCallback(() => {
+    const obj = { variant: "body-sm/normal", color: "text-strong", lineClamp: 1, ellipsizeMode: "tail", children };
+    return metroImportAll(Text_Text.Text, obj);
+  }, items);
+  const tmp4Result3 = tmp4(1662);
+  const sharedValue = tmp4Result3.useSharedValue(0);
+  const tmp4Result4 = tmp4(5946);
+  const buttonPressAnimationProps = tmp4Result4.useButtonPressAnimationProps(sharedValue);
   const style = buttonPressAnimationProps.style;
-  let obj2 = { style: tmp.footer, children: items4 };
-  const tmp25 = _objectWithoutProperties(buttonPressAnimationProps, sharedValue);
-  const tmp6Result12 = paused(tmp3[19]);
-  const buttonPillStyles = tmp6Result12.useButtonPillStyles("secondary", sharedValue1);
-  let obj3 = { IconComponent: tmp6(tmp3[20]).MoreHorizontalIcon, onPress: onOpenMenu, accessibilityLabel: intl4.string(tmp6(tmp3[13]).t["UKOtz+"]) };
-  const tmp2Result = tmp2(tmp3[8]);
-  intl4 = tmp6(tmp3[13]).intl;
-  items4 = [
-    closure_8(tmp2Result, obj3),
-    surfaceActions.map((IconComponent) => {
-      const obj = { IconComponent: IconComponent.IconComponent, onPress: IconComponent.onPress, accessibilityLabel: IconComponent.accessibilityLabel, active: IconComponent.active, disabled: IconComponent.disabled };
-      return closure_1_8(closure_1(stateFromStores[8]), obj, IconComponent.key);
-    }),
-
-  ];
-  const obj4 = { style: items5, children: items6 };
-  items5 = [tmp.prompt, buttonPillStyles, style];
-  let tmp29Result = null;
-  const View = tmp2(tmp3[5]).View;
-  if (null != tmp4) {
-    const obj5 = { colors: items, start, end, style: tmp.workingTint };
-    tmp29Result = tmp29(tmp2(tmp3[21]), obj5);
+  let obj2 = { style: tmp3.footer, children: items1 };
+  const obj3 = { IconComponent: tmp4(8088).MoreHorizontalIcon, onPress: onOpenMenu, accessibilityLabel: intl3.string(tmp4(1114).t["UKOtz+"]) };
+  const tmp19 = _objectWithoutProperties(buttonPressAnimationProps, closure_3);
+  const tmp6Result = ConjureEditorIconButtonDefault;
+  intl3 = tmp4(1114).intl;
+  items1 = [closure_8(tmp6Result, obj3), , ];
+  const obj4 = { style: items2, children: items3 };
+  items2 = [tmp3.prompt, style];
+  let tmp22Result = null;
+  View = tmp6(1662).View;
+  if (null != tmp8) {
+    const obj5 = { colors: items, start, end, style: tmp3.workingTint, pointerEvents: "none" };
+    tmp22Result = tmp22(tmp6(5953), obj5);
   }
-  items6 = [tmp29Result, ];
-  const obj6 = { style: tmp.promptPress, onPress: onOpenChat, accessibilityRole: "button", accessibilityLabel: combined1, children: items7 };
-  const merged = Object.assign(tmp25);
-  const tmp35 = closure_10;
-  if (null != tmp4) {
-    const obj7 = { style: tmp.statusLine, children: tmp29Result6 };
-    if (paused) {
-      const obj8 = { variant: "body-md/normal", color: "text-strong", lineClamp: 1, children: tmp4 };
-      tmp29Result6 = tmp29(tmp6(tmp3[22]).Text, obj8);
-    } else {
-      const obj9 = { text: tmp4, variant: "body-md/normal", color: "text-strong" };
-      tmp29Result6 = tmp29(tmp6(tmp3[23]).AIShimmer, obj9);
-    }
-    tmp29Result7 = tmp29(tmp28, obj7);
+  items3 = [tmp22Result, , ];
+  const obj6 = { style: items4, onPress: onOpenChat, accessibilityRole: "button", accessibilityLabel: tmp13, children: tmp22Result2 };
+  const merged = Object.assign(tmp19);
+  items4 = [tmp3.promptPress, null != annotateAction && null == tmp8 && tmp3.promptPressWithAnnotate];
+  const tmp28 = closure_11;
+  if (null != tmp8) {
+    const obj7 = { children: items5 };
+    const obj8 = { importantForAccessibility: "no-hide-descendants", accessibilityElementsHidden: true, children: closure_8(ConjureWorkingWandDefault, obj9) };
+    obj9 = { size: 20, paused };
+    items5 = [closure_8(View, obj8), ];
+    const obj10 = { style: tmp3.statusLine, children: closure_8(ConjureShimmerDefault, obj11) };
+    obj11 = { renderFace: callback, live: !paused, tint: token };
+    items5[1] = closure_8(View, obj10);
+    tmp22Result2 = tmp20(closure_9, obj7);
   } else {
-    const obj10 = { variant: "body-md/normal", color: "text-muted", lineClamp: 1, style: tmp.promptText, children: stringResult };
-    tmp29Result7 = tmp29(tmp6(tmp3[22]).Text, obj10);
+    const obj12 = { variant: "body-sm/normal", color: "text-muted", lineClamp: 1, style: tmp3.promptText, children: stringResult };
+    tmp22Result2 = tmp22(tmp4(5926).Text, obj12);
   }
-  items7 = [tmp29Result7, , ];
-  let tmp29Result8 = null;
-  if (arr2.length > 0) {
-    const obj11 = { importantForAccessibility: "no-hide-descendants", accessibilityElementsHidden: true, children: closure_8(tmp2(tmp3[24]), obj12) };
-    obj12 = { projectId, guildId, maxAvatars: 2, animate: !paused };
-    tmp29Result8 = tmp29(tmp28, obj11);
+  items3[1] = closure_8(tmp28, obj6);
+  let tmp22Result3 = null;
+  if (null != annotateAction && null == tmp8) {
+    const obj13 = {
+      style: tmp3.annotateButton,
+      hitSlop: rect,
+      onPress: null,
+      disabled: null,
+      accessibilityRole: "button",
+      accessibilityLabel: null,
+      accessibilityState: obj14,
+      children(pressed) {
+          let ExperimentalDirectSelectIcon;
+          let obj2;
+          let annotateInnerPressed = pressed.pressed;
+          items = [annotateInner.annotateInner, , , ];
+          let annotateInnerActive = annotateAction.active;
+          const tmp2 = View;
+          if (annotateInnerActive) {
+            annotateInnerActive = tmp3.annotateInnerActive;
+          }
+          items[1] = annotateInnerActive;
+          if (annotateInnerPressed) {
+            annotateInnerPressed = tmp3.annotateInnerPressed;
+          }
+          items[2] = annotateInnerPressed;
+          const tmp5 = annotateAction.disabled && annotateInner.annotateInnerDisabled;
+          items[3] = tmp5;
+          const obj = { style: items, children: metroImportAll(ExperimentalDirectSelectIcon, obj2) };
+          ExperimentalDirectSelectIcon = ExperimentalDirectSelectIcon2.ExperimentalDirectSelectIcon;
+          const active = tmp4.active;
+          const colors = nativeDefault.colors;
+          obj2 = { size: "refresh_sm", color: active ? colors.ICON_OVERLAY_LIGHT : colors.INTERACTIVE_ICON_DEFAULT };
+          return metroImportAll(tmp2, obj);
+        }
+    };
+    ({ onPress: obj16.onPress, disabled: obj16.disabled, accessibilityLabel: obj16.accessibilityLabel } = annotateAction);
+    obj14 = { selected: null, disabled: null };
+    ({ active: obj17.selected, disabled: obj17.disabled } = annotateAction);
+    tmp22Result3 = tmp22(Pressable, obj13);
   }
-  items7[1] = tmp29Result8;
-  let tmp29Result9 = null;
-  const obj13 = { style: tmp.avatarWrap, importantForAccessibility: "no-hide-descendants", accessibilityElementsHidden: true, children: items9 };
-  if (null != tmp4) {
-    const obj14 = { style: items8, children: closure_8(tmp2(tmp3[21]), obj15) };
-    items8 = [tmp.avatarHalo, animatedStyle];
-    const View2 = tmp2(tmp3[5]).View;
-    obj15 = { colors: items1, start, end, style: tmp.avatarHalo };
-    tmp29Result9 = tmp29(View2, obj14);
-  }
-  items9 = [tmp29Result9, , ];
-  const obj16 = { style: tmp.avatarInner, children: closure_8(paused(tmp3[25]).ConjureAvatar, { size: 28 }) };
-  items9[1] = closure_8(closure_6, obj16);
-  let tmp29Result10 = null;
-  if (tmp7) {
-    const obj17 = { style: tmp.unreadBadge, children: closure_8(paused(tmp3[26]).IndicatorDot, { variant: "primary", size: "sm" }) };
-    tmp29Result10 = tmp29(tmp28, obj17);
-  }
-  items9[2] = tmp29Result10;
-  items7[2] = closure_9(closure_6, obj13);
-  items6[1] = closure_9(tmp35, obj6);
-  items4[2] = closure_9(View, obj4);
-  return closure_9(closure_6, obj2);
+  items3[2] = tmp22Result3;
+  items1[1] = closure_10(View, obj4);
+  items1[2] = publishAction;
+  return closure_10(View, obj2);
 };

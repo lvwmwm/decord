@@ -1,15 +1,15 @@
-// Module ID: 12336
-// Function ID: 12337
+// Module ID: 12347
+// Function ID: 12348
 // Name: QuestDockGestureContext
-// Dependencies: [19, 12284, 6272, 12286, 21, 7610, 1503, 1662, 12328, 1637, 12285, 11504, 2]
+// Dependencies: [19, 12295, 6272, 12297, 21, 7610, 1503, 1662, 12339, 1637, 12296, 11515, 2]
 
-// Module 12336 (QuestDockGestureContext)
+// Module 12347 (QuestDockGestureContext)
 import Fragment from "Fragment" /* 21 */;
 import QuestConstants from "QuestConstants" /* 6272 */;
-import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 11504 */;
-import QuestDockConstants from "QuestDockConstants" /* 12286 */;
+import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 11515 */;
+import QuestDockConstants from "QuestDockConstants" /* 12297 */;
 import react from "react" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 12284 */;
+import QuestDockStore from "QuestDockStore" /* 12295 */;
 import "ReanimatedHelperTypes";
 import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7610 */;
 import size_mod from "module_2" /* 2 */;
@@ -18,7 +18,7 @@ let ReanimatedHelperTypes;
 const QuestDockMode = QuestConstants.QuestDockMode;
 const height = QuestDockConstants.QUEST_DOCK_COLLAPSED_HEIGHT;
 const jsx = Fragment.jsx;
-const obj = { questDockWrapperSpecs: ReanimatedHelperTypes.createFakeSharedValue({ width: 0, height: 0, x: 0, y: 0, prevDeltaY: 0 }), windowDimensions: ReanimatedHelperTypes.createFakeSharedValue({ width: 0, height: 0, maxContentHeight: 0, landscape: false }), activeQuestDockMode: ReanimatedHelperTypes.createFakeSharedValue(QuestDockMode.COLLAPSED), minExpandedContentHeight: ReanimatedHelperTypes.createFakeSharedValue(0), contentScrollOffset: ReanimatedHelperTypes.createFakeSharedValue(null), panGestureRef: { current: "DARK" } };
+const obj = { questDockWrapperSpecs: ReanimatedHelperTypes.createFakeSharedValue({ width: 0, height: 0, x: 0, y: 0, prevDeltaY: 0 }), windowDimensions: ReanimatedHelperTypes.createFakeSharedValue({ width: 0, height: 0, maxContentHeight: 0, landscape: false }), activeQuestDockMode: ReanimatedHelperTypes.createFakeSharedValue(QuestDockMode.COLLAPSED), minExpandedContentHeight: ReanimatedHelperTypes.createFakeSharedValue(0), contentScrollOffset: ReanimatedHelperTypes.createFakeSharedValue(null), panGestureRef: { current: "diversity" } };
 const createContext = react.createContext;
 ReanimatedHelperTypes = ReanimatedHelperTypes_mod;
 const context = createContext(obj);

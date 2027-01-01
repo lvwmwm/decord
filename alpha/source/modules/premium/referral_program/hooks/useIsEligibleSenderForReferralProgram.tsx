@@ -1,12 +1,12 @@
-// Module ID: 8796
-// Function ID: 8797
+// Module ID: 8797
+// Function ID: 8798
 // Name: useIsEligibleSenderForReferralProgram
-// Dependencies: [6224, 8797, 504, 2]
+// Dependencies: [6224, 8798, 504, 2]
 // Exports: useIsEligibleSenderForReferralProgram
 
-// Module 8796 (useIsEligibleSenderForReferralProgram)
+// Module 8797 (useIsEligibleSenderForReferralProgram)
 import get_initialized from "get initialized" /* 504 */;
-import useMaybeFetchReferralsRemaining from "useMaybeFetchReferralsRemaining" /* 8797 */;
+import useMaybeFetchReferralsRemaining from "useMaybeFetchReferralsRemaining" /* 8798 */;
 import ReferralTrialStore from "ReferralTrialStore" /* 6224 */;
 import size from "module_2" /* 2 */;
 

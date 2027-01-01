@@ -1,15 +1,15 @@
-// Module ID: 17571
-// Function ID: 17572
+// Module ID: 17585
+// Function ID: 17586
 // Name: TeenSubscriptionPurchasesRow
-// Dependencies: [19, 8516, 21, 504, 7880, 1114, 2935, 5926, 2]
+// Dependencies: [19, 8517, 21, 504, 7880, 1114, 2935, 5926, 2]
 // Exports: default, useShowTeenSubscriptionPurchasesRow
 
-// Module 17571 (TeenSubscriptionPurchasesRow)
+// Module 17585 (TeenSubscriptionPurchasesRow)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import _modDef2935 from "module_2935" /* 2935 */;
 import react from "react" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8516 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8517 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

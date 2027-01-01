@@ -1,15 +1,15 @@
-// Module ID: 19803
-// Function ID: 19804
+// Module ID: 19812
+// Function ID: 19813
 // Name: SnailIllocon
-// Dependencies: [19, 21, 19804, 19805, 19806, 7123, 6122, 2]
+// Dependencies: [19, 21, 19813, 19814, 19815, 7123, 6122, 2]
 
-// Module 19803 (SnailIllocon)
+// Module 19812 (SnailIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import react_native from "react-native" /* 7123 */;
-import _modDef19804 from "module_19804" /* 19804 */;
-import _modDef19805 from "module_19805" /* 19805 */;
-import _modDef19806 from "module_19806" /* 19806 */;
+import _modDef19813 from "module_19813" /* 19813 */;
+import _modDef19814 from "module_19814" /* 19814 */;
+import _modDef19815 from "module_19815" /* 19815 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -38,13 +38,13 @@ class SnailIllocon {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19804 };
+let obj2 = { uri: _modDef19813 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef19805 };
-({ uri: _modDef19805 });
-obj[3] = { uri: _modDef19806 };
+obj[2] = { uri: _modDef19814 };
+({ uri: _modDef19814 });
+obj[3] = { uri: _modDef19815 };
 SnailIllocon.asset = { kind: "illocon", width: 64, height: 64 };
-({ uri: _modDef19806 });
+({ uri: _modDef19815 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/SnailIllocon.native.tsx");
 

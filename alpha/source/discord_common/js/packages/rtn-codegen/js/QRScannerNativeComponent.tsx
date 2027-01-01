@@ -1,9 +1,9 @@
-// Module ID: 15862
-// Function ID: 15863
+// Module ID: 15876
+// Function ID: 15877
 // Name: QRScannerNativeComponent
 // Dependencies: [17, 106, 65, 2]
 
-// Module 15862 (QRScannerNativeComponent)
+// Module 15876 (QRScannerNativeComponent)
 import react_native from "react-native" /* 17 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;

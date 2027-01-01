@@ -1,10 +1,10 @@
-// Module ID: 18474
-// Function ID: 18475
+// Module ID: 18488
+// Function ID: 18489
 // Name: DevToolsShopScreen
-// Dependencies: [19, 17, 5929, 21, 5398, 575, 7519, 504, 18361, 5234, 5925, 7114, 7023, 7881, 18447, 7880, 2]
+// Dependencies: [19, 17, 5929, 21, 5398, 575, 7519, 504, 18375, 5234, 5925, 7114, 7023, 7881, 18461, 7880, 2]
 // Exports: default
 
-// Module 18474 (DevToolsShopScreen)
+// Module 18488 (DevToolsShopScreen)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,8 +15,8 @@ import TableRowGroup2 from "TableRowGroup" /* 7114 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7519 */;
 import TableSwitchRow from "TableSwitchRow" /* 7880 */;
 import FormSwitch from "FormSwitch" /* 7881 */;
-import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 18361 */;
-import DevSettingsActions from "DevSettingsActions" /* 18447 */;
+import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 18375 */;
+import DevSettingsActions from "DevSettingsActions" /* 18461 */;
 import react from "react" /* 19 */;
 import DevSettingsStore from "DevSettingsStore" /* 5929 */;
 import Fragment from "Fragment" /* 21 */;

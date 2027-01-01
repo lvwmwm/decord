@@ -1,14 +1,14 @@
-// Module ID: 9488
-// Function ID: 9489
+// Module ID: 9490
+// Function ID: 9491
 // Name: GuildEventRecurrence
-// Dependencies: [19, 17, 5250, 5262, 6037, 21, 5398, 575, 504, 9345, 9346, 9344, 9341, 1114, 7032, 9459, 5926, 9348, 1189, 9489, 2]
+// Dependencies: [19, 17, 5250, 5262, 6037, 21, 5398, 575, 504, 9347, 9348, 9346, 9343, 1114, 7032, 9461, 5926, 9350, 1189, 9491, 2]
 // Exports: default
 
-// Module 9488 (GuildEventRecurrence)
+// Module 9490 (GuildEventRecurrence)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ScheduleUtils from "ScheduleUtils" /* 9341 */;
-import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9348 */;
+import ScheduleUtils from "ScheduleUtils" /* 9343 */;
+import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9350 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -57,7 +57,7 @@ export default function GuildEventRecurrence(recurrenceId) {
   const stateFromStores = obj.useStateFromStores(items, () => GuildScheduledEventStore.getGuildScheduledEvent(guildEventId));
   let id;
   const tmp5 = guildEventId;
-  const tmp6 = guildEventId(9345);
+  const tmp6 = guildEventId(9347);
   if (stateFromStores != null) {
     id = stateFromStores.id;
   }
@@ -82,13 +82,13 @@ export default function GuildEventRecurrence(recurrenceId) {
     }
     return getChannel(channel_id);
   });
-  const useManageResourcePermissions = tmp2(9346).useManageResourcePermissions;
-  tmp2(9346);
+  const useManageResourcePermissions = tmp2(9348).useManageResourcePermissions;
+  tmp2(9348);
   if (stateFromStores2 == null) {
     stateFromStores2 = stateFromStores1;
   }
   closure_5 = useManageResourcePermissions(stateFromStores2).canManageGuildEvent(stateFromStores);
-  const tmp2Result6 = tmp2(9344);
+  const tmp2Result6 = tmp2(9346);
   const eventScheduleById = tmp2Result6.useEventScheduleById(guildEventId, recurrenceId);
   let toISOStringResult;
   if (eventScheduleById != null) {
@@ -148,7 +148,7 @@ export default function GuildEventRecurrence(recurrenceId) {
           }
         },
       style: tmp.eventHeader,
-      children: closure_8(tmp2(9459).GuildEventCardHeader, obj5)
+      children: closure_8(tmp2(9461).GuildEventCardHeader, obj5)
     };
     const PressableOpacity = tmp2(7032).PressableOpacity;
     obj5 = { isActive, event: stateFromStores, showUserCount: false, showCreator: false, recurrenceId };
@@ -180,7 +180,7 @@ export default function GuildEventRecurrence(recurrenceId) {
     const PressableOpacity2 = tmp2(7032).PressableOpacity;
     intl3 = tmp2(1114).intl;
     const _HermesInternal3 = HermesInternal;
-    obj9 = { source: tmp5(9489), size: tmp2(1189).Icon.Sizes.REFRESH_SMALL_16, style: tmp.secondarySmallIcon };
+    obj9 = { source: tmp5(9491), size: tmp2(1189).Icon.Sizes.REFRESH_SMALL_16, style: tmp.secondarySmallIcon };
     Icon = tmp2(1189).Icon;
     items6[1] = closure_8(PressableOpacity2, obj8);
     items5[1] = closure_9(stateFromStores1, obj6);

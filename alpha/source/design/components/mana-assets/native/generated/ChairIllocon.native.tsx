@@ -1,15 +1,15 @@
-// Module ID: 14362
-// Function ID: 14363
+// Module ID: 14375
+// Function ID: 14376
 // Name: ChairIllocon
-// Dependencies: [19, 21, 14363, 14364, 14365, 7123, 6122, 2]
+// Dependencies: [19, 21, 14376, 14377, 14378, 7123, 6122, 2]
 
-// Module 14362 (ChairIllocon)
+// Module 14375 (ChairIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import react_native from "react-native" /* 7123 */;
-import _modDef14363 from "module_14363" /* 14363 */;
-import _modDef14364 from "module_14364" /* 14364 */;
-import _modDef14365 from "module_14365" /* 14365 */;
+import _modDef14376 from "module_14376" /* 14376 */;
+import _modDef14377 from "module_14377" /* 14377 */;
+import _modDef14378 from "module_14378" /* 14378 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -38,13 +38,13 @@ class ChairIllocon {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef14363 };
+let obj2 = { uri: _modDef14376 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef14364 };
-({ uri: _modDef14364 });
-obj[3] = { uri: _modDef14365 };
+obj[2] = { uri: _modDef14377 };
+({ uri: _modDef14377 });
+obj[3] = { uri: _modDef14378 };
 ChairIllocon.asset = { kind: "illocon", width: 64, height: 64 };
-({ uri: _modDef14365 });
+({ uri: _modDef14378 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ChairIllocon.native.tsx");
 

@@ -1,20 +1,20 @@
-// Module ID: 19711
-// Function ID: 19712
+// Module ID: 19776
+// Function ID: 19777
 // Name: ConjureMessageAuthor
-// Dependencies: [19, 17, 21, 5398, 575, 11371, 19712, 5926, 7032, 1114, 11026, 5599, 19713, 4499, 1189, 6122, 19716, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 11375, 19777, 5926, 7032, 1114, 11028, 5599, 19778, 4499, 1189, 6122, 19781, 2]
 // Exports: ConjureAvatar, ConjureHeader, ConjureUserAvatar, ConjureUserHeader
 
-// Module 19711 (ConjureMessageAuthor)
+// Module 19776 (ConjureMessageAuthor)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 11371 */;
-import ConjureMessageTime from "ConjureMessageTime" /* 19712 */;
-import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19713 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19716 */;
+import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 11375 */;
+import ConjureMessageTime from "ConjureMessageTime" /* 19777 */;
+import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19778 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19781 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -78,7 +78,7 @@ export function ConjureUserHeader(arg0) {
   let userId;
   let messageAuthorUser;
   ({ userId, at } = arg0);
-  let obj = messageAuthorUser(11026);
+  let obj = messageAuthorUser(11028);
   messageAuthorUser = obj.useMessageAuthorUser(userId);
   const obj2 = messageAuthorUser(5599);
   const name = obj2.useName(messageAuthorUser);
@@ -112,7 +112,7 @@ export function ConjureUserAvatar(size) {
     NORMAL = messageAuthorUser(1189).AvatarSizes.NORMAL;
   }
   messageAuthorUser = undefined;
-  let obj = messageAuthorUser(11026);
+  let obj = messageAuthorUser(11028);
   messageAuthorUser = obj.useMessageAuthorUser(userId);
   const items = [messageAuthorUser];
   const callback = react.useCallback(() => {

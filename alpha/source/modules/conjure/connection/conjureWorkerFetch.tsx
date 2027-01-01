@@ -1,10 +1,10 @@
-// Module ID: 8034
-// Function ID: 8035
+// Module ID: 8035
+// Function ID: 8036
 // Name: conjureWorkerFetch
-// Dependencies: [5, 8035, 2]
+// Dependencies: [5, 8036, 2]
 // Exports: fetchConjureWorker
 
-// Module 8034 (conjureWorkerFetch)
+// Module 8035 (conjureWorkerFetch)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

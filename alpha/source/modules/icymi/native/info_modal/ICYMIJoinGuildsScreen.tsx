@@ -1,28 +1,28 @@
-// Module ID: 19495
-// Function ID: 19496
+// Module ID: 19509
+// Function ID: 19510
 // Name: ICYMIJoinGuildsScreen
-// Dependencies: [5, 32, 19, 17, 5399, 5262, 19494, 1071, 21, 19465, 575, 6874, 10997, 1662, 5952, 7592, 504, 1419, 9031, 6122, 7032, 5926, 5940, 7851, 1114, 1637, 16970, 9187, 6117, 5974, 19480, 7793, 2]
+// Dependencies: [5, 32, 19, 17, 5399, 5262, 19508, 1071, 21, 19479, 575, 6874, 10999, 1662, 5952, 7592, 504, 1419, 9032, 6122, 7032, 5926, 5940, 7851, 1114, 1637, 16984, 9188, 6117, 5974, 19494, 7793, 2]
 // Exports: default
 
-// Module 19495 (ICYMIJoinGuildsScreen)
+// Module 19509 (ICYMIJoinGuildsScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import GuildIcon from "GuildIcon" /* 6874 */;
-import ClipViewDefault from "ClipView" /* 9031 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9187 */;
-import ServerIcon2 from "ServerIcon" /* 10997 */;
-import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16970 */;
-import ICYMIInfoModalTypes from "ICYMIInfoModalTypes" /* 19480 */;
+import ClipViewDefault from "ClipView" /* 9032 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9188 */;
+import ServerIcon2 from "ServerIcon" /* 10999 */;
+import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16984 */;
+import ICYMIInfoModalTypes from "ICYMIInfoModalTypes" /* 19494 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import ICYMIPopularGuildsStore from "ICYMIPopularGuildsStore" /* 19494 */;
+import ICYMIPopularGuildsStore from "ICYMIPopularGuildsStore" /* 19508 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 19465 */;
+import createICYMIStyles from "createICYMIStyles" /* 19479 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -184,7 +184,7 @@ function CutoutGuildBanner(guild) {
   }
   const obj3 = { style: tmp.bannerImage, children: items3 };
   const obj4 = { cutouts: items1, children: tmp11Result };
-  size = { shape: guild(9031).CutoutShape.RoundedRect, x: 8, y: 46, width: 56, height: 56, cornerRadius: 20 };
+  size = { shape: guild(9032).CutoutShape.RoundedRect, x: 8, y: 46, width: 56, height: 56, cornerRadius: 20 };
   items1 = [size];
   const tmp13 = ClipViewDefault;
   const tmp9 = closure_13;

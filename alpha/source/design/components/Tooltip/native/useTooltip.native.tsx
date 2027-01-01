@@ -1,14 +1,14 @@
-// Module ID: 8946
-// Function ID: 8947
+// Module ID: 8947
+// Function ID: 8948
 // Name: useTooltip
-// Dependencies: [32, 5, 19, 21, 3, 1273, 7828, 8947, 1503, 8952, 2]
+// Dependencies: [32, 5, 19, 21, 3, 1273, 7828, 8948, 1503, 8953, 2]
 // Exports: useTooltip, useTooltipHelper
 
-// Module 8946 (useTooltip)
+// Module 8947 (useTooltip)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
-import AnimatedTooltip2 from "AnimatedTooltip" /* 8947 */;
+import AnimatedTooltip2 from "AnimatedTooltip" /* 8948 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;

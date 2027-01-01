@@ -1,10 +1,10 @@
-// Module ID: 17395
-// Function ID: 17396
+// Module ID: 17409
+// Function ID: 17410
 // Name: SafetyHubViolationsContainer
-// Dependencies: [32, 19, 17, 8239, 8213, 1071, 21, 5398, 575, 13242, 8271, 5926, 1114, 11513, 11372, 8212, 11, 17396, 8214, 5974, 13240, 2128, 13245, 504, 1259, 13243, 2]
+// Dependencies: [32, 19, 17, 8240, 8214, 1071, 21, 5398, 575, 13253, 8272, 5926, 1114, 11524, 11376, 8213, 11, 17410, 8215, 5974, 13251, 2128, 13256, 504, 1259, 13254, 2]
 // Exports: ConnectedSafetyHubViolationsContainer
 
-// Module 17395 (SafetyHubViolationsContainer)
+// Module 17409 (SafetyHubViolationsContainer)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
@@ -12,16 +12,16 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 8212 */;
-import SafetyHubModels from "SafetyHubModels" /* 8214 */;
-import WarningIcon2 from "WarningIcon" /* 8271 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 13242 */;
-import useSafetyHubClassifications from "useSafetyHubClassifications" /* 13243 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 8213 */;
+import SafetyHubModels from "SafetyHubModels" /* 8215 */;
+import WarningIcon2 from "WarningIcon" /* 8272 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 13253 */;
+import useSafetyHubClassifications from "useSafetyHubClassifications" /* 13254 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SafetyHubStore from "SafetyHubStore" /* 8239 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8213 */;
+import SafetyHubStore from "SafetyHubStore" /* 8240 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8214 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -96,9 +96,9 @@ function SafetyHubViolationsHeader(arg0) {
   items1[1] = unpackModuleId(Text2, { variant: "footnote/normal", color: "text-muted", children: stringResult });
   items[1] = authStore2(metroRequire, obj4);
   if (opened) {
-    ChevronSmallDownIcon = tmp7(11513).ChevronSmallUpIcon;
+    ChevronSmallDownIcon = tmp7(11524).ChevronSmallUpIcon;
   } else {
-    ChevronSmallDownIcon = tmp7(11372).ChevronSmallDownIcon;
+    ChevronSmallDownIcon = tmp7(11376).ChevronSmallDownIcon;
   }
   const obj7 = { size: "md", style: tmp.chevron };
   items[2] = unpackModuleId(ChevronSmallDownIcon, obj7);
@@ -229,7 +229,7 @@ function ClassificationDetail(classification) {
     onPress() {
       const obj = ModalActionCreatorsDefault;
       const obj2 = { classificationId: id, source: metroImportAll.StandingTab };
-      obj.pushLazy(asyncRequire(13240, dependencyMap.paths), obj2);
+      obj.pushLazy(asyncRequire(13251, dependencyMap.paths), obj2);
     },
     children: tmp12(closure_6, obj5)
   };
@@ -258,7 +258,7 @@ class SafetyHubViolationsContainer {
     let obj11;
     let obj9;
     let status;
-    const f116363 = (classification) => {
+    const f116482 = (classification) => {
       const obj = { classification };
       return closure_1_11(ClassificationDetail, obj, classification.id);
     };
@@ -273,7 +273,7 @@ class SafetyHubViolationsContainer {
     const tmp4 = first1(react.useState(3), 2);
     first1 = tmp4[0];
     react = tmp4[1];
-    let obj = classifications(13245);
+    let obj = classifications(13256);
     const safetyHubAccountStanding = obj.useSafetyHubAccountStanding();
     const items = [memo];
     const obj2 = classifications(504);
@@ -308,9 +308,9 @@ class SafetyHubViolationsContainer {
     items3[0] = closure_11(SafetyHubViolationsHeader, obj4);
     if (opened) {
       const obj5 = { style: tmp.separator };
-      const items4 = [closure_11(stateFromStores, obj5), memo.length > 0 && memo.map(f116363), , , ];
+      const items4 = [closure_11(stateFromStores, obj5), memo.length > 0 && memo.map(f116482), , , ];
       let tmp11Result = memo.length < classifications.length;
-      memo.length > 0 && memo.map(f116363);
+      memo.length > 0 && memo.map(f116482);
       if (tmp11Result) {
         const obj6 = { children: items5 };
         const obj7 = { style: tmp.separator };

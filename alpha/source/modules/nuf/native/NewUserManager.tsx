@@ -1,18 +1,18 @@
-// Module ID: 20878
-// Function ID: 20879
+// Module ID: 20884
+// Function ID: 20885
 // Name: NewUserManager
-// Dependencies: [5, 7490, 7642, 1392, 5980, 14327, 1071, 14381, 15902, 14297, 14326, 1091, 10925, 572, 7786, 14304, 14414, 2]
+// Dependencies: [5, 7490, 7642, 1392, 5980, 14340, 1071, 14394, 15916, 14310, 14339, 1091, 10927, 572, 7786, 14317, 14427, 2]
 
-// Module 20878 (NewUserManager)
+// Module 20884 (NewUserManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10925 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 14297 */;
-import NUFActionCreators from "NUFActionCreators" /* 14326 */;
-import NUFConstants from "NUFConstants" /* 14327 */;
-import HubConstants from "HubConstants" /* 14381 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 15902 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10927 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 14310 */;
+import NUFActionCreators from "NUFActionCreators" /* 14339 */;
+import NUFConstants from "NUFConstants" /* 14340 */;
+import HubConstants from "HubConstants" /* 14394 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 15916 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import PhoneStore from "PhoneStore" /* 7490 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;

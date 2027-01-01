@@ -1,10 +1,10 @@
-// Module ID: 14589
-// Function ID: 14590
+// Module ID: 14602
+// Function ID: 14603
 // Name: useBadgeColor
-// Dependencies: [5, 32, 19, 575, 1460, 5490, 14590, 2032, 2]
+// Dependencies: [5, 32, 19, 575, 1460, 5490, 14603, 2032, 2]
 // Exports: useBadgeColor
 
-// Module 14589 (useBadgeColor)
+// Module 14602 (useBadgeColor)
 import nativeDefault from "native" /* 575 */;
 import LRUCacheDefault from "LRUCache" /* 1460 */;
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;

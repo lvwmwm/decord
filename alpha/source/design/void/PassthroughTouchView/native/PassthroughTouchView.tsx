@@ -1,12 +1,12 @@
-// Module ID: 16095
-// Function ID: 16096
+// Module ID: 16109
+// Function ID: 16110
 // Name: PassthroughTouchView
-// Dependencies: [19, 21, 16096, 2]
+// Dependencies: [19, 21, 16110, 2]
 // Exports: default
 
-// Module 16095 (PassthroughTouchView)
+// Module 16109 (PassthroughTouchView)
 import Fragment from "Fragment" /* 21 */;
-import PassthroughTouchNativeComponentDefault from "PassthroughTouchNativeComponent" /* 16096 */;
+import PassthroughTouchNativeComponentDefault from "PassthroughTouchNativeComponent" /* 16110 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

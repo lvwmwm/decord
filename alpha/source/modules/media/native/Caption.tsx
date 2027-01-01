@@ -1,10 +1,10 @@
-// Module ID: 11426
-// Function ID: 11427
+// Module ID: 11447
+// Function ID: 11448
 // Name: Caption
 // Dependencies: [17, 1071, 21, 5398, 575, 5395, 1189, 2]
 // Exports: Caption
 
-// Module 11426 (Caption)
+// Module 11447 (Caption)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

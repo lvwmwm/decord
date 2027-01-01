@@ -1,10 +1,10 @@
-// Module ID: 21220
-// Function ID: 21221
+// Module ID: 21226
+// Function ID: 21227
 // Name: GameOrganizationSection
-// Dependencies: [19, 17, 21, 5398, 575, 5925, 5926, 12642, 7032, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5925, 5926, 12653, 7032, 2]
 // Exports: default
 
-// Module 21220 (GameOrganizationSection)
+// Module 21226 (GameOrganizationSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
@@ -52,7 +52,7 @@ export default function GameOrganizationSection(children) {
   if (null != onPress) {
     const obj3 = { style: tmp.chevron, accessible: false, importantForAccessibility: "no-hide-descendants", children: React3(ChevronLargeRightIcon, obj4) };
     obj4 = { size: "sm", color: nativeDefault.colors.ICON_DEFAULT, accessible: false };
-    ChevronLargeRightIcon = tmp3(12642).ChevronLargeRightIcon;
+    ChevronLargeRightIcon = tmp3(12653).ChevronLargeRightIcon;
     tmp6Result = tmp6(View, obj3);
   }
   items1[1] = tmp6Result;

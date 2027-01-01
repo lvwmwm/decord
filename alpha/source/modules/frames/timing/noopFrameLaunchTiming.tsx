@@ -1,9 +1,9 @@
-// Module ID: 8015
-// Function ID: 8016
+// Module ID: 8016
+// Function ID: 8017
 // Name: noopFrameLaunchTiming
 // Dependencies: [2]
 
-// Module 8015 (noopFrameLaunchTiming)
+// Module 8016 (noopFrameLaunchTiming)
 import size from "module_2" /* 2 */;
 
 const obj = {

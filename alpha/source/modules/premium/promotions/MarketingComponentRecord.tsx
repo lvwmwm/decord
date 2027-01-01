@@ -1,14 +1,14 @@
-// Module ID: 9831
-// Function ID: 9832
+// Module ID: 9833
+// Function ID: 9834
 // Name: MarketingComponentRecord
-// Dependencies: [1412, 1088, 9832, 1237, 9834, 9879, 1254, 2]
+// Dependencies: [1412, 1088, 9834, 1237, 9836, 9881, 1254, 2]
 
-// Module 9831 (MarketingComponentRecord)
+// Module 9833 (MarketingComponentRecord)
 import DurationsDefault from "Durations" /* 1088 */;
 import ProtoUtils from "ProtoUtils" /* 1237 */;
 import _modDef1254 from "module_1254" /* 1254 */;
-import MarketingSurfaceTypeUtils from "MarketingSurfaceTypeUtils" /* 9832 */;
-import premium_marketing_component_properties from "premium_marketing_component_properties" /* 9834 */;
+import MarketingSurfaceTypeUtils from "MarketingSurfaceTypeUtils" /* 9834 */;
+import premium_marketing_component_properties from "premium_marketing_component_properties" /* 9836 */;
 import Record from "Record" /* 1412 */;
 import size from "module_2" /* 2 */;
 
@@ -68,7 +68,7 @@ class MarketingComponentRecord extends Record {
       priority = startDate.priority;
     }
     if (priority == null) {
-      priority = tmp10(9879).FALLBACK_PROMOTION_PRIORITY;
+      priority = tmp10(9881).FALLBACK_PROMOTION_PRIORITY;
     }
     if (typeof MarketingComponentRecord === "function") {
       const self5 = this;

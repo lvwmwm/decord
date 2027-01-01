@@ -1,10 +1,10 @@
-// Module ID: 21140
-// Function ID: 21141
+// Module ID: 21146
+// Function ID: 21147
 // Name: GuildSettingsModalLobbiesLinked
-// Dependencies: [19, 5340, 1392, 1071, 21, 1509, 7841, 7114, 7023, 6023, 1114, 6921, 5917, 575, 20965, 12, 8420, 5925, 7576, 2]
+// Dependencies: [19, 5340, 1392, 1071, 21, 1509, 7841, 7114, 7023, 6023, 1114, 6921, 5917, 575, 20971, 12, 8421, 5925, 7576, 2]
 // Exports: default
 
-// Module 21140 (GuildSettingsModalLobbiesLinked)
+// Module 21146 (GuildSettingsModalLobbiesLinked)
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -124,7 +124,7 @@ export default function GuildSettingsModalLobbiesLinked(arg0) {
   const obj4 = { children: items1 };
   const obj5 = { contentContainerStyle: items, children: closure_6(Stack, obj7) };
   const obj6 = { paddingTop: keys(575).space.PX_16 };
-  const Form = require("module_8420").Form;
+  const Form = require("module_8421").Form;
   items = [obj6, contentContainerStyle];
   obj7 = {
     style: { paddingHorizontal: token },

@@ -1,9 +1,9 @@
-// Module ID: 14907
-// Function ID: 14908
+// Module ID: 14920
+// Function ID: 14921
 // Name: DiscordEnvironmentColors
 // Dependencies: [2]
 
-// Module 14907 (DiscordEnvironmentColors)
+// Module 14920 (DiscordEnvironmentColors)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/generated/DiscordEnvironmentColors.tsx");

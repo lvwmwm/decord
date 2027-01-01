@@ -1,10 +1,10 @@
-// Module ID: 15393
-// Function ID: 15394
+// Module ID: 15407
+// Function ID: 15408
 // Name: EditCustomStatusWithPreview
-// Dependencies: [32, 19, 17, 1392, 15394, 1071, 1395, 21, 5398, 575, 7032, 1114, 1189, 7487, 15395, 1259, 9075, 504, 15396, 15397, 5405, 15399, 5919, 12113, 7519, 11460, 15400, 15401, 8093, 7051, 5926, 10848, 8428, 7114, 7023, 5992, 5835, 15413, 2128, 15415, 6142, 1363, 1651, 9283, 5974, 7535, 2]
+// Dependencies: [32, 19, 17, 1392, 15408, 1071, 1395, 21, 5398, 575, 7032, 1114, 1189, 7487, 15409, 1259, 9076, 504, 15410, 15411, 5405, 15413, 5919, 12124, 7519, 11469, 15414, 15415, 8094, 7051, 5926, 10850, 8429, 7114, 7023, 5992, 5835, 15427, 2128, 15429, 6142, 1363, 1651, 9285, 5974, 7535, 2]
 // Exports: default
 
-// Module 15393 (EditCustomStatusWithPreview)
+// Module 15407 (EditCustomStatusWithPreview)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -19,12 +19,12 @@ import ChatInputUtils from "ChatInputUtils" /* 5992 */;
 import Pressables from "Pressables" /* 7032 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7487 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 12113 */;
-import Constants2 from "Constants" /* 15394 */;
-import setCustomStatusDefault from "setCustomStatus" /* 15397 */;
-import removeCustomStatusDefault from "removeCustomStatus" /* 15399 */;
-import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 15400 */;
-import CustomStatusPreviewDefault from "CustomStatusPreview" /* 15401 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 12124 */;
+import Constants2 from "Constants" /* 15408 */;
+import setCustomStatusDefault from "setCustomStatus" /* 15411 */;
+import removeCustomStatusDefault from "removeCustomStatus" /* 15413 */;
+import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 15414 */;
+import CustomStatusPreviewDefault from "CustomStatusPreview" /* 15415 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
@@ -329,7 +329,7 @@ function EditCustomStatusWithPreview(navigation) {
           obj.dismissKeyboard();
           const obj2 = ActionSheetActionCreatorsDefault;
           const obj3 = { initialValue: first2, onChange };
-          obj2.openLazy(asyncRequire(15413, dependencyMap.paths), "ClearAfterOptionsActionSheet", obj3);
+          obj2.openLazy(asyncRequire(15427, dependencyMap.paths), "ClearAfterOptionsActionSheet", obj3);
         },
       trailing: callback1(Text, obj19)
     };

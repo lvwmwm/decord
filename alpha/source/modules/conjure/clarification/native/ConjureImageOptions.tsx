@@ -1,17 +1,17 @@
-// Module ID: 19881
-// Function ID: 19882
+// Module ID: 19890
+// Function ID: 19891
 // Name: ConjureImageOptions
-// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 11212, 6972, 5926, 1114, 4499, 6122, 5432, 7025, 7042, 7116, 19879, 8273, 6142, 11311, 9066, 11208, 9103, 11395, 5940, 11173, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 11214, 6972, 5926, 1114, 4499, 6122, 5432, 7025, 7042, 7116, 19888, 8274, 6142, 11313, 9067, 11210, 9104, 11399, 5940, 11175, 2]
 // Exports: default
 
-// Module 19881 (ConjureImageOptions)
+// Module 19890 (ConjureImageOptions)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import react_native from "react-native" /* 5432 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import openMediaModal from "openMediaModal" /* 9103 */;
-import useConjureAttachmentImage from "useConjureAttachmentImage" /* 11212 */;
-import ConjureImageOptions2 from "ConjureImageOptions" /* 19879 */;
+import openMediaModal from "openMediaModal" /* 9104 */;
+import useConjureAttachmentImage from "useConjureAttachmentImage" /* 11214 */;
+import ConjureImageOptions2 from "ConjureImageOptions" /* 19888 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -247,11 +247,11 @@ function ImageOptionTile(option) {
       items6 = [tmp.view, ];
       items6[1] = { top: frameHeight - nativeDefault.space.PX_32 };
       const obj18 = { top: frameHeight - nativeDefault.space.PX_32 };
-      IconButton = tmp2(8273).IconButton;
+      IconButton = tmp2(8274).IconButton;
       if (null != onRemove) {
         MaximizeIcon = tmp2(6142).TrashIcon;
       } else {
-        MaximizeIcon = tmp2(11311).MaximizeIcon;
+        MaximizeIcon = tmp2(11313).MaximizeIcon;
       }
       obj19 = { icon: tmp13(MaximizeIcon, { size: "xs" }), size: "sm", variant: "secondary-overlay", onPress: onRemove, accessibilityLabel: intl4.formatToPlainString(_modDef4499.JGjZMs, obj20) };
       if (null == onRemove) {

@@ -1,14 +1,14 @@
-// Module ID: 12354
-// Function ID: 12355
+// Module ID: 12365
+// Function ID: 12366
 // Name: UnsendIcon
-// Dependencies: [19, 21, 575, 6121, 12355, 2]
+// Dependencies: [19, 21, 575, 6121, 12366, 2]
 // Exports: UnsendIcon
 
-// Module 12354 (UnsendIcon)
+// Module 12365 (UnsendIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 12355 */;
+import AssetRegistry from "AssetRegistry" /* 12366 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

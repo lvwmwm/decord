@@ -1,14 +1,14 @@
-// Module ID: 19637
-// Function ID: 19638
+// Module ID: 19643
+// Function ID: 19644
 // Name: useConjurePreviewPresenceSync
-// Dependencies: [19, 8052, 19060, 504, 15722, 2]
+// Dependencies: [19, 8053, 19074, 504, 15736, 2]
 // Exports: default
 
-// Module 19637 (useConjurePreviewPresenceSync)
-import conjurePreviewPresenceConnection from "conjurePreviewPresenceConnection" /* 15722 */;
+// Module 19643 (useConjurePreviewPresenceSync)
+import conjurePreviewPresenceConnection from "conjurePreviewPresenceConnection" /* 15736 */;
 import react from "react" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8052 */;
-import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19060 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8053 */;
+import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19074 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,20 +1,20 @@
-// Module ID: 12357
-// Function ID: 12358
+// Module ID: 12368
+// Function ID: 12369
 // Name: QuestDisclosureModal
-// Dependencies: [21, 8093, 8094, 12356, 1114, 5935, 5919, 7051, 12358, 7535, 2]
+// Dependencies: [21, 8094, 8095, 12367, 1114, 5935, 5919, 7051, 12369, 7535, 2]
 // Exports: default
 
-// Module 12357 (QuestDisclosureModal)
+// Module 12368 (QuestDisclosureModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import react_native from "react-native" /* 5919 */;
 import useMountEffect from "useMountEffect" /* 5935 */;
 import NavigatorHeader2 from "NavigatorHeader" /* 7051 */;
 import Navigator2 from "Navigator" /* 7535 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 8093 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8094 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 12356 */;
-import QuestDisclosureModalInnerDefault from "QuestDisclosureModalInner" /* 12358 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 8094 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8095 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 12367 */;
+import QuestDisclosureModalInnerDefault from "QuestDisclosureModalInner" /* 12369 */;
 import size from "module_2" /* 2 */;
 
 function CloseButton() {

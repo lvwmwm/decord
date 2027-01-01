@@ -1,12 +1,12 @@
-// Module ID: 18541
-// Function ID: 18542
+// Module ID: 18555
+// Function ID: 18556
 // Name: UserSettingsDesignSystemTabs
-// Dependencies: [32, 19, 17, 21, 5398, 575, 5926, 5917, 5395, 9066, 9481, 5925, 11293, 14428, 14241, 5940, 7880, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 5926, 5917, 5395, 9067, 9483, 5925, 11295, 14441, 14254, 5940, 7880, 2]
 // Exports: default
 
-// Module 18541 (UserSettingsDesignSystemTabs)
+// Module 18555 (UserSettingsDesignSystemTabs)
 import nativeDefault from "native" /* 575 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9066 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9067 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -92,7 +92,7 @@ export default function UserSettingsDesignSystemTabs() {
     }
     return items;
   }, items);
-  let obj = first(9481);
+  let obj = first(9483);
   const segmentedControlState = obj.useSegmentedControlState({ items: memo, pageWidth: num, defaultIndex: 1 });
   let obj2 = first(5917);
   const token = obj2.useToken(tmp(575).colors.BACKGROUND_BASE_LOW);
@@ -101,17 +101,17 @@ export default function UserSettingsDesignSystemTabs() {
   items1[1] = obj3.hexWithOpacity(token, 0);
   const obj4 = { style: tmp15.container, ref, onLayout, children: closure_7(Stack, obj7) };
   Stack = first(5925).Stack;
-  const items2 = [closure_8(first(11293).Tabs, { state: segmentedControlState, grow: first1 }), ];
+  const items2 = [closure_8(first(11295).Tabs, { state: segmentedControlState, grow: first1 }), ];
   let tmp21Result = first2;
   const tmp22 = closure_6;
   if (tmp21Result) {
     const obj5 = { state: segmentedControlState, colors: items1 };
-    tmp21Result = tmp21(tmp(14428), obj5);
+    tmp21Result = tmp21(tmp(14441), obj5);
   }
   obj7 = { spacing: 24, children: items3 };
   items2[1] = tmp21Result;
   const obj6 = { children: closure_8(closure_5, obj4) };
-  items3 = [closure_7(closure_5, { children: items2 }), closure_8(first(14241).SegmentedControlPages, { state: segmentedControlState }), , ];
+  items3 = [closure_7(closure_5, { children: items2 }), closure_8(first(14254).SegmentedControlPages, { state: segmentedControlState }), , ];
   const obj8 = { spacing: 8, direction: "horizontal", children: items4 };
   const Stack2 = tmp18(5925).Stack;
   items4 = [, ];

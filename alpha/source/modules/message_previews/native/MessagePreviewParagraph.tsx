@@ -1,10 +1,10 @@
-// Module ID: 11632
-// Function ID: 11633
+// Module ID: 11643
+// Function ID: 11644
 // Name: MessagePreviewParagraph
-// Dependencies: [32, 19, 17, 21, 5398, 5964, 1383, 5947, 11627, 5926, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 5964, 1383, 5947, 11638, 5926, 2]
 // Exports: MessagePreviewParagraph
 
-// Module 11632 (MessagePreviewParagraph)
+// Module 11643 (MessagePreviewParagraph)
 import Text_Text from "Text/Text" /* 5926 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -41,7 +41,7 @@ function MeasuredParagraph(leadingContent) {
   const tmp7 = closure_8();
   const tmp8 = fontScale(first);
   const memo = variant.useMemo(() => {
-    const f134914 = (node, index) => {
+    const f135023 = (node, index) => {
       let tmp15;
       let tmp16;
       const items = [node.node, ];
@@ -84,8 +84,8 @@ function MeasuredParagraph(leadingContent) {
       items[1] = tmp4;
       return items;
     };
-    let obj = { variant, maxFontSizeMultiplier, widths: new Map(mentions.map(f134914)) };
-    new Map(mentions.map(f134914));
+    let obj = { variant, maxFontSizeMultiplier, widths: new Map(mentions.map(f135023)) };
+    new Map(mentions.map(f135023));
     return obj;
   }, items);
   let tmp10 = closure_6;

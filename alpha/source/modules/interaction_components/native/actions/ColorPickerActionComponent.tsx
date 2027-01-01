@@ -1,15 +1,15 @@
-// Module ID: 13176
-// Function ID: 13177
+// Module ID: 13187
+// Function ID: 13188
 // Name: ColorPickerActionComponent
-// Dependencies: [19, 17, 21, 575, 1662, 5398, 8862, 38, 2126, 1089, 1114, 5952, 2027, 13177, 5926, 8273, 7107, 7036, 2]
+// Dependencies: [19, 17, 21, 575, 1662, 5398, 8863, 38, 2126, 1089, 1114, 5952, 2027, 13188, 5926, 8274, 7107, 7036, 2]
 
-// Module 13176 (ColorPickerActionComponent)
+// Module 13187 (ColorPickerActionComponent)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
 import timing_timing from "timing/timing" /* 5952 */;
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 13177 */;
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 13188 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -65,7 +65,7 @@ const memoResult = react.memo(function ColorPickerActionComponent(type) {
   const required = type.required;
   const iter = closure_9();
   let tmp2 = dependencyMap;
-  obj = type(8862);
+  obj = type(8863);
   const componentStateContext = obj.useComponentStateContext();
   _modDef38(null != componentStateContext, "ColorPickerActionComponent must be rendered inside a ComponentStateContext");
   let tmp5;
@@ -76,7 +76,7 @@ const memoResult = react.memo(function ColorPickerActionComponent(type) {
   }
   const componentState = useComponentState(type, tmp5);
   ({ state, executeStateUpdate: importDefault } = componentState);
-  const tmpResult = type(8862);
+  const tmpResult = type(8863);
   const tmp7 = null != tmpResult.useComponentError(type);
   const parents = componentStateContext.getParents(type);
   let first;
@@ -212,7 +212,7 @@ const memoResult = react.memo(function ColorPickerActionComponent(type) {
               return importDefault(obj);
             }
       };
-      const IconButton = tmp(8273).IconButton;
+      const IconButton = tmp(8274).IconButton;
       if (null != tmp11) {
         const intl4 = tmp(1114).intl;
         const obj11 = { label: tmp11.label };

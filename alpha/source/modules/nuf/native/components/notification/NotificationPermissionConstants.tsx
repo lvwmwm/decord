@@ -1,9 +1,9 @@
-// Module ID: 14018
-// Function ID: 14019
+// Module ID: 14029
+// Function ID: 14030
 // Name: NotificationPermissionConstants
 // Dependencies: [2]
 
-// Module 14018 (NotificationPermissionConstants)
+// Module 14029 (NotificationPermissionConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/nuf/native/components/notification/NotificationPermissionConstants.tsx");

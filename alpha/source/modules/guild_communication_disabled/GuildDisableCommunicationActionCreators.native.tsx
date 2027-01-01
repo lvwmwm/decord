@@ -1,10 +1,10 @@
-// Module ID: 13197
-// Function ID: 13198
+// Module ID: 13208
+// Function ID: 13209
 // Name: GuildDisableCommunicationActionCreators
-// Dependencies: [19, 1392, 21, 5974, 13198, 2128, 5834, 13201, 2]
+// Dependencies: [19, 1392, 21, 5974, 13209, 2128, 5834, 13212, 2]
 // Exports: openDisableCommunication, openEnableCommunication
 
-// Module 13197 (GuildDisableCommunicationActionCreators)
+// Module 13208 (GuildDisableCommunicationActionCreators)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
@@ -24,7 +24,7 @@ export function openDisableCommunication(userId) {
   if (null != user) {
     const obj2 = { guildId, user, cancelButtonCallback };
     const obj = ModalActionCreatorsDefault;
-    obj.pushLazy(asyncRequire(13198, dependencyMap.paths), obj2);
+    obj.pushLazy(asyncRequire(13209, dependencyMap.paths), obj2);
   }
 }
 export function openEnableCommunication(arg0) {
@@ -35,7 +35,7 @@ export function openEnableCommunication(arg0) {
       let guildId;
       let onCancel;
       let userId;
-      const promise = asyncRequire(13201, dependencyMap.paths);
+      const promise = asyncRequire(13212, dependencyMap.paths);
       return promise.then((result) => {
         let closure_0 = result.default;
         return (arg0) => {

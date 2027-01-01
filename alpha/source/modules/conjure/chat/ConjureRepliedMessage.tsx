@@ -1,11 +1,11 @@
-// Module ID: 19744
-// Function ID: 19745
+// Module ID: 19746
+// Function ID: 19747
 // Name: ConjureRepliedMessage
 // Dependencies: [7984, 1114, 4499, 7982, 7985, 2]
 // Exports: canReplyToConjureMessage, conjureMessageReplyId, repliesByMessage
 
-// Module 19744 (ConjureRepliedMessage)
-import intl3 from "intl" /* 1114 */;
+// Module 19746 (ConjureRepliedMessage)
+import intl5 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import conjureChatTurns from "conjureChatTurns" /* 7982 */;
 import conjureChatHistory from "conjureChatHistory" /* 7984 */;
@@ -54,8 +54,8 @@ function conjureReplyPreviewFallback(proposal) {
   if (null != summary) {
     const str = proposal.proposal.summary;
     if ("" !== str.trim()) {
-      const str4 = proposal.proposal.summary;
-      return str4.trim();
+      const str5 = proposal.proposal.summary;
+      return str5.trim();
     }
   }
   if (null != proposal.attachments) {
@@ -71,17 +71,28 @@ function conjureReplyPreviewFallback(proposal) {
     type = projectEvent.type;
   }
   if ("upstream_update_notice" === type) {
-    let formatToPlainStringResult;
+    let formatToPlainStringResult1;
     const source_name = proposal.projectEvent.source_name;
-    if (null != source_name) {
-      const intl2 = intl3.intl;
+    if ("template" === proposal.projectEvent.source_kind) {
+      let formatToPlainStringResult;
+      if (null != source_name) {
+        const intl4 = intl5.intl;
+        const obj2 = { source: source_name };
+        formatToPlainStringResult = intl4.formatToPlainString(_modDef4499.fe4Sjl, obj2);
+      } else {
+        const intl3 = intl5.intl;
+        formatToPlainStringResult = intl3.string(_modDef4499["8RsvL8"]);
+      }
+      formatToPlainStringResult1 = formatToPlainStringResult;
+    } else if (null != source_name) {
+      const intl2 = intl5.intl;
       const obj = { source: source_name };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef4499["uYy/XJ"], obj);
+      formatToPlainStringResult1 = intl2.formatToPlainString(_modDef4499["uYy/XJ"], obj);
     } else {
-      const intl = intl3.intl;
-      formatToPlainStringResult = intl.string(_modDef4499.wut0GX);
+      const intl = intl5.intl;
+      formatToPlainStringResult1 = intl.string(_modDef4499.wut0GX);
     }
-    return formatToPlainStringResult;
+    return formatToPlainStringResult1;
   }
 }
 function repliedMessageFromChatMessage(content, arg1) {

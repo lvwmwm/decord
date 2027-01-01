@@ -1,13 +1,13 @@
-// Module ID: 21054
-// Function ID: 21055
+// Module ID: 21060
+// Function ID: 21061
 // Name: EmojiOverflowActionSheet
-// Dependencies: [5, 19, 17, 21, 5398, 7877, 6122, 1419, 5926, 7114, 7023, 6142, 1114, 11788, 10248, 6079, 6116, 7107, 2]
+// Dependencies: [5, 19, 17, 21, 5398, 7877, 6122, 1419, 5926, 7114, 7023, 6142, 1114, 11799, 10250, 6079, 6116, 7107, 2]
 // Exports: default
 
-// Module 21054 (EmojiOverflowActionSheet)
+// Module 21060 (EmojiOverflowActionSheet)
 import react_native from "react-native" /* 17 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 11788 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 11799 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -76,7 +76,7 @@ export default function EmojiOverflowActionSheet(emoji) {
   intl = emoji(1114).intl;
   const items2 = [closure_6(TableRow, obj7), , , ];
   const obj9 = {
-    icon: closure_6(emoji(10248).PencilIcon, {}),
+    icon: closure_6(emoji(10250).PencilIcon, {}),
     label: closure_6(Text3, obj10),
     onPress() {
       dependencyMap();
@@ -91,7 +91,7 @@ export default function EmojiOverflowActionSheet(emoji) {
   let tmp5Result = null;
   if (null != onSelectRolesForEmoji) {
     const obj11 = {
-      icon: closure_6(tmp3(10248).PencilIcon, {}),
+      icon: closure_6(tmp3(10250).PencilIcon, {}),
       label: closure_6(Text4, obj12),
       onPress: onClose(function*(arg0, value) {
           let obj2;

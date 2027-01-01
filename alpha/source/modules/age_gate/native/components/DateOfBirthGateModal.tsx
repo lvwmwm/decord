@@ -1,14 +1,14 @@
-// Module ID: 20740
-// Function ID: 20741
+// Module ID: 20746
+// Function ID: 20747
 // Name: DateOfBirthGateModal
-// Dependencies: [19, 1096, 20737, 21, 1383, 6117, 1114, 6074, 8519, 20738, 1267, 7051, 20741, 20743, 18822, 7898, 7535, 2]
+// Dependencies: [19, 1096, 20743, 21, 1383, 6117, 1114, 6074, 8520, 20744, 1267, 7051, 20747, 20749, 18836, 7898, 7535, 2]
 // Exports: default
 
-// Module 20740 (DateOfBirthGateModal)
+// Module 20746 (DateOfBirthGateModal)
 import Fragment from "Fragment" /* 21 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
-import ExistingUserAgeGateConstants from "ExistingUserAgeGateConstants" /* 20737 */;
-import ageGateNavigationCallbacks from "ageGateNavigationCallbacks" /* 20738 */;
+import ExistingUserAgeGateConstants from "ExistingUserAgeGateConstants" /* 20743 */;
+import ageGateNavigationCallbacks from "ageGateNavigationCallbacks" /* 20744 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

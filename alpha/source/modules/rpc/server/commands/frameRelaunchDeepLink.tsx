@@ -1,13 +1,13 @@
-// Module ID: 17080
-// Function ID: 17081
+// Module ID: 17094
+// Function ID: 17095
 // Name: frameRelaunchDeepLink
-// Dependencies: [6084, 1071, 17006, 12291, 7965, 6185, 8009, 2]
+// Dependencies: [6084, 1071, 17020, 12302, 7965, 6185, 8010, 2]
 
-// Module 17080 (frameRelaunchDeepLink)
-import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 12291 */;
+// Module 17094 (frameRelaunchDeepLink)
+import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 12302 */;
 import Constants_mod from "Constants" /* 6084 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 17006 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 17020 */;
 import size from "module_2" /* 2 */;
 
 let RPCCommands;
@@ -54,7 +54,7 @@ let obj2 = {
       let tmp8 = null != frameDeepLinkChannelId;
       const someResult = subscriptions.some((socket) => socket.socket === socket && socket.evt === constants.FRAME_DEEP_LINK);
       if (tmp8) {
-        const tmp4Result = socket(8009);
+        const tmp4Result = socket(8010);
         tmp8 = !tmp4Result.isConjurePreviewSurface(frame.surface);
       }
       if (tmp8) {

@@ -1,14 +1,14 @@
-// Module ID: 21336
-// Function ID: 21337
+// Module ID: 21342
+// Function ID: 21343
 // Name: StarKeySpotIllustration
-// Dependencies: [19, 21, 21337, 21338, 21339, 7123, 6122, 2]
+// Dependencies: [19, 21, 21343, 21344, 21345, 7123, 6122, 2]
 
-// Module 21336 (StarKeySpotIllustration)
+// Module 21342 (StarKeySpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7123 */;
-import _modDef21337 from "module_21337" /* 21337 */;
-import _modDef21338 from "module_21338" /* 21338 */;
-import _modDef21339 from "module_21339" /* 21339 */;
+import _modDef21343 from "module_21343" /* 21343 */;
+import _modDef21344 from "module_21344" /* 21344 */;
+import _modDef21345 from "module_21345" /* 21345 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class StarKeySpotIllustration {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef21337 };
+let obj2 = { uri: _modDef21343 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef21338 };
+let obj3 = { uri: _modDef21344 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef21339 };
+obj[3] = { uri: _modDef21345 };
 StarKeySpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
-({ uri: _modDef21339 });
+({ uri: _modDef21345 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/StarKeySpotIllustration.native.tsx");
 

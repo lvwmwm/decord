@@ -1,14 +1,14 @@
-// Module ID: 11397
-// Function ID: 11398
+// Module ID: 11401
+// Function ID: 11402
 // Name: createConjureProjectFromPrompt
-// Dependencies: [5, 8052, 11398, 7989, 1114, 4499, 7999, 2]
+// Dependencies: [5, 8053, 11402, 7990, 1114, 4499, 8000, 2]
 // Exports: default, describeConjurePromptCreateFailure
 
-// Module 11397 (createConjureProjectFromPrompt)
+// Module 11401 (createConjureProjectFromPrompt)
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureCreateErrors from "ConjureCreateErrors" /* 7999 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8052 */;
-import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 11398 */;
+import ConjureCreateErrors from "ConjureCreateErrors" /* 8000 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8053 */;
+import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 11402 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

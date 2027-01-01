@@ -1,15 +1,15 @@
-// Module ID: 17319
-// Function ID: 17320
+// Module ID: 17333
+// Function ID: 17334
 // Name: GuildProfileEmptyState
-// Dependencies: [5, 19, 17, 21, 5398, 17320, 5926, 1114, 5940, 14330, 2128, 2]
+// Dependencies: [5, 19, 17, 21, 5398, 17334, 5926, 1114, 5940, 14343, 2128, 2]
 // Exports: default
 
-// Module 17319 (GuildProfileEmptyState)
+// Module 17333 (GuildProfileEmptyState)
 import intl5 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
-import GuildProfileEmptyStateSvgDefault from "GuildProfileEmptyStateSvg" /* 17320 */;
+import GuildProfileEmptyStateSvgDefault from "GuildProfileEmptyStateSvg" /* 17334 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

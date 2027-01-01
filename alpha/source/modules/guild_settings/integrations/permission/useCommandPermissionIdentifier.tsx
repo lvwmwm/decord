@@ -1,10 +1,10 @@
-// Module ID: 21120
-// Function ID: 21121
+// Module ID: 21126
+// Function ID: 21127
 // Name: useCommandPermissionIdentifier
-// Dependencies: [5250, 5311, 5305, 5340, 5600, 1392, 8483, 504, 6023, 2]
+// Dependencies: [5250, 5311, 5305, 5340, 5600, 1392, 8484, 504, 6023, 2]
 // Exports: useCommandPermissionChannel, useCommandPermissionRole, useCommandPermissionUser
 
-// Module 21120 (useCommandPermissionIdentifier)
+// Module 21126 (useCommandPermissionIdentifier)
 import useChannelName from "useChannelName" /* 6023 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;

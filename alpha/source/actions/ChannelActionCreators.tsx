@@ -1,9 +1,9 @@
-// Module ID: 8191
-// Function ID: 8192
+// Module ID: 8192
+// Function ID: 8193
 // Name: ChannelActionCreators
-// Dependencies: [32, 5, 8192, 5253, 5250, 5577, 1071, 8193, 1289, 5765, 5778, 6803, 5544, 5966, 6240, 572, 8158, 1259, 1100, 5405, 1114, 8203, 5969, 6156, 2]
+// Dependencies: [32, 5, 8193, 5253, 5250, 5577, 1071, 8194, 1289, 5765, 5778, 6803, 5544, 5966, 6240, 572, 8159, 1259, 1100, 5405, 1114, 8204, 5969, 6156, 2]
 
-// Module 8191 (ChannelActionCreators)
+// Module 8192 (ChannelActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -14,10 +14,10 @@ import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 5765 */;
 import preloadChannelDefault from "preloadChannel" /* 5969 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6240 */;
-import isChangelogChannelDefault from "isChangelogChannel" /* 8158 */;
+import isChangelogChannelDefault from "isChangelogChannel" /* 8159 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChangelogStore from "ChangelogStore" /* 8192 */;
+import ChangelogStore from "ChangelogStore" /* 8193 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import Constants from "Constants" /* 1071 */;

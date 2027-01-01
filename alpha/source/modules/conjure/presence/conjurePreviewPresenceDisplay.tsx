@@ -1,18 +1,18 @@
-// Module ID: 19062
-// Function ID: 19063
+// Module ID: 19076
+// Function ID: 19077
 // Name: conjurePreviewPresenceDisplay
-// Dependencies: [19, 502, 1392, 19060, 1071, 1114, 9570, 504, 11026, 2]
+// Dependencies: [19, 502, 1392, 19074, 1071, 1114, 9572, 504, 11028, 2]
 // Exports: getPreviewActivityButtonUrls, getPreviewActivityJoinSecret, getPreviewActivityPartyText, getPreviewActivitySummary, hasPreviewActivityJoin, useConjurePreviewPresences
 
-// Module 19062 (conjurePreviewPresenceDisplay)
+// Module 19076 (conjurePreviewPresenceDisplay)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
-import hasFlagDefault from "hasFlag" /* 9570 */;
-import conjureMessageAuthors from "conjureMessageAuthors" /* 11026 */;
+import hasFlagDefault from "hasFlag" /* 9572 */;
+import conjureMessageAuthors from "conjureMessageAuthors" /* 11028 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19060 */;
+import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19074 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -114,13 +114,13 @@ export function getPreviewActivityButtonUrls(activity) {
   }
   return mapped;
 }
-export function useConjurePreviewPresences(id, previewAppId) {
+export function useConjurePreviewPresences(id, previewApplicationId) {
   let memo;
   let stateFromStores;
   let stateFromStoresArray;
   let tmp9;
   _require = id;
-  let closure_1 = previewAppId;
+  let closure_1 = previewApplicationId;
   let obj = require("get initialized");
   let items = [memo];
   stateFromStores = obj.useStateFromStores(items, () => memo.getId());
@@ -128,13 +128,13 @@ export function useConjurePreviewPresences(id, previewAppId) {
   const obj2 = require("get initialized");
   const stateFromStores1 = obj2.useStateFromStores(items1, () => stateFromStoresArray.getCurrentUser());
   const items2 = [ConjurePreviewPresenceStore];
-  const items3 = [previewAppId];
+  const items3 = [previewApplicationId];
   const obj3 = require("get initialized");
-  const stateFromStores2 = obj3.useStateFromStores(items2, () => ConjurePreviewPresenceStore.getLocalActivity(previewAppId), items3);
+  const stateFromStores2 = obj3.useStateFromStores(items2, () => ConjurePreviewPresenceStore.getLocalActivity(previewApplicationId), items3);
   const items4 = [ConjurePreviewPresenceStore];
-  const items5 = [previewAppId];
+  const items5 = [previewApplicationId];
   const obj4 = require("get initialized");
-  const stateFromStores3 = obj4.useStateFromStores(items4, () => ConjurePreviewPresenceStore.getLocalUpdatedAt(previewAppId), items5);
+  const stateFromStores3 = obj4.useStateFromStores(items4, () => ConjurePreviewPresenceStore.getLocalUpdatedAt(previewApplicationId), items5);
   const items6 = [ConjurePreviewPresenceStore];
   const items7 = [id];
   const obj5 = require("get initialized");

@@ -1,17 +1,17 @@
-// Module ID: 16525
-// Function ID: 16526
+// Module ID: 16539
+// Function ID: 16540
 // Name: useWidgetPickerCategories
-// Dependencies: [32, 19, 7990, 2174, 5552, 12, 16526, 8045, 7841, 504, 5226, 16502, 7989, 2]
+// Dependencies: [32, 19, 7991, 2174, 5552, 12, 16540, 8046, 7841, 504, 5226, 16516, 7990, 2]
 // Exports: default
 
-// Module 16525 (useWidgetPickerCategories)
+// Module 16539 (useWidgetPickerCategories)
 import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7841 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7989 */;
-import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 16502 */;
-import useStableAddableWidgetsDefault from "useStableAddableWidgets" /* 16526 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7990 */;
+import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 16516 */;
+import useStableAddableWidgetsDefault from "useStableAddableWidgets" /* 16540 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7990 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7991 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import size from "module_2" /* 2 */;

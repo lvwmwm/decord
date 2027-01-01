@@ -1,7 +1,7 @@
 // Module ID: 6270
 // Function ID: 6271
 // Name: AutocompleteUtils
-// Dependencies: [32, 6271, 6284, 5594, 6324, 6325, 6330, 5332, 5253, 5306, 1411, 5250, 6333, 5329, 5311, 5305, 5262, 6334, 5330, 5787, 5340, 5302, 5768, 1392, 6795, 1071, 6796, 5256, 3, 6797, 5271, 5973, 6798, 2162, 5599, 6799, 6327, 12, 2170, 1258, 6800, 5335, 6023, 15740, 1114, 11, 9881, 5226, 7938, 12658, 15741, 5231, 11846, 12507, 6910, 15742, 2]
+// Dependencies: [32, 6271, 6284, 5594, 6324, 6325, 6330, 5332, 5253, 5306, 1411, 5250, 6333, 5329, 5311, 5305, 5262, 6334, 5330, 5787, 5340, 5302, 5768, 1392, 6795, 1071, 6796, 5256, 3, 6797, 5271, 5973, 6798, 2162, 5599, 6799, 6327, 12, 2170, 1258, 6800, 5335, 6023, 15754, 1114, 11, 9883, 5226, 7938, 12669, 15755, 5231, 11857, 12518, 6910, 15756, 2]
 // Exports: getBoosterMap, getGameProfileMatchTier
 
 // Module 6270 (AutocompleteUtils)
@@ -26,8 +26,8 @@ import sortByMatchScoreDefault from "sortByMatchScore" /* 6799 */;
 import GuildUtilsDefault from "GuildUtils" /* 6800 */;
 import isSoundValidDefault from "isSoundValid" /* 6910 */;
 import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7938 */;
-import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12658 */;
-import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15741 */;
+import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12669 */;
+import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15755 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import InAppNavigationRecord from "InAppNavigationRecord" /* 6271 */;
 import EmojiStore from "EmojiStore" /* 6284 */;
@@ -73,8 +73,8 @@ let closure_42;
 let hasOwnProperty;
 let map1;
 let metroRequire;
-const f93770 = (author) => author.author.id;
-const f93771 = (author) => user.getUser(author.author.id);
+const f93834 = (author) => author.author.id;
+const f93835 = (author) => user.getUser(author.author.id);
 function NOOP() {
   return true;
 }
@@ -874,8 +874,8 @@ let obj = {
                   const messages = MessageStore.getMessages(id);
                   const tmp16Result = tmp16(messages.toArray());
                   const reversed = tmp16Result.reverse();
-                  const uniqByResult = reversed.uniqBy(f93770);
-                  const mapped1 = uniqByResult.map(f93771);
+                  const uniqByResult = reversed.uniqBy(f93834);
+                  const mapped1 = uniqByResult.map(f93835);
                   const found = mapped1.filter((isNonUserBot) => {
                     if (null == isNonUserBot) {
                       return false;
@@ -986,8 +986,8 @@ let obj = {
               const messages = MessageStore.getMessages(channelId);
               const tmp14Result = tmp14(messages.toArray());
               const reversed = tmp14Result.reverse();
-              const uniqByResult = reversed.uniqBy(f93770);
-              const mapped = uniqByResult.map(f93771);
+              const uniqByResult = reversed.uniqBy(f93834);
+              const mapped = uniqByResult.map(f93835);
               const found = mapped.filter((isNonUserBot) => {
                 if (null == isNonUserBot) {
                   return false;
@@ -1632,23 +1632,36 @@ let obj = {
     const items6 = [intl12.string(intl13.t["3D5yo/"])];
     obj4[SETTINGS] = items6;
     const items7 = [];
-    for (const key10167 in obj4) {
-      let tmp20 = metroRequire[key10167];
-      let tmp21 = obj4[tmp20];
-      if (null == tmp21) {
+    for (const key10169 in obj4) {
+      let tmp25 = metroRequire[key10169];
+      let tmp26 = obj4[tmp25];
+      if (null == tmp26) {
         continue;
       } else {
-        for (const item10171 of tmp21) {
-          let toLocaleLowerCaseResult1 = item10171.toLocaleLowerCase();
-          let tmp7 = toLocaleLowerCaseResult1;
-          let tmp9 = getMatchValue(toLocaleLowerCaseResult1, obj, flag);
-          if (tmp9 > 0) {
-            let obj5 = { type: AutocompleterResultTypes.IN_APP_NAVIGATION, record: hasOwnProperty.fromType(tmp20), score: calculateScore(tmp10), comparator: tmp7, sortable: tmp7 };
-            let push = items7.push;
-            let arr = push(obj5);
+        let num = 0;
+        let tmp4 = null;
+        for (const item10175 of tmp26) {
+          let toLocaleLowerCaseResult1 = item10175.toLocaleLowerCase();
+          let tmp10 = getMatchValue(toLocaleLowerCaseResult1, obj, flag);
+          if (tmp10 > num) {
+            num = tmp10;
+            tmp4 = toLocaleLowerCaseResult1;
           }
           continue;
         }
+        let tmp14 = num > 0;
+        if (tmp14) {
+          tmp14 = null != tmp4;
+        }
+        if (!tmp14) {
+          continue;
+        } else {
+          let obj5 = { type: AutocompleterResultTypes.IN_APP_NAVIGATION, record: hasOwnProperty.fromType(tmp25), score: calculateScore(num), comparator: tmp4, sortable: tmp4 };
+          let push = items7.push;
+          let arr = push(obj5);
+          continue;
+        }
+        continue;
       }
       continue;
     }
@@ -1718,8 +1731,8 @@ let obj = {
         const messages = MessageStore.getMessages(channelId1);
         const tmp6Result = tmp6(messages.toArray());
         const reversed = tmp6Result.reverse();
-        const uniqByResult = reversed.uniqBy(f93770);
-        const mapped = uniqByResult.map(f93771);
+        const uniqByResult = reversed.uniqBy(f93834);
+        const mapped = uniqByResult.map(f93835);
         const found = mapped.filter((isNonUserBot) => {
           if (null == isNonUserBot) {
             return false;
@@ -2260,7 +2273,7 @@ let obj = {
         return hasItem;
       },
       type,
-      allowEmptyQueries: "Arabic"
+      allowEmptyQueries: "Lithuanian"
     };
     queryChannelsResult = this.queryChannels(obj2);
     return obj;
@@ -2359,7 +2372,7 @@ let obj = {
     let closure_5 = items1;
     const FrecencyUserSettingsActionCreators = flag(5231).FrecencyUserSettingsActionCreators;
     const ifNecessary = FrecencyUserSettingsActionCreators.loadIfNecessary();
-    function _loop() {
+    function _loop2() {
       let obj = closure_6;
       if ("" === closure_6) {
         let num = 1;
@@ -2456,7 +2469,7 @@ let obj = {
     let iter2 = items[Symbol.iterator]();
     while (iter2 !== undefined) {
       closure_6 = iter2.next();
-      let _loopResult = _loop();
+      let _loop2Result = _loop2();
       continue;
     }
     let obj = _modDef12(items1);

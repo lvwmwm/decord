@@ -1,10 +1,10 @@
-// Module ID: 17460
-// Function ID: 17461
+// Module ID: 17474
+// Function ID: 17475
 // Name: IgnoredUsersList
-// Dependencies: [19, 17, 5340, 21, 5398, 575, 7835, 7862, 1189, 17450, 1114, 7791, 5926, 7114, 17461, 504, 2]
+// Dependencies: [19, 17, 5340, 21, 5398, 575, 7835, 7862, 1189, 17464, 1114, 7791, 5926, 7114, 17475, 504, 2]
 // Exports: default
 
-// Module 17460 (IgnoredUsersList)
+// Module 17474 (IgnoredUsersList)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,8 +14,8 @@ import Text_Text from "Text/Text" /* 5926 */;
 import TableRowGroup2 from "TableRowGroup" /* 7114 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7791 */;
 import useAnalyticsLocations from "useAnalyticsLocations" /* 7835 */;
-import BlockedIllustration from "BlockedIllustration" /* 17450 */;
-import IgnoredUserRowDefault from "IgnoredUserRow" /* 17461 */;
+import BlockedIllustration from "BlockedIllustration" /* 17464 */;
+import IgnoredUserRowDefault from "IgnoredUserRow" /* 17475 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import Fragment from "Fragment" /* 21 */;

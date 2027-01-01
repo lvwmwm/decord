@@ -1,9 +1,9 @@
-// Module ID: 20561
-// Function ID: 20562
+// Module ID: 20567
+// Function ID: 20568
 // Name: AudioRouteSwitchingStore
 // Dependencies: [17, 5250, 5595, 5619, 5620, 504, 572, 2]
 
-// Module 20561 (AudioRouteSwitchingStore)
+// Module 20567 (AudioRouteSwitchingStore)
 import react_native from "react-native" /* 17 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

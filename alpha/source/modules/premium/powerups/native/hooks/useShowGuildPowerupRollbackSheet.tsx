@@ -1,12 +1,12 @@
-// Module ID: 14130
-// Function ID: 14131
+// Module ID: 14143
+// Function ID: 14144
 // Name: useShowGuildPowerupRollbackSheet
-// Dependencies: [32, 19, 5245, 14131, 9915, 14133, 5835, 2]
+// Dependencies: [32, 19, 5245, 14144, 9917, 14146, 5835, 2]
 // Exports: default
 
-// Module 14130 (useShowGuildPowerupRollbackSheet)
+// Module 14143 (useShowGuildPowerupRollbackSheet)
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
-import openGuildPowerupRollbackSheetDefault from "openGuildPowerupRollbackSheet" /* 14133 */;
+import openGuildPowerupRollbackSheetDefault from "openGuildPowerupRollbackSheet" /* 14146 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -34,8 +34,8 @@ export default function useShowGuildPowerupRollbackSheet(arg0, arg1) {
   dependencyMap = undefined;
   _slicedToArray = undefined;
   let tmp = dependencyMap;
-  ({ shouldShow, modalConfig } = first(14131)(arg0, arg1));
-  const tmp2 = first(14131)(arg0, arg1);
+  ({ shouldShow, modalConfig } = first(14144)(arg0, arg1));
+  const tmp2 = first(14144)(arg0, arg1);
   if (shouldShow) {
     shouldShow = null != modalConfig;
   }
@@ -46,7 +46,7 @@ export default function useShowGuildPowerupRollbackSheet(arg0, arg1) {
   if (shouldShow) {
     items.push(modalConfig.dismissibleContent);
   }
-  let obj = modalConfig(9915);
+  let obj = modalConfig(9917);
   [first, tmp7] = obj.useSelectedDismissibleContent(items);
   dependencyMap = tmp7;
   _slicedToArray = react.useRef(false);

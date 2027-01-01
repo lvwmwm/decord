@@ -1,10 +1,10 @@
-// Module ID: 15649
-// Function ID: 15650
+// Module ID: 15663
+// Function ID: 15664
 // Name: InAppReportsInfoRowsElement
-// Dependencies: [19, 17, 21, 5398, 575, 7150, 15650, 6992, 6885, 5959, 5926, 7114, 7023, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 7150, 15664, 6992, 6885, 5959, 5926, 7114, 7023, 2]
 // Exports: default
 
-// Module 15649 (InAppReportsInfoRowsElement)
+// Module 15663 (InAppReportsInfoRowsElement)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
@@ -13,7 +13,7 @@ import VoiceNormalIcon from "VoiceNormalIcon" /* 6992 */;
 import TableRow2 from "TableRow" /* 7023 */;
 import TableRowGroup2 from "TableRowGroup" /* 7114 */;
 import EyeSlashIcon from "EyeSlashIcon" /* 7150 */;
-import MicrophoneWarningIcon from "MicrophoneWarningIcon" /* 15650 */;
+import MicrophoneWarningIcon from "MicrophoneWarningIcon" /* 15664 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

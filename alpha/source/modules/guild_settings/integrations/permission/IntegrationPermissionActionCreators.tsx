@@ -1,16 +1,16 @@
-// Module ID: 21115
-// Function ID: 21116
+// Module ID: 21121
+// Function ID: 21122
 // Name: IntegrationPermissionActionCreators
-// Dependencies: [5, 1071, 572, 1289, 8475, 12, 8484, 8485, 8483, 2]
+// Dependencies: [5, 1071, 572, 1289, 8476, 12, 8485, 8486, 8484, 2]
 // Exports: clearIntegrationPermissions, editPermissions, getApplicationCommandPermissions, getApplicationCommands, initIntegrationPermissions, resetPermissions, saveApplicationPermissions, saveCommandPermissions
 
-// Module 21115 (IntegrationPermissionActionCreators)
+// Module 21121 (IntegrationPermissionActionCreators)
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8483 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8484 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8485 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8484 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8485 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8486 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

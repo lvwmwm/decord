@@ -1,18 +1,18 @@
-// Module ID: 18514
-// Function ID: 18515
+// Module ID: 18528
+// Function ID: 18529
 // Name: CreateBugReportSetting
-// Dependencies: [1365, 1366, 11675, 504, 1383, 1114, 12528, 18307, 18505, 2]
+// Dependencies: [1365, 1366, 11686, 504, 1383, 1114, 12539, 18321, 18519, 2]
 
-// Module 18514 (CreateBugReportSetting)
+// Module 18528 (CreateBugReportSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1114 */;
 import DeveloperOptionsActionCreators from "DeveloperOptionsActionCreators" /* 1366 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import BugReportManagerDefault from "BugReportManager" /* 11675 */;
-import WrenchIcon from "WrenchIcon" /* 18307 */;
-import BugReporterSetting from "BugReporterSetting" /* 18505 */;
+import BugReportManagerDefault from "BugReportManager" /* 11686 */;
+import WrenchIcon from "WrenchIcon" /* 18321 */;
+import BugReporterSetting from "BugReporterSetting" /* 18519 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1365 */;
-import SettingBuilders from "SettingBuilders" /* 12528 */;
+import SettingBuilders from "SettingBuilders" /* 12539 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

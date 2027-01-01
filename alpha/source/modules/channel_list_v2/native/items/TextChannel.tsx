@@ -1,18 +1,18 @@
-// Module ID: 19074
-// Function ID: 19075
+// Module ID: 19088
+// Function ID: 19089
 // Name: TextChannel
-// Dependencies: [19, 17, 5249, 5303, 5250, 5330, 5577, 6266, 5963, 21, 5398, 575, 18960, 6966, 6921, 13977, 1092, 504, 6904, 8191, 19075, 12314, 5966, 1112, 10879, 18959, 11257, 14482, 19077, 11634, 6023, 9457, 5926, 19079, 19080, 6877, 13978, 9363, 5547, 8273, 7107, 1114, 14452, 2]
+// Dependencies: [19, 17, 5249, 5303, 5250, 5330, 5577, 6266, 5963, 21, 5398, 575, 18974, 6966, 6921, 13988, 1092, 504, 6904, 8192, 19089, 12325, 5966, 1112, 10881, 18973, 11259, 14495, 19091, 11645, 6023, 9459, 5926, 19093, 19094, 6877, 13989, 9365, 5547, 8274, 7107, 1114, 14465, 2]
 
-// Module 19074 (TextChannel)
+// Module 19088 (TextChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import RoutingSourcesDefault from "RoutingSources" /* 1112 */;
 import transitionToChannel2 from "transitionToChannel" /* 5966 */;
 import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6904 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10879 */;
-import closeAndExitAppChannelDefault from "closeAndExitAppChannel" /* 14452 */;
-import preloadChannelAppFrame from "preloadChannelAppFrame" /* 19075 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8192 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10881 */;
+import closeAndExitAppChannelDefault from "closeAndExitAppChannel" /* 14465 */;
+import preloadChannelAppFrame from "preloadChannelAppFrame" /* 19089 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import GatedChannelStore from "GatedChannelStore" /* 5303 */;
@@ -32,7 +32,7 @@ let closure_14;
 let map1;
 let tmp4;
 let unpackModuleId;
-const AppChannelTransition = tmp4(12314);
+const AppChannelTransition = tmp4(12325);
 const View = react_native.View;
 ({ CHANNEL_MARGIN_VERTICAL: unpackModuleId, CHANNEL_TITLE_LINE_HEIGHT: closure_12 } = RedesignChannelListConstants);
 ({ jsx: map1, jsxs: closure_14 } = Fragment);

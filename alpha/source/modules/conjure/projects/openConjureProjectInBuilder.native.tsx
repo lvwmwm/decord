@@ -1,11 +1,11 @@
-// Module ID: 11348
-// Function ID: 11349
+// Module ID: 11351
+// Function ID: 11352
 // Name: openConjureProjectInBuilder
-// Dependencies: [11045, 2]
+// Dependencies: [11047, 2]
 // Exports: default
 
-// Module 11348 (openConjureProjectInBuilder)
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11045 */;
+// Module 11351 (openConjureProjectInBuilder)
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11047 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/projects/openConjureProjectInBuilder.native.tsx");

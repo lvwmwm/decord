@@ -1,12 +1,12 @@
-// Module ID: 11336
-// Function ID: 11337
+// Module ID: 11338
+// Function ID: 11339
 // Name: ConjureEffortTiers
-// Dependencies: [109, 11337, 1114, 4499, 2]
+// Dependencies: [109, 11339, 1114, 4499, 2]
 // Exports: conjureCanPickModel, conjureCeilingSupportsFast, conjureNormalizeFast, conjurePickTierModel, conjureTierDescription, conjureTierLabel, conjureTierModel, conjureWithTier
 
-// Module 11336 (ConjureEffortTiers)
+// Module 11338 (ConjureEffortTiers)
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureModelLabels from "ConjureModelLabels" /* 11337 */;
+import ConjureModelLabels from "ConjureModelLabels" /* 11339 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import size from "module_2" /* 2 */;
 

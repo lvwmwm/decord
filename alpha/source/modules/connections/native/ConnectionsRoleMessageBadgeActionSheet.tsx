@@ -1,10 +1,10 @@
-// Module ID: 13102
-// Function ID: 13103
+// Module ID: 13113
+// Function ID: 13114
 // Name: ConnectionsRoleMessageBadgeActionSheet
-// Dependencies: [32, 19, 17, 1411, 502, 5311, 5305, 5262, 13103, 7860, 1071, 21, 5398, 575, 1114, 7859, 7046, 5926, 6215, 12, 5917, 7644, 12675, 9496, 1189, 1419, 5405, 38, 7835, 7862, 504, 1259, 5786, 6801, 7819, 7883, 5940, 5835, 12679, 5978, 2]
+// Dependencies: [32, 19, 17, 1411, 502, 5311, 5305, 5262, 13114, 7860, 1071, 21, 5398, 575, 1114, 7859, 7046, 5926, 6215, 12, 5917, 7644, 12686, 9498, 1189, 1419, 5405, 38, 7835, 7862, 504, 1259, 5786, 6801, 7819, 7883, 5940, 5835, 12690, 5978, 2]
 // Exports: default
 
-// Module 13102 (ConnectionsRoleMessageBadgeActionSheet)
+// Module 13113 (ConnectionsRoleMessageBadgeActionSheet)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
@@ -22,7 +22,7 @@ import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 7046 */;
 import PlatformsDefault from "Platforms" /* 7644 */;
 import ConnectionsUtils from "ConnectionsUtils" /* 7859 */;
 import Constants2 from "Constants" /* 7860 */;
-import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 12679 */;
+import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 12690 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -31,7 +31,7 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildRoleConnectionEligibilityStore from "GuildRoleConnectionEligibilityStore" /* 13103 */;
+import GuildRoleConnectionEligibilityStore from "GuildRoleConnectionEligibilityStore" /* 13114 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -158,10 +158,10 @@ class PopoutChecks {
         }
         if (includes(str)) {
           const obj2 = { style: closure_1.botTag, guildId, roleColor, size: 16 };
-          tmp10 = authStore3(tmp2(12675), obj2);
+          tmp10 = authStore3(tmp2(12686), obj2);
         } else if (null != tmp7) {
           const obj3 = { style: closure_1.botTag, verified: false };
-          tmp10 = authStore3(tmp2(9496), obj3);
+          tmp10 = authStore3(tmp2(9498), obj3);
         }
         const items = [closure_1.popoutChecksGroup, ];
         let prop = null;
@@ -184,7 +184,7 @@ class PopoutChecks {
         items1 = [tmp22Result, , , ];
         let tmp25 = null;
         if (null != tmp7) {
-          const obj7 = { style: closure_1.popoutCheckGroupPlatformIcon, user: tmp7, size: native.AvatarSizes.XSMALL, guildId: "t" };
+          const obj7 = { style: closure_1.popoutCheckGroupPlatformIcon, user: tmp7, size: native.AvatarSizes.XSMALL, guildId: "isArray" };
           const Avatar = tmp9(1189).Avatar;
           tmp25 = authStore3(Avatar, obj7);
         }

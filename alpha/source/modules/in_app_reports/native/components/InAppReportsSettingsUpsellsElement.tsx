@@ -1,18 +1,18 @@
-// Module ID: 15663
-// Function ID: 15664
+// Module ID: 15677
+// Function ID: 15678
 // Name: InAppReportsSettingsUpsellsElement
-// Dependencies: [32, 19, 17, 5250, 1071, 21, 5398, 575, 5935, 8498, 15657, 10947, 504, 8506, 7114, 1114, 5926, 8441, 5786, 2]
+// Dependencies: [32, 19, 17, 5250, 1071, 21, 5398, 575, 5935, 8499, 15671, 10949, 504, 8507, 7114, 1114, 5926, 8442, 5786, 2]
 // Exports: default
 
-// Module 15663 (InAppReportsSettingsUpsellsElement)
+// Module 15677 (InAppReportsSettingsUpsellsElement)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
 import useMountEffectDefault from "useMountEffect" /* 5935 */;
-import openUserSettings from "openUserSettings" /* 8441 */;
-import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8498 */;
-import SettingsIcon from "SettingsIcon" /* 10947 */;
-import InAppReportsUpsellsTableRowDefault from "InAppReportsUpsellsTableRow" /* 15657 */;
+import openUserSettings from "openUserSettings" /* 8442 */;
+import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8499 */;
+import SettingsIcon from "SettingsIcon" /* 10949 */;
+import InAppReportsUpsellsTableRowDefault from "InAppReportsUpsellsTableRow" /* 15671 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

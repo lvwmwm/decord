@@ -1,10 +1,10 @@
-// Module ID: 11726
-// Function ID: 11727
+// Module ID: 11737
+// Function ID: 11738
 // Name: PortalKeyboardFooterIOS
 // Dependencies: [19, 21, 5398, 575, 1637, 7819, 1503, 1651, 5994, 1635, 1662, 1091, 5999, 2]
 // Exports: default
 
-// Module 11726 (PortalKeyboardFooterIOS)
+// Module 11737 (PortalKeyboardFooterIOS)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;

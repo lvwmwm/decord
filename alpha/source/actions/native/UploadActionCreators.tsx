@@ -1,12 +1,12 @@
-// Module ID: 12929
-// Function ID: 12930
+// Module ID: 12940
+// Function ID: 12941
 // Name: UploadActionCreators
-// Dependencies: [8449, 8615, 572, 2]
+// Dependencies: [8450, 8616, 572, 2]
 
-// Module 12929 (UploadActionCreators)
+// Module 12940 (UploadActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DraftStore2 from "DraftStore" /* 8449 */;
-import UploadStore from "UploadStore" /* 8615 */;
+import DraftStore2 from "DraftStore" /* 8450 */;
+import UploadStore from "UploadStore" /* 8616 */;
 import size from "module_2" /* 2 */;
 
 const DraftStore = DraftStore2;

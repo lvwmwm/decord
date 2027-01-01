@@ -1,13 +1,13 @@
-// Module ID: 15739
-// Function ID: 15740
+// Module ID: 15753
+// Function ID: 15754
 // Name: getPreviousSafeRouteForNsfwReturn
-// Dependencies: [11587, 5250, 5329, 5262, 5302, 1071, 6069, 6097, 2]
+// Dependencies: [11598, 5250, 5329, 5262, 5302, 1071, 6069, 6097, 2]
 // Exports: default
 
-// Module 15739 (getPreviousSafeRouteForNsfwReturn)
+// Module 15753 (getPreviousSafeRouteForNsfwReturn)
 import AgeGateUtils from "AgeGateUtils" /* 6069 */;
 import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6097 */;
-import NavigationHistoryStore_mod from "NavigationHistoryStore" /* 11587 */;
+import NavigationHistoryStore_mod from "NavigationHistoryStore" /* 11598 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import GuildStore from "GuildStore" /* 5262 */;

@@ -1,10 +1,10 @@
-// Module ID: 14695
-// Function ID: 14696
+// Module ID: 14708
+// Function ID: 14709
 // Name: PremiumFeaturesCarouselSection
-// Dependencies: [32, 19, 17, 1071, 6208, 1394, 21, 575, 5398, 5953, 1091, 5926, 1114, 14696, 14699, 14702, 14705, 5909, 1634, 10712, 1189, 7835, 9066, 1503, 1259, 2]
+// Dependencies: [32, 19, 17, 1071, 6208, 1394, 21, 575, 5398, 5953, 1091, 5926, 1114, 14709, 14712, 14715, 14718, 5909, 1634, 10714, 1189, 7835, 9067, 1503, 1259, 2]
 // Exports: default
 
-// Module 14695 (PremiumFeaturesCarouselSection)
+// Module 14708 (PremiumFeaturesCarouselSection)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -161,7 +161,7 @@ function PremiumFeaturesCarousel(arg0) {
         modeConfig: { parallaxScrollingScale: 1, parallaxScrollingOffset: 45 },
         onSnapToItem: tmp5[1]
       };
-      tmp19 = closure_10(currentIndex(10712), obj3);
+      tmp19 = closure_10(currentIndex(10714), obj3);
     }
     let items3 = [tmp19, ];
     let obj4 = { containerStyle: tmp.indicators, numberOfItems: mapped.length, currentIndex };
@@ -213,8 +213,8 @@ export default function PremiumFeaturesCarouselSection(style) {
   const analyticsLocations = first(7835)().analyticsLocations;
   let obj = react;
   [first, dependencyMap] = react.useState(false);
-  ({ width, ref, onLayout } = first(9066)());
-  const tmp5 = first(9066)();
+  ({ width, ref, onLayout } = first(9067)());
+  const tmp5 = first(9067)();
   if (undefined === width) {
     let obj2 = analyticsLocations(1503);
     width = obj2.getWindowDimensions().width;

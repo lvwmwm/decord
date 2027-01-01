@@ -1,12 +1,12 @@
-// Module ID: 17382
-// Function ID: 17383
+// Module ID: 17396
+// Function ID: 17397
 // Name: AgeGroupConfirmAccountStatusSetting
-// Dependencies: [8658, 12528, 17377, 2]
+// Dependencies: [8659, 12539, 17391, 2]
 
-// Module 17382 (AgeGroupConfirmAccountStatusSetting)
-import SettingsConstants from "SettingsConstants" /* 8658 */;
-import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 17377 */;
-import SettingBuilders from "SettingBuilders" /* 12528 */;
+// Module 17396 (AgeGroupConfirmAccountStatusSetting)
+import SettingsConstants from "SettingsConstants" /* 8659 */;
+import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 17391 */;
+import SettingBuilders from "SettingBuilders" /* 12539 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

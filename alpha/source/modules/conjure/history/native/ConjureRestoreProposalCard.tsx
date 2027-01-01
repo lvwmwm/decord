@@ -1,16 +1,16 @@
-// Module ID: 19894
-// Function ID: 19895
+// Module ID: 19903
+// Function ID: 19904
 // Name: ConjureRestoreProposalCard
-// Dependencies: [19, 21, 11291, 11186, 5925, 5926, 1114, 4499, 5940, 2]
+// Dependencies: [19, 21, 11293, 11188, 5925, 5926, 1114, 4499, 5940, 2]
 // Exports: default
 
-// Module 19894 (ConjureRestoreProposalCard)
+// Module 19903 (ConjureRestoreProposalCard)
 import intl3 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11186 */;
-import ConjureHistoryFormat from "ConjureHistoryFormat" /* 11291 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11188 */;
+import ConjureHistoryFormat from "ConjureHistoryFormat" /* 11293 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

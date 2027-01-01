@@ -1,14 +1,14 @@
-// Module ID: 11817
-// Function ID: 11818
+// Module ID: 11828
+// Function ID: 11829
 // Name: BackspaceIcon
-// Dependencies: [19, 21, 575, 6121, 11818, 2]
+// Dependencies: [19, 21, 575, 6121, 11829, 2]
 // Exports: BackspaceIcon
 
-// Module 11817 (BackspaceIcon)
+// Module 11828 (BackspaceIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 11818 */;
+import AssetRegistry from "AssetRegistry" /* 11829 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

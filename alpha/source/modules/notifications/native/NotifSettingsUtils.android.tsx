@@ -1,15 +1,15 @@
-// Module ID: 16990
-// Function ID: 16991
+// Module ID: 17004
+// Function ID: 17005
 // Name: NotifSettingsUtils
-// Dependencies: [16984, 1114, 16988, 16991, 1245, 2]
+// Dependencies: [16998, 1114, 17002, 17005, 1245, 2]
 
-// Module 16990 (NotifSettingsUtils)
+// Module 17004 (NotifSettingsUtils)
 import intl2 from "intl" /* 1114 */;
-import react_nativeDefault from "react-native" /* 16991 */;
-import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16984 */;
+import react_nativeDefault from "react-native" /* 17005 */;
+import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16998 */;
 import size from "module_2" /* 2 */;
 
-let map, map1, map2, map3, set, set2;
+let map, map1, map2, set, set2;
 
 let c3;
 let closure_4;
@@ -93,7 +93,7 @@ function buildChannelsAndMapping() {
       items = [id.id, id];
       return items;
     }));
-    map3 = new Map();
+    const map3 = new Map();
     const map4 = new Map();
     const iter = set2[Symbol.iterator]();
     const nextResult = iter.next();

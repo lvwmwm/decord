@@ -1,10 +1,10 @@
-// Module ID: 10457
-// Function ID: 10458
+// Module ID: 10459
+// Function ID: 10460
 // Name: BlockedPaymentsCountryExperiment
-// Dependencies: [1456, 10458, 2]
+// Dependencies: [1456, 10460, 2]
 // Exports: getIsPaymentsBlocked, useBlockedPaymentsConfig, useIsPaymentsBlocked
 
-// Module 10457 (BlockedPaymentsCountryExperiment)
+// Module 10459 (BlockedPaymentsCountryExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

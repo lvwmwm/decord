@@ -1,11 +1,11 @@
-// Module ID: 16189
-// Function ID: 16190
+// Module ID: 16203
+// Function ID: 16204
 // Name: react-native
-// Dependencies: [16190, 2]
+// Dependencies: [16204, 2]
 // Exports: createZstdContextWeb, supportsZstd
 
-// Module 16189 (react-native)
-import react_nativeDefault from "react-native" /* 16190 */;
+// Module 16203 (react-native)
+import react_nativeDefault from "react-native" /* 16204 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/gateway/GatewayZstdUtils.native.tsx");

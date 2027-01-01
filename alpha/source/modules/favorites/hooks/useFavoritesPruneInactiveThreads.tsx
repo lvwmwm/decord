@@ -1,10 +1,10 @@
-// Module ID: 19180
-// Function ID: 19181
+// Module ID: 19194
+// Function ID: 19195
 // Name: useFavoritesPruneInactiveThreads
-// Dependencies: [5, 19, 5981, 5302, 5597, 504, 11000, 2]
+// Dependencies: [5, 19, 5981, 5302, 5597, 504, 11002, 2]
 // Exports: default
 
-// Module 19180 (useFavoritesPruneInactiveThreads)
+// Module 19194 (useFavoritesPruneInactiveThreads)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;

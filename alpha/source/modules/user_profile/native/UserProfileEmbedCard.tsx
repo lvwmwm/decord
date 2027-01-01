@@ -1,32 +1,32 @@
-// Module ID: 12538
-// Function ID: 12539
+// Module ID: 12549
+// Function ID: 12550
 // Name: UserProfileEmbedCard
-// Dependencies: [5399, 8816, 5268, 5311, 5340, 6263, 1392, 8041, 1089, 575, 5226, 8984, 12539, 12540, 12541, 8620, 12542, 12543, 12544, 9048, 9049, 2115, 8647, 5599, 8998, 6022, 8858, 2]
+// Dependencies: [5399, 8817, 5268, 5311, 5340, 6263, 1392, 8042, 1089, 575, 5226, 8985, 12550, 12551, 12552, 8621, 12553, 12554, 12555, 9049, 9050, 2115, 8648, 5599, 8999, 6022, 8859, 2]
 // Exports: isUserProfileEmbedRestricted, userProfileEmbedCardKey
 
-// Module 12538 (UserProfileEmbedCard)
+// Module 12549 (UserProfileEmbedCard)
 import nativeDefault from "native" /* 575 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8620 */;
-import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8647 */;
-import NativeChatCapabilities from "NativeChatCapabilities" /* 8858 */;
-import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8984 */;
-import useDisplayProfile from "useDisplayProfile" /* 8998 */;
-import ProfileFrameLayerType from "ProfileFrameLayerType" /* 9048 */;
-import useIsUserProfileObfuscated from "useIsUserProfileObfuscated" /* 12539 */;
-import useShouldShowMutualInfo from "useShouldShowMutualInfo" /* 12540 */;
-import useUserProfileMutuals from "useUserProfileMutuals" /* 12541 */;
-import getUserProfileEmbedProfileFrame from "getUserProfileEmbedProfileFrame" /* 12544 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8621 */;
+import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8648 */;
+import NativeChatCapabilities from "NativeChatCapabilities" /* 8859 */;
+import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8985 */;
+import useDisplayProfile from "useDisplayProfile" /* 8999 */;
+import ProfileFrameLayerType from "ProfileFrameLayerType" /* 9049 */;
+import useIsUserProfileObfuscated from "useIsUserProfileObfuscated" /* 12550 */;
+import useShouldShowMutualInfo from "useShouldShowMutualInfo" /* 12551 */;
+import useUserProfileMutuals from "useUserProfileMutuals" /* 12552 */;
+import getUserProfileEmbedProfileFrame from "getUserProfileEmbedProfileFrame" /* 12555 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8816 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8817 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SortedGuildStore from "SortedGuildStore" /* 6263 */;
 import UserStore from "UserStore" /* 1392 */;
-import UserProfileStore from "UserProfileStore" /* 8041 */;
+import UserProfileStore from "UserProfileStore" /* 8042 */;
 import ColorUtils_mod from "utils/ColorUtils" /* 1089 */;
 import size from "module_2" /* 2 */;
 
@@ -54,7 +54,7 @@ function getFrame(profileFrame) {
           let tmp5 = item10023;
           let tmp7 = require;
           if (item10023.type === ProfileFrameLayerType.ProfileFrameLayerType.STAPLE) {
-            if (tmp5.anchor === tmp7(9049).ProfileFrameLayerAnchor.TOP) {
+            if (tmp5.anchor === tmp7(9050).ProfileFrameLayerAnchor.TOP) {
               let tmp7Result = tmp7(2115);
               let obj4 = { skuId, assetFormat: tmp7(2115).CollectiblesItemAssetFormat.STATIC, assetId: tmp5.id };
               let getCollectiblesItemAssetUrl = tmp7Result.getCollectiblesItemAssetUrl;
@@ -241,7 +241,7 @@ function readUserProfileEmbedCard(code, guild_id, id) {
                       }
                       let tmp27 = null;
                       if (items.length > 0) {
-                        tmp27 = tmp2(12542)(items.length);
+                        tmp27 = tmp2(12553)(items.length);
                       }
                       const obj6 = {
                         mutualFriendsLabel: tmp27,
@@ -258,7 +258,7 @@ function readUserProfileEmbedCard(code, guild_id, id) {
                       substr1 = sortMutualFriendsResult.slice(0, 3);
                       tmp29 = null;
                       if (mutualGuilds.length > 0) {
-                        tmp29 = tmp2(12543)(mutualGuilds.length);
+                        tmp29 = tmp2(12554)(mutualGuilds.length);
                       }
                       tmp21 = obj6;
                     } else {

@@ -1,10 +1,10 @@
-// Module ID: 8811
-// Function ID: 8812
+// Module ID: 8812
+// Function ID: 8813
 // Name: ReferralTrialEmbed
-// Dependencies: [5250, 1392, 2188, 6222, 6205, 1071, 1394, 5398, 575, 8793, 8620, 8812, 1114, 8813, 5599, 2183, 8795, 2198, 1634, 8790, 2]
+// Dependencies: [5250, 1392, 2188, 6222, 6205, 1071, 1394, 5398, 575, 8794, 8621, 8813, 1114, 8814, 5599, 2183, 8796, 2198, 1634, 8791, 2]
 // Exports: createReferralTrialEmbedRedeemable
 
-// Module 8811 (ReferralTrialEmbed)
+// Module 8812 (ReferralTrialEmbed)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl12 from "intl" /* 1114 */;
@@ -14,11 +14,11 @@ import PremiumUtils from "PremiumUtils" /* 2183 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import createStyles from "createStyles" /* 5398 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8620 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8790 */;
-import ReferralProgramUtils from "ReferralProgramUtils" /* 8795 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 8812 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 8813 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8621 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8791 */;
+import ReferralProgramUtils from "ReferralProgramUtils" /* 8796 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 8813 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 8814 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import UserStore from "UserStore" /* 1392 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
@@ -105,7 +105,7 @@ export function createReferralTrialEmbedRedeemable(message, theme, id, relevantU
               const userTrialOffer = UserOfferStore.getUserTrialOffer(closure_9);
               const offerIds = IAPStore.getOfferIds();
               const _Object = Object;
-              const values = Object.values(tmp45(8793).TrialIdToProductOfferId[closure_9]);
+              const values = Object.values(tmp45(8794).TrialIdToProductOfferId[closure_9]);
               let id1;
               const id2 = relevantUserTrialOffer.id;
               const everyResult = values.every((item) => set.has(item));

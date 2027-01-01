@@ -1,13 +1,13 @@
-// Module ID: 19033
-// Function ID: 19034
+// Module ID: 19047
+// Function ID: 19048
 // Name: ShowAllVoiceChannelsButton
-// Dependencies: [19, 9997, 21, 504, 19034, 1503, 5940, 1114, 6992, 2]
+// Dependencies: [19, 9999, 21, 504, 19048, 1503, 5940, 1114, 6992, 2]
 
-// Module 19033 (ShowAllVoiceChannelsButton)
+// Module 19047 (ShowAllVoiceChannelsButton)
 import Fragment from "Fragment" /* 21 */;
-import VoiceCategoryActionCreators from "VoiceCategoryActionCreators" /* 19034 */;
+import VoiceCategoryActionCreators from "VoiceCategoryActionCreators" /* 19048 */;
 import react from "react" /* 19 */;
-import ChannelListVoiceCategoryStore from "ChannelListVoiceCategoryStore" /* 9997 */;
+import ChannelListVoiceCategoryStore from "ChannelListVoiceCategoryStore" /* 9999 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

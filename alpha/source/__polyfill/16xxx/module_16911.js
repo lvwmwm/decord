@@ -1,41 +1,17 @@
 // Module ID: 16911
 // Function ID: 16912
-// Dependencies: [16874, 16872, 16890, 16912, 16913]
+// Dependencies: [16892, 16912]
 
 // Module 16911
-import _mod16872 from "module_16872" /* 16872 */;
-import _mod16874 from "module_16874" /* 16874 */;
-import _mod16890 from "module_16890" /* 16890 */;
-import _mod16912 from "module_16912" /* 16912 */;
+import _mod16892 from "module_16892" /* 16892 */;
 
-let closure_2 = _mod16874([].push);
+let tmp2;
+const _mod16912 = tmp2(16912);
 
 export default (arg0, arg1) => {
-  let num;
-  const tmp = _mod16872(arg0);
-  const items = [];
-  for (const key10010 in tmp) {
-    let tmp12 = require;
-    let tmp14 = _mod16890;
-    let tmp14Result = tmp14(_mod16912, key10010);
-    let tmp2 = !tmp14Result && tmp12(16890)(tmp, key10010);
-    if (!tmp2) {
-      continue;
-    } else {
-      let tmp4 = closure_2(items, key10010);
-      continue;
-    }
-    continue;
+  let tmp4;
+  if (!_mod16892(arg0[arg1])) {
+    tmp4 = _mod16912(tmp);
   }
-  for (let num = 0; arg1.length > num; num = num + 1) {
-    let tmp5 = require;
-    let tmp7 = arg1[num];
-    if (_mod16890(tmp, tmp7)) {
-      let tmp5Result = tmp5(16913);
-      if (!(~tmp5Result.indexOf(items, tmp7))) {
-        let tmp10 = closure_2(items, tmp7);
-      }
-    }
-  }
-  return items;
+  return tmp4;
 };

@@ -1,11 +1,11 @@
-// Module ID: 20774
-// Function ID: 20775
+// Module ID: 20780
+// Function ID: 20781
 // Name: ConjureBackgroundFramesManager
-// Dependencies: [5, 5579, 1196, 5580, 7786, 12299, 12310, 2128, 5581, 12293, 2]
+// Dependencies: [5, 5579, 1196, 5580, 7786, 12310, 12321, 2128, 5581, 12304, 2]
 
-// Module 20774 (ConjureBackgroundFramesManager)
+// Module 20780 (ConjureBackgroundFramesManager)
 import FramesConstants from "FramesConstants" /* 5580 */;
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12299 */;
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12310 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;

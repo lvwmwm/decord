@@ -1,15 +1,15 @@
-// Module ID: 17764
-// Function ID: 17765
+// Module ID: 17778
+// Function ID: 17779
 // Name: QuestHomeOrbShopRewardCard
-// Dependencies: [19, 17, 1392, 21, 5398, 575, 9730, 504, 2183, 8533, 9762, 17765, 9746, 2]
+// Dependencies: [19, 17, 1392, 21, 5398, 575, 9732, 504, 2183, 8534, 9764, 17779, 9748, 2]
 // Exports: default
 
-// Module 17764 (QuestHomeOrbShopRewardCard)
+// Module 17778 (QuestHomeOrbShopRewardCard)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8533 */;
-import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9730 */;
-import getProductName from "getProductName" /* 9762 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8534 */;
+import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9732 */;
+import getProductName from "getProductName" /* 9764 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -71,11 +71,11 @@ export default function QuestHomeOrbShopRewardCard(product) {
     size = { width: COLLECTIBLES_SHOP_CARD_WIDTH, height: COLLECTIBLES_SHOP_CARD_HEIGHT };
     items2[1] = size;
     let obj2 = { children: items3 };
-    const obj3 = { style: tmp5.assetTile, children: closure_6(stateFromStores(17765), obj4) };
+    const obj3 = { style: tmp5.assetTile, children: closure_6(stateFromStores(17779), obj4) };
     obj4 = { product, cardWidth: COLLECTIBLES_SHOP_CARD_WIDTH, cardHeight: COLLECTIBLES_SHOP_CARD_HEIGHT };
     items3 = [closure_6(closure_4, obj3), ];
     const obj5 = { product, collectibleProductState: null, hidePrice: true };
-    items3[1] = closure_6(stateFromStores(9746), obj5);
+    items3[1] = closure_6(stateFromStores(9748), obj5);
     const obj6 = { style: items2, accessible: true, accessibilityRole: "text", accessibilityLabel: tmp10, children: closure_8(closure_7, obj2) };
     return closure_6(closure_4, obj6);
   }

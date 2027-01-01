@@ -1,12 +1,12 @@
-// Module ID: 11199
-// Function ID: 11200
+// Module ID: 11201
+// Function ID: 11202
 // Name: conjureDeepLinks
-// Dependencies: [11200, 2077, 2]
+// Dependencies: [11202, 2077, 2]
 // Exports: createConjureDeepLinkRule, hasConjureDeepLinks, stripConjureDeepLinks
 
-// Module 11199 (conjureDeepLinks)
+// Module 11201 (conjureDeepLinks)
 import _modDef2077 from "module_2077" /* 2077 */;
-import ConjureLiveDestinationTypes from "ConjureLiveDestinationTypes" /* 11200 */;
+import ConjureLiveDestinationTypes from "ConjureLiveDestinationTypes" /* 11202 */;
 import size from "module_2" /* 2 */;
 
 const regExp = new RegExp("\\[((?:[^\\[\\]\\n]|\\[[^\\[\\]\\n]*\\])+)\\]\\((conjure:\\/\\/[^\\s)]+)\\)|<(conjure:\\/\\/[A-Za-z0-9][^\\s`>)]*)>|(conjure:\\/\\/[A-Za-z0-9](?:[^\\s<>()[\\]`\"']*[^\\s<>()[\\]`\"'.,!?;:])?)");

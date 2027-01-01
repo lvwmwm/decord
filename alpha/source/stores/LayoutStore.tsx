@@ -1,20 +1,20 @@
-// Module ID: 16239
-// Function ID: 16240
+// Module ID: 16253
+// Function ID: 16254
 // Name: LayoutStore
-// Dependencies: [16240, 16241, 1071, 16242, 16243, 1273, 16244, 12, 504, 510, 572, 2]
+// Dependencies: [16254, 16255, 1071, 16256, 16257, 1273, 16258, 12, 504, 510, 572, 2]
 
-// Module 16239 (LayoutStore)
+// Module 16253 (LayoutStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import v1 from "v1" /* 1273 */;
-import LayoutStoreTypes from "LayoutStoreTypes" /* 16243 */;
-import LayoutUtils from "LayoutUtils" /* 16244 */;
-import LayoutRecord from "LayoutRecord" /* 16240 */;
-import WidgetRecord from "WidgetRecord" /* 16241 */;
-import OverlayLayoutConstants from "OverlayLayoutConstants" /* 16242 */;
+import LayoutStoreTypes from "LayoutStoreTypes" /* 16257 */;
+import LayoutUtils from "LayoutUtils" /* 16258 */;
+import LayoutRecord from "LayoutRecord" /* 16254 */;
+import WidgetRecord from "WidgetRecord" /* 16255 */;
+import OverlayLayoutConstants from "OverlayLayoutConstants" /* 16256 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -30,9 +30,9 @@ const OVERLAY_LEGACY_LAYOUT_VERSION = OverlayLayoutConstants.OVERLAY_LEGACY_LAYO
 ({ OVERLAY_V3_LAYOUT_VERSION, CONJURE_OVERLAY_WIDGET_CHROME } = OverlayLayoutConstants);
 const migrated = "migrated";
 let obj = {};
-let obj2 = { resizeX: false, resizeY: true, dragAnywhere: false, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.OPTIONAL, defaultSettings: { anchor: { left: 0.175, top: 0.05, bottom: "unicodeVersion", right: "x" }, size: { width: "auto", height: 0.65 }, pinned: false, minSize: { width: 312, height: 300 } }, version: OVERLAY_LEGACY_LAYOUT_VERSION };
+let obj2 = { resizeX: false, resizeY: true, dragAnywhere: false, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.OPTIONAL, defaultSettings: { anchor: { left: 0.175, top: 0.05, bottom: "unicodeVersion", right: "overflow" }, size: { width: "auto", height: 0.65 }, pinned: false, minSize: { width: 312, height: 300 } }, version: OVERLAY_LEGACY_LAYOUT_VERSION };
 obj[OverlayWidgets.GUILDS] = obj2;
-let obj3 = { resizeX: true, resizeY: true, dragAnywhere: false, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.OPTIONAL, defaultSettings: { anchor: { left: 0.26, top: 0.05, bottom: "_distance", right: "Map" }, size: { width: 0.565, height: 0.65 }, pinned: true, minSize: { width: 430, height: 300 } }, version: OVERLAY_LEGACY_LAYOUT_VERSION };
+let obj3 = { resizeX: true, resizeY: true, dragAnywhere: false, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.OPTIONAL, defaultSettings: { anchor: { left: 0.26, top: 0.05, bottom: "unicodeVersion", right: "isArray" }, size: { width: 0.565, height: 0.65 }, pinned: true, minSize: { width: 430, height: 300 } }, version: OVERLAY_LEGACY_LAYOUT_VERSION };
 obj[OverlayWidgets.TEXT] = obj3;
 let obj4 = { resizeX: false, resizeY: false, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.REQUIRED, defaultSettings: { anchor: { left: 0.011, top: 0.011, bottom: "fileBytes", right: "IconComponent" }, size: { width: "auto", height: "auto" }, pinned: true, minSize: { width: 272, height: 100 } }, version: OVERLAY_LEGACY_LAYOUT_VERSION };
 obj[OverlayWidgets.VOICE] = obj4;
@@ -116,7 +116,7 @@ class LayoutStore extends PersistedStore {
                   defaultSettings = tmp19.defaultSettings;
                 }
                 if (null == defaultSettings) {
-                  return { v: "DARK" };
+                  return { v: "diversity" };
                 } else {
                   obj = { type: iter, id: v4Result, layoutId, zIndex: widgetsForLayout.length };
                   const merged = Object.assign(defaultSettings);
@@ -302,7 +302,7 @@ let items = [
     let closure_129_1;
     let items2;
     let pinnedWidgets;
-    const f138249 = (id) => {
+    const f138367 = (id) => {
       let rect = null;
       if (null != closure_1_0) {
         rect = closure_1_0[id];
@@ -332,9 +332,9 @@ let items = [
         let items = [];
         const items1 = [migrated, ];
         obj2 = { layouts: items2, widgets: items };
-        items1[1] = { id: migrated, widgets: pinnedWidgets.map(f138249) };
+        items1[1] = { id: migrated, widgets: pinnedWidgets.map(f138367) };
         items2 = [items1];
-        const obj3 = { id: migrated, widgets: pinnedWidgets.map(f138249) };
+        const obj3 = { id: migrated, widgets: pinnedWidgets.map(f138367) };
         return obj2;
       }
     }

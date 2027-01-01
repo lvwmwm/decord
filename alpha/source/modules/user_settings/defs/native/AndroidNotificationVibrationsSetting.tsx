@@ -1,18 +1,18 @@
-// Module ID: 18239
-// Function ID: 18240
+// Module ID: 18253
+// Function ID: 18254
 // Name: AndroidNotificationVibrationsSetting
-// Dependencies: [18218, 8658, 1383, 18220, 1114, 12528, 16988, 3395, 18224, 2]
+// Dependencies: [18232, 8659, 1383, 18234, 1114, 12539, 17002, 3395, 18238, 2]
 
-// Module 18239 (AndroidNotificationVibrationsSetting)
+// Module 18253 (AndroidNotificationVibrationsSetting)
 import intl2 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _modDef3395 from "module_3395" /* 3395 */;
-import SettingsConstants from "SettingsConstants" /* 8658 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16988 */;
-import SettingsNotificationUtils from "SettingsNotificationUtils" /* 18220 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 18224 */;
-import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 18218 */;
-import SettingBuilders_mod from "SettingBuilders" /* 12528 */;
+import SettingsConstants from "SettingsConstants" /* 8659 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 17002 */;
+import SettingsNotificationUtils from "SettingsNotificationUtils" /* 18234 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 18238 */;
+import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 18232 */;
+import SettingBuilders_mod from "SettingBuilders" /* 12539 */;
 import size from "module_2" /* 2 */;
 
 let c3;

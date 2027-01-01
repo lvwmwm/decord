@@ -1,10 +1,10 @@
-// Module ID: 10831
-// Function ID: 10832
+// Module ID: 10833
+// Function ID: 10834
 // Name: useUserVoiceActivity
 // Dependencies: [5250, 5330, 5591, 1082, 504, 2]
 // Exports: canViewUserVoiceChannel, default, getUserVoiceState
 
-// Module 10831 (useUserVoiceActivity)
+// Module 10833 (useUserVoiceActivity)
 import Constants from "Constants" /* 1082 */;
 import ChannelStore_mod from "ChannelStore" /* 5250 */;
 import PermissionStore_mod from "PermissionStore" /* 5330 */;
@@ -92,7 +92,7 @@ let PermissionStore = PermissionStore_mod;
 let VoiceStateStore = VoiceStateStore_mod;
 const Permissions = Constants.Permissions;
 let closure_6 = { ChannelStore, PermissionStore, VoiceStateStore };
-let closure_7 = Object.freeze({ voiceState: "AnalyticEvents", voiceChannel: "Symbol" });
+let closure_7 = Object.freeze({ voiceState: "fileFinishedImporting", voiceChannel: "AnalyticEvents" });
 const result = size.fileFinishedImporting("modules/activity_status/useUserVoiceActivity.tsx");
 
 export default function useUserVoiceActivity(userId) {

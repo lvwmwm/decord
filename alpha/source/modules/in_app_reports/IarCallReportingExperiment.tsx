@@ -1,10 +1,10 @@
-// Module ID: 14494
-// Function ID: 14495
+// Module ID: 14507
+// Function ID: 14508
 // Name: IarCallReportingExperiment
 // Dependencies: [1456, 2]
 // Exports: useIsIarCallReportingEnabled
 
-// Module 14494 (IarCallReportingExperiment)
+// Module 14507 (IarCallReportingExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

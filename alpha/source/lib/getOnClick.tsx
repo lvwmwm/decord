@@ -1,10 +1,10 @@
-// Module ID: 8161
-// Function ID: 8162
+// Module ID: 8162
+// Function ID: 8163
 // Name: getOnClick
-// Dependencies: [32, 5, 2174, 6037, 7924, 502, 5311, 5262, 6025, 6334, 5302, 5768, 6263, 1071, 1073, 7925, 572, 6026, 8162, 9353, 2128, 6801, 7903, 9478, 15683, 6024, 6028, 6047, 6110, 1259, 13628, 11224, 15496, 11218, 13631, 15684, 6048, 10752, 9922, 1384, 9927, 6277, 5791, 15685, 6049, 6153, 8521, 5786, 5971, 8877, 12825, 2]
+// Dependencies: [32, 5, 2174, 6037, 7924, 502, 5311, 5262, 6025, 6334, 5302, 5768, 6263, 1071, 1073, 7925, 572, 6026, 8163, 9355, 2128, 6801, 7903, 9480, 15697, 6024, 6028, 6047, 6110, 1259, 13639, 11226, 15510, 11220, 13642, 15698, 6048, 10754, 9924, 1384, 9929, 6277, 5791, 15699, 6049, 6153, 8522, 5786, 5971, 8878, 12836, 2]
 // Exports: default
 
-// Module 8161 (getOnClick)
+// Module 8162 (getOnClick)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
@@ -17,12 +17,12 @@ import conjureProjectLink from "conjureProjectLink" /* 6049 */;
 import openURLDefault from "openURL" /* 6110 */;
 import safeTransitionTo from "safeTransitionTo" /* 7903 */;
 import SocialLayerStorefrontConstants from "SocialLayerStorefrontConstants" /* 7925 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8162 */;
-import QuestUtils from "QuestUtils" /* 9927 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 11218 */;
-import SuspiciousDownloadModalActionCreatorsDefault from "SuspiciousDownloadModalActionCreators" /* 12825 */;
-import activityBookmarkUtils from "activityBookmarkUtils" /* 13631 */;
-import openConjureProjectLinkSheet from "openConjureProjectLinkSheet" /* 15685 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8163 */;
+import QuestUtils from "QuestUtils" /* 9929 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 11220 */;
+import SuspiciousDownloadModalActionCreatorsDefault from "SuspiciousDownloadModalActionCreators" /* 12836 */;
+import activityBookmarkUtils from "activityBookmarkUtils" /* 13642 */;
+import openConjureProjectLinkSheet from "openConjureProjectLinkSheet" /* 15699 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
@@ -54,7 +54,7 @@ let map1;
 let tmp;
 let tmp11;
 const QuestContent = tmp11(6277);
-const SocialLayerStorefrontNativeActionCreators = tmp(10752);
+const SocialLayerStorefrontNativeActionCreators = tmp(10754);
 function openInviteModal() {
   return obj(...arguments);
 }
@@ -325,7 +325,7 @@ export default function getOnClick(url) {
           const tmp3Result = _slicedToArray2;
           result = tmp3Result.parseStorefrontSkuCodedLink(code);
           if (result == null) {
-            result = { applicationId: "AnalyticEvents", skuId: "Symbol" };
+            result = { applicationId: "fileFinishedImporting", skuId: "AnalyticEvents" };
           }
         }
         ({ applicationId, skuId } = result);
@@ -417,7 +417,7 @@ export default function getOnClick(url) {
         }
         [closure_129_0, closure_129_1] = _undefined.code.split("-");
         _slicedToArray(_undefined.code.split("-"), 2);
-        const promise = asyncRequire(15684, dependencyMap.paths);
+        const promise = asyncRequire(15698, dependencyMap.paths);
         promise.then((openGuildProductLink) => {
           openGuildProductLink.openGuildProductLink(closure_1_0, closure_1_1);
         });
@@ -473,7 +473,7 @@ export default function getOnClick(url) {
   }
   if (null != findCodedLinkResult) {
     if (findCodedLinkResult.type === tmp2(6028).CodedLinkType.QUESTS_EMBED) {
-      const tmp2Result = tmp2(9922);
+      const tmp2Result = tmp2(9924);
       if (tmp2Result.getIsEligibleForQuests()) {
         return function(preventDefault) {
           if (preventDefault != null) {
@@ -646,7 +646,7 @@ export default function getOnClick(url) {
   let result = tmp2Result5.tryParseEventDetailsPath(pathname);
   closure_15.FEATURE("authorized-apps");
   if (!skipExtensionCheck) {
-    const tmp2Result6 = tmp2(8877);
+    const tmp2Result6 = tmp2(8878);
     if (null != tmp2Result6.isSuspiciousDownload(url)) {
       fn = (preventDefault) => {
         if (preventDefault != null) {

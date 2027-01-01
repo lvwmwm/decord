@@ -1,10 +1,10 @@
-// Module ID: 19542
-// Function ID: 19543
+// Module ID: 19556
+// Function ID: 19557
 // Name: VisibleChannelScreenStore
 // Dependencies: [560, 2]
 // Exports: setVisibleChannelScreen
 
-// Module 19542 (VisibleChannelScreenStore)
+// Module 19556 (VisibleChannelScreenStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

@@ -1,15 +1,15 @@
-// Module ID: 13992
-// Function ID: 13993
+// Module ID: 14003
+// Function ID: 14004
 // Name: TimestampSearchHeader
-// Dependencies: [19, 17, 21, 5964, 5398, 575, 6144, 5926, 1114, 8420, 2]
+// Dependencies: [19, 17, 21, 5964, 5398, 575, 6144, 5926, 1114, 8421, 2]
 // Exports: useTimestampSearchHeaderHeight
 
-// Module 13992 (TimestampSearchHeader)
+// Module 14003 (TimestampSearchHeader)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5964 */;
 import ClockIcon from "ClockIcon" /* 6144 */;
-import _mod8420 from "module_8420" /* 8420 */;
+import _mod8421 from "module_8421" /* 8421 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -61,7 +61,7 @@ const memoResult = react.memo(function TimestampSearchHeader(error) {
   items1[1] = React3(Text, obj5);
   items2 = [hasOwnProperty(_false, obj6), ];
   const obj7 = { style: tmp.divider };
-  items2[1] = React3(_mod8420.FormDivider, obj7);
+  items2[1] = React3(_mod8421.FormDivider, obj7);
   return hasOwnProperty(_false, obj);
 });
 const result = size.fileFinishedImporting("modules/timestamp_autocomplete/native/TimestampSearchHeader.tsx");

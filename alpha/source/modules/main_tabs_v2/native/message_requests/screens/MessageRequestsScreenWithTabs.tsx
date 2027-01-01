@@ -1,19 +1,19 @@
-// Module ID: 20291
-// Function ID: 20292
+// Module ID: 20297
+// Function ID: 20298
 // Name: MessageRequestsScreenWithTabs
-// Dependencies: [19, 17, 21, 5398, 575, 9066, 9481, 1114, 20292, 20311, 9482, 14241, 12910, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 9067, 9483, 1114, 20298, 20317, 9484, 14254, 12921, 2]
 
-// Module 20291 (MessageRequestsScreenWithTabs)
+// Module 20297 (MessageRequestsScreenWithTabs)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9066 */;
-import SegmentedControlState from "SegmentedControlState" /* 9481 */;
-import SegmentedControl from "SegmentedControl" /* 9482 */;
-import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12910 */;
-import SegmentedControlPages from "SegmentedControlPages" /* 14241 */;
-import MessageRequestListDefault from "MessageRequestList" /* 20292 */;
-import SpamMessageListDefault from "SpamMessageList" /* 20311 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9067 */;
+import SegmentedControlState from "SegmentedControlState" /* 9483 */;
+import SegmentedControl from "SegmentedControl" /* 9484 */;
+import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12921 */;
+import SegmentedControlPages from "SegmentedControlPages" /* 14254 */;
+import MessageRequestListDefault from "MessageRequestList" /* 20298 */;
+import SpamMessageListDefault from "SpamMessageList" /* 20317 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

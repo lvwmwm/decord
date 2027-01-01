@@ -1,10 +1,10 @@
-// Module ID: 15459
-// Function ID: 15460
+// Module ID: 15473
+// Function ID: 15474
 // Name: CollectiblesSelectionGrid
 // Dependencies: [32, 19, 17, 21, 575, 5398, 5926, 7793, 12, 2]
 // Exports: CollectiblesSelectionGrid
 
-// Module 15459 (CollectiblesSelectionGrid)
+// Module 15473 (CollectiblesSelectionGrid)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;

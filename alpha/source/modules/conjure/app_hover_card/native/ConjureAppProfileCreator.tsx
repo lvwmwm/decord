@@ -1,16 +1,16 @@
-// Module ID: 11355
-// Function ID: 11356
+// Module ID: 11359
+// Function ID: 11360
 // Name: ConjureAppProfileCreator
-// Dependencies: [19, 17, 5399, 5311, 21, 5398, 575, 504, 6713, 9566, 8645, 5599, 1189, 5926, 1114, 4499, 5978, 11356, 9925, 11357, 11548, 2]
+// Dependencies: [19, 17, 5399, 5311, 21, 5398, 575, 504, 6713, 9568, 8646, 5599, 1189, 5926, 1114, 4499, 5978, 11360, 9927, 11361, 11559, 2]
 // Exports: ConjureAppOriginalCreator, default
 
-// Module 11355 (ConjureAppProfileCreator)
+// Module 11359 (ConjureAppProfileCreator)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import useDisplayNameStylesDefault from "useDisplayNameStyles" /* 6713 */;
-import openConjureContextualComposerDefault from "openConjureContextualComposer" /* 11357 */;
-import conjureContextualComposerSurface from "conjureContextualComposerSurface" /* 11548 */;
+import openConjureContextualComposerDefault from "openConjureContextualComposer" /* 11361 */;
+import conjureContextualComposerSurface from "conjureContextualComposerSurface" /* 11559 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -254,13 +254,13 @@ export default function ConjureAppProfileCreator(surface) {
   const tmp = closure_12();
   let tmp2 = surface;
   let tmp6 = null == creator;
-  const tmp4 = surface(11356);
+  const tmp4 = surface(11360);
   const tmp5 = ConjureAppProfileCreator_str;
   if (tmp6) {
     tmp6 = flag2;
   }
   tmp4(introGuildId, tmp5, tmp6);
-  introGuildId(9925);
+  introGuildId(9927);
   if (null == creator) {
     if (flag2) {
       const intl = tmp8(1114).intl;

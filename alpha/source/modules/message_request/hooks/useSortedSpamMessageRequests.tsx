@@ -1,10 +1,10 @@
-// Module ID: 20312
-// Function ID: 20313
+// Module ID: 20318
+// Function ID: 20319
 // Name: useSortedSpamMessageRequests
-// Dependencies: [19, 5250, 1392, 5576, 504, 20299, 2]
+// Dependencies: [19, 5250, 1392, 5576, 504, 20305, 2]
 // Exports: default
 
-// Module 20312 (useSortedSpamMessageRequests)
+// Module 20318 (useSortedSpamMessageRequests)
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import UserStore from "UserStore" /* 1392 */;

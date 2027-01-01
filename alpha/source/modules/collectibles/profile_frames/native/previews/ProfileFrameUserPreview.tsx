@@ -1,13 +1,13 @@
-// Module ID: 10665
-// Function ID: 10666
+// Module ID: 10667
+// Function ID: 10668
 // Name: ProfileFrameUserPreview
-// Dependencies: [19, 21, 9071, 1114, 2]
+// Dependencies: [19, 21, 9072, 1114, 2]
 // Exports: default
 
-// Module 10665 (ProfileFrameUserPreview)
+// Module 10667 (ProfileFrameUserPreview)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1114 */;
-import UserProfilePreviewDefault from "UserProfilePreview" /* 9071 */;
+import UserProfilePreviewDefault from "UserProfilePreview" /* 9072 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

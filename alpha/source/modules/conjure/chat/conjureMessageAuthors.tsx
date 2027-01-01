@@ -1,11 +1,11 @@
-// Module ID: 11026
-// Function ID: 11027
+// Module ID: 11028
+// Function ID: 11029
 // Name: conjureMessageAuthors
-// Dependencies: [5, 19, 1392, 8051, 504, 2]
+// Dependencies: [5, 19, 1392, 8052, 504, 2]
 // Exports: requestMessageAuthor, resolveMessageAuthor, useMessageAuthorUser
 
-// Module 11026 (conjureMessageAuthors)
-import UserActionCreatorsAll from "UserActionCreators" /* 8051 */;
+// Module 11028 (conjureMessageAuthors)
+import UserActionCreatorsAll from "UserActionCreators" /* 8052 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;

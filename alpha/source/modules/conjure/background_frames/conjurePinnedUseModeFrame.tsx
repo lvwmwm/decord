@@ -1,18 +1,18 @@
-// Module ID: 12290
-// Function ID: 12291
+// Module ID: 12301
+// Function ID: 12302
 // Name: conjurePinnedUseModeFrame
-// Dependencies: [19, 12289, 8009, 5583, 8037, 2]
+// Dependencies: [19, 12300, 8010, 5583, 8038, 2]
 // Exports: clearConjurePinnedUseModeFrame, getConjurePinnedUseModeProjectId, isLeftPinnedUseModeFrame, setConjurePinnedUseModeFrame, useConjurePinnedUseModeVersion
 
-// Module 12290 (conjurePinnedUseModeFrame)
+// Module 12301 (conjurePinnedUseModeFrame)
 import isConjureApplicationDefault from "isConjureApplication" /* 5583 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 8009 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 8010 */;
 import react from "react" /* 19 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12289 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12300 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const conjureAgentNeedsPreview = tmp(8037);
+const conjureAgentNeedsPreview = tmp(8038);
 function emit() {
   closure_7 = closure_7 + 1;
   for (const item10008 of set) {

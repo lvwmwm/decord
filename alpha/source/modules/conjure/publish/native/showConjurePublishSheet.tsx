@@ -1,22 +1,22 @@
-// Module ID: 19669
-// Function ID: 19670
+// Module ID: 19706
+// Function ID: 19707
 // Name: showConjurePublishSheet
-// Dependencies: [5, 8061, 5552, 8005, 560, 19664, 11088, 5835, 19670, 2128, 19665, 13060, 8040, 5544, 11054, 19682, 1114, 4499, 2]
+// Dependencies: [5, 8062, 5552, 8006, 560, 19701, 11090, 5835, 19707, 2128, 19702, 13071, 8041, 5544, 11056, 19719, 1114, 4499, 2]
 // Exports: default
 
-// Module 19669 (showConjurePublishSheet)
-import publishConjureChanges from "publishConjureChanges" /* 19664 */;
+// Module 19706 (showConjurePublishSheet)
+import publishConjureChanges from "publishConjureChanges" /* 19701 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8061 */;
+import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8062 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
 let c8, c9, closure_6;
 
 let tmp;
-const useConjurePublishAction = tmp(11088);
+const useConjurePublishAction = tmp(11090);
 function publishInProgress(c0) {
   obj = publishConjureChanges;
   let result = obj.isConjurePublishStarting(c0);

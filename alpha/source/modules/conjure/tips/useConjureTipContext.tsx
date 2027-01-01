@@ -1,31 +1,31 @@
-// Module ID: 19757
-// Function ID: 19758
+// Module ID: 19759
+// Function ID: 19760
 // Name: useConjureTipContext
-// Dependencies: [32, 19, 1392, 5552, 8005, 7991, 8066, 11088, 19683, 504, 19758, 11096, 11095, 11091, 11059, 7992, 19733, 19759, 11081, 19756, 19754, 2]
+// Dependencies: [32, 19, 1392, 5552, 8006, 7992, 8067, 11090, 19720, 504, 19760, 11098, 11097, 11093, 11061, 7993, 19737, 19761, 11083, 19758, 19756, 2]
 // Exports: default
 
-// Module 19757 (useConjureTipContext)
-import conjureBotPermissions from "conjureBotPermissions" /* 7992 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11059 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 11088 */;
-import useConjurePublishUpdateDefault from "useConjurePublishUpdate" /* 19683 */;
-import conjureTipDismissals from "conjureTipDismissals" /* 19754 */;
-import conjureTipImpressions from "conjureTipImpressions" /* 19756 */;
-import conjureTipTurn from "conjureTipTurn" /* 19758 */;
+// Module 19759 (useConjureTipContext)
+import conjureBotPermissions from "conjureBotPermissions" /* 7993 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11061 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 11090 */;
+import useConjurePublishUpdateDefault from "useConjurePublishUpdate" /* 19720 */;
+import conjureTipDismissals from "conjureTipDismissals" /* 19756 */;
+import conjureTipImpressions from "conjureTipImpressions" /* 19758 */;
+import conjureTipTurn from "conjureTipTurn" /* 19760 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
-import ConjureTurnedOffBotPermissionsStore from "ConjureTurnedOffBotPermissionsStore" /* 7991 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 8066 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
+import ConjureTurnedOffBotPermissionsStore from "ConjureTurnedOffBotPermissionsStore" /* 7992 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 8067 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, currentUser, dependencyMap, importDefault;
 
 let tmp;
-const useConjureRemixSettingsRequestDefault = tmp(19759);
+const useConjureRemixSettingsRequestDefault = tmp(19761);
 let result = size.fileFinishedImporting("modules/conjure/tips/useConjureTipContext.tsx");
 
 export default function useConjureTipContext(projectId, arr, draftHasText, onAskForIdeas, memo) {
@@ -35,7 +35,7 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
   let num5;
   let tmp18;
   let tmp19;
-  const f122427 = () => {
+  const f122521 = () => {
     const project = ConjureProjectStore.getProject(projectId);
     let install_scope;
     const obj = ConjureProjectStore;
@@ -54,7 +54,7 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
       if (null != result) {
         result1 = null;
         if (null != turnedOffBotPermissions) {
-          const tmp4Result = tmp4(7992);
+          const tmp4Result = tmp4(7993);
           result1 = tmp4Result.conjureBotPermissionsWithin(result, turnedOffBotPermissions);
         }
       }
@@ -140,8 +140,8 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
   const items6 = [projectId];
   const tmp5Result24 = require("get initialized");
   const items7 = [arr];
-  [tmp18, tmp19] = num2(tmp5Result24.useStateFromStoresArray(items5, f122427, items6), 2);
-  num2(tmp5Result24.useStateFromStoresArray(items5, f122427, items6), 2);
+  [tmp18, tmp19] = num2(tmp5Result24.useStateFromStoresArray(items5, f122521, items6), 2);
+  num2(tmp5Result24.useStateFromStoresArray(items5, f122521, items6), 2);
   memo = react.useMemo(() => {
     const obj = conjureTipTurn;
     return obj.countSettledTurns(arr);

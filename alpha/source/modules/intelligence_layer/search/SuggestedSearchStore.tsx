@@ -1,14 +1,14 @@
-// Module ID: 12604
-// Function ID: 12605
+// Module ID: 12615
+// Function ID: 12616
 // Name: SuggestedSearchStore
-// Dependencies: [12605, 1460, 12606, 504, 572, 2]
+// Dependencies: [12616, 1460, 12617, 504, 572, 2]
 
-// Module 12604 (SuggestedSearchStore)
+// Module 12615 (SuggestedSearchStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import LRUCacheDefault from "LRUCache" /* 1460 */;
-import SmartSearchUtils from "SmartSearchUtils" /* 12606 */;
-import SmartSearchConstants from "SmartSearchConstants" /* 12605 */;
+import SmartSearchUtils from "SmartSearchUtils" /* 12617 */;
+import SmartSearchConstants from "SmartSearchConstants" /* 12616 */;
 import size from "module_2" /* 2 */;
 
 let MAX_CACHED_SUGGESTED_SEARCH_CHANNELS;

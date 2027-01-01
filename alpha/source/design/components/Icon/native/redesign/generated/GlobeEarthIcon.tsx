@@ -1,14 +1,14 @@
-// Module ID: 9420
-// Function ID: 9421
+// Module ID: 9422
+// Function ID: 9423
 // Name: GlobeEarthIcon
-// Dependencies: [19, 21, 575, 6121, 9421, 2]
+// Dependencies: [19, 21, 575, 6121, 9423, 2]
 // Exports: GlobeEarthIcon
 
-// Module 9420 (GlobeEarthIcon)
+// Module 9422 (GlobeEarthIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 9421 */;
+import AssetRegistry from "AssetRegistry" /* 9423 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

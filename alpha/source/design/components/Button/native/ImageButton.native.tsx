@@ -1,10 +1,10 @@
-// Module ID: 10985
-// Function ID: 10986
+// Module ID: 10987
+// Function ID: 10988
 // Name: ImageButton
 // Dependencies: [19, 17, 21, 5398, 5945, 575, 5946, 1662, 5937, 5943, 6122, 5948, 7028, 5926, 2]
 // Exports: ImageButton
 
-// Module 10985 (ImageButton)
+// Module 10987 (ImageButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;

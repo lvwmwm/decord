@@ -1,10 +1,10 @@
-// Module ID: 21236
-// Function ID: 21237
+// Module ID: 21242
+// Function ID: 21243
 // Name: GuildSettingsModalBans
-// Dependencies: [32, 19, 17, 5262, 5330, 1392, 9447, 1071, 21, 5398, 575, 504, 5226, 5917, 5964, 6798, 6801, 9446, 7023, 1189, 7036, 1114, 7869, 6116, 7874, 7575, 21237, 7587, 12129, 7592, 7576, 2]
+// Dependencies: [32, 19, 17, 5262, 5330, 1392, 9449, 1071, 21, 5398, 575, 504, 5226, 5917, 5964, 6798, 6801, 9448, 7023, 1189, 7036, 1114, 7869, 6116, 7874, 7575, 21243, 7587, 12140, 7592, 7576, 2]
 // Exports: default
 
-// Module 21236 (GuildSettingsModalBans)
+// Module 21242 (GuildSettingsModalBans)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
@@ -17,7 +17,7 @@ import react_native from "react-native" /* 17 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9447 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

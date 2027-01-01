@@ -1,17 +1,17 @@
-// Module ID: 15283
-// Function ID: 15284
+// Module ID: 15297
+// Function ID: 15298
 // Name: ChannelOverflowMenu
-// Dependencies: [19, 1071, 21, 7906, 10249, 15284, 8087, 1114, 15285, 2]
+// Dependencies: [19, 1071, 21, 7906, 10251, 15298, 8088, 1114, 15299, 2]
 // Exports: default, useHasChannelOverflowMenu
 
-// Module 15283 (ChannelOverflowMenu)
+// Module 15297 (ChannelOverflowMenu)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import ConjureUtils from "ConjureUtils" /* 7906 */;
-import MoreHorizontalIcon from "MoreHorizontalIcon" /* 8087 */;
-import IconActionButtonDefault from "IconActionButton" /* 15284 */;
-import useAppChannelOverflowMenuItemsDefault from "useAppChannelOverflowMenuItems" /* 15285 */;
+import MoreHorizontalIcon from "MoreHorizontalIcon" /* 8088 */;
+import IconActionButtonDefault from "IconActionButton" /* 15298 */;
+import useAppChannelOverflowMenuItemsDefault from "useAppChannelOverflowMenuItems" /* 15299 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ function ChannelOverflowMenuButton(noMargin) {
   if (flag === undefined) {
     flag = true;
   }
-  return jsx(flag(10249).ContextMenu, {
+  return jsx(flag(10251).ContextMenu, {
     items,
     children(onPress) {
       onPress = onPress.onPress;

@@ -1,10 +1,7 @@
 // Module ID: 16864
 // Function ID: 16865
-// Dependencies: [16865, 16933]
+// Dependencies: []
 
 // Module 16864
-import _mod16933 from "module_16933" /* 16933 */;
-import module_16865 from "module_16865" /* 16865 */;
 
-
-export default _mod16933.Object.assign;
+export const calendars = ["buddhist", "chinese", "coptic", "dangi", "ethioaa", "ethiopic", "gregory", "hebrew", "indian", "islamic", "islamic-civil", "islamic-rgsa", "islamic-tbla", "islamic-umalqura", "islamicc", "iso8601", "japanese", "persian", "roc"];

@@ -1,10 +1,10 @@
-// Module ID: 9452
-// Function ID: 9453
+// Module ID: 9454
+// Function ID: 9455
 // Name: GuildSettingsFetchActionCreators
 // Dependencies: [5, 2151, 1411, 1071, 1289, 572, 2]
 // Exports: fetchGuildEmbed, fetchGuildIntegrationsApplications
 
-// Module 9452 (GuildSettingsFetchActionCreators)
+// Module 9454 (GuildSettingsFetchActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;

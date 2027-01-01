@@ -1,14 +1,14 @@
-// Module ID: 8239
-// Function ID: 8240
+// Module ID: 8240
+// Function ID: 8241
 // Name: SafetyHubStore
-// Dependencies: [8213, 8214, 8240, 504, 572, 2]
+// Dependencies: [8214, 8215, 8241, 504, 572, 2]
 
-// Module 8239 (SafetyHubStore)
+// Module 8240 (SafetyHubStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SafetyHubModels from "SafetyHubModels" /* 8214 */;
-import createAggregatorDefault from "createAggregator" /* 8240 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8213 */;
+import SafetyHubModels from "SafetyHubModels" /* 8215 */;
+import createAggregatorDefault from "createAggregator" /* 8241 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8214 */;
 import size from "module_2" /* 2 */;
 
 let closure_6;
@@ -240,13 +240,13 @@ const obj2 = {
       throw new TypeError("Cannot destructure 'undefined' or 'null'.");
     } else {
       FAILURE = AgeCheckStatus.LOADING;
-      for (const key10007 in closure_6) {
-        if (!closure_6[key10007].is_coppa) {
+      for (const key10002 in closure_6) {
+        if (!closure_6[key10002].is_coppa) {
           continue;
         } else {
           let obj = { status: SafetyHubModels.AppealStatusType.REVIEW_PENDING };
-          let tmp4 = closure_6[key10007];
-          tmp4.appeal_status = obj;
+          let tmp2 = closure_6[key10002];
+          tmp2.appeal_status = obj;
           continue;
         }
         continue;

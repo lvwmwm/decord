@@ -1,10 +1,10 @@
-// Module ID: 13871
-// Function ID: 13872
+// Module ID: 13882
+// Function ID: 13883
 // Name: PollCreationInputError
 // Dependencies: [19, 17, 21, 5398, 575, 5407, 1189, 5926, 2]
 // Exports: default
 
-// Module 13871 (PollCreationInputError)
+// Module 13882 (PollCreationInputError)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;

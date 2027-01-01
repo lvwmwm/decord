@@ -1,12 +1,12 @@
-// Module ID: 11362
-// Function ID: 11363
+// Module ID: 11366
+// Function ID: 11367
 // Name: conjureContextualComposerConfig
-// Dependencies: [4499, 11363, 2]
+// Dependencies: [4499, 11367, 2]
 // Exports: getConjureContextualComposerConfig
 
-// Module 11362 (conjureContextualComposerConfig)
+// Module 11366 (conjureContextualComposerConfig)
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureCustomWidget from "ConjureCustomWidget" /* 11363 */;
+import ConjureCustomWidget from "ConjureCustomWidget" /* 11367 */;
 import size from "module_2" /* 2 */;
 
 let items;

@@ -1,14 +1,14 @@
-// Module ID: 9119
-// Function ID: 9120
+// Module ID: 9120
+// Function ID: 9121
 // Name: PauseIcon
-// Dependencies: [19, 21, 575, 6121, 9120, 2]
+// Dependencies: [19, 21, 575, 6121, 9121, 2]
 // Exports: PauseIcon
 
-// Module 9119 (PauseIcon)
+// Module 9120 (PauseIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 9120 */;
+import AssetRegistry from "AssetRegistry" /* 9121 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

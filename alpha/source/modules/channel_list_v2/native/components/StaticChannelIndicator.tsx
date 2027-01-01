@@ -1,10 +1,10 @@
-// Module ID: 13978
-// Function ID: 13979
+// Module ID: 13989
+// Function ID: 13990
 // Name: StaticChannelIndicator
 // Dependencies: [17, 6267, 21, 5398, 575, 5917, 2]
 // Exports: default
 
-// Module 13978 (StaticChannelIndicator)
+// Module 13989 (StaticChannelIndicator)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5917 */;

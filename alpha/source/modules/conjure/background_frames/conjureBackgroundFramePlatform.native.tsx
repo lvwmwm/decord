@@ -1,15 +1,15 @@
-// Module ID: 12301
-// Function ID: 12302
+// Module ID: 12312
+// Function ID: 12313
 // Name: conjureBackgroundFramePlatform
-// Dependencies: [5579, 5582, 5580, 12302, 10108, 12303, 12306, 5581, 5966, 2]
+// Dependencies: [5579, 5582, 5580, 12313, 10110, 12314, 12317, 5581, 5966, 2]
 
-// Module 12301 (conjureBackgroundFramePlatform)
+// Module 12312 (conjureBackgroundFramePlatform)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10108 */;
-import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 12302 */;
-import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 12303 */;
-import FramePoolManagerDefault from "FramePoolManager" /* 12306 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10110 */;
+import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 12313 */;
+import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 12314 */;
+import FramePoolManagerDefault from "FramePoolManager" /* 12317 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
 import size from "module_2" /* 2 */;

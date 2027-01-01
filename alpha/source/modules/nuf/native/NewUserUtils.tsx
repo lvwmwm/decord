@@ -1,10 +1,10 @@
-// Module ID: 15873
-// Function ID: 15874
+// Module ID: 15887
+// Function ID: 15888
 // Name: NewUserUtils
-// Dependencies: [5, 15874, 7642, 1392, 5980, 14327, 14018, 1071, 14299, 6748, 15875, 14301, 1383, 6762, 15876, 14019, 1245, 15877, 9185, 15878, 10925, 572, 1510, 14304, 5974, 15872, 15879, 1100, 14414, 2]
+// Dependencies: [5, 15888, 7642, 1392, 5980, 14340, 14029, 1071, 14312, 6748, 15889, 14314, 1383, 6762, 15890, 14030, 1245, 15891, 9186, 15892, 10927, 572, 1510, 14317, 5974, 15886, 15893, 1100, 14427, 2]
 // Exports: continueToNextStep, getKeyForOnboardingStep
 
-// Module 15873 (NewUserUtils)
+// Module 15887 (NewUserUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -12,23 +12,23 @@ import Link from "Link" /* 1510 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 6748 */;
 import react_nativeDefault from "react-native" /* 6762 */;
-import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 9185 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10925 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 14299 */;
-import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 14304 */;
-import NUFConstants from "NUFConstants" /* 14327 */;
-import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 14414 */;
-import NewUserModalTypes from "NewUserModalTypes" /* 15872 */;
-import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 15875 */;
-import InterestPickerExperiment from "InterestPickerExperiment" /* 15877 */;
-import SteamFriendMatchingExperiment from "SteamFriendMatchingExperiment" /* 15878 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15879 */;
+import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 9186 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10927 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 14312 */;
+import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 14317 */;
+import NUFConstants from "NUFConstants" /* 14340 */;
+import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 14427 */;
+import NewUserModalTypes from "NewUserModalTypes" /* 15886 */;
+import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 15889 */;
+import InterestPickerExperiment from "InterestPickerExperiment" /* 15891 */;
+import SteamFriendMatchingExperiment from "SteamFriendMatchingExperiment" /* 15892 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15893 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ParentalConsentStore from "ParentalConsentStore" /* 15874 */;
+import ParentalConsentStore from "ParentalConsentStore" /* 15888 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;
 import UserStore from "UserStore" /* 1392 */;
 import NewUserStore from "NewUserStore" /* 5980 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 14018 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 14029 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -520,7 +520,7 @@ let obj4 = {
       let result = obj.isInterestPickerExperimentEnabled("nuf_interest_picker_step");
       const tmp3 = require;
       if (!result) {
-        const tmp3Result = tmp3(9185);
+        const tmp3Result = tmp3(9186);
         result = tmp3Result.getWaterwheelsDiscoverEnabled("nuf_interest_picker_step", false);
       }
       tmp2 = result;

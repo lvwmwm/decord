@@ -1,10 +1,10 @@
-// Module ID: 21022
-// Function ID: 21023
+// Module ID: 21028
+// Function ID: 21029
 // Name: GuildSettingsModalAuditLogFilter
-// Dependencies: [32, 19, 17, 1392, 21018, 1071, 21, 5398, 575, 1114, 5599, 21020, 5432, 10920, 7116, 1637, 1509, 6798, 21023, 1189, 15111, 21024, 7115, 7587, 12129, 7793, 7576, 2]
+// Dependencies: [32, 19, 17, 1392, 21024, 1071, 21, 5398, 575, 1114, 5599, 21026, 5432, 10922, 7116, 1637, 1509, 6798, 21029, 1189, 15124, 21030, 7115, 7587, 12140, 7793, 7576, 2]
 // Exports: createAuditLogFilterActionData, createAuditLogFilterUserData, default
 
-// Module 21022 (GuildSettingsModalAuditLogFilter)
+// Module 21028 (GuildSettingsModalAuditLogFilter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,19 +12,19 @@ import intl6 from "intl" /* 1114 */;
 import react_native2 from "react-native" /* 5432 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
 import FormRadio from "FormRadio" /* 7116 */;
-import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10920 */;
-import AuditLogUtils from "AuditLogUtils" /* 21020 */;
-import AuditLogActionCreators from "AuditLogActionCreators" /* 21023 */;
+import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10922 */;
+import AuditLogUtils from "AuditLogUtils" /* 21026 */;
+import AuditLogActionCreators from "AuditLogActionCreators" /* 21029 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 21018 */;
+import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 21024 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, keyExtractor, navigation, set;
+let _require, navigation, set;
 
 let c10;
 let c9;
@@ -103,7 +103,7 @@ export default function GuildSettingsModalAuditLogFilter(data) {
     return obj;
   }, items);
   const data1 = memo.data;
-  keyExtractor = memo.keyExtractor;
+  const keyExtractor = memo.keyExtractor;
   const items1 = [filterType, navigation];
   const effect = navigation.useEffect(() => {
     let stringResult;

@@ -1,9 +1,9 @@
-// Module ID: 8502
-// Function ID: 8503
+// Module ID: 8503
+// Function ID: 8504
 // Name: MenuConstants
 // Dependencies: [2]
 
-// Module 8502 (MenuConstants)
+// Module 8503 (MenuConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/in_app_reports/MenuConstants.tsx");

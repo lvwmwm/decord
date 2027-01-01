@@ -1,21 +1,21 @@
-// Module ID: 15696
-// Function ID: 15697
+// Module ID: 15710
+// Function ID: 15711
 // Name: ApplicationEducation
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 8080, 6043, 1114, 6120, 15697, 8098, 10947, 5926, 15699, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 8081, 6043, 1114, 6120, 15711, 8099, 10949, 5926, 15713, 2]
 // Exports: default
 
-// Module 15696 (ApplicationEducation)
+// Module 15710 (ApplicationEducation)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import OAuth2Scopes from "OAuth2Scopes" /* 6043 */;
 import FriendsIcon from "FriendsIcon" /* 6120 */;
-import useIsSocialLayerParentApplicationDefault from "useIsSocialLayerParentApplication" /* 8080 */;
-import GameControllerIcon from "GameControllerIcon" /* 8098 */;
-import SettingsIcon from "SettingsIcon" /* 10947 */;
-import ChatSmileIcon from "ChatSmileIcon" /* 15697 */;
-import AuthorizeFormSeparator from "AuthorizeFormSeparator" /* 15699 */;
+import useIsSocialLayerParentApplicationDefault from "useIsSocialLayerParentApplication" /* 8081 */;
+import GameControllerIcon from "GameControllerIcon" /* 8099 */;
+import SettingsIcon from "SettingsIcon" /* 10949 */;
+import ChatSmileIcon from "ChatSmileIcon" /* 15711 */;
+import AuthorizeFormSeparator from "AuthorizeFormSeparator" /* 15713 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

@@ -1,9 +1,9 @@
-// Module ID: 9577
-// Function ID: 9578
+// Module ID: 9579
+// Function ID: 9580
 // Name: GuildTag
-// Dependencies: [19, 17, 1392, 8616, 21, 5398, 575, 1383, 6122, 1114, 5926, 7032, 504, 8903, 5835, 9578, 2128, 2]
+// Dependencies: [19, 17, 1392, 8617, 21, 5398, 575, 1383, 6122, 1114, 5926, 7032, 504, 8904, 5835, 9580, 2128, 2]
 
-// Module 9577 (GuildTag)
+// Module 9579 (GuildTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -11,8 +11,8 @@ import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import GuildTagConstants from "GuildTagConstants" /* 8616 */;
-import GuildTagUtils from "GuildTagUtils" /* 8903 */;
+import GuildTagConstants from "GuildTagConstants" /* 8617 */;
+import GuildTagUtils from "GuildTagUtils" /* 8904 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;

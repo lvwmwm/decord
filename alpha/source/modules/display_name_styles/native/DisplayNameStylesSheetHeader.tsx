@@ -1,10 +1,10 @@
-// Module ID: 18072
-// Function ID: 18073
+// Module ID: 18086
+// Function ID: 18087
 // Name: DisplayNameStylesSheetHeader
 // Dependencies: [19, 17, 21, 5398, 575, 5926, 2]
 // Exports: default
 
-// Module 18072 (DisplayNameStylesSheetHeader)
+// Module 18086 (DisplayNameStylesSheetHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;

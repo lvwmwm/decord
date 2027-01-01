@@ -1,19 +1,19 @@
-// Module ID: 14555
-// Function ID: 14556
+// Module ID: 14568
+// Function ID: 14569
 // Name: GiftingPostPurchasePromoSection
-// Dependencies: [19, 17, 21, 5398, 575, 10634, 12, 7802, 5926, 1114, 3037, 5940, 10709, 8534, 14556, 14548, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 10636, 12, 7802, 5926, 1114, 3037, 5940, 10711, 8535, 14569, 14561, 2]
 // Exports: default
 
-// Module 14555 (GiftingPostPurchasePromoSection)
+// Module 14568 (GiftingPostPurchasePromoSection)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef3037 from "module_3037" /* 3037 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8534 */;
-import useHandleUseNow from "useHandleUseNow" /* 10634 */;
-import PremiumGiftPromotionDetails from "PremiumGiftPromotionDetails" /* 10709 */;
-import GiftingPostPurchaseSectionDefault from "GiftingPostPurchaseSection" /* 14548 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8535 */;
+import useHandleUseNow from "useHandleUseNow" /* 10636 */;
+import PremiumGiftPromotionDetails from "PremiumGiftPromotionDetails" /* 10711 */;
+import GiftingPostPurchaseSectionDefault from "GiftingPostPurchaseSection" /* 14561 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -129,11 +129,11 @@ export default function GiftingPostPurchasePromoSection(onUnlock) {
   importDefault = undefined;
   ({ claimedRewardSkuIds, currentUserId, isExpanded, onToggle } = onUnlock);
   let tmp = closure_6();
-  let obj = onUnlock(14556);
+  let obj = onUnlock(14569);
   const giftingPromotionState = obj.useGiftingPromotionState({ claimedRewardSkuIds, currentUserId });
   ({ rewards, isPromotionActive: c1 } = giftingPromotionState);
   ({ earnedCount, totalCount, timeRemaining } = giftingPromotionState);
-  const obj2 = { id: onUnlock(14548).GiftingPostPurchaseSectionKey.PROMO, isExpanded, onToggle, title: intl.formatToPlainString(_modDef3037.J8HTtz, { earnedCount, totalCount }), timeRemaining, children: closure_4(View, obj3) };
+  const obj2 = { id: onUnlock(14561).GiftingPostPurchaseSectionKey.PROMO, isExpanded, onToggle, title: intl.formatToPlainString(_modDef3037.J8HTtz, { earnedCount, totalCount }), timeRemaining, children: closure_4(View, obj3) };
   let tmp3 = GiftingPostPurchaseSectionDefault;
   intl = onUnlock(1114).intl;
   obj3 = {

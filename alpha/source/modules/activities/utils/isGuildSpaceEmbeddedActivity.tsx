@@ -1,12 +1,12 @@
-// Module ID: 15734
-// Function ID: 15735
+// Module ID: 15748
+// Function ID: 15749
 // Name: isGuildSpaceEmbeddedActivity
-// Dependencies: [5250, 5249, 8110, 5320, 1092, 2]
+// Dependencies: [5250, 5249, 8111, 5320, 1092, 2]
 // Exports: default
 
-// Module 15734 (isGuildSpaceEmbeddedActivity)
+// Module 15748 (isGuildSpaceEmbeddedActivity)
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5320 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8110 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8111 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import size from "module_2" /* 2 */;

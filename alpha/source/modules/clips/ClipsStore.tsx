@@ -1,17 +1,17 @@
 // Module ID: 2147
 // Function ID: 2148
 // Name: ClipsStore
-// Dependencies: [32, 5, 2148, 502, 6740, 1071, 5698, 16621, 5212, 16622, 1410, 16623, 16625, 16626, 504, 572, 2]
+// Dependencies: [32, 5, 2148, 502, 6740, 1071, 5698, 16635, 5212, 16636, 1410, 16637, 16639, 16640, 504, 572, 2]
 
 // Module 2147 (ClipsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
 import DiscordNativeDefault from "DiscordNative" /* 5212 */;
-import ClipsDefaultSettingsUtils from "ClipsDefaultSettingsUtils" /* 16621 */;
-import clipPOVOverlap from "clipPOVOverlap" /* 16623 */;
-import DistributedClipsExperimentDefault from "DistributedClipsExperiment" /* 16625 */;
-import AutoclippingDefaultOverrideExperiment2 from "AutoclippingDefaultOverrideExperiment" /* 16626 */;
+import ClipsDefaultSettingsUtils from "ClipsDefaultSettingsUtils" /* 16635 */;
+import clipPOVOverlap from "clipPOVOverlap" /* 16637 */;
+import DistributedClipsExperimentDefault from "DistributedClipsExperiment" /* 16639 */;
+import AutoclippingDefaultOverrideExperiment2 from "AutoclippingDefaultOverrideExperiment" /* 16640 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import RunningGameStore from "RunningGameStore" /* 2148 */;
@@ -21,7 +21,7 @@ import Constants from "Constants" /* 1071 */;
 import StreamSettingsConstants from "StreamSettingsConstants" /* 5698 */;
 import size from "module_2" /* 2 */;
 
-let _null, c4, c5, closure_2, revision;
+let _null, c4, c5, closure_2, closure_36, revision;
 
 let ClipsAutoDeleteScope;
 let ClipsLengthSettings;
@@ -341,7 +341,7 @@ const map3 = new Map();
 const map4 = new Map();
 let closure_34 = [];
 let c35 = null;
-let closure_36 = {};
+const recentHistory = {};
 let c37 = null;
 let set = new Set();
 let _Set1 = set;

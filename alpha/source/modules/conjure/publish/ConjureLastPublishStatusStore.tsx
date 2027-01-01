@@ -1,13 +1,13 @@
-// Module ID: 8064
-// Function ID: 8065
+// Module ID: 8065
+// Function ID: 8066
 // Name: ConjureLastPublishStatusStore
-// Dependencies: [504, 558, 8006, 572, 2]
+// Dependencies: [504, 558, 8007, 572, 2]
 
-// Module 8064 (ConjureLastPublishStatusStore)
+// Module 8065 (ConjureLastPublishStatusStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import shallowEqual from "shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureViewsStatus from "conjureViewsStatus" /* 8006 */;
+import conjureViewsStatus from "conjureViewsStatus" /* 8007 */;
 import size from "module_2" /* 2 */;
 
 let closure_3;

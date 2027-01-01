@@ -1,14 +1,14 @@
-// Module ID: 15505
-// Function ID: 15506
+// Module ID: 15519
+// Function ID: 15520
 // Name: GroupDMInvite
-// Dependencies: [5250, 5340, 1392, 6038, 8618, 15503, 1114, 11524, 1421, 6023, 2]
+// Dependencies: [5250, 5340, 1392, 6038, 8619, 15517, 1114, 11535, 1421, 6023, 2]
 // Exports: createGroupDMInvite
 
-// Module 15505 (GroupDMInvite)
+// Module 15519 (GroupDMInvite)
 import intl7 from "intl" /* 1114 */;
 import Constants from "Constants" /* 6038 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8618 */;
-import getChannelAndRecipientsFromInviteDefault from "getChannelAndRecipientsFromInvite" /* 15503 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8619 */;
+import getChannelAndRecipientsFromInviteDefault from "getChannelAndRecipientsFromInvite" /* 15517 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -72,7 +72,7 @@ export function createGroupDMInvite(invite, arg1, theme) {
   }
   let channelIconSource = null;
   if (null != channel) {
-    const tmp8Result = tmp8(11524);
+    const tmp8Result = tmp8(11535);
     channelIconSource = tmp8Result.getChannelIconSource(channel);
   }
   let uri = null;

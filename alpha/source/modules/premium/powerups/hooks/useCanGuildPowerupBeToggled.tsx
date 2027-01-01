@@ -1,14 +1,14 @@
-// Module ID: 14155
-// Function ID: 14156
+// Module ID: 14168
+// Function ID: 14169
 // Name: useCanGuildPowerupBeToggled
-// Dependencies: [19, 8697, 8698, 504, 14138, 1114, 2967, 2]
+// Dependencies: [19, 8698, 8699, 504, 14151, 1114, 2967, 2]
 // Exports: default
 
-// Module 14155 (useCanGuildPowerupBeToggled)
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8698 */;
-import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 14138 */;
+// Module 14168 (useCanGuildPowerupBeToggled)
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8699 */;
+import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 14151 */;
 import react from "react" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8697 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8698 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,11 +1,11 @@
-// Module ID: 8033
-// Function ID: 8034
+// Module ID: 8034
+// Function ID: 8035
 // Name: reportConjureCoverState
-// Dependencies: [5, 8034, 2]
+// Dependencies: [5, 8035, 2]
 // Exports: default
 
-// Module 8033 (reportConjureCoverState)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 8034 */;
+// Module 8034 (reportConjureCoverState)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 8035 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

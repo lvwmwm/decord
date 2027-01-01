@@ -1,16 +1,16 @@
-// Module ID: 8611
-// Function ID: 8612
+// Module ID: 8612
+// Function ID: 8613
 // Name: ReferencedMessageStore
-// Dependencies: [32, 8612, 5250, 6334, 1071, 1460, 6336, 6728, 504, 572, 2]
+// Dependencies: [32, 8613, 5250, 6334, 1071, 1460, 6336, 6728, 504, 572, 2]
 
-// Module 8611 (ReferencedMessageStore)
+// Module 8612 (ReferencedMessageStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import LRUCacheDefault from "LRUCache" /* 1460 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6336 */;
 import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 6728 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ConversationStore from "ConversationStore" /* 8612 */;
+import ConversationStore from "ConversationStore" /* 8613 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MessageStore from "MessageStore" /* 6334 */;
 import Constants from "Constants" /* 1071 */;

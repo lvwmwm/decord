@@ -1,10 +1,10 @@
-// Module ID: 17393
-// Function ID: 17394
+// Module ID: 17407
+// Function ID: 17408
 // Name: SafetyHubAccountStanding
-// Dependencies: [32, 19, 17, 1392, 8239, 8213, 21, 8214, 17394, 5398, 575, 1114, 17386, 7851, 7140, 13187, 7146, 7487, 504, 1419, 9029, 1189, 5926, 2]
+// Dependencies: [32, 19, 17, 1392, 8240, 8214, 21, 8215, 17408, 5398, 575, 1114, 17400, 7851, 7140, 13198, 7146, 7487, 504, 1419, 9030, 1189, 5926, 2]
 // Exports: default
 
-// Module 17393 (SafetyHubAccountStanding)
+// Module 17407 (SafetyHubAccountStanding)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
@@ -13,15 +13,15 @@ import CircleErrorIcon from "CircleErrorIcon" /* 7140 */;
 import CircleXIcon from "CircleXIcon" /* 7146 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7487 */;
 import CircleCheckIcon from "CircleCheckIcon" /* 7851 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8213 */;
-import SafetyHubModels from "SafetyHubModels" /* 8214 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13187 */;
-import SafetyHubAccountStandingLabels from "SafetyHubAccountStandingLabels" /* 17386 */;
-import SafetyHubAccountStandingSubwayMarker from "SafetyHubAccountStandingSubwayMarker" /* 17394 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8214 */;
+import SafetyHubModels from "SafetyHubModels" /* 8215 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13198 */;
+import SafetyHubAccountStandingLabels from "SafetyHubAccountStandingLabels" /* 17400 */;
+import SafetyHubAccountStandingSubwayMarker from "SafetyHubAccountStandingSubwayMarker" /* 17408 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import SafetyHubStore from "SafetyHubStore" /* 8239 */;
+import SafetyHubStore from "SafetyHubStore" /* 8240 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -178,7 +178,7 @@ export default function SafetyHubAccountStanding() {
     let obj2 = height(1419);
     userAvatarSource = obj2.getUserAvatarSource(stateFromStores);
   } else {
-    userAvatarSource = height(9029);
+    userAvatarSource = height(9030);
   }
   const style = tmp13.style;
   let obj3 = { style: tmp4.container, children: items3 };

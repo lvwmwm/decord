@@ -1,19 +1,19 @@
-// Module ID: 10880
-// Function ID: 10881
+// Module ID: 10882
+// Function ID: 10883
 // Name: ChannelLongPressActionSheet
-// Dependencies: [5, 19, 10881, 6098, 5254, 6331, 5253, 7785, 5250, 9991, 5311, 5305, 5262, 5330, 5577, 5340, 5302, 6266, 1392, 1071, 10882, 21, 8177, 2128, 9324, 1114, 10883, 5978, 6129, 8191, 6023, 10177, 10248, 10885, 6131, 5974, 10907, 4077, 10997, 1100, 10271, 6965, 10999, 11017, 4499, 11018, 5835, 11020, 11045, 11170, 11550, 10925, 11552, 7781, 5544, 7107, 11554, 8271, 11555, 11556, 11558, 11560, 11561, 11563, 7152, 7778, 11565, 9464, 7787, 7782, 11567, 8444, 6964, 11569, 11570, 6988, 6962, 11571, 14450, 5970, 8178, 11811, 8492, 14451, 12321, 14452, 5547, 7150, 6801, 10947, 6135, 9403, 12092, 7869, 6116, 7835, 7862, 11001, 504, 5257, 9292, 9314, 5226, 6921, 9457, 14456, 1189, 14457, 12162, 14458, 14476, 7906, 14481, 14228, 14482, 1456, 14484, 14485, 9925, 14491, 7877, 1634, 12163, 7879, 2]
+// Dependencies: [5, 19, 10883, 6098, 5254, 6331, 5253, 7785, 5250, 9993, 5311, 5305, 5262, 5330, 5577, 5340, 5302, 6266, 1392, 1071, 10884, 21, 8178, 2128, 9326, 1114, 10885, 5978, 6129, 8192, 6023, 10179, 10250, 10887, 6131, 5974, 10909, 4077, 10999, 1100, 10273, 6965, 11001, 11019, 4499, 11020, 5835, 11022, 11047, 11172, 11561, 10927, 11563, 7781, 5544, 7107, 11565, 8272, 11566, 11567, 11569, 11571, 11572, 11574, 7152, 7778, 11576, 9466, 7787, 7782, 11578, 8445, 6964, 11580, 11581, 6988, 6962, 11582, 14463, 5970, 8179, 11822, 8493, 14464, 12332, 14465, 5547, 7150, 6801, 10949, 6135, 9405, 12103, 7869, 6116, 7835, 7862, 11003, 504, 5257, 9294, 9316, 5226, 6921, 9459, 14469, 1189, 14470, 12173, 14471, 14489, 7906, 14494, 14241, 14495, 1456, 14497, 14498, 9927, 14504, 7877, 1634, 12174, 7879, 2]
 // Exports: default
 
-// Module 10880 (ChannelLongPressActionSheet)
+// Module 10882 (ChannelLongPressActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 5257 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6921 */;
 import ActionSheetRow2 from "ActionSheetRow" /* 7879 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9457 */;
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10881 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10882 */;
-import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 14484 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9459 */;
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10883 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10884 */;
+import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 14497 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ChannelSpoilerAgreeStore from "ChannelSpoilerAgreeStore" /* 6098 */;
@@ -22,7 +22,7 @@ import ActiveThreadsStore from "ActiveThreadsStore" /* 6331 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import CategoryCollapseStore from "CategoryCollapseStore" /* 7785 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9991 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9993 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -236,7 +236,7 @@ function ChannelLongPressActionSheetConnected(channel) {
     isFavorite = obj2.isFavorite;
     null != channel.parent_id && UserGuildSettingsStore.isChannelOptedIn(tmp, channel.parent_id);
     if (tmp == null) {
-      tmp = closure_33;
+      tmp = maxQueryLength;
     }
     return obj;
   });

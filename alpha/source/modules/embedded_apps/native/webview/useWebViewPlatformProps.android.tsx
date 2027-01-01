@@ -1,11 +1,11 @@
-// Module ID: 14943
-// Function ID: 14944
+// Module ID: 14956
+// Function ID: 14957
 // Name: useWebViewPlatformProps
-// Dependencies: [14944, 2]
+// Dependencies: [14957, 2]
 // Exports: default
 
-// Module 14943 (useWebViewPlatformProps)
-import createEmbeddedAppFrameScript from "createEmbeddedAppFrameScript" /* 14944 */;
+// Module 14956 (useWebViewPlatformProps)
+import createEmbeddedAppFrameScript from "createEmbeddedAppFrameScript" /* 14957 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/embedded_apps/native/webview/useWebViewPlatformProps.android.tsx");

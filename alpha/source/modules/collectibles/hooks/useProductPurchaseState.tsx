@@ -1,13 +1,13 @@
-// Module ID: 9060
-// Function ID: 9061
+// Module ID: 9061
+// Function ID: 9062
 // Name: useProductPurchaseState
-// Dependencies: [8538, 9061, 2121, 504, 2]
+// Dependencies: [8539, 9062, 2121, 504, 2]
 // Exports: useProductPurchaseState
 
-// Module 9060 (useProductPurchaseState)
+// Module 9061 (useProductPurchaseState)
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
-import compactDefault from "compact" /* 9061 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8538 */;
+import compactDefault from "compact" /* 9062 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8539 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

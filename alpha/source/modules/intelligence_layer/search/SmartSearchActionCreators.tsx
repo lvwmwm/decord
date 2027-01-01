@@ -1,18 +1,18 @@
-// Module ID: 12652
-// Function ID: 12653
+// Module ID: 12663
+// Function ID: 12664
 // Name: SmartSearchActionCreators
-// Dependencies: [5, 5340, 12607, 12604, 12605, 1071, 12606, 12629, 12653, 12608, 12633, 572, 1289, 6336, 2]
+// Dependencies: [5, 5340, 12618, 12615, 12616, 1071, 12617, 12640, 12664, 12619, 12644, 572, 1289, 6336, 2]
 // Exports: fetchAnswer, setResultFeedback
 
-// Module 12652 (SmartSearchActionCreators)
+// Module 12663 (SmartSearchActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import SmartSearchConstants from "SmartSearchConstants" /* 12605 */;
-import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 12607 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12633 */;
+import SmartSearchConstants from "SmartSearchConstants" /* 12616 */;
+import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 12618 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12644 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
-import SuggestedSearchStore from "SuggestedSearchStore" /* 12604 */;
+import SuggestedSearchStore from "SuggestedSearchStore" /* 12615 */;
 import size from "module_2" /* 2 */;
 
 let obj = function _fetchAnswer() {

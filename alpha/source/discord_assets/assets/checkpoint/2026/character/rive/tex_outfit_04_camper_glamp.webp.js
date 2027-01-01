@@ -1,8 +1,8 @@
-// Module ID: 13445
-// Function ID: 13446
+// Module ID: 13456
+// Function ID: 13457
 // Dependencies: [2]
 
-// Module 13445
+// Module 13456
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_04_camper_glamp.webp.js");

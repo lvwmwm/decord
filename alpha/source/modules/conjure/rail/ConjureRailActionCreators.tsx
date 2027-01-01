@@ -1,19 +1,19 @@
-// Module ID: 8000
-// Function ID: 8001
+// Module ID: 8001
+// Function ID: 8002
 // Name: ConjureRailActionCreators
-// Dependencies: [1234, 502, 7994, 1081, 7995, 5231, 572, 1100, 5556, 2]
+// Dependencies: [1234, 502, 7995, 1081, 7996, 5231, 572, 1100, 5556, 2]
 // Exports: openConjurePinnedApp, pinConjureAppToRail, subscribeConjurePinnedAppBotChat, unpinConjureAppFromRail
 
-// Module 8000 (ConjureRailActionCreators)
+// Module 8001 (ConjureRailActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import router_utils from "router_utils" /* 1100 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5231 */;
 import conjurePageRoutes from "conjurePageRoutes" /* 5556 */;
-import conjureLegacyPinnedApps from "conjureLegacyPinnedApps" /* 7995 */;
+import conjureLegacyPinnedApps from "conjureLegacyPinnedApps" /* 7996 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConjurePinnedAppsStore from "ConjurePinnedAppsStore" /* 7994 */;
+import ConjurePinnedAppsStore from "ConjurePinnedAppsStore" /* 7995 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

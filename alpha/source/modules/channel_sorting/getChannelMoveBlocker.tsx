@@ -1,13 +1,13 @@
-// Module ID: 14478
-// Function ID: 14479
+// Module ID: 14491
+// Function ID: 14492
 // Name: getChannelMoveBlocker
-// Dependencies: [5262, 6266, 5602, 14479, 9292, 2]
+// Dependencies: [5262, 6266, 5602, 14492, 9294, 2]
 // Exports: default
 
-// Module 14478 (getChannelMoveBlocker)
+// Module 14491 (getChannelMoveBlocker)
 import FavoritesUtils from "FavoritesUtils" /* 5602 */;
-import isOptInEnabled from "isOptInEnabled" /* 9292 */;
-import canManageChannelList from "canManageChannelList" /* 14479 */;
+import isOptInEnabled from "isOptInEnabled" /* 9294 */;
+import canManageChannelList from "canManageChannelList" /* 14492 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import size from "module_2" /* 2 */;

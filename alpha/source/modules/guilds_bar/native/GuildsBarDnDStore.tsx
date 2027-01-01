@@ -1,10 +1,10 @@
-// Module ID: 19192
-// Function ID: 19193
+// Module ID: 19206
+// Function ID: 19207
 // Name: GuildsBarDnDStore
 // Dependencies: [6263, 1261, 1662, 1266, 1245, 5314, 2]
 // Exports: useFolderBGHeightOffset, useItemDragState
 
-// Module 19192 (GuildsBarDnDStore)
+// Module 19206 (GuildsBarDnDStore)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import react_native from "react-native" /* 1266 */;
 import _slicedToArray from "_slicedToArray" /* 5314 */;
@@ -37,7 +37,7 @@ const withEqualityFn = module_1261.createWithEqualityFn((arg0, arg1) => {
     dragDropInProgress: obj4.makeMutable(false),
     listInsets: obj5.makeMutable({ start: 0, end: 0 }),
     scrollPosition: obj6.makeMutable(0),
-    windowSize: -956300868,
+    windowSize: 275990590992903600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
     setStateShallow(obj) {
       closure_0 = obj;
       const tmp = closure_1();
@@ -108,7 +108,7 @@ const withEqualityFn = module_1261.createWithEqualityFn((arg0, arg1) => {
       obj.addBreadcrumb(obj2);
       if (null != dropSpecs) {
         const obj4 = react_native;
-        obj4.batchUpdates(() => closure_1_0({ dropSpecs: "DARK" }));
+        obj4.batchUpdates(() => closure_1_0({ dropSpecs: "diversity" }));
         const _clearTimeout = clearTimeout;
         clearTimeout(c5);
         if (null == dragSpecs) {

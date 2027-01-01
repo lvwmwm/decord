@@ -1022,9 +1022,9 @@ let obj = {
       if (orCreate === removeManyResult) {
         return false;
       } else {
-        let tmp3 = removeManyResult;
+        let tmp5 = removeManyResult;
         if (null != removeManyResult.revealedMessageId) {
-          tmp3 = removeManyResult;
+          tmp5 = removeManyResult;
           const tmpResult = mutation(12);
           if (tmpResult.some(ids, (arg0) => mutation.revealedMessageId === arg0)) {
             const after = removeManyResult.getAfter(removeManyResult.revealedMessageId);
@@ -1033,13 +1033,13 @@ let obj = {
                 const obj2 = { revealedMessageId: after.id };
                 mutation = removeManyResult.mutate(obj2);
               }
-              tmp3 = mutation;
+              tmp5 = mutation;
             }
             mutation = removeManyResult.mutate({ revealedMessageId: null });
           }
         }
         const tmpResult2 = mutation(6723);
-        tmpResult2.commit(tmp3);
+        tmpResult2.commit(tmp5);
         const item1 = ids.forEach((item) => {
           set.delete(item);
         });

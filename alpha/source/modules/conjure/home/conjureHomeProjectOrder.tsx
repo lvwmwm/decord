@@ -1,10 +1,10 @@
-// Module ID: 11541
-// Function ID: 11542
+// Module ID: 11552
+// Function ID: 11553
 // Name: conjureHomeProjectOrder
 // Dependencies: [11, 2]
 // Exports: conjureProjectActivityAt, conjureProjectRecordActivityAt, sortConjureProjectsByActivity
 
-// Module 11541 (conjureHomeProjectOrder)
+// Module 11552 (conjureHomeProjectOrder)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import size from "module_2" /* 2 */;
 

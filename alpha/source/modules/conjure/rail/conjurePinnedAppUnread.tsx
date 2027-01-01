@@ -1,16 +1,16 @@
-// Module ID: 11046
-// Function ID: 11047
+// Module ID: 11048
+// Function ID: 11049
 // Name: conjurePinnedAppUnread
-// Dependencies: [2174, 5250, 5577, 5552, 7994, 8040, 504, 2]
+// Dependencies: [2174, 5250, 5577, 5552, 7995, 8041, 504, 2]
 // Exports: getPinnedConjureAppDmChannelIds, useConjurePinnedAppDmState
 
-// Module 11046 (conjurePinnedAppUnread)
-import conjureAppInServer from "conjureAppInServer" /* 8040 */;
+// Module 11048 (conjurePinnedAppUnread)
+import conjureAppInServer from "conjureAppInServer" /* 8041 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePinnedAppsStore from "ConjurePinnedAppsStore" /* 7994 */;
+import ConjurePinnedAppsStore from "ConjurePinnedAppsStore" /* 7995 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

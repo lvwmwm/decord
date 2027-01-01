@@ -1,9 +1,9 @@
-// Module ID: 8671
-// Function ID: 8672
+// Module ID: 8672
+// Function ID: 8673
 // Name: SystemMessageUtils
-// Dependencies: [32, 5341, 502, 5250, 5262, 5340, 1392, 1071, 1114, 11, 7017, 8672, 6022, 6023, 8673, 8675, 6712, 6336, 8676, 8677, 8604, 8633, 2]
+// Dependencies: [32, 5341, 502, 5250, 5262, 5340, 1392, 1071, 1114, 11, 7017, 8673, 6022, 6023, 8674, 8676, 6712, 6336, 8677, 8678, 8605, 8634, 2]
 
-// Module 8671 (SystemMessageUtils)
+// Module 8672 (SystemMessageUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl21 from "intl" /* 1114 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
@@ -11,12 +11,12 @@ import useChannelName from "useChannelName" /* 6023 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6336 */;
 import useMessageAuthor from "useMessageAuthor" /* 6712 */;
 import markup_MarkupParser from "markup/MarkupParser" /* 7017 */;
-import GuildSpaceSystemMessageUtils from "GuildSpaceSystemMessageUtils" /* 8633 */;
-import AutomodNotificationEmbedTypeKeys from "AutomodNotificationEmbedTypeKeys" /* 8672 */;
-import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8673 */;
-import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8675 */;
-import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSystemMessageUtils" /* 8676 */;
-import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 8677 */;
+import GuildSpaceSystemMessageUtils from "GuildSpaceSystemMessageUtils" /* 8634 */;
+import AutomodNotificationEmbedTypeKeys from "AutomodNotificationEmbedTypeKeys" /* 8673 */;
+import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8674 */;
+import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8676 */;
+import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSystemMessageUtils" /* 8677 */;
+import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 8678 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import MessageRecord from "MessageRecord" /* 5341 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

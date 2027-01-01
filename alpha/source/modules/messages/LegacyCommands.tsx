@@ -1,16 +1,16 @@
-// Module ID: 13128
-// Function ID: 13129
+// Module ID: 13139
+// Function ID: 13140
 // Name: LegacyCommands
-// Dependencies: [32, 6284, 6334, 1071, 5226, 10178, 2077, 8629, 5342, 6229, 5786, 2]
+// Dependencies: [32, 6284, 6334, 1071, 5226, 10180, 2077, 8630, 5342, 6229, 5786, 2]
 // Exports: handleLegacyCommands
 
-// Module 13128 (LegacyCommands)
+// Module 13139 (LegacyCommands)
 import UserSettings from "UserSettings" /* 5226 */;
 import ReactionUtils from "ReactionUtils" /* 5342 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
-import ReactionActionCreators from "ReactionActionCreators" /* 8629 */;
-import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 10178 */;
+import ReactionActionCreators from "ReactionActionCreators" /* 8630 */;
+import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 10180 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import EmojiStore from "EmojiStore" /* 6284 */;
 import MessageStore from "MessageStore" /* 6334 */;

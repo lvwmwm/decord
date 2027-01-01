@@ -1,14 +1,14 @@
-// Module ID: 9479
-// Function ID: 9480
+// Module ID: 9481
+// Function ID: 9482
 // Name: GuildScheduledEventDetailsActionSheet
-// Dependencies: [32, 19, 17, 5262, 6037, 5255, 21, 5398, 575, 1114, 7835, 7862, 504, 9468, 9480, 9351, 9469, 1637, 9481, 9459, 9482, 7819, 7162, 9484, 9490, 2]
+// Dependencies: [32, 19, 17, 5262, 6037, 5255, 21, 5398, 575, 1114, 7835, 7862, 504, 9470, 9482, 9353, 9471, 1637, 9483, 9461, 9484, 7819, 7162, 9486, 9492, 2]
 // Exports: default
 
-// Module 9479 (GuildScheduledEventDetailsActionSheet)
+// Module 9481 (GuildScheduledEventDetailsActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
-import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9469 */;
+import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9471 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -55,7 +55,7 @@ export default function GuildScheduledEventDetailsActionSheet(eventId) {
   let tmp23;
   let tmp36Result2;
   let tmp8;
-  const f99459 = () => {
+  const f99528 = () => {
     let id;
     const getGuildEventUsers = GuildScheduledEventManagerDefault.getGuildEventUsers;
     GuildScheduledEventManagerDefault;
@@ -140,9 +140,9 @@ export default function GuildScheduledEventDetailsActionSheet(eventId) {
     }
     return tmp5;
   }, items3);
-  [c5, tmp19] = tmp5(tmp2(tmp3[15])(f99459), 2);
+  [c5, tmp19] = tmp5(tmp2(tmp3[15])(f99528), 2);
   ({ loading, error } = tmp19);
-  tmp5(tmp2(tmp3[15])(f99459), 2);
+  tmp5(tmp2(tmp3[15])(f99528), 2);
   [tmp21, c6] = tmp5(obj.useState(0), 2);
   tmp5(obj.useState(0), 2);
   [tmp23, c7] = tmp5(obj.useState(0), 2);

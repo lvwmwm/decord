@@ -1,10 +1,10 @@
-// Module ID: 14405
-// Function ID: 14406
+// Module ID: 14418
+// Function ID: 14419
 // Name: HubEmailConnectionGuildSelect
-// Dependencies: [5, 32, 19, 17, 14381, 21, 5398, 575, 8420, 6874, 5271, 5926, 1114, 1637, 5940, 1189, 1509, 8093, 7588, 14397, 6079, 14391, 7793, 2]
+// Dependencies: [5, 32, 19, 17, 14394, 21, 5398, 575, 8421, 6874, 5271, 5926, 1114, 1637, 5940, 1189, 1509, 8094, 7588, 14410, 6079, 14404, 7793, 2]
 // Exports: default
 
-// Module 14405 (HubEmailConnectionGuildSelect)
+// Module 14418 (HubEmailConnectionGuildSelect)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -13,8 +13,8 @@ import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import GuildIconDefault from "GuildIcon" /* 6874 */;
-import _mod8420 from "module_8420" /* 8420 */;
-import HubConstants from "HubConstants" /* 14381 */;
+import _mod8421 from "module_8421" /* 8421 */;
+import HubConstants from "HubConstants" /* 14394 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -43,8 +43,8 @@ class HubEmailConnectionGuildSelectRow {
     guildInfo = guildInfo.guildInfo;
     ({ signup, loading } = guildInfo);
     const tmp = closure_10();
-    const obj = { onPress: signup, disabled: loading, DEPRECATED_style: tmp.rowContainer, label: guildInfo.name, leading: metroImportAll(tmp2, obj2), trailing: metroImportAll(_mod8420.FormRow.Arrow, {}) };
-    const FormRow = _mod8420.FormRow;
+    const obj = { onPress: signup, disabled: loading, DEPRECATED_style: tmp.rowContainer, label: guildInfo.name, leading: metroImportAll(tmp2, obj2), trailing: metroImportAll(_mod8421.FormRow.Arrow, {}) };
+    const FormRow = _mod8421.FormRow;
     obj2 = { style: tmp.guildIcon, guild: fromGuildBasic(obj3) };
     obj3 = { features: [] };
     tmp2 = GuildIconDefault;

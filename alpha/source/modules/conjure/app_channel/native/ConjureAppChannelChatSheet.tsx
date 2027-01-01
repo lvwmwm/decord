@@ -1,10 +1,10 @@
-// Module ID: 19996
-// Function ID: 19997
+// Module ID: 20002
+// Function ID: 20003
 // Name: ConjureAppChannelChatSheet
-// Dependencies: [32, 19, 17, 21, 1662, 5398, 575, 7160, 5992, 5917, 1503, 5919, 5937, 7190, 1715, 5943, 5926, 1114, 8273, 11372, 7824, 2]
+// Dependencies: [32, 19, 17, 21, 1662, 5398, 575, 7160, 5992, 5917, 1503, 5919, 5937, 7190, 1715, 5943, 5926, 1114, 8274, 11376, 7824, 2]
 // Exports: default
 
-// Module 19996 (ConjureAppChannelChatSheet)
+// Module 20002 (ConjureAppChannelChatSheet)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;

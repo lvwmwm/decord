@@ -1,12 +1,12 @@
-// Module ID: 12599
-// Function ID: 12600
+// Module ID: 12610
+// Function ID: 12611
 // Name: getRenderedMessages
-// Dependencies: [8611, 1071, 2]
+// Dependencies: [8612, 1071, 2]
 // Exports: getRenderedComponents, getRenderedMessages
 
-// Module 12599 (getRenderedMessages)
+// Module 12610 (getRenderedMessages)
 import Constants from "Constants" /* 1071 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8611 */;
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8612 */;
 import size from "module_2" /* 2 */;
 
 const MessageTypes = Constants.MessageTypes;

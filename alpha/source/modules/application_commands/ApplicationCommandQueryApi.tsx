@@ -1,23 +1,23 @@
-// Module ID: 11236
-// Function ID: 11237
+// Module ID: 11238
+// Function ID: 11239
 // Name: ApplicationCommandQueryApi
-// Dependencies: [32, 19, 5262, 10166, 6896, 1071, 8483, 10172, 504, 10174, 1258, 2126, 10171, 11237, 8485, 2]
+// Dependencies: [32, 19, 5262, 10168, 6896, 1071, 8484, 10174, 504, 10176, 1258, 2126, 10173, 11239, 8486, 2]
 // Exports: executeQuery, getCachedApplicationSection, getCachedCommand, getCachedResults, getChangeKeys, useAccessibleCommandsForApplication, useCachedResults, useCommand, useDiscovery, useQuery
 
-// Module 11236 (ApplicationCommandQueryApi)
+// Module 11238 (ApplicationCommandQueryApi)
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import Server from "Server" /* 2126 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6896 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8483 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8485 */;
-import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10172 */;
-import ApplicationCommandBuiltIns from "ApplicationCommandBuiltIns" /* 10174 */;
-import CommandPermissionUtils from "CommandPermissionUtils" /* 11237 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8484 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8486 */;
+import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10174 */;
+import ApplicationCommandBuiltIns from "ApplicationCommandBuiltIns" /* 10176 */;
+import CommandPermissionUtils from "CommandPermissionUtils" /* 11239 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 10166 */;
+import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 10168 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -568,7 +568,7 @@ export function useCommand(arg0, commandId) {
         }
       }
     }
-    return { command: "AnalyticEvents", application: "Symbol" };
+    return { command: "fileFinishedImporting", application: "AnalyticEvents" };
   }, items);
 }
 export { useCommandsForApplication };

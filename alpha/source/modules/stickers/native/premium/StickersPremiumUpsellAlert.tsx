@@ -1,19 +1,19 @@
-// Module ID: 11866
-// Function ID: 11867
+// Module ID: 11877
+// Function ID: 11878
 // Name: StickersPremiumUpsellAlert
-// Dependencies: [19, 17, 6205, 1071, 1394, 21, 11867, 1114, 575, 11868, 11869, 5398, 1189, 5926, 10459, 10328, 1503, 7835, 5958, 1259, 10450, 7032, 8094, 6122, 11870, 2]
+// Dependencies: [19, 17, 6205, 1071, 1394, 21, 11878, 1114, 575, 11879, 11880, 5398, 1189, 5926, 10461, 10330, 1503, 7835, 5958, 1259, 10452, 7032, 8095, 6122, 11881, 2]
 // Exports: default
 
-// Module 11866 (StickersPremiumUpsellAlert)
+// Module 11877 (StickersPremiumUpsellAlert)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10450 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11867 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11868 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 11869 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10452 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11878 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11879 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 11880 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import IAPStore from "IAPStore" /* 6205 */;
@@ -119,7 +119,7 @@ export default function StickersPremiumUpsellAlert(arg0) {
       const products = obj.loadProducts();
     }
   }, []);
-  const tmp5 = analyticsLocations(10328)(PREMIUM_MONTH_TIER_2.PREMIUM_MONTH_TIER_2);
+  const tmp5 = analyticsLocations(10330)(PREMIUM_MONTH_TIER_2.PREMIUM_MONTH_TIER_2);
   let priceString;
   if (tmp5 != null) {
     priceString = tmp5.priceString;
@@ -159,7 +159,7 @@ export default function StickersPremiumUpsellAlert(arg0) {
   let obj2 = { style: tmp.closeContainer, children: closure_13(PressableOpacity, obj3) };
   obj3 = { accessibilityRole: "button", accessibilityLabel: "close", onPress: onClose, children: closure_13(Icon, obj4) };
   PressableOpacity = tmp9(7032).PressableOpacity;
-  obj4 = { source: analyticsLocations(8094) };
+  obj4 = { source: analyticsLocations(8095) };
   Icon = tmp9(1189).Icon;
   items1 = [closure_13(closure_4, obj2), ];
   const obj5 = {
@@ -169,7 +169,7 @@ export default function StickersPremiumUpsellAlert(arg0) {
     },
     children: items2
   };
-  const obj6 = { source: analyticsLocations(11870), style: tmp.imageHeader };
+  const obj6 = { source: analyticsLocations(11881), style: tmp.imageHeader };
   const tmp3Result2 = analyticsLocations(6122);
   items2 = [closure_13(tmp3Result2, obj6), , ];
   const obj7 = { style: tmp.description, variant: "body-md/medium", children: format(TBsJfQ, { monthlyPrice: priceString }) };

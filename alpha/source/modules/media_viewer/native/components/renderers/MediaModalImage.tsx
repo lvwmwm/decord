@@ -1,13 +1,13 @@
-// Module ID: 15378
-// Function ID: 15379
+// Module ID: 15392
+// Function ID: 15393
 // Name: MediaModalImage
-// Dependencies: [19, 21, 1383, 15375, 15376, 6122, 15377, 2]
+// Dependencies: [19, 21, 1383, 15389, 15390, 6122, 15391, 2]
 
-// Module 15378 (MediaModalImage)
+// Module 15392 (MediaModalImage)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import useMediaLoadingDefault from "useMediaLoading" /* 15375 */;
-import MediaModalSpoilerOverlayDefault from "MediaModalSpoilerOverlay" /* 15377 */;
+import useMediaLoadingDefault from "useMediaLoading" /* 15389 */;
+import MediaModalSpoilerOverlayDefault from "MediaModalSpoilerOverlay" /* 15391 */;
 import react from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;
@@ -48,7 +48,7 @@ const memoResult = react.memo(function MediaModalImage(source) {
   const tmp4 = react;
   if (hasError) {
     const obj = { style, status: "error" };
-    tmp7Result = React3(tmp(15376), obj);
+    tmp7Result = React3(tmp(15390), obj);
   } else {
     const Fragment = tmp4.Fragment;
     size = { accessibilityRole: "image", accessibilityLabel: source.description, fadeDuration, height: source.height, onError: handleError, onLoad: handleLoad, onLoadStart: handleLoadStart, onProgress: callback, pointerEvents, resizeMethod: str, source: tmp6, style, width: source.width };
@@ -76,7 +76,7 @@ const memoResult = react.memo(function MediaModalImage(source) {
     let tmp8Result = null;
     if (isLoadingVisible) {
       const obj3 = { style, status: "loading", progress };
-      tmp8Result = tmp8(tmp(15376), obj3);
+      tmp8Result = tmp8(tmp(15390), obj3);
     }
     const obj4 = { children: items1 };
     items1[1] = tmp8Result;

@@ -1,142 +1,74 @@
 // Module ID: 12044
 // Function ID: 12045
-// Dependencies: [12045, 12047, 12049, 12050, 12051, 12052, 12053, 12054, 12055, 12056, 12057, 11888, 11895, 11897, 11921, 12058, 11933, 11928]
-// Exports: createCasualConfiguration, parse, parseDate
+// Dependencies: [41, 42, 93, 95, 98, 12032, 11905, 11906, 12034]
 
 // Module 12044
-import _mod11921 from "module_11921" /* 11921 */;
-import includeCommonConfiguration2 from "includeCommonConfiguration" /* 11928 */;
-import _mod11933 from "module_11933" /* 11933 */;
-import _mod12045 from "module_12045" /* 12045 */;
-import _mod12047 from "module_12047" /* 12047 */;
-import _mod12049 from "module_12049" /* 12049 */;
-import _mod12050 from "module_12050" /* 12050 */;
-import _mod12051 from "module_12051" /* 12051 */;
-import _mod12052 from "module_12052" /* 12052 */;
-import _mod12053 from "module_12053" /* 12053 */;
-import _mod12054 from "module_12054" /* 12054 */;
-import _mod12055 from "module_12055" /* 12055 */;
-import _mod12056 from "module_12056" /* 12056 */;
-import _mod12057 from "module_12057" /* 12057 */;
-import _mod12058 from "module_12058" /* 12058 */;
-import { Chrono } from "module_11888" /* 11888 */;
+import REGEX_PARTS from "REGEX_PARTS" /* 12032 */;
+import AbstractParserWithLeftBoundaryChecking from "AbstractParserWithLeftBoundaryChecking" /* 12034 */;
+import _classCallCheck from "_classCallCheck" /* 41 */;
+import _createClass from "_createClass" /* 42 */;
+import c3 from "_possibleConstructorReturn" /* 93 */;
+import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
+import _inherits from "_inherits" /* 98 */;
 
-const require = globalThis.__r;
+function _isNativeReflectConstruct() {
+  try {
+    const _Boolean = Boolean;
+    const _Reflect = Reflect;
+    const _Boolean2 = Boolean;
+    let closure_0 = !valueOf.call(Reflect.construct(Boolean, [], () => {
 
-function createConfiguration(flag) {
-  let items;
-  let items1;
-  const obj = { parsers: items, refiners: items1 };
-  const includeCommonConfiguration = includeCommonConfiguration2.includeCommonConfiguration;
-  items = [new module_11933.default(), , , , , , ];
-  new module_11933.default();
-  items[1] = new module_11921.default(true);
-  new module_11921.default(true);
-  items[2] = new module_12045.default();
-  new module_12045.default();
-  items[3] = new module_12047.default();
-  new module_12047.default();
-  items[4] = new module_12056.default();
-  new module_12056.default();
-  items[5] = new module_12050.default(flag);
-  new module_12050.default(flag);
-  items[6] = new module_12051.default();
-  new module_12051.default();
-  items1 = [new module_12053.default(), ];
-  new module_12053.default();
-  items1[1] = new module_12052.default();
-  new module_12052.default();
-  return includeCommonConfiguration(obj, flag);
-}
-const fn = this && this.__importDefault || ((__esModule) => {
-  let tmp2;
-  const tmp = __esModule;
-  if (!tmp) {
-    tmp2 = { default: __esModule };
-    const obj = { default: __esModule };
-  } else {
-    tmp2 = __esModule;
+    }));
+    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
+      return closure_0;
+    };
+    return _isNativeReflectConstruct();
+  } catch (err) {
   }
-  return tmp2;
-});
-function createCasualConfiguration() {
-  const tmp = createConfiguration(false);
-  const parsers = tmp.parsers;
-  const unshift = parsers.unshift;
-  const _default = new module_12054.default();
-  unshift(_default);
-  const parsers1 = tmp.parsers;
-  const unshift2 = parsers1.unshift;
-  const _default1 = new module_12055.default();
-  unshift2(_default1);
-  const parsers2 = tmp.parsers;
-  const unshift3 = parsers2.unshift;
-  const _default2 = new module_12049.default();
-  unshift3(_default2);
-  const parsers3 = tmp.parsers;
-  const unshift4 = parsers3.unshift;
-  const _default3 = new module_12057.default();
-  unshift4(_default3);
-  const parsers4 = tmp.parsers;
-  const unshift5 = parsers4.unshift;
-  const _default4 = new module_12058.default();
-  unshift5(_default4);
-  return tmp;
 }
-const module_12045 = fn(_mod12045);
-const module_12047 = fn(_mod12047);
-const module_12049 = fn(_mod12049);
-const module_12050 = fn(_mod12050);
-const module_12051 = fn(_mod12051);
-const module_12052 = fn(_mod12052);
-const module_12053 = fn(_mod12053);
-const module_12054 = fn(_mod12054);
-const module_12055 = fn(_mod12055);
-const module_12056 = fn(_mod12056);
-const module_12057 = fn(_mod12057);
-const module_11921 = fn(_mod11921);
-const module_12058 = fn(_mod12058);
-const module_11933 = fn(_mod11933);
-const configuration = createConfiguration(false);
-let parsers = configuration.parsers;
-let unshift = parsers.unshift;
-let _default = new module_12054.default();
-unshift(_default);
-let parsers1 = configuration.parsers;
-let unshift2 = parsers1.unshift;
-let _default1 = new module_12055.default();
-unshift2(_default1);
-let parsers2 = configuration.parsers;
-let unshift3 = parsers2.unshift;
-let _default2 = new module_12049.default();
-unshift3(_default2);
-let parsers3 = configuration.parsers;
-let unshift4 = parsers3.unshift;
-let _default3 = new module_12057.default();
-unshift4(_default3);
-let parsers4 = configuration.parsers;
-let unshift5 = parsers4.unshift;
-let _default4 = new module_12058.default();
-unshift5(_default4);
-const chrono = new Chrono(configuration);
-const chrono1 = new require("module_11888").Chrono(createConfiguration(true));
-const Chrono_export = require("module_11888").Chrono;
+class RUTimeUnitCasualRelativeFormatParser {
+  constructor() {
+    let constructResult;
+    const self = this;
+    _classCallCheck(this, RUTimeUnitCasualRelativeFormatParser);
+    const obj = _getPrototypeOf(RUTimeUnitCasualRelativeFormatParser);
+    const tmp2 = _getPrototypeOf;
+    const tmp3 = c3;
+    if (_isNativeReflectConstruct()) {
+      const _Reflect = Reflect;
+      constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
+    } else {
+      constructResult = obj(...arguments);
+    }
+    return tmp3(self, constructResult);
+  }
+}
+_inherits(RUTimeUnitCasualRelativeFormatParser, AbstractParserWithLeftBoundaryChecking.AbstractParserWithLeftRightBoundaryChecking);
+const entry = {
+  key: "innerPatternString",
+  value: function innerPatternString(arg0) {
+    return "(\u044D\u0442\u0438|\u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435|\u043F\u0440\u043E\u0448\u043B\u044B\u0435|\u0441\u043B\u0435\u0434\u0443\u044E\u0449\u0438\u0435|\u043F\u043E\u0441\u043B\u0435|\u0441\u043F\u0443\u0441\u0442\u044F|\u0447\u0435\u0440\u0435\u0437|\\+|-)\\s*(" + REGEX_PARTS.TIME_UNITS_PATTERN + ")";
+  }
+};
+const items = [
+  entry,
+  {
+    key: "innerExtract",
+    value: function innerExtract(reference, arg1) {
+      const str = arg1[1];
+      const formatted = str.toLowerCase();
+      const parseDurationResult = REGEX_PARTS.parseDuration(arg1[2]);
+      if ("\u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435" !== formatted) {
+        let reverseDurationResult;
+        if ("\u043F\u0440\u043E\u0448\u043B\u044B\u0435" !== formatted) {
+          reverseDurationResult = parseDurationResult;
+        }
+        const ParsingComponents = tmp2(11906).ParsingComponents;
+        return ParsingComponents.createRelativeFromReference(reference.reference, reverseDurationResult);
+      }
+      reverseDurationResult = tmp2(11905).reverseDuration(parseDurationResult);
+    }
+  }
+];
 
-export { createCasualConfiguration };
-export { createConfiguration };
-export function parse(arg0, arg1, arg2) {
-  const casual = exports.casual;
-  return casual.parse(arg0, arg1, arg2);
-}
-export function parseDate(arg0, arg1, arg2) {
-  const casual = exports.casual;
-  return casual.parseDate(arg0, arg1, arg2);
-}
-export { Chrono_export as Chrono };
-export const ParsingResult = require("ReferenceWithTimezone").ParsingResult;
-export const ParsingComponents = require("ReferenceWithTimezone").ParsingComponents;
-export const ReferenceWithTimezone = require("ReferenceWithTimezone").ReferenceWithTimezone;
-export const Meridiem = require("Meridiem").Meridiem;
-export const Weekday = require("Meridiem").Weekday;
-export const casual = chrono;
-export const strict = chrono1;
+export default _createClass(RUTimeUnitCasualRelativeFormatParser, items);

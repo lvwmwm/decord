@@ -1,10 +1,10 @@
-// Module ID: 8981
-// Function ID: 8982
+// Module ID: 8982
+// Function ID: 8983
 // Name: SKUPreview
-// Dependencies: [19, 17, 8526, 1071, 21, 5398, 8982, 575, 8906, 9016, 2121, 9028, 9018, 9040, 9056, 9057, 5917, 5527, 1258, 2]
+// Dependencies: [19, 17, 8527, 1071, 21, 5398, 8983, 575, 8907, 9017, 2121, 9029, 9019, 9041, 9057, 9058, 5917, 5527, 1258, 2]
 // Exports: default
 
-// Module 8981 (SKUPreview)
+// Module 8982 (SKUPreview)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,11 +12,11 @@ import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import useToken from "useToken" /* 5917 */;
-import CollectiblesItemRecord from "CollectiblesItemRecord" /* 8526 */;
-import useShopProductItems from "useShopProductItems" /* 8906 */;
-import WishlistItemCardBase from "WishlistItemCardBase" /* 8982 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 9040 */;
-import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 9057 */;
+import CollectiblesItemRecord from "CollectiblesItemRecord" /* 8527 */;
+import useShopProductItems from "useShopProductItems" /* 8907 */;
+import WishlistItemCardBase from "WishlistItemCardBase" /* 8983 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 9041 */;
+import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 9058 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -66,7 +66,7 @@ function CollectiblesSKUPreview(sku) {
   sku = sku.sku;
   let DEFAULT_ITEM_SIZE = sku.size;
   if (DEFAULT_ITEM_SIZE === undefined) {
-    DEFAULT_ITEM_SIZE = sku(8982).DEFAULT_ITEM_SIZE;
+    DEFAULT_ITEM_SIZE = sku(8983).DEFAULT_ITEM_SIZE;
   }
   const items = [sku];
   const memo = react.useMemo(() => closure_5(sku), items);

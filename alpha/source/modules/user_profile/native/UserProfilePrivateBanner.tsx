@@ -1,10 +1,10 @@
-// Module ID: 16576
-// Function ID: 16577
+// Module ID: 16590
+// Function ID: 16591
 // Name: UserProfilePrivateBanner
 // Dependencies: [19, 17, 7888, 21, 5398, 575, 1089, 6986, 5926, 1114, 2]
 // Exports: default
 
-// Module 16576 (UserProfilePrivateBanner)
+// Module 16590 (UserProfilePrivateBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;

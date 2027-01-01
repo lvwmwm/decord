@@ -1,11 +1,11 @@
-// Module ID: 14944
-// Function ID: 14945
+// Module ID: 14957
+// Function ID: 14958
 // Name: createEmbeddedAppFrameScript
-// Dependencies: [8070, 2]
+// Dependencies: [8071, 2]
 // Exports: createEmbeddedAppFrameScript
 
-// Module 14944 (createEmbeddedAppFrameScript)
-import EmbeddedAppConstants from "EmbeddedAppConstants" /* 8070 */;
+// Module 14957 (createEmbeddedAppFrameScript)
+import EmbeddedAppConstants from "EmbeddedAppConstants" /* 8071 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = EmbeddedAppConstants.EMBEDDED_APP_PAGE_LOADED_MESSAGE;

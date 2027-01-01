@@ -1,26 +1,26 @@
-// Module ID: 19649
-// Function ID: 19650
+// Module ID: 19657
+// Function ID: 19658
 // Name: conjureProjectActions
-// Dependencies: [5, 8052, 8005, 5552, 19650, 6116, 5852, 1114, 4499, 19651, 7869, 6117, 6135, 11184, 19652, 7989, 2]
+// Dependencies: [5, 8053, 8006, 5552, 11405, 6116, 5852, 1114, 4499, 11420, 7869, 6117, 6135, 11186, 19658, 7990, 2]
 // Exports: canUnpublishConjureUserApp, copyConjureProjectId, deleteConjureProject, exportConjureProject, importConjureProject
 
-// Module 19649 (conjureProjectActions)
+// Module 19657 (conjureProjectActions)
 import intl4 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import CopyIcon from "CopyIcon" /* 6135 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7989 */;
-import conjureRemoveApp from "conjureRemoveApp" /* 11184 */;
-import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19652 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7990 */;
+import conjureRemoveApp from "conjureRemoveApp" /* 11186 */;
+import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19658 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8052 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8053 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, closure_2, closure_3;
+let _require, closure_2, closure_3, name2;
 
 let closure_4;
 let hasOwnProperty;
@@ -35,6 +35,7 @@ let obj = function _importIntoProject() {
       let intl2;
       let intl3;
       let obj8;
+      let obj9;
       if (c5 === 2) {
         c5 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -60,13 +61,13 @@ let obj = function _importIntoProject() {
               let obj3 = { value, done: true };
               return obj3;
             } else {
-              closure_2 = undefined;
+              name2 = undefined;
               closure_3 = undefined;
               closure_4 = undefined;
-              let obj5 = require("ConjureArchivePicker");
+              let obj6 = require("ConjureArchivePicker");
               c4 = 1;
               c5 = 1;
-              let obj4 = { value: obj5.pickConjureArchive(), done: false };
+              let obj4 = { value: obj6.pickConjureArchive(), done: false };
               return obj4;
             }
           } else if (arg0 === 1) {
@@ -74,20 +75,21 @@ let obj = function _importIntoProject() {
             throw value;
           } else if (arg0 === 2) {
             c5 = 3;
-            let obj6 = { value, done: true };
-            return obj6;
+            let obj5 = { value, done: true };
+            return obj5;
           } else {
-            closure_2 = value;
-            if (null != closure_2) {
-              const obj9 = closure_131_0(closure_131_2[4]);
-              closure_4 = obj9.describeConjureArchiveRejection(closure_2);
+            name2 = value;
+            if (null != name2) {
+              const obj10 = closure_131_0(closure_131_2[4]);
+              closure_4 = obj10.describeConjureArchiveRejection(name2);
               if (null == closure_4) {
-                let tmp11 = closure_2;
+                let tmp11 = name2;
                 const obj7 = {
                   key: "ConjureImportOverwrite",
                   title: intl.formatToPlainString(closure_131_1(closure_131_2[8])["Gm+u1+"], obj8),
-                  content: intl2.string(closure_131_1(closure_131_2[8]).M7H3sJ),
+                  content: intl2.formatToPlainString(closure_131_1(closure_131_2[8]).M7H3sJ, obj9),
                   confirmText: intl3.string(closure_131_1(closure_131_2[8]).gFHykw),
+                  variant: "destructive",
                   onConfirm() {
                               return closure_1_3(...arguments);
                             }
@@ -98,6 +100,7 @@ let obj = function _importIntoProject() {
                 const tmp22 = closure_131_2;
                 obj8 = { name: name.name };
                 intl2 = closure_131_0(closure_131_2[7]).intl;
+                obj9 = { fileName: name2.name };
                 intl3 = closure_131_0(closure_131_2[7]).intl;
                 closure_3 = closure_131_3(async (arg0, value) => {
                   let closure_0;
@@ -135,7 +138,7 @@ let obj = function _importIntoProject() {
                           c3 = 1;
                           c4 = 2;
                           c5 = 1;
-                          const obj6 = { value: obj3.importProjectArchive(id.id, tmp.bytes, tmp.name), done: false };
+                          const obj6 = { value: obj3.importProjectArchive(id.id, name2.bytes, name2.name), done: false };
                           obj3 = id(closure_2[9]);
                           return obj6;
                         }
@@ -181,9 +184,9 @@ let obj = function _importIntoProject() {
             c5 = 3;
             return { value: "JSON", done: null };
           }
-        } catch (tmp33) {
+        } catch (tmp34) {
           c5 = 3;
-          throw tmp33;
+          throw tmp34;
         }
       }
     })();

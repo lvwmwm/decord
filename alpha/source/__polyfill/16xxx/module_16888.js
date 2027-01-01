@@ -1,15 +1,23 @@
 // Module ID: 16888
 // Function ID: 16889
-// Dependencies: [16867]
+// Dependencies: [16889]
 
 // Module 16888
-import _mod16867 from "module_16867" /* 16867 */;
+import module_16889_mod from "module_16889" /* 16889 */;
 
-const tmp = _mod16867.navigator && _mod16867.navigator.userAgent;
-let str = "";
-if (tmp) {
-  const _String = String;
-  str = String(tmp);
+const call = prototype.call;
+let module_16889 = module_16889_mod;
+if (module_16889) {
+  const bind = prototype.bind;
+  module_16889 = bind.bind(call, call);
+}
+if (!module_16889) {
+  module_16889 = (arg0) => {
+    let closure_0 = arg0;
+    return function() {
+      return call(...arguments);
+    };
+  };
 }
 
-export default str;
+export default module_16889;

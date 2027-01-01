@@ -1,21 +1,21 @@
-// Module ID: 19059
-// Function ID: 19060
+// Module ID: 19073
+// Function ID: 19074
 // Name: ConjureActiveUsersFacepile
-// Dependencies: [19, 17, 5399, 19060, 21, 1662, 5398, 575, 504, 5952, 11516, 5926, 5978, 19061, 1189, 5599, 1114, 4499, 15318, 2]
+// Dependencies: [19, 17, 5399, 19074, 21, 1662, 5398, 575, 504, 5952, 11527, 5926, 5978, 19075, 1189, 5599, 1114, 4499, 15332, 2]
 // Exports: default
 
-// Module 19059 (ConjureActiveUsersFacepile)
+// Module 19073 (ConjureActiveUsersFacepile)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import UserUtils from "UserUtils" /* 5599 */;
 import timing_timing from "timing/timing" /* 5952 */;
-import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15318 */;
-import ConjurePreviewActivityProfileCardDefault from "ConjurePreviewActivityProfileCard" /* 19061 */;
+import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15332 */;
+import ConjurePreviewActivityProfileCardDefault from "ConjurePreviewActivityProfileCard" /* 19075 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19060 */;
+import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19074 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -31,7 +31,7 @@ let obj4;
 let size;
 let tmp2;
 const Text_Text = tmp2(5926);
-const useConjureOtherActiveUsers = tmp2(11516);
+const useConjureOtherActiveUsers = tmp2(11527);
 class ConjureBouncingAvatarPile {
   constructor(animate) {
     let duration;
@@ -323,7 +323,7 @@ export default function ConjureActiveUsersFacepile(projectId) {
     num = 3;
   }
   let stateFromStores;
-  let tmp = stateFromStores(11516)(projectId, guildId);
+  let tmp = stateFromStores(11527)(projectId, guildId);
   let obj = projectId(504);
   const items = [ConjurePreviewPresenceStore];
   const items1 = [projectId];

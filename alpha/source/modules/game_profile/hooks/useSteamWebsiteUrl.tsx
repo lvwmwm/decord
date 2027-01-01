@@ -1,12 +1,12 @@
-// Module ID: 9612
-// Function ID: 9613
+// Module ID: 9614
+// Function ID: 9615
 // Name: useSteamWebsiteUrl
-// Dependencies: [2149, 1071, 504, 9613, 9611, 2162, 2]
+// Dependencies: [2149, 1071, 504, 9615, 9613, 2162, 2]
 // Exports: buildSteamStoreUrl, useSteamWebsiteUrl
 
-// Module 9612 (useSteamWebsiteUrl)
+// Module 9614 (useSteamWebsiteUrl)
 import Constants from "Constants" /* 1071 */;
-import SteamReleaseStatus from "SteamReleaseStatus" /* 9613 */;
+import SteamReleaseStatus from "SteamReleaseStatus" /* 9615 */;
 import GameStore from "GameStore" /* 2149 */;
 import size from "module_2" /* 2 */;
 

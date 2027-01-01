@@ -1,10 +1,10 @@
-// Module ID: 12283
-// Function ID: 12284
+// Module ID: 12294
+// Function ID: 12295
 // Name: ConjureConnectedAppsDock
-// Dependencies: [19, 17, 5579, 12284, 5302, 5256, 5580, 12286, 21, 575, 5398, 11324, 5581, 5588, 12282, 12287, 504, 12311, 12313, 5917, 7841, 12314, 1419, 12320, 12321, 1114, 4499, 6122, 11326, 5926, 8273, 7107, 12304, 12324, 5549, 1637, 12273, 12326, 12328, 12332, 7160, 2]
+// Dependencies: [19, 17, 5579, 12295, 5302, 5256, 5580, 12297, 21, 575, 5398, 11326, 5581, 5588, 12293, 12298, 504, 12322, 12324, 5917, 7841, 12325, 1419, 12331, 12332, 1114, 4499, 6122, 11328, 5926, 8274, 7107, 12315, 12335, 5549, 1637, 12284, 12337, 12339, 12343, 7160, 2]
 // Exports: useConnectedConjureAppsDockHeight
 
-// Module 12283 (ConjureConnectedAppsDock)
+// Module 12294 (ConjureConnectedAppsDock)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -15,25 +15,25 @@ import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5588 */;
 import useToken from "useToken" /* 5917 */;
 import useKeyboardIsOpenDefault from "useKeyboardIsOpen" /* 7160 */;
-import VoicePanelDockLayout from "VoicePanelDockLayout" /* 12273 */;
-import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 12282 */;
-import QuestDockConstants from "QuestDockConstants" /* 12286 */;
-import conjureConnectedAppFrames from "conjureConnectedAppFrames" /* 12287 */;
-import closeFrameDefault from "closeFrame" /* 12304 */;
-import useIsDockCoveredByActivityDefault from "useIsDockCoveredByActivity" /* 12311 */;
-import AppChannelTransition from "AppChannelTransition" /* 12314 */;
-import useDrawerWidth from "useDrawerWidth" /* 12324 */;
-import useYouBarTotalHeight from "useYouBarTotalHeight" /* 12326 */;
-import useYouBarMargins from "useYouBarMargins" /* 12328 */;
-import QuestHooks from "QuestHooks" /* 12332 */;
+import VoicePanelDockLayout from "VoicePanelDockLayout" /* 12284 */;
+import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 12293 */;
+import QuestDockConstants from "QuestDockConstants" /* 12297 */;
+import conjureConnectedAppFrames from "conjureConnectedAppFrames" /* 12298 */;
+import closeFrameDefault from "closeFrame" /* 12315 */;
+import useIsDockCoveredByActivityDefault from "useIsDockCoveredByActivity" /* 12322 */;
+import AppChannelTransition from "AppChannelTransition" /* 12325 */;
+import useDrawerWidth from "useDrawerWidth" /* 12335 */;
+import useYouBarTotalHeight from "useYouBarTotalHeight" /* 12337 */;
+import useYouBarMargins from "useYouBarMargins" /* 12339 */;
+import QuestHooks from "QuestHooks" /* 12343 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import FramesStore from "FramesStore" /* 5579 */;
-import QuestDockStore from "QuestDockStore" /* 12284 */;
+import QuestDockStore from "QuestDockStore" /* 12295 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
-import useConjureProjectIcon_mod from "useConjureProjectIcon" /* 11324 */;
+import useConjureProjectIcon_mod from "useConjureProjectIcon" /* 11326 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -62,7 +62,7 @@ function useConnectedConjureAppsChatInset(id) {
   let tmp = id;
   const context = react.useContext(MainTabsNavigatorPanelContextDefault);
   ({ isInMainTabs, isNavigatorPanelsBesideChannelList } = context);
-  const obj = stateFromStores(12287);
+  const obj = stateFromStores(12298);
   const connectedConjureAppFrameIds = obj.useConnectedConjureAppFrameIds();
   const items = [SelectedChannelStore];
   const obj2 = stateFromStores(504);
@@ -91,8 +91,8 @@ function useConnectedConjureAppsChatInset(id) {
       });
     }
   }
-  const useIsConjureConnectedAppsPanelEnabled = tmp4(12313).useIsConjureConnectedAppsPanelEnabled;
-  stateFromStores(12313);
+  const useIsConjureConnectedAppsPanelEnabled = tmp4(12324).useIsConjureConnectedAppsPanelEnabled;
+  stateFromStores(12324);
   if (isInMainTabs) {
     isInMainTabs = !isNavigatorPanelsBesideChannelList;
   }
@@ -390,7 +390,7 @@ const memoResult = react.memo(function ConjureConnectedAppsDock(activeChannelId)
   activeChannelId = activeChannelId.activeChannelId;
   const isNavigatorPanelsBesideChannelList = react.useContext(MainTabsNavigatorPanelContextDefault).isNavigatorPanelsBesideChannelList;
   let tmp2 = activeChannelId;
-  const obj = activeChannelId(12287);
+  const obj = activeChannelId(12298);
   const connectedConjureAppFrameIds = obj.useConnectedConjureAppFrameIds();
   const tmp3 = useKeyboardIsOpenDefault({ includeCustomKeyboard: true });
   const items = [QuestDockStore];
@@ -419,8 +419,8 @@ const memoResult = react.memo(function ConjureConnectedAppsDock(activeChannelId)
     }
   }
   let tmp8 = isNavigatorPanelsBesideChannelList === ("channel-list" === placement);
-  const useIsConjureConnectedAppsPanelEnabled = tmp2(12313).useIsConjureConnectedAppsPanelEnabled;
-  tmp2(12313);
+  const useIsConjureConnectedAppsPanelEnabled = tmp2(12324).useIsConjureConnectedAppsPanelEnabled;
+  tmp2(12324);
   if (tmp8) {
     tmp8 = items1.length > 0;
   }

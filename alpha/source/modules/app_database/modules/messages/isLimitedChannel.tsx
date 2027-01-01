@@ -1,10 +1,10 @@
-// Module ID: 9964
-// Function ID: 9965
+// Module ID: 9966
+// Function ID: 9967
 // Name: isLimitedChannel
 // Dependencies: [5250, 5767, 1071, 2]
 // Exports: isLimitedChannel, isLimitedChannelId
 
-// Module 9964 (isLimitedChannel)
+// Module 9966 (isLimitedChannel)
 import Constants from "Constants" /* 1071 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5767 */;

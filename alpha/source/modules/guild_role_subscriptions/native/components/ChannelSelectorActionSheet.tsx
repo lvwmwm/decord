@@ -1,10 +1,10 @@
-// Module ID: 21392
-// Function ID: 21393
+// Module ID: 21398
+// Function ID: 21399
 // Name: ChannelSelectorActionSheet
-// Dependencies: [32, 19, 17, 5250, 7779, 5262, 5330, 5340, 1392, 1071, 21, 5398, 575, 6023, 17968, 5835, 7115, 7023, 1637, 504, 1114, 7819, 7818, 7587, 7793, 14421, 5974, 9395, 2128, 9398, 9403, 5926, 2]
+// Dependencies: [32, 19, 17, 5250, 7779, 5262, 5330, 5340, 1392, 1071, 21, 5398, 575, 6023, 17982, 5835, 7115, 7023, 1637, 504, 1114, 7819, 7818, 7587, 7793, 14434, 5974, 9397, 2128, 9400, 9405, 5926, 2]
 // Exports: default
 
-// Module 21392 (ChannelSelectorActionSheet)
+// Module 21398 (ChannelSelectorActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,8 +13,8 @@ import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import useChannelName from "useChannelName" /* 6023 */;
-import useCreateChannelSubmit from "useCreateChannelSubmit" /* 9398 */;
-import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9403 */;
+import useCreateChannelSubmit from "useCreateChannelSubmit" /* 9400 */;
+import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9405 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -41,7 +41,7 @@ function ChannelRow(channel) {
   const onChannelSelected = channel.onChannelSelected;
   ({ selected, guild, start, end } = channel);
   let str = onChannelSelected(6023)(channel);
-  let obj = channel(17968);
+  let obj = channel(17982);
   const items = [onChannelSelected, channel];
   const channelIconComponentOrDefault = obj.getChannelIconComponentOrDefault(channel, guild);
   const callback = react.useCallback(() => {
@@ -199,12 +199,12 @@ export default function ChannelSelectorActionSheet(guildId) {
             }
           };
           ModalActionCreatorsDefault;
-          const tmp3 = asyncRequire(9395, dependencyMap.paths);
+          const tmp3 = asyncRequire(9397, dependencyMap.paths);
           pushLazy(tmp3, obj2, CreateChannelModalActionCreatorsDefault.CREATE_CHANNEL_MODAL_KEY);
         }
     };
     TableRow = tmp7(7023).TableRow;
-    obj9 = { IconComponent: tmp7(14421).PlusMediumIcon };
+    obj9 = { IconComponent: tmp7(14434).PlusMediumIcon };
     Icon = tmp7(7023).TableRow.Icon;
     intl3 = tmp7(1114).intl;
     tmp10Result = tmp10(tmp11, obj7);

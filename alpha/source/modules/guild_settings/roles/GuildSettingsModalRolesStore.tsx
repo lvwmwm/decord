@@ -1,28 +1,28 @@
-// Module ID: 21143
-// Function ID: 21144
+// Module ID: 21149
+// Function ID: 21150
 // Name: GuildSettingsModalRolesStore
-// Dependencies: [5305, 5262, 1071, 14024, 5405, 1114, 1083, 504, 572, 2]
+// Dependencies: [5305, 5262, 1071, 14035, 5405, 1114, 1083, 504, 572, 2]
 
-// Module 21143 (GuildSettingsModalRolesStore)
+// Module 21149 (GuildSettingsModalRolesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import intl3 from "intl" /* 1114 */;
 import shared from "shared" /* 5405 */;
-import DragAndDropUtilsDefault from "DragAndDropUtils" /* 14024 */;
+import DragAndDropUtilsDefault from "DragAndDropUtils" /* 14035 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import size from "module_2" /* 2 */;
 
 let _null2;
 
-const f126411 = (id) => id.id;
+const f126508 = (id) => id.id;
 function handleGuildRoleCreateOrUpdate(arg0) {
   const tmp2 = c8;
   if (tmp2) {
     const sortedRoles = GuildRoleStore.getSortedRoles(tmp);
-    let c9 = sortedRoles.map(f126411);
+    let c9 = sortedRoles.map(f126508);
   }
 }
 const FormStates = Constants.FormStates;
@@ -106,7 +106,7 @@ let obj = {
     guildId = guildId.guildId;
     c8 = true;
     const sortedRoles = GuildRoleStore.getSortedRoles(guildId);
-    let c9 = sortedRoles.map(f126411);
+    let c9 = sortedRoles.map(f126508);
     const guild = GuildStore.getGuild(guildId);
     clearTimeout(closure_15);
   },

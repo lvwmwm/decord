@@ -1,9 +1,9 @@
-// Module ID: 11843
-// Function ID: 11844
+// Module ID: 11854
+// Function ID: 11855
 // Name: StickerPicker
-// Dependencies: [32, 19, 17, 1392, 6325, 5229, 1071, 21, 5398, 575, 1259, 11844, 11847, 504, 7835, 7862, 11735, 1266, 11852, 11846, 6721, 11853, 10192, 6117, 1114, 11861, 7587, 11871, 11872, 11878, 2]
+// Dependencies: [32, 19, 17, 1392, 6325, 5229, 1071, 21, 5398, 575, 1259, 11855, 11858, 504, 7835, 7862, 11746, 1266, 11863, 11857, 6721, 11864, 10194, 6117, 1114, 11872, 7587, 11882, 11883, 11889, 2]
 
-// Module 11843 (StickerPicker)
+// Module 11854 (StickerPicker)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -11,10 +11,10 @@ import react_native from "react-native" /* 1266 */;
 import StickersConstants from "StickersConstants" /* 5229 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import StickersUtils from "StickersUtils" /* 6721 */;
-import StickerSendability from "StickerSendability" /* 11846 */;
-import StickersSearchUtils from "StickersSearchUtils" /* 11852 */;
-import openStickerPackDetailActionSheet from "openStickerPackDetailActionSheet" /* 11853 */;
-import showStickerDetailActionSheet from "showStickerDetailActionSheet" /* 11861 */;
+import StickerSendability from "StickerSendability" /* 11857 */;
+import StickersSearchUtils from "StickersSearchUtils" /* 11863 */;
+import openStickerPackDetailActionSheet from "openStickerPackDetailActionSheet" /* 11864 */;
+import showStickerDetailActionSheet from "showStickerDetailActionSheet" /* 11872 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
@@ -74,9 +74,9 @@ const memoResult = react.memo(function StickerPicker(channel) {
   ({ bottomSheetRef, bottomSheetIndex, paddingTop, stickerFormats, inPortalKeyboard } = channel);
   const tmp = closure_17();
   const tmp2 = channel;
-  let obj = channel(11844);
+  let obj = channel(11855);
   const fetchStickerPacks = obj.useFetchStickerPacks();
-  let obj2 = channel(11847);
+  let obj2 = channel(11858);
   const stickerCategories = obj2.useStickerCategories(channel);
   let obj3 = channel(504);
   let items = [StickersStore];
@@ -90,7 +90,7 @@ const memoResult = react.memo(function StickerPicker(channel) {
   analyticsLocations = tmp10(onPressSticker(7862).STICKER_PICKER).analyticsLocations;
   let tmp11 = analyticsLocations(react.useState(null), 2);
   [tmp12, c4] = tmp11;
-  let tmp13 = onPressSticker(11735)({ hasCategories: true });
+  let tmp13 = onPressSticker(11746)({ hasCategories: true });
   let items1 = [channel];
   ({ safeAreaStyle, safeAreaBottomKeyboardAware } = tmp13);
   const items2 = [, ];
@@ -177,7 +177,7 @@ const memoResult = react.memo(function StickerPicker(channel) {
           track(PREMIUM_PROMOTION_OPENED, obj4);
           const obj6 = { initialUpsellKey: map1.GLOBAL_STICKER, analyticsLocation: obj7, analyticsLocations };
           obj7 = { page: null != channel.guild_id ? tmp9.GUILD_CHANNEL : tmp9.DM_CHANNEL, section: constants3.STICKER_PICKER_UPSELL };
-          const tmp5Result = tmp5(10192);
+          const tmp5Result = tmp5(10194);
           const result = tmp5Result.handleShowUpsellAlert(obj6);
         }
       }
@@ -218,11 +218,11 @@ const memoResult = react.memo(function StickerPicker(channel) {
   if (stateFromStores) {
     let tmp19Result3;
     if (0 === stickerCategories.length) {
-      let obj8 = { style: tmp.emptyState, children: tmp19(tmp9(11871), {}) };
+      let obj8 = { style: tmp.emptyState, children: tmp19(tmp9(11882), {}) };
       tmp19Result3 = tmp19(tmp21, obj8);
     } else {
       const obj9 = { bottomSheetRef, bottomSheetIndex, setCategoryIndex: tmp8, onPressSticker: callback1, onLongPressStickerDetail: callback3, insetBottom: safeAreaBottomKeyboardAware, insetTop: paddingTop, channel, stickerFormats, searchResults: tmp12, inPortalKeyboard };
-      tmp19Result3 = tmp19(tmp9(11872), obj9);
+      tmp19Result3 = tmp19(tmp9(11883), obj9);
     }
     tmp19Result4 = tmp19Result3;
   } else {
@@ -231,7 +231,7 @@ const memoResult = react.memo(function StickerPicker(channel) {
     tmp19Result4 = tmp19(closure_6, obj10);
   }
   items6[1] = tmp19Result4;
-  items6[2] = tmp19(tmp9(11878), { categories: stickerCategories, categoryIndex: first, style: safeAreaStyle });
+  items6[2] = tmp19(tmp9(11889), { categories: stickerCategories, categoryIndex: first, style: safeAreaStyle });
   return tmp19(AnalyticsLocationProvider, obj4);
 });
 let result = size.fileFinishedImporting("modules/stickers/native/StickerPicker.tsx");

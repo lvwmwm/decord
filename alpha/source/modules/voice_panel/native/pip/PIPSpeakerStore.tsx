@@ -1,9 +1,9 @@
-// Module ID: 16330
-// Function ID: 16331
+// Module ID: 16344
+// Function ID: 16345
 // Name: PIPSpeakerStore
 // Dependencies: [5578, 5595, 6247, 550, 504, 572, 2]
 
-// Module 16330 (PIPSpeakerStore)
+// Module 16344 (PIPSpeakerStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import throttleDefault from "throttle" /* 550 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

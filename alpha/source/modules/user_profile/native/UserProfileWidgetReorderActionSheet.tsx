@@ -1,24 +1,24 @@
-// Module ID: 17235
-// Function ID: 17236
+// Module ID: 17249
+// Function ID: 17250
 // Name: UserProfileWidgetReorderActionSheet
-// Dependencies: [19, 17, 502, 8044, 21, 5398, 575, 11033, 15609, 15578, 15612, 15580, 15571, 7890, 7841, 15630, 11102, 15638, 11101, 15617, 8043, 1114, 1662, 15591, 15595, 17236, 15596, 15644, 15599, 15600, 504, 15643, 15605, 2]
+// Dependencies: [19, 17, 502, 8045, 21, 5398, 575, 11035, 15623, 15592, 15626, 15594, 15585, 7890, 7841, 15644, 11104, 15652, 11103, 15631, 8044, 1114, 1662, 15605, 15609, 17250, 15610, 15658, 15613, 15614, 504, 15657, 15619, 2]
 // Exports: default
 
-// Module 17235 (UserProfileWidgetReorderActionSheet)
+// Module 17249 (UserProfileWidgetReorderActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import UserProfileCardTitleDefault from "UserProfileCardTitle" /* 7890 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8043 */;
-import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 8044 */;
-import WidgetUtils from "WidgetUtils" /* 11033 */;
-import _mod11102 from "module_11102" /* 11102 */;
-import useGameCoverLayoutDefault from "useGameCoverLayout" /* 15571 */;
-import UserProfileWidgetGameCoverDefault from "UserProfileWidgetGameCover" /* 15580 */;
-import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard" /* 15591 */;
-import getSortableReorderIndices from "getSortableReorderIndices" /* 15599 */;
-import useApplicationWidgetLayoutRendererPropsDefault from "useApplicationWidgetLayoutRendererProps" /* 15630 */;
-import UserProfileApplicationWidgetIconDefault from "UserProfileApplicationWidgetIcon" /* 15638 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8044 */;
+import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 8045 */;
+import WidgetUtils from "WidgetUtils" /* 11035 */;
+import _mod11104 from "module_11104" /* 11104 */;
+import useGameCoverLayoutDefault from "useGameCoverLayout" /* 15585 */;
+import UserProfileWidgetGameCoverDefault from "UserProfileWidgetGameCover" /* 15594 */;
+import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard" /* 15605 */;
+import getSortableReorderIndices from "getSortableReorderIndices" /* 15613 */;
+import useApplicationWidgetLayoutRendererPropsDefault from "useApplicationWidgetLayoutRendererProps" /* 15644 */;
+import UserProfileApplicationWidgetIconDefault from "UserProfileApplicationWidgetIcon" /* 15652 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
@@ -32,7 +32,7 @@ let metroImportAll;
 let metroImportDefault;
 let obj2;
 let tmp;
-const BoardWidgetUtils = tmp(15644);
+const BoardWidgetUtils = tmp(15658);
 function CompactGameWidgetContent(userId) {
   let columns;
   let coverWidth;
@@ -48,14 +48,14 @@ function CompactGameWidgetContent(userId) {
   }, items);
   if (0 === memo.length) {
     const obj2 = { widgetType: widget.type };
-    tmp7 = closure_7(widget(15609), obj2);
+    tmp7 = closure_7(widget(15623), obj2);
   } else {
     tmp7 = null;
     if (isMeasured) {
       let tmp2Result;
       if (widgetShowsGameDetails(widget.type)) {
         const obj3 = { userId, game: memo[0], coverWidth, compact: true, disableInteraction: true };
-        tmp2Result = tmp2(tmp3(15578), obj3);
+        tmp2Result = tmp2(tmp3(15592), obj3);
       } else {
         let obj = {
           games: memo.slice(0, columns),
@@ -67,7 +67,7 @@ function CompactGameWidgetContent(userId) {
                 },
           disableInteraction: true
         };
-        const tmp3Result = widget(15612);
+        const tmp3Result = widget(15626);
         tmp2Result = tmp2(tmp3Result, obj);
       }
       tmp7 = tmp2Result;
@@ -114,15 +114,15 @@ function CompactApplicationWidget(widget) {
     obj3 = { application: getOrFetchApplication };
     const tmp4Result = UserProfileCardTitleDefault;
     const tmp11 = closure_7(tmp4Result, obj2);
-    const tmp12 = surfaceConfigs[locale(undefined, 11101).ApplicationWidgetConfigSurface.WIDGET_TOP];
+    const tmp12 = surfaceConfigs[locale(undefined, 11103).ApplicationWidgetConfigSurface.WIDGET_TOP];
     let layout;
-    const renderTopLayout = locale(15617).renderTopLayout;
-    locale(15617);
+    const renderTopLayout = locale(15631).renderTopLayout;
+    locale(15631);
     if (tmp12 != null) {
       layout = tmp12.layout;
     }
     const obj4 = { layoutName: layout, header: tmp11, topConfig: tmp12, resolveFieldValue: tmpResult2.bindResolveFieldValue(resolutionContext), numberFormat: tmp6, compact: true, disableInteraction: true };
-    tmpResult2 = locale(11102);
+    tmpResult2 = locale(11104);
     let renderTopLayoutResult = renderTopLayout(obj4);
     if (renderTopLayoutResult == null) {
       renderTopLayoutResult = tmp11;
@@ -257,10 +257,10 @@ export default function UserProfileWidgetReorderActionSheet(returnFocusRef) {
   const items = [AuthenticationStore];
   const obj = widgets(504);
   const currentUserId = obj.useStateFromStores(items, () => id.getId());
-  const obj2 = widgets(15643);
+  const obj2 = widgets(15657);
   widgets = obj2.useBoardWidgets(currentUserId);
   const items1 = [widgets];
   const widgetKeys = react.useMemo(() => widgets.map((getUniqueKey) => getUniqueKey.getUniqueKey()), items1);
-  const obj3 = widgets(15605);
+  const obj3 = widgets(15619);
   return closure_7(obj3.useIsMobileWidgetManaDragAndDropEnabled("UserProfileWidgetReorderActionSheet") ? ManaDragAndDropWidgetReorderActionSheet : CustomDragAndDropWidgetReorderActionSheet, { currentUserId, widgets, widgetKeys, returnFocusRef });
 };

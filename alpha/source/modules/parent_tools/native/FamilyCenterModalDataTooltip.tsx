@@ -1,10 +1,10 @@
-// Module ID: 17551
-// Function ID: 17552
+// Module ID: 17565
+// Function ID: 17566
 // Name: FamilyCenterModalDataTooltip
-// Dependencies: [19, 17, 8517, 21, 6962, 13283, 6120, 15760, 6964, 8258, 6144, 13285, 5398, 575, 5926, 13281, 1114, 2935, 13282, 8580, 8583, 8215, 8217, 13001, 5940, 5974, 7051, 12839, 2]
+// Dependencies: [19, 17, 8518, 21, 6962, 13294, 6120, 15774, 6964, 8259, 6144, 13296, 5398, 575, 5926, 13292, 1114, 2935, 13293, 8581, 8584, 8216, 8218, 13012, 5940, 5974, 7051, 12850, 2]
 // Exports: default
 
-// Module 17551 (FamilyCenterModalDataTooltip)
+// Module 17565 (FamilyCenterModalDataTooltip)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -15,14 +15,14 @@ import FriendsIcon from "FriendsIcon" /* 6120 */;
 import ClockIcon from "ClockIcon" /* 6144 */;
 import ChatIcon from "ChatIcon" /* 6962 */;
 import ThreadIcon from "ThreadIcon" /* 6964 */;
-import CreditCardIcon from "CreditCardIcon" /* 8258 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8517 */;
-import useSubscriptionParentalConsentEnabledDefault from "useSubscriptionParentalConsentEnabled" /* 8580 */;
-import Modal2 from "Modal" /* 12839 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 13282 */;
-import PhoneIcon from "PhoneIcon" /* 13283 */;
-import GiftIcon from "GiftIcon" /* 13285 */;
-import ServerGridIcon from "ServerGridIcon" /* 15760 */;
+import CreditCardIcon from "CreditCardIcon" /* 8259 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8518 */;
+import useSubscriptionParentalConsentEnabledDefault from "useSubscriptionParentalConsentEnabled" /* 8581 */;
+import Modal2 from "Modal" /* 12850 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 13293 */;
+import PhoneIcon from "PhoneIcon" /* 13294 */;
+import GiftIcon from "GiftIcon" /* 13296 */;
+import ServerGridIcon from "ServerGridIcon" /* 15774 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

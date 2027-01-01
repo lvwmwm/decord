@@ -1,14 +1,14 @@
-// Module ID: 9209
-// Function ID: 9210
+// Module ID: 9210
+// Function ID: 9211
 // Name: showShareActionSheet
-// Dependencies: [17, 1363, 9208, 9210, 9213, 1245, 2]
+// Dependencies: [17, 1363, 9209, 9211, 9214, 1245, 2]
 // Exports: showShareActionSheet
 
-// Module 9209 (showShareActionSheet)
+// Module 9210 (showShareActionSheet)
 import react_native from "react-native" /* 17 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import react_nativeDefault from "react-native" /* 9208 */;
-import ShowShareActionSheetUtils from "ShowShareActionSheetUtils" /* 9210 */;
+import react_nativeDefault from "react-native" /* 9209 */;
+import ShowShareActionSheetUtils from "ShowShareActionSheetUtils" /* 9211 */;
 import PlatformUtils from "utils/PlatformUtils" /* 1363 */;
 import size from "module_2" /* 2 */;
 
@@ -44,7 +44,7 @@ export function showShareActionSheet(source, SECURE_FRAMES_STREAM_BOTTOM_SHEET) 
     const obj2 = require("ShowShareActionSheetUtils");
     mediaShareParams = obj2.getMediaShareParams(source.source);
   } else {
-    mediaShareParams = { mediaFallbackUrl: "AnalyticEvents", mediaStagingOptions: "Symbol" };
+    mediaShareParams = { mediaFallbackUrl: "fileFinishedImporting", mediaStagingOptions: "AnalyticEvents" };
   }
   ({ mediaFallbackUrl, mediaStagingOptions } = mediaShareParams);
   if (null == source.source) {

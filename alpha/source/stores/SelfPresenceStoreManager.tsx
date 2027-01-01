@@ -1,9 +1,9 @@
-// Module ID: 20918
-// Function ID: 20919
+// Module ID: 20924
+// Function ID: 20925
 // Name: SelfPresenceStoreManager
 // Dependencies: [7976, 7786, 572, 2]
 
-// Module 20918 (SelfPresenceStoreManager)
+// Module 20924 (SelfPresenceStoreManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7976 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;

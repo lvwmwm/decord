@@ -1,21 +1,21 @@
-// Module ID: 20956
-// Function ID: 20957
+// Module ID: 20962
+// Function ID: 20963
 // Name: GuildSettingsModal
-// Dependencies: [32, 19, 5262, 9447, 1071, 21, 18985, 9446, 1267, 1114, 7051, 20957, 20969, 20978, 20979, 20998, 21017, 21022, 21035, 21049, 21064, 21077, 21091, 21093, 20253, 20265, 21101, 21105, 21106, 21138, 21139, 21140, 20267, 18986, 21141, 21142, 21166, 21187, 2771, 21191, 21229, 21232, 21235, 13194, 13207, 13213, 21236, 21244, 21245, 21270, 21292, 21358, 21359, 21373, 21410, 21413, 21414, 21417, 21425, 21426, 1637, 6885, 504, 7535, 2]
+// Dependencies: [32, 19, 5262, 9449, 1071, 21, 18999, 9448, 1267, 1114, 7051, 20963, 20975, 20984, 20985, 21004, 21023, 21028, 21041, 21055, 21070, 21083, 21097, 21099, 20259, 20271, 21107, 21111, 21112, 21144, 21145, 21146, 20273, 19000, 21147, 21148, 21172, 21193, 2771, 21197, 21235, 21238, 21241, 13205, 13218, 13224, 21242, 21250, 21251, 21276, 21298, 21364, 21365, 21379, 21416, 21419, 21420, 21423, 21431, 21432, 1637, 6885, 504, 7535, 2]
 // Exports: default
 
-// Module 20956 (GuildSettingsModal)
+// Module 20962 (GuildSettingsModal)
 import Fragment from "Fragment" /* 21 */;
 import intl47 from "intl" /* 1114 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import _modDef2771 from "module_2771" /* 2771 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9446 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18985 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18999 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9447 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

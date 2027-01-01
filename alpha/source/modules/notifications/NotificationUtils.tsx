@@ -1,10 +1,10 @@
-// Module ID: 11647
-// Function ID: 11648
+// Module ID: 11658
+// Function ID: 11659
 // Name: notifications/NotificationUtils
 // Dependencies: [6266, 1071, 1081, 1114, 11, 1410, 5333, 504, 2]
 // Exports: filterOverrides, getMuteTimeOptions, useShouldUseNewNotificationSystem
 
-// Module 11647 (notifications/NotificationUtils)
+// Module 11658 (notifications/NotificationUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;

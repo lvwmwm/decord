@@ -1,16 +1,16 @@
-// Module ID: 13885
-// Function ID: 13886
+// Module ID: 13896
+// Function ID: 13897
 // Name: ChatInputActionButtonGiftOrThread
-// Dependencies: [19, 17, 11497, 21, 5398, 11496, 11491, 1114, 13878, 13886, 5917, 575, 5431, 2]
+// Dependencies: [19, 17, 11508, 21, 5398, 11507, 11502, 1114, 13889, 13897, 5917, 575, 5431, 2]
 
-// Module 13885 (ChatInputActionButtonGiftOrThread)
+// Module 13896 (ChatInputActionButtonGiftOrThread)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5917 */;
-import ChatInputActionButtonDefault from "ChatInputActionButton" /* 11491 */;
-import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 11496 */;
-import ChatInputConstants from "ChatInputConstants" /* 11497 */;
+import ChatInputActionButtonDefault from "ChatInputActionButton" /* 11502 */;
+import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 11507 */;
+import ChatInputConstants from "ChatInputConstants" /* 11508 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -33,7 +33,7 @@ function renderChatInputActionButtonGiftAndThread(arg0, styleButton, state, clea
       accessible,
       accessibilityLabel: intl.string(onPress(1114).t["4WNcpu"]),
       disabled: !canStartThreads,
-      IconComponent: onPress(13878).ThreadPlusIcon,
+      IconComponent: onPress(13889).ThreadPlusIcon,
       onPress(arg0) {
           return onPress(arg0, ChatInputActionType.THREAD);
         },
@@ -44,7 +44,7 @@ function renderChatInputActionButtonGiftAndThread(arg0, styleButton, state, clea
     tmpResult = tmp(tmp2Result, obj2);
   } else {
     const obj3 = { accessible, channel, onPress, style: styleButtonWrapper, styleButton };
-    tmpResult = tmp(tmp2(13886), obj3);
+    tmpResult = tmp(tmp2(13897), obj3);
   }
   return <tmp4 key={arg0} cleanup={arg3} state={arg2}>{tmpResult}</tmp4>;
 }

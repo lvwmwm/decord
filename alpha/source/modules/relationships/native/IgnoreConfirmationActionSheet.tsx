@@ -1,9 +1,9 @@
-// Module ID: 12413
-// Function ID: 12414
+// Module ID: 12424
+// Function ID: 12425
 // Name: IgnoreConfirmationActionSheet
-// Dependencies: [32, 19, 17, 5250, 1392, 8195, 12409, 1071, 21, 5398, 575, 12411, 1114, 6141, 7114, 7023, 1189, 1637, 7835, 7862, 504, 1259, 8051, 7819, 7162, 7151, 5926, 6022, 12412, 5835, 12410, 2128, 1267, 5940, 8194, 2198, 6114, 2]
+// Dependencies: [32, 19, 17, 5250, 1392, 8196, 12420, 1071, 21, 5398, 575, 12422, 1114, 6141, 7114, 7023, 1189, 1637, 7835, 7862, 504, 1259, 8052, 7819, 7162, 7151, 5926, 6022, 12423, 5835, 12421, 2128, 1267, 5940, 8195, 2198, 6114, 2]
 
-// Module 12413 (IgnoreConfirmationActionSheet)
+// Module 12424 (IgnoreConfirmationActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1114 */;
@@ -16,15 +16,15 @@ import AssetRegistryDefault from "AssetRegistry" /* 6141 */;
 import TableRow2 from "TableRow" /* 7023 */;
 import TableRowGroup2 from "TableRowGroup" /* 7114 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import UserActionCreators from "UserActionCreators" /* 8051 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8194 */;
-import RelationshipConstants from "RelationshipConstants" /* 8195 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 12411 */;
+import UserActionCreators from "UserActionCreators" /* 8052 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8195 */;
+import RelationshipConstants from "RelationshipConstants" /* 8196 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 12422 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import UserStore from "UserStore" /* 1392 */;
-import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 12409 */;
+import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 12420 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -260,14 +260,14 @@ const memoResult = react.memo(function IgnoreConfirmationActionSheet(userId) {
           obj.track(unpackModuleId.USER_REMEDIATION_ACTION, obj2);
           const openLazy = ActionSheetActionCreatorsDefault.openLazy;
           ActionSheetActionCreatorsDefault;
-          const tmp3 = asyncRequire(12410, dependencyMap.paths);
+          const tmp3 = asyncRequire(12421, dependencyMap.paths);
           const obj3 = { userId, channelId, onBlock: dependencyMap, onIgnore: _slicedToArray, onSuccess: react, impressionName: discord_common_AnalyticsUtils.ImpressionNames.BLOCK_USER_CONFIRMATION };
           openLazy(tmp3, React4, obj3, "replaceTopSheet");
         },
       arrow: true
     };
     TableRow = tmp7(7023).TableRow;
-    obj19 = { size: userId(1189).Icon.Sizes.MEDIUM, source: channelId(12412), color: tmp.destructiveIcon.color };
+    obj19 = { size: userId(1189).Icon.Sizes.MEDIUM, source: channelId(12423), color: tmp.destructiveIcon.color };
     Icon2 = tmp7(1189).Icon;
     intl4 = tmp7(1114).intl;
     obj20 = { variant: "body-xs/medium", color: "text-feedback-critical", children: intl5.string(userId(1114).t.NTnf1T) };

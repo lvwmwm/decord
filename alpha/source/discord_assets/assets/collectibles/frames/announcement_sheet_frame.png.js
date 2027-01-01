@@ -1,8 +1,8 @@
-// Module ID: 20379
-// Function ID: 20380
+// Module ID: 20385
+// Function ID: 20386
 // Dependencies: [2]
 
-// Module 20379
+// Module 20385
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/collectibles/frames/announcement_sheet_frame.png.js");

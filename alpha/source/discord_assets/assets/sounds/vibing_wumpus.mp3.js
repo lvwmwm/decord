@@ -1,8 +1,8 @@
-// Module ID: 11608
-// Function ID: 11609
+// Module ID: 11619
+// Function ID: 11620
 // Dependencies: [2]
 
-// Module 11608
+// Module 11619
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/sounds/vibing_wumpus.mp3.js");

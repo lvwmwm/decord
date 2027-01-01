@@ -1,9 +1,9 @@
-// Module ID: 9228
-// Function ID: 9229
+// Module ID: 9229
+// Function ID: 9230
 // Name: UserSearchManager
-// Dependencies: [5253, 1411, 5250, 5311, 5340, 1392, 1071, 5599, 1410, 1273, 7786, 9229, 1258, 1245, 12, 11, 2]
+// Dependencies: [5253, 1411, 5250, 5311, 5340, 1392, 1071, 5599, 1410, 1273, 7786, 9230, 1258, 1245, 12, 11, 2]
 
-// Module 9228 (UserSearchManager)
+// Module 9229 (UserSearchManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,7 +12,7 @@ import GlobalUtils from "GlobalUtils" /* 1258 */;
 import FlagUtilsAll from "FlagUtils" /* 1410 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
-import _mod9229 from "module_9229" /* 9229 */;
+import _mod9230 from "module_9230" /* 9230 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -454,7 +454,7 @@ class UserSearchManager extends AutomaticLifecycleManager {
     applyArgumentsResult._handleConnectionOpenSupplemental = function _handleConnectionOpenSupplemental(guilds) {
       guilds = guilds.guilds;
       const timerId = setTimeout(() => {
-        const f145423 = (activity_instances) => {
+        const f145526 = (activity_instances) => {
           let closure_0 = activity_instances;
           const items = [];
           activity_instances = activity_instances.activity_instances;
@@ -513,8 +513,8 @@ class UserSearchManager extends AutomaticLifecycleManager {
           return items;
         });
         const obj2 = _modDef12;
-        let items = [...obj2.flatMap(guilds, f145423)];
-        obj2.flatMap(guilds, f145423);
+        let items = [...obj2.flatMap(guilds, f145526)];
+        obj2.flatMap(guilds, f145526);
         require.updateUsers(items, "connection_open_supplemental");
       }, 3000);
     };
@@ -917,7 +917,7 @@ class UserSearchManager extends AutomaticLifecycleManager {
       _worker.terminate();
       self._worker = null;
     }
-    self._worker = _mod9229;
+    self._worker = _mod9230;
   }
   updateUsers(arr, action) {
     const _worker = this._worker;

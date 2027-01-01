@@ -1,14 +1,18 @@
 // Module ID: 16932
 // Function ID: 16933
-// Dependencies: [16911, 16910]
+// Dependencies: [16930]
 
 // Module 16932
-import _mod16910 from "module_16910" /* 16910 */;
-import _mod16911 from "module_16911" /* 16911 */;
+import _mod16930 from "module_16930" /* 16930 */;
 
-let tmp = Object.keys || (function keys(arg0) {
-  const tmp = _mod16911;
-  return tmp(arg0, _mod16910);
-});
 
-export default tmp;
+export default (arg0, arg1) => {
+  let tmp3;
+  const tmp = _mod16930(arg0);
+  if (tmp < 0) {
+    tmp3 = max(tmp + arg1, 0);
+  } else {
+    tmp3 = min(tmp, arg1);
+  }
+  return tmp3;
+};

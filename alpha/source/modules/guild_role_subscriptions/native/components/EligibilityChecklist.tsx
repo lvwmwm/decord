@@ -1,10 +1,10 @@
-// Module ID: 21305
-// Function ID: 21306
+// Module ID: 21311
+// Function ID: 21312
 // Name: EligibilityChecklist
-// Dependencies: [19, 17, 21, 5398, 7851, 575, 7146, 5926, 5940, 17941, 2]
+// Dependencies: [19, 17, 21, 5398, 7851, 575, 7146, 5926, 5940, 17955, 2]
 // Exports: default
 
-// Module 21305 (EligibilityChecklist)
+// Module 21311 (EligibilityChecklist)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
@@ -70,7 +70,7 @@ function EligibilityChecklistRow(item) {
     tmp13Result2 = tmp13(tmp4, obj17);
   } else {
     obj17.style = tmp.divider;
-    tmp13Result2 = tmp13(tmp12(17941), obj17);
+    tmp13Result2 = tmp13(tmp12(17955), obj17);
   }
   children[1] = tmp13Result2;
   return hasOwnProperty(tmp3, { children });

@@ -1,14 +1,14 @@
-// Module ID: 15305
-// Function ID: 15306
+// Module ID: 15319
+// Function ID: 15320
 // Name: HomeIcon
-// Dependencies: [19, 21, 575, 6121, 15306, 2]
+// Dependencies: [19, 21, 575, 6121, 15320, 2]
 // Exports: HomeIcon
 
-// Module 15305 (HomeIcon)
+// Module 15319 (HomeIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 15306 */;
+import AssetRegistry from "AssetRegistry" /* 15320 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

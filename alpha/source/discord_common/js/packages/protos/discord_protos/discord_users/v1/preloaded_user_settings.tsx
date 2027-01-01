@@ -1583,7 +1583,7 @@ const items4 = [
   { no: 3, name: "custom_notification_sound_config", kind: "message", T: T5 }
 ];
 let tmp14 = new "binaryReadMap12"("discord_protos.discord_users.v1.ChannelSettings", items4, tmp6, tmp5, "create", tmp4, "internalBinaryRead", "internalBinaryWrite", "binaryReadMap1", undefined, tmp, require, dependencyMap, InboxTab);
-let closure_30 = tmp14;
+const dehydratedItems = tmp14;
 const MessageType8 = _mod1199.MessageType;
 class CustomNotificationSoundConfig$Type extends MessageType8 {
   constructor() {
@@ -1672,7 +1672,7 @@ const items5 = [];
 const obj30 = { no: 1, name: "notification_sound_pack_id", kind: "message", T: T6 };
 items5[0] = obj30;
 let tmp15 = new "binaryReadMap12"("discord_protos.discord_users.v1.CustomNotificationSoundConfig", items5, tmp6, tmp5, "create", tmp4, "internalBinaryRead", "internalBinaryWrite", "binaryReadMap1", undefined, tmp, require, dependencyMap, InboxTab);
-let closure_31 = tmp15;
+const results = tmp15;
 const MessageType9 = _mod1199.MessageType;
 class RecurringDismissibleContentState$Type extends MessageType9 {
   constructor() {
@@ -1772,6 +1772,7 @@ class RecurringDismissibleContentState$Type extends MessageType9 {
 const prototype9 = RecurringDismissibleContentState$Type.prototype;
 const items6 = [{ no: 1, name: "last_dismissed_version", kind: "scalar", T: 13 }, { no: 2, name: "last_dismissed_at_ms", kind: "scalar", T: 4 }, { no: 3, name: "last_dismissed_object_id", kind: "scalar", T: 4 }, { no: 4, name: "num_times_dismissed", kind: "scalar", T: 13 }];
 let tmp16 = new "binaryReadMap12"("discord_protos.discord_users.v1.RecurringDismissibleContentState", items6, tmp6, tmp5, "create", tmp4, "internalBinaryRead", "internalBinaryWrite", "binaryReadMap1", undefined, tmp, require, dependencyMap, InboxTab);
+const lastOpened = tmp16;
 const MessageType10 = _mod1199.MessageType;
 class UserContentSettings$Type extends MessageType10 {
   constructor() {
@@ -2002,7 +2003,7 @@ items7[6] = obj31;
 items7[7] = { no: 8, name: "last_gift_intent_dismissed_at_ms", kind: "scalar", T: 6 };
 items7[8] = { no: 9, name: "contextual_referral_upsell_dismissals_version", kind: "scalar", T: 6 };
 let tmp17 = new "binaryReadMap12"("discord_protos.discord_users.v1.UserContentSettings", items7, tmp6, tmp5, "create", tmp4, "internalBinaryRead", "internalBinaryWrite", "binaryReadMap1", undefined, tmp, require, dependencyMap, InboxTab);
-let internalBinaryWrite3 = tmp17;
+const maxQueryLength = tmp17;
 const MessageType11 = _mod1199.MessageType;
 class VideoFilterAsset$Type extends MessageType11 {
   constructor() {
@@ -2169,7 +2170,7 @@ class VideoFilterBackgroundBlur$Type extends MessageType12 {
 const prototype12 = VideoFilterBackgroundBlur$Type.prototype;
 const items9 = [{ no: 1, name: "use_blur", kind: "scalar", T: 8 }];
 let tmp19 = new "binaryReadMap12"("discord_protos.discord_users.v1.VideoFilterBackgroundBlur", items9, tmp6, tmp5, "create", tmp4, "internalBinaryRead", "internalBinaryWrite", "binaryReadMap1", undefined, tmp, require, dependencyMap, InboxTab);
-const keyExtractor = tmp19;
+const authStore6 = tmp19;
 const MessageType13 = _mod1199.MessageType;
 class VoiceAndVideoSettings$Type extends MessageType13 {
   constructor() {
@@ -2195,7 +2196,7 @@ class VoiceAndVideoSettings$Type extends MessageType13 {
     return tmp2;
   }
   create(partialSettings) {
-    const obj = { videoBackgroundFilterDesktop: { oneofKind: "DARK" } };
+    const obj = { videoBackgroundFilterDesktop: { oneofKind: "diversity" } };
     const _Object = Object;
     const obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, obj2);
@@ -2323,7 +2324,7 @@ items10[8] = {
 };
 items10[9] = { no: 11, name: "soundmoji_volume", kind: "message", T: T18 };
 let tmp20 = new "binaryReadMap12"("discord_protos.discord_users.v1.VoiceAndVideoSettings", items10, tmp6, tmp5, "create", tmp4, "internalBinaryRead", "internalBinaryWrite", "binaryReadMap1", undefined, tmp, require, dependencyMap, InboxTab);
-let internalBinaryWrite6 = tmp20;
+const recentHistory = tmp20;
 const MessageType14 = _mod1199.MessageType;
 class ExplicitContentSettings$Type extends MessageType14 {
   constructor() {
@@ -7533,7 +7534,7 @@ const items37 = [];
 const obj52 = { no: 1, name: "current_tab", kind: "enum", T: T56 };
 items37[0] = obj52;
 const tmp51 = new "binaryReadMap12"("discord_protos.discord_users.v1.ForLaterSettings", items37, tmp6, tmp5, "create", tmp4, "internalBinaryRead", "internalBinaryWrite", "binaryReadMap1", undefined, tmp, require, dependencyMap, InboxTab);
-internalBinaryWrite3 = tmp51;
+let internalBinaryWrite3 = tmp51;
 const MessageType45 = _mod1199.MessageType;
 class ICYMISettings$Type extends MessageType45 {
   constructor() {
@@ -8555,7 +8556,7 @@ class AppVersionSettings$Type extends MessageType54 {
 const prototype54 = AppVersionSettings$Type.prototype;
 const items47 = [{ no: 1, name: "is_using_outdated_mobile_version", kind: "scalar", T: 8 }];
 const tmp61 = new "binaryReadMap12"("discord_protos.discord_users.v1.AppVersionSettings", items47, tmp6, tmp5, "create", tmp4, "internalBinaryRead", "internalBinaryWrite", "binaryReadMap1", undefined, tmp, require, dependencyMap, InboxTab);
-internalBinaryWrite6 = tmp61;
+let internalBinaryWrite6 = tmp61;
 const MessageType55 = _mod1199.MessageType;
 class ConjureSettings$Type extends MessageType55 {
   constructor() {

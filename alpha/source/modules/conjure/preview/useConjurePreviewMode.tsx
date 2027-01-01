@@ -1,15 +1,15 @@
-// Module ID: 19616
-// Function ID: 19617
+// Module ID: 19629
+// Function ID: 19630
 // Name: useConjurePreviewMode
-// Dependencies: [32, 19, 502, 504, 19617, 11099, 7836, 12367, 8010, 8011, 8009, 5581, 8039, 2]
+// Dependencies: [32, 19, 502, 504, 19630, 11101, 7836, 12378, 8011, 8012, 8010, 5581, 8040, 2]
 // Exports: useConjurePreviewMode
 
-// Module 19616 (useConjurePreviewMode)
+// Module 19629 (useConjurePreviewMode)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 8009 */;
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 8010 */;
-import conjurePreviewTargets from "conjurePreviewTargets" /* 8011 */;
-import leaveFrame from "leaveFrame" /* 8039 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 8010 */;
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 8011 */;
+import conjurePreviewTargets from "conjurePreviewTargets" /* 8012 */;
+import leaveFrame from "leaveFrame" /* 8040 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -39,7 +39,7 @@ export function useConjurePreviewMode(applicationId) {
   let tmp22;
   let tmp23;
   let view;
-  const f121805 = () => ({ appId: applicationId, order, settled: previewSurfaceOrderReady });
+  const f121924 = () => ({ appId: applicationId, order, settled: previewSurfaceOrderReady });
   applicationId = applicationId.applicationId;
   ({ previewApplicationId, declaredActivity, previewSupportedSurfaces } = applicationId);
   let flag = applicationId.mainCardOnly;
@@ -121,8 +121,8 @@ export function useConjurePreviewMode(applicationId) {
   first3 = tmp2Result6[0];
   [tmp19, tmp20] = tmp2(obj.useState(applicationId), 2);
   tmp2(obj.useState(applicationId), 2);
-  [tmp22, tmp23] = tmp2(obj.useState(f121805), 2);
-  tmp2(obj.useState(f121805), 2);
+  [tmp22, tmp23] = tmp2(obj.useState(f121924), 2);
+  tmp2(obj.useState(f121924), 2);
   if (tmp19 !== applicationId) {
     tmp20(applicationId);
     const obj2 = { appId: applicationId, order, settled: previewSurfaceOrderReady };

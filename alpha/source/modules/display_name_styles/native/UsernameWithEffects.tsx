@@ -1,10 +1,10 @@
-// Module ID: 10668
-// Function ID: 10669
+// Module ID: 10670
+// Function ID: 10671
 // Name: UsernameWithEffects
-// Dependencies: [19, 17, 1401, 21, 1402, 1403, 5398, 575, 1363, 10669, 6713, 6714, 9566, 5917, 10670, 1400, 5926, 5533, 10673, 1258, 2]
+// Dependencies: [19, 17, 1401, 21, 1402, 1403, 5398, 575, 1363, 10671, 6713, 6714, 9568, 5917, 10672, 1400, 5926, 5533, 10675, 1258, 2]
 // Exports: calculateStrokeWidth
 
-// Module 10668 (UsernameWithEffects)
+// Module 10670 (UsernameWithEffects)
 import nativeDefault from "native" /* 575 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
 import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1401 */;
@@ -125,7 +125,7 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
   let STATIC = userName.effectDisplayType;
   ({ userId, guildId } = userName);
   if (STATIC === undefined) {
-    STATIC = userName(10669).EffectDisplayType.STATIC;
+    STATIC = userName(10671).EffectDisplayType.STATIC;
   }
   ({ defaultColor, containerStyle, ignoreDisabledStylesSetting, pendingDisplayNameStyles } = userName);
   if (ignoreDisabledStylesSetting === undefined) {
@@ -136,7 +136,7 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
   const tmp7 = num2(6713)({ userId, guildId, pendingDisplayNameStyles, ignoreDisabledStylesSetting });
   obj = userName(6714);
   const displayNameStylesEnabled = obj.useDisplayNameStylesEnabled({ location: "UsernameWithEffects" });
-  const obj2 = userName(9566);
+  const obj2 = userName(9568);
   const displayNameStylesFont = obj2.useDisplayNameStylesFont({ displayNameStyles: tmp7, ignoreDisabledStylesSetting });
   let tmp11;
   if (null != displayNameStylesFont) {
@@ -160,7 +160,7 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
   const token = tmp8Result.useToken(tmp5(575).colors.BACKGROUND_BASE_LOW);
   const tmp8Result6 = userName(5917);
   const token1 = tmp8Result6.useToken(tmp5(575).colors.WHITE);
-  const tmp8Result7 = userName(10670);
+  const tmp8Result7 = userName(10672);
   const displayNameStylesAccessibleColors = tmp8Result7.useDisplayNameStylesAccessibleColors({ displayNameStyles: tmp7, backgroundColor: token });
   let first;
   if (displayNameStylesAccessibleColors.length > 0) {
@@ -235,7 +235,7 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
   const tmp27Result = tmp27(str, num2);
   if (displayNameStylesEnabled) {
     if (null != tmp7) {
-      if (STATIC !== userName(10669).EffectDisplayType.PLAIN) {
+      if (STATIC !== userName(10671).EffectDisplayType.PLAIN) {
         if (null != colorVariants) {
           let layoutImpact;
           const items1 = [merged.style, tmp12];
@@ -244,7 +244,7 @@ const memoResult = react.memo(function UsernameWithEffects(userName) {
             layoutImpact = tmp27Result.layoutImpact;
           }
           if (effectId === userName(1403).DisplayNameEffect.GUMMY) {
-            const tmp5Result = num2(10673);
+            const tmp5Result = num2(10675);
             const tmp8Result10 = userName(5533);
             let str3 = tmp8Result10.getNodeText(userName);
             const tmp65 = closure_9;

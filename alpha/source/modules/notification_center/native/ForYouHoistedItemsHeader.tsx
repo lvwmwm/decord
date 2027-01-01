@@ -1,10 +1,10 @@
-// Module ID: 19446
-// Function ID: 19447
+// Module ID: 19460
+// Function ID: 19461
 // Name: ForYouHoistedItemsHeader
 // Dependencies: [19, 17, 21, 5398, 575, 2]
 // Exports: ForYouHoistedItemsHeader
 
-// Module 19446 (ForYouHoistedItemsHeader)
+// Module 19460 (ForYouHoistedItemsHeader)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

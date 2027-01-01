@@ -1,9 +1,9 @@
-// Module ID: 19221
-// Function ID: 19222
+// Module ID: 19235
+// Function ID: 19236
 // Name: GuildsBarConjurePinnedApp
-// Dependencies: [19, 5302, 5552, 21, 5398, 575, 5917, 19201, 11324, 11046, 504, 19204, 11042, 5835, 19222, 1114, 6122, 1419, 11326, 2]
+// Dependencies: [19, 5302, 5552, 21, 5398, 575, 5917, 19215, 11326, 11048, 504, 19218, 11044, 5835, 19236, 1114, 6122, 1419, 11328, 2]
 
-// Module 19221 (GuildsBarConjurePinnedApp)
+// Module 19235 (GuildsBarConjurePinnedApp)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;

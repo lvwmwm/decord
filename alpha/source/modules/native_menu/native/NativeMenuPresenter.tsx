@@ -1,12 +1,12 @@
-// Module ID: 20349
-// Function ID: 20350
+// Module ID: 20355
+// Function ID: 20356
 // Name: NativeMenuPresenter
-// Dependencies: [11610, 504, 2]
+// Dependencies: [11621, 504, 2]
 // Exports: default
 
-// Module 20349 (NativeMenuPresenter)
+// Module 20355 (NativeMenuPresenter)
 import get_initialized from "get initialized" /* 504 */;
-import NativeMenuStore from "NativeMenuStore" /* 11610 */;
+import NativeMenuStore from "NativeMenuStore" /* 11621 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/native_menu/native/NativeMenuPresenter.tsx");

@@ -1,13 +1,13 @@
-// Module ID: 9026
-// Function ID: 9027
+// Module ID: 9027
+// Function ID: 9028
 // Name: ProfileEffectLayer
-// Dependencies: [19, 17, 21, 6122, 9023, 2]
+// Dependencies: [19, 17, 21, 6122, 9024, 2]
 
-// Module 9026 (ProfileEffectLayer)
+// Module 9027 (ProfileEffectLayer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import ProfileEffectUtils from "ProfileEffectUtils" /* 9023 */;
+import ProfileEffectUtils from "ProfileEffectUtils" /* 9024 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 

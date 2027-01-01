@@ -1,10 +1,10 @@
-// Module ID: 11322
-// Function ID: 11323
+// Module ID: 11324
+// Function ID: 11325
 // Name: conjureLinkedAppData
 // Dependencies: [4499, 1114, 2]
 // Exports: linkedAppCallerSides, linkedAppDataSummary, linkedAppHeaderAria, linkedAppPurpose, linkedAppSettings, linkedAppTargetSides
 
-// Module 11322 (conjureLinkedAppData)
+// Module 11324 (conjureLinkedAppData)
 import intl6 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import size from "module_2" /* 2 */;

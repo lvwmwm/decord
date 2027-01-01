@@ -1,11 +1,11 @@
-// Module ID: 15832
-// Function ID: 15833
+// Module ID: 15846
+// Function ID: 15847
 // Name: shouldIncludeGenericTrialOffers
-// Dependencies: [8802, 2]
+// Dependencies: [8803, 2]
 // Exports: shouldIncludeGenericTrialOffers
 
-// Module 15832 (shouldIncludeGenericTrialOffers)
-import GenericUserOffersAndroidExperiment from "GenericUserOffersAndroidExperiment" /* 8802 */;
+// Module 15846 (shouldIncludeGenericTrialOffers)
+import GenericUserOffersAndroidExperiment from "GenericUserOffersAndroidExperiment" /* 8803 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/shouldIncludeGenericTrialOffers.android.tsx");

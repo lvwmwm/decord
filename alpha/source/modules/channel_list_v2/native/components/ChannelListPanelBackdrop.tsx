@@ -1,15 +1,15 @@
-// Module ID: 18893
-// Function ID: 18894
+// Module ID: 18907
+// Function ID: 18908
 // Name: ChannelListPanelBackdrop
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 18865, 1637, 12332, 18894, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 18879, 1637, 12343, 18908, 2]
 // Exports: default
 
-// Module 18893 (ChannelListPanelBackdrop)
+// Module 18907 (ChannelListPanelBackdrop)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import QuestHooks from "QuestHooks" /* 12332 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18865 */;
+import QuestHooks from "QuestHooks" /* 12343 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18879 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

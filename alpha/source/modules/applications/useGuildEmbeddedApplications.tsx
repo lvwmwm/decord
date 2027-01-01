@@ -1,10 +1,10 @@
-// Module ID: 9410
-// Function ID: 9411
+// Module ID: 9412
+// Function ID: 9413
 // Name: useGuildEmbeddedApplications
 // Dependencies: [5, 19, 2174, 1071, 504, 1088, 1258, 7836, 2]
 // Exports: useGuildEmbeddedApplications
 
-// Module 9410 (useGuildEmbeddedApplications)
+// Module 9412 (useGuildEmbeddedApplications)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7836 */;

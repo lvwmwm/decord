@@ -1,109 +1,112 @@
 // Module ID: 16942
 // Function ID: 16943
-// Dependencies: []
+// Dependencies: [16906, 16881, 16943, 16897, 16944, 16926, 16904, 16937]
 
 // Module 16942
-let hasOwnProperty;
+import _mod16881 from "module_16881" /* 16881 */;
+import _mod16897 from "module_16897" /* 16897 */;
+import _mod16906 from "module_16906" /* 16906 */;
+import _mod16926 from "module_16926" /* 16926 */;
+import _mod16937 from "module_16937" /* 16937 */;
+import _mod16943 from "module_16943" /* 16943 */;
+import _mod16944 from "module_16944" /* 16944 */;
 
-function wrapperForImpl(arg0) {
-  let tmp = null;
-  if (arg0) {
-    tmp = arg0[_window];
+const require = globalThis.__r;
+
+let fn4;
+let fn5;
+let fn6;
+if (!_mod16943) {
+  let fn;
+  let fn2;
+  let fn3;
+  if (!_mod16897.state) {
+    let tmp = _mod16944("state");
+    let closure_6 = tmp;
+    _mod16926[tmp] = true;
+    fn = function t(facade, arg1) {
+      const tmp3 = closure_6;
+      if (require("module_16904")(facade, closure_6)) {
+        const self = this;
+        const self2 = this;
+        const typeError = new tmp(16881).TypeError("Object already initialized");
+        throw typeError;
+      } else {
+        arg1.facade = facade;
+        _mod16937(facade, tmp3, arg1);
+        return arg1;
+      }
+    };
+    fn4 = fn;
+    fn2 = function n(arg0) {
+      return require("module_16904")(arg0, closure_6) ? arg0[closure_6] : {};
+    };
+    fn5 = fn2;
+    fn3 = function u(arg0) {
+      return require("module_16904")(arg0, closure_6);
+    };
+    fn6 = fn3;
   }
-  return tmp;
+  let obj = {
+    set: fn,
+    get: fn2,
+    has: fn3,
+    enforce(toString) {
+        let tmp2;
+        if (fn6(toString)) {
+          tmp2 = fn5(toString);
+        } else {
+          tmp2 = fn4(toString, {});
+        }
+        return tmp2;
+      },
+    getterFor(arg0) {
+        let closure_0 = arg0;
+        return (arg0) => {
+          if (_mod16906(arg0)) {
+            const tmp4 = fn5(arg0);
+            if (tmp4.type === closure_0) {
+              return tmp4;
+            }
+          }
+          const typeError = new _mod16881.TypeError("Incompatible receiver, " + closure_0 + " required");
+          throw typeError;
+        };
+      }
+  };
+  module.exports = obj;
 }
-function implForWrapper(arg0) {
-  let tmp = null;
-  if (arg0) {
-    tmp = arg0[SymbolResult1];
-  }
-  return tmp;
+let state = _mod16897.state;
+if (!state) {
+  const _module = _mod16897;
+  let self = this;
+  let self2 = this;
+  const weakMap = new _mod16881.WeakMap();
+  let tmp4 = weakMap;
+  _module.state = weakMap;
+  state = weakMap;
 }
-function isObject(obj) {
-  let tmp = typeof obj === "object";
-  if (typeof obj === "object") {
-    tmp = null !== obj;
-  }
-  if (!tmp) {
-    tmp = typeof obj === "function";
-  }
-  return tmp;
-}
-function hasOwn(arg0, arg1) {
-  hasOwnProperty = Object.prototype.hasOwnProperty;
-  return hasOwnProperty.call(arg0, arg1);
-}
-function getSameObject(self, searchParams, fn) {
-  if (!self[closure_2]) {
-    const _Object = Object;
-    self[closure_2] = Object.create(null);
-  }
-  if (!(searchParams in self[closure_2])) {
-    self[closure_2][searchParams] = fn();
-  }
-  return self[closure_2][searchParams];
-}
-function tryWrapperForImpl(searchParams) {
-  let tmp = null;
-  if (searchParams) {
-    tmp = searchParams[_window];
-  }
-  if (!tmp) {
-    tmp = searchParams;
-  }
-  return tmp;
-}
-function tryImplForWrapper(arg0) {
-  let tmp = null;
-  if (arg0) {
-    tmp = arg0[SymbolResult1];
-  }
-  if (!tmp) {
-    tmp = arg0;
-  }
-  return tmp;
-}
-function isArrayBuffer(arg0) {
-  try {
-    get.call(arg0);
-    return true;
-  } catch (err) {
-    return false;
-  }
-}
-function isArrayIndexPropName(str) {
-  if (typeof str !== "string") {
-    return false;
+({ get: state.get, has: state.has, set: state.set } = state);
+fn4 = function t(facade, arg1) {
+  const obj = state;
+  if (state.has(facade)) {
+    const self = this;
+    const self2 = this;
+    const typeError = new _mod16881.TypeError("Object already initialized");
+    throw typeError;
   } else {
-    const _Math = Math;
-    const diff = Math.pow(2, 32) - 1;
-    let tmp = tmp2 !== diff;
-    if (str >>> 0 !== diff) {
-      const _HermesInternal = HermesInternal;
-      tmp = str === "" + tmp2;
-    }
-    return tmp;
+    arg1.facade = facade;
+    const result = obj.set(facade, arg1);
+    return arg1;
   }
-}
-const SymbolResult = Symbol("wrapper");
-const _window = SymbolResult;
-const SymbolResult1 = Symbol("impl");
-let closure_2 = Symbol("SameObject caches");
-const items = [];
-const forResult = Symbol.for("[webidl2js]  constructor registry");
-const SymbolResult2 = Symbol("internal");
-const prototypeOf = Object.getPrototypeOf(Object.getPrototypeOf(items[Symbol.iterator]()));
-const get = Object.getOwnPropertyDescriptor(ArrayBuffer.prototype, "byteLength").get;
-const SymbolResult3 = Symbol("supports property index");
-const SymbolResult4 = Symbol("supported property indices");
-const SymbolResult5 = Symbol("supports property name");
-const SymbolResult6 = Symbol("supported property names");
-const SymbolResult7 = Symbol("indexed property get");
-const SymbolResult8 = Symbol("indexed property set new");
-const SymbolResult9 = Symbol("indexed property set existing");
-const SymbolResult10 = Symbol("named property get");
-const SymbolResult11 = Symbol("named property set new");
-const SymbolResult12 = Symbol("named property set existing");
-({ isObject, hasOwn, wrapperSymbol: SymbolResult, implSymbol: SymbolResult1, getSameObject, ctorRegistrySymbol: forResult, wrapperForImpl, implForWrapper, tryWrapperForImpl, tryImplForWrapper, iterInternalSymbol: SymbolResult2, IteratorPrototype: prototypeOf, isArrayBuffer, isArrayIndexPropName, supportsPropertyIndex: SymbolResult3, supportedPropertyIndices: SymbolResult4, supportsPropertyName: SymbolResult5, supportedPropertyNames: SymbolResult6, indexedGet: SymbolResult7, indexedSetNew: SymbolResult8, indexedSetExisting: SymbolResult9, namedGet: SymbolResult10, namedSetNew: SymbolResult11, namedSetExisting: SymbolResult12, namedDelete: Symbol("named property delete") });
-
-export default { isObject, hasOwn, wrapperSymbol: SymbolResult, implSymbol: SymbolResult1, getSameObject, ctorRegistrySymbol: forResult, wrapperForImpl, implForWrapper, tryWrapperForImpl, tryImplForWrapper, iterInternalSymbol: SymbolResult2, IteratorPrototype: prototypeOf, isArrayBuffer, isArrayIndexPropName, supportsPropertyIndex: SymbolResult3, supportedPropertyIndices: SymbolResult4, supportsPropertyName: SymbolResult5, supportedPropertyNames: SymbolResult6, indexedGet: SymbolResult7, indexedSetNew: SymbolResult8, indexedSetExisting: SymbolResult9, namedGet: SymbolResult10, namedSetNew: SymbolResult11, namedSetExisting: SymbolResult12, namedDelete: Symbol("named property delete") };
+};
+fn5 = function n(arg0) {
+  const tmp = state.get(arg0) || {};
+  return tmp;
+};
+fn6 = function u(arg0) {
+  return state.has(arg0);
+};
+fn3 = fn6;
+fn2 = fn5;
+fn = fn4;

@@ -1,14 +1,14 @@
-// Module ID: 13060
-// Function ID: 13061
+// Module ID: 13071
+// Function ID: 13072
 // Name: conjurePublishReview
-// Dependencies: [5552, 5553, 4499, 1114, 11059, 2]
+// Dependencies: [5552, 5553, 4499, 1114, 11061, 2]
 // Exports: conjureAddedSurfaces, conjureIncludesBesideViews, conjureNeedsAutoCoverReview, conjurePlacesViewsAsFirstPublish, conjurePublishIncludes, conjurePublishReviewReason, conjureReviewComponents
 
-// Module 13060 (conjurePublishReview)
+// Module 13071 (conjurePublishReview)
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11059 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11061 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -95,7 +95,7 @@ export function conjurePublishReviewReason(project, stateFromStores, stateFromSt
     tmp = null;
     if (true !== stateFromStores.safetyHold) {
       let str2 = "first_publish";
-      const obj = _Set1(11059);
+      const obj = _Set1(11061);
       if (obj.isConjureLive(stateFromStores.publishState)) {
         let supported_surfaces = project.supported_surfaces;
         const _Set = Set;

@@ -1,9 +1,9 @@
-// Module ID: 11848
-// Function ID: 11849
+// Module ID: 11859
+// Function ID: 11860
 // Name: StickerPickerStore
 // Dependencies: [560, 1266, 2]
 
-// Module 11848 (StickerPickerStore)
+// Module 11859 (StickerPickerStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

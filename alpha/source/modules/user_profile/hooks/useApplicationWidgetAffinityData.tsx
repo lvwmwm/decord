@@ -1,14 +1,14 @@
-// Module ID: 16517
-// Function ID: 16518
+// Module ID: 16531
+// Function ID: 16532
 // Name: useApplicationWidgetAffinityData
-// Dependencies: [19, 7990, 16518, 504, 8045, 7841, 7842, 16519, 2]
+// Dependencies: [19, 7991, 16532, 504, 8046, 7841, 7842, 16533, 2]
 // Exports: default
 
-// Module 16517 (useApplicationWidgetAffinityData)
-import LibraryApplicationStatisticsActionCreators from "LibraryApplicationStatisticsActionCreators" /* 16519 */;
+// Module 16531 (useApplicationWidgetAffinityData)
+import LibraryApplicationStatisticsActionCreators from "LibraryApplicationStatisticsActionCreators" /* 16533 */;
 import react_mod from "react" /* 19 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7990 */;
-import LibraryApplicationStatisticsStore from "LibraryApplicationStatisticsStore" /* 16518 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7991 */;
+import LibraryApplicationStatisticsStore from "LibraryApplicationStatisticsStore" /* 16532 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

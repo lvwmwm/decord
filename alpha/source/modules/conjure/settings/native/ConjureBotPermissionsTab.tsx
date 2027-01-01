@@ -1,10 +1,10 @@
-// Module ID: 11331
-// Function ID: 11332
+// Module ID: 11333
+// Function ID: 11334
 // Name: ConjureBotPermissionsTab
 // Dependencies: [19, 17, 21, 5398, 575, 5926, 1114, 4499, 7114, 7880, 2]
 // Exports: default
 
-// Module 11331 (ConjureBotPermissionsTab)
+// Module 11333 (ConjureBotPermissionsTab)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;

@@ -1,10 +1,10 @@
-// Module ID: 16534
-// Function ID: 16535
+// Module ID: 16548
+// Function ID: 16549
 // Name: UserProfileRecentActivityCard
-// Dependencies: [19, 17, 21, 16421, 8884, 16426, 5398, 575, 9003, 5431, 8390, 5405, 6122, 1419, 2162, 5926, 8887, 16410, 7835, 7862, 16433, 16434, 9599, 9608, 7032, 1114, 2]
+// Dependencies: [19, 17, 21, 16435, 8885, 16440, 5398, 575, 9004, 5431, 8391, 5405, 6122, 1419, 2162, 5926, 8888, 16424, 7835, 7862, 16447, 16448, 9601, 9610, 7032, 1114, 2]
 // Exports: default
 
-// Module 16534 (UserProfileRecentActivityCard)
+// Module 16548 (UserProfileRecentActivityCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
@@ -14,14 +14,14 @@ import native from "native" /* 5431 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import utils from "utils" /* 8884 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 9003 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9608 */;
-import ContentInventoryActivityImageUtils from "ContentInventoryActivityImageUtils" /* 16410 */;
-import BadgesAll from "Badges" /* 16421 */;
-import TrendingType from "TrendingType" /* 16426 */;
-import useTrackUserProfileActivityActionDefault from "useTrackUserProfileActivityAction" /* 16433 */;
-import useTrackUserProfileActivityViewDefault from "useTrackUserProfileActivityView" /* 16434 */;
+import utils from "utils" /* 8885 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 9004 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
+import ContentInventoryActivityImageUtils from "ContentInventoryActivityImageUtils" /* 16424 */;
+import BadgesAll from "Badges" /* 16435 */;
+import TrendingType from "TrendingType" /* 16440 */;
+import useTrackUserProfileActivityActionDefault from "useTrackUserProfileActivityAction" /* 16447 */;
+import useTrackUserProfileActivityViewDefault from "useTrackUserProfileActivityView" /* 16448 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -35,7 +35,7 @@ let obj9;
 let rect;
 let size;
 let tmp4;
-const useOpenGameProfileModalDefault = tmp4(9599);
+const useOpenGameProfileModalDefault = tmp4(9601);
 function GamingEntryBadges(entry) {
   let mapped;
   let obj4;
@@ -45,7 +45,7 @@ function GamingEntryBadges(entry) {
   const found = items.filter((predicate) => predicate.predicate(entry));
   let obj = { location: "user-profile", style: tmp.badges, children: mapped };
   const BadgesContainer = BadgesAll.BadgesContainer;
-  let obj2 = entry(9003);
+  let obj2 = entry(9004);
   if (obj2.isTopGameEntry(entry)) {
     const obj3 = { style: tmp.badgeCell, children: closure_6(BadgesAll.TopGameBadge, obj4) };
     obj4 = { entry };
@@ -150,7 +150,7 @@ let closure_11 = react.memo(function EntryImage(poster) {
     items = [, ];
     ({ imageContainer: arr2[0], imageAspectRatio: arr2[1] } = tmp);
     obj3 = { size: "custom", style: tmp.largeImage, color: isThemeDarkResult ? colors.WHITE : colors.BLACK };
-    UnknownGameIcon = tmp2(8390).UnknownGameIcon;
+    UnknownGameIcon = tmp2(8391).UnknownGameIcon;
     const tmp2Result = shared;
     isThemeDarkResult = tmp2Result.isThemeDark(theme);
     colors = nativeDefault.colors;
@@ -292,7 +292,7 @@ export default function UserProfileRecentActivityCard(style) {
           media_type = media.media_type;
         }
         let title1;
-        const PODCAST = tmp(8887).ContentInventoryListenedMediaType.PODCAST;
+        const PODCAST = tmp(8888).ContentInventoryListenedMediaType.PODCAST;
         if (media != null) {
           title1 = media.title;
         }
@@ -319,7 +319,7 @@ export default function UserProfileRecentActivityCard(style) {
           obj8 = { title: entry.extra.activity_name };
           const obj7 = { title: entry.extra.activity_name };
         } else {
-          obj8 = { title: "DARK" };
+          obj8 = { title: "diversity" };
         }
       }
     }

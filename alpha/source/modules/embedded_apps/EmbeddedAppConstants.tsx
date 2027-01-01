@@ -1,9 +1,9 @@
-// Module ID: 8070
-// Function ID: 8071
+// Module ID: 8071
+// Function ID: 8072
 // Name: EmbeddedAppConstants
 // Dependencies: [2]
 
-// Module 8070 (EmbeddedAppConstants)
+// Module 8071 (EmbeddedAppConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/embedded_apps/EmbeddedAppConstants.tsx");

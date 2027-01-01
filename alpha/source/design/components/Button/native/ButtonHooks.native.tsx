@@ -250,7 +250,7 @@ export function useProfileThemedButtonStyles(arg0) {
     let items5;
     if (null == primaryColor) {
       return null;
-    } else if ("primary" === secondary) {
+    } else if ("primary" === variant) {
       const WHITE = nativeDefault.unsafe_rawColors.WHITE;
       const obj4 = { base: WHITE, contrastRatio: native.WCAGContrastRatios.HighContrastText };
       const getContrastingColor = native.getContrastingColor;
@@ -262,7 +262,7 @@ export function useProfileThemedButtonStyles(arg0) {
       items = [contrastingColor, darkenColorResult];
       items1 = [contrastingColor, darkenColorResult];
       return obj7;
-    } else if ("secondary" === secondary) {
+    } else if ("secondary" === variant) {
       let setColorOpacity2Result;
       let setColorOpacity3Result;
       const obj5 = shared;
@@ -289,7 +289,7 @@ export function useProfileThemedButtonStyles(arg0) {
       items2[1] = setColorOpacity3Result;
       items3 = [c4, c4];
       return obj8;
-    } else if ("tertiary" === secondary) {
+    } else if ("tertiary" === variant) {
       let setColorOpacityResult;
       let darkenColorResult1;
       const obj = shared;
@@ -340,7 +340,7 @@ export function useButtonTextColorStyles(primary) {
     let items5;
     if (null == primaryColor) {
       return null;
-    } else if ("primary" === secondary) {
+    } else if ("primary" === variant) {
       const WHITE = nativeDefault.unsafe_rawColors.WHITE;
       const obj4 = { base: WHITE, contrastRatio: native.WCAGContrastRatios.HighContrastText };
       const getContrastingColor = native.getContrastingColor;
@@ -352,7 +352,7 @@ export function useButtonTextColorStyles(primary) {
       items = [contrastingColor, darkenColorResult];
       items1 = [contrastingColor, darkenColorResult];
       return obj7;
-    } else if ("secondary" === secondary) {
+    } else if ("secondary" === variant) {
       let setColorOpacity2Result;
       let setColorOpacity3Result;
       const obj5 = shared;
@@ -379,7 +379,7 @@ export function useButtonTextColorStyles(primary) {
       items2[1] = setColorOpacity3Result;
       items3 = [c4, c4];
       return obj8;
-    } else if ("tertiary" === secondary) {
+    } else if ("tertiary" === variant) {
       let setColorOpacityResult;
       let darkenColorResult1;
       const obj = shared;
@@ -440,7 +440,7 @@ export function useIconTintStyles(variant, sharedValue) {
     let items5;
     if (null == primaryColor) {
       return null;
-    } else if ("primary" === secondary) {
+    } else if ("primary" === variant) {
       const WHITE = nativeDefault.unsafe_rawColors.WHITE;
       const obj4 = { base: WHITE, contrastRatio: native.WCAGContrastRatios.HighContrastText };
       const getContrastingColor = native.getContrastingColor;
@@ -452,7 +452,7 @@ export function useIconTintStyles(variant, sharedValue) {
       items = [contrastingColor, darkenColorResult];
       items1 = [contrastingColor, darkenColorResult];
       return obj7;
-    } else if ("secondary" === secondary) {
+    } else if ("secondary" === variant) {
       let setColorOpacity2Result;
       let setColorOpacity3Result;
       const obj5 = shared;
@@ -479,7 +479,7 @@ export function useIconTintStyles(variant, sharedValue) {
       items2[1] = setColorOpacity3Result;
       items3 = [c4, c4];
       return obj8;
-    } else if ("tertiary" === secondary) {
+    } else if ("tertiary" === variant) {
       let setColorOpacityResult;
       let darkenColorResult1;
       const obj = shared;
@@ -551,7 +551,7 @@ export function useGradientPillStyles(variant) {
   const obj = { borderColor: styleProperties(variant).borderInactive };
   return obj;
 }
-export function useButtonPillStyles(secondary, pressed) {
+export function useButtonPillStyles(variant, pressed) {
   let borderInactive;
   let borderPressed;
   let theme;
@@ -564,13 +564,13 @@ export function useButtonPillStyles(secondary, pressed) {
   let tmp16;
   let tmp17;
   let tmp9;
-  _require = secondary;
+  _require = variant;
   const tmp = _require;
   let obj = require("native");
   const themeContext = obj.useThemeContext();
   const primaryColor = themeContext.primaryColor;
   theme = themeContext.theme;
-  let items = [theme, primaryColor, secondary];
+  let items = [theme, primaryColor, variant];
   const memo = react.useMemo(() => {
     let items;
     let items1;
@@ -578,7 +578,7 @@ export function useButtonPillStyles(secondary, pressed) {
     let items5;
     if (null == primaryColor) {
       return null;
-    } else if ("primary" === secondary) {
+    } else if ("primary" === variant) {
       const WHITE = nativeDefault.unsafe_rawColors.WHITE;
       const obj4 = { base: WHITE, contrastRatio: native.WCAGContrastRatios.HighContrastText };
       const getContrastingColor = native.getContrastingColor;
@@ -590,7 +590,7 @@ export function useButtonPillStyles(secondary, pressed) {
       items = [contrastingColor, darkenColorResult];
       items1 = [contrastingColor, darkenColorResult];
       return obj7;
-    } else if ("secondary" === secondary) {
+    } else if ("secondary" === variant) {
       let setColorOpacity2Result;
       let setColorOpacity3Result;
       const obj5 = shared;
@@ -617,7 +617,7 @@ export function useButtonPillStyles(secondary, pressed) {
       items2[1] = setColorOpacity3Result;
       items3 = [c4, c4];
       return obj8;
-    } else if ("tertiary" === secondary) {
+    } else if ("tertiary" === variant) {
       let setColorOpacityResult;
       let darkenColorResult1;
       const obj = shared;
@@ -648,7 +648,7 @@ export function useButtonPillStyles(secondary, pressed) {
     }
   }, items);
   let backgroundColor;
-  const tmp5 = styleProperties(secondary);
+  const tmp5 = styleProperties(variant);
   if (memo != null) {
     backgroundColor = memo.backgroundColor;
   }

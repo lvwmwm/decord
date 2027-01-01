@@ -1,11 +1,11 @@
-// Module ID: 11062
-// Function ID: 11063
+// Module ID: 11064
+// Function ID: 11065
 // Name: conjurePublishApproval
-// Dependencies: [11061, 2]
+// Dependencies: [11063, 2]
 // Exports: publishApprovalKind, validPublishApproval
 
-// Module 11062 (conjurePublishApproval)
-import conjurePublishBlockedReason from "conjurePublishBlockedReason" /* 11061 */;
+// Module 11064 (conjurePublishApproval)
+import conjurePublishBlockedReason from "conjurePublishBlockedReason" /* 11063 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

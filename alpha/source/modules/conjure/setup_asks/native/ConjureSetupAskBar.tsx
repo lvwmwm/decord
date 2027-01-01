@@ -1,13 +1,13 @@
-// Module ID: 19915
-// Function ID: 19916
+// Module ID: 19923
+// Function ID: 19924
 // Name: ConjureSetupAskBar
-// Dependencies: [19, 17, 21, 5398, 575, 19793, 11186, 5926, 1114, 4499, 5940, 8273, 7107, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 19802, 11188, 5926, 1114, 4499, 5940, 8274, 7107, 2]
 // Exports: default
 
-// Module 19915 (ConjureSetupAskBar)
+// Module 19923 (ConjureSetupAskBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19793 */;
+import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19802 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -44,7 +44,7 @@ export default function ConjureSetupAskBar(projectId) {
   const obj = { style: tmp.bar, children: items2 };
   const obj2 = { style: tmp.label, children: items1 };
   const obj3 = { variant: "body-sm/semibold", color: "text-default", children: intl.string(ask(4499).DLw3tf) };
-  const tmp3 = ask(11186);
+  const tmp3 = ask(11188);
   const Text = projectId(5926).Text;
   intl = projectId(1114).intl;
   items1 = [closure_5(Text, obj3), ];
@@ -59,7 +59,7 @@ export default function ConjureSetupAskBar(projectId) {
   intl3 = projectId(1114).intl;
   items2[1] = closure_5(Button, obj6);
   const obj7 = { variant: "tertiary", size: "sm", icon: closure_5(projectId(7107).XSmallIcon, { size: "sm" }), onPress: onDismiss, accessibilityLabel: intl4.string(ask(4499)["920tul"]) };
-  const IconButton = projectId(8273).IconButton;
+  const IconButton = projectId(8274).IconButton;
   intl4 = projectId(1114).intl;
   items2[2] = closure_5(IconButton, obj7);
   return closure_6(tmp3, obj);

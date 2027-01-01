@@ -1,16 +1,16 @@
-// Module ID: 20939
-// Function ID: 20940
+// Module ID: 20945
+// Function ID: 20946
 // Name: FavoriteManager
-// Dependencies: [5, 502, 5597, 19040, 1071, 11000, 5602, 7786, 2]
+// Dependencies: [5, 502, 5597, 19054, 1071, 11002, 5602, 7786, 2]
 
-// Module 20939 (FavoriteManager)
+// Module 20945 (FavoriteManager)
 import Constants from "Constants" /* 1071 */;
 import FavoritesUtils from "FavoritesUtils" /* 5602 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 11000 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 11002 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import FavoriteStore from "FavoriteStore" /* 5597 */;
-import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 19040 */;
+import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 19054 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 

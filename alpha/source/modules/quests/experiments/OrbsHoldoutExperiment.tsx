@@ -1,9 +1,9 @@
-// Module ID: 17671
-// Function ID: 17672
+// Module ID: 17685
+// Function ID: 17686
 // Name: OrbsHoldoutExperiment
 // Dependencies: [1456, 2]
 
-// Module 17671 (OrbsHoldoutExperiment)
+// Module 17685 (OrbsHoldoutExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

@@ -1,16 +1,16 @@
-// Module ID: 10110
-// Function ID: 10111
+// Module ID: 10112
+// Function ID: 10113
 // Name: launchFrame
-// Dependencies: [32, 5, 5579, 5580, 5582, 8016, 8027, 10111, 572, 5588, 5581, 8028, 8017, 10113, 10118, 8039, 2]
+// Dependencies: [32, 5, 5579, 5580, 5582, 8017, 8028, 10113, 572, 5588, 5581, 8029, 8018, 10115, 10120, 8040, 2]
 // Exports: attachFrameHostWindow, attachFrameIframe, detachFrameHostWindow, detachFrameIframe, getPendingExplicitRefresh, launchFrame, refreshProxyTicket, resetFrameLayoutModes, setFrameRunsInBackground, setFrameUserMuted, updateFramePanelMode
 
-// Module 10110 (launchFrame)
+// Module 10112 (launchFrame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
 import getChannelIdForEmbeddedSurface from "getChannelIdForEmbeddedSurface" /* 5588 */;
-import createProxyTicket2 from "createProxyTicket" /* 8028 */;
-import leaveFrame from "leaveFrame" /* 8039 */;
-import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 10111 */;
+import createProxyTicket2 from "createProxyTicket" /* 8029 */;
+import leaveFrame from "leaveFrame" /* 8040 */;
+import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 10113 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import FramesStore from "FramesStore" /* 5579 */;
@@ -352,7 +352,7 @@ function promoteFrame(frameId) {
     const tmp4 = require;
     if (null != mainFrame1) {
       if (mainFrame1.intent === metroRequire.MAIN) {
-        const tmp4Result = tmp4(8039);
+        const tmp4Result = tmp4(8040);
         tmp4Result.leaveFrame(mainFrame1.id);
       } else {
         demoteMainFrame(mainFrame1.id);

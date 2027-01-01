@@ -1,10 +1,10 @@
-// Module ID: 19988
-// Function ID: 19989
+// Module ID: 19994
+// Function ID: 19995
 // Name: useFrameLifecycle
-// Dependencies: [32, 5, 19, 5580, 10108, 19989, 19990, 7836, 2160, 5584, 2]
+// Dependencies: [32, 5, 19, 5580, 10110, 19995, 19996, 7836, 2160, 5584, 2]
 // Exports: default
 
-// Module 19988 (useFrameLifecycle)
+// Module 19994 (useFrameLifecycle)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;

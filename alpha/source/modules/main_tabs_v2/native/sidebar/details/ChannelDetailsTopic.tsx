@@ -1,9 +1,9 @@
-// Module ID: 20138
-// Function ID: 20139
+// Module ID: 20144
+// Function ID: 20145
 // Name: ChannelDetailsTopic
-// Dependencies: [32, 19, 17, 1392, 10882, 1071, 21, 5398, 1383, 20139, 1662, 5937, 6890, 7019, 7032, 5926, 1114, 5953, 504, 5599, 6014, 2]
+// Dependencies: [32, 19, 17, 1392, 10884, 1071, 21, 5398, 1383, 20145, 1662, 5937, 6890, 7019, 7032, 5926, 1114, 5953, 504, 5599, 6014, 2]
 
-// Module 20138 (ChannelDetailsTopic)
+// Module 20144 (ChannelDetailsTopic)
 import Constants from "Constants" /* 1071 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
 import ChannelUtils from "ChannelUtils" /* 6014 */;
@@ -13,7 +13,7 @@ import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1392 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10882 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10884 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -345,7 +345,7 @@ let obj = { hidden: { flex: 1, flexGrow: 1, position: "absolute", opacity: 0 }, 
 createStyles = createStyles.createStyles;
 let obj2 = null;
 if (!PlatformUtils.isAndroid()) {
-  obj2 = { lineHeight: "DARK" };
+  obj2 = { lineHeight: "diversity" };
 }
 obj3 = { paddingVertical: 5 };
 let merged = Object.assign(obj2);

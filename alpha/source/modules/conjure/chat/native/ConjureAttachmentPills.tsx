@@ -1,17 +1,17 @@
-// Module ID: 19779
-// Function ID: 19780
+// Module ID: 19788
+// Function ID: 19789
 // Name: ConjureAttachmentPills
-// Dependencies: [32, 19, 17, 21, 5398, 575, 11212, 1114, 4499, 6122, 11169, 11213, 19780, 19782, 7025, 5926, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 11214, 1114, 4499, 6122, 11171, 11215, 19789, 19791, 7025, 5926, 2]
 // Exports: default
 
-// Module 19779 (ConjureAttachmentPills)
+// Module 19788 (ConjureAttachmentPills)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 11169 */;
-import useConjureAttachmentImage from "useConjureAttachmentImage" /* 11212 */;
-import openConjureNativeImages from "openConjureNativeImages" /* 11213 */;
-import ConjureNativeVideoAttachmentDefault from "ConjureNativeVideoAttachment" /* 19780 */;
-import ConjureNativeAudioAttachmentDefault from "ConjureNativeAudioAttachment" /* 19782 */;
+import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 11171 */;
+import useConjureAttachmentImage from "useConjureAttachmentImage" /* 11214 */;
+import openConjureNativeImages from "openConjureNativeImages" /* 11215 */;
+import ConjureNativeVideoAttachmentDefault from "ConjureNativeVideoAttachment" /* 19789 */;
+import ConjureNativeAudioAttachmentDefault from "ConjureNativeAudioAttachment" /* 19791 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

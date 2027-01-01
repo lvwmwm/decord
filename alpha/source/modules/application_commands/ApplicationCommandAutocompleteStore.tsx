@@ -1,21 +1,22 @@
-// Module ID: 8476
-// Function ID: 8477
+// Module ID: 8477
+// Function ID: 8478
 // Name: ApplicationCommandAutocompleteStore
-// Dependencies: [8477, 1071, 1383, 2126, 5786, 504, 572, 2]
+// Dependencies: [8478, 1071, 1383, 2126, 5786, 504, 572, 2]
 
-// Module 8476 (ApplicationCommandAutocompleteStore)
+// Module 8477 (ApplicationCommandAutocompleteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import Server from "Server" /* 2126 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8477 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8478 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 
-let map3, set;
+let set;
 
 function getOrCreateChannelState(id) {
+  let map3;
   let map4;
   let map5;
   if (!map1.has(id)) {

@@ -1,17 +1,17 @@
-// Module ID: 8492
-// Function ID: 8493
+// Module ID: 8493
+// Function ID: 8494
 // Name: ReportModals
-// Dependencies: [5, 5254, 5341, 1411, 8493, 1071, 8494, 8495, 8498, 5271, 5786, 2]
+// Dependencies: [5, 5254, 5341, 1411, 8494, 1071, 8495, 8496, 8499, 5271, 5786, 2]
 // Exports: showReportModalForApp, showReportModalForFirstDM, showReportModalForGuild, showReportModalForGuildDirectoryEntry, showReportModalForGuildScheduledEvent, showReportModalForInappropriateConversationSafetyAlert, showReportModalForMessage, showReportModalForStageChannel, showReportModalForUser, showReportModalForVoiceCall, showReportModalForWidget, showReportToModMessageModal, showStaffTestReportModalForGuild, showStaffTestReportModalForMessage, showStaffTestReportModalForUser, showUnauthenticatedReportModalForGuild, showUnauthenticatedReportModalForMessage, showUnauthenticatedReportModalForTida, showUnauthenticatedReportModalForUser, submitHamReportForFirstDM, submitReportForInappropriateConversationSafetyAlert
 
-// Module 8492 (ReportModals)
+// Module 8493 (ReportModals)
 import Constants from "Constants" /* 1071 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
-import VoiceCallReportStore2 from "VoiceCallReportStore" /* 8493 */;
-import MenuTypes from "MenuTypes" /* 8494 */;
-import showReportModal2 from "showReportModal" /* 8495 */;
-import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8498 */;
+import VoiceCallReportStore2 from "VoiceCallReportStore" /* 8494 */;
+import MenuTypes from "MenuTypes" /* 8495 */;
+import showReportModal2 from "showReportModal" /* 8496 */;
+import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8499 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import StageInstanceStore from "StageInstanceStore" /* 5254 */;
 import MessageRecord from "MessageRecord" /* 5341 */;
@@ -393,7 +393,7 @@ export function showUnauthenticatedReportModalForMessage(emailToken, onClose) {
   const IAR_MODAL_OPEN = AnalyticEvents.IAR_MODAL_OPEN;
   obj = { report_type: MESSAGE, location: "DARK" };
   AppAnalyticsUtilsDefault;
-  const merged = Object.assign({ message_id: "AnalyticEvents", channel_id: "Symbol" });
+  const merged = Object.assign({ message_id: "fileFinishedImporting", channel_id: "AnalyticEvents" });
   trackWithMetadata(IAR_MODAL_OPEN, obj);
   const obj2 = showReportModal2;
   const obj3 = { name: MenuTypes.UnauthenticatedReportNames.MESSAGE, record: tmp };

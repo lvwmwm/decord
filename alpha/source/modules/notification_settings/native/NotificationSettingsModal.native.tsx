@@ -1,10 +1,10 @@
-// Module ID: 21427
-// Function ID: 21428
+// Module ID: 21433
+// Function ID: 21434
 // Name: NotificationSettingsModal
-// Dependencies: [109, 19, 17, 5253, 5250, 7779, 5767, 5262, 20945, 5340, 6266, 1392, 1071, 6267, 1081, 21, 5398, 575, 5431, 5786, 5835, 11642, 2128, 7787, 7782, 11641, 7112, 1114, 7115, 7114, 7880, 5926, 1189, 6114, 2198, 7023, 11646, 7035, 14421, 5333, 6921, 6023, 8420, 5925, 11647, 1509, 504, 7780, 7576, 7051, 21428, 11640, 7535, 2]
+// Dependencies: [109, 19, 17, 5253, 5250, 7779, 5767, 5262, 20951, 5340, 6266, 1392, 1071, 6267, 1081, 21, 5398, 575, 5431, 5786, 5835, 11653, 2128, 7787, 7782, 11652, 7112, 1114, 7115, 7114, 7880, 5926, 1189, 6114, 2198, 7023, 11657, 7035, 14434, 5333, 6921, 6023, 8421, 5925, 11658, 1509, 504, 7780, 7576, 7051, 21434, 11651, 7535, 2]
 // Exports: default
 
-// Module 21427 (NotificationSettingsModal)
+// Module 21433 (NotificationSettingsModal)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -29,11 +29,11 @@ import getFlattedChannelListDefault from "getFlattedChannelList" /* 7780 */;
 import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7782 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7787 */;
 import TableSwitchRow6 from "TableSwitchRow" /* 7880 */;
-import _mod8420 from "module_8420" /* 8420 */;
-import notificationSettingsFlagUtils from "notificationSettingsFlagUtils" /* 11641 */;
-import MutedUntilTextDefault from "MutedUntilText" /* 11646 */;
-import notifications_NotificationUtils from "notifications/NotificationUtils" /* 11647 */;
-import PlusMediumIcon from "PlusMediumIcon" /* 14421 */;
+import _mod8421 from "module_8421" /* 8421 */;
+import notificationSettingsFlagUtils from "notificationSettingsFlagUtils" /* 11652 */;
+import MutedUntilTextDefault from "MutedUntilText" /* 11657 */;
+import notifications_NotificationUtils from "notifications/NotificationUtils" /* 11658 */;
+import PlusMediumIcon from "PlusMediumIcon" /* 14434 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
@@ -41,7 +41,7 @@ import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildCategoryStore from "GuildCategoryStore" /* 7779 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5767 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 20945 */;
+import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 20951 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -92,7 +92,7 @@ function ConnectedNotificationSettings(guildId) {
     const tmp = closure_1_8(type) || type === constants.GUILD_CATEGORY;
     return tmp;
   }), items1);
-  const obj3 = guildId(11647);
+  const obj3 = guildId(11658);
   shouldUseNewNotificationSystem = obj3.useShouldUseNewNotificationSystem("NotificationSettingsModalNative");
   const items2 = [UserGuildSettingsStore];
   const items3 = [shouldUseNewNotificationSystem, memo, tmp3.channelOverrides];
@@ -144,7 +144,7 @@ let obj = { highlightsLearnMore: obj2, formStack: obj3 };
 obj2 = { fontSize: 12, color: nativeDefault.unsafe_rawColors.BLUE_345, marginTop: 4 };
 const createLegacyClassComponentStyles = createStyles.createLegacyClassComponentStyles;
 obj3 = { paddingHorizontal: nativeDefault.modules.mobile.TABLE_ROW_PADDING };
-let closure_33 = createLegacyClassComponentStyles(obj);
+const maxQueryLength = createLegacyClassComponentStyles(obj);
 const PureComponent = react.PureComponent;
 class NotificationSettings extends PureComponent {
   constructor() {
@@ -165,7 +165,7 @@ class NotificationSettings extends PureComponent {
         const _HermesInternal = HermesInternal;
         ActionSheetActionCreatorsDefault;
         const obj = { guildId };
-        const tmp8 = asyncRequire(11642, dependencyMap.paths);
+        const tmp8 = asyncRequire(11653, dependencyMap.paths);
         openLazy(tmp8, "muteSettings" + guildId, obj);
       }
     };
@@ -255,7 +255,7 @@ class NotificationSettings extends PureComponent {
     const TableRadioRow = TableRadioRow5.TableRadioRow;
     intl2 = intl8.intl;
     stringResult = null;
-    const tmp5 = closure_30;
+    const tmp5 = dehydratedItems;
     if (null != guildMemberCount) {
       stringResult = null;
       if (guildMemberCount >= authStore5) {
@@ -458,7 +458,7 @@ class NotificationSettings extends PureComponent {
     let tmp11Result = null;
     const tmp11 = mostRecentSelectedTextChannelIds;
     if (muted) {
-      const obj5 = { muteConfig, type: tmp7(11646).MuteSettingType.SERVER };
+      const obj5 = { muteConfig, type: tmp7(11657).MuteSettingType.SERVER };
       const tmp14 = MutedUntilTextDefault;
       tmp11Result = tmp11(tmp14, obj5, "muted-until");
     }
@@ -570,7 +570,7 @@ class NotificationSettings extends PureComponent {
       const features = guild.features;
       hasItem = features.has(constants5.HUB);
     }
-    const Form = _mod8420.Form;
+    const Form = _mod8421.Form;
     const obj = { contentContainerStyle: { paddingTop: 16 }, children: null };
     if (hasItem) {
       const obj2 = { spacing: nativeDefault.space.PX_24, style: tmp.formStack, children: self.renderMuteSection() };
@@ -581,7 +581,7 @@ class NotificationSettings extends PureComponent {
       const obj3 = { spacing: nativeDefault.space.PX_24, style: tmp.formStack, children: items };
       const Stack = tmp5(5925).Stack;
       items = [self.renderMuteSection(), self.renderServerSettings(), self.renderNotificationOptions(), self.renderChannels()];
-      obj.children = closure_30(Stack, obj3);
+      obj.children = dehydratedItems(Stack, obj3);
       tmp4Result = tmp4(Form, obj);
     }
     return tmp4Result;

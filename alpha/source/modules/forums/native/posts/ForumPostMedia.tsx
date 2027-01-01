@@ -1,10 +1,10 @@
-// Module ID: 13144
-// Function ID: 13145
+// Module ID: 13155
+// Function ID: 13156
 // Name: ForumPostMedia
-// Dependencies: [32, 19, 17, 1194, 1193, 21, 5398, 575, 6122, 5912, 13145, 8851, 13146, 1383, 8849, 7032, 8207, 6063, 13147, 5405, 5226, 11680, 1499, 1502, 2]
+// Dependencies: [32, 19, 17, 1194, 1193, 21, 5398, 575, 6122, 5912, 13156, 8852, 13157, 1383, 8850, 7032, 8208, 6063, 13158, 5405, 5226, 11691, 1499, 1502, 2]
 // Exports: ForumPostGridMedia, ForumPostMediaThumbnail, useSharedMediaProps
 
-// Module 13144 (ForumPostMedia)
+// Module 13155 (ForumPostMedia)
 import nativeDefault from "native" /* 575 */;
 import FormConstants from "FormConstants" /* 1193 */;
 import MediaAnimationUtils from "MediaAnimationUtils" /* 1499 */;
@@ -12,8 +12,8 @@ import utils_ImageUtils from "utils/ImageUtils" /* 1502 */;
 import shared from "shared" /* 5405 */;
 import VisualEffectViewDefault from "VisualEffectView" /* 5912 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import SpoilerIconDefault from "SpoilerIcon" /* 13145 */;
-import MessageAttachmentUtils from "MessageAttachmentUtils" /* 13147 */;
+import SpoilerIconDefault from "SpoilerIcon" /* 13156 */;
+import MessageAttachmentUtils from "MessageAttachmentUtils" /* 13158 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -109,7 +109,7 @@ function ForumPostMedia(obscureReason) {
   const shouldAgeVerifyForReason = obj.useShouldAgeVerifyForReason(obscureReason.obscureReason);
   if (obscureReason.isMediaPost) {
     let obj2 = {};
-    const tmp19 = ref(13146);
+    const tmp19 = ref(13157);
     const merged = Object.assign(obscureReason);
     tmp6Result = closure_9(tmp19, obj2);
     tmp12 = closure_9;
@@ -128,7 +128,7 @@ function ForumPostMedia(obscureReason) {
     }
   }
   if (null != obscureReason.obscureReason) {
-    const AGE_VERIFICATION_OBSCURABLE_REASONS = tmp3(8849).AGE_VERIFICATION_OBSCURABLE_REASONS;
+    const AGE_VERIFICATION_OBSCURABLE_REASONS = tmp3(8850).AGE_VERIFICATION_OBSCURABLE_REASONS;
     if (AGE_VERIFICATION_OBSCURABLE_REASONS.has(obscureReason.obscureReason)) {
       if (shouldAgeVerifyForReason) {
         const obj5 = { style: items, ref, children: tmp12(require("Pressables").PressableOpacity, obj6) };

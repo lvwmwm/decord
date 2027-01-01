@@ -1,15 +1,15 @@
-// Module ID: 16514
-// Function ID: 16515
+// Module ID: 16528
+// Function ID: 16529
 // Name: AddWidgetButtonConfig
-// Dependencies: [2174, 8044, 8042, 16515, 1114, 2737, 2]
+// Dependencies: [2174, 8045, 8043, 16529, 1114, 2737, 2]
 // Exports: getAddWidgetAriaLabel, getAddWidgetPlaceholder, getAddWidgetTitle
 
-// Module 16514 (AddWidgetButtonConfig)
+// Module 16528 (AddWidgetButtonConfig)
 import intl2 from "intl" /* 1114 */;
 import _modDef2737 from "module_2737" /* 2737 */;
-import WidgetType from "WidgetType" /* 8042 */;
-import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 8044 */;
-import SampleGameWidgetData from "SampleGameWidgetData" /* 16515 */;
+import WidgetType from "WidgetType" /* 8043 */;
+import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 8045 */;
+import SampleGameWidgetData from "SampleGameWidgetData" /* 16529 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import size from "module_2" /* 2 */;
 

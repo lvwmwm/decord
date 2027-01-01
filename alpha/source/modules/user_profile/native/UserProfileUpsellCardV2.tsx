@@ -1,10 +1,10 @@
-// Module ID: 17266
-// Function ID: 17267
+// Module ID: 17280
+// Function ID: 17281
 // Name: UserProfileUpsellCardV2
-// Dependencies: [19, 17, 6208, 21, 5398, 575, 5953, 1091, 5926, 5940, 8916, 2]
+// Dependencies: [19, 17, 6208, 21, 5398, 575, 5953, 1091, 5926, 5940, 8917, 2]
 // Exports: default
 
-// Module 17266 (UserProfileUpsellCardV2)
+// Module 17280 (UserProfileUpsellCardV2)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -86,7 +86,7 @@ export default function UserProfileUpsellCardV2(textAlign) {
   const obj3 = { icon: hasOwnProperty(NitroWheelIcon, obj4), text: buttonText, onPress: onButtonPress, variant: buttonVariant, loading: flag2, disabled: flag, grow: true };
   const Button = tmp6(5940).Button;
   obj4 = { color: nativeDefault.colors.WHITE, size: "xs" };
-  NitroWheelIcon = tmp6(8916).NitroWheelIcon;
+  NitroWheelIcon = tmp6(8917).NitroWheelIcon;
   if (!flag) {
     flag = flag2;
   }

@@ -1,15 +1,15 @@
-// Module ID: 8969
-// Function ID: 8970
+// Module ID: 8970
+// Function ID: 8971
 // Name: CollectiblesTargetedOfferPromotionUtils
-// Dependencies: [8931, 8932, 7929, 8534, 8533, 2]
+// Dependencies: [8932, 8933, 7929, 8535, 8534, 2]
 // Exports: getTargetedOfferPromotionFlavorModalGradient, getTargetedOfferPromotionFlavorStyleOTPCheckout, getTargetedOfferPromotionForCollectiblesProduct, hasFiatExclusiveTargetedOfferPromotion, isCollectiblesTargetedOfferPromotion
 
-// Module 8969 (CollectiblesTargetedOfferPromotionUtils)
+// Module 8970 (CollectiblesTargetedOfferPromotionUtils)
 import StorefrontTypes from "StorefrontTypes" /* 7929 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8533 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8534 */;
-import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8931 */;
-import StorefrontCollectiblesTypes from "StorefrontCollectiblesTypes" /* 8932 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8534 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8535 */;
+import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8932 */;
+import StorefrontCollectiblesTypes from "StorefrontCollectiblesTypes" /* 8933 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = StorefrontPromotionRecord.doesStorefrontPromotionCoverSku;

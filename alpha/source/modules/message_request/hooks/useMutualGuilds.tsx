@@ -1,13 +1,13 @@
-// Module ID: 20297
-// Function ID: 20298
+// Module ID: 20303
+// Function ID: 20304
 // Name: useMutualGuilds
-// Dependencies: [19, 8041, 1392, 504, 8995, 2]
+// Dependencies: [19, 8042, 1392, 504, 8996, 2]
 // Exports: useMutualGuildsForMessageRequests
 
-// Module 20297 (useMutualGuilds)
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
+// Module 20303 (useMutualGuilds)
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8996 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 8041 */;
+import UserProfileStore from "UserProfileStore" /* 8042 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 

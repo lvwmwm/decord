@@ -1382,7 +1382,7 @@ const items4 = [
   { no: 6, name: "exposure_mode", kind: "enum", T: T8 }
 ];
 let tmp13 = new "AWAITING_MANUAL_APPROVAL"("discord_protos.discord_experimentation.v1.Bucket", items4, tmp6, tmp5, "create", tmp4, "internalBinaryRead", "internalBinaryWrite", tmp3, undefined, tmp, require, dependencyMap, Experiment_NumberLineSettings_Mode, obj2);
-const results = tmp13;
+const seenTutorial = tmp13;
 const MessageType7 = _mod1199.MessageType;
 class Bucket_AllocationAssignmentMode$Type extends MessageType7 {
   constructor() {

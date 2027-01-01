@@ -1,13 +1,13 @@
-// Module ID: 11537
-// Function ID: 11538
+// Module ID: 11548
+// Function ID: 11549
 // Name: ConjureStatusLabels
-// Dependencies: [4499, 1114, 8055, 2]
+// Dependencies: [4499, 1114, 8056, 2]
 // Exports: connectionLabel, isPublishLineSwitch, isRecallingLine, recallingLine, retrySecondsLeft, retrySpokenLine, runesUsedLabels, thinkingLine
 
-// Module 11537 (ConjureStatusLabels)
+// Module 11548 (ConjureStatusLabels)
 import intl9 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureUsageTypes from "ConjureUsageTypes" /* 8055 */;
+import ConjureUsageTypes from "ConjureUsageTypes" /* 8056 */;
 import size from "module_2" /* 2 */;
 
 function thinkingLabel(retry) {
@@ -83,13 +83,13 @@ function thinkingLabel(retry) {
   }
   return xnCAaP;
 }
-function thinkingLabelText(rOmyii, retry, arg2) {
+function thinkingLabelText(thinkingLabelResult, retry, arg2) {
   let nowResult = arg2;
   if (arg2 === undefined) {
     const _performance = performance;
     nowResult = performance.now();
   }
-  if (rOmyii === _modDef4499.rOmyii) {
+  if (thinkingLabelResult === _modDef4499.rOmyii) {
     let formatToPlainStringResult;
     let num;
     if (retry != null) {
@@ -112,7 +112,7 @@ function thinkingLabelText(rOmyii, retry, arg2) {
     if (num3 > 0) {
       const intl3 = intl9.intl;
       const obj2 = { attempt: num, seconds: num3 };
-      formatToPlainStringResult = intl3.formatToPlainString(rOmyii, obj2);
+      formatToPlainStringResult = intl3.formatToPlainString(thinkingLabelResult, obj2);
     } else {
       const intl2 = intl9.intl;
       const obj = { attempt: num };
@@ -121,7 +121,7 @@ function thinkingLabelText(rOmyii, retry, arg2) {
     return formatToPlainStringResult;
   } else {
     const intl = intl9.intl;
-    return intl.string(rOmyii);
+    return intl.string(thinkingLabelResult);
   }
 }
 const items = [_modDef4499["AX+5lk"], _modDef4499.VAU6A7, _modDef4499["1emysd"], _modDef4499.EXHX3L, _modDef4499.ChslmX];
@@ -172,14 +172,14 @@ export function isRecallingLine(current) {
     return intl.string(item) === current;
   });
 }
-export function connectionLabel(tmp2Result42) {
-  if ("connecting" === tmp2Result42) {
+export function connectionLabel(tmp2Result39) {
+  if ("connecting" === tmp2Result39) {
     const intl3 = intl9.intl;
     return intl3.string(_modDef4499["ECl+Dx"]);
-  } else if ("closed" === tmp2Result42) {
+  } else if ("closed" === tmp2Result39) {
     const intl2 = intl9.intl;
     return intl2.string(_modDef4499.mQZSp1);
-  } else if ("failed" === tmp2Result42) {
+  } else if ("failed" === tmp2Result39) {
     const intl = intl9.intl;
     return intl.string(_modDef4499.xzJSZ6);
   }

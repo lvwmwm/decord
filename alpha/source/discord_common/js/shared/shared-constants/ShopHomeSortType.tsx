@@ -1,9 +1,9 @@
-// Module ID: 18608
-// Function ID: 18609
+// Module ID: 18622
+// Function ID: 18623
 // Name: ShopHomeSortType
 // Dependencies: [2]
 
-// Module 18608 (ShopHomeSortType)
+// Module 18622 (ShopHomeSortType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ShopHomeSortType.tsx");

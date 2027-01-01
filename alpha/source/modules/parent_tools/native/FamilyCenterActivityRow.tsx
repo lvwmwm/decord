@@ -1,10 +1,10 @@
-// Module ID: 17560
-// Function ID: 17561
+// Module ID: 17574
+// Function ID: 17575
 // Name: FamilyCenterActivityRow
-// Dependencies: [19, 17, 1392, 8516, 8517, 1071, 21, 5398, 575, 1189, 38, 563, 11, 5926, 5599, 8583, 6874, 6878, 1114, 2935, 17561, 17564, 17565, 2]
+// Dependencies: [19, 17, 1392, 8517, 8518, 1071, 21, 5398, 575, 1189, 38, 563, 11, 5926, 5599, 8584, 6874, 6878, 1114, 2935, 17575, 17578, 17579, 2]
 // Exports: default
 
-// Module 17560 (FamilyCenterActivityRow)
+// Module 17574 (FamilyCenterActivityRow)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
@@ -15,14 +15,14 @@ import _modDef2935 from "module_2935" /* 2935 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
 import GuildIconDefault from "GuildIcon" /* 6874 */;
 import GuildBadgeDefault from "GuildBadge" /* 6878 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8517 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8583 */;
-import FamilyCenterActivityPurchaseRowDefault from "FamilyCenterActivityPurchaseRow" /* 17561 */;
-import FamilyCenterActivityGiftRowUtils from "FamilyCenterActivityGiftRowUtils" /* 17564 */;
-import FamilyCenterActivityGiftRowDefault from "FamilyCenterActivityGiftRow" /* 17565 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8518 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8584 */;
+import FamilyCenterActivityPurchaseRowDefault from "FamilyCenterActivityPurchaseRow" /* 17575 */;
+import FamilyCenterActivityGiftRowUtils from "FamilyCenterActivityGiftRowUtils" /* 17578 */;
+import FamilyCenterActivityGiftRowDefault from "FamilyCenterActivityGiftRow" /* 17579 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8516 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8517 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -77,8 +77,8 @@ const memoResult = react.memo(function(action) {
     const _Date = Date;
     const self = this;
     const self2 = this;
-    formatUserActivityTimestamp = action(8583).formatUserActivityTimestamp;
-    action(8583);
+    formatUserActivityTimestamp = action(8584).formatUserActivityTimestamp;
+    action(8584);
     date = new Date(extractTimestampResult);
     items2[1] = closure_8(Text2, obj7);
     items1[1] = closure_9(View, obj5);

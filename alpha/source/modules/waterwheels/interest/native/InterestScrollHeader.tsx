@@ -1,10 +1,10 @@
-// Module ID: 15926
-// Function ID: 15927
+// Module ID: 15940
+// Function ID: 15941
 // Name: InterestScrollHeader
 // Dependencies: [19, 17, 21, 5398, 1662, 1715, 575, 5926, 2]
 // Exports: InterestCompactTitle, interestHeaderElevation, useInterestScrollHeader
 
-// Module 15926 (InterestScrollHeader)
+// Module 15940 (InterestScrollHeader)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

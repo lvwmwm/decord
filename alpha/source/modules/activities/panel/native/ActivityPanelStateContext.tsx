@@ -1,9 +1,9 @@
-// Module ID: 20491
-// Function ID: 20492
+// Module ID: 20497
+// Function ID: 20498
 // Name: ActivityPanelStateContext
 // Dependencies: [19, 5582, 7610, 2]
 
-// Module 20491 (ActivityPanelStateContext)
+// Module 20497 (ActivityPanelStateContext)
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
 import react from "react" /* 19 */;
 import "ReanimatedHelperTypes";

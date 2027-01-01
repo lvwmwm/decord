@@ -1,17 +1,17 @@
-// Module ID: 11156
-// Function ID: 11157
+// Module ID: 11158
+// Function ID: 11159
 // Name: useConjureAppLauncherSetting
-// Dependencies: [32, 19, 5552, 8005, 11157, 504, 11059, 11159, 11161, 2]
+// Dependencies: [32, 19, 5552, 8006, 11159, 504, 11061, 11161, 11163, 2]
 // Exports: default
 
-// Module 11156 (useConjureAppLauncherSetting)
-import conjureViewPlacement from "conjureViewPlacement" /* 11159 */;
-import ConjureViewsActionCreators from "ConjureViewsActionCreators" /* 11161 */;
+// Module 11158 (useConjureAppLauncherSetting)
+import conjureViewPlacement from "conjureViewPlacement" /* 11161 */;
+import ConjureViewsActionCreators from "ConjureViewsActionCreators" /* 11163 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore_mod from "ConjurePublishStatusStore" /* 8005 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 11157 */;
+import ConjurePublishStatusStore_mod from "ConjurePublishStatusStore" /* 8006 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 11159 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -83,7 +83,7 @@ export default function useConjureAppLauncherSetting(arg0) {
         let result1 = result;
         const tmp3 = require;
         if (!personal) {
-          const tmp3Result = tmp3(11159);
+          const tmp3Result = tmp3(11161);
           result1 = tmp3Result.withConjureNewViewChannels(result, tmp);
         }
         return result1;

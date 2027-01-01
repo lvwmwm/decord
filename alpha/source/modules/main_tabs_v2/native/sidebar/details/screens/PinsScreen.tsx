@@ -1,13 +1,13 @@
-// Module ID: 20278
-// Function ID: 20279
+// Module ID: 20284
+// Function ID: 20285
 // Name: PinsScreen
-// Dependencies: [19, 17, 5250, 9305, 21, 5398, 575, 1512, 504, 12602, 20118, 2]
+// Dependencies: [19, 17, 5250, 9307, 21, 5398, 575, 1512, 504, 12613, 20124, 2]
 
-// Module 20278 (PinsScreen)
+// Module 20284 (PinsScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import SearchConstants from "SearchConstants" /* 9305 */;
+import SearchConstants from "SearchConstants" /* 9307 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -34,7 +34,7 @@ const memoResult = react.memo(function PinsScreen() {
     }
     return guild_id;
   });
-  const obj3 = channelId(12602);
+  const obj3 = channelId(12613);
   const channelDetailsSearchContext = obj3.useChannelDetailsSearchContext(channelId, stateFromStores);
   return <View style={closure_7().container}>{null}</View>;
 });

@@ -1,18 +1,18 @@
-// Module ID: 17920
-// Function ID: 17921
+// Module ID: 17934
+// Function ID: 17935
 // Name: QuestDockBountyBackground
-// Dependencies: [19, 17, 12284, 6272, 12286, 21, 5398, 563, 17910, 17912, 17816, 17707, 10045, 10046, 5917, 575, 671, 17909, 2]
+// Dependencies: [19, 17, 12295, 6272, 12297, 21, 5398, 563, 17924, 17926, 17830, 17721, 10047, 10048, 5917, 575, 671, 17923, 2]
 
-// Module 17920 (QuestDockBountyBackground)
+// Module 17934 (QuestDockBountyBackground)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import QuestConstants from "QuestConstants" /* 6272 */;
-import AssetUtils from "AssetUtils" /* 10046 */;
-import QuestDockConstants from "QuestDockConstants" /* 12286 */;
+import AssetUtils from "AssetUtils" /* 10048 */;
+import QuestDockConstants from "QuestDockConstants" /* 12297 */;
 import react from "react" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 12284 */;
+import QuestDockStore from "QuestDockStore" /* 12295 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -26,8 +26,8 @@ function QuestDockBackgroundSmokeArt() {
   const tmp = closure_9();
   const obj = width(563);
   const stateFromStores = obj.useStateFromStores(items, () => QuestDockStore.prevRestingQuestDockMode);
-  const tmp7 = height(17910)(QuestDockMode.EXPANDED);
-  const obj2 = width(17912);
+  const tmp7 = height(17924)(QuestDockMode.EXPANDED);
+  const obj2 = width(17926);
   size = obj2.useSmokeArtSize();
   const tmp2 = width;
   width = size.width;
@@ -38,8 +38,8 @@ function QuestDockBackgroundSmokeArt() {
   const tmp6 = QuestDockMode;
   if (tmp7) {
     const items2 = [tmp.smokeArtWrapper, tmp8];
-    ({ surface: tmp2(17912).QuestDockBountySmokeSurface.EXPANDED, paused: stateFromStores !== tmp6.EXPANDED });
-    tmp5(17912);
+    ({ surface: tmp2(17926).QuestDockBountySmokeSurface.EXPANDED, paused: stateFromStores !== tmp6.EXPANDED });
+    tmp5(17926);
     tmp9 = <View style={items2}>{null}</View>;
   }
   return tmp9;
@@ -72,7 +72,7 @@ const memoResult = react.memo(function QuestDockBountyBackground(previewImageUrl
     const mixResult = obj.mix(token, nativeDefault.unsafe_rawColors.BLACK, 0.77, "rgb");
     return mixResult.hex();
   }, items1);
-  token(17909);
+  token(17923);
   return <tmp6 imageUrl={previewImageUrl} videoUrl={pickBountyPreviewUrlResult} videoMimetype={memo} collapsedMediaMode={require("QuestDockVideoBackground").QuestDockBackgroundCollapsedMediaMode.HIDDEN} gradientBaseColor={memo1} backdropColor={memo1} expandedHeight={expandedHeight} foregroundContent={null} />;
 });
 let size = size_mod;

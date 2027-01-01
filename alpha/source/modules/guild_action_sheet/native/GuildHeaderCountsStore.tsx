@@ -1,9 +1,9 @@
-// Module ID: 16074
-// Function ID: 16075
+// Module ID: 16088
+// Function ID: 16089
 // Name: GuildHeaderCountsStore
 // Dependencies: [7975, 5250, 5767, 1392, 5591, 504, 572, 2]
 
-// Module 16074 (GuildHeaderCountsStore)
+// Module 16088 (GuildHeaderCountsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelMemberStore from "ChannelMemberStore" /* 7975 */;

@@ -1,16 +1,16 @@
-// Module ID: 18230
-// Function ID: 18231
+// Module ID: 18244
+// Function ID: 18245
 // Name: EmailNotificationsSetting
-// Dependencies: [8658, 1071, 1114, 18231, 12528, 16988, 3395, 18224, 2]
+// Dependencies: [8659, 1071, 1114, 18245, 12539, 17002, 3395, 18238, 2]
 
-// Module 18230 (EmailNotificationsSetting)
+// Module 18244 (EmailNotificationsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef3395 from "module_3395" /* 3395 */;
-import SettingsConstants from "SettingsConstants" /* 8658 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16988 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 18224 */;
-import SettingBuilders_mod from "SettingBuilders" /* 12528 */;
+import SettingsConstants from "SettingsConstants" /* 8659 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 17002 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 18238 */;
+import SettingBuilders_mod from "SettingBuilders" /* 12539 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

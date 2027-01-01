@@ -1,9 +1,9 @@
-// Module ID: 19293
-// Function ID: 19294
+// Module ID: 19307
+// Function ID: 19308
 // Name: SortableListView
 // Dependencies: [19, 17, 21, 7793, 2]
 
-// Module 19293 (SortableListView)
+// Module 19307 (SortableListView)
 import defaultMVCPConfig from "defaultMVCPConfig" /* 7793 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -531,6 +531,7 @@ class SortableListView extends Component {
     let index;
     let items;
     let items1;
+    let keyExtractor;
     let keyboardShouldPersistTaps;
     let scrollEnabled;
     let scrollEventThrottle;

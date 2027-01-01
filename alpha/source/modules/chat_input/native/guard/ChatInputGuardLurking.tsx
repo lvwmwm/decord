@@ -1,18 +1,18 @@
-// Module ID: 14076
-// Function ID: 14077
+// Module ID: 14089
+// Function ID: 14090
 // Name: ChatInputGuardLurking
-// Dependencies: [19, 5331, 5250, 11497, 1071, 21, 504, 1100, 5786, 12218, 10935, 1198, 9203, 6801, 6805, 14069, 1114, 2]
+// Dependencies: [19, 5331, 5250, 11508, 1071, 21, 504, 1100, 5786, 12229, 10937, 1198, 9204, 6801, 6805, 14082, 1114, 2]
 
-// Module 14076 (ChatInputGuardLurking)
+// Module 14089 (ChatInputGuardLurking)
 import Fragment from "Fragment" /* 21 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6805 */;
-import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 9203 */;
-import HubProgressActionCreators from "HubProgressActionCreators" /* 10935 */;
-import ChatInputConstants from "ChatInputConstants" /* 11497 */;
-import showChannelFollowingActionSheet from "showChannelFollowingActionSheet" /* 12218 */;
+import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 9204 */;
+import HubProgressActionCreators from "HubProgressActionCreators" /* 10937 */;
+import ChatInputConstants from "ChatInputConstants" /* 11508 */;
+import showChannelFollowingActionSheet from "showChannelFollowingActionSheet" /* 12229 */;
 import react from "react" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5331 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -99,7 +99,7 @@ const memoResult = react.memo(function ChatInputGuardLurking(channel) {
     type = lurkingSource.type;
   }
   if (type === constants2.DIRECTORY_ENTRY) {
-    guildId(14069);
+    guildId(14082);
     const intl9 = tmp2(1114).intl;
     const intl10 = tmp2(1114).intl;
     const intl11 = tmp2(1114).intl;
@@ -107,7 +107,7 @@ const memoResult = react.memo(function ChatInputGuardLurking(channel) {
   } else {
     let obj9;
     const tmp15 = jsx;
-    const tmp17 = guildId(14069);
+    const tmp17 = guildId(14082);
     if (null != channel.pendingGameProfileReturn) {
       let obj3 = { type: "button-action", message: intl6.string(tmp2(1114).t.G42YmG), buttonSecondaryText: intl7.string(tmp2(1114).t.DjifDP), buttonSecondaryOnPress: null, buttonSecondaryLoading: null, buttonPrimaryText: intl8.string(tmp2(1114).t.RLch70), buttonPrimaryOnPress: callback2 };
       intl6 = tmp2(1114).intl;

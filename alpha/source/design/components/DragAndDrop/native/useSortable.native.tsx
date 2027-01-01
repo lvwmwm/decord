@@ -1,10 +1,10 @@
-// Module ID: 15592
-// Function ID: 15593
+// Module ID: 15606
+// Function ID: 15607
 // Name: useSortable
-// Dependencies: [19, 15593, 1662, 5937, 1114, 2340, 2]
+// Dependencies: [19, 15607, 1662, 5937, 1114, 2340, 2]
 // Exports: useSortable
 
-// Module 15592 (useSortable)
+// Module 15606 (useSortable)
 import intl4 from "intl" /* 1114 */;
 import _modDef2340 from "module_2340" /* 2340 */;
 import react from "react" /* 19 */;

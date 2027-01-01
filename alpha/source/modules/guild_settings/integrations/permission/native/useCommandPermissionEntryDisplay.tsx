@@ -1,10 +1,10 @@
-// Module ID: 21119
-// Function ID: 21120
+// Module ID: 21125
+// Function ID: 21126
 // Name: useCommandPermissionEntryDisplay
-// Dependencies: [19, 1071, 21, 21120, 6921, 7023, 6971, 1114, 7867, 7886, 9430, 1189, 5599, 2]
+// Dependencies: [19, 1071, 21, 21126, 6921, 7023, 6971, 1114, 7867, 7886, 9432, 1189, 5599, 2]
 // Exports: useChannelEntryDisplay, useRoleEntryDisplay, useUserEntryDisplay
 
-// Module 21119 (useCommandPermissionEntryDisplay)
+// Module 21125 (useCommandPermissionEntryDisplay)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
@@ -13,12 +13,12 @@ import utils_ChannelUtils from "utils/ChannelUtils" /* 6921 */;
 import TextIcon from "TextIcon" /* 6971 */;
 import useRoleIconProps from "useRoleIconProps" /* 7867 */;
 import RoleIconDefault from "RoleIcon" /* 7886 */;
-import useCommandPermissionIdentifier from "useCommandPermissionIdentifier" /* 21120 */;
+import useCommandPermissionIdentifier from "useCommandPermissionIdentifier" /* 21126 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const ShieldUserIcon2 = tmp(9430);
+const ShieldUserIcon2 = tmp(9432);
 const DEFAULT_ROLE_COLOR_HEX = Constants.DEFAULT_ROLE_COLOR_HEX;
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/guild_settings/integrations/permission/native/useCommandPermissionEntryDisplay.tsx");

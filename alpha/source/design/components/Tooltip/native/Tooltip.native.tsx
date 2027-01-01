@@ -1,17 +1,17 @@
-// Module ID: 8948
-// Function ID: 8949
+// Module ID: 8949
+// Function ID: 8950
 // Name: Tooltip
-// Dependencies: [32, 19, 17, 21, 5398, 575, 1662, 5917, 8949, 5937, 5926, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 1662, 5917, 8950, 5937, 5926, 2]
 // Exports: Tooltip
 
-// Module 8948 (Tooltip)
+// Module 8949 (Tooltip)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import useToken from "useToken" /* 5917 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import spring_spring from "spring/spring" /* 5937 */;
-import reactDefault from "react" /* 8949 */;
+import reactDefault from "react" /* 8950 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,9 +1,9 @@
-// Module ID: 20225
-// Function ID: 20226
+// Module ID: 20231
+// Function ID: 20232
 // Name: ThreadAutoArchiveBottomSheet
-// Dependencies: [19, 5256, 21, 10182, 7112, 1114, 7115, 2]
+// Dependencies: [19, 5256, 21, 10184, 7112, 1114, 7115, 2]
 
-// Module 20225 (ThreadAutoArchiveBottomSheet)
+// Module 20231 (ThreadAutoArchiveBottomSheet)
 import Fragment from "Fragment" /* 21 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import TableRadioRow from "TableRadioRow" /* 7115 */;

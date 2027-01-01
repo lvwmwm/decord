@@ -1,12 +1,12 @@
-// Module ID: 8032
-// Function ID: 8033
+// Module ID: 8033
+// Function ID: 8034
 // Name: ConjureShareDemo
-// Dependencies: [5, 8002, 5490, 2]
+// Dependencies: [5, 8003, 5490, 2]
 // Exports: prepareShareDemo
 
-// Module 8032 (ConjureShareDemo)
+// Module 8033 (ConjureShareDemo)
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 8002 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 8003 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

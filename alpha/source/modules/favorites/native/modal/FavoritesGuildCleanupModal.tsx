@@ -1,16 +1,16 @@
-// Module ID: 18980
-// Function ID: 18981
+// Module ID: 18994
+// Function ID: 18995
 // Name: FavoritesGuildCleanupModal
-// Dependencies: [19, 17, 5598, 21, 5398, 575, 5974, 1637, 18981, 5925, 7112, 1114, 4077, 7115, 5926, 5940, 7051, 12839, 2]
+// Dependencies: [19, 17, 5598, 21, 5398, 575, 5974, 1637, 18995, 5925, 7112, 1114, 4077, 7115, 5926, 5940, 7051, 12850, 2]
 // Exports: default
 
-// Module 18980 (FavoritesGuildCleanupModal)
+// Module 18994 (FavoritesGuildCleanupModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4077 from "module_4077" /* 4077 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import TableRadioRow7 from "TableRadioRow" /* 7115 */;
-import Modal from "Modal" /* 12839 */;
+import Modal from "Modal" /* 12850 */;
 import react from "react" /* 19 */;
 import FavoritesConstants from "FavoritesConstants" /* 5598 */;
 import Fragment from "Fragment" /* 21 */;
@@ -62,7 +62,7 @@ function CleanupScreen() {
   let tmp = loading;
   const tmp2 = dependencyMap;
   const tmp3 = closure_14(loading(1637)().bottom);
-  const tmp4 = loading(18981)(closeCleanup);
+  const tmp4 = loading(18995)(closeCleanup);
   _require = tmp4;
   loading = tmp4.loading;
   let obj = { style: tmp3.container, spacing: 0, children: items4 };

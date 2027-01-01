@@ -1,13 +1,13 @@
-// Module ID: 18658
-// Function ID: 18659
+// Module ID: 18672
+// Function ID: 18673
 // Name: useCollectiblesShopSearchProducts
-// Dependencies: [19, 9773, 17756, 17755, 2]
+// Dependencies: [19, 9775, 17770, 17769, 2]
 // Exports: useCollectiblesShopSearchProducts
 
-// Module 18658 (useCollectiblesShopSearchProducts)
-import useCollectiblesShopProducts from "useCollectiblesShopProducts" /* 9773 */;
-import useBadBundleFilter from "useBadBundleFilter" /* 17755 */;
-import useAndroidUnsyncedFilter from "useAndroidUnsyncedFilter" /* 17756 */;
+// Module 18672 (useCollectiblesShopSearchProducts)
+import useCollectiblesShopProducts from "useCollectiblesShopProducts" /* 9775 */;
+import useBadBundleFilter from "useBadBundleFilter" /* 17769 */;
+import useAndroidUnsyncedFilter from "useAndroidUnsyncedFilter" /* 17770 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

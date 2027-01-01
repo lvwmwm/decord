@@ -1,16 +1,16 @@
-// Module ID: 11189
-// Function ID: 11190
+// Module ID: 11191
+// Function ID: 11192
 // Name: useConjureSettingPickerOptions
-// Dependencies: [19, 2174, 5250, 5329, 5311, 5305, 5262, 5330, 5340, 5600, 1392, 5552, 8005, 1071, 1083, 504, 7906, 5335, 1114, 4499, 11073, 6801, 11164, 6023, 6022, 2]
+// Dependencies: [19, 2174, 5250, 5329, 5311, 5305, 5262, 5330, 5340, 5600, 1392, 5552, 8006, 1071, 1083, 504, 7906, 5335, 1114, 4499, 11075, 6801, 11166, 6023, 6022, 2]
 // Exports: conjureBotCanAccessChannel, conjureChannelBotAccessWarningText, conjureSettingPickedIds, conjureSettingsBotApplicationId, default, useConjureChannelBotAccessWarning, useConjureSettingsGuildId, withPickCap, withSavedPicks
 
-// Module 11189 (useConjureSettingPickerOptions)
+// Module 11191 (useConjureSettingPickerOptions)
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import ConjureUtils from "ConjureUtils" /* 7906 */;
-import useIsConjureProjectLive from "useIsConjureProjectLive" /* 11073 */;
+import useIsConjureProjectLive from "useIsConjureProjectLive" /* 11075 */;
 import react_mod from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -23,7 +23,7 @@ import RelationshipStore from "RelationshipStore" /* 5340 */;
 import StreamerModeStore from "StreamerModeStore" /* 5600 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8005 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;
@@ -336,7 +336,7 @@ export function useConjureChannelBotAccessWarning(projectId, guildId, isPreview,
   let formatToPlainStringResult;
   const tmpResult = tmp(504);
   if (tmpResult.useStateFromStores(items3, () => {
-    const f134497 = (item) => {
+    const f134596 = (item) => {
       channel = channel.getChannel(item);
       let tmp2 = null != channel;
       if (tmp2) {
@@ -368,8 +368,8 @@ export function useConjureChannelBotAccessWarning(projectId, guildId, isPreview,
     if (tmp) {
       const guild = GuildStore.getGuild(guildId);
       const sortedRoles = GuildRoleStore.getSortedRoles(guildId);
-      tmp = GuildMemberStore.isMember(guildId, stateFromStores) && memo.some(f134497);
-      const someResult = GuildMemberStore.isMember(guildId, stateFromStores) && memo.some(f134497);
+      tmp = GuildMemberStore.isMember(guildId, stateFromStores) && memo.some(f134596);
+      const someResult = GuildMemberStore.isMember(guildId, stateFromStores) && memo.some(f134596);
     }
     return tmp;
   }, items4)) {

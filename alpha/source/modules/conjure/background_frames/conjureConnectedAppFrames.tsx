@@ -1,33 +1,33 @@
-// Module ID: 12287
-// Function ID: 12288
+// Module ID: 12298
+// Function ID: 12299
 // Name: conjureConnectedAppFrames
-// Dependencies: [2174, 5579, 1196, 12288, 5250, 5262, 5340, 1392, 12289, 5552, 5580, 12290, 12291, 5581, 12298, 12299, 504, 1114, 4499, 5588, 6023, 7969, 12300, 11261, 12301, 12310, 2]
+// Dependencies: [2174, 5579, 1196, 12299, 5250, 5262, 5340, 1392, 12300, 5552, 5580, 12301, 12302, 5581, 12309, 12310, 504, 1114, 4499, 5588, 6023, 7969, 12311, 11263, 12312, 12321, 2]
 // Exports: openConnectedConjureAppFrame, useConjureConnectedAppOriginLabel, useConnectedConjureAppFrameIds
 
-// Module 12287 (conjureConnectedAppFrames)
+// Module 12298 (conjureConnectedAppFrames)
 import get_initialized from "get initialized" /* 504 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5588 */;
 import useChannelName from "useChannelName" /* 6023 */;
-import showVoiceChannelCallDefault from "showVoiceChannelCall" /* 11261 */;
-import conjurePinnedUseModeFrame from "conjurePinnedUseModeFrame" /* 12290 */;
-import validateConjureAppFrame from "validateConjureAppFrame" /* 12291 */;
-import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 12298 */;
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12299 */;
-import VoiceChannelAppActionCreators from "VoiceChannelAppActionCreators" /* 12300 */;
-import conjureBackgroundFramePlatformDefault from "conjureBackgroundFramePlatform" /* 12301 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 12310 */;
+import showVoiceChannelCallDefault from "showVoiceChannelCall" /* 11263 */;
+import conjurePinnedUseModeFrame from "conjurePinnedUseModeFrame" /* 12301 */;
+import validateConjureAppFrame from "validateConjureAppFrame" /* 12302 */;
+import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 12309 */;
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12310 */;
+import VoiceChannelAppActionCreators from "VoiceChannelAppActionCreators" /* 12311 */;
+import conjureBackgroundFramePlatformDefault from "conjureBackgroundFramePlatform" /* 12312 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 12321 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
-import VoiceChannelAppStore from "VoiceChannelAppStore" /* 12288 */;
+import VoiceChannelAppStore from "VoiceChannelAppStore" /* 12299 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12289 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12300 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import size from "module_2" /* 2 */;
 
@@ -127,7 +127,7 @@ export function openConnectedConjureAppFrame(stateFromStores) {
     const obj = conjureBackgroundFramePlatformDefault;
     const tmp4 = importDefault;
     if (obj.isActivityPopoutOpen()) {
-      const tmp4Result = tmp4(12301);
+      const tmp4Result = tmp4(12312);
       return tmp4Result.focusMainSlotFrame(stateFromStores.id);
     }
   }

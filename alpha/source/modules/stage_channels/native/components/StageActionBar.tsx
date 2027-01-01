@@ -1,13 +1,13 @@
-// Module ID: 15021
-// Function ID: 15022
+// Module ID: 15034
+// Function ID: 15035
 // Name: StageActionBar
-// Dependencies: [19, 17, 21, 5398, 6244, 15022, 14961, 10160, 14982, 6245, 14979, 15070, 2]
+// Dependencies: [19, 17, 21, 5398, 6244, 15035, 14974, 10162, 14995, 6245, 14992, 15083, 2]
 
-// Module 15021 (StageActionBar)
+// Module 15034 (StageActionBar)
 import react_native from "react-native" /* 17 */;
-import StageActionBarButtons from "StageActionBarButtons" /* 14979 */;
-import ChannelCallActionBar from "ChannelCallActionBar" /* 15022 */;
-import ChannelCallMicButton from "ChannelCallMicButton" /* 15070 */;
+import StageActionBarButtons from "StageActionBarButtons" /* 14992 */;
+import ChannelCallActionBar from "ChannelCallActionBar" /* 15035 */;
+import ChannelCallMicButton from "ChannelCallMicButton" /* 15083 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -49,12 +49,12 @@ const memoResult = react.memo(function StageActionBar(channel) {
     const tmp = actionBarPrimaryButton;
     if (actionBarPrimaryButton === ChannelCallActionBar.ActionBarPrimaryButton.END_STREAM) {
       const obj2 = { channel, isSmallSize };
-      tmp4 = hasOwnProperty(tmp2(15022).DisconnectStreamButton, obj2);
+      tmp4 = hasOwnProperty(tmp2(15035).DisconnectStreamButton, obj2);
     } else {
       tmp4 = null;
       if (tmp === ChannelCallActionBar.ActionBarPrimaryButton.END_CALL) {
         const obj = { channel, isSmallSize };
-        tmp4 = hasOwnProperty(tmp2(14979).DisconnectStageButton, obj);
+        tmp4 = hasOwnProperty(tmp2(14992).DisconnectStageButton, obj);
       }
     }
     return tmp4;

@@ -1,10 +1,10 @@
-// Module ID: 11168
-// Function ID: 11169
+// Module ID: 11170
+// Function ID: 11171
 // Name: ConjureAppIdentity
-// Dependencies: [32, 5, 19, 17, 21, 5398, 575, 6737, 6749, 11169, 1114, 4499, 1500, 11080, 10338, 11170, 6978, 6142, 10249, 11172, 7025, 11173, 6122, 6868, 5926, 7136, 5553, 7621, 2]
+// Dependencies: [32, 5, 19, 17, 21, 5398, 575, 6737, 6749, 11171, 1114, 4499, 1500, 11082, 10340, 11172, 6978, 6142, 10251, 11174, 7025, 11175, 6122, 6868, 5926, 7136, 5553, 7621, 2]
 // Exports: ConjureAppIdentitySection
 
-// Module 11168 (ConjureAppIdentity)
+// Module 11170 (ConjureAppIdentity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
@@ -17,8 +17,8 @@ import ImagePickerDefault from "ImagePicker" /* 6749 */;
 import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6868 */;
 import ImageIcon from "ImageIcon" /* 6978 */;
 import Card_Card from "Card/Card" /* 7025 */;
-import UploadIcon from "UploadIcon" /* 10338 */;
-import MagicWandIcon from "MagicWandIcon" /* 11170 */;
+import UploadIcon from "UploadIcon" /* 10340 */;
+import MagicWandIcon from "MagicWandIcon" /* 11172 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
@@ -434,7 +434,7 @@ function IconTileCard(arg0) {
   t = tmp4(1114).t;
   if (null == iconURL) {
     const obj2 = { size: "md", color: nativeDefault.colors.ICON_MUTED };
-    const ImagePlusIcon = tmp4(11173).ImagePlusIcon;
+    const ImagePlusIcon = tmp4(11175).ImagePlusIcon;
     tmp3Result = tmp3(ImagePlusIcon, obj2);
   } else {
     const obj3 = { source: obj4, style: tmp.tileImage, resizeMode: "cover" };
@@ -523,7 +523,7 @@ class ConjureAppCoverTile {
         } else {
           const obj2 = { children: items1 };
           const obj3 = { size: "md", color: nativeDefault.colors.ICON_MUTED };
-          const ImagePlusIcon = tmp2(11173).ImagePlusIcon;
+          const ImagePlusIcon = tmp2(11175).ImagePlusIcon;
           items1 = [metroImportDefault(ImagePlusIcon, obj3), ];
           const obj4 = { variant: "body-sm/medium", color: "text-subtle", children: intl3.string(_modDef4499.HX14dX) };
           const Text = tmp2(5926).Text;

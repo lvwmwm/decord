@@ -1,17 +1,17 @@
-// Module ID: 13249
-// Function ID: 13250
+// Module ID: 13260
+// Function ID: 13261
 // Name: AppealIngestionSpeedBump
-// Dependencies: [19, 17, 8239, 8213, 21, 5398, 504, 13243, 13250, 1114, 13248, 13251, 13256, 13257, 5926, 2]
+// Dependencies: [19, 17, 8240, 8214, 21, 5398, 504, 13254, 13261, 1114, 13259, 13262, 13267, 13268, 5926, 2]
 // Exports: default
 
-// Module 13249 (AppealIngestionSpeedBump)
+// Module 13260 (AppealIngestionSpeedBump)
 import react_native from "react-native" /* 17 */;
-import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 13251 */;
-import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 13256 */;
-import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 13257 */;
+import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 13262 */;
+import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 13267 */;
+import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 13268 */;
 import react from "react" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8239 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8213 */;
+import SafetyHubStore from "SafetyHubStore" /* 8240 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8214 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -71,7 +71,7 @@ export default function AppealIngestionSpeedBump(arg0) {
   const stringResult = intl.string(require("intl").t["C5q+pW"]);
   const intl2 = tmp2(1114).intl;
   const stringResult1 = intl2.string(require("intl").t.URt7VI);
-  const AppealIngestionModalScreen = tmp2(13248).AppealIngestionModalScreen;
+  const AppealIngestionModalScreen = tmp2(13259).AppealIngestionModalScreen;
   const items1 = [closure_7(require("AppealIngestionModal").AppealIngestionModalHeader, { headerText: stringResult, subHeaderText: stringResult1 }), ];
   let tmp9Result = flagged_content.length > 0;
   const obj4 = { style: tmp.container, children: items2 };

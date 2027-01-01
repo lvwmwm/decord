@@ -1,16 +1,16 @@
-// Module ID: 11358
-// Function ID: 11359
+// Module ID: 11362
+// Function ID: 11363
 // Name: ConjureContextualComposerSheet
-// Dependencies: [32, 19, 17, 21, 5398, 575, 8216, 1637, 1383, 11359, 1662, 11362, 11366, 11045, 1114, 4499, 5407, 7877, 7162, 11170, 5926, 11369, 5910, 11389, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 8217, 1637, 1383, 11363, 1662, 11366, 11370, 11047, 1114, 4499, 5407, 7877, 7162, 11172, 5926, 11373, 5910, 11393, 2]
 // Exports: default
 
-// Module 11358 (ConjureContextualComposerSheet)
+// Module 11362 (ConjureContextualComposerSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
-import ExpressiveGradient2 from "ExpressiveGradient" /* 8216 */;
+import ExpressiveGradient2 from "ExpressiveGradient" /* 8217 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

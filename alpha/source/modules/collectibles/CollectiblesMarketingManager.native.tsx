@@ -1,12 +1,12 @@
-// Module ID: 17116
-// Function ID: 17117
+// Module ID: 17130
+// Function ID: 17131
 // Name: CollectiblesMarketingManager
-// Dependencies: [5929, 2130, 572, 17117, 8521, 8576, 2]
+// Dependencies: [5929, 2130, 572, 17131, 8522, 8577, 2]
 
-// Module 17116 (CollectiblesMarketingManager)
+// Module 17130 (CollectiblesMarketingManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8521 */;
-import CollectiblesMarketingCacheExperiment from "CollectiblesMarketingCacheExperiment" /* 17117 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8522 */;
+import CollectiblesMarketingCacheExperiment from "CollectiblesMarketingCacheExperiment" /* 17131 */;
 import DevSettingsStore from "DevSettingsStore" /* 5929 */;
 import LifecycleManager from "LifecycleManager" /* 2130 */;
 import size from "module_2" /* 2 */;

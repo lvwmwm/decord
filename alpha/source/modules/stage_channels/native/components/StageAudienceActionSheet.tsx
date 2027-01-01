@@ -1,10 +1,10 @@
-// Module ID: 14998
-// Function ID: 14999
+// Module ID: 15011
+// Function ID: 15012
 // Name: StageAudienceActionSheet
-// Dependencies: [32, 19, 17, 5250, 5311, 21, 5398, 575, 14999, 7880, 1114, 7835, 504, 6016, 8183, 7023, 1189, 5978, 5925, 12415, 7150, 10342, 8273, 14995, 7107, 5926, 4629, 6244, 6256, 15000, 15002, 7877, 7818, 7793, 7114, 7862, 2]
+// Dependencies: [32, 19, 17, 5250, 5311, 21, 5398, 575, 15012, 7880, 1114, 7835, 504, 6016, 8184, 7023, 1189, 5978, 5925, 12426, 7150, 10344, 8274, 15008, 7107, 5926, 4629, 6244, 6256, 15013, 15015, 7877, 7818, 7793, 7114, 7862, 2]
 // Exports: default
 
-// Module 14998 (StageAudienceActionSheet)
+// Module 15011 (StageAudienceActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
@@ -15,9 +15,9 @@ import TableRowGroup2 from "TableRowGroup" /* 7114 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import TableSwitchRow2 from "TableSwitchRow" /* 7880 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 8183 */;
-import useRequestToSpeakPermission from "useRequestToSpeakPermission" /* 14999 */;
-import useStageSummaryDefault from "useStageSummary" /* 15002 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 8184 */;
+import useRequestToSpeakPermission from "useRequestToSpeakPermission" /* 15012 */;
+import useStageSummaryDefault from "useStageSummary" /* 15015 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -96,7 +96,7 @@ function StageAudienceActionSheetContent(channel) {
   const canToggleRequestToSpeak = obj2.useCanToggleRequestToSpeak(channel);
   let obj3 = channel(6256);
   const sortedRequestToSpeakParticipants = obj3.useSortedRequestToSpeakParticipants(channel.id);
-  let obj4 = channel(15000);
+  let obj4 = channel(15013);
   const throttledStageAudience = obj4.useThrottledStageAudience(channel.id);
   let items = [canToggleRequestToSpeak, sortedRequestToSpeakParticipants, throttledStageAudience];
   const memo = react.useMemo(() => {

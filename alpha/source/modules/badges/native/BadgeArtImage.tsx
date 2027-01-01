@@ -1,17 +1,17 @@
-// Module ID: 14567
-// Function ID: 14568
+// Module ID: 14580
+// Function ID: 14581
 // Name: BadgeArtImage
-// Dependencies: [32, 5, 19, 17, 21, 5490, 1088, 5607, 8276, 6122, 2]
+// Dependencies: [32, 5, 19, 17, 21, 5490, 1088, 5607, 8277, 6122, 2]
 // Exports: default
 
-// Module 14567 (BadgeArtImage)
+// Module 14580 (BadgeArtImage)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
 import TimeUtils from "TimeUtils" /* 5607 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import inlineStyles from "inlineStyles" /* 8276 */;
+import inlineStyles from "inlineStyles" /* 8277 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -235,7 +235,7 @@ function SvgArt(url) {
       let tmp11 = url;
       let tmp12 = dependencyMap;
       size = { width, height };
-      tmp9 = jsx(url(8276).SvgAst, { ast: tmp2, override: size });
+      tmp9 = jsx(url(8277).SvgAst, { ast: tmp2, override: size });
     }
     fallback = tmp9;
   }

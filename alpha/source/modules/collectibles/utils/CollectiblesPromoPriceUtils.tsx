@@ -1,17 +1,17 @@
-// Module ID: 8962
-// Function ID: 8963
+// Module ID: 8963
+// Function ID: 8964
 // Name: CollectiblesPromoPriceUtils
-// Dependencies: [32, 19, 7928, 8930, 8931, 1071, 1088, 7929, 8963, 504, 2]
+// Dependencies: [32, 19, 7928, 8931, 8932, 1071, 1088, 7929, 8964, 504, 2]
 // Exports: areStorefrontPricingPromotionsActive, getCollectiblesPremiumPromoPrice, getCollectiblesPromoPrice, isCollectiblesPromotionPricingFresh, isStorefrontPromotionActive, useCollectiblesStorefrontPrices
 
-// Module 8962 (CollectiblesPromoPriceUtils)
+// Module 8963 (CollectiblesPromoPriceUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import StorefrontTypes from "StorefrontTypes" /* 7929 */;
-import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8931 */;
+import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8932 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import SKUPricesStore from "SKUPricesStore" /* 7928 */;
-import StorefrontPromotionStore from "StorefrontPromotionStore" /* 8930 */;
+import StorefrontPromotionStore from "StorefrontPromotionStore" /* 8931 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ let _require, dependencyMap;
 let c9;
 let metroImportAll;
 let metroImportDefault;
-const f98048 = (startsAt) => {
+const f98112 = (startsAt) => {
   let tmp3 = null != startsAt;
   const tmp = closure_0;
   if (tmp3) {
@@ -233,7 +233,7 @@ export function areStorefrontPricingPromotionsActive(arg0) {
     }
     return found;
   });
-  const tmp = mapped.length > 0 && mapped.every(f98048);
+  const tmp = mapped.length > 0 && mapped.every(f98112);
   return tmp;
 }
 export { getNextStorefrontPromotionBoundary };
@@ -303,7 +303,7 @@ export function useCollectiblesStorefrontPrices(skuId, collectibles_pricing_prom
     return found;
   });
   let tmp9;
-  const tmp8 = mapped.length > 0 && mapped.every(f98048);
+  const tmp8 = mapped.length > 0 && mapped.every(f98112);
   if (tmp8) {
     tmp9 = stateFromStores;
   }

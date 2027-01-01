@@ -1,14 +1,14 @@
-// Module ID: 11165
-// Function ID: 11166
+// Module ID: 11167
+// Function ID: 11168
 // Name: RoleName
-// Dependencies: [19, 17, 5399, 21, 5398, 575, 504, 8645, 1189, 5926, 2]
+// Dependencies: [19, 17, 5399, 21, 5398, 575, 504, 8646, 1189, 5926, 2]
 // Exports: default
 
-// Module 11165 (RoleName)
+// Module 11167 (RoleName)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8645 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8646 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import Fragment from "Fragment" /* 21 */;

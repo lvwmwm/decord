@@ -1,10 +1,10 @@
-// Module ID: 13705
-// Function ID: 13706
+// Module ID: 13716
+// Function ID: 13717
 // Name: useEmbeddedAppsForChannel
 // Dependencies: [19, 5787, 1392, 5249, 504, 5320, 7841, 1258, 2]
 // Exports: default, useEmbeddedAppsByChannel, useEmbeddedAppsWithPresence
 
-// Module 13705 (useEmbeddedAppsForChannel)
+// Module 13716 (useEmbeddedAppsForChannel)
 import EmbeddedActivitiesStore2 from "EmbeddedActivitiesStore" /* 5249 */;
 import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7841 */;
 import react from "react" /* 19 */;

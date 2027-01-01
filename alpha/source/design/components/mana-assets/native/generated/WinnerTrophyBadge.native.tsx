@@ -1,14 +1,14 @@
-// Module ID: 10871
-// Function ID: 10872
+// Module ID: 10873
+// Function ID: 10874
 // Name: WinnerTrophyBadge
-// Dependencies: [19, 21, 10872, 10873, 10874, 7123, 6122, 2]
+// Dependencies: [19, 21, 10874, 10875, 10876, 7123, 6122, 2]
 
-// Module 10871 (WinnerTrophyBadge)
+// Module 10873 (WinnerTrophyBadge)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7123 */;
-import _modDef10872 from "module_10872" /* 10872 */;
-import _modDef10873 from "module_10873" /* 10873 */;
 import _modDef10874 from "module_10874" /* 10874 */;
+import _modDef10875 from "module_10875" /* 10875 */;
+import _modDef10876 from "module_10876" /* 10876 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class WinnerTrophyBadge {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef10872 };
+let obj2 = { uri: _modDef10874 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef10873 };
+let obj3 = { uri: _modDef10875 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef10874 };
+obj[3] = { uri: _modDef10876 };
 WinnerTrophyBadge.asset = { kind: "illustration", width: 24, height: 24 };
-({ uri: _modDef10874 });
+({ uri: _modDef10876 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/WinnerTrophyBadge.native.tsx");
 

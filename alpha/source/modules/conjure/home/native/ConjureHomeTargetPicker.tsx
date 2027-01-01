@@ -1,50 +1,61 @@
-// Module ID: 11538
-// Function ID: 11539
+// Module ID: 11549
+// Function ID: 11550
 // Name: ConjureHomeTargetPicker
-// Dependencies: [19, 17, 21, 5398, 575, 11539, 1114, 4499, 11353, 5835, 11547, 7035, 11282, 6874, 5926, 9363, 11372, 2]
+// Dependencies: [19, 17, 21, 575, 5398, 11550, 1114, 4499, 11357, 5835, 11558, 7035, 11284, 6874, 5926, 9365, 11376, 2]
 // Exports: default
 
-// Module 11538 (ConjureHomeTargetPicker)
+// Module 11549 (ConjureHomeTargetPicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
-import UserIcon2 from "UserIcon" /* 11282 */;
-import conjureTarget from "conjureTarget" /* 11353 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11547 */;
+import UserIcon2 from "UserIcon" /* 11284 */;
+import conjureTarget from "conjureTarget" /* 11357 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11558 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
-import size from "module_2" /* 2 */;
+import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
 let metroRequire;
 let obj2;
 let obj3;
+let obj4;
+let obj5;
+let size;
 let react = react_mod;
 const View = react_native.View;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 const CONJURE_HOME_TARGET_SHEET = "CONJURE_HOME_TARGET_SHEET";
+const rect = { top: nativeDefault.space.PX_6, bottom: nativeDefault.space.PX_6, left: 0, right: 0 };
 let createStyles = createStyles_mod;
-let obj = { pill: obj2, guildIcon: obj3, label: { flexShrink: 1 } };
-obj2 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_6, maxWidth: nativeDefault.space.PX_192, minHeight: nativeDefault.space.PX_32, paddingHorizontal: nativeDefault.space.PX_10, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };
+let obj = { pill: obj2, personalIcon: size, unselectedPill: obj3, guildIcon: obj4, label: { flexShrink: 1 }, chevron: obj5 };
+obj2 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, maxWidth: nativeDefault.space.PX_192, minHeight: nativeDefault.space.PX_32, padding: nativeDefault.space.PX_6, borderRadius: nativeDefault.radii.sm };
 createStyles = createStyles.createStyles;
-obj3 = { borderRadius: nativeDefault.radii.xs };
-let closure_8 = createStyles(obj);
+size = { width: nativeDefault.space.PX_20, height: nativeDefault.space.PX_20, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, alignItems: "center", justifyContent: "center" };
+obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };
+obj4 = { borderRadius: nativeDefault.radii.xs };
+obj5 = { marginStart: -nativeDefault.space.PX_4 };
+let closure_9 = createStyles(obj);
+size = size_mod;
 const result = size.fileFinishedImporting("modules/conjure/home/native/ConjureHomeTargetPicker.tsx");
 
 export default function ConjureHomeTargetPicker(target) {
-  let items1;
+  let ChevronSmallDownIcon;
+  let UserIcon;
   let items2;
+  let items3;
   let label;
-  let tmp19Result;
+  let obj3;
+  let obj7;
   target = target.target;
   const onChange = target.onChange;
   let placeholder = target.placeholder;
   let found;
   let guilds = target.guilds;
-  const tmp = closure_8();
+  const tmp = closure_9();
   guilds = onChange(guilds[5])(guilds);
   let intl = target(guilds[6]).intl;
   const stringResult = intl.string(onChange(guilds[7]).UPLaGM);
@@ -131,39 +142,48 @@ export default function ConjureHomeTargetPicker(target) {
     }
   }, items);
   if (null != target) {
-    let tmp16;
+    let tmp17;
     if (null != tmp6) {
-      let obj2 = { guild: tmp6, size: target(tmp3[13]).GuildIconSizes.XXSMALL, selected: false, style: tmp.guildIcon };
+      let obj2 = { guild: tmp6, size: target(tmp3[13]).GuildIconSizes.XSMALL_20, selected: false, style: tmp.guildIcon };
       const tmp2Result = onChange(guilds[13]);
-      tmp16 = closure_5(tmp2Result, obj2);
+      tmp17 = closure_5(tmp2Result, obj2);
     } else {
-      let obj = { size: "xxs", color: tmp2(tmp3[4]).colors.ICON_SUBTLE, accessible: false };
-      const UserIcon = tmp4(tmp3[12]).UserIcon;
-      tmp16 = closure_5(UserIcon, obj);
+      let obj = { style: tmp.personalIcon, importantForAccessibility: "no-hide-descendants", accessibilityElementsHidden: true, children: closure_5(UserIcon, obj3) };
+      obj3 = { size: "xxs", color: tmp2(tmp3[3]).colors.ICON_SUBTLE, accessible: false };
+      UserIcon = tmp4(tmp3[12]).UserIcon;
+      tmp17 = closure_5(found, obj);
     }
-    tmp14 = tmp16;
+    tmp14 = tmp17;
   }
   if (tmp10) {
-    let obj3 = { scaleAmountInPx: 4, style: tmp.pill, onPress: callback, accessibilityRole: "button", accessibilityLabel: formatToPlainStringResult, children: items1 };
-    items1 = [tmp14, , ];
+    const items1 = [tmp.pill, ];
+    let unselectedPill;
     const PressableScale = tmp4(tmp3[15]).PressableScale;
-    let str = "text-default";
+    const tmp24 = closure_6;
+    if (null == target) {
+      unselectedPill = tmp.unselectedPill;
+    }
+    let obj4 = { scaleAmountInPx: 4, style: items1, hitSlop: rect, onPress: callback, accessibilityRole: "button", accessibilityLabel: formatToPlainStringResult, children: items2 };
+    items1[1] = unselectedPill;
+    items2 = [tmp14, , ];
+    let str = "text-subtle";
     const Text = tmp4(tmp3[14]).Text;
     if (null == target) {
-      str = "text-subtle";
+      str = "text-strong";
     }
-    let obj4 = { variant: "body-xs/medium", color: str, lineClamp: 1, style: tmp.label, children: placeholder };
-    items1[1] = closure_5(Text, obj4);
-    const obj5 = { size: "xxs", color: onChange(guilds[4]).colors.ICON_SUBTLE, accessible: false };
-    const ChevronSmallDownIcon = tmp4(tmp3[16]).ChevronSmallDownIcon;
-    items1[2] = closure_5(ChevronSmallDownIcon, obj5);
-    tmp19Result = tmp19(PressableScale, obj3);
+    const obj5 = { variant: "body-sm/medium", color: str, lineClamp: 1, style: tmp.label, children: placeholder };
+    items2[1] = closure_5(Text, obj5);
+    const obj6 = { style: tmp.chevron, importantForAccessibility: "no-hide-descendants", accessibilityElementsHidden: true, children: closure_5(ChevronSmallDownIcon, obj7) };
+    ChevronSmallDownIcon = tmp4(tmp3[16]).ChevronSmallDownIcon;
+    const colors = tmp2(tmp3[3]).colors;
+    obj7 = { size: "xxs", color: null == target ? colors.ICON_DEFAULT : colors.ICON_SUBTLE, accessible: false };
+    items2[2] = closure_5(found, obj6);
+    return tmp24(PressableScale, obj4);
   } else {
-    const obj6 = { style: tmp.pill, accessible: true, accessibilityLabel: formatToPlainStringResult, children: items2 };
-    items2 = [tmp14, ];
-    const obj7 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, style: tmp.label, children: placeholder };
-    items2[1] = closure_5(target(guilds[14]).Text, obj7);
-    tmp19Result = tmp19(found, obj6);
+    const obj8 = { style: tmp.pill, accessible: true, accessibilityLabel: formatToPlainStringResult, children: items3 };
+    items3 = [tmp14, ];
+    const obj9 = { variant: "body-sm/medium", color: "text-subtle", lineClamp: 1, style: tmp.label, children: placeholder };
+    items3[1] = closure_5(target(guilds[14]).Text, obj9);
+    return closure_6(found, obj8);
   }
-  return tmp19Result;
 };

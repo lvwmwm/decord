@@ -1,9 +1,9 @@
-// Module ID: 19541
-// Function ID: 19542
+// Module ID: 19555
+// Function ID: 19556
 // Name: MainTabsChannelScreenStack
-// Dependencies: [32, 19, 17, 19542, 9284, 1071, 5256, 1082, 21, 5398, 1662, 1715, 19543, 19545, 5935, 6215, 5547, 5549, 19546, 5431, 5877, 19547, 12564, 12314, 19548, 1510, 18841, 5992, 12282, 7190, 5539, 18838, 20140, 6067, 18840, 572, 5993, 2]
+// Dependencies: [32, 19, 17, 19556, 9286, 1071, 5256, 1082, 21, 5398, 1662, 1715, 19557, 19559, 5935, 6215, 5547, 5549, 19560, 5431, 5877, 19561, 12575, 12325, 19562, 1510, 18855, 5992, 12293, 7190, 5539, 18852, 20146, 6067, 18854, 572, 5993, 2]
 
-// Module 19541 (MainTabsChannelScreenStack)
+// Module 19555 (MainTabsChannelScreenStack)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants2 from "Constants" /* 1082 */;
 import Link from "Link" /* 1510 */;
@@ -14,15 +14,15 @@ import useChatLayoutDefault from "useChatLayout" /* 5547 */;
 import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5549 */;
 import useMountEffect from "useMountEffect" /* 5935 */;
 import useThemeDefault from "useTheme" /* 6215 */;
-import react_native from "react-native" /* 9284 */;
-import AppChannelTransition from "AppChannelTransition" /* 12314 */;
-import reactDefault from "react" /* 12564 */;
-import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18838 */;
-import MainTabsBackgroundChat from "MainTabsBackgroundChat" /* 18840 */;
-import VisibleChannelScreenStore from "VisibleChannelScreenStore" /* 19542 */;
-import navigationTTIEnabled from "navigationTTIEnabled" /* 19543 */;
-import HideCoveredChannelsExperimentDefault from "HideCoveredChannelsExperiment" /* 19545 */;
-import StandaloneChannelScreenDefault from "StandaloneChannelScreen" /* 19548 */;
+import react_native from "react-native" /* 9286 */;
+import AppChannelTransition from "AppChannelTransition" /* 12325 */;
+import reactDefault from "react" /* 12575 */;
+import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18852 */;
+import MainTabsBackgroundChat from "MainTabsBackgroundChat" /* 18854 */;
+import VisibleChannelScreenStore from "VisibleChannelScreenStore" /* 19556 */;
+import navigationTTIEnabled from "navigationTTIEnabled" /* 19557 */;
+import HideCoveredChannelsExperimentDefault from "HideCoveredChannelsExperiment" /* 19559 */;
+import StandaloneChannelScreenDefault from "StandaloneChannelScreen" /* 19562 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
@@ -48,8 +48,8 @@ let unpackModuleId;
 const _modDef1662 = tmp(1662);
 const _mod1715 = tmp4(1715);
 const react2 = tmp5(5877);
-const useMainTabsChannelScreenStyles = tmp5(19546);
-const ChannelScreenFrameContainerDefault = tmp(19547);
+const useMainTabsChannelScreenStyles = tmp5(19560);
+const ChannelScreenFrameContainerDefault = tmp(19561);
 function EnabledChannelScreenNavigationTTIVisibility(children) {
   let alwaysVisible;
   let highestFullyRenderedScreenIndex;
@@ -471,16 +471,16 @@ let closure_31 = react.memo(function ChannelScreen(transitionState) {
       }
     }
   }, items);
-  const tmpResult = tmp(18841);
+  const tmpResult = tmp(18855);
   const tmp10 = transitionState !== native.TransitionStates.YEETED && !tmp6;
   let obj2 = { canDrag: tmp10, onVisibilityChange: callback, onDragStart: tmp5(5992).dismissKeyboard, startShown: false, openAnimationConfig: prop, closeAnimationConfig: prop1 };
   prop = undefined;
   if (tmp6) {
-    prop = tmp5(12314).APP_CHANNEL_ZOOM_OPEN_CONFIG;
+    prop = tmp5(12325).APP_CHANNEL_ZOOM_OPEN_CONFIG;
   }
   prop1 = undefined;
   if (tmp6) {
-    prop1 = tmp5(12314).APP_CHANNEL_ZOOM_CLOSE_CONFIG;
+    prop1 = tmp5(12325).APP_CHANNEL_ZOOM_CLOSE_CONFIG;
   }
   ({ isDragging, translateX, maxWidth, gesture, panelGestureContext, movePanel } = tmpResult(obj2));
   tmpResult(obj2);
@@ -506,7 +506,7 @@ let closure_31 = react.memo(function ChannelScreen(transitionState) {
   MainTabsChannelScreenStackTsx8.__initData = tmp14;
   progress = tmp5Result5.useDerivedValue(MainTabsChannelScreenStackTsx8);
   const tmp17 = useIsCompletelyCovered(index, highestFullyRenderedScreenIndex, translateX);
-  const disallowGesture = obj3.useContext(tmp(12282)).disallowGesture;
+  const disallowGesture = obj3.useContext(tmp(12293)).disallowGesture;
   const items3 = [closure_29, translateX, maxWidth];
   c0 = undefined;
   c1 = undefined;
@@ -604,7 +604,7 @@ let closure_31 = react.memo(function ChannelScreen(transitionState) {
   const obj6 = { gesture, children: ref3(Provider, obj7) };
   const GestureDetector = tmp5(7190).GestureDetector;
   obj7 = { value: panelGestureContext, children: tmp30(View, obj8) };
-  Provider = tmp5(12282).MainTabsChannelScreenStackContext.Provider;
+  Provider = tmp5(12293).MainTabsChannelScreenStackContext.Provider;
   const items8 = [mainTabsChannelScreenStyles, ];
   let onyxContainerStyles;
   View = tmp(1662).View;
@@ -638,7 +638,7 @@ let closure_31 = react.memo(function ChannelScreen(transitionState) {
   items9 = [ref3(Freeze, obj9), ];
   let tmp29Result = null;
   if (!tmp6) {
-    tmp29Result = tmp29(tmp5(19547).ChannelScreenFrameTopBorder, {});
+    tmp29Result = tmp29(tmp5(19561).ChannelScreenFrameTopBorder, {});
   }
   items9[1] = tmp29Result;
   return ref3(GestureDetector, obj6);
@@ -668,7 +668,7 @@ const memoResult = react.memo(function MainTabsChannelScreenStack(screens) {
   let tmp25;
   let tmp39;
   let tmp55;
-  const f121516 = () => {
+  const f121635 = () => {
     const tmp2 = maxWidth > 0 && translateX.get() >= 0.97 * tmp;
     return tmp2;
   };
@@ -719,14 +719,14 @@ const memoResult = react.memo(function MainTabsChannelScreenStack(screens) {
     return str;
   }), 2);
   [tmp11, tmp12] = tmp10;
-  [tmp14, tmp15] = navigationTTIStackVisible(translateX.useState(f121516), 2);
+  [tmp14, tmp15] = navigationTTIStackVisible(translateX.useState(f121635), 2);
   const items = [closure_33, translateX, maxWidth, tmp7, isDragging];
   let c0;
   let c1;
   let c2;
   let c3;
   [tmp17, tmp18, tmp19, tmp20, tmp21] = items;
-  const tmp13 = navigationTTIStackVisible(translateX.useState(f121516), 2);
+  const tmp13 = navigationTTIStackVisible(translateX.useState(f121635), 2);
   const tmp6Result = tmp6(tmp2[10]);
   class MainTabsChannelScreenStackTsx11 {
     constructor() {

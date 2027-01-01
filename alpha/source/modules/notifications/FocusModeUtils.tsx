@@ -1,10 +1,10 @@
-// Module ID: 11590
-// Function ID: 11591
+// Module ID: 11601
+// Function ID: 11602
 // Name: FocusModeUtils
-// Dependencies: [7976, 5343, 1071, 5226, 5231, 1229, 1259, 5833, 1114, 11591, 2]
+// Dependencies: [7976, 5343, 1071, 5226, 5231, 1229, 1259, 5833, 1114, 11602, 2]
 // Exports: getFocusModeEnabled, setFocusMode, useFocusModeEnabled
 
-// Module 11590 (FocusModeUtils)
+// Module 11601 (FocusModeUtils)
 import wrappers from "wrappers" /* 1229 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserSettings from "UserSettings" /* 5226 */;

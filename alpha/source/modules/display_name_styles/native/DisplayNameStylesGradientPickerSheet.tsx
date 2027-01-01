@@ -1,16 +1,16 @@
-// Module ID: 18085
-// Function ID: 18086
+// Module ID: 18099
+// Function ID: 18100
 // Name: DisplayNameStylesGradientPickerSheet
-// Dependencies: [32, 19, 17, 18076, 1071, 21, 5398, 575, 1403, 10671, 1400, 18077, 5837, 1259, 5835, 13177, 7819, 18072, 5940, 1114, 5953, 1089, 18086, 12, 7032, 2]
+// Dependencies: [32, 19, 17, 18090, 1071, 21, 5398, 575, 1403, 10673, 1400, 18091, 5837, 1259, 5835, 13188, 7819, 18086, 5940, 1114, 5953, 1089, 18100, 12, 7032, 2]
 // Exports: default
 
-// Module 18085 (DisplayNameStylesGradientPickerSheet)
+// Module 18099 (DisplayNameStylesGradientPickerSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import HapticUtils from "HapticUtils" /* 5837 */;
-import DisplayNameStylesColorPickerConstants from "DisplayNameStylesColorPickerConstants" /* 18076 */;
+import DisplayNameStylesColorPickerConstants from "DisplayNameStylesColorPickerConstants" /* 18090 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

@@ -12,8 +12,6 @@ import module_1662_mod from "module_1662" /* 1662 */;
 import BottomSheetModal from "BottomSheetModal" /* 7162 */;
 import size from "module_2" /* 2 */;
 
-let keyExtractor;
-
 let closure_4;
 let hasOwnProperty;
 let metroRequire;
@@ -84,7 +82,7 @@ export default function FastestList(ref) {
   }
   ({ keyboardDismissMode, inActionSheet } = merged);
   let tmp4 = undefined !== inActionSheet;
-  keyExtractor = merged.keyExtractor;
+  const keyExtractor = merged.keyExtractor;
   if (tmp4) {
     tmp4 = inActionSheet;
   }

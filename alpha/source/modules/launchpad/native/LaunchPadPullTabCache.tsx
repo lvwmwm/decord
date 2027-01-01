@@ -1,15 +1,15 @@
-// Module ID: 20433
-// Function ID: 20434
+// Module ID: 20439
+// Function ID: 20440
 // Name: LaunchPadPullTabCache
-// Dependencies: [12524, 510, 1383, 6764, 1503, 2]
+// Dependencies: [12535, 510, 1383, 6764, 1503, 2]
 // Exports: clearLaunchPadPullTabExclusionRect, getLaunchPadPullTabPositionCached, persistLaunchPadPullTabPosition, setLaunchPadPullTabPositionCached
 
-// Module 20433 (LaunchPadPullTabCache)
+// Module 20439 (LaunchPadPullTabCache)
 import Storage2 from "Storage" /* 510 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import useWindowDimensions from "useWindowDimensions" /* 1503 */;
 import react_nativeDefault from "react-native" /* 6764 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 12524 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 12535 */;
 import size from "module_2" /* 2 */;
 
 let _undefined;

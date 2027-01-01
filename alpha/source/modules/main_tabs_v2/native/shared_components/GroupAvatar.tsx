@@ -1,10 +1,10 @@
-// Module ID: 16450
-// Function ID: 16451
+// Module ID: 16464
+// Function ID: 16465
 // Name: GroupAvatar
-// Dependencies: [19, 17, 5399, 21, 5398, 575, 5926, 5531, 671, 5405, 16451, 6876, 563, 1662, 5952, 5937, 5947, 6122, 2]
+// Dependencies: [19, 17, 5399, 21, 5398, 575, 5926, 5531, 671, 5405, 16465, 6876, 563, 1662, 5952, 5937, 5947, 6122, 2]
 // Exports: default, getTileCountTextStyle
 
-// Module 16450 (GroupAvatar)
+// Module 16464 (GroupAvatar)
 import react_native from "react-native" /* 17 */;
 import react2 from "react" /* 19 */;
 import nativeDefault from "native" /* 575 */;

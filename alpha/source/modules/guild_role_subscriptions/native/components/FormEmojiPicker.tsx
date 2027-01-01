@@ -1,13 +1,13 @@
-// Module ID: 21394
-// Function ID: 21395
+// Module ID: 21400
+// Function ID: 21401
 // Name: FormEmojiPicker
-// Dependencies: [19, 1395, 21, 5344, 17966, 5348, 1114, 17965, 7023, 9723, 5926, 12113, 2]
+// Dependencies: [19, 1395, 21, 5344, 17980, 5348, 1114, 17979, 7023, 9725, 5926, 12124, 2]
 // Exports: default
 
-// Module 21394 (FormEmojiPicker)
+// Module 21400 (FormEmojiPicker)
 import Fragment from "Fragment" /* 21 */;
 import EmojiConstants from "EmojiConstants" /* 1395 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 12113 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 12124 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -32,7 +32,7 @@ export default function FormEmojiPicker(emoji) {
     }
     emojiId = convertSurrogateToName(emojiName, false);
   }
-  let obj = guildId(17966);
+  let obj = guildId(17980);
   const emojiByIdOrName = obj.useEmojiByIdOrName(guildId, emojiId);
   let allEmojiNamesString = null;
   if (null != emojiByIdOrName) {
@@ -42,12 +42,12 @@ export default function FormEmojiPicker(emoji) {
   const intl = tmp4(1114).intl;
   const stringResult = intl.string(guildId(1114).t.gXAN3P);
   if (null != emojiId) {
-    tmp10 = jsx(onChange(17965), { guildId, id: emojiId });
+    tmp10 = jsx(onChange(17979), { guildId, id: emojiId });
     tmp9 = jsx;
   } else {
     tmp9 = jsx;
     const Icon = tmp4(7023).TableRow.Icon;
-    tmp10 = <Icon IconComponent={guildId(9723).ReactionIcon} />;
+    tmp10 = <Icon IconComponent={guildId(9725).ReactionIcon} />;
   }
   const obj4 = {
     icon: tmp10,

@@ -1,30 +1,30 @@
-// Module ID: 15363
-// Function ID: 15364
+// Module ID: 15377
+// Function ID: 15378
 // Name: MediaMessagePreview
-// Dependencies: [32, 19, 17, 8451, 8479, 5250, 6334, 9205, 1071, 21, 8588, 8876, 5398, 9137, 10257, 1662, 1715, 575, 15364, 504, 12164, 1114, 11, 15365, 12654, 12100, 8629, 12765, 7190, 12902, 12721, 5966, 2]
+// Dependencies: [32, 19, 17, 8452, 8480, 5250, 6334, 9206, 1071, 21, 8589, 8877, 5398, 9138, 10259, 1662, 1715, 575, 15378, 504, 12175, 1114, 11, 15379, 12665, 12111, 8630, 12776, 7190, 12913, 12732, 5966, 2]
 // Exports: default
 
-// Module 15363 (MediaMessagePreview)
+// Module 15377 (MediaMessagePreview)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
-import RowGeneratorDefault from "RowGenerator" /* 8588 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8876 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 12100 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12654 */;
-import handleMessagesTapLink from "handleMessagesTapLink" /* 12721 */;
-import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewActionSheet" /* 15365 */;
+import RowGeneratorDefault from "RowGenerator" /* 8589 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8877 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 12111 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12665 */;
+import handleMessagesTapLink from "handleMessagesTapLink" /* 12732 */;
+import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewActionSheet" /* 15379 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8451 */;
-import SearchMessageStore from "SearchMessageStore" /* 8479 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8452 */;
+import SearchMessageStore from "SearchMessageStore" /* 8480 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MessageStore from "MessageStore" /* 6334 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 9205 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 9206 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -315,7 +315,7 @@ export default function MediaMessagePreview(channelId) {
           const merged = Object.assign(reaction);
           tmp7 = obj;
         }
-        const result = handleAddOrRemoveReaction(tmp6, channel, tmp7, isBurst, tmp3(8629).ReactionLocations.MOBILE_MEDIA_VIEWER);
+        const result = handleAddOrRemoveReaction(tmp6, channel, tmp7, isBurst, tmp3(8630).ReactionLocations.MOBILE_MEDIA_VIEWER);
       }
     }
   }, items7);

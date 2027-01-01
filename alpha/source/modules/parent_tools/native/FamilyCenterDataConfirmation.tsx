@@ -1,10 +1,10 @@
-// Module ID: 13280
-// Function ID: 13281
+// Module ID: 13291
+// Function ID: 13292
 // Name: FamilyCenterDataConfirmation
-// Dependencies: [19, 21, 5925, 5926, 7114, 7023, 8580, 1114, 2935, 13281, 6125, 10997, 6979, 13283, 8258, 13285, 11811, 6144, 13286, 10947, 7107, 2]
+// Dependencies: [19, 21, 5925, 5926, 7114, 7023, 8581, 1114, 2935, 13292, 6125, 10999, 6979, 13294, 8259, 13296, 11822, 6144, 13297, 10949, 7107, 2]
 // Exports: default
 
-// Module 13280 (FamilyCenterDataConfirmation)
+// Module 13291 (FamilyCenterDataConfirmation)
 import intl37 from "intl" /* 1114 */;
 import _modDef2935 from "module_2935" /* 2935 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
@@ -15,15 +15,15 @@ import ForumIcon from "ForumIcon" /* 6979 */;
 import TableRow2 from "TableRow" /* 7023 */;
 import XSmallIcon from "XSmallIcon" /* 7107 */;
 import TableRowGroup2 from "TableRowGroup" /* 7114 */;
-import CreditCardIcon from "CreditCardIcon" /* 8258 */;
-import useSubscriptionParentalConsentEnabledDefault from "useSubscriptionParentalConsentEnabled" /* 8580 */;
-import SettingsIcon from "SettingsIcon" /* 10947 */;
-import ServerIcon from "ServerIcon" /* 10997 */;
-import FlagIcon from "FlagIcon" /* 11811 */;
-import useAgeSpecificText12 from "useAgeSpecificText" /* 13281 */;
-import PhoneIcon from "PhoneIcon" /* 13283 */;
-import GiftIcon from "GiftIcon" /* 13285 */;
-import PiggyBankIcon from "PiggyBankIcon" /* 13286 */;
+import CreditCardIcon from "CreditCardIcon" /* 8259 */;
+import useSubscriptionParentalConsentEnabledDefault from "useSubscriptionParentalConsentEnabled" /* 8581 */;
+import SettingsIcon from "SettingsIcon" /* 10949 */;
+import ServerIcon from "ServerIcon" /* 10999 */;
+import FlagIcon from "FlagIcon" /* 11822 */;
+import useAgeSpecificText12 from "useAgeSpecificText" /* 13292 */;
+import PhoneIcon from "PhoneIcon" /* 13294 */;
+import GiftIcon from "GiftIcon" /* 13296 */;
+import PiggyBankIcon from "PiggyBankIcon" /* 13297 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

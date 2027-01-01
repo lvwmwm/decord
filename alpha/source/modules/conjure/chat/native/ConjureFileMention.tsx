@@ -1,10 +1,10 @@
-// Module ID: 11205
-// Function ID: 11206
+// Module ID: 11207
+// Function ID: 11208
 // Name: ConjureFileMention
-// Dependencies: [5, 19, 17, 21, 5398, 575, 11202, 11206, 11209, 5926, 1114, 4499, 11169, 11213, 2128, 2]
+// Dependencies: [5, 19, 17, 21, 5398, 575, 11204, 11208, 11211, 5926, 1114, 4499, 11171, 11215, 2128, 2]
 // Exports: default
 
-// Module 11205 (ConjureFileMention)
+// Module 11207 (ConjureFileMention)
 import nativeDefault from "native" /* 575 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -50,12 +50,12 @@ export default function ConjureFileMention(variant) {
   let context;
   const tmp = closure_9();
   const tmp3 = dependencyMap;
-  context = react.useContext(context(11202).ConjureFileMentionProjectContext);
-  let obj = context(11206);
+  context = react.useContext(context(11204).ConjureFileMentionProjectContext);
+  let obj = context(11208);
   const conjureStoredAttachment = obj.useConjureStoredAttachment(context, attachmentId);
   const obj2 = { style: tmp.chip, children: items };
   let obj3 = { projectId: context, file: conjureStoredAttachment, style: tmp.thumbnail, iconColor: conjureStoredAttachment(575).colors.MENTION_FOREGROUND };
-  const tmp10 = conjureStoredAttachment(11209);
+  const tmp10 = conjureStoredAttachment(11211);
   items = [closure_7(tmp10, obj3), ];
   let obj4 = { variant: str, style: tmp.name, children: name };
   name = undefined;
@@ -75,7 +75,7 @@ export default function ConjureFileMention(variant) {
   if (null != context) {
     tmp8Result = tmp6Result;
     if (null != conjureStoredAttachment) {
-      const CONJURE_VIEWABLE_IMAGE_TYPES = tmp2(11169).CONJURE_VIEWABLE_IMAGE_TYPES;
+      const CONJURE_VIEWABLE_IMAGE_TYPES = tmp2(11171).CONJURE_VIEWABLE_IMAGE_TYPES;
       tmp8Result = tmp6Result;
       if (CONJURE_VIEWABLE_IMAGE_TYPES.has(conjureStoredAttachment.content_type)) {
         let obj5 = {

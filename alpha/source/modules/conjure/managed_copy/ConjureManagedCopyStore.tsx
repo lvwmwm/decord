@@ -1,9 +1,9 @@
-// Module ID: 8061
-// Function ID: 8062
+// Module ID: 8062
+// Function ID: 8063
 // Name: ConjureManagedCopyStore
 // Dependencies: [504, 572, 2]
 
-// Module 8061 (ConjureManagedCopyStore)
+// Module 8062 (ConjureManagedCopyStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

@@ -1,7 +1,7 @@
 // Module ID: 5983
 // Function ID: 5984
 // Name: StreamRTCConnectionStore
-// Dependencies: [2148, 502, 2140, 5787, 5595, 1071, 5984, 38, 5986, 12, 5988, 9568, 572, 5624, 1383, 504, 6099, 2]
+// Dependencies: [2148, 502, 2140, 5787, 5595, 1071, 5984, 38, 5986, 12, 5988, 9570, 572, 5624, 1383, 504, 6099, 2]
 
 // Module 5983 (StreamRTCConnectionStore)
 import _modDef12 from "module_12" /* 12 */;
@@ -12,7 +12,7 @@ import Constants2 from "Constants" /* 5984 */;
 import StreamRTCConnectionDefault from "StreamRTCConnection" /* 5986 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5988 */;
 import canSpectateDefault from "canSpectate" /* 6099 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9568 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9570 */;
 import RunningGameStore from "RunningGameStore" /* 2148 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
@@ -27,7 +27,7 @@ let c9;
 let obj2;
 let tmp;
 const BaseConnectionEvent = tmp(5624);
-const f92915 = (destroy, arg1) => {
+const f92979 = (destroy, arg1) => {
   let str = "receiver-disconnect";
   destroy = destroy.destroy;
   if (destroy.isOwner) {
@@ -206,12 +206,12 @@ if (MediaEngineStore.isSupported()) {
     CONNECTION_OPEN: function handleConnectionOpen(sessionId) {
         sessionId = sessionId.sessionId;
         const arr = _modDef12;
-        const item = arr.forEach(closure_18, f92915);
+        const item = arr.forEach(closure_18, f92979);
       },
     CONNECTION_CLOSED: function handleConnectionClosed() {
         let c3 = null;
         const arr = _modDef12;
-        const item = arr.forEach(closure_18, f92915);
+        const item = arr.forEach(closure_18, f92979);
       },
     RTC_CONNECTION_STATE: handleRtcAction,
     RTC_CONNECTION_PING: handleRtcAction,

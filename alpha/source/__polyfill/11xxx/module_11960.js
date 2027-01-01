@@ -1,106 +1,89 @@
 // Module ID: 11960
 // Function ID: 11961
-// Dependencies: [11961, 11963, 11964, 11965, 11966, 11967, 11968, 11888, 11895, 11897, 11969, 11970, 11934, 11928]
-// Exports: createCasualConfiguration, parse, parseDate
+// Dependencies: [41, 42, 93, 95, 98, 11908, 11910]
 
 // Module 11960
-import includeCommonConfiguration2 from "includeCommonConfiguration" /* 11928 */;
-import _mod11934 from "module_11934" /* 11934 */;
-import _mod11961 from "module_11961" /* 11961 */;
-import _mod11963 from "module_11963" /* 11963 */;
-import _mod11964 from "module_11964" /* 11964 */;
-import _mod11965 from "module_11965" /* 11965 */;
-import _mod11966 from "module_11966" /* 11966 */;
-import _mod11967 from "module_11967" /* 11967 */;
-import _mod11968 from "module_11968" /* 11968 */;
-import _mod11969 from "module_11969" /* 11969 */;
-import _mod11970 from "module_11970" /* 11970 */;
-import { Chrono } from "module_11888" /* 11888 */;
+import Meridiem from "Meridiem" /* 11908 */;
+import AbstractParserWithWordBoundaryChecking from "AbstractParserWithWordBoundaryChecking" /* 11910 */;
+import _classCallCheck from "_classCallCheck" /* 41 */;
+import _createClass from "_createClass" /* 42 */;
+import c3 from "_possibleConstructorReturn" /* 93 */;
+import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
+import _inherits from "_inherits" /* 98 */;
 
-const require = globalThis.__r;
+function _isNativeReflectConstruct() {
+  try {
+    const _Boolean = Boolean;
+    const _Reflect = Reflect;
+    const _Boolean2 = Boolean;
+    let closure_0 = !valueOf.call(Reflect.construct(Boolean, [], () => {
 
-function createConfiguration(flag) {
-  let items;
-  let items1;
-  if (flag === undefined) {
-    flag = true;
+    }));
+    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
+      return closure_0;
+    };
+    return _isNativeReflectConstruct();
+  } catch (err) {
   }
-  const obj = { parsers: items, refiners: items1 };
-  const includeCommonConfiguration = includeCommonConfiguration2.includeCommonConfiguration;
-  items = [new module_11961.default(), , , , ];
-  new module_11961.default();
-  items[1] = new module_11965.default();
-  new module_11965.default();
-  items[2] = new module_11970.default();
-  new module_11970.default();
-  items[3] = new module_11966.default();
-  new module_11966.default();
-  items[4] = new module_11967.default();
-  new module_11967.default();
-  items1 = [new module_11969.default(), , ];
-  new module_11969.default();
-  items1[1] = new module_11968.default();
-  new module_11968.default();
-  items1[2] = new module_11963.default();
-  new module_11963.default();
-  const result = includeCommonConfiguration(obj, flag);
-  const refiners = result.refiners;
-  result.refiners = refiners.filter((item) => !(item instanceof module_11934.default));
-  return result;
 }
-const fn = this && this.__importDefault || ((__esModule) => {
-  let tmp2;
-  const tmp = __esModule;
-  if (!tmp) {
-    tmp2 = { default: __esModule };
-    const obj = { default: __esModule };
-  } else {
-    tmp2 = __esModule;
+class FRCasualTimeParser {
+  constructor() {
+    let constructResult;
+    const self = this;
+    _classCallCheck(this, FRCasualTimeParser);
+    const obj = _getPrototypeOf(FRCasualTimeParser);
+    const tmp2 = _getPrototypeOf;
+    const tmp3 = c3;
+    if (_isNativeReflectConstruct()) {
+      const _Reflect = Reflect;
+      constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
+    } else {
+      constructResult = obj(...arguments);
+    }
+    return tmp3(self, constructResult);
   }
-  return tmp2;
-});
-function createCasualConfiguration() {
-  const tmp = createConfiguration(false);
-  const parsers = tmp.parsers;
-  const unshift = parsers.unshift;
-  const _default = new module_11964.default();
-  unshift(_default);
-  return tmp;
 }
-const module_11961 = fn(_mod11961);
-const module_11963 = fn(_mod11963);
-const module_11964 = fn(_mod11964);
-const module_11965 = fn(_mod11965);
-const module_11966 = fn(_mod11966);
-const module_11967 = fn(_mod11967);
-const module_11968 = fn(_mod11968);
-const module_11969 = fn(_mod11969);
-const module_11970 = fn(_mod11970);
-const module_11934 = fn(_mod11934);
-const configuration = createConfiguration(false);
-let parsers = configuration.parsers;
-let unshift = parsers.unshift;
-let _default = new module_11964.default();
-unshift(_default);
-const chrono = new Chrono(configuration);
-const chrono1 = new require("module_11888").Chrono(createConfiguration(true));
-const Chrono_export = require("module_11888").Chrono;
+_inherits(FRCasualTimeParser, AbstractParserWithWordBoundaryChecking.AbstractParserWithWordBoundaryChecking);
+const entry = {
+  key: "innerPattern",
+  value: function innerPattern(arg0) {
+    return /(cet?)?\s*(matin|soir|après-midi|aprem|a midi|à minuit)(?=\W|$)/i;
+  }
+};
+const items = [
+  entry,
+  {
+    key: "innerExtract",
+    value: function innerExtract(createParsingComponents, arg1) {
+      const str = arg1[2];
+      const formatted = str.toLowerCase();
+      const parsingComponents = createParsingComponents.createParsingComponents();
+      if ("apr\u00E8s-midi" !== formatted) {
+        if ("aprem" !== formatted) {
+          if ("soir" === formatted) {
+            parsingComponents.imply("hour", 18);
+            parsingComponents.imply("minute", 0);
+            parsingComponents.imply("meridiem", Meridiem.Meridiem.PM);
+          } else if ("matin" === formatted) {
+            parsingComponents.imply("hour", 8);
+            parsingComponents.imply("minute", 0);
+            parsingComponents.imply("meridiem", Meridiem.Meridiem.AM);
+          } else if ("a midi" === formatted) {
+            parsingComponents.imply("hour", 12);
+            parsingComponents.imply("minute", 0);
+            parsingComponents.imply("meridiem", Meridiem.Meridiem.AM);
+          } else if ("\u00E0 minuit" === formatted) {
+            parsingComponents.imply("hour", 0);
+            parsingComponents.imply("meridiem", Meridiem.Meridiem.AM);
+          }
+        }
+        return parsingComponents;
+      }
+      parsingComponents.imply("hour", 14);
+      parsingComponents.imply("minute", 0);
+      parsingComponents.imply("meridiem", Meridiem.Meridiem.PM);
+    }
+  }
+];
 
-export function parse(arg0, arg1, arg2) {
-  const casual = exports.casual;
-  return casual.parse(arg0, arg1, arg2);
-}
-export function parseDate(arg0, arg1, arg2) {
-  const casual = exports.casual;
-  return casual.parseDate(arg0, arg1, arg2);
-}
-export { createCasualConfiguration };
-export { createConfiguration };
-export { Chrono_export as Chrono };
-export const ParsingResult = require("ReferenceWithTimezone").ParsingResult;
-export const ParsingComponents = require("ReferenceWithTimezone").ParsingComponents;
-export const ReferenceWithTimezone = require("ReferenceWithTimezone").ReferenceWithTimezone;
-export const Meridiem = require("Meridiem").Meridiem;
-export const Weekday = require("Meridiem").Weekday;
-export const casual = chrono;
-export const strict = chrono1;
+export default _createClass(FRCasualTimeParser, items);

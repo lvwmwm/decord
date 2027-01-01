@@ -1,12 +1,12 @@
-// Module ID: 17688
-// Function ID: 17689
+// Module ID: 17702
+// Function ID: 17703
 // Name: useBountyRecurringSwipeUpNux
-// Dependencies: [32, 9915, 5234, 2]
+// Dependencies: [32, 9917, 5234, 2]
 // Exports: useBountyRecurringSwipeUpNux
 
-// Module 17688 (useBountyRecurringSwipeUpNux)
+// Module 17702 (useBountyRecurringSwipeUpNux)
 import dismissible_content from "dismissible_content" /* 5234 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9915 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9917 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

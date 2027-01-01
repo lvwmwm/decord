@@ -1,15 +1,15 @@
-// Module ID: 18436
-// Function ID: 18437
+// Module ID: 18450
+// Function ID: 18451
 // Name: CaptchaTestModal
-// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 18437, 18438, 6117, 5926, 1189, 7791, 5940, 5974, 7051, 7535, 1114, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 18451, 18452, 6117, 5926, 1189, 7791, 5940, 5974, 7051, 7535, 1114, 2]
 // Exports: default
 
-// Module 18436 (CaptchaTestModal)
+// Module 18450 (CaptchaTestModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
-import CaptchaTestUtils from "CaptchaTestUtils" /* 18437 */;
-import CaptchaTestActionCreators from "CaptchaTestActionCreators" /* 18438 */;
+import CaptchaTestUtils from "CaptchaTestUtils" /* 18451 */;
+import CaptchaTestActionCreators from "CaptchaTestActionCreators" /* 18452 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

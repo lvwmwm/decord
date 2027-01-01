@@ -1,17 +1,17 @@
-// Module ID: 14040
-// Function ID: 14041
+// Module ID: 14053
+// Function ID: 14054
 // Name: ChatInputRightActions
-// Dependencies: [32, 19, 17, 11497, 21, 5398, 575, 5917, 5431, 14041, 1635, 13830, 11498, 1662, 11496, 13885, 2]
+// Dependencies: [32, 19, 17, 11508, 21, 5398, 575, 5917, 5431, 14054, 1635, 13841, 11509, 1662, 11507, 13896, 2]
 
-// Module 14040 (ChatInputRightActions)
+// Module 14053 (ChatInputRightActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import native from "native" /* 5431 */;
-import ChatInputActionButtonTransitionItem from "ChatInputActionButtonTransitionItem" /* 11496 */;
-import ChatInputConstants from "ChatInputConstants" /* 11497 */;
-import useChatInputFloatingBounceDefault from "useChatInputFloatingBounce" /* 11498 */;
-import ChatInputActionButtonGiftOrThreadDefault from "ChatInputActionButtonGiftOrThread" /* 13885 */;
+import ChatInputActionButtonTransitionItem from "ChatInputActionButtonTransitionItem" /* 11507 */;
+import ChatInputConstants from "ChatInputConstants" /* 11508 */;
+import useChatInputFloatingBounceDefault from "useChatInputFloatingBounce" /* 11509 */;
+import ChatInputActionButtonGiftOrThreadDefault from "ChatInputActionButtonGiftOrThread" /* 13896 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -80,12 +80,12 @@ class ChatInputRightActions {
     items1 = [tmp15Result, ];
     if (null != suggestedExpressions) {
       const obj5 = { ref: suggestedExpressionsRef, active: keyboardType === channel(1635).KeyboardTypes.EXPRESSION, showKeyboardIcon, onPress: onPressExpression, channel };
-      const EmojiSuggestionChatButton = tmp(14041).EmojiSuggestionChatButton;
+      const EmojiSuggestionChatButton = tmp(14054).EmojiSuggestionChatButton;
       const merged = Object.assign(suggestedExpressions);
       tmp19 = closure_7(EmojiSuggestionChatButton, obj5);
     } else {
       const obj6 = { active: keyboardType === channel(1635).KeyboardTypes.EXPRESSION, showKeyboardIcon, onPress: onPressExpression };
-      const tmp3Result = tmp3(13830);
+      const tmp3Result = tmp3(13841);
       tmp19 = closure_7(tmp3Result, obj6);
     }
     items1[1] = tmp19;

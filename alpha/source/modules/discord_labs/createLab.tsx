@@ -1,10 +1,10 @@
-// Module ID: 16253
-// Function ID: 16254
+// Module ID: 16267
+// Function ID: 16268
 // Name: createLab
 // Dependencies: [2]
 // Exports: default
 
-// Module 16253 (createLab)
+// Module 16267 (createLab)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/discord_labs/createLab.tsx");

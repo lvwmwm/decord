@@ -1,12 +1,12 @@
-// Module ID: 16263
-// Function ID: 16264
+// Module ID: 16277
+// Function ID: 16278
 // Name: ContentInventoryExperiments
-// Dependencies: [5825, 1456, 5822, 9196, 2]
+// Dependencies: [5825, 1456, 5822, 9197, 2]
 // Exports: isEligibleForContentInventoryV1, isEligibleForImpressionCapping
 
-// Module 16263 (ContentInventoryExperiments)
+// Module 16277 (ContentInventoryExperiments)
 import ExperimentConstants from "ExperimentConstants" /* 5825 */;
-import ICYMIExperiment from "ICYMIExperiment" /* 9196 */;
+import ICYMIExperiment from "ICYMIExperiment" /* 9197 */;
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import createExperiment from "module_5822" /* 5822 */;
 import size from "module_2" /* 2 */;

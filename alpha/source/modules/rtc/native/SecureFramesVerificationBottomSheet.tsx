@@ -1,15 +1,15 @@
-// Module ID: 9559
-// Function ID: 9560
+// Module ID: 9561
+// Function ID: 9562
 // Name: SecureFramesVerificationBottomSheet
-// Dependencies: [19, 17, 9545, 21, 5398, 575, 9552, 5835, 7819, 7818, 7878, 7032, 1114, 5926, 5925, 6986, 9557, 9560, 2]
+// Dependencies: [19, 17, 9547, 21, 5398, 575, 9554, 5835, 7819, 7818, 7878, 7032, 1114, 5926, 5925, 6986, 9559, 9562, 2]
 // Exports: default
 
-// Module 9559 (SecureFramesVerificationBottomSheet)
+// Module 9561 (SecureFramesVerificationBottomSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import react from "react" /* 19 */;
-import SecureFramesConstants from "SecureFramesConstants" /* 9545 */;
+import SecureFramesConstants from "SecureFramesConstants" /* 9547 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -54,7 +54,7 @@ export default function SecureFramesVerificationBottomSheet(onShareClick) {
   onShareClick = onShareClick.onShareClick;
   ({ title, subtitle, footer, epochAuthenticator } = onShareClick);
   const tmp = closure_10();
-  let obj = onShareClick(9552);
+  let obj = onShareClick(9554);
   let obj2 = { fingerprintBase64: epochAuthenticator, chunkSize, desiredLength };
   const readableSecureFramesFingerprint = obj.useReadableSecureFramesFingerprint(obj2);
   const items = [readableSecureFramesFingerprint, onShareClick];
@@ -92,7 +92,7 @@ export default function SecureFramesVerificationBottomSheet(onShareClick) {
   items1[2] = closure_8(onShareClick(5926).Text, obj11);
   items2 = [closure_9(Stack, obj8), , ];
   const obj12 = { title: intl3.string(onShareClick(1114).t.cgBTyO), trailing: tmp7Result, chunks: readableSecureFramesFingerprint, columns };
-  const tmp11 = readableSecureFramesFingerprint(9557);
+  const tmp11 = readableSecureFramesFingerprint(9559);
   intl3 = onShareClick(1114).intl;
   tmp7Result = null != readableSecureFramesFingerprint;
   const tmp10 = readableSecureFramesFingerprint;
@@ -101,7 +101,7 @@ export default function SecureFramesVerificationBottomSheet(onShareClick) {
   tmp9 = View;
   if (tmp7Result) {
     const obj13 = { chunks: readableSecureFramesFingerprint };
-    tmp7Result = tmp7(tmp10(9560), obj13);
+    tmp7Result = tmp7(tmp10(9562), obj13);
   }
   items2[1] = closure_8(tmp11, obj12);
   const obj14 = { style: tmp.footer, variant: "body-xs/normal", color: "text-muted", children: footer };

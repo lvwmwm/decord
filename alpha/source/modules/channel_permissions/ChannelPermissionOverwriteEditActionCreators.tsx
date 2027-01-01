@@ -1,15 +1,15 @@
-// Module ID: 20249
-// Function ID: 20250
+// Module ID: 20255
+// Function ID: 20256
 // Name: ChannelPermissionOverwriteEditActionCreators
-// Dependencies: [5, 5250, 20244, 572, 6117, 1114, 20245, 8191, 2]
+// Dependencies: [5, 5250, 20250, 572, 6117, 1114, 20251, 8192, 2]
 // Exports: updateChannelPermissionOverwrite
 
-// Module 20249 (ChannelPermissionOverwriteEditActionCreators)
+// Module 20255 (ChannelPermissionOverwriteEditActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1114 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
-import ChannelPermissionOverwriteEditStore2 from "ChannelPermissionOverwriteEditStore" /* 20244 */;
-import ChannelPermissionOverwriteEditUtils from "ChannelPermissionOverwriteEditUtils" /* 20245 */;
+import ChannelPermissionOverwriteEditStore2 from "ChannelPermissionOverwriteEditStore" /* 20250 */;
+import ChannelPermissionOverwriteEditUtils from "ChannelPermissionOverwriteEditUtils" /* 20251 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
@@ -364,7 +364,7 @@ obj = function _drainPendingEdits() {
                       readyEdits = c5.getReadyEdits(closure_0, pendingEdits);
                       if (0 === readyEdits.length) {
                         c7 = 3;
-                        const obj4 = { value: { v: "DARK" }, done: true };
+                        const obj4 = { value: { v: "diversity" }, done: true };
                         return obj4;
                       } else {
                         mapped = readyEdits.map((editId) => {
@@ -411,7 +411,7 @@ obj = function _drainPendingEdits() {
                       return obj7;
                     } else {
                       c7 = 3;
-                      const obj8 = { value: { v: "DARK" }, done: true };
+                      const obj8 = { value: { v: "diversity" }, done: true };
                       return obj8;
                     }
                   } else if (2 === c6) {

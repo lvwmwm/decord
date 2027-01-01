@@ -273,6 +273,12 @@ class MediaEngineDummy extends TypedEventEmitter {
   stopLocalAudioRecording() {
 
   }
+  startMicrophoneStream() {
+
+  }
+  stopMicrophoneStream() {
+    return Promise.resolve();
+  }
   setHasFullbandPerformance() {
 
   }

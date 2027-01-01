@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 16, height: 16, scales: [2, 3], hash: "de6bb74b78332a933e174456e46a03a0", name: "header_arrow_right", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/guild_member_verification/images", scales: [1], hash: "2746c5a4807bd8fed5684997fd5eedb2", name: "wavingHandLottieAnimation", type: "lottiejson" });

@@ -1,10 +1,10 @@
-// Module ID: 19985
-// Function ID: 19986
+// Module ID: 19991
+// Function ID: 19992
 // Name: AppChannel
-// Dependencies: [32, 19, 17, 14928, 19986, 9309, 1071, 21, 575, 5398, 19611, 9300, 19987, 9301, 1114, 2030, 7519, 12283, 12273, 19988, 19687, 12310, 14927, 19686, 13053, 7906, 5966, 13057, 12308, 19991, 11047, 19992, 7836, 6122, 1419, 11326, 5940, 19684, 12314, 5917, 19995, 1662, 5937, 5943, 1715, 572, 9245, 5992, 7057, 10135, 19996, 12239, 5581, 14453, 9308, 7908, 14481, 15319, 8011, 15320, 19997, 12240, 2]
+// Dependencies: [32, 19, 17, 14941, 19992, 9311, 1071, 21, 575, 5398, 19669, 9302, 19993, 9303, 1114, 2030, 7519, 12294, 12284, 19994, 19672, 12321, 14940, 19671, 13064, 7906, 5966, 13068, 12319, 19997, 11049, 19998, 7836, 6122, 1419, 11328, 5940, 19668, 12325, 5917, 20001, 1662, 5937, 5943, 1715, 572, 9247, 5992, 7057, 10137, 20002, 12250, 5581, 14466, 9310, 7908, 14494, 15333, 8012, 15334, 20003, 12251, 2]
 // Exports: default
 
-// Module 19985 (AppChannel)
+// Module 19991 (AppChannel)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -20,26 +20,26 @@ import FastImageDefault from "FastImage" /* 6122 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7519 */;
 import ApplicationActionCreators from "ApplicationActionCreators" /* 7836 */;
 import conjureDMAppChannel from "conjureDMAppChannel" /* 7908 */;
-import MessageManagerDefault from "MessageManager" /* 9245 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9300 */;
-import useActiveTheme from "useActiveTheme" /* 9301 */;
-import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9308 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 11047 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11326 */;
-import useConjureChannelProjectDefault from "useConjureChannelProject" /* 14481 */;
-import conjureHeaderOverlayBridge from "conjureHeaderOverlayBridge" /* 14927 */;
-import useConjureProjectInteractiveTargetsDefault from "useConjureProjectInteractiveTargets" /* 15319 */;
-import ConjureSurfaceOrderSheet from "ConjureSurfaceOrderSheet" /* 15320 */;
-import InsetFrame from "InsetFrame" /* 19611 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19687 */;
-import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 19986 */;
-import FrameSurfaceState from "FrameSurfaceState" /* 19987 */;
-import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19997 */;
+import MessageManagerDefault from "MessageManager" /* 9247 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9302 */;
+import useActiveTheme from "useActiveTheme" /* 9303 */;
+import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9310 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 11049 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11328 */;
+import useConjureChannelProjectDefault from "useConjureChannelProject" /* 14494 */;
+import conjureHeaderOverlayBridge from "conjureHeaderOverlayBridge" /* 14940 */;
+import useConjureProjectInteractiveTargetsDefault from "useConjureProjectInteractiveTargets" /* 15333 */;
+import ConjureSurfaceOrderSheet from "ConjureSurfaceOrderSheet" /* 15334 */;
+import InsetFrame from "InsetFrame" /* 19669 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19672 */;
+import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 19992 */;
+import FrameSurfaceState from "FrameSurfaceState" /* 19993 */;
+import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 20003 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ConjureAppChannelHeaderOverlayStore from "ConjureAppChannelHeaderOverlayStore" /* 14928 */;
-import AppChannelInlineChatStore from "AppChannelInlineChatStore" /* 9309 */;
+import ConjureAppChannelHeaderOverlayStore from "ConjureAppChannelHeaderOverlayStore" /* 14941 */;
+import AppChannelInlineChatStore from "AppChannelInlineChatStore" /* 9311 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -70,13 +70,13 @@ let size;
 let tmp3;
 let unpackModuleId;
 const _modDef1662 = tmp3(1662);
-const StatusBarDefault = tmp3(10135);
-const ChatViewDefault = tmp3(12239);
-const AppChannelGradientDefault = tmp3(19684);
-const useEdgeOnlySwipeExitDefault = tmp3(19686);
-const ConjureChannelChatToastsDefault = tmp3(19992);
-const ConjureAppChannelBottomBarDefault = tmp3(19995);
-const ConjureAppChannelChatSheetDefault = tmp3(19996);
+const StatusBarDefault = tmp3(10137);
+const ChatViewDefault = tmp3(12250);
+const AppChannelGradientDefault = tmp3(19668);
+const useEdgeOnlySwipeExitDefault = tmp3(19671);
+const ConjureChannelChatToastsDefault = tmp3(19998);
+const ConjureAppChannelBottomBarDefault = tmp3(20001);
+const ConjureAppChannelChatSheetDefault = tmp3(20002);
 function AppChannelMessage(arg0) {
   let description;
   let heading;
@@ -495,7 +495,7 @@ function AppChannelBottomBarShell(channel) {
   let top;
   let viewTargets;
   let viewportStyle;
-  const f122980 = () => closure_7 + bottomBarDefaultHeight + bound;
+  const f123077 = () => closure_7 + bottomBarDefaultHeight + bound;
   channel = channel.channel;
   let flag = channel.isActive;
   ({ frame, frameId, iframeId } = channel);
@@ -542,9 +542,9 @@ function AppChannelBottomBarShell(channel) {
   const tmp5 = useSystemKeyboardHeightDefault();
   ({ top, bottom } = useSafeAreaInsetsKeyboardAwareDefault().insets);
   const tmp6 = channel;
-  const useConnectedConjureAppsDockHeight = channel(12283).useConnectedConjureAppsDockHeight;
-  const tmp7 = channel(12283);
-  let obj = channel(12273);
+  const useConnectedConjureAppsDockHeight = channel(12294).useConnectedConjureAppsDockHeight;
+  const tmp7 = channel(12294);
+  let obj = channel(12284);
   const connectedConjureAppsDockHeight = useConnectedConjureAppsDockHeight(obj.useChannelDockHeight(), bottom, channel.id);
   let num = 0;
   const tmp9 = closure_29;
@@ -560,7 +560,7 @@ function AppChannelBottomBarShell(channel) {
   ref = react.useRef(null);
   const ref1 = react.useRef(null);
   importDefault = tmp15;
-  const tmp6Result = tmp6(12314);
+  const tmp6Result = tmp6(12325);
   const appChannelZoomTransitionStyles = tmp6Result.useAppChannelZoomTransitionStyles(channel.id, tmp15, frame);
   let zoomEnabled = appChannelZoomTransitionStyles.zoomEnabled;
   ({ onCardLayout, backdropStyle, cardStyle, viewportStyle, bottomBarStyle, toastsStyle } = appChannelZoomTransitionStyles);
@@ -595,14 +595,14 @@ function AppChannelBottomBarShell(channel) {
   const tmp6Result7 = tmp6(5917);
   closure_7 = token + tmp6Result7.useToken(nativeDefault.modules.mobile.SHEET_HANDLE_HEIGHT) + token;
   let num2 = 0;
-  const getBottomBarDefaultHeight = tmp6(19995).getBottomBarDefaultHeight;
-  tmp6(19995);
+  const getBottomBarDefaultHeight = tmp6(20001).getBottomBarDefaultHeight;
+  tmp6(20001);
   if (bound <= 0) {
     num2 = bottom;
   }
   bottomBarDefaultHeight = getBottomBarDefaultHeight(num2);
-  [tmp35, tmp36] = first(obj2.useState(f122980), 2);
-  first(obj2.useState(f122980), 2);
+  [tmp35, tmp36] = first(obj2.useState(f123077), 2);
+  first(obj2.useState(f123077), 2);
   let num3 = 0;
   const useSharedValue = tmp6(1662).useSharedValue;
   tmp6(1662);
@@ -904,7 +904,7 @@ function AppChannel(headerVisible) {
     },
     isActive: tmp2
   };
-  const tmp5 = viewId(14453)(obj);
+  const tmp5 = viewId(14466)(obj);
   if (tmp5.isClosed) {
     let obj2 = { applicationId, onLaunch: tmp6 };
     const tmp7Result = closure_23(ClosedAppChannel, obj2);
@@ -1025,12 +1025,12 @@ export default function ConnectedAppChannel(channel) {
   }
   let activeFrameTarget = null;
   if (channel.type === constants4.DM) {
-    const tmpResult5 = tmp(15319);
+    const tmpResult5 = tmp(15333);
     activeFrameTarget = tmpResult5.resolveActiveFrameTarget(frameTargets, null, tmp10);
   }
   let previewTargetKeyResult = null;
   if (null != activeFrameTarget) {
-    const tmpResult6 = tmp(8011);
+    const tmpResult6 = tmp(8012);
     previewTargetKeyResult = tmpResult6.previewTargetKey(activeFrameTarget);
   }
   let id1;
@@ -1083,11 +1083,11 @@ export default function ConnectedAppChannel(channel) {
   }
   tmp16(id2, flag2, tmp(5992).dismissKeyboard);
   useChannelAppFrameTeardownDefault(channel);
-  const tmpResult7 = tmp(12240);
+  const tmpResult7 = tmp(12251);
   const channelContentGate = tmpResult7.useChannelContentGate(channel.guild_id, channel);
   if (null != channelContentGate) {
     let tmp35;
-    const tmpResult8 = tmp(12240);
+    const tmpResult8 = tmp(12251);
     let result = tmpResult8.renderChannelContentGate(channelContentGate);
     if (null != result) {
       let tmp37Result = result;

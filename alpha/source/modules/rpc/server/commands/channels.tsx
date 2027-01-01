@@ -1,17 +1,17 @@
-// Module ID: 17020
-// Function ID: 17021
+// Module ID: 17034
+// Function ID: 17035
 // Name: channels
-// Dependencies: [32, 5, 5253, 5250, 5262, 5330, 5595, 5302, 6247, 5591, 6084, 1071, 12291, 5581, 7965, 11055, 17002, 12294, 17006, 6043, 7968, 12, 7959, 5588, 6240, 6014, 1100, 8162, 2]
+// Dependencies: [32, 5, 5253, 5250, 5262, 5330, 5595, 5302, 6247, 5591, 6084, 1071, 12302, 5581, 7965, 11057, 17016, 12305, 17020, 6043, 7968, 12, 7959, 5588, 6240, 6014, 1100, 8163, 2]
 
-// Module 17020 (channels)
+// Module 17034 (channels)
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5588 */;
 import OAuth2Scopes from "OAuth2Scopes" /* 6043 */;
 import isPostMessageSocketDefault from "isPostMessageSocket" /* 7959 */;
 import RPCErrorDefault from "RPCError" /* 7965 */;
 import botScopedAccess from "botScopedAccess" /* 7968 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8162 */;
-import RPCHelpers from "RPCHelpers" /* 12294 */;
-import guildVoice from "guildVoice" /* 17002 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8163 */;
+import RPCHelpers from "RPCHelpers" /* 12305 */;
+import guildVoice from "guildVoice" /* 17016 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
@@ -24,7 +24,7 @@ import SpeakingStore from "SpeakingStore" /* 6247 */;
 import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import Constants_mod from "Constants" /* 6084 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 17006 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 17020 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, speaking_available, state;
@@ -271,7 +271,7 @@ let obj4 = {
     const socket = args.socket;
     let guild;
     const botScopeOnly = args.botScopeOnly;
-    obj = socket(17002);
+    obj = socket(17016);
     if (obj.isGuildVoiceSocket(socket)) {
       const self3 = this;
       const self4 = this;
@@ -393,7 +393,7 @@ let obj8 = {
   handler(args) {
     let server;
     let socket;
-    const f115574 = function(type) {
+    const f115693 = function(type) {
       if (null == type) {
         const _HermesInternal = HermesInternal;
         const self5 = this;
@@ -611,8 +611,8 @@ let obj8 = {
           const tmp = new channel_id(flag2[14])(obj, "Request to select voice channel timed out.");
           throw tmp;
         });
-        const then = catchPromise.then(f115574).then;
-        catchPromise.then(f115574);
+        const then = catchPromise.then(f115693).then;
+        catchPromise.then(f115693);
         let closure_0 = obj9(function*(arg0, value) {
           function validateUserAllowsJoiningVoice() {
             return closure_1_18(...arguments);

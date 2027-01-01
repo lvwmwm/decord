@@ -1,10 +1,10 @@
-// Module ID: 13050
-// Function ID: 13051
+// Module ID: 13061
+// Function ID: 13062
 // Name: ConjureRecipientFrame
-// Dependencies: [19, 17, 5399, 5580, 21, 575, 5398, 1662, 5952, 13051, 5925, 12467, 5926, 1114, 4499, 1503, 13052, 504, 13039, 13053, 6139, 8273, 13055, 5940, 13057, 12308, 6868, 13059, 13061, 2]
+// Dependencies: [19, 17, 5399, 5580, 21, 575, 5398, 1662, 5952, 13062, 5925, 12478, 5926, 1114, 4499, 1503, 13063, 504, 13050, 13064, 6139, 8274, 13066, 5940, 13068, 12319, 6868, 13070, 13072, 2]
 // Exports: ConjureShareIncludes, default
 
-// Module 13050 (ConjureRecipientFrame)
+// Module 13061 (ConjureRecipientFrame)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import _mod1662 from "module_1662" /* 1662 */;
@@ -13,13 +13,13 @@ import FramesConstants from "FramesConstants" /* 5580 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import timing_timing from "timing/timing" /* 5952 */;
-import useConjureSharedProjectFrameDefault from "useConjureSharedProjectFrame" /* 13039 */;
-import useConjureDemoProgress from "useConjureDemoProgress" /* 13051 */;
-import useConjureRecipientFrameDefault from "useConjureRecipientFrame" /* 13052 */;
-import useInlineFrameOAuthNavigationDefault from "useInlineFrameOAuthNavigation" /* 13053 */;
-import FrameRenderTargetDefault from "FrameRenderTarget" /* 13057 */;
-import conjureShareIncludesDefault from "conjureShareIncludes" /* 13059 */;
-import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 13061 */;
+import useConjureSharedProjectFrameDefault from "useConjureSharedProjectFrame" /* 13050 */;
+import useConjureDemoProgress from "useConjureDemoProgress" /* 13062 */;
+import useConjureRecipientFrameDefault from "useConjureRecipientFrame" /* 13063 */;
+import useInlineFrameOAuthNavigationDefault from "useInlineFrameOAuthNavigation" /* 13064 */;
+import FrameRenderTargetDefault from "FrameRenderTarget" /* 13068 */;
+import conjureShareIncludesDefault from "conjureShareIncludes" /* 13070 */;
+import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 13072 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -154,7 +154,7 @@ function DemoLoadingOverlay(demoProgress) {
     const progress = demoProgress.progress;
     timing_timing;
     if (closure_2) {
-      num = tmp2(13051).DEMO_COMPLETE_FILL_MS;
+      num = tmp2(13062).DEMO_COMPLETE_FILL_MS;
     }
     const obj = { duration: num, easing: outResult };
     const Easing = tmp2(1662).Easing;
@@ -422,7 +422,7 @@ function DemoLoadingOverlay(demoProgress) {
   const obj14 = { style: animatedStyle2, children: sharedValue5(tmp20Result, obj15) };
   const View3 = tmp20(1662).View;
   obj15 = { application, size: PX_48, radius: reducedMotion(575).radii.sm };
-  tmp20Result = reducedMotion(12467);
+  tmp20Result = reducedMotion(12478);
   items17[1] = sharedValue5(View3, obj14);
   items18 = [tmp38(tmp39, obj12), , , ];
   let str3 = "polite";
@@ -524,7 +524,7 @@ export default function ConjureRecipientFrame(onClose) {
   const obj2 = { guildId, channelId };
   const tmp11 = useConjureSharedProjectFrameDefault(shared.project, shared.application, obj2);
   importDefault = tmp11;
-  const obj3 = onClose(13039);
+  const obj3 = onClose(13050);
   const sharedFrameDestinationLabel = obj3.useSharedFrameDestinationLabel(shared.project, shared.application, obj2);
   let id = null;
   const tmp2Result = useInlineFrameOAuthNavigationDefault;
@@ -565,8 +565,8 @@ export default function ConjureRecipientFrame(onClose) {
     let tmp18Result4;
     let tmp18Result5;
     if ("ready" === state) {
-      const obj9 = { variant: "tertiary", size: "sm", icon: closure_8(onClose(13055).RefreshIcon, { size: "xs" }), accessibilityLabel: intl4.string(_modDef4499["jq/Gas"]), onPress: reset };
-      const IconButton = tmp9(8273).IconButton;
+      const obj9 = { variant: "tertiary", size: "sm", icon: closure_8(onClose(13066).RefreshIcon, { size: "xs" }), accessibilityLabel: intl4.string(_modDef4499["jq/Gas"]), onPress: reset };
+      const IconButton = tmp9(8274).IconButton;
       intl4 = tmp9(1114).intl;
       tmp18Result = tmp18(IconButton, obj9);
     }
@@ -578,7 +578,7 @@ export default function ConjureRecipientFrame(onClose) {
     const obj11 = { height: 0.46 * height };
     items5[1] = obj11;
     if ("ready" === state) {
-      const obj12 = { frameId, level: onClose(12308).FrameStackLevel.AboveAppContent, presentation: obj13 };
+      const obj12 = { frameId, level: onClose(12319).FrameStackLevel.AboveAppContent, presentation: obj13 };
       obj13 = { layoutMode: FrameLayoutModes.FOCUSED };
       const tmp2Result7 = FrameRenderTargetDefault;
       const items6 = [closure_8(tmp2Result7, obj12), ];

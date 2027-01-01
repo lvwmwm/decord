@@ -1,10 +1,10 @@
-// Module ID: 21523
-// Function ID: 21524
+// Module ID: 21529
+// Function ID: 21530
 // Name: UserApplicationIdentityManager
-// Dependencies: [8030, 7786, 2]
+// Dependencies: [8031, 7786, 2]
 
-// Module 21523 (UserApplicationIdentityManager)
-import UserApplicationIdentityActionCreators from "UserApplicationIdentityActionCreators" /* 8030 */;
+// Module 21529 (UserApplicationIdentityManager)
+import UserApplicationIdentityActionCreators from "UserApplicationIdentityActionCreators" /* 8031 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 

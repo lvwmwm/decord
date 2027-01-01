@@ -1,19 +1,19 @@
-// Module ID: 17047
-// Function ID: 17048
+// Module ID: 17061
+// Function ID: 17062
 // Name: setActivity
-// Dependencies: [32, 109, 5, 2174, 12289, 5552, 6084, 1071, 8009, 5581, 17006, 6043, 12292, 7965, 7959, 7958, 572, 17042, 5788, 8110, 12940, 11224, 12, 1088, 7973, 1259, 2]
+// Dependencies: [32, 109, 5, 2174, 12300, 5552, 6084, 1071, 8010, 5581, 17020, 6043, 12303, 7965, 7959, 7958, 572, 17056, 5788, 8111, 12951, 11226, 12, 1088, 7973, 1259, 2]
 
-// Module 17047 (setActivity)
+// Module 17061 (setActivity)
 import OAuth2Scopes from "OAuth2Scopes" /* 6043 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12289 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 12300 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import Constants_mod from "Constants" /* 6084 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 17006 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 17020 */;
 import size from "module_2" /* 2 */;
 
 let c18, c19, closure_7, dependencyMap;

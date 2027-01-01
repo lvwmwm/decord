@@ -1,13 +1,13 @@
-// Module ID: 12453
-// Function ID: 12454
+// Module ID: 12464
+// Function ID: 12465
 // Name: PinotMemberSettingState
-// Dependencies: [12454, 5230, 1229, 504, 2]
+// Dependencies: [12465, 5230, 1229, 504, 2]
 // Exports: usePinotMemberSettingState
 
-// Module 12453 (PinotMemberSettingState)
+// Module 12464 (PinotMemberSettingState)
 import get_initialized from "get initialized" /* 504 */;
 import wrappers from "wrappers" /* 1229 */;
-import PinotMemberSettingStore from "PinotMemberSettingStore" /* 12454 */;
+import PinotMemberSettingStore from "PinotMemberSettingStore" /* 12465 */;
 import UserSettingDefinitions from "UserSettingDefinitions" /* 5230 */;
 import size from "module_2" /* 2 */;
 

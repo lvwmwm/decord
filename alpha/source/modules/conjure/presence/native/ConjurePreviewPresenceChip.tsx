@@ -1,10 +1,10 @@
-// Module ID: 19704
-// Function ID: 19705
+// Module ID: 19664
+// Function ID: 19665
 // Name: ConjurePreviewPresenceChip
-// Dependencies: [19, 17, 21, 5398, 575, 19062, 5978, 19061, 16427, 1114, 4499, 5599, 15318, 1189, 5926, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 19076, 5978, 19075, 16441, 1114, 4499, 5599, 15332, 1189, 5926, 2]
 // Exports: default
 
-// Module 19704 (ConjurePreviewPresenceChip)
+// Module 19664 (ConjurePreviewPresenceChip)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
@@ -22,7 +22,7 @@ let size;
 const View = react_native.View;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { row: obj2, chip: obj3, chipInline: obj4, avatarWrap: { position: "relative" }, dot: size, label: { flexShrink: 1 } };
+let obj = { row: obj2, rowInSheet: { alignItems: "flex-start" }, chip: obj3, chipInline: obj4, avatarWrap: { position: "relative" }, dot: size, label: { flexShrink: 1 } };
 obj2 = { alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_4 };
 createStyles = createStyles.createStyles;
 obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_6, maxWidth: "100%", minHeight: nativeDefault.space.PX_32, paddingStart: nativeDefault.space.PX_6, paddingEnd: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE };
@@ -46,6 +46,11 @@ export default function ConjurePreviewPresenceChip(project) {
   if (flag === undefined) {
     flag = false;
   }
+  let flag2 = project.inSheet;
+  if (flag2 === undefined) {
+    flag2 = false;
+  }
+  const onBeforeOpen = project.onBeforeOpen;
   currentUser = undefined;
   localActivity = undefined;
   const tmp = closure_7();
@@ -53,8 +58,8 @@ export default function ConjurePreviewPresenceChip(project) {
   let obj = project(previewFrameId[5]);
   const conjurePreviewPresences = obj.useConjurePreviewPresences(project.id, previewApplicationId);
   ({ currentUser, localActivity, collaborators } = conjurePreviewPresences);
-  let closure_3 = tmp5;
-  if (!closure_3) {
+  let closure_4 = tmp5;
+  if (!(null != localActivity && null != currentUser)) {
     const first = collaborators[0];
     let user;
     if (first != null) {
@@ -73,7 +78,7 @@ export default function ConjurePreviewPresenceChip(project) {
     }
     localActivity = activity;
   }
-  const items = [tmp5, previewApplicationId, previewFrameId, project.id, localActivity, currentUser];
+  const items = [null != localActivity && null != currentUser, onBeforeOpen, previewApplicationId, previewFrameId, project.id, localActivity, currentUser];
   if (null != currentUser) {
     if (null != localActivity) {
       let combined;
@@ -112,18 +117,18 @@ export default function ConjurePreviewPresenceChip(project) {
       const obj5 = { style: tmp.avatarWrap, children: items2 };
       const obj6 = { size: tmp2(previewFrameId[13]).AvatarSizes.XXSMALL, user: currentUser, guildId: project.guild_id, animate: false };
       const Avatar = tmp2(tmp3[13]).Avatar;
-      items2 = [localActivity(Avatar, obj6), ];
+      items2 = [currentUser(Avatar, obj6), ];
       const obj7 = { style: tmp.dot };
-      items2[1] = localActivity(currentUser, obj7);
-      items3 = [closure_6(currentUser, obj5), ];
+      items2[1] = currentUser(closure_4, obj7);
+      items3 = [localActivity(closure_4, obj5), ];
       const obj8 = { variant: "body-xs/semibold", color: "text-default", lineClamp: 1, maxFontSizeMultiplier: 2, style: tmp.label, children: combined };
-      items3[1] = localActivity(tmp2(previewFrameId[14]).Text, obj8);
-      const tmp16Result = closure_6(tmp22Result, obj4);
+      items3[1] = currentUser(tmp2(previewFrameId[14]).Text, obj8);
+      const tmp16Result = localActivity(tmp22Result, obj4);
       let tmp19Result = tmp16Result;
-      const tmp18 = currentUser;
-      const tmp19 = localActivity;
+      const tmp18 = closure_4;
+      const tmp19 = currentUser;
       if (!flag) {
-        const obj9 = { style: tmp.row, children: tmp16Result };
+        const obj9 = { style: flag2 ? tmp.rowInSheet : tmp.row, children: tmp16Result };
         tmp19Result = tmp19(tmp18, obj9);
       }
       return tmp19Result;

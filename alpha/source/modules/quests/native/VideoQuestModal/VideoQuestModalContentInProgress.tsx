@@ -1,9 +1,9 @@
-// Module ID: 17825
-// Function ID: 17826
+// Module ID: 17839
+// Function ID: 17840
 // Name: VideoQuestModalContentInProgress
-// Dependencies: [32, 19, 17, 6272, 1082, 21, 671, 575, 17826, 5398, 1383, 10046, 1662, 5952, 1637, 7791, 5431, 17827, 17842, 17843, 17822, 17844, 5925, 7032, 5926, 17845, 6122, 5940, 10056, 8273, 1114, 9463, 10912, 9930, 10101, 12336, 9111, 5953, 17846, 10911, 17713, 17709, 17711, 13080, 8087, 17821, 17847, 5835, 17849, 2128, 10071, 9942, 9935, 10037, 6279, 9947, 6275, 9209, 17850, 9927, 17851, 6280, 2]
+// Dependencies: [32, 19, 17, 6272, 1082, 21, 671, 575, 17840, 5398, 1383, 10048, 1662, 5952, 1637, 7791, 5431, 17841, 17856, 17857, 17836, 17858, 5925, 7032, 5926, 17859, 6122, 5940, 10058, 8274, 1114, 9465, 10914, 9932, 10103, 12347, 9112, 5953, 17860, 10913, 17727, 17723, 17725, 13091, 8088, 17835, 17861, 5835, 17863, 2128, 10073, 9944, 9937, 10039, 6279, 9949, 6275, 9210, 17864, 9929, 17865, 6280, 2]
 
-// Module 17825 (VideoQuestModalContentInProgress)
+// Module 17839 (VideoQuestModalContentInProgress)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
@@ -11,13 +11,13 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835
 import QuestTypes from "QuestTypes" /* 6275 */;
 import AdCreativeType from "AdCreativeType" /* 6279 */;
 import Pressables from "Pressables" /* 7032 */;
-import showShareActionSheet2 from "showShareActionSheet" /* 9209 */;
-import QuestUtils from "QuestUtils" /* 9927 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9935 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9947 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10037 */;
-import AssetUtils from "AssetUtils" /* 10046 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 10056 */;
+import showShareActionSheet2 from "showShareActionSheet" /* 9210 */;
+import QuestUtils from "QuestUtils" /* 9929 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9937 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10039 */;
+import AssetUtils from "AssetUtils" /* 10048 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 10058 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -688,7 +688,7 @@ const memoResult = react.memo(function VideoQuestModalContentInProgress(arg0) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     ActionSheetActionCreatorsDefault;
     const obj = { quest };
-    const tmp2 = asyncRequire(17849, dependencyMap.paths);
+    const tmp2 = asyncRequire(17863, dependencyMap.paths);
     openLazy(tmp2, "transcript-" + quest.id, obj);
   }, items2);
   let obj3 = sourceQuestContent(getQuestImpressionId[50]);

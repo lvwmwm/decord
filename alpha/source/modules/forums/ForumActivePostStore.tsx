@@ -1,19 +1,19 @@
-// Module ID: 9316
-// Function ID: 9317
+// Module ID: 9318
+// Function ID: 9319
 // Name: ForumActivePostStore
-// Dependencies: [6331, 8455, 502, 5250, 5577, 5302, 5258, 5260, 12, 8462, 11, 504, 5265, 572, 2]
+// Dependencies: [6331, 8456, 502, 5250, 5577, 5302, 5258, 5260, 12, 8463, 11, 504, 5265, 572, 2]
 // Exports: computeThreadIdsSnapshot
 
-// Module 9316 (ForumActivePostStore)
+// Module 9318 (ForumActivePostStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ThreadSortOrder from "ThreadSortOrder" /* 5258 */;
 import ThreadSearchTagSetting from "ThreadSearchTagSetting" /* 5260 */;
 import SetUtils from "SetUtils" /* 5265 */;
-import ForumUtils from "ForumUtils" /* 8462 */;
+import ForumUtils from "ForumUtils" /* 8463 */;
 import ActiveThreadsStore from "ActiveThreadsStore" /* 6331 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8455 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8456 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;

@@ -1,10 +1,10 @@
-// Module ID: 10939
-// Function ID: 10940
+// Module ID: 10941
+// Function ID: 10942
 // Name: GuildMembersInMobileVCInvitesExperiment
 // Dependencies: [1456, 2]
 // Exports: getGuildMembersInMobileVCInvitesExperiment
 
-// Module 10939 (GuildMembersInMobileVCInvitesExperiment)
+// Module 10941 (GuildMembersInMobileVCInvitesExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

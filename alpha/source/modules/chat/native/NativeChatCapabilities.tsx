@@ -1,13 +1,13 @@
-// Module ID: 8858
-// Function ID: 8859
+// Module ID: 8859
+// Function ID: 8860
 // Name: NativeChatCapabilities
-// Dependencies: [17, 1383, 8859, 2]
+// Dependencies: [17, 1383, 8860, 2]
 // Exports: nativeChatSupportsAudioEmbeds, nativeChatSupportsUserProfileEmbed
 
-// Module 8858 (NativeChatCapabilities)
+// Module 8859 (NativeChatCapabilities)
 import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import react_nativeDefault from "react-native" /* 8859 */;
+import react_nativeDefault from "react-native" /* 8860 */;
 import size from "module_2" /* 2 */;
 
 let closure_3, closure_4;

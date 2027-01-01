@@ -1,10 +1,10 @@
-// Module ID: 12111
-// Function ID: 12112
+// Module ID: 12122
+// Function ID: 12123
 // Name: FadeOutLottieAnimation
 // Dependencies: [32, 19, 5399, 21, 5398, 504, 1662, 5952, 1715, 6809, 2]
 // Exports: default
 
-// Module 12111 (FadeOutLottieAnimation)
+// Module 12122 (FadeOutLottieAnimation)
 import Fragment from "Fragment" /* 21 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import LottieAnimationViewDefault from "LottieAnimationView" /* 6809 */;

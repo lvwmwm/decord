@@ -1,23 +1,23 @@
-// Module ID: 21057
-// Function ID: 21058
+// Module ID: 21063
+// Function ID: 21064
 // Name: EmojiEmptyIllustration
-// Dependencies: [19, 1071, 21, 7123, 21058, 21059, 21060, 21061, 21062, 21063, 5431, 6122, 9439, 2]
+// Dependencies: [19, 1071, 21, 7123, 21064, 21065, 21066, 21067, 21068, 21069, 5431, 6122, 9441, 2]
 // Exports: EmojiEmptyIllustration
 
-// Module 21057 (EmojiEmptyIllustration)
+// Module 21063 (EmojiEmptyIllustration)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 5431 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import react_native from "react-native" /* 7123 */;
-import _mod9439 from "module_9439" /* 9439 */;
+import _mod9441 from "module_9441" /* 9441 */;
 import react from "react" /* 19 */;
-import "module_21058";
-import "module_21059";
-import "module_21060";
-import "module_21061";
-import "module_21062";
-import metadata from "module_21063" /* 21063 */;
+import "module_21064";
+import "module_21065";
+import "module_21066";
+import "module_21067";
+import "module_21068";
+import metadata from "module_21069" /* 21069 */;
 import size from "module_2" /* 2 */;
 
 const dark = () => {
@@ -45,7 +45,7 @@ export function EmojiEmptyIllustration(arg0) {
   const merged = Object.assign(arg0);
   num = 181;
   const tmp4 = jsx;
-  tmpResult = _mod9439;
+  tmpResult = _mod9441;
   if (theme === ThemeTypes.DARK || theme === ThemeTypes.ONYX) {
     num = 272;
   }

@@ -1,24 +1,34 @@
 // Module ID: 16883
 // Function ID: 16884
-// Dependencies: [16867, 16868, 16884]
+// Dependencies: [16884, 16886, 16893, 16916, 16904, 16918, 16914, 16919]
 
 // Module 16883
-import _mod16867 from "module_16867" /* 16867 */;
-import _mod16868 from "module_16868" /* 16868 */;
 import _mod16884 from "module_16884" /* 16884 */;
+import _mod16886 from "module_16886" /* 16886 */;
+import _mod16893 from "module_16893" /* 16893 */;
+import _mod16904 from "module_16904" /* 16904 */;
+import _mod16914 from "module_16914" /* 16914 */;
+import _mod16916 from "module_16916" /* 16916 */;
+import _mod16918 from "module_16918" /* 16918 */;
+import propertyIsEnumerable from "propertyIsEnumerable" /* 16919 */;
 
-const prop = _mod16867["__core-js_shared__"] || _mod16868("__core-js_shared__", {});
-let versions = prop.versions;
-if (!versions) {
-  const items = [];
-  prop.versions = items;
-  versions = items;
+if (!_mod16884) {
+  getOwnPropertyDescriptor = function getOwnPropertyDescriptor(arg0, arg1) {
+    const tmp3 = _mod16886(arg0);
+    const tmp4 = _mod16893(arg1);
+    if (!_mod16916) {
+      if (_mod16904(tmp3, tmp4)) {
+        const tmpResult = _mod16918;
+        const tmpResult2 = _mod16914;
+        return tmpResult(!tmpResult2(propertyIsEnumerable.f, tmp3, tmp4), tmp3[tmp4]);
+      }
+    } else {
+      try {
+        return getOwnPropertyDescriptor(tmp3, tmp4);
+      } catch (err) {
+      }
+    }
+  };
 }
-const push = versions.push;
-let str2 = "global";
-if (_mod16884) {
-  str2 = "pure";
-}
-push({ version: "3.41.0", mode: str2, copyright: "\u00A9 2014-2025 Denis Pushkarev (zloirock.ru)", license: "https://github.com/zloirock/core-js/blob/v3.41.0/LICENSE", source: "https://github.com/zloirock/core-js" });
 
-export default prop;
+export const f = getOwnPropertyDescriptor;

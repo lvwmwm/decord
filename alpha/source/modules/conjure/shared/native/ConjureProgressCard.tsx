@@ -1,16 +1,16 @@
-// Module ID: 11354
-// Function ID: 11355
+// Module ID: 11358
+// Function ID: 11359
 // Name: ConjureProgressCard
-// Dependencies: [19, 17, 21, 5398, 575, 7822, 11323, 5926, 7878, 7851, 7146, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 7822, 11325, 7878, 5926, 7851, 7146, 2]
 // Exports: default
 
-// Module 11354 (ConjureProgressCard)
+// Module 11358 (ConjureProgressCard)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import CircleXIcon2 from "CircleXIcon" /* 7146 */;
 import reactDefault from "react" /* 7822 */;
 import CircleCheckIcon2 from "CircleCheckIcon" /* 7851 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11323 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11325 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -29,20 +29,18 @@ let obj3;
 let obj4;
 let obj5;
 let obj6;
-let obj7;
 let size;
 ({ ActivityIndicator: closure_4, View: hasOwnProperty } = react_native);
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { card: obj2, header: obj3, heading: obj4, steps: obj5, stepRow: obj6, stepIcon: { width: 20, height: 20, alignItems: "center", justifyContent: "center" }, pendingDot: size, stepText: obj7 };
-obj2 = { gap: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_8 };
+let obj = { card: obj2, topRow: { flexDirection: "row", alignItems: "flex-start", justifyContent: "space-between" }, heading: obj3, steps: obj4, stepRow: obj5, stepIcon: { width: 20, height: 20, alignItems: "center", justifyContent: "center" }, pendingDot: size, stepText: obj6 };
+obj2 = { gap: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_4 };
 createStyles = createStyles.createStyles;
-obj3 = { flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_12 };
-obj4 = { flex: 1, gap: nativeDefault.space.PX_4 };
-obj5 = { gap: nativeDefault.space.PX_12, padding: nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.md, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
-obj6 = { flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_12 };
+obj3 = { gap: nativeDefault.space.PX_4 };
+obj4 = { gap: nativeDefault.space.PX_12, padding: nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.md, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
+obj5 = { flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_12 };
 size = { width: 6, height: 6, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.TEXT_MUTED, opacity: 0.45 };
-obj7 = { flex: 1, gap: nativeDefault.space.PX_4 };
+obj6 = { flex: 1, gap: nativeDefault.space.PX_4 };
 let closure_8 = createStyles(obj);
 size = size_mod;
 const result = size.fileFinishedImporting("modules/conjure/shared/native/ConjureProgressCard.tsx");
@@ -64,19 +62,19 @@ export default function ConjureProgressCard(arg0) {
   const tmp2 = dependencyMap;
   const context = react.useContext(reactDefault);
   const tmp4 = closure_7;
-  let obj = { style: tmp.card, children: items2 };
-  let obj2 = { style: tmp.header, children: items };
-  items = [closure_6(ConjureProjectIconDefault, { project, size: "progress" }), , ];
-  let obj3 = { style: tmp.heading, children: items1 };
-  items1 = [closure_6(require("Text/Text").Text, { variant: "heading-md/semibold", color: "text-strong", lineClamp: 1, children: title }), closure_6(require("Text/Text").Text, { variant: "body-sm/normal", color: "text-subtle", children: subtitle })];
-  items[1] = closure_7(closure_5, obj3);
+  let obj = { style: tmp.card, children: items1 };
+  let obj2 = { style: tmp.topRow, children: items };
+  items = [closure_6(ConjureProjectIconDefault, { project, size: "card" }), ];
   let tmp6Result = null;
   if (null != context) {
-    let obj4 = { onPress: context.close };
-    tmp6Result = tmp6(tmp7(7878).ActionSheetCloseButton, obj4);
+    let obj3 = { onPress: context.close };
+    tmp6Result = tmp6(require("ActionSheetCloseButton").ActionSheetCloseButton, obj3);
   }
-  items[2] = tmp6Result;
-  items2 = [tmp4(closure_5, obj2), , ];
+  items[1] = tmp6Result;
+  items1 = [tmp4(closure_5, obj2), , , ];
+  let obj4 = { style: tmp.heading, children: items2 };
+  items2 = [tmp6(require("Text/Text").Text, { variant: "heading-lg/semibold", color: "text-strong", lineClamp: 1, children: title }), tmp6(require("Text/Text").Text, { variant: "body-sm/normal", color: "text-subtle", children: subtitle })];
+  items1[1] = tmp4(closure_5, obj4);
   let obj5 = {
     style: tmp.steps,
     children: steps.map((status) => {
@@ -127,12 +125,13 @@ export default function ConjureProgressCard(arg0) {
       return metroImportDefault(hasOwnProperty, obj, status.id);
     })
   };
-  items2[1] = closure_6(closure_5, obj5);
+  items1[2] = closure_6(closure_5, obj5);
   let tmp6Result2 = null;
+  const tmp9 = _require;
   if (null != error) {
     let obj6 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: error };
-    tmp6Result2 = tmp6(tmp7(5926).Text, obj6);
+    tmp6Result2 = tmp6(tmp9(5926).Text, obj6);
   }
-  items2[2] = tmp6Result2;
+  items1[3] = tmp6Result2;
   return tmp4(closure_5, obj);
 };

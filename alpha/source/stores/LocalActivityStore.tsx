@@ -1,7 +1,7 @@
 // Module ID: 7977
 // Function ID: 7978
 // Name: LocalActivityStore
-// Dependencies: [32, 5249, 2174, 2148, 7978, 7979, 7952, 1234, 5987, 5250, 2168, 15731, 5302, 5590, 1071, 5226, 9075, 5788, 12, 15732, 15733, 6105, 1348, 8110, 12940, 1410, 504, 572, 2]
+// Dependencies: [32, 5249, 2174, 2148, 7978, 7979, 7952, 1234, 5987, 5250, 2168, 15745, 5302, 5590, 1071, 5226, 9076, 5788, 12, 15746, 15747, 6105, 1348, 8111, 12951, 1410, 504, 572, 2]
 
 // Module 7977 (LocalActivityStore)
 import _modDef12 from "module_12" /* 12 */;
@@ -11,7 +11,7 @@ import Constants from "Constants" /* 1071 */;
 import _modDef1348 from "module_1348" /* 1348 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
 import ActivityTypes from "ActivityTypes" /* 5788 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8110 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 8111 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
@@ -23,13 +23,13 @@ import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import DetectableGameStore from "DetectableGameStore" /* 2168 */;
-import ExternalStreamingStore from "ExternalStreamingStore" /* 15731 */;
+import ExternalStreamingStore from "ExternalStreamingStore" /* 15745 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import SessionsStore from "SessionsStore" /* 5590 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const ActivityFlagUtils = tmp(12940);
+const ActivityFlagUtils = tmp(12951);
 function updateActivities() {
   let id;
   let obj3;
@@ -312,7 +312,7 @@ let obj = {
         let tmp = activity.platform === ActivityGamePlatforms.ActivityGamePlatforms.EMBEDDED;
         const tmp11 = require;
         if (tmp) {
-          const tmp11Result = tmp11(12940);
+          const tmp11Result = tmp11(12951);
           tmp = !tmp11Result.isContextlessEmbeddedActivity(activity);
         }
         if (tmp) {

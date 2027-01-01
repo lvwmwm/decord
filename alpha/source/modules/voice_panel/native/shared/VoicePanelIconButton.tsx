@@ -1,12 +1,12 @@
-// Module ID: 20510
-// Function ID: 20511
+// Module ID: 20516
+// Function ID: 20517
 // Name: VoicePanelIconButton
-// Dependencies: [19, 21, 1662, 8273, 2]
+// Dependencies: [19, 21, 1662, 8274, 2]
 
-// Module 20510 (VoicePanelIconButton)
+// Module 20516 (VoicePanelIconButton)
 import Fragment from "Fragment" /* 21 */;
 import _modDef1662 from "module_1662" /* 1662 */;
-import IconButton2 from "IconButton" /* 8273 */;
+import IconButton2 from "IconButton" /* 8274 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

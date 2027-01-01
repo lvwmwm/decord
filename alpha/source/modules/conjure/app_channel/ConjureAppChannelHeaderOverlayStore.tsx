@@ -1,10 +1,10 @@
-// Module ID: 14928
-// Function ID: 14929
+// Module ID: 14941
+// Function ID: 14942
 // Name: ConjureAppChannelHeaderOverlayStore
 // Dependencies: [19, 572, 2]
 // Exports: clearConjureHeaderOverlay, getConjureHeaderInsets, getConjureHeaderOverlay, isFloatingHeaderOverlayMode, parseHeaderOverlayMode, parseHeaderOverlayTone, resolveHeaderOverlaySurface, resolveNativeHeaderColor, sanitizeHeaderBackgroundColor, setConjureHeaderInsets, setConjureHeaderOverlay, useConjureHeaderOverlay
 
-// Module 14928 (ConjureAppChannelHeaderOverlayStore)
+// Module 14941 (ConjureAppChannelHeaderOverlayStore)
 import react from "react" /* 19 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

@@ -1,8 +1,8 @@
-// Module ID: 13513
-// Function ID: 13514
+// Module ID: 13524
+// Function ID: 13525
 // Dependencies: [2]
 
-// Module 13513
+// Module 13524
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_wearable_02_tote.webp.js");

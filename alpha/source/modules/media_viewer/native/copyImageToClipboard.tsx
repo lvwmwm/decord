@@ -1,15 +1,15 @@
-// Module ID: 9206
-// Function ID: 9207
+// Module ID: 9207
+// Function ID: 9208
 // Name: copyImageToClipboard
-// Dependencies: [5, 1384, 9207, 9208, 6117, 1114, 6135, 2]
+// Dependencies: [5, 1384, 9208, 9209, 6117, 1114, 6135, 2]
 // Exports: copyImageToClipboard, presentImageCopied
 
-// Module 9206 (copyImageToClipboard)
+// Module 9207 (copyImageToClipboard)
 import intl2 from "intl" /* 1114 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import CopyIcon from "CopyIcon" /* 6135 */;
-import AttachmentUrlUtils from "AttachmentUrlUtils" /* 9207 */;
+import AttachmentUrlUtils from "AttachmentUrlUtils" /* 9208 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

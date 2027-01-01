@@ -1,11 +1,11 @@
-// Module ID: 11306
-// Function ID: 11307
+// Module ID: 11308
+// Function ID: 11309
 // Name: conjurePublishHistoryRequests
-// Dependencies: [5, 8034, 2]
+// Dependencies: [5, 8035, 2]
 // Exports: fetchPublishHistory, fetchPublishHistoryNotes
 
-// Module 11306 (conjurePublishHistoryRequests)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 8034 */;
+// Module 11308 (conjurePublishHistoryRequests)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 8035 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

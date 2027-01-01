@@ -1,13 +1,13 @@
-// Module ID: 18316
-// Function ID: 18317
+// Module ID: 18330
+// Function ID: 18331
 // Name: DiskUsageManager
-// Dependencies: [5, 1392, 1071, 3, 1361, 510, 11699, 1383, 18317, 1259, 9954, 7786, 11671, 11672, 2]
+// Dependencies: [5, 1392, 1071, 3, 1361, 510, 11710, 1383, 18331, 1259, 9956, 7786, 11682, 11683, 2]
 
-// Module 18316 (DiskUsageManager)
+// Module 18330 (DiskUsageManager)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 1361 */;
-import BackgroundTaskManagerDefault from "BackgroundTaskManager" /* 11699 */;
-import react_nativeDefault from "react-native" /* 18317 */;
+import BackgroundTaskManagerDefault from "BackgroundTaskManager" /* 11710 */;
+import react_nativeDefault from "react-native" /* 18331 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;

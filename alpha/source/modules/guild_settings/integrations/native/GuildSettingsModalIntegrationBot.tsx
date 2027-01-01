@@ -1,21 +1,21 @@
-// Module ID: 21133
-// Function ID: 21134
+// Module ID: 21139
+// Function ID: 21140
 // Name: GuildSettingsModalIntegrationBot
-// Dependencies: [19, 1071, 21, 5398, 575, 1509, 21134, 5925, 6122, 1419, 5926, 1114, 9496, 7865, 7023, 21047, 21116, 12819, 7025, 21045, 2]
+// Dependencies: [19, 1071, 21, 5398, 575, 1509, 21140, 5925, 6122, 1419, 5926, 1114, 9498, 7865, 7023, 21053, 21122, 12830, 7025, 21051, 2]
 // Exports: default
 
-// Module 21133 (GuildSettingsModalIntegrationBot)
+// Module 21139 (GuildSettingsModalIntegrationBot)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import BotTagDefault from "BotTag" /* 9496 */;
-import RobotIcon from "RobotIcon" /* 12819 */;
-import IntegrationAppUtils from "IntegrationAppUtils" /* 21047 */;
-import GuildSettingsModalIntegrationSectionTitleDefault from "GuildSettingsModalIntegrationSectionTitle" /* 21116 */;
-import useIntegrationBotDefault from "useIntegrationBot" /* 21134 */;
+import BotTagDefault from "BotTag" /* 9498 */;
+import RobotIcon from "RobotIcon" /* 12830 */;
+import IntegrationAppUtils from "IntegrationAppUtils" /* 21053 */;
+import GuildSettingsModalIntegrationSectionTitleDefault from "GuildSettingsModalIntegrationSectionTitle" /* 21122 */;
+import useIntegrationBotDefault from "useIntegrationBot" /* 21140 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -146,7 +146,7 @@ export default function GuildSettingsModalIntegrationBot(application) {
       tmp11Result = tmp11(Card, obj5);
     } else {
       const obj = { text: intl.string(intl5.t.pfLnza) };
-      const tmp10Result = tmp10(21045);
+      const tmp10Result = tmp10(21051);
       intl = tmp6(1114).intl;
       tmp11Result = tmp11(tmp10Result, obj);
     }

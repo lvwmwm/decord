@@ -1,12 +1,12 @@
-// Module ID: 20073
-// Function ID: 20074
+// Module ID: 20079
+// Function ID: 20080
 // Name: MessageSearchResultParser
-// Dependencies: [5341, 9305, 20074, 12611, 20075, 12, 2]
+// Dependencies: [5341, 9307, 20080, 12622, 20081, 12, 2]
 
-// Module 20073 (MessageSearchResultParser)
+// Module 20079 (MessageSearchResultParser)
 import _mod12 from "module_12" /* 12 */;
-import SearchConstants from "SearchConstants" /* 9305 */;
-import CachedSearchResultParser2 from "CachedSearchResultParser" /* 20074 */;
+import SearchConstants from "SearchConstants" /* 9307 */;
+import CachedSearchResultParser2 from "CachedSearchResultParser" /* 20080 */;
 import MessageRecord from "MessageRecord" /* 5341 */;
 import size from "module_2" /* 2 */;
 

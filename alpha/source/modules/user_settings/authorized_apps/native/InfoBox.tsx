@@ -1,10 +1,10 @@
-// Module ID: 12513
-// Function ID: 12514
+// Module ID: 12524
+// Function ID: 12525
 // Name: InfoBox
 // Dependencies: [19, 17, 21, 5398, 575, 6139, 7140, 5926, 2]
 // Exports: default
 
-// Module 12513 (InfoBox)
+// Module 12524 (InfoBox)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;

@@ -1,12 +1,12 @@
-// Module ID: 9668
-// Function ID: 9669
+// Module ID: 9670
+// Function ID: 9671
 // Name: OpenCriticRatingCircle
-// Dependencies: [21, 8276, 2]
+// Dependencies: [21, 8277, 2]
 // Exports: default
 
-// Module 9668 (OpenCriticRatingCircle)
+// Module 9670 (OpenCriticRatingCircle)
 import Fragment from "Fragment" /* 21 */;
-import inlineStyles from "inlineStyles" /* 8276 */;
+import inlineStyles from "inlineStyles" /* 8277 */;
 import size_mod from "module_2" /* 2 */;
 
 const inlineStylesDefault = inlineStyles;

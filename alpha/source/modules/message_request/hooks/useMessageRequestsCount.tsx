@@ -1,10 +1,10 @@
-// Module ID: 20301
-// Function ID: 20302
+// Module ID: 20307
+// Function ID: 20308
 // Name: useMessageRequestsCount
 // Dependencies: [5575, 504, 2]
 // Exports: useMessageRequestsCount
 
-// Module 20301 (useMessageRequestsCount)
+// Module 20307 (useMessageRequestsCount)
 import get_initialized from "get initialized" /* 504 */;
 import MessageRequestStore from "MessageRequestStore" /* 5575 */;
 import size from "module_2" /* 2 */;

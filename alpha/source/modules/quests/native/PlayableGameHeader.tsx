@@ -1,19 +1,19 @@
-// Module ID: 20331
-// Function ID: 20332
+// Module ID: 20337
+// Function ID: 20338
 // Name: PlayableGameHeader
-// Dependencies: [19, 17, 21, 5398, 575, 20332, 9751, 17726, 10647, 8273, 7107, 1114, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 20338, 9753, 17740, 10649, 8274, 7107, 1114, 2]
 // Exports: default
 
-// Module 20331 (PlayableGameHeader)
+// Module 20337 (PlayableGameHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import XSmallIcon2 from "XSmallIcon" /* 7107 */;
-import IconButton2 from "IconButton" /* 8273 */;
-import _mod9751 from "module_9751" /* 9751 */;
-import virtual_currency_BalanceWidgetPill from "virtual_currency/BalanceWidgetPill" /* 10647 */;
-import BountiesModalTimerDefault from "BountiesModalTimer" /* 17726 */;
-import usePlayableRewardProgressDefault from "usePlayableRewardProgress" /* 20332 */;
+import IconButton2 from "IconButton" /* 8274 */;
+import _mod9753 from "module_9753" /* 9753 */;
+import virtual_currency_BalanceWidgetPill from "virtual_currency/BalanceWidgetPill" /* 10649 */;
+import BountiesModalTimerDefault from "BountiesModalTimer" /* 17740 */;
+import usePlayableRewardProgressDefault from "usePlayableRewardProgress" /* 20338 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -53,7 +53,7 @@ export default function PlayableGameHeader(playable) {
   const obj2 = { style: tmp.header, children: items1 };
   const obj3 = { style: tmp.info, children: items };
   const obj4 = { ref: timerRef, onLayout: onTimerLayout, collapsable: false, children: React3(BountiesModalTimerDefault, obj5) };
-  const obj = _mod9751;
+  const obj = _mod9753;
   const balance = obj.useFetchVirtualCurrencyBalance().balance;
   obj5 = { isCompleted: isClaimed, totalSeconds: playable.rewardTimerSeconds, remainingSeconds };
   items = [React3(View, obj4), React3(virtual_currency_BalanceWidgetPill.BalanceWidgetPill, { balance })];

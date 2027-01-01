@@ -1,16 +1,16 @@
-// Module ID: 8808
-// Function ID: 8809
+// Module ID: 8809
+// Function ID: 8810
 // Name: UserOfferActionCreators
-// Dependencies: [5, 8809, 6226, 6222, 1394, 1071, 1383, 572, 1259, 1289, 1245, 7934, 5234, 5231, 2]
+// Dependencies: [5, 8810, 6226, 6222, 1394, 1071, 1383, 572, 1259, 1289, 1245, 7934, 5234, 5231, 2]
 // Exports: acknowledgeUserOffer, fetchChurnDiscountOffer, fetchExistingChurnDiscountOffer, fetchUserOffer, triggerUserOffer
 
-// Module 8808 (UserOfferActionCreators)
+// Module 8809 (UserOfferActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8809 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8810 */;
 import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6226 */;
 import UserOfferStore from "UserOfferStore" /* 6222 */;
 import Constants from "Constants" /* 1071 */;
@@ -88,7 +88,7 @@ let obj = function _fetchUserOffer() {
               }
               obj5 = closure_2;
               if (closure_2 === undefined) {
-                obj5 = { offerId: "DARK" };
+                obj5 = { offerId: "diversity" };
               }
               offerId = undefined;
               payment_gateway = undefined;

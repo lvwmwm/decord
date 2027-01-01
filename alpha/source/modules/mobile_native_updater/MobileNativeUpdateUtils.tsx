@@ -1,10 +1,10 @@
-// Module ID: 15995
-// Function ID: 15996
+// Module ID: 16009
+// Function ID: 16010
 // Name: MobileNativeUpdateUtils
 // Dependencies: [5, 6151, 3, 1289, 6114, 1383, 1091, 2]
 // Exports: checkForNewerBuild, openBuildInstaller
 
-// Module 15995 (MobileNativeUpdateUtils)
+// Module 16009 (MobileNativeUpdateUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;

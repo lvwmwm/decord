@@ -1,16 +1,16 @@
-// Module ID: 8126
-// Function ID: 8127
+// Module ID: 8127
+// Function ID: 8128
 // Name: PlayStationLinkModal
-// Dependencies: [19, 8127, 21, 8093, 8094, 8125, 1114, 8128, 8103, 8130, 8132, 8134, 8135, 8102, 8124, 7535, 2]
+// Dependencies: [19, 8128, 21, 8094, 8095, 8126, 1114, 8129, 8104, 8131, 8133, 8135, 8136, 8103, 8125, 7535, 2]
 // Exports: default
 
-// Module 8126 (PlayStationLinkModal)
+// Module 8127 (PlayStationLinkModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 8093 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8094 */;
-import PlayStationLinkModalActionCreatorsDefault from "PlayStationLinkModalActionCreators" /* 8125 */;
-import PlayStationLinkConstants from "PlayStationLinkConstants" /* 8127 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 8094 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8095 */;
+import PlayStationLinkModalActionCreatorsDefault from "PlayStationLinkModalActionCreators" /* 8126 */;
+import PlayStationLinkConstants from "PlayStationLinkConstants" /* 8128 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

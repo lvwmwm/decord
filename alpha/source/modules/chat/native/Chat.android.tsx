@@ -1,13 +1,13 @@
-// Module ID: 12902
-// Function ID: 12903
+// Module ID: 12913
+// Function ID: 12914
 // Name: Chat
-// Dependencies: [19, 5399, 21, 5398, 12903, 7190, 12909, 12910, 504, 12144, 2]
+// Dependencies: [19, 5399, 21, 5398, 12914, 7190, 12920, 12921, 504, 12155, 2]
 // Exports: default
 
-// Module 12902 (Chat)
+// Module 12913 (Chat)
 import get_initialized from "get initialized" /* 504 */;
-import ChatNativeComponentDefault from "ChatNativeComponent" /* 12144 */;
-import ChatListNativeComponentDefault from "ChatListNativeComponent" /* 12909 */;
+import ChatNativeComponentDefault from "ChatNativeComponent" /* 12155 */;
+import ChatListNativeComponentDefault from "ChatListNativeComponent" /* 12920 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import Fragment from "Fragment" /* 21 */;
@@ -21,7 +21,7 @@ function DCDChatList() {
   let obj3;
   let tmp5;
   const tmp = closure_7();
-  const obj = navigationTTIContentPainted(12903);
+  const obj = navigationTTIContentPainted(12914);
   navigationTTIContentPainted = obj.useNavigationTTIContentPainted();
   const items = [navigationTTIContentPainted];
   const memo = react.useMemo(() => {
@@ -33,7 +33,7 @@ function DCDChatList() {
   const callback = react.useCallback((nativeEvent) => navigationTTIContentPainted(nativeEvent.nativeEvent), items);
   const obj2 = { gesture: memo, children: closure_5(tmp5, obj3) };
   const GestureDetector = navigationTTIContentPainted(7190).GestureDetector;
-  obj3 = { style: tmp.chatList, floatingChatInputEnabled: true, onContentPaintStateChange: callback, children: closure_5(navigationTTIContentPainted(12910).TTIFirstContentfulPaint, { label: "chat_list_android" }) };
+  obj3 = { style: tmp.chatList, floatingChatInputEnabled: true, onContentPaintStateChange: callback, children: closure_5(navigationTTIContentPainted(12921).TTIFirstContentfulPaint, { label: "chat_list_android" }) };
   tmp5 = ChatListNativeComponentDefault;
   return closure_5(GestureDetector, obj2);
 }

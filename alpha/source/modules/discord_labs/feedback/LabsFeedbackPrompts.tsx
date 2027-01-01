@@ -1,9 +1,9 @@
-// Module ID: 16255
-// Function ID: 16256
+// Module ID: 16269
+// Function ID: 16270
 // Name: LabsFeedbackPrompts
 // Dependencies: [1114, 2274, 2]
 
-// Module 16255 (LabsFeedbackPrompts)
+// Module 16269 (LabsFeedbackPrompts)
 import intl2 from "intl" /* 1114 */;
 import _modDef2274 from "module_2274" /* 2274 */;
 import size from "module_2" /* 2 */;

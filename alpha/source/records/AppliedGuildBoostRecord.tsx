@@ -1,9 +1,9 @@
-// Module ID: 8691
-// Function ID: 8692
+// Module ID: 8692
+// Function ID: 8693
 // Name: AppliedGuildBoostRecord
 // Dependencies: [1412, 2]
 
-// Module 8691 (AppliedGuildBoostRecord)
+// Module 8692 (AppliedGuildBoostRecord)
 import Record from "Record" /* 1412 */;
 import size from "module_2" /* 2 */;
 

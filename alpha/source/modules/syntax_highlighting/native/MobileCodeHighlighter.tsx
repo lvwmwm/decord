@@ -1,17 +1,17 @@
-// Module ID: 8745
-// Function ID: 8746
+// Module ID: 8746
+// Function ID: 8747
 // Name: MobileCodeHighlighter
-// Dependencies: [5, 19, 17, 8746, 1245, 8747, 1151, 2128, 8748, 8750, 7017, 2]
+// Dependencies: [5, 19, 17, 8747, 1245, 8748, 1151, 2128, 8749, 8751, 7017, 2]
 // Exports: getLinearHighlightState, highlightMessageCodeBlocks, highlightMobileCode, highlightMobileCodeAsync, loadMobileGrammars, toHighlightRuns, useLinearHighlightLanguage, useMobileGrammarsLoaded
 
-// Module 8745 (MobileCodeHighlighter)
+// Module 8746 (MobileCodeHighlighter)
 import react_native from "react-native" /* 17 */;
 import react from "react" /* 19 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import SyntaxHighlighter from "SyntaxHighlighter" /* 8746 */;
-import syntaxHighlighter from "syntaxHighlighter" /* 8747 */;
-import CodeBlockLanguageUtils from "CodeBlockLanguageUtils" /* 8748 */;
-import LinearSyntaxHighlightingExperiment2 from "LinearSyntaxHighlightingExperiment" /* 8750 */;
+import SyntaxHighlighter from "SyntaxHighlighter" /* 8747 */;
+import syntaxHighlighter from "syntaxHighlighter" /* 8748 */;
+import CodeBlockLanguageUtils from "CodeBlockLanguageUtils" /* 8749 */;
+import LinearSyntaxHighlightingExperiment2 from "LinearSyntaxHighlightingExperiment" /* 8751 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -503,7 +503,7 @@ export function highlightMessageCodeBlocks(content) {
   let enabled;
   const tmp = enabled;
   let tmp2 = dependencyMap;
-  obj = enabled(8747);
+  obj = enabled(8748);
   if (obj.hasCodeHighlighter()) {
     let c1 = false;
     const tmpResult = tmp(7017);

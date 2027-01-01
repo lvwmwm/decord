@@ -1,9 +1,9 @@
-// Module ID: 13122
-// Function ID: 13123
+// Module ID: 13133
+// Function ID: 13134
 // Name: TextDisplayComponentViewNativeComponent
 // Dependencies: [17, 106, 65, 2]
 
-// Module 13122 (TextDisplayComponentViewNativeComponent)
+// Module 13133 (TextDisplayComponentViewNativeComponent)
 import react_native from "react-native" /* 17 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;

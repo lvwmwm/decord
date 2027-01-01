@@ -1,18 +1,18 @@
-// Module ID: 20066
-// Function ID: 20067
+// Module ID: 20072
+// Function ID: 20073
 // Name: SmartSearchRow
-// Dependencies: [32, 19, 17, 5399, 12607, 21, 5398, 575, 7793, 20067, 12633, 12626, 12608, 20068, 12606, 20082, 20084, 504, 2]
+// Dependencies: [32, 19, 17, 5399, 12618, 21, 5398, 575, 7793, 20073, 12644, 12637, 12619, 20074, 12617, 20088, 20090, 504, 2]
 // Exports: default
 
-// Module 20066 (SmartSearchRow)
+// Module 20072 (SmartSearchRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12626 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12633 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12637 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12644 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import SmartSearchResultsStore from "SmartSearchResultsStore" /* 12607 */;
+import SmartSearchResultsStore from "SmartSearchResultsStore" /* 12618 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -44,7 +44,7 @@ let closure_11 = react.memo(function SmartSearchRowContainer(smartSearchQuery) {
   const tmp4 = flashListContext(obj.useRecyclingState(hasKeywordResults, items), 2);
   const isCollapsed = tmp4[0];
   dependencyMap = tmp6;
-  let obj2 = smartSearchQuery(20067);
+  let obj2 = smartSearchQuery(20073);
   const smartSearchRowViewability = obj2.useSmartSearchRowViewability();
   let obj3 = smartSearchQuery(7793);
   flashListContext = obj3.useFlashListContext();
@@ -66,21 +66,21 @@ let closure_11 = react.memo(function SmartSearchRowContainer(smartSearchQuery) {
     const result = obj4.trackSmartSearchAnswerToggled(obj3, SearchSessionAnalyticsManagerDefault);
   }, items1);
   let tmp19Result = null;
-  if (entry.status !== smartSearchQuery(12608).SmartSearchStatus.NOT_QUALIFIED) {
+  if (entry.status !== smartSearchQuery(12619).SmartSearchStatus.NOT_QUALIFIED) {
     let obj4 = { style: isCollapsed ? tmp.collapsedFrame : tmp.expandedContent, children: null };
     const obj5 = { smartSearchQuery, hasKeywordResults, entry, isCollapsed };
-    const items2 = [closure_8(tmp2(20068).SmartSearchContent, obj5), , ];
+    const items2 = [closure_8(tmp2(20074).SmartSearchContent, obj5), , ];
     if (isCollapsed) {
       let tmp11Result;
-      const tmp2Result = smartSearchQuery(12606);
+      const tmp2Result = smartSearchQuery(12617);
       if (!tmp2Result.isSmartSearchEmptyOrErrored(entry.status)) {
-        tmp11Result = tmp11(isCollapsed(20082), { height: 72 });
+        tmp11Result = tmp11(isCollapsed(20088), { height: 72 });
       }
       items2[1] = tmp11Result;
-      let tmp11Result4 = hasKeywordResults && entry.status === tmp2(12608).SmartSearchStatus.LOADED;
+      let tmp11Result4 = hasKeywordResults && entry.status === tmp2(12619).SmartSearchStatus.LOADED;
       if (tmp11Result4) {
         const obj6 = { isCollapsed, onPress: callback };
-        tmp11Result4 = tmp11(isCollapsed(20084), obj6);
+        tmp11Result4 = tmp11(isCollapsed(20090), obj6);
       }
       items2[2] = tmp11Result4;
       obj4.children = items2;
@@ -95,8 +95,8 @@ let closure_11 = react.memo(function SmartSearchRowContainer(smartSearchQuery) {
       tmp19Result = tmp19(tmp20, obj8);
     }
     let tmp11Result6 = null;
-    if (entry.status === smartSearchQuery(12608).SmartSearchStatus.LOADING) {
-      tmp11Result6 = tmp11(isCollapsed(20082), { height: 120 });
+    if (entry.status === smartSearchQuery(12619).SmartSearchStatus.LOADING) {
+      tmp11Result6 = tmp11(isCollapsed(20088), { height: 120 });
     }
     tmp11Result = tmp11Result6;
   }
