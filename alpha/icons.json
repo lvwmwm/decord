@@ -580,6 +580,13 @@
         "width": 161,
         "height": 160
     },
+    "BrowserPlusIcon": {
+        "file": "app/design/components/Icon/native/redesign/generated/images/BrowserPlusIcon.png",
+        "hash": "6893d39f55d79dc6fe615d2a3fc2ec05",
+        "scales": [],
+        "width": 24,
+        "height": 24
+    },
     "BugIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/BugIcon.png",
         "hash": "5ec77c8acc74b99b6106b4203580cb98",
